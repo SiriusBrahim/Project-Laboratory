@@ -46,17 +46,36 @@ jobs:
               refs/heads/automation/gemini-project-review:refs/remotes/origin/automation/gemini-project-review
           fi
 
-          report_exists() {
+          report_is_complete() {
             local report="$1"
-            [[ -s "$report" ]] && return 0
-            git cat-file -e "origin/automation/gemini-project-review:$report" 2>/dev/null
+            local source_ref=""
+            if [[ -s "$report" ]]; then
+              source_ref="$report"
+            elif git cat-file -e "origin/automation/gemini-project-review:$report" 2>/dev/null; then
+              source_ref="origin/automation/gemini-project-review:$report"
+            else
+              return 1
+            fi
+
+            for heading in \
+              "## 1. Teknik Mimari" \
+              "## 2. Yeni Teknolojiler ve Kullanılabilecek Araçlar" \
+              "## 3. Özellik Listesi ve Geliştirme Yol Haritası" \
+              "## 4. Rakip Uygulamalar ve Benzer Projeler" \
+              "## 5. Eksik Noktalar ve Potansiyel Sorunlar" \
+              "## 6. Geliştirmeye Hazır mı? (Hazırlık Skoru)"; do
+              if ! grep -Fqx "$heading" "$source_ref" 2>/dev/null; then
+                return 1
+              fi
+            done
+            return 0
           }
 
           selected=""
           while IFS= read -r readme; do
             slug="$(basename "$(dirname "$readme")")"
             report="raporlar/gemini/taslak/${slug}.md"
-            if ! report_exists "$report"; then
+            if ! report_is_complete "$report"; then
               selected="$readme"
               break
             fi
