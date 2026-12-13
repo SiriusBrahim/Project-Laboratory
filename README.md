@@ -8,7 +8,7 @@ Bu depo yazılım/ürün projelerinin envanteridir. Kitap ve hikâye çalışmal
 - `.github/workflows/gemini-project-review.yml`: Gemini CLI'ın haftalık olarak taslak projeleri inceleyip Pull Request açmasını sağlayan GitHub Actions iş akışı.
 - `projeler/aktif/`: Yapımına başlanmış, aktif geliştirilen veya tamamlanmış yazılım/ürün projeleri (**12 proje**).
 - `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**10 proje**).
-- `yazim-calismalari/`: Kitap ve hikâye dosyaları; yazım otomasyonu bu iki eseri ayrı takip eder.
+- Kitap ve hikâye kayıtları, mevcut konumlarında korunur ancak yazılım proje portföyü dışında tutulur; yazım otomasyonu bu iki eseri ayrı takip eder.
 
 ## 1. Yapımına Başlanmış / Aktif ve Tamamlanmış Projeler
 
