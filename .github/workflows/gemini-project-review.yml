@@ -101,6 +101,16 @@ jobs:
               last_commit=""
             fi
 
+            # If ChatGPT's shared memory has not yet caught up, use Gemini's
+            # own run marker to avoid reviewing the same unchanged project twice.
+            if [[ -z "$last_commit" ]]; then
+              state_path="raporlar/gemini/state/${slug}.json"
+              if git cat-file -e "origin/automation/gemini-project-review:${state_path}" 2>/dev/null; then
+                git show "origin/automation/gemini-project-review:${state_path}" > ".gemini-context/${slug}-gemini-state.json"
+                last_commit="$(jq -r '.last_reviewed_commit // empty' ".gemini-context/${slug}-gemini-state.json")"
+              fi
+            fi
+
             needs_review=false
             if ! report_is_complete "$report" || [[ -z "$last_commit" ]]; then
               needs_review=true
@@ -269,6 +279,12 @@ jobs:
             fi
           done
           echo "Rapor mevcut ve GEMINI.md içindeki altı zorunlu başlığın tamamını içeriyor: $report"
+          mkdir -p raporlar/gemini/state
+          jq -n --arg slug "${{ steps.inventory.outputs.slug }}" \
+            --arg commit "$(git rev-parse HEAD)" \
+            --arg reviewed_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
+            '{project_slug:$slug,last_reviewed_commit:$commit,last_reviewed_at:$reviewed_at}' \
+            > "raporlar/gemini/state/${{ steps.inventory.outputs.slug }}.json"
           wc -l "$report"
 
       - name: Create pull request with the review
@@ -292,6 +308,7 @@ jobs:
             - Kaynak proje dosyaları değiştirilmez.
           add-paths: |
             raporlar/gemini/taslak/
+            raporlar/gemini/state/
 
       - name: Publish workflow progress summary
         if: always()
