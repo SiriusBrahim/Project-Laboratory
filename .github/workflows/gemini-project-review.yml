@@ -46,6 +46,16 @@ jobs:
               refs/heads/automation/gemini-project-review:refs/remotes/origin/automation/gemini-project-review
           fi
 
+          # Load ChatGPT's persistent audit PR as read-only context.
+          if git ls-remote --exit-code --heads origin automation/chatgpt-project-audit >/dev/null 2>&1; then
+            git fetch --no-tags origin \
+              refs/heads/automation/chatgpt-project-audit:refs/remotes/origin/automation/chatgpt-project-audit
+            mkdir -p .gemini-context
+            if git cat-file -e origin/automation/chatgpt-project-audit:raporlar/chatgpt/son-denetim.md 2>/dev/null; then
+              git show origin/automation/chatgpt-project-audit:raporlar/chatgpt/son-denetim.md > .gemini-context/chatgpt-son-denetim.md
+            fi
+          fi
+
           report_is_complete() {
             local report="$1"
             local source_ref=""
@@ -124,6 +134,10 @@ jobs:
 
             KATI KAPSAM SINIRLARI:
             - GEMINI.md ve yalnızca belirtilen tek README.md dosyasını oku.
+            - Ek bağlam olarak yalnızca .gemini-context/chatgpt-son-denetim.md dosyasını oku (varsa). Bu, ChatGPT'nin kalıcı denetim PR'ından alınmış salt okunur ilerleme kaydıdır.
+            - Bu dosyada seçilen projeye ilişkin önceki bulguları, yapılan belge iyileştirmelerini, tamamlanan işleri, açık/engelli maddeleri ve son incelenen commit bilgisini dikkate al.
+            - ChatGPT'nin raporunda zaten doğrulanmış veya çözülmüş bir konu için aynı v0 analizini tekrar üretme. Yalnızca yeni kanıt, yeni commit veya önceki bulgunun eksik kaldığını gösteren somut gerekçe varsa yeniden değerlendir; gerekçeyi raporda belirt.
+            - ChatGPT PR'ındaki önerileri otomatik olarak onaylanmış karar sayma. Ana dala birleşmemiş önerileri ayrı işaretle; PR'daki değişiklikleri kaynak ana daldaki gerçek durum gibi sunma.
             - Başka hiçbir proje klasörünü, README'yi, kodu veya proje dosyasını açma.
             - Portföy taraması, diğer projelerle karşılaştırma veya çapraz proje önceliklendirmesi yapma.
             - Raporu yalnızca belirtilen dosyaya yaz. README, kod, workflow veya başka dosyaları değiştirme.
@@ -134,7 +148,8 @@ jobs:
 
             TÜRKÇE RAPOR ŞABLONU — aşağıdaki altı başlığı aynı adlarla ve eksiksiz kullan:
 
-            Rapor başında inceleme tarihi, proje adı, kaynak README yolu, kapsam sınırı ve "Yalnızca README incelendi; kod/harici kaynaklar doğrulanmadı" notu bulunsun.
+            Rapor başında inceleme tarihi, proje adı, kaynak README yolu, kapsam sınırı ve "Yalnızca README ve mevcutsa ChatGPT denetim ilerleme kaydı incelendi; kod/harici kaynaklar doğrulanmadı" notu bulunsun.
+            ChatGPT ilerleme kaydı varsa kısa bir "Önceki denetimden devralınan durum" alt bölümü ekle: önceki doğrulanmış bulgular, çözülenler, devam edenler ve bu çalışmada özellikle yeniden ele alınmayan konular. Kaynak ana dal ile açık PR dalını birbirine karıştırma.
 
             ## 1. Teknik Mimari
             - Belgelenen mevcut mimariyi özetle.
@@ -217,6 +232,7 @@ jobs:
 
             - Kaynak proje dosyaları değiştirilmemiştir.
             - Her çalıştırmada yalnızca bir taslak proje incelenir.
+            - ChatGPT'nin `automation/chatgpt-project-audit` PR'ındaki birikimli denetim raporu salt okunur bağlam olarak kullanılır; iki PR birbirinden ayrı tutulur.
             - Proje raporları `raporlar/gemini/taslak/` altında proje bazında tutulur.
             - Kaynak proje dosyaları değiştirilmez.
           add-paths: |
