@@ -82,6 +82,7 @@ jobs:
           selected=""
           selected_last_commit=""
           selected_oldest="9999-12-31T23:59:59Z"
+          selected_priority=99
           while IFS= read -r readme; do
             slug="$(basename "$(dirname "$readme")")"
             # Literary manuscripts are handled by the separate writing automation.
@@ -107,25 +108,30 @@ jobs:
             fi
 
             needs_review=false
+            priority=99
             if ! report_is_complete "$report" || [[ -z "$last_commit" ]]; then
               needs_review=true
+              priority=1
             elif git cat-file -e "${last_commit}^{commit}" 2>/dev/null; then
               if ! git diff --quiet "$last_commit" HEAD -- "projeler/taslak/${slug}"; then
                 needs_review=true
-              fi
-              # Değişiklik yoksa da yedi günden eski incelemeyi sıraya al.
-              if [[ "$last_reviewed_at" < "$(date -u -d '7 days ago' +%Y-%m-%dT%H:%M:%SZ)" ]]; then
+                priority=0
+              elif [[ "$last_reviewed_at" < "$(date -u -d '7 days ago' +%Y-%m-%dT%H:%M:%SZ)" ]]; then
+                # Değişiklik yoksa da yedi günden eski incelemeyi en eski tarihten sıraya al.
                 needs_review=true
+                priority=1
               fi
             else
               # Missing/unreachable baseline: perform a bounded re-baseline, not a false skip.
               needs_review=true
+              priority=1
             fi
 
-            if [[ "$needs_review" == "true" ]] && [[ "$last_reviewed_at" < "$selected_oldest" ]]; then
+            if [[ "$needs_review" == "true" ]] && { [[ "$priority" -lt "$selected_priority" ]] || { [[ "$priority" -eq "$selected_priority" ]] && [[ "$last_reviewed_at" < "$selected_oldest" ]]; }; }; then
               selected="$readme"
               selected_last_commit="$last_commit"
               selected_oldest="$last_reviewed_at"
+              selected_priority="$priority"
             fi
           done < <(find projeler/taslak -mindepth 2 -maxdepth 2 -type f -name 'README.md' | sort)
 
