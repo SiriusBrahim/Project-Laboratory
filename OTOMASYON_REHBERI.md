@@ -20,8 +20,8 @@ Bir AI'nın diğer AI'yı onaylaması kullanıcı onayı değildir.
 |---|---|---|---|
 | Gemini proje değerlendirmesi | GitHub Actions | Günlük 09.00 Türkiye saati; README değişiminde ek tetikleme | Workflow takvimli; gerçek çalışma ayrıca doğrulanır |
 | Gemini yazarlık değerlendirmesi | GitHub Actions | İki günlük döngü, 21.00 Türkiye saati | Workflow takvimli; gerçek çalışma ayrıca doğrulanır |
-| İki Eseri Yazımda Geliştir | ChatGPT | Hafta içi planlı | Aktif; görev geçmişi ayrıca kontrol edilir |
-| Gemini Raporunu Denetle ve Güncelle | ChatGPT | Günlük planlı | Duraklatılmış; kullanıcı izni olmadan açılmaz |
+| İki Eseri Yazımda Geliştir | ChatGPT | Hafta içi, 22.00 hedefi | Aktif; sonraki çalışma 2026-12-14 22.00; esnek zamanlama |
+| Gemini Raporunu Denetle ve Güncelle | ChatGPT | Salı ve cuma, 07.00 hedefi | Duraklatılmış; kullanıcı izni olmadan açılmaz |
 | Hazır Projeleri Kodla | ChatGPT | Koşullu görev | Duraklatılmış; kullanıcı izni ve READY koşulları olmadan açılmaz |
 | Haftalık CineTrack kod denetimi | ChatGPT | Haftalık | Duraklatılmış |
 | Pixelfang geliştirme ve Android test kontrolü | ChatGPT | Haftalık | Duraklatılmış |
@@ -91,7 +91,7 @@ Git SHA depo baz çizgisini; SHA-256 incelenen kaynak içeriğini tanımlar. Bun
 
 Bir görev yalnızca kullanıcı açıkça istediğinde etkinleştirilir. Açmadan önce son çalışma, açık PR farkları, prompt, sahiplik kuralları, bağlantı ve yetkiler kontrol edilir.
 
-Kodlama otomasyonu ayrıca kullanıcı onaylı READY kaydı ve açık depo yetkisi gerektirir. CineTrack/Pixelfang görevleri de bu belgeyle kendiliğinden etkinleşmez.
+Kodlama otomasyonu ayrıca main dalında onayli-planlar/<project-slug>.json kaydı ve açık depo yetkisi gerektirir. Kayıtta project_slug, approval_status=approved, user_approval_ref, approved_at, repository_full_name, target_path, approved_scope, architecture_ref, first_work_item ve acceptance_criteria alanları bulunmalıdır. CineTrack/Pixelfang görevleri de bu belgeyle kendiliğinden etkinleşmez.
 
 ## 10. Maliyet ve kota
 
@@ -105,3 +105,4 @@ Kodlama otomasyonu ayrıca kullanıcı onaylı READY kaydı ve açık depo yetki
 ## 11. Değişiklik günlüğü
 
 - 1.0 — 2026-12-13: İlk operasyon rehberi; sahiplik, devir, çalışma sağlığı, takvim, PR ve güvenlik ilkeleri bir araya getirildi.
+- 1.1 — 2026-12-13: ChatGPT yazarlık ve proje denetimi hedef takvimleri netleştirildi; makinece okunabilir onay kaydı şeması eklendi.
