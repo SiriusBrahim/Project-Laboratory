@@ -3,7 +3,7 @@ name: Import project inventory
 on:
   push:
     paths:
-      - ".import/project-laboratory.zip.b64"
+      - ".import/project-laboratory-import.zip"
 
 permissions:
   contents: write
@@ -20,8 +20,7 @@ jobs:
       - name: Expand project archive
         run: |
           mkdir -p "$RUNNER_TEMP/project-lab"
-          base64 -d .import/project-laboratory.zip.b64 > "$RUNNER_TEMP/project-laboratory.zip"
-          unzip -o "$RUNNER_TEMP/project-laboratory.zip" -d "$RUNNER_TEMP/project-lab"
+          unzip -o .import/project-laboratory-import.zip -d "$RUNNER_TEMP/project-lab"
           cp -a "$RUNNER_TEMP/project-lab/." .
           rm -rf .import
           rm -f .github/workflows/import-projects.yml
