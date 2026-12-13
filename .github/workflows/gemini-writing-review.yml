@@ -11,8 +11,8 @@ on:
       - projeler/aktif/golge-han-313/**
       - projeler/taslak/bir-gunlugune-insan-olsaydin/**
   schedule:
-    # Her pazar 12:00 UTC = 15:00 Türkiye saati
-    - cron: "0 12 * * 0"
+    # Günlük tetikleme; aşağıdaki tarih kapısı iki günde bir 21:00 Türkiye saatinde çalıştırır.
+    - cron: "0 18 * * *"
 
 permissions:
   contents: write
@@ -39,6 +39,19 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          if [[ "${{ github.event_name }}" != "workflow_dispatch" ]]; then
+            # Sabit UTC takvim ankrajı: 2026-12-14'ten başlayarak 48 saatte bir.
+            today="$(date -u +%F)"
+            anchor="2026-12-14"
+            today_epoch="$(date -u -d "$today" +%s)"
+            anchor_epoch="$(date -u -d "$anchor" +%s)"
+            days_since_anchor=$(( (today_epoch - anchor_epoch) / 86400 ))
+            if (( days_since_anchor < 0 || days_since_anchor % 2 != 0 )); then
+              echo "Bugün iki günlük çalışma döngüsünde değil; otomasyon güvenli biçimde atlanıyor."
+              echo "has_work=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
           mkdir -p raporlar/gemini/yazarlik raporlar/gemini/yazarlik-state .gemini-writing-context
 
           if git ls-remote --exit-code --heads origin automation/gemini-writing-review >/dev/null 2>&1; then
