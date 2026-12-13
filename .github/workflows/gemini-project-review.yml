@@ -51,7 +51,7 @@ jobs:
         with:
           gemini_api_key: ${{ secrets.GEMINI_API_KEY }}
           gemini_cli_version: latest
-          gemini_model: 'gemini-2.5-flash'
+          gemini_model: 'gemini-3.5-flash-lite'
           prompt: |-
             You are the project portfolio reviewer for this repository.
             Read GEMINI.md, AGENTS.md, KAYNAK_VE_DOGRULUK_NOTLARI.md, the root README,
