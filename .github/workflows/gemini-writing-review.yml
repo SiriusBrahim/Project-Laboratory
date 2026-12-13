@@ -65,8 +65,13 @@ jobs:
               last_commit="$(git show "origin/automation/gemini-writing-review:$state" | jq -r '.last_reviewed_commit // empty')"
             fi
 
+            report_exists=false
+            if [[ -s "$report" ]] || git cat-file -e "origin/automation/gemini-writing-review:$report" 2>/dev/null; then
+              report_exists=true
+            fi
+
             needs_review=false
-            if [[ -z "$last_commit" || ! -s "$report" ]]; then
+            if [[ -z "$last_commit" || "$report_exists" != "true" ]]; then
               needs_review=true
             elif git cat-file -e "${last_commit}^{commit}" 2>/dev/null; then
               if ! git diff --quiet "$last_commit" HEAD -- "$(dirname "$readme")"; then
