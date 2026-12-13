@@ -8,8 +8,8 @@ on:
     paths:
       - .github/workflows/gemini-project-review.yml
   schedule:
-    # Every Monday at 06:00 UTC (09:00 Türkiye time)
-    - cron: "0 6 * * 1"
+    # Every day at 06:00 and 18:00 UTC (09:00 and 21:00 Türkiye time)
+    - cron: "0 6,18 * * *"
 
 permissions:
   contents: write
@@ -31,6 +31,17 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Prepare review inventory
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo "::notice title=Review progress::1/4 - Proje envanteri hazırlanıyor"
+          active_count=$(find projeler/aktif -type f -iname 'README*' 2>/dev/null | wc -l | tr -d ' ')
+          draft_count=$(find projeler/taslak -type f -iname 'README*' 2>/dev/null | wc -l | tr -d ' ')
+          echo "Aktif proje README sayısı: $active_count"
+          echo "Taslak proje README sayısı: $draft_count"
+          echo "::notice title=Review progress::2/4 - Gemini CLI incelemesi başlatılacak"
+
       - name: Run Gemini CLI review
         uses: google-github-actions/run-gemini-cli@v0.1.22
         env:
@@ -42,6 +53,11 @@ jobs:
             You are the project portfolio reviewer for this repository.
             Read GEMINI.md, AGENTS.md, KAYNAK_VE_DOGRULUK_NOTLARI.md, the root README,
             and every project README under projeler/aktif/ and projeler/taslak/.
+
+            Print concise progress markers to standard output before each major phase:
+            inventory/document reading, active-project review, draft-project review,
+            cross-project prioritization, and report writing. Keep each marker short
+            and in Turkish so it appears in the GitHub Actions log.
 
             Treat existing project documents as the source of truth. Do not invent
             implementation status, metrics, user decisions, test results, or external
@@ -77,6 +93,16 @@ jobs:
               workflows, or any file other than the report specified above.
             - Write in Turkish. Be precise, critical, and actionable.
             - If a project file is missing or unreadable, report that explicitly.
+
+      - name: Validate generated review report
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo "::notice title=Review progress::3/4 - Rapor doğrulanıyor"
+          test -s raporlar/gemini/son-inceleme.md
+          echo "Rapor dosyası mevcut."
+          wc -l raporlar/gemini/son-inceleme.md
+          echo "::notice title=Review progress::4/4 - PR hazırlığına geçiliyor"
 
       - name: Create pull request with the review
         uses: peter-evans/create-pull-request@v7
