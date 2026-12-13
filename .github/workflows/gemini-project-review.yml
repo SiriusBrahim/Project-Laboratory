@@ -87,6 +87,10 @@ jobs:
           selected_last_commit=""
           while IFS= read -r readme; do
             slug="$(basename "$(dirname "$readme")")"
+            # Literary manuscripts are handled by the separate writing automation.
+            if [[ "$slug" == "bir-gunlugune-insan-olsaydin" ]]; then
+              continue
+            fi
             report="raporlar/gemini/taslak/${slug}.md"
             memory_json="raporlar/ortak-hafiza/${slug}/son-inceleme.json"
             memory_ref=""
@@ -191,7 +195,7 @@ jobs:
             }
           prompt: |-
             GEMINI.md kurallarına uy.
-            Bu çalıştırmada yalnızca aşağıda belirtilen tek taslak projeyi incele.
+            Bu çalıştırmada yalnızca aşağıda belirtilen tek yazılım/ürün taslak projesini incele. Kitap, hikâye, şiir, şarkı, Suno/BandLab üretimi ve diğer yaratıcı eserler bu iş akışının kapsamı dışındadır; bunlar ayrı yazım otomasyonuyla takip edilir.
 
             Proje klasörü: projeler/taslak/${{ steps.inventory.outputs.slug }}/
             Okunabilecek proje kaynak dosyası: ${{ steps.inventory.outputs.readme }}
@@ -207,6 +211,7 @@ jobs:
             - ChatGPT PR'ındaki önerileri otomatik olarak onaylanmış karar sayma. Ana dala birleşmemiş önerileri ayrı işaretle; PR'daki değişiklikleri kaynak ana daldaki gerçek durum gibi sunma.
             - Başka hiçbir proje klasörünü, README'yi, kodu veya proje dosyasını açma. Yalnızca yukarıda açıkça izin verilen seçilmiş proje diff'i ve hafıza dosyaları kullanılabilir.
             - Portföy taraması, diğer projelerle karşılaştırma veya çapraz proje önceliklendirmesi yapma.
+            - Bir Günlüğüne İnsan Olsaydın? ve Gölge Han: 313 yazım eserleridir; bunları yazılım taslağı olarak inceleme veya raporlama.
             - Ortak hafıza dosyaları ChatGPT denetim PR'ının sahipliğindedir; Gemini bunları değiştirmez. Gemini yalnızca kendi proje raporunu günceller.
             - Raporu yalnızca belirtilen dosyaya yaz. README, kod, workflow, ortak hafıza veya başka dosyaları değiştirme.
             - README'de bulunmayan uygulama durumunu, kodu, testleri, metrikleri, kullanıcı kararlarını veya özellikleri gerçekmiş gibi yazma.
