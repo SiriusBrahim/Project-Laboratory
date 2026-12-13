@@ -38,11 +38,25 @@ jobs:
           set -euo pipefail
           echo "::notice title=Review progress::1/3 - Tek taslak proje seçiliyor"
           mkdir -p raporlar/gemini/taslak
+
+          # The persistent PR branch contains reports that are not yet on main.
+          # Fetch it so completed projects are not selected again on every run.
+          if git ls-remote --exit-code --heads origin automation/gemini-project-review >/dev/null 2>&1; then
+            git fetch --no-tags origin \
+              refs/heads/automation/gemini-project-review:refs/remotes/origin/automation/gemini-project-review
+          fi
+
+          report_exists() {
+            local report="$1"
+            [[ -s "$report" ]] && return 0
+            git cat-file -e "origin/automation/gemini-project-review:$report" 2>/dev/null
+          }
+
           selected=""
           while IFS= read -r readme; do
             slug="$(basename "$(dirname "$readme")")"
             report="raporlar/gemini/taslak/${slug}.md"
-            if [[ ! -s "$report" ]]; then
+            if ! report_exists "$report"; then
               selected="$readme"
               break
             fi
@@ -87,25 +101,58 @@ jobs:
             Okunabilecek proje kaynak dosyası: ${{ steps.inventory.outputs.readme }}
             Oluşturulacak rapor: ${{ steps.inventory.outputs.report }}
 
-            Kesin kapsam sınırları:
-            - GEMINI.md dosyasını ve yalnızca belirtilen tek README.md dosyasını oku.
-            - Başka hiçbir aktif/taslak proje klasörünü veya proje dosyasını açma.
-            - Portföy taraması, diğer projelerle karşılaştırma ve çapraz proje önceliklendirmesi yapma.
-            - Tek projeye ilişkin değerlendirmeyi tamamla; eksik bilgileri tahmin etme.
-            - README dışında ek kanıt gerekiyorsa bunu "doğrulanamadı / ek inceleme gerekli" olarak işaretle.
-            - Kod, uygulama dosyaları, README veya workflow değiştirme.
+            KATI KAPSAM SINIRLARI:
+            - GEMINI.md ve yalnızca belirtilen tek README.md dosyasını oku.
+            - Başka hiçbir proje klasörünü, README'yi, kodu veya proje dosyasını açma.
+            - Portföy taraması, diğer projelerle karşılaştırma veya çapraz proje önceliklendirmesi yapma.
+            - Raporu yalnızca belirtilen dosyaya yaz. README, kod, workflow veya başka dosyaları değiştirme.
+            - README'de bulunmayan uygulama durumunu, kodu, testleri, metrikleri, kullanıcı kararlarını veya özellikleri gerçekmiş gibi yazma.
+            - README dışı kanıt gerektiren her iddiayı "doğrulanamadı" olarak işaretle. Kod tabanının yokluğunu iddia etme; yalnızca kodun bu kapsamda incelenmediğini belirt.
+            - Canlı web araştırması yapmadıysan rakiplerin güncel özelliklerini, fiyatlarını veya pazar durumunu doğrulanmış gibi sunma.
+            - Öneri, doğrulanmış mevcut bilgi ve açık varsayımları birbirinden açıkça ayır.
 
-            Yalnızca belirtilen rapor dosyasını oluştur veya güncelle.
-            Rapor Türkçe olmalı ve şu başlıkları içermeli:
-            1. İnceleme tarihi, proje adı ve incelenen tek kaynak dosyanın yolu.
-            2. README'de açıkça belgelenen mevcut durum.
-            3. Teknik mimari ve teknoloji değerlendirmesi (kanıt yoksa öneri olarak belirt).
-            4. Önerilen özellikler ve aşamalı yol haritası.
-            5. Benzer projeler/rekabet değerlendirmesi; canlı kaynak araştırması yapılmadıysa araştırma yapılmış gibi yazma.
-            6. Boşluklar, riskler, bağımlılıklar ve yanıt bekleyen sorular.
-            7. Hazır olma değerlendirmesi ve gerekçesi.
-            8. En küçük anlamlı sonraki adım.
-            Gerçekleştirilmiş işler, testler, metrikler veya kullanıcı kararları uydurma.
+            TÜRKÇE RAPOR ŞABLONU — aşağıdaki altı başlığı aynı adlarla ve eksiksiz kullan:
+
+            Rapor başında inceleme tarihi, proje adı, kaynak README yolu, kapsam sınırı ve "Yalnızca README incelendi; kod/harici kaynaklar doğrulanmadı" notu bulunsun.
+
+            ## 1. Teknik Mimari
+            - Belgelenen mevcut mimariyi özetle.
+            - Önerilen bileşenleri ve her bileşenin sorumluluğunu açıkla.
+            - Veri akışını, temel veri varlıklarını/ilişkilerini ve entegrasyon noktalarını öner.
+            - Ölçeklenebilirlik, güvenilirlik, güvenlik ve gözlemlenebilirlik risklerini değerlendir.
+            - Belgelenen gerçeklerle önerileri ayrı etiketle; teknoloji seçimlerini gerekçelendir.
+
+            ## 2. Yeni Teknolojiler ve Kullanılabilecek Araçlar
+            - Projeye gerçekten katkı sağlayabilecek SDK, kütüphane, standart ve servis kategorilerini değerlendir.
+            - Her öneri için kullanım amacı, alternatif, lisans/erişim veya maliyet-kota etkisi ve entegrasyon riski yaz.
+            - Güncel sürüm/fiyat/kota doğrulanmadıysa açıkça belirt; kesin güncel bilgi uydurma.
+            - Gereksiz teknoloji yığını şişirmesinden kaçın; ilk aşamada gerekli olmayanları ertele.
+
+            ## 3. Özellik Listesi ve Geliştirme Yol Haritası
+            - Özellikleri MVP, sonraki fazlar ve ileri seviye olarak önceliklendir.
+            - Her faz için somut teslim çıktısı ve kabul kriteri tanımla.
+            - Bağımlılıkları, teknik ön koşulları ve test/doğrulama yaklaşımını yaz.
+            - En küçük anlamlı ilk geliştirme dilimini belirt.
+
+            ## 4. Rakip Uygulamalar ve Benzer Projeler
+            - README'de adı geçen referansları doğru bağlamda sınıflandır.
+            - Her referansın proje ile örtüşen ve ayrışan yönlerini belirt; doğrulanmamış üstünlük iddiası kurma.
+            - Canlı araştırma yapılmadıysa bunu açıkça yaz ve güncel rekabet/pazar sonucu çıkarmama.
+            - İleride doğrulanması gereken rakip/alternatif araştırma sorularını listele.
+
+            ## 5. Eksik Noktalar ve Potansiyel Sorunlar
+            - Teknik, veri kalitesi, lisans/telif, gizlilik, güvenlik, maliyet, UX ve operasyon risklerini uygun olduğu ölçüde değerlendir.
+            - Her risk için olasılık/etki (Düşük-Orta-Yüksek), azaltma önerisi ve doğrulama ihtiyacını yaz.
+            - Bilinmeyenleri, harici bağımlılıkları ve kullanıcıdan yanıt bekleyen soruları listele.
+            - README dışından doğrulanamayan hususları kesin eksiklik gibi sunma.
+
+            ## 6. Geliştirmeye Hazır mı? (Hazırlık Skoru)
+            - Tek karar ver: Hazır / Kısmen Hazır / Ön Araştırma Gerekli.
+            - 0-100 arası gerekçeli hazırlık skoru ver; puanın ölçütlerini (kapsam, teknik netlik, veri/bağımlılıklar, uygulanabilirlik) açıkla.
+            - Kararın nedenini ve kararı değiştirecek eksik kanıtları yaz.
+            - En küçük anlamlı sonraki adımı, beklenen çıktıyı ve tamamlanma ölçütünü belirt.
+
+            Son kontrolde altı başlığın da bulunduğunu, öneri ile kanıtın karışmadığını ve raporun yalnızca hedef dosyaya yazıldığını doğrula.
       - name: Validate generated review report
         id: validate
         shell: bash
@@ -116,9 +163,22 @@ jobs:
             exit 0
           fi
           echo "::notice title=Review progress::3/3 - Tek proje raporu doğrulanıyor"
-          test -s "${{ steps.inventory.outputs.report }}"
-          echo "Rapor dosyası mevcut: ${{ steps.inventory.outputs.report }}"
-          wc -l "${{ steps.inventory.outputs.report }}"
+          report="${{ steps.inventory.outputs.report }}"
+          test -s "$report"
+          for heading in \
+            "## 1. Teknik Mimari" \
+            "## 2. Yeni Teknolojiler ve Kullanılabilecek Araçlar" \
+            "## 3. Özellik Listesi ve Geliştirme Yol Haritası" \
+            "## 4. Rakip Uygulamalar ve Benzer Projeler" \
+            "## 5. Eksik Noktalar ve Potansiyel Sorunlar" \
+            "## 6. Geliştirmeye Hazır mı? (Hazırlık Skoru)"; do
+            if ! grep -Fqx "$heading" "$report"; then
+              echo "::error::Zorunlu rapor başlığı eksik: $heading"
+              exit 1
+            fi
+          done
+          echo "Rapor mevcut ve GEMINI.md içindeki altı zorunlu başlığın tamamını içeriyor: $report"
+          wc -l "$report"
 
       - name: Create pull request with the review
         id: pr
