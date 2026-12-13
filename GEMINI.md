@@ -1,17 +1,41 @@
-# GEMINI.md — Ortak Proje Değerlendirme ve Güncelleme Kuralları
+# GEMINI.md — Ortak Proje ve Yazarlık Çalışma Kuralları
 
-Bu depo, kullanıcının aktif ve taslak projelerini tek bir merkezde toplar ve hem Gemini (GitHub Actions / CLI) hem de ChatGPT tarafından okunup geliştirilir.
+Bu depo, yazılım/ürün projeleri ile iki edebî eserin planlama ve rapor kayıtlarını içerir. Gemini ve ChatGPT ayrı çalışma alanlarına ve açık dosya sahipliğine uyar.
 
-## Çalışma Kuralları
-1. **Doğrudan `main` dalına yazma:** Tüm güncellemeleri ayrı bir dalda yap ve **Pull Request (PR)** olarak aç.
-2. **Mevcut detayları koru:** Proje dosyalarındaki kullanıcı notlarını, geçmiş kararları veya teknik gereksinimleri silme; yeni bulguları ilgili bölümlere ekle veya tarih damgasıyla güncelle.
-3. **Kanıt ve belirsizlik ayrımı:** Doğrulanmamış varsayımları kesin gerçek gibi yazma; açık soruları ve riskleri ayrı işaretle.
+## Ortak kurallar
+1. `main` dalına doğrudan yazma. Yalnızca kendi sabit çalışma dalını/PR'ını kullan; mevcut açık PR varsa aynı dalı devam ettir.
+2. Başlamadan önce `main`, kendi otomasyon dalı ve ilgili açık PR'ın son commit'lerini karşılaştır. Açık PR'daki birleştirilmemiş raporları görmezden gelme.
+3. Mevcut rapor ve durum kayıtlarını koru. PR dalı yeniden `main` üzerine kurulursa, PR'da birikmiş ve henüz main'e girmemiş rapor/durum dosyalarını yeni çalışma alanına geri yüklemeden yeni rapor üretme.
+4. PR oluşturma/güncelleme başarısızsa başarılı olmuş gibi söyleme. PR birleştirme veya kapatma yapma.
+5. Kanıt, kullanıcı kararı, varsayım ve AI önerisini birbirinden ayır. Test edilmemiş şeyi test edilmiş gösterme.
+6. Yalnızca görev kapsamındaki dosyaları oku/değiştir; tüm depoyu veya büyük kaynak ağaçlarını gereksiz yere bağlama alma.
 
-## Taslak Projeler İçin Standart Değerlendirme Çerçevesi
-`projeler/taslak/` altındaki her proje incelenirken şu 6 başlık güncellenmelidir:
-1. **Teknik Mimari:** Önerilen teknoloji yığını, veri modeli ve ölçeklenebilirlik değerlendirmesi.
-2. **Yeni Teknolojiler ve Araçlar:** Güncel SDK'lar, açık kaynak kütüphaneler ve maliyet/kota avantajları.
-3. **Özellik Listesi ve Yol Haritası:** MVP kapsamı, fazlara ayrılmış geliştirme adımları.
-4. **Rakip Uygulamalar ve Benzer Projeler:** Pazardaki mevcut örnekler ve farklılaşma fırsatları.
-5. **Eksik Noktalar ve Potansiyel Sorunlar:** Teknik borç, yasal/lisans riskleri, UX veya API darboğazları.
-6. **Geliştirmeye Hazır mı? (Hazırlık Skoru):** `Hazır / Kısmen Hazır / Ön Araştırma Gerekli` durumu ve bir sonraki somut adım.
+## Yazılım projeleri
+- `projeler/aktif/`: Kaynak kod mevcutsa gerçek kod, mimari, test, güvenlik, veri bütünlüğü ve performans doğrulaması yap. Kod yoksa eksikliği kanıt olmadan varsayma.
+- `projeler/taslak/`: Kaynak kod denetimi yapıldığı iddiasında bulunma. Mimari tutarlılık, gereksinim netliği, teknik fizibilite, bağımlılıklar, lisans/maliyet riskleri, MVP kapsamı ve kabul kriterlerini değerlendir.
+- Taslak edebî eserler yazılım portföyüne dahil değildir. Gölge Han: 313 ve Bir Günlüğüne İnsan Olsaydın? yalnızca yazarlık iş akışında ele alınır.
+- Gemini proje otomasyonu her çalışmada en fazla bir taslak yazılım projesini derinlemesine inceler. Öncelik: yeni commit/değişiklik, yarım kalan inceleme, kritik/engelli bulgu, en eski inceleme tarihi. Son yedi gün içinde incelenen ve değişmeyen projeyi yeniden derinlemesine tarama. Yeni değişiklik varsa yedi gün bekleme; değişiklik yoksa Gemini çağrısı yapma.
+- Proje raporlarını proje bazında tut: `raporlar/gemini/taslak/<proje-slug>.md`; durum kayıtlarını `raporlar/gemini/state/<proje-slug>.json` altında tut.
+- ChatGPT denetimi Gemini PR #2'yi doğrudan inceleyebilir; ancak açık PR bulguları henüz main'e birleştirilmediyse bunları **PR önerisi / henüz onaylanmamış** olarak etiketle. Yalnızca main'e birleştirilmiş ve kullanıcıca onaylanmış planlar uygulama yetkisi verir.
+
+## Yazarlık projeleri — kesin dosya sahipliği
+İki eser:
+- `golge-han-313`
+- `bir-gunlugune-insan-olsaydin`
+
+İki AI aynı dosyaya yazmaz:
+- Gemini'nin tek yazma alanı: `raporlar/yazarlik/gemini-durum.md`, kendi `raporlar/gemini/yazarlik/` raporları ve `raporlar/gemini/yazarlik-state/` durum kayıtları.
+- ChatGPT'nin tek yazma alanı: `raporlar/yazarlik/chatgpt-durum.md`, kendi ChatGPT raporları.
+- Her iki taraf diğerinin durum dosyasını ve ilgili son raporunu okur; sahibinin dosyasını değiştirmez.
+- Eski `raporlar/yazarlik/ORTAK-ILERLEME.md` dosyası bu ayrıştırma tamamlandığında kullanılmamalıdır.
+- ChatGPT, Gemini'ye yeni çalışma gerektiğinde kendi dosyasındaki eser bazlı devir kimliğini artırır. Gemini, tükettiği kimliği kendi JSON durumunda `last_chatgpt_handoff_id` olarak saklar. Gemini ChatGPT dosyasındaki devir kimliğini değiştirmez.
+- Gemini her çalışmada yalnızca seçilen eserin raporunu ve kendi durum dosyasındaki o esere ait günlüğü günceller. Diğer eserin bölümüne dokunmaz.
+- Eser metinleri/README'leri kullanıcı açıkça istemedikçe değiştirilmez. Editoryal öneri, kesin yazar kararı değildir.
+- Gölge Han'da Burhan'ın oda kaydı, zaman/mekân anormalliği ve 13.12 tarih sürekliliğini koru; kesin tarih uydurma, 15 Kasım 2026 kullanma.
+- Bir Günlüğüne İnsan Olsaydın? için 07:00–ertesi gün 07:00 çerçevesini koru. A. Turing/Atlas Turing ve Ada hakkındaki tartışmalı fikirleri kesin karar sayma.
+
+## Rapor kalitesi
+- Her bulguya kanıt, etki, önem, öneri ve doğrulama ölçütü ekle.
+- `Yeni / Devam ediyor / Çözüldü / Kısmen çözüldü / Geçersiz` durumlarını kanıtla yönet.
+- Değişiklik yoksa bunu bildir; gereksiz yere raporu yeniden yazma.
+- Çalışma bağlamı sınırlıysa hangi dosyaların incelendiğini ve nelerin incelenmediğini belirt.
