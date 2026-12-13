@@ -1,0 +1,90 @@
+name: Gemini Project Review
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Every Monday at 06:00 UTC (09:00 Türkiye time)
+    - cron: "0 6 * * 1"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: gemini-project-review
+  cancel-in-progress: false
+
+jobs:
+  review:
+    name: Review project portfolio
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Run Gemini CLI review
+        uses: google-github-actions/run-gemini-cli@v1
+        with:
+          gemini_api_key: ${{ secrets.GEMINI_API_KEY }}
+          gemini_cli_version: latest
+          prompt: |-
+            You are the project portfolio reviewer for this repository.
+            Read GEMINI.md, AGENTS.md, KAYNAK_VE_DOGRULUK_NOTLARI.md, the root README,
+            and every project README under projeler/aktif/ and projeler/taslak/.
+
+            Treat existing project documents as the source of truth. Do not invent
+            implementation status, metrics, user decisions, test results, or external
+            research. Distinguish documented facts, reasoned recommendations, and
+            unanswered questions. Preserve the user's original project files: do not
+            edit, rename, move, or delete anything under projeler/.
+
+            Create or replace only this report:
+            raporlar/gemini/son-inceleme.md
+
+            The report must include:
+            1. Review date and scope (list the project files actually inspected).
+            2. Portfolio overview: active vs draft projects, status clarity, duplicates
+               or dependencies between projects.
+            3. For each active project: current documented state, strongest next step,
+               blockers/risks, and missing evidence.
+            4. For each draft project, evaluate all six headings from GEMINI.md:
+               technical architecture; new technologies/tools; features and phased
+               roadmap; competitors/similar projects; gaps/risks; readiness score.
+            5. Cross-project priorities: rank the five most valuable next actions and
+               explain dependencies and rationale.
+            6. Contradictions, stale information, missing decisions, and questions
+               requiring the owner's confirmation.
+            7. A short change proposal. Do not implement it.
+
+            Important constraints:
+            - Do not claim that you performed live market, competitor, pricing, or
+              technology research unless you cite dated, verifiable sources in the
+              report. If live research is unavailable, mark it as pending.
+            - Do not expose credentials, secrets, personal financial/health details,
+              or unrelated private information.
+            - Do not create or modify code, application files, project READMEs,
+              workflows, or any file other than the report specified above.
+            - Write in Turkish. Be precise, critical, and actionable.
+            - If a project file is missing or unreadable, report that explicitly.
+
+      - name: Create pull request with the review
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: "docs: add Gemini project portfolio review"
+          branch: automation/gemini-project-review
+          delete-branch: false
+          title: "Gemini proje portföyü değerlendirmesi"
+          body: |-
+            Gemini CLI tarafından proje deposundaki belgeler incelenerek oluşturulan
+            değerlendirme raporu.
+
+            - Kaynak proje dosyaları değiştirilmemiştir.
+            - Rapor `raporlar/gemini/son-inceleme.md` dosyasındadır.
+            - Belirsiz noktalar ve kullanıcı onayı gerektiren kararlar ayrıca işaretlenmiştir.
+          add-paths: |
+            raporlar/gemini/son-inceleme.md
