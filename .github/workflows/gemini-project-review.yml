@@ -101,13 +101,16 @@ jobs:
               last_commit=""
             fi
 
-            # If ChatGPT's shared memory has not yet caught up, use Gemini's
-            # own run marker to avoid reviewing the same unchanged project twice.
-            if [[ -z "$last_commit" ]]; then
-              state_path="raporlar/gemini/state/${slug}.json"
-              if git cat-file -e "origin/automation/gemini-project-review:${state_path}" 2>/dev/null; then
-                git show "origin/automation/gemini-project-review:${state_path}" > ".gemini-context/${slug}-gemini-state.json"
-                last_commit="$(jq -r '.last_reviewed_commit // empty' ".gemini-context/${slug}-gemini-state.json")"
+            # Compare both agents' progress markers and use the newest reachable
+            # baseline, so neither agent reprocesses the other's already-reviewed diff.
+            state_path="raporlar/gemini/state/${slug}.json"
+            if git cat-file -e "origin/automation/gemini-project-review:${state_path}" 2>/dev/null; then
+              git show "origin/automation/gemini-project-review:${state_path}" > ".gemini-context/${slug}-gemini-state.json"
+              gemini_commit="$(jq -r '.last_reviewed_commit // empty' ".gemini-context/${slug}-gemini-state.json")"
+              if [[ -n "$gemini_commit" ]] && git cat-file -e "${gemini_commit}^{commit}" 2>/dev/null; then
+                if [[ -z "$last_commit" ]] || git merge-base --is-ancestor "$last_commit" "$gemini_commit"; then
+                  last_commit="$gemini_commit"
+                fi
               fi
             fi
 
