@@ -100,6 +100,10 @@ jobs:
           fi
 
           slug="$(basename "$(dirname "$selected")")"
+          # Include the actual ChatGPT PR diff for this project, not only its summary.
+          if git show-ref --verify --quiet refs/remotes/origin/automation/chatgpt-project-audit; then
+            git diff origin/main...origin/automation/chatgpt-project-audit -- "projeler/taslak/${slug}" > .gemini-context/chatgpt-project-progress.diff || true
+          fi
           report="raporlar/gemini/taslak/${slug}.md"
           echo "Seçilen proje: $slug"
           echo "readme=$selected" >> "$GITHUB_OUTPUT"
@@ -134,8 +138,8 @@ jobs:
 
             KATI KAPSAM SINIRLARI:
             - GEMINI.md ve yalnızca belirtilen tek README.md dosyasını oku.
-            - Ek bağlam olarak yalnızca .gemini-context/chatgpt-son-denetim.md dosyasını oku (varsa). Bu, ChatGPT'nin kalıcı denetim PR'ından alınmış salt okunur ilerleme kaydıdır.
-            - Bu dosyada seçilen projeye ilişkin önceki bulguları, yapılan belge iyileştirmelerini, tamamlanan işleri, açık/engelli maddeleri ve son incelenen commit bilgisini dikkate al.
+            - Ek bağlam olarak yalnızca .gemini-context/chatgpt-son-denetim.md ve .gemini-context/chatgpt-project-progress.diff dosyalarını oku (varsa). Bunlar ChatGPT'nin kalıcı denetim PR'ından alınmış salt okunur ilerleme kaydı ve yalnızca bu projeye ait gerçek PR farkıdır.
+            - Bu dosyalarda seçilen projeye ilişkin önceki bulguları, yapılan belge iyileştirmelerini, tamamlanan işleri, açık/engelli maddeleri ve son incelenen commit bilgisini dikkate al.
             - ChatGPT'nin raporunda zaten doğrulanmış veya çözülmüş bir konu için aynı v0 analizini tekrar üretme. Yalnızca yeni kanıt, yeni commit veya önceki bulgunun eksik kaldığını gösteren somut gerekçe varsa yeniden değerlendir; gerekçeyi raporda belirt.
             - ChatGPT PR'ındaki önerileri otomatik olarak onaylanmış karar sayma. Ana dala birleşmemiş önerileri ayrı işaretle; PR'daki değişiklikleri kaynak ana daldaki gerçek durum gibi sunma.
             - Başka hiçbir proje klasörünü, README'yi, kodu veya proje dosyasını açma.
