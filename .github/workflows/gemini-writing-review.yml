@@ -112,6 +112,14 @@ jobs:
           fi
 
           project_dir="$(dirname "$selected")"
+
+          # Önceki Gemini raporunu otomasyon dalından çalışma alanına geri yükle;
+          # böylece Gemini her çalışmada kendi son değerlendirmesini gerçekten okuyabilir.
+          if git cat-file -e "origin/automation/gemini-writing-review:$selected_report" 2>/dev/null; then
+            mkdir -p "$(dirname "$selected_report")"
+            git show "origin/automation/gemini-writing-review:$selected_report" > "$selected_report"
+          fi
+
           if [[ -n "$selected_base" ]] && git cat-file -e "${selected_base}^{commit}" 2>/dev/null; then
             git diff --no-ext-diff --binary "$selected_base" HEAD -- "$project_dir" > .gemini-writing-context/work-changes.patch
             head -c 50000 .gemini-writing-context/work-changes.patch > .gemini-writing-context/work-changes.limited.patch
