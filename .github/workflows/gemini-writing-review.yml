@@ -96,6 +96,12 @@ jobs:
               needs_review=true
             fi
 
+            # ChatGPT ortak kayıtta bu eser için açık devir bıraktıysa,
+            # README değişmese bile Gemini aynı ilerlemeden devam eder.
+            if [[ -f raporlar/yazarlik/ORTAK-ILERLEME.md ]] && grep -Fq "<!-- GEMINI_HANDOFF: $slug = yes -->" raporlar/yazarlik/ORTAK-ILERLEME.md; then
+              needs_review=true
+            fi
+
             if [[ "$needs_review" == "true" ]]; then
               selected="$readme"
               selected_slug="$slug"
@@ -219,6 +225,11 @@ jobs:
           for heading in             "## 1. Eserin Mevcut Durumu"             "## 2. Anlatı ve Yapı Değerlendirmesi"             "## 3. Karakterler ve Süreklilik"             "## 4. Dil, Üslup ve Atmosfer"             "## 5. Açık Sorular ve Editoryal Riskler"             "## 6. Önerilen Sonraki Çalışma"; do
             grep -Fqx "$heading" "$report" || { echo "::error::Eksik başlık: $heading"; exit 1; }
           done
+          # İnceleme tamamlandı; ilgili ChatGPT devir işaretini kapat.
+          ledger="raporlar/yazarlik/ORTAK-ILERLEME.md"
+          test -s "$ledger"
+          slug="${{ steps.inventory.outputs.slug }}"
+          sed -i "s/<!-- GEMINI_HANDOFF: $slug = yes -->/<!-- GEMINI_HANDOFF: $slug = no -->/" "$ledger"
           mkdir -p raporlar/gemini/yazarlik-state
           jq -n             --arg slug "${{ steps.inventory.outputs.slug }}"             --arg commit "$(git rev-parse HEAD)"             --arg reviewed_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)"             '{work_slug:$slug,last_reviewed_commit:$commit,last_reviewed_at:$reviewed_at}'             > "raporlar/gemini/yazarlik-state/${{ steps.inventory.outputs.slug }}.json"
 
