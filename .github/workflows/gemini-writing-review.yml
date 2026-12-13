@@ -8,6 +8,8 @@ on:
     paths:
       - .github/workflows/gemini-writing-review.yml
       - GEMINI.md
+      - raporlar/yazarlik/ORTAK-ILERLEME.md
+      - raporlar/gemini/yazarlik/**
       - projeler/aktif/golge-han-313/**
       - projeler/taslak/bir-gunlugune-insan-olsaydin/**
   schedule:
@@ -150,18 +152,19 @@ jobs:
             Rapor hedefi: ${{ steps.inventory.outputs.report }}
 
             KAPSAM VE GÜVENLİK:
-            - Yalnızca GEMINI.md, hedef README ve .gemini-writing-context/work-changes.patch dosyalarını oku.
+            - Önce GEMINI.md, raporlar/yazarlik/ORTAK-ILERLEME.md, hedef README, bu esere ait en güncel Gemini raporu ve .gemini-writing-context/work-changes.patch dosyalarını oku. Ortak ilerleme kaydı eksikse bunu raporla; sıfırdan başlangıç yapma.
             - .gemini-writing-context/diff-truncated.txt varsa değişiklik farkının kesildiğini raporda belirt.
             - Başka proje klasörlerini, yazılım projelerini, raporları veya eserleri açma.
             - Bu depoda tam el yazması/metin bulunmadığını varsayma; yalnızca gerçekten erişebildiğin dosyaları esas al. Tam metin yoksa bölüm düzeyinde kesin değerlendirme yapma.
             - Kaynakta bulunmayan sahne, karakter, diyalog, olay, tarih veya yazar kararını uydurma.
-            - Önceki kararları bağlayıcı kanon gibi değil, README'de kayıtlı yazar tercihleri olarak ele al; çelişki görürsen işaretle.
+            - ORTAK-ILERLEME.md dosyasındaki kesin yazar kararlarını koru; açık kararları ve AI önerilerini kesin karar gibi sunma. README ile ortak kayıt arasında çelişki varsa bunu çözmeden önce raporla.
+            - İlgili eserin Gemini ve ChatGPT çalışma günlüklerini, son raporunu ve sıradaki adımını mutlaka dikkate al. Tamamlanmış işi baştan üretme; yalnızca yeni kanıt/değişiklik veya açıkça devredilmiş sonraki adım üzerinde ilerle.
             - Gölge Han için özellikle Burhan'ın odaya kaydı, zaman/mekân anormalliği ve 13.12 tarih sürekliliği notlarını koru. Bunları rastgele hata diye düzeltme; kesin tarih uydurma.
             - Bir Günlüğüne İnsan Olsaydın? için 07:00–ertesi gün 07:00 çerçevesini, kimlik belirsizliğini, A. Turing / Atlas Turing ve Ada hakkındaki kararların henüz kesinleşmediği bilgisini koru.
             - Kullanıcının açık izni olmadan eserin metnini yazma, yeniden yazma, kısaltma, taşıma veya kaynak README'yi değiştirme.
             - Yalnızca editoryal analiz ve uygulanabilir öneriler üret. Öneri ile mevcut metin/kanıt ayrımını açık tut.
             - Kaynak yetersizse bunu net söyle; belirsizliği yaratıcı tahminle doldurma.
-            - Raporu yalnızca belirtilen rapor dosyasına yaz. Başka dosya değiştirme.
+            - Yalnızca belirtilen rapor dosyasını ve ORTAK-ILERLEME.md içindeki bu esere ait Gemini çalışma günlüğünü güncelle. Diğer eserin bölümüne dokunma. Kaynak README'lere ve el yazmalarına dokunma.
 
             RAPOR ŞABLONU — tüm başlıkları aynı adlarla kullan:
 
@@ -196,7 +199,7 @@ jobs:
             - Her adım için amaç, beklenen çıktı ve tamamlanma ölçütü yaz.
             - Kullanıcı onayı olmadan metne uygulanacak değişiklik önermediğini açıkça belirt.
 
-            Son kontrolde raporun yalnızca hedef dosyaya yazıldığını, altı başlığın eksiksiz olduğunu ve kaynakta olmayan hiçbir olay/kararın gerçek gibi sunulmadığını doğrula.
+            Son kontrolde raporun altı başlığının eksiksiz olduğunu, ortak kayıtta yalnızca kendi eserinin Gemini günlüğünü güncellediğini ve kaynakta olmayan hiçbir olay/kararın gerçek gibi sunulmadığını doğrula.
 
       - name: Validate literary review
         if: steps.inventory.outputs.has_work == 'true'
@@ -230,3 +233,4 @@ jobs:
           add-paths: |
             raporlar/gemini/yazarlik/
             raporlar/gemini/yazarlik-state/
+            raporlar/yazarlik/ORTAK-ILERLEME.md
