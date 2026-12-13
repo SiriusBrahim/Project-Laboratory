@@ -64,8 +64,10 @@ jobs:
               "## 4. Rakip Uygulamalar ve Benzer Projeler" \
               "## 5. Eksik Noktalar ve Potansiyel Sorunlar" \
               "## 6. Geliştirmeye Hazır mı? (Hazırlık Skoru)"; do
-              if ! grep -Fqx "$heading" "$source_ref" 2>/dev/null; then
-                return 1
+              if [[ "$source_ref" == "$report" ]]; then
+                grep -Fqx "$heading" "$report" || return 1
+              else
+                git show "$source_ref" 2>/dev/null | grep -Fqx "$heading" || return 1
               fi
             done
             return 0
