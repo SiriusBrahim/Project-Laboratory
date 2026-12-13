@@ -291,7 +291,7 @@ jobs:
           done
           echo "Rapor mevcut ve GEMINI.md içindeki altı zorunlu başlığın tamamını içeriyor: $report"
           mkdir -p raporlar/gemini/state
-          source_sha="$(sha256sum "$report" | cut -d ' ' -f1)"
+          source_sha="$(sha256sum "${{ steps.inventory.outputs.readme }}" | cut -d ' ' -f1)"
           jq -n --arg slug "${{ steps.inventory.outputs.slug }}" \
             --arg commit "$(git rev-parse HEAD)" \
             --arg source_sha "$source_sha" \
