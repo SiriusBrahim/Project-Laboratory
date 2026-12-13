@@ -22,6 +22,8 @@
 
 ## Eser 1 — Gölge Han: 313
 
+<!-- GEMINI_HANDOFF: golge-han-313 = no -->
+
 **Kaynak:** [Proje notları](../../projeler/aktif/golge-han-313/README.md)  
 **Gemini raporu:** [Gemini editoryal raporu](../gemini/yazarlik/golge-han-313.md)  
 **ChatGPT raporu:** Bu kayıt içinde aşağıdaki ChatGPT günlüğü.
@@ -54,6 +56,8 @@
 - Gemini ilk çalışmasında mevcut proje notlarını ve bu ortak kaydı okuyarak devam etmeli; tam metin erişimi yoksa bunu açıkça belirtmeli.
 
 ## Eser 2 — Bir Günlüğüne İnsan Olsaydın?
+
+<!-- GEMINI_HANDOFF: bir-gunlugune-insan-olsaydin = no -->
 
 **Kaynak:** [Proje notları](../../projeler/taslak/bir-gunlugune-insan-olsaydin/README.md)  
 **Gemini raporu:** [Gemini editoryal raporu](../gemini/yazarlik/bir-gunlugune-insan-olsaydin.md)  
