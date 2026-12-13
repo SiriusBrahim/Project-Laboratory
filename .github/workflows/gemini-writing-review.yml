@@ -8,12 +8,13 @@ on:
     paths:
       - .github/workflows/gemini-writing-review.yml
       - GEMINI.md
-      - raporlar/yazarlik/ORTAK-ILERLEME.md
+      - raporlar/yazarlik/gemini-durum.md
+      - raporlar/yazarlik/chatgpt-durum.md
       - raporlar/gemini/yazarlik/**
       - projeler/aktif/golge-han-313/**
       - projeler/taslak/bir-gunlugune-insan-olsaydin/**
   schedule:
-    # Günlük tetikleme; aşağıdaki tarih kapısı iki günde bir 21:00 Türkiye saatinde çalıştırır.
+    # Her gün tetiklenir; tarih kapısı iki günde bir çalıştırır.
     - cron: "0 18 * * *"
 
 permissions:
@@ -36,111 +37,124 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Select one literary work
+      - name: Select one literary work and restore Gemini-owned PR state
         id: inventory
         shell: bash
         run: |
           set -euo pipefail
           if [[ "${{ github.event_name }}" != "workflow_dispatch" ]]; then
-            # Sabit UTC takvim ankrajı: 2026-12-14'ten başlayarak 48 saatte bir.
             today="$(date -u +%F)"
             anchor="2026-12-14"
             today_epoch="$(date -u -d "$today" +%s)"
             anchor_epoch="$(date -u -d "$anchor" +%s)"
             days_since_anchor=$(( (today_epoch - anchor_epoch) / 86400 ))
             if (( days_since_anchor < 0 || days_since_anchor % 2 != 0 )); then
-              echo "Bugün iki günlük çalışma döngüsünde değil; otomasyon güvenli biçimde atlanıyor."
+              echo "Bugün iki günlük çalışma döngüsünde değil; atlanıyor."
               echo "has_work=false" >> "$GITHUB_OUTPUT"
               exit 0
             fi
           fi
-          mkdir -p raporlar/gemini/yazarlik raporlar/gemini/yazarlik-state .gemini-writing-context
 
+          mkdir -p raporlar/gemini/yazarlik raporlar/gemini/yazarlik-state raporlar/yazarlik .gemini-writing-context
           if git ls-remote --exit-code --heads origin automation/gemini-writing-review >/dev/null 2>&1; then
             git fetch --no-tags origin refs/heads/automation/gemini-writing-review:refs/remotes/origin/automation/gemini-writing-review
+            # PR henüz main'e alınmamış olsa bile Gemini'nin kendi rapor ve durum geçmişini koru.
+            for path in raporlar/gemini/yazarlik raporlar/gemini/yazarlik-state raporlar/yazarlik/gemini-durum.md; do
+              if git cat-file -e "origin/automation/gemini-writing-review:$path" 2>/dev/null; then
+                git checkout origin/automation/gemini-writing-review -- "$path"
+              fi
+            done
           fi
 
-          # Sabit izin listesi: bu iş akışı yalnızca bu iki eseri işler.
+          test -s raporlar/yazarlik/gemini-durum.md
+          test -s raporlar/yazarlik/chatgpt-durum.md
+
           declare -a slugs=("golge-han-313" "bir-gunlugune-insan-olsaydin")
           declare -a paths=("projeler/aktif/golge-han-313/README.md" "projeler/taslak/bir-gunlugune-insan-olsaydin/README.md")
           selected=""
           selected_slug=""
           selected_report=""
-          selected_base=""
+          selected_handoff="0"
+          selected_priority=99
+          selected_oldest="9999"
 
           for i in "${!slugs[@]}"; do
             slug="${slugs[$i]}"
             readme="${paths[$i]}"
             test -s "$readme"
-            report="raporlar/gemini/yazarlik/${slug}.md"
-            state="raporlar/gemini/yazarlik-state/${slug}.json"
+            report="raporlar/gemini/yazarlik/$slug.md"
+            state="raporlar/gemini/yazarlik-state/$slug.json"
             last_commit=""
+            consumed_id="0"
+            last_reviewed_at="1970-01-01T00:00:00Z"
 
-            if git cat-file -e "origin/automation/gemini-writing-review:$state" 2>/dev/null; then
+            if [[ -s "$state" ]]; then
+              last_commit="$(jq -r '.last_reviewed_commit // empty' "$state")"
+              consumed_id="$(jq -r '.last_chatgpt_handoff_id // 0' "$state")"
+              last_reviewed_at="$(jq -r '.last_reviewed_at // "1970-01-01T00:00:00Z"' "$state")"
+            elif git cat-file -e "origin/automation/gemini-writing-review:$state" 2>/dev/null; then
               last_commit="$(git show "origin/automation/gemini-writing-review:$state" | jq -r '.last_reviewed_commit // empty')"
+              consumed_id="$(git show "origin/automation/gemini-writing-review:$state" | jq -r '.last_chatgpt_handoff_id // 0')"
+              last_reviewed_at="$(git show "origin/automation/gemini-writing-review:$state" | jq -r '.last_reviewed_at // "1970-01-01T00:00:00Z"')"
             fi
 
+            handoff_id="$(sed -n "s/.*<!-- GEMINI_HANDOFF_ID: $slug = \\([0-9][0-9]*\\) -->.*/\\1/p" raporlar/yazarlik/chatgpt-durum.md | head -n 1)"
+            handoff_id="${handoff_id:-0}"
             report_exists=false
-            if [[ -s "$report" ]] || git cat-file -e "origin/automation/gemini-writing-review:$report" 2>/dev/null; then
-              report_exists=true
-            fi
+            [[ -s "$report" ]] && report_exists=true
 
             needs_review=false
+            priority=99
             if [[ -z "$last_commit" || "$report_exists" != "true" ]]; then
               needs_review=true
-            elif git cat-file -e "${last_commit}^{commit}" 2>/dev/null; then
-              if ! git diff --quiet "$last_commit" HEAD -- "$(dirname "$readme")"; then
-                needs_review=true
-              fi
-            else
+              priority=1
+            elif git cat-file -e "${last_commit}^{commit}" 2>/dev/null && ! git diff --quiet "$last_commit" HEAD -- "$(dirname "$readme")"; then
               needs_review=true
-            fi
-
-            # ChatGPT ortak kayıtta bu eser için açık devir bıraktıysa,
-            # README değişmese bile Gemini aynı ilerlemeden devam eder.
-            if [[ -f raporlar/yazarlik/ORTAK-ILERLEME.md ]] && grep -Fq "<!-- GEMINI_HANDOFF: $slug = yes -->" raporlar/yazarlik/ORTAK-ILERLEME.md; then
+              priority=0
+            elif (( handoff_id > consumed_id )); then
               needs_review=true
+              priority=1
             fi
 
             if [[ "$needs_review" == "true" ]]; then
-              selected="$readme"
-              selected_slug="$slug"
-              selected_report="$report"
-              selected_base="$last_commit"
-              break
+              if [[ "$priority" -lt "$selected_priority" ]] || { [[ "$priority" -eq "$selected_priority" ]] && [[ "$last_reviewed_at" < "$selected_oldest" ]]; }; then
+                selected="$readme"
+                selected_slug="$slug"
+                selected_report="$report"
+                selected_handoff="$handoff_id"
+                selected_priority="$priority"
+                selected_oldest="$last_reviewed_at"
+              fi
             fi
           done
 
           if [[ -z "$selected" ]]; then
-            echo "İki eserde de son incelemeden beri değişiklik yok; Gemini çağrısı yapılmayacak."
+            echo "Yeni kaynak değişikliği veya tüketilmemiş ChatGPT devri yok; Gemini çağrısı yapılmayacak."
             echo "has_work=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
           project_dir="$(dirname "$selected")"
-
-          # Önceki Gemini raporunu otomasyon dalından çalışma alanına geri yükle;
-          # böylece Gemini her çalışmada kendi son değerlendirmesini gerçekten okuyabilir.
-          if git cat-file -e "origin/automation/gemini-writing-review:$selected_report" 2>/dev/null; then
-            mkdir -p "$(dirname "$selected_report")"
-            git show "origin/automation/gemini-writing-review:$selected_report" > "$selected_report"
+          state="raporlar/gemini/yazarlik-state/$selected_slug.json"
+          last_commit=""
+          if [[ -s "$state" ]]; then
+            last_commit="$(jq -r '.last_reviewed_commit // empty' "$state")"
           fi
-
-          if [[ -n "$selected_base" ]] && git cat-file -e "${selected_base}^{commit}" 2>/dev/null; then
-            git diff --no-ext-diff --binary "$selected_base" HEAD -- "$project_dir" > .gemini-writing-context/work-changes.patch
+          if [[ -n "$last_commit" ]] && git cat-file -e "${last_commit}^{commit}" 2>/dev/null; then
+            git diff --no-ext-diff --binary "$last_commit" HEAD -- "$project_dir" > .gemini-writing-context/work-changes.patch
             head -c 50000 .gemini-writing-context/work-changes.patch > .gemini-writing-context/work-changes.limited.patch
             if [[ $(wc -c < .gemini-writing-context/work-changes.patch) -gt 50000 ]]; then
               echo "true" > .gemini-writing-context/diff-truncated.txt
             fi
             mv .gemini-writing-context/work-changes.limited.patch .gemini-writing-context/work-changes.patch
           else
-            echo "İlk inceleme veya baz commit erişilemiyor; yalnızca proje README'si ve GEMINI.md kullanılacak." > .gemini-writing-context/work-changes.patch
+            echo "İlk inceleme veya baz commit erişilemiyor; README ve iki sahiplik dosyası kullanılacak." > .gemini-writing-context/work-changes.patch
           fi
 
           echo "slug=$selected_slug" >> "$GITHUB_OUTPUT"
           echo "readme=$selected" >> "$GITHUB_OUTPUT"
           echo "report=$selected_report" >> "$GITHUB_OUTPUT"
-          echo "base_commit=$selected_base" >> "$GITHUB_OUTPUT"
+          echo "handoff_id=$selected_handoff" >> "$GITHUB_OUTPUT"
           echo "has_work=true" >> "$GITHUB_OUTPUT"
 
       - name: Run Gemini literary review
@@ -160,96 +174,73 @@ jobs:
             }
           prompt: |-
             GEMINI.md kurallarına uy. Türkçe, dikkatli ve eleştirel bir edebiyat editörü gibi çalış.
-            Bu çalıştırmada yalnızca şu eseri ve açıkça belirtilen bağlam dosyalarını incele:
             Eser kimliği: ${{ steps.inventory.outputs.slug }}
-            Eserin proje notu: ${{ steps.inventory.outputs.readme }}
-            Rapor hedefi: ${{ steps.inventory.outputs.report }}
+            Eser notu: ${{ steps.inventory.outputs.readme }}
+            Gemini raporu: ${{ steps.inventory.outputs.report }}
+            Bu çalıştırmada tüketilecek ChatGPT devir kimliği: ${{ steps.inventory.outputs.handoff_id }}
 
-            KAPSAM VE GÜVENLİK:
-            - Önce GEMINI.md, raporlar/yazarlik/ORTAK-ILERLEME.md, hedef README, bu esere ait en güncel Gemini raporu ve .gemini-writing-context/work-changes.patch dosyalarını oku. Ortak ilerleme kaydı eksikse bunu raporla; sıfırdan başlangıç yapma.
-            - .gemini-writing-context/diff-truncated.txt varsa değişiklik farkının kesildiğini raporda belirt.
-            - Başka proje klasörlerini, yazılım projelerini, raporları veya eserleri açma.
-            - Bu depoda tam el yazması/metin bulunmadığını varsayma; yalnızca gerçekten erişebildiğin dosyaları esas al. Tam metin yoksa bölüm düzeyinde kesin değerlendirme yapma.
-            - Kaynakta bulunmayan sahne, karakter, diyalog, olay, tarih veya yazar kararını uydurma.
-            - ORTAK-ILERLEME.md dosyasındaki kesin yazar kararlarını koru; açık kararları ve AI önerilerini kesin karar gibi sunma. README ile ortak kayıt arasında çelişki varsa bunu çözmeden önce raporla.
-            - İlgili eserin Gemini ve ChatGPT çalışma günlüklerini, son raporunu ve sıradaki adımını mutlaka dikkate al. Tamamlanmış işi baştan üretme; yalnızca yeni kanıt/değişiklik veya açıkça devredilmiş sonraki adım üzerinde ilerle.
-            - Gölge Han için özellikle Burhan'ın odaya kaydı, zaman/mekân anormalliği ve 13.12 tarih sürekliliği notlarını koru. Bunları rastgele hata diye düzeltme; kesin tarih uydurma.
-            - Bir Günlüğüne İnsan Olsaydın? için 07:00–ertesi gün 07:00 çerçevesini, kimlik belirsizliğini, A. Turing / Atlas Turing ve Ada hakkındaki kararların henüz kesinleşmediği bilgisini koru.
-            - Kullanıcının açık izni olmadan eserin metnini yazma, yeniden yazma, kısaltma, taşıma veya kaynak README'yi değiştirme.
-            - Yalnızca editoryal analiz ve uygulanabilir öneriler üret. Öneri ile mevcut metin/kanıt ayrımını açık tut.
-            - Kaynak yetersizse bunu net söyle; belirsizliği yaratıcı tahminle doldurma.
-            - Yalnızca belirtilen rapor dosyasını ve ORTAK-ILERLEME.md içindeki bu esere ait Gemini çalışma günlüğünü güncelle. Diğer eserin bölümüne dokunma. Kaynak README'lere ve el yazmalarına dokunma.
+            Önce GEMINI.md, raporlar/yazarlik/gemini-durum.md, raporlar/yazarlik/chatgpt-durum.md, hedef README, yalnızca bu eserin son Gemini raporu ve .gemini-writing-context/work-changes.patch dosyalarını oku.
+            Gemini yalnızca kendi sahiplik alanını günceller: raporlar/yazarlik/gemini-durum.md, raporlar/gemini/yazarlik/<eser>.md ve raporlar/gemini/yazarlik-state/<eser>.json. ChatGPT durum dosyasını veya ChatGPT raporlarını değiştirme.
+            Diğer eserin bölümüne ve raporuna dokunma. Kaynak README/el yazmasını kullanıcı izni olmadan değiştirme.
+            Önceki ilerlemeyi devral; değişmeyen bulguları tekrarlama. ChatGPT'nin son çalışma günlüğünü, devir kimliğini ve sıradaki adımını dikkate al. Yeni devir kimliği tüketildiğinde kendi JSON durumunda last_chatgpt_handoff_id alanına yaz.
+            Kesin yazar kararlarını koru; AI önerilerini kesin karar gibi sunma. Kaynaklar çelişirse çözüm uydurma, kullanıcıya bildir.
+            Gölge Han: 313 için Burhan'ın oda kaydı, zaman/mekân anormalliği ve 13.12 tarih sürekliliğini koru; kesin tarih uydurma ve 15 Kasım 2026 kullanma.
+            Bir Günlüğüne İnsan Olsaydın? için 07:00–ertesi gün 07:00 çerçevesini koru. A. Turing/Atlas Turing ve Ada konularını kesinleşmemiş fikir olarak tut.
+            Tam metin yoksa bölüm düzeyinde eleştiri uydurma. Diff kesilmişse bunu raporla. Kaynakta olmayan olay, karakter, diyalog, tarih veya yazar kararı üretme.
+            Kullanıcının metnini gereksiz yere kısaltmayı varsayılan çözüm sayma.
 
-            RAPOR ŞABLONU — tüm başlıkları aynı adlarla kullan:
-
-            Rapor başında tarih, eser, incelenen dosyalar, mevcut kanıt sınırı ve varsa baz commit/diff kapsamını belirt.
-
+            Raporu yalnızca hedef Gemini raporuna yaz ve aşağıdaki başlıkları eksiksiz kullan:
             ## 1. Eserin Mevcut Durumu
-            - Tür, temel fikir, mevcut yapı ve README'de kayıtlı aşamayı özetle.
-            - Doğrulanmış bilgi, yazar kararı ve henüz karara bağlanmamış fikri ayrı göster.
-            - Tam metin erişimi yoksa bu sınırlamayı açıkça belirt.
-
             ## 2. Anlatı ve Yapı Değerlendirmesi
-            - Olay örgüsü, dramatik yapı, tempo, bakış açısı, sahne işlevi ve tema bütünlüğünü mevcut kanıt ölçüsünde değerlendir.
-            - Metin kanıtı olmayan konularda kesin hüküm verme; geliştirilmesi gereken soruları yaz.
-
             ## 3. Karakterler ve Süreklilik
-            - Karakter motivasyonları, ilişkiler, kimlik bilgileri ve gelişim çizgisini değerlendir.
-            - Zaman çizelgesi, mekân, nesne, isim ve neden-sonuç tutarlılığı için süreklilik kontrol listesi oluştur.
-            - Önceki yazar kararlarıyla çelişebilecek noktaları ayrıca işaretle.
-
             ## 4. Dil, Üslup ve Atmosfer
-            - Anlatıcı sesi, dil yoğunluğu, özgünlük, duyusal ayrıntı, diyalog ve atmosfer için gözlem/öneriler sun.
-            - Metin örneği yoksa satır veya cümle düzeyinde eleştiri uydurma.
-            - Kullanıcının metni gereksiz yere kısaltılmaması yönündeki tercihine uygun olarak, kısaltmayı varsayılan çözüm sayma.
-
             ## 5. Açık Sorular ve Editoryal Riskler
-            - Çözülmemiş yaratıcı kararları, mantık/süreklilik risklerini ve eksik bilgileri listele.
-            - Her maddeyi Kanıtlandı / Yazar kararı bekliyor / Metin görülmeden doğrulanamaz olarak sınıflandır.
-            - Önem ve önerilen çözüm yaklaşımını ekle.
-
             ## 6. Önerilen Sonraki Çalışma
-            - En fazla 5 öncelikli editoryal adım öner.
-            - Her adım için amaç, beklenen çıktı ve tamamlanma ölçütü yaz.
-            - Kullanıcı onayı olmadan metne uygulanacak değişiklik önermediğini açıkça belirt.
 
-            Son kontrolde raporun altı başlığının eksiksiz olduğunu, ortak kayıtta yalnızca kendi eserinin Gemini günlüğünü güncellediğini ve kaynakta olmayan hiçbir olay/kararın gerçek gibi sunulmadığını doğrula.
+            Raporda tarih, eser, incelenen dosyalar, kanıt sınırı, önceki çalışmadan devralınan aşama, yeni bulgular ve sonraki küçük adımı belirt. Metin kanıtı yoksa satır/cümle düzeyinde eleştiri yapma. Durum dosyasında yalnızca bu eserin Gemini günlüğünü güncelle.
 
-      - name: Validate literary review
+      - name: Validate report and persist consumed handoff
         if: steps.inventory.outputs.has_work == 'true'
         shell: bash
         run: |
           set -euo pipefail
+          slug="${{ steps.inventory.outputs.slug }}"
           report="${{ steps.inventory.outputs.report }}"
+          handoff_id="${{ steps.inventory.outputs.handoff_id }}"
           test -s "$report"
-          for heading in             "## 1. Eserin Mevcut Durumu"             "## 2. Anlatı ve Yapı Değerlendirmesi"             "## 3. Karakterler ve Süreklilik"             "## 4. Dil, Üslup ve Atmosfer"             "## 5. Açık Sorular ve Editoryal Riskler"             "## 6. Önerilen Sonraki Çalışma"; do
+          for heading in "## 1. Eserin Mevcut Durumu" "## 2. Anlatı ve Yapı Değerlendirmesi" "## 3. Karakterler ve Süreklilik" "## 4. Dil, Üslup ve Atmosfer" "## 5. Açık Sorular ve Editoryal Riskler" "## 6. Önerilen Sonraki Çalışma"; do
             grep -Fqx "$heading" "$report" || { echo "::error::Eksik başlık: $heading"; exit 1; }
           done
-          # İnceleme tamamlandı; ilgili ChatGPT devir işaretini kapat.
-          ledger="raporlar/yazarlik/ORTAK-ILERLEME.md"
-          test -s "$ledger"
-          slug="${{ steps.inventory.outputs.slug }}"
-          sed -i "s/<!-- GEMINI_HANDOFF: $slug = yes -->/<!-- GEMINI_HANDOFF: $slug = no -->/" "$ledger"
+          test -s raporlar/yazarlik/gemini-durum.md
           mkdir -p raporlar/gemini/yazarlik-state
-          jq -n             --arg slug "${{ steps.inventory.outputs.slug }}"             --arg commit "$(git rev-parse HEAD)"             --arg reviewed_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)"             '{work_slug:$slug,last_reviewed_commit:$commit,last_reviewed_at:$reviewed_at}'             > "raporlar/gemini/yazarlik-state/${{ steps.inventory.outputs.slug }}.json"
+          jq -n --arg slug "$slug" --arg commit "$(git rev-parse HEAD)" --arg reviewed_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" --argjson handoff_id "$handoff_id" '{work_slug:$slug,last_reviewed_commit:$commit,last_reviewed_at:$reviewed_at,last_chatgpt_handoff_id:$handoff_id}' > "raporlar/gemini/yazarlik-state/$slug.json"
 
-      - name: Create pull request with literary review
+      - name: Create or update the single Gemini writing PR
         if: steps.inventory.outputs.has_work == 'true'
         uses: peter-evans/create-pull-request@v7
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
-          commit-message: "docs: add Gemini literary review"
+          commit-message: "docs: update Gemini literary review"
           branch: automation/gemini-writing-review
           delete-branch: false
-          title: "Gemini yazarlık değerlendirmesi: ${{ steps.inventory.outputs.slug }}"
+          title: "Gemini yazarlık değerlendirmesi"
           body: |-
-            Gemini CLI tarafından yalnızca izin verilen edebî eserin proje notları ve sınırlı Git farkı üzerinden hazırlanan editoryal değerlendirme.
-
-            - Kaynak eser dosyaları değiştirilmemiştir.
+            Gemini'nin iki edebî eser için hazırladığı artımlı editoryal değerlendirmeler.
+            - Yalnızca Gemini sahipliğindeki durum dosyası ve raporlar değiştirilir.
+            - ChatGPT durum dosyasına yazılmaz.
+            - Kaynak eser metinleri değiştirilmez.
             - Her çalıştırmada en fazla bir eser incelenir.
-            - Yalnızca editoryal rapor ve inceleme durumu eklenir.
-            - Metin yazımı/değişikliği yapılmaz; yazar onayı gerekir.
           add-paths: |
             raporlar/gemini/yazarlik/
             raporlar/gemini/yazarlik-state/
-            raporlar/yazarlik/ORTAK-ILERLEME.md
+            raporlar/yazarlik/gemini-durum.md
+
+      - name: Publish workflow summary
+        if: always()
+        run: |
+          {
+            echo "# Gemini yazarlık incelemesi"
+            echo
+            echo "Tek eser seçimi, devir kimliği ve sahiplik sınırları kontrol edildi."
+            echo "PR birleştirilmez; mevcut sabit PR/branch güncellenir."
+          } >> "$GITHUB_STEP_SUMMARY"
