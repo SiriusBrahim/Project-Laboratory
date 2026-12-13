@@ -142,7 +142,7 @@ jobs:
             fi
             rm -f .gemini-context/project-changes.full.patch
           else
-            echo "İlk/yeniden baz çizgisi incelemesi: commit farkı yok; yalnızca README ve ortak hafıza kullanılacak." > .gemini-context/project-changes.patch
+            echo "İlk/yeniden baz çizgisi incelemesi: commit farkı yok; yalnızca proje README'si ve varsa önceki Gemini raporu kullanılacak." > .gemini-context/project-changes.patch
           fi
           echo "Seçilen proje: $slug"
           echo "last_reviewed_commit=$selected_last_commit" >> "$GITHUB_OUTPUT"
@@ -177,15 +177,15 @@ jobs:
             Oluşturulacak rapor: ${{ steps.inventory.outputs.report }}
 
             KATI KAPSAM SINIRLARI:
-            - GEMINI.md, belirtilen tek README.md ve .gemini-context/project-changes.patch dosyasını oku.
+            - GEMINI.md, belirtilen tek README.md, mevcutsa belirtilen Gemini raporunu ve .gemini-context/project-changes.patch dosyasını oku.
             - .gemini-context/project-changes.patch dosyası son incelenen committen sonraki sınırlı Git farkıdır; yoksa yalnızca README ile ilk baz çizgisi incelemesi yap.
             - .gemini-context/project-diff-truncated.txt varsa diff'in 50 KB bağlam sınırında kesildiğini belirt; eksik alanları tamamlanmış gibi sunma ve sonraki incelemeye bırak.
             - Seçilen projeye ait önceki Gemini raporunu ve Gemini durum kaydını dikkate al; tamamlanan işleri, açık maddeleri ve son incelenen commit bilgisini koru.
             - Aynı v0 analizini tekrar üretme. Yalnızca yeni kanıt, yeni commit veya önceki bulgunun eksik kaldığını gösteren somut gerekçe varsa yeniden değerlendir; gerekçeyi raporda belirt.
-            - Başka hiçbir proje klasörünü, README'yi, kodu veya proje dosyasını açma. Yalnızca yukarıda açıkça izin verilen seçilmiş proje diff'i kullanılabilir.
+            - Başka hiçbir proje klasörünü, README'yi, kodu veya proje dosyasını açma. Yalnızca yukarıda açıkça izin verilen seçilmiş proje README'si, önceki Gemini raporu ve proje diff'i kullanılabilir.
             - Portföy taraması, diğer projelerle karşılaştırma veya çapraz proje önceliklendirmesi yapma.
             - Bir Günlüğüne İnsan Olsaydın? ve Gölge Han: 313 yazım eserleridir; bunları yazılım taslağı olarak inceleme veya raporlama.
-            - Raporu yalnızca belirtilen dosyaya yaz. README, kod, workflow, ortak hafıza veya başka dosyaları değiştirme.
+            - Raporu yalnızca belirtilen dosyaya yaz. README, kod, workflow, durum kaydı veya başka dosyaları değiştirme.
             - README'de bulunmayan uygulama durumunu, kodu, testleri, metrikleri, kullanıcı kararlarını veya özellikleri gerçekmiş gibi yazma.
             - README dışı kanıt gerektiren her iddiayı "doğrulanamadı" olarak işaretle. Kod tabanının yokluğunu iddia etme; yalnızca kodun bu kapsamda incelenmediğini belirt.
             - Canlı web araştırması yapmadıysan rakiplerin güncel özelliklerini, fiyatlarını veya pazar durumunu doğrulanmış gibi sunma.
@@ -193,7 +193,7 @@ jobs:
 
             TÜRKÇE RAPOR ŞABLONU — aşağıdaki altı başlığı aynı adlarla ve eksiksiz kullan:
 
-            Rapor başında inceleme tarihi, proje adı, kaynak README yolu, önceki baz commit (varsa), incelenen diff kapsamı ve bağlam sınırını belirt. Yalnızca README/diff/hafıza ile doğrulanabilen iddiaları yaz; incelenmeyen kod alanlarını açıkça belirt.
+            Rapor başında inceleme tarihi, proje adı, kaynak README yolu, önceki baz commit (varsa), incelenen diff kapsamı ve bağlam sınırını belirt. Yalnızca README, önceki Gemini raporu ve diff ile doğrulanabilen iddiaları yaz; incelenmeyen kod alanlarını açıkça belirt.
             Önceki Gemini raporu varsa kısa bir "Önceki incelemeden devralınan durum" alt bölümü ekle: önceki doğrulanmış bulgular, çözülenler, devam edenler ve bu çalışmada özellikle yeniden ele alınmayan konular.
 
             ## 1. Teknik Mimari
