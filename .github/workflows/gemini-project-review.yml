@@ -32,6 +32,7 @@ jobs:
           fetch-depth: 0
 
       - name: Prepare review inventory
+        id: inventory
         shell: bash
         run: |
           set -euo pipefail
@@ -43,12 +44,14 @@ jobs:
           echo "::notice title=Review progress::2/4 - Gemini CLI incelemesi başlatılacak"
 
       - name: Run Gemini CLI review
+        id: gemini
         uses: google-github-actions/run-gemini-cli@v0.1.22
         env:
           GEMINI_CLI_TRUST_WORKSPACE: 'true'
         with:
           gemini_api_key: ${{ secrets.GEMINI_API_KEY }}
           gemini_cli_version: latest
+          gemini_model: 'gemini-2.5-flash'
           prompt: |-
             You are the project portfolio reviewer for this repository.
             Read GEMINI.md, AGENTS.md, KAYNAK_VE_DOGRULUK_NOTLARI.md, the root README,
@@ -95,6 +98,7 @@ jobs:
             - If a project file is missing or unreadable, report that explicitly.
 
       - name: Validate generated review report
+        id: validate
         shell: bash
         run: |
           set -euo pipefail
@@ -105,6 +109,7 @@ jobs:
           echo "::notice title=Review progress::4/4 - PR hazırlığına geçiliyor"
 
       - name: Create pull request with the review
+        id: pr
         uses: peter-evans/create-pull-request@v7
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -121,3 +126,35 @@ jobs:
             - Belirsiz noktalar ve kullanıcı onayı gerektiren kararlar ayrıca işaretlenmiştir.
           add-paths: |
             raporlar/gemini/son-inceleme.md
+
+      - name: Publish workflow progress summary
+        if: always()
+        shell: bash
+        env:
+          INVENTORY_OUTCOME: ${{ steps.inventory.outcome }}
+          GEMINI_OUTCOME: ${{ steps.gemini.outcome }}
+          VALIDATE_OUTCOME: ${{ steps.validate.outcome }}
+          PR_OUTCOME: ${{ steps.pr.outcome }}
+        run: |
+          {
+            echo "# Gemini proje incelemesi — çalışma özeti"
+            echo
+            echo "| Aşama | Sonuç |"
+            echo "|---|---|"
+            echo "| 1. Proje envanteri | ${INVENTORY_OUTCOME:-çalışmadı} |"
+            echo "| 2. Gemini CLI (gemini-2.5-flash) | ${GEMINI_OUTCOME:-çalışmadı} |"
+            echo "| 3. Rapor doğrulama | ${VALIDATE_OUTCOME:-çalışmadı} |"
+            echo "| 4. PR oluşturma/güncelleme | ${PR_OUTCOME:-çalışmadı} |"
+            echo
+            if [[ "${GEMINI_OUTCOME}" == "failure" ]]; then
+              echo "**Durum:** Gemini CLI aşamasında hata oluştu. Ayrıntı için yukarıdaki Gemini adımının loglarını inceleyin."
+            elif [[ "${VALIDATE_OUTCOME}" == "failure" ]]; then
+              echo "**Durum:** Gemini çalıştı ancak rapor doğrulaması başarısız oldu."
+            elif [[ "${PR_OUTCOME}" == "failure" ]]; then
+              echo "**Durum:** Rapor doğrulandı ancak PR oluşturma/güncelleme aşaması başarısız oldu."
+            elif [[ "${PR_OUTCOME}" == "success" ]]; then
+              echo "**Durum:** İnceleme ve PR aşamaları tamamlandı."
+            else
+              echo "**Durum:** İş akışı tamamlanamadı. Son başarılı aşama yukarıdaki tabloda görülebilir."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
