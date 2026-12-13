@@ -90,6 +90,11 @@ jobs:
           selected_last_commit=""
           selected_oldest="9999-12-31T23:59:59Z"
           selected_priority=99
+
+          # State files are restored into this runtime-only directory below.
+          # Create it before the loop because shell redirection in the loop
+          # requires the parent directory to exist.
+          mkdir -p .gemini-context
           while IFS= read -r readme; do
             slug="$(basename "$(dirname "$readme")")"
             # Literary manuscripts are handled by the separate writing automation.
@@ -156,7 +161,6 @@ jobs:
           slug="$(basename "$(dirname "$selected")")"
           report="raporlar/gemini/taslak/${slug}.md"
           project_dir="projeler/taslak/${slug}"
-          mkdir -p .gemini-context
           # Restore the latest report from the persistent PR branch so each run
           # continues the prior assessment instead of starting from an empty file.
           if [[ ! -s "$report" ]] && git cat-file -e "origin/automation/gemini-project-review:$report" 2>/dev/null; then
