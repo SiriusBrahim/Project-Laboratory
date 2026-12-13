@@ -1,13 +1,14 @@
 # Proje Hub — Tüm Projeler ve Taslaklar Envanteri
 
-Bu depo, yapımına başlanmış aktif/tamamlanmış projeler ile henüz başlanmamış taslak fikirlerin **Gemini** ve **ChatGPT** tarafından ortaklaşa okunup geliştirilebilmesi için oluşturulmuş tek doğruluk kaynağıdır.
+Bu depo yazılım/ürün projelerinin envanteridir. Kitap ve hikâye çalışmaları ayrı bir yazım otomasyonuyla takip edilir; genel sohbetler ve tekil yaratıcı denemeler proje envanterine alınmaz.
 
 ## Klasör Yapısı
 
 - `GEMINI.md` ve `AGENTS.md`: Her iki yapay zeka asistanının uyacağı ortak değerlendirme ve format kuralları.
 - `.github/workflows/gemini-project-review.yml`: Gemini CLI'ın haftalık olarak taslak projeleri inceleyip Pull Request açmasını sağlayan GitHub Actions iş akışı.
-- `projeler/aktif/`: Yapımına başlanmış, aktif geliştirilen veya tamamlanmış projeler (**17 proje**).
-- `projeler/taslak/`: Henüz kodlamasına/üretimine başlanmamış konsept ve fikirler (**11 proje**).
+- `projeler/aktif/`: Yapımına başlanmış, aktif geliştirilen veya tamamlanmış yazılım/ürün projeleri (**12 proje**).
+- `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**10 proje**).
+- `yazim-calismalari/`: Kitap ve hikâye dosyaları; yazım otomasyonu bu iki eseri ayrı takip eder.
 
 ## 1. Yapımına Başlanmış / Aktif ve Tamamlanmış Projeler
 
@@ -22,13 +23,8 @@ Bu depo, yapımına başlanmış aktif/tamamlanmış projeler ile henüz başlan
 | **Multi-Agent AI Browser Studio** | Masaüstü Stüdyo & Geliştirici Ortamı (Electron, WebView2 / PySide6) | Aktif Prototip | `projeler/aktif/multi-agent-ai-browser-studio/` |
 | **Bir Yudum E-Mail Archiver & Hikaye İlham Motoru (ilham)** | Python IMAP Otomasyonu & Etkileşimli Dashboard | Tamamlanmış / Aktif | `projeler/aktif/hikaye-ilham-motoru/` |
 | **Quillo** | Belge Okuma & Sesli Podcast Uygulaması | Aktif Prototip | `projeler/aktif/quillo/` |
-| **Spotify & yt-dlp Arşivleme Pipeline'ı** | Python Veri Çekme & Medya Otomasyonu | Tamamlanmış | `projeler/aktif/spotify-ytdlp-arsiv/` |
-| **Gölge Han: 313 (ve 313 Numaralı Oda Asistanı)** | Kitap El Yazması & AI Yazarlık Asistanı | Aktif / Yayına Hazırlık | `projeler/aktif/golge-han-313/` |
 | **Narrative Studio Pro & AI Yazar Pipeline'ı** | Çok Ajanlı Kurgu Yazım Sistemi | Aktif Geliştirme | `projeler/aktif/narrative-studio-pro/` |
-| **Terminal Tabanlı Flappy Bird (Sıçrayan Kuş)** | Python CLI Oyunu | Tamamlanmış | `projeler/aktif/sicrayan-kus-cli/` |
 | **Geometrik Bulmaca Konsept Üreticileri** | Python (matplotlib) + Canva Tasarım Scriptleri | Aktif / Tamamlanmış | `projeler/aktif/geometrik-bulmaca-ureticisi/` |
-| **Yolların Tozu & Bozkır Gırtlak Müziği Deneyleri** | Ses & Müzik Prodüksiyonu (Suno AI, BandLab) | Aktif / Üretim | `projeler/aktif/muzik-produksiyon/` |
-| **Monero (XMR) Madencilik & Sistem Tanılama Kurulumu** | Sistem Entegrasyon Betikleri | Kurulu | `projeler/aktif/xmr-sistem-kurulumu/` |
 | **SiriusAi Marka, Yıldız Logosu & UI Tasarım Sistemi** | Görsel Tasarım & UI Sistemi | Aktif | `projeler/aktif/siriusai-tasarim-sistemi/` |
 
 ## 2. Henüz Yapımına Başlanmamış Taslak ve Fikirler
@@ -44,13 +40,11 @@ Bu depo, yapımına başlanmış aktif/tamamlanmış projeler ile henüz başlan
 | **Kromatik Piramit Sudoku** | 2D / 3D Geometrik Bulmaca Oyunu | `projeler/taslak/kromatik-piramit-sudoku/` |
 | **Kimya / Simya Savaşçısı Oyunu** | Taktik & Savaş Oyunu | `projeler/taslak/kimya-simya-savascisi/` |
 | **Ritim-Zıplayan Top Müzik Üreticisi** | Fizik Tabanlı İnteraktif Ses Oyuncağı | `projeler/taslak/ritim-ziplayan-top/` |
-| **TÜRKÎ CAN** | Dijital İllüstrasyon, Marka & Beste Konsepti | `projeler/taslak/turki-can/` |
 | **Sanal Android Test İş Akışları (Google Cloud DDP)** | Mobil Test & DevOps Otomasyonu | `projeler/taslak/sanal-android-test-ddp/` |
-| **Bir Günlüğüne İnsan Olsaydın?** | Felsefi Bilimkurgu / Diyalog Temelli Hikâye | `projeler/taslak/bir-gunlugune-insan-olsaydin/` |
 
-## Proje Detayları (Tam Liste)
+## Proje Detayları (Yazılım / Ürün Projeleri)
 
-### Aktif ve Tamamlanmış Projeler
+### Aktif ve Tamamlanmış Yazılım Projeleri
 
 #### Cinethos (eski adıyla CineTrack) & CineBabylonTower
 - **Tür:** Mobil Uygulama & Web Önizleme (Kotlin, Jetpack Compose, TypeScript/React, TMDB API)
@@ -123,19 +117,7 @@ Bu depo, yapımına başlanmış aktif/tamamlanmış projeler ile henüz başlan
 - **Özet:** Google Drive tabanlı belge okuma, sesli okuma ve iki sunuculu podcast üretimi altyapısı.
 - Drive üzerindeki `Quillo` klasöründe indeksleme, okuma ilerlemesi (`progress.json`), metin içi asistan sohbeti (`assistant-chat.json`) ve sesli podcast (`podcast.json`, `podcast.mp3`, `sesli-okuma.m4a`) üretimi.
 
-#### Spotify & yt-dlp Arşivleme Pipeline'ı
-- **Tür:** Python Veri Çekme & Medya Otomasyonu
-- **Durum:** Tamamlanmış
-- **Özet:** Büyük Spotify çalma listelerinden (7.277 parça) metadata ve ses indiren toplu arşivleme aracı.
-- Spotify API/web kazıma ile parça listesi çıkarımı.
-- `yt-dlp` üzerinden ses kaynağı çözme, indirme takibi ve otomatik ID3 metadata etiketleme.
 
-#### Gölge Han: 313 (ve 313 Numaralı Oda Asistanı)
-- **Tür:** Kitap El Yazması & AI Yazarlık Asistanı
-- **Durum:** Aktif / Yayına Hazırlık
-- **Özet:** Doğaüstü gizem / psikolojik gerilim türünde Google Play Books için hazırlanan kitap ve özel geliştirme asistanı.
-- Olay örgüsü yönetimi, karakter takibi ve yapay zeka destekli sahne görselleştirme/geliştirme araçları.
-- Kapak tasarımı ve Google Play Books biçimlendirme süreci.
 
 #### Narrative Studio Pro & AI Yazar Pipeline'ı
 - **Tür:** Çok Ajanlı Kurgu Yazım Sistemi
@@ -144,11 +126,6 @@ Bu depo, yapımına başlanmış aktif/tamamlanmış projeler ile henüz başlan
 - Uzmanlaşmış ajan rolleri: Worldbuilder, Character Architect, Plot Auditor, Prose Stylist.
 - Drive'daki `01.plan.json` / `02.plan.json` yapılandırılmış plan şemaları ve *Dünyanın Sonu / Yıldızların Laneti* bilimkurgu taslağı.
 
-#### Terminal Tabanlı Flappy Bird (Sıçrayan Kuş)
-- **Tür:** Python CLI Oyunu
-- **Durum:** Tamamlanmış
-- **Özet:** Hafif terminal ortamları için ASCII grafikler ve kare hızı yönetimli Flappy Bird uyarlaması.
-- Python standart/hafif kütüphaneleriyle terminal içi gerçek zamanlı oyun döngüsü.
 
 #### Geometrik Bulmaca Konsept Üreticileri
 - **Tür:** Python (matplotlib) + Canva Tasarım Scriptleri
@@ -156,18 +133,6 @@ Bu depo, yapımına başlanmış aktif/tamamlanmış projeler ile henüz başlan
 - **Özet:** Prosedürel olarak uzamsal ızgara bulmacaları ve örüntü eşleştirme soruları üreten araçlar.
 - `matplotlib` ile görsel bulmaca çıktıları oluşturup Canva iş akışına aktarma.
 
-#### Yolların Tozu & Bozkır Gırtlak Müziği Deneyleri
-- **Tür:** Ses & Müzik Prodüksiyonu (Suno AI, BandLab)
-- **Durum:** Aktif / Üretim
-- **Özet:** Anadolu Rock ve Türk/Orta Asya gırtlak müziğini klasik enstrümanlarla birleştiren özgün müzik çalışmaları.
-- *Yolların Tozu*: Suno AI ile üretilip BandLab üzerinden işlenen Anadolu Rock parçası.
-- Kargyraa, Khoomei, dombra ve kopuz unsurlarının klasik piyano ve çello düzenlemeleriyle harmanlanması.
-
-#### Monero (XMR) Madencilik & Sistem Tanılama Kurulumu
-- **Tür:** Sistem Entegrasyon Betikleri
-- **Durum:** Kurulu
-- **Özet:** XMRig, HWMonitor ve arka plan batch betikleriyle donanım profilleme ve yürütme sarmalayıcısı.
-- Sıcaklık/donanım izleme ve arka plan çalışma betikleri.
 
 #### SiriusAi Marka, Yıldız Logosu & UI Tasarım Sistemi
 - **Tür:** Görsel Tasarım & UI Sistemi
@@ -176,7 +141,7 @@ Bu depo, yapımına başlanmış aktif/tamamlanmış projeler ile henüz başlan
 - SVG vektör geometrik yıldız logosu.
 - `#050507` ve `#0a0e1a` koyu tema paleti, glassmorphism kartlar ve yüzen kapsül alt navigasyon çubuğu.
 
-### Taslak ve Fikirler
+### Yazılım / Ürün Taslakları
 
 #### Antik Bağlam Ağı (GraphRAG Bilgi Grafiği)
 - **Tür:** Araştırma & Bilgi Grafiği Platformu (Python, CIDOC CRM, Neo4j/RDF, Qdrant, GraphRAG)
@@ -229,10 +194,6 @@ Bu depo, yapımına başlanmış aktif/tamamlanmış projeler ile henüz başlan
 - **Özet:** Özelleştirilebilir dinamik engellere çarpan fiziksel toplarla prosedürel müzik ve ritim üreten uygulama.
 - Çarpışma ızgaraları üzerinde perde, tempo ve ritim haritalaması.
 
-#### TÜRKÎ CAN
-- **Tür:** Dijital İllüstrasyon, Marka & Beste Konsepti
-- **Özet:** Geleneksel Türk motiflerini karanlık bilimkurgu estetiğiyle birleştiren yaratıcı konsept.
-- Görsel kimlik, illüstrasyon dili ve şarkı sözü/beste üretimi.
 
 #### Sanal Android Test İş Akışları (Google Cloud DDP)
 - **Tür:** Mobil Test & DevOps Otomasyonu
@@ -243,3 +204,13 @@ Bu depo, yapımına başlanmış aktif/tamamlanmış projeler ile henüz başlan
 ## Birleştirme ve Kaynak Notları
 
 ChatGPT konuşmalarından gelen ek proje kararları ilgili proje README dosyalarına ayrı başlıklarla eklenmiştir. Kaynakların kapsamı, belirsizlikler ve çelişkilerin nasıl korunduğu için [`KAYNAK_VE_DOGRULUK_NOTLARI.md`](KAYNAK_VE_DOGRULUK_NOTLARI.md) dosyasına bakın. Bu depo public olduğundan gizli anahtar veya özel kişisel veri eklemeyin.
+
+
+## Ayrı Yazım Çalışmaları
+
+Bu eserler yazılım proje portföyüne dahil değildir. Ayrı yazım otomasyonu tarafından takip edilir:
+
+- **Gölge Han: 313** — mevcut dosya: `projeler/aktif/golge-han-313/README.md`. Kitap metni ve yazarlık asistanı kapsamı birbirinden ayrıştırılarak takip edilir.
+- **Bir Günlüğüne İnsan Olsaydın?** — mevcut dosya: `projeler/taslak/bir-gunlugune-insan-olsaydin/README.md`. Felsefi bilimkurgu/hikâye çalışmasıdır.
+
+Vortex Drift ve İz Game tamamlanmış oyunlar olarak mevcut klasörlerinde korunur; taşınmaz veya silinmez.
