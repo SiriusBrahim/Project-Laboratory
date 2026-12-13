@@ -46,16 +46,6 @@ jobs:
               refs/heads/automation/gemini-project-review:refs/remotes/origin/automation/gemini-project-review
           fi
 
-          # Load ChatGPT's persistent audit PR as read-only context.
-          if git ls-remote --exit-code --heads origin automation/chatgpt-project-audit >/dev/null 2>&1; then
-            git fetch --no-tags origin \
-              refs/heads/automation/chatgpt-project-audit:refs/remotes/origin/automation/chatgpt-project-audit
-            mkdir -p .gemini-context
-            if git cat-file -e origin/automation/chatgpt-project-audit:raporlar/chatgpt/son-denetim.md 2>/dev/null; then
-              git show origin/automation/chatgpt-project-audit:raporlar/chatgpt/son-denetim.md > .gemini-context/chatgpt-son-denetim.md
-            fi
-          fi
-
           report_is_complete() {
             local report="$1"
             local source_ref=""
@@ -92,21 +82,10 @@ jobs:
               continue
             fi
             report="raporlar/gemini/taslak/${slug}.md"
-            memory_json="raporlar/ortak-hafiza/${slug}/son-inceleme.json"
-            memory_ref=""
+            # Resume from Gemini's own persisted review state.
+            last_commit=""
 
-            # Shared memory is authored by the ChatGPT audit PR and consumed read-only here.
-            if git cat-file -e "origin/automation/chatgpt-project-audit:${memory_json}" 2>/dev/null; then
-              mkdir -p ".gemini-context/ortak-hafiza/${slug}"
-              git show "origin/automation/chatgpt-project-audit:${memory_json}" > ".gemini-context/ortak-hafiza/${slug}/son-inceleme.json"
-              memory_ref=".gemini-context/ortak-hafiza/${slug}/son-inceleme.json"
-              last_commit="$(jq -r '.last_reviewed_commit // empty' "$memory_ref")"
-            else
-              last_commit=""
-            fi
-
-            # Compare both agents' progress markers and use the newest reachable
-            # baseline, so neither agent reprocesses the other's already-reviewed diff.
+            # Compare the last reviewed commit with the current project history.
             state_path="raporlar/gemini/state/${slug}.json"
             if git cat-file -e "origin/automation/gemini-project-review:${state_path}" 2>/dev/null; then
               git show "origin/automation/gemini-project-review:${state_path}" > ".gemini-context/${slug}-gemini-state.json"
@@ -144,19 +123,15 @@ jobs:
           fi
 
           slug="$(basename "$(dirname "$selected")")"
-          # Include the actual ChatGPT PR diff for this project, not only its summary.
-          if git show-ref --verify --quiet refs/remotes/origin/automation/chatgpt-project-audit; then
-            git diff origin/main...origin/automation/chatgpt-project-audit -- "projeler/taslak/${slug}" > .gemini-context/chatgpt-project-progress.diff || true
-          fi
           report="raporlar/gemini/taslak/${slug}.md"
           project_dir="projeler/taslak/${slug}"
-          mkdir -p ".gemini-context/ortak-hafiza/${slug}"
-          for memory_file in proje-ozeti.md mimari.md teknoloji-envanteri.md kararlar.md bilinen-sorunlar.md; do
-            source_path="raporlar/ortak-hafiza/${slug}/${memory_file}"
-            if git cat-file -e "origin/automation/chatgpt-project-audit:${source_path}" 2>/dev/null; then
-              git show "origin/automation/chatgpt-project-audit:${source_path}" > ".gemini-context/ortak-hafiza/${slug}/${memory_file}"
-            fi
-          done
+          mkdir -p .gemini-context
+          # Restore the latest report from the persistent PR branch so each run
+          # continues the prior assessment instead of starting from an empty file.
+          if [[ ! -s "$report" ]] && git cat-file -e "origin/automation/gemini-project-review:$report" 2>/dev/null; then
+            mkdir -p "$(dirname "$report")"
+            git show "origin/automation/gemini-project-review:$report" > "$report"
+          fi
           if [[ -n "$selected_last_commit" ]] && git cat-file -e "${selected_last_commit}^{commit}" 2>/dev/null; then
             git diff --no-ext-diff --binary "$selected_last_commit" HEAD -- "$project_dir" \
               ':!**/node_modules/**' ':!**/build/**' ':!**/dist/**' ':!**/.gradle/**' \
@@ -167,7 +142,7 @@ jobs:
             fi
             rm -f .gemini-context/project-changes.full.patch
           else
-            echo "İlk/yeniden baz çizgisi incelemesi: commit farkı yok; yalnızca README ve ortak hafıza kullanılacak." > .gemini-context/project-changes.patch
+            echo "İlk/yeniden baz çizgisi incelemesi: commit farkı yok; yalnızca proje README'si ve varsa önceki Gemini raporu kullanılacak." > .gemini-context/project-changes.patch
           fi
           echo "Seçilen proje: $slug"
           echo "last_reviewed_commit=$selected_last_commit" >> "$GITHUB_OUTPUT"
@@ -202,18 +177,15 @@ jobs:
             Oluşturulacak rapor: ${{ steps.inventory.outputs.report }}
 
             KATI KAPSAM SINIRLARI:
-            - GEMINI.md, belirtilen tek README.md, .gemini-context/chatgpt-son-denetim.md ve .gemini-context/chatgpt-project-progress.diff dosyalarını oku (varsa).
-            - Seçilen projeye ait .gemini-context/ortak-hafiza/${{ steps.inventory.outputs.slug }}/ altındaki mevcut hafıza dosyalarını salt okunur bağlam olarak oku.
-            - .gemini-context/project-changes.patch dosyasını oku. Bu dosya son incelenen committen sonraki sınırlı Git farkıdır; yoksa yalnızca README ile ilk baz çizgisi incelemesi yap.
+            - GEMINI.md, belirtilen tek README.md, mevcutsa belirtilen Gemini raporunu ve .gemini-context/project-changes.patch dosyasını oku.
+            - .gemini-context/project-changes.patch dosyası son incelenen committen sonraki sınırlı Git farkıdır; yoksa yalnızca README ile ilk baz çizgisi incelemesi yap.
             - .gemini-context/project-diff-truncated.txt varsa diff'in 50 KB bağlam sınırında kesildiğini belirt; eksik alanları tamamlanmış gibi sunma ve sonraki incelemeye bırak.
-            - Bu dosyalarda seçilen projeye ilişkin önceki bulguları, yapılan belge iyileştirmelerini, tamamlanan işleri, açık/engelli maddeleri ve son incelenen commit bilgisini dikkate al.
-            - ChatGPT'nin raporunda zaten doğrulanmış veya çözülmüş bir konu için aynı v0 analizini tekrar üretme. Yalnızca yeni kanıt, yeni commit veya önceki bulgunun eksik kaldığını gösteren somut gerekçe varsa yeniden değerlendir; gerekçeyi raporda belirt.
-            - ChatGPT PR'ındaki önerileri otomatik olarak onaylanmış karar sayma. Ana dala birleşmemiş önerileri ayrı işaretle; PR'daki değişiklikleri kaynak ana daldaki gerçek durum gibi sunma.
-            - Başka hiçbir proje klasörünü, README'yi, kodu veya proje dosyasını açma. Yalnızca yukarıda açıkça izin verilen seçilmiş proje diff'i ve hafıza dosyaları kullanılabilir.
+            - Seçilen projeye ait önceki Gemini raporunu ve Gemini durum kaydını dikkate al; tamamlanan işleri, açık maddeleri ve son incelenen commit bilgisini koru.
+            - Aynı v0 analizini tekrar üretme. Yalnızca yeni kanıt, yeni commit veya önceki bulgunun eksik kaldığını gösteren somut gerekçe varsa yeniden değerlendir; gerekçeyi raporda belirt.
+            - Başka hiçbir proje klasörünü, README'yi, kodu veya proje dosyasını açma. Yalnızca yukarıda açıkça izin verilen seçilmiş proje README'si, önceki Gemini raporu ve proje diff'i kullanılabilir.
             - Portföy taraması, diğer projelerle karşılaştırma veya çapraz proje önceliklendirmesi yapma.
             - Bir Günlüğüne İnsan Olsaydın? ve Gölge Han: 313 yazım eserleridir; bunları yazılım taslağı olarak inceleme veya raporlama.
-            - Ortak hafıza dosyaları ChatGPT denetim PR'ının sahipliğindedir; Gemini bunları değiştirmez. Gemini yalnızca kendi proje raporunu günceller.
-            - Raporu yalnızca belirtilen dosyaya yaz. README, kod, workflow, ortak hafıza veya başka dosyaları değiştirme.
+            - Raporu yalnızca belirtilen dosyaya yaz. README, kod, workflow, durum kaydı veya başka dosyaları değiştirme.
             - README'de bulunmayan uygulama durumunu, kodu, testleri, metrikleri, kullanıcı kararlarını veya özellikleri gerçekmiş gibi yazma.
             - README dışı kanıt gerektiren her iddiayı "doğrulanamadı" olarak işaretle. Kod tabanının yokluğunu iddia etme; yalnızca kodun bu kapsamda incelenmediğini belirt.
             - Canlı web araştırması yapmadıysan rakiplerin güncel özelliklerini, fiyatlarını veya pazar durumunu doğrulanmış gibi sunma.
@@ -221,8 +193,8 @@ jobs:
 
             TÜRKÇE RAPOR ŞABLONU — aşağıdaki altı başlığı aynı adlarla ve eksiksiz kullan:
 
-            Rapor başında inceleme tarihi, proje adı, kaynak README yolu, önceki baz commit (varsa), incelenen diff kapsamı ve bağlam sınırını belirt. Yalnızca README/diff/hafıza ile doğrulanabilen iddiaları yaz; incelenmeyen kod alanlarını açıkça belirt.
-            ChatGPT ilerleme kaydı varsa kısa bir "Önceki denetimden devralınan durum" alt bölümü ekle: önceki doğrulanmış bulgular, çözülenler, devam edenler ve bu çalışmada özellikle yeniden ele alınmayan konular. Kaynak ana dal ile açık PR dalını birbirine karıştırma.
+            Rapor başında inceleme tarihi, proje adı, kaynak README yolu, önceki baz commit (varsa), incelenen diff kapsamı ve bağlam sınırını belirt. Yalnızca README, önceki Gemini raporu ve diff ile doğrulanabilen iddiaları yaz; incelenmeyen kod alanlarını açıkça belirt.
+            Önceki Gemini raporu varsa kısa bir "Önceki incelemeden devralınan durum" alt bölümü ekle: önceki doğrulanmış bulgular, çözülenler, devam edenler ve bu çalışmada özellikle yeniden ele alınmayan konular.
 
             ## 1. Teknik Mimari
             - Belgelenen mevcut mimariyi özetle.
@@ -311,7 +283,6 @@ jobs:
 
             - Kaynak proje dosyaları değiştirilmemiştir.
             - Her çalıştırmada yalnızca bir taslak proje incelenir.
-            - ChatGPT'nin `automation/chatgpt-project-audit` PR'ındaki birikimli denetim raporu salt okunur bağlam olarak kullanılır; iki PR birbirinden ayrı tutulur.
             - Proje raporları `raporlar/gemini/taslak/` altında proje bazında tutulur.
             - Kaynak proje dosyaları değiştirilmez.
           add-paths: |
