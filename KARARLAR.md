@@ -22,10 +22,12 @@ Bu dosya yalnızca karara bağlanmış ve kaynağı belirtilmiş kararları tuta
 | AUTO-102 | 2026-12-13 | Gemini yazarlık iki günlük döngüde 21.00'de kalır. | Proje taramasının ikinci 21.00 çalışması kaldırıldı |
 | AUTO-103 | 2026-12-13 | Workflow'lar çalışma özeti ve 90 günlük run artifact'i üretir. | Çalışma sonucu ile schedule tanımını ayırmak |
 | AUTO-104 | 2026-12-13 | Manuel workflow_dispatch için force_review girdisi eklenir. | API/PR yolunu elle sınayabilmek |
+| AUTO-105 | 2026-12-13 | ChatGPT yazarlık görevinin ilk sonraki çalışma tarihi 2026-12-14 22.00 Europe/Istanbul olarak düzeltildi; hafta içi esnek tekrar kullanılır. | Önceki DTSTART 2026-12-20 olduğu için 21 Aralık görünüyordu; düzeltildi |
+| AUTO-106 | 2026-12-13 | ChatGPT proje denetimi salı/cuma 07.00 hedefli haftalık düzene alındı, görev duraklatılmış bırakıldı. | Gemini akşam değerlendirmesinden sonra sabah denetimi; kullanıcı izni olmadan açılmaz |
 
 ## Açık / uygulanmamış kararlar
 
-- ChatGPT yazarlık görevinin sonraki çalışma tarihi 2026-12-21 görünmektedir; beklenen 2026-12-14 başlangıcıyla uyumsuzdur. Tekrarlayan görev aracının zamanlama kısıtları nedeniyle bu PR'da schedule değiştirilmemiştir. Kullanıcı onayı ve desteklenen esnek zamanlama seçeneği gerekir.
+- ChatGPT yazarlık görevinin tarih tutarsızlığı giderildi: sonraki çalışma 2026-12-14 22.00 Europe/Istanbul olarak kaydedildi. Tekrarlayan görev esnek zamanlamadır; tam dakikada çalışma garantisi değildir.
 - GEMINI_API_KEY Secret'ının varlığı/geçerliliği ve gerçek run başarısı henüz kanıtlanmamıştır.
 - Health-check Issue bildirimi PR merge edilip workflow çalıştırıldıktan sonra doğrulanmalıdır.
 - Onaylı planlar için READY/ONAY dosyasının zorunlu şeması ayrıca belirlenmelidir; kodlama görevi duraklatılmıştır.
