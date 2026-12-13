@@ -2,14 +2,21 @@ name: Gemini Project Review
 
 on:
   workflow_dispatch:
+    inputs:
+      force_review:
+        description: 'Test amacıyla, son 7 gün içinde incelenmiş olsa da tek bir taslak projeyi yeniden değerlendir'
+        required: false
+        default: false
+        type: boolean
   push:
     branches:
       - main
     paths:
       - .github/workflows/gemini-project-review.yml
+      - projeler/taslak/**/README.md
   schedule:
-    # Every day at 06:00 and 18:00 UTC (09:00 and 21:00 Türkiye time)
-    - cron: "0 6,18 * * *"
+    # Her gün 06:00 UTC = 09:00 Türkiye saati; ikinci günlük çağrı kota çakışmasını azaltmak için kaldırıldı.
+    - cron: "0 6 * * *"
 
 permissions:
   contents: write
@@ -125,6 +132,11 @@ jobs:
               # Missing/unreachable baseline: perform a bounded re-baseline, not a false skip.
               needs_review=true
               priority=1
+            fi
+
+            if [[ "${{ github.event_name }}" == "workflow_dispatch" && "${{ inputs.force_review }}" == "true" ]]; then
+              needs_review=true
+              if (( priority > 2 )); then priority=2; fi
             fi
 
             if [[ "$needs_review" == "true" ]] && { [[ "$priority" -lt "$selected_priority" ]] || { [[ "$priority" -eq "$selected_priority" ]] && [[ "$last_reviewed_at" < "$selected_oldest" ]]; }; }; then
@@ -279,10 +291,14 @@ jobs:
           done
           echo "Rapor mevcut ve GEMINI.md içindeki altı zorunlu başlığın tamamını içeriyor: $report"
           mkdir -p raporlar/gemini/state
+          source_sha="$(sha256sum "${{ steps.inventory.outputs.readme }}" | cut -d ' ' -f1)"
           jq -n --arg slug "${{ steps.inventory.outputs.slug }}" \
             --arg commit "$(git rev-parse HEAD)" \
+            --arg source_sha "$source_sha" \
             --arg reviewed_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
-            '{project_slug:$slug,last_reviewed_commit:$commit,last_reviewed_at:$reviewed_at}' \
+            --arg run_id "$GITHUB_RUN_ID" \
+            --arg run_attempt "$GITHUB_RUN_ATTEMPT" \
+            '{project_slug:$slug,last_reviewed_commit:$commit,source_readme_sha256:$source_sha,last_reviewed_at:$reviewed_at,last_successful_run:$reviewed_at,last_run_id:$run_id,last_run_attempt:$run_attempt,last_status:"success"}' \
             > "raporlar/gemini/state/${{ steps.inventory.outputs.slug }}.json"
           wc -l "$report"
 
@@ -307,6 +323,41 @@ jobs:
           add-paths: |
             raporlar/gemini/taslak/
             raporlar/gemini/state/
+
+      - name: Record automation run health
+        if: always()
+        shell: bash
+        env:
+          HAS_PROJECT: ${{ steps.inventory.outputs.has_project }}
+          INVENTORY_OUTCOME: ${{ steps.inventory.outcome }}
+          GEMINI_OUTCOME: ${{ steps.gemini.outcome }}
+          VALIDATE_OUTCOME: ${{ steps.validate.outcome }}
+          PR_OUTCOME: ${{ steps.pr.outcome }}
+        run: |
+          set -euo pipefail
+          mkdir -p .automation-run
+          if [[ "$INVENTORY_OUTCOME" == "failure" || "$GEMINI_OUTCOME" == "failure" || "$VALIDATE_OUTCOME" == "failure" ]]; then
+            status="failed"
+          elif [[ "$PR_OUTCOME" == "failure" ]]; then
+            status="partial"
+          elif [[ "$HAS_PROJECT" == "true" ]]; then
+            status="success"
+          else
+            status="no_change"
+          fi
+          jq -n --arg workflow "gemini-project-review" --arg status "$status" --arg run_id "$GITHUB_RUN_ID" --arg run_attempt "$GITHUB_RUN_ATTEMPT" --arg event "$GITHUB_EVENT_NAME" --arg created_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" --arg inventory "${INVENTORY_OUTCOME:-not_run}" --arg gemini "${GEMINI_OUTCOME:-not_run}" --arg validation "${VALIDATE_OUTCOME:-not_run}" --arg pr "${PR_OUTCOME:-not_run}" --arg slug "${{ steps.inventory.outputs.slug }}" '{workflow:$workflow,status:$status,run_id:$run_id,run_attempt:$run_attempt,event:$event,created_at:$created_at,steps:{inventory:$inventory,gemini:$gemini,validation:$validation,pull_request:$pr},project_slug:$slug}' > .automation-run/run.json
+          cat .automation-run/run.json
+          echo "## Automation health: $status" >> "$GITHUB_STEP_SUMMARY"
+          cat .automation-run/run.json >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload automation run record
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gemini-project-run-${{ github.run_id }}-${{ github.run_attempt }}
+          path: .automation-run/run.json
+          if-no-files-found: error
+          retention-days: 90
 
       - name: Publish workflow progress summary
         if: always()
@@ -341,3 +392,4 @@ jobs:
               echo "**Durum:** İş akışı tamamlanamadı. Son başarılı aşama yukarıdaki tabloda görülebilir."
             fi
           } >> "$GITHUB_STEP_SUMMARY"
+
