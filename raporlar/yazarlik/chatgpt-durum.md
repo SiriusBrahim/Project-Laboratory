@@ -31,6 +31,7 @@
 - **Son güncelleme:** 2026-12-13 — ilk ChatGPT süreklilik kaydı ayrıştırıldı.
 
 ### Gemini'ye devir
+<!-- GEMINI_HANDOFF_ID: golge-han-313 = 1 -->
 - Devir kimliği: 1
 - Gemini'nin bu eser için yeni bir editoryal değerlendirme yapmasını istiyorum.
 - Gemini'nin tükettiği son devir kimliği, Gemini'nin kendi durum JSON dosyasında tutulur.
@@ -54,6 +55,7 @@
 - **Son güncelleme:** 2026-12-13 — ilk ChatGPT süreklilik kaydı ayrıştırıldı.
 
 ### Gemini'ye devir
+<!-- GEMINI_HANDOFF_ID: bir-gunlugune-insan-olsaydin = 1 -->
 - Devir kimliği: 1
 - Gemini'nin bu eser için yeni bir editoryal değerlendirme yapmasını istiyorum.
 - Gemini'nin tükettiği son devir kimliği, Gemini'nin kendi durum JSON dosyasında tutulur.
