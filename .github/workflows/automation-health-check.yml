@@ -45,7 +45,7 @@ jobs:
               const body = ["Otomatik sağlık kontrolü aşağıdaki sorunları buldu:", "", ...problems.map(item => "- **" + item.workflow + ":** " + item.reason), "", "Kontrol zamanı: " + new Date(now).toISOString(), "", "Bu kayıt otomatik tanı koymaz. İlgili Actions run ve job logları incelenmelidir. Başarılı bir sonraki çalışmadan sonra issue manuel olarak kapatılabilir."].join("\n");
               const existing = await github.rest.issues.listForRepo({ owner: context.repo.owner, repo: context.repo.repo, state: "open", per_page: 100 });
               const issue = existing.data.find(item => !item.pull_request && item.title === title);
-              if (issue) await github.rest.issues.createComment({ owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number, body });
+              if (issue) await github.rest.issues.update({ owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number, body });
               else await github.rest.issues.create({ owner: context.repo.owner, repo: context.repo.repo, title, body });
               core.setFailed("Gemini otomasyon sağlığında müdahale gerektiren durum bulundu.");
             } else core.summary.addRaw("**Sonuç:** İzlenen Gemini workflow'larında yakın tarihli çalışma kaydı var; son iki çalışma ardışık başarısız değil.");
