@@ -31,20 +31,41 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Prepare review inventory
+      - name: Select one draft project
         id: inventory
         shell: bash
         run: |
           set -euo pipefail
-          echo "::notice title=Review progress::1/4 - Proje envanteri hazırlanıyor"
-          active_count=$(find projeler/aktif -type f -iname 'README*' 2>/dev/null | wc -l | tr -d ' ')
-          draft_count=$(find projeler/taslak -type f -iname 'README*' 2>/dev/null | wc -l | tr -d ' ')
-          echo "Aktif proje README sayısı: $active_count"
-          echo "Taslak proje README sayısı: $draft_count"
-          echo "::notice title=Review progress::2/4 - Gemini CLI incelemesi başlatılacak"
+          echo "::notice title=Review progress::1/3 - Tek taslak proje seçiliyor"
+          mkdir -p raporlar/gemini/taslak
+          selected=""
+          while IFS= read -r readme; do
+            slug="$(basename "$(dirname "$readme")")"
+            report="raporlar/gemini/taslak/${slug}.md"
+            if [[ ! -s "$report" ]]; then
+              selected="$readme"
+              break
+            fi
+          done < <(find projeler/taslak -mindepth 2 -maxdepth 2 -type f -name 'README.md' | sort)
+
+          if [[ -z "$selected" ]]; then
+            echo "Henüz incelenmemiş taslak proje bulunamadı; güvenli biçimde duruluyor."
+            echo "has_project=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          slug="$(basename "$(dirname "$selected")")"
+          report="raporlar/gemini/taslak/${slug}.md"
+          echo "Seçilen proje: $slug"
+          echo "readme=$selected" >> "$GITHUB_OUTPUT"
+          echo "slug=$slug" >> "$GITHUB_OUTPUT"
+          echo "report=$report" >> "$GITHUB_OUTPUT"
+          echo "has_project=true" >> "$GITHUB_OUTPUT"
+          echo "::notice title=Review progress::2/3 - ${slug} projesi Gemini'ye gönderilecek"
 
       - name: Run Gemini CLI review
         id: gemini
+        if: steps.inventory.outputs.has_project == 'true'
         uses: google-github-actions/run-gemini-cli@v0.1.22
         env:
           GEMINI_CLI_TRUST_WORKSPACE: 'true'
@@ -52,64 +73,56 @@ jobs:
           gemini_api_key: ${{ secrets.GEMINI_API_KEY }}
           gemini_cli_version: latest
           gemini_model: 'gemini-3.5-flash-lite'
+          settings: |
+            {
+              "model": {
+                "maxSessionTurns": 6
+              }
+            }
           prompt: |-
-            You are the project portfolio reviewer for this repository.
-            Read GEMINI.md, AGENTS.md, KAYNAK_VE_DOGRULUK_NOTLARI.md, the root README,
-            and every project README under projeler/aktif/ and projeler/taslak/.
+            GEMINI.md kurallarına uy.
+            Bu çalıştırmada yalnızca aşağıda belirtilen tek taslak projeyi incele.
 
-            Print concise progress markers to standard output before each major phase:
-            inventory/document reading, active-project review, draft-project review,
-            cross-project prioritization, and report writing. Keep each marker short
-            and in Turkish so it appears in the GitHub Actions log.
+            Proje klasörü: projeler/taslak/${{ steps.inventory.outputs.slug }}/
+            Okunabilecek proje kaynak dosyası: ${{ steps.inventory.outputs.readme }}
+            Oluşturulacak rapor: ${{ steps.inventory.outputs.report }}
 
-            Treat existing project documents as the source of truth. Do not invent
-            implementation status, metrics, user decisions, test results, or external
-            research. Distinguish documented facts, reasoned recommendations, and
-            unanswered questions. Preserve the user's original project files: do not
-            edit, rename, move, or delete anything under projeler/.
+            Kesin kapsam sınırları:
+            - GEMINI.md dosyasını ve yalnızca belirtilen tek README.md dosyasını oku.
+            - Başka hiçbir aktif/taslak proje klasörünü veya proje dosyasını açma.
+            - Portföy taraması, diğer projelerle karşılaştırma ve çapraz proje önceliklendirmesi yapma.
+            - Tek projeye ilişkin değerlendirmeyi tamamla; eksik bilgileri tahmin etme.
+            - README dışında ek kanıt gerekiyorsa bunu "doğrulanamadı / ek inceleme gerekli" olarak işaretle.
+            - Kod, uygulama dosyaları, README veya workflow değiştirme.
 
-            Create or replace only this report:
-            raporlar/gemini/son-inceleme.md
-
-            The report must include:
-            1. Review date and scope (list the project files actually inspected).
-            2. Portfolio overview: active vs draft projects, status clarity, duplicates
-               or dependencies between projects.
-            3. For each active project: current documented state, strongest next step,
-               blockers/risks, and missing evidence.
-            4. For each draft project, evaluate all six headings from GEMINI.md:
-               technical architecture; new technologies/tools; features and phased
-               roadmap; competitors/similar projects; gaps/risks; readiness score.
-            5. Cross-project priorities: rank the five most valuable next actions and
-               explain dependencies and rationale.
-            6. Contradictions, stale information, missing decisions, and questions
-               requiring the owner's confirmation.
-            7. A short change proposal. Do not implement it.
-
-            Important constraints:
-            - Do not claim that you performed live market, competitor, pricing, or
-              technology research unless you cite dated, verifiable sources in the
-              report. If live research is unavailable, mark it as pending.
-            - Do not expose credentials, secrets, personal financial/health details,
-              or unrelated private information.
-            - Do not create or modify code, application files, project READMEs,
-              workflows, or any file other than the report specified above.
-            - Write in Turkish. Be precise, critical, and actionable.
-            - If a project file is missing or unreadable, report that explicitly.
-
+            Yalnızca belirtilen rapor dosyasını oluştur veya güncelle.
+            Rapor Türkçe olmalı ve şu başlıkları içermeli:
+            1. İnceleme tarihi, proje adı ve incelenen tek kaynak dosyanın yolu.
+            2. README'de açıkça belgelenen mevcut durum.
+            3. Teknik mimari ve teknoloji değerlendirmesi (kanıt yoksa öneri olarak belirt).
+            4. Önerilen özellikler ve aşamalı yol haritası.
+            5. Benzer projeler/rekabet değerlendirmesi; canlı kaynak araştırması yapılmadıysa araştırma yapılmış gibi yazma.
+            6. Boşluklar, riskler, bağımlılıklar ve yanıt bekleyen sorular.
+            7. Hazır olma değerlendirmesi ve gerekçesi.
+            8. En küçük anlamlı sonraki adım.
+            Gerçekleştirilmiş işler, testler, metrikler veya kullanıcı kararları uydurma.
       - name: Validate generated review report
         id: validate
         shell: bash
         run: |
           set -euo pipefail
-          echo "::notice title=Review progress::3/4 - Rapor doğrulanıyor"
-          test -s raporlar/gemini/son-inceleme.md
-          echo "Rapor dosyası mevcut."
-          wc -l raporlar/gemini/son-inceleme.md
-          echo "::notice title=Review progress::4/4 - PR hazırlığına geçiliyor"
+          if [[ "${{ steps.inventory.outputs.has_project }}" != "true" ]]; then
+            echo "İncelenecek yeni taslak proje yok; rapor doğrulama ve PR adımları atlanacak."
+            exit 0
+          fi
+          echo "::notice title=Review progress::3/3 - Tek proje raporu doğrulanıyor"
+          test -s "${{ steps.inventory.outputs.report }}"
+          echo "Rapor dosyası mevcut: ${{ steps.inventory.outputs.report }}"
+          wc -l "${{ steps.inventory.outputs.report }}"
 
       - name: Create pull request with the review
         id: pr
+        if: steps.inventory.outputs.has_project == 'true' && steps.validate.outcome == 'success'
         uses: peter-evans/create-pull-request@v7
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -122,10 +135,11 @@ jobs:
             değerlendirme raporu.
 
             - Kaynak proje dosyaları değiştirilmemiştir.
-            - Rapor `raporlar/gemini/son-inceleme.md` dosyasındadır.
-            - Belirsiz noktalar ve kullanıcı onayı gerektiren kararlar ayrıca işaretlenmiştir.
+            - Her çalıştırmada yalnızca bir taslak proje incelenir.
+            - Proje raporları `raporlar/gemini/taslak/` altında proje bazında tutulur.
+            - Kaynak proje dosyaları değiştirilmez.
           add-paths: |
-            raporlar/gemini/son-inceleme.md
+            raporlar/gemini/taslak/
 
       - name: Publish workflow progress summary
         if: always()
@@ -142,7 +156,7 @@ jobs:
             echo "| Aşama | Sonuç |"
             echo "|---|---|"
             echo "| 1. Proje envanteri | ${INVENTORY_OUTCOME:-çalışmadı} |"
-            echo "| 2. Gemini CLI (gemini-2.5-flash) | ${GEMINI_OUTCOME:-çalışmadı} |"
+            echo "| 2. Gemini CLI (gemini-3.5-flash-lite; tek proje) | ${GEMINI_OUTCOME:-çalışmadı} |"
             echo "| 3. Rapor doğrulama | ${VALIDATE_OUTCOME:-çalışmadı} |"
             echo "| 4. PR oluşturma/güncelleme | ${PR_OUTCOME:-çalışmadı} |"
             echo
@@ -152,8 +166,10 @@ jobs:
               echo "**Durum:** Gemini çalıştı ancak rapor doğrulaması başarısız oldu."
             elif [[ "${PR_OUTCOME}" == "failure" ]]; then
               echo "**Durum:** Rapor doğrulandı ancak PR oluşturma/güncelleme aşaması başarısız oldu."
+            elif [[ "${{ steps.inventory.outputs.has_project }}" == "false" ]]; then
+              echo "**Durum:** İncelenmemiş taslak proje kalmadı; yeni Gemini çağrısı yapılmadı."
             elif [[ "${PR_OUTCOME}" == "success" ]]; then
-              echo "**Durum:** İnceleme ve PR aşamaları tamamlandı."
+              echo "**Durum:** Tek proje incelemesi ve PR aşamaları tamamlandı."
             else
               echo "**Durum:** İş akışı tamamlanamadı. Son başarılı aşama yukarıdaki tabloda görülebilir."
             fi
