@@ -65,3 +65,17 @@
 | Tarih | Eser | Yapılan işlem |
 |---|---|---|
 | 2026-12-13 | Her iki eser | İlk ortak kayıt iki sahiplik dosyasına ayrıldı; önceki yazar tercihleri korundu. |
+
+## Çalışma kaydı — 2026-12-14
+
+- **Run ID:** `20261214-2212-writing`
+- **İncelenen eserler:** Her iki eser (yalnızca README ve süreklilik kaydı düzeyinde).
+- **Kaynak README commit:** `main` HEAD `595d745bbe95578746447d95d8dcdcef43f2fc83`.
+- **Gölge Han README:** Git blob `4f31a6ef2351d05bf462f877591a1d3e035b2fd6`; SHA-256 `988bf07b19a2d0690f61174c078059fbe023eb740d44668b2ce13e910a275a37`.
+- **Bir Günlüğüne İnsan README:** Git blob `7291a2e285836f10f093aa7e6bf7bfcab5800adb`; SHA-256 `e0e4b1630dbe0cb365b81f39225591a592e42adfecbce3bfdb95a0843f2c198f`.
+- **Gemini raporu:** PR #3 dalı `automation/gemini-writing-review`, rapor `raporlar/gemini/yazarlik/golge-han-313.md`, blob `aab653d73ffaced50f63612f49ce7c90e7fe9efa`. PR #3 main'e birleştirilmemiştir; main'de Gemini raporu yoktur. Dal main'e göre 1 commit ileride ve 15 commit geridedir; rapor eski baz commit `b0e22c534e1abca21279fca6a775321eb82c60a8` üzerinden hazırlanmıştır.
+- **Gemini devir doğrulaması:** PR #3'teki Gölge Han state dosyası `last_chatgpt_handoff_id` alanını içermiyor; ikinci eser için Gemini raporu ve state dosyası bulunamadı. Bu nedenle mevcut devir 1'in tüketildiği doğrulanamadı; iki devir işaretçisi de artırılmadı.
+- **ChatGPT dalı:** Çalışma başında `automation/chatgpt-writing-review` bulunamadı; bu çalışmada main'den oluşturuldu.
+- **PR sonucu:** Bu kayıtlar için tek ChatGPT PR'ı açılacak; PR birleştirilmeyecek.
+- **Sıradaki adım:** Her iki eserin ilgili tam bölüm/metin dosyasını veya yeni bölüm alıntısını bekle. Gölge Han'da 6. bölüm “Yüzleşme” sonrasındaki güncel konum; diğer eserde başlangıç diyaloğunun son sürümü doğrulanmalı.
+- **Durum:** `partial` — README ve süreklilik devralındı; el yazması metinleri depoda bulunmadığından sahne/cümle düzeyinde editoryal inceleme yapılamadı.
