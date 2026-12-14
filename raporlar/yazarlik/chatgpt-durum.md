@@ -76,6 +76,6 @@
 - **Gemini raporu:** PR #3 dalı `automation/gemini-writing-review`, rapor `raporlar/gemini/yazarlik/golge-han-313.md`, blob `aab653d73ffaced50f63612f49ce7c90e7fe9efa`. PR #3 main'e birleştirilmemiştir; main'de Gemini raporu yoktur. Dal main'e göre 1 commit ileride ve 15 commit geridedir; rapor eski baz commit `b0e22c534e1abca21279fca6a775321eb82c60a8` üzerinden hazırlanmıştır.
 - **Gemini devir doğrulaması:** PR #3'teki Gölge Han state dosyası `last_chatgpt_handoff_id` alanını içermiyor; ikinci eser için Gemini raporu ve state dosyası bulunamadı. Bu nedenle mevcut devir 1'in tüketildiği doğrulanamadı; iki devir işaretçisi de artırılmadı.
 - **ChatGPT dalı:** Çalışma başında `automation/chatgpt-writing-review` bulunamadı; bu çalışmada main'den oluşturuldu.
-- **PR sonucu:** Bu kayıtlar için tek ChatGPT PR'ı açılacak; PR birleştirilmeyecek.
+- **PR sonucu:** Tek ChatGPT PR'ı #8 açıldı ve açık bırakıldı; birleştirilmedi.
 - **Sıradaki adım:** Her iki eserin ilgili tam bölüm/metin dosyasını veya yeni bölüm alıntısını bekle. Gölge Han'da 6. bölüm “Yüzleşme” sonrasındaki güncel konum; diğer eserde başlangıç diyaloğunun son sürümü doğrulanmalı.
 - **Durum:** `partial` — README ve süreklilik devralındı; el yazması metinleri depoda bulunmadığından sahne/cümle düzeyinde editoryal inceleme yapılamadı.
