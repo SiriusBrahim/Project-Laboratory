@@ -19,9 +19,7 @@ Bu depo, yazılım/ürün projeleri ile merkezi envanterde tanımlı edebî eser
 - ChatGPT denetimi Gemini PR #2'yi doğrudan inceleyebilir; ancak açık PR bulguları henüz main'e birleştirilmediyse bunları **PR önerisi / henüz onaylanmamış** olarak etiketle. Yalnızca main'e birleştirilmiş ve kullanıcıca onaylanmış planlar uygulama yetkisi verir.
 
 ## Yazarlık projeleri — kesin dosya sahipliği
-İki eser:
-- `golge-han-313`
-- `bir-gunlugune-insan-olsaydin`
+Eser envanteri: `raporlar/yazarlik/eser-envanteri.json`. Gemini her çalıştırmada bu JSON'dan eser listesini ve README yollarını dinamik okur; sabit iki eser varsayımı yapmaz. Kaynak README henüz main dalında değilse o eseri atlar ve bunu çalışma kaydında belirtir. Yazılım projelerini edebî eser olarak değerlendirme.
 
 İki AI aynı dosyaya yazmaz:
 - Gemini'nin tek yazma alanı: `raporlar/yazarlik/gemini-durum.md`, kendi `raporlar/gemini/yazarlik/` raporları ve `raporlar/gemini/yazarlik-state/` durum kayıtları.
