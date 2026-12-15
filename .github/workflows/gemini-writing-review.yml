@@ -204,7 +204,7 @@ jobs:
           settings: |
             {
               "model": {
-                "maxSessionTurns": 8
+                "maxSessionTurns": 20
               }
             }
           prompt: |-
