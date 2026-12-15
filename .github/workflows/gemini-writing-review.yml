@@ -353,9 +353,102 @@ jobs:
 
             Raporda tarih, eser, incelenen dosyalar, kanıt sınırı, önceki çalışmadan devralınan aşama, yeni bulgular ve sonraki küçük adımı belirt. Metin kanıtı yoksa satır/cümle düzeyinde eleştiri yapma. Durum dosyasında yalnızca bu eserin Gemini günlüğünü güncelle.
 
+      - name: Mistral fallback review
+        id: mistral
+        if: always() && steps.inventory.outputs.has_work == 'true' && steps.gemini.outcome == 'failure' && steps.gemini_retry_2.outcome == 'failure' && steps.gemini_retry_3.outcome == 'failure'
+        continue-on-error: true
+        shell: bash
+        env:
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          SLUG: ${{ steps.inventory.outputs.slug }}
+          README_PATH: ${{ steps.inventory.outputs.readme }}
+          REPORT_PATH: ${{ steps.inventory.outputs.report }}
+          HANDOFF_ID: ${{ steps.inventory.outputs.handoff_id || '0' }}
+        run: |
+          set -euo pipefail
+          if [[ -z "${MISTRAL_API_KEY:-}" ]]; then
+            echo "::error::MISTRAL_API_KEY secret tanımlı değil; yedek sağlayıcı çağrılamadı."
+            exit 1
+          fi
+          test -s "$README_PATH"
+          mkdir -p .mistral-context
+          prompt_file=".mistral-context/prompt.txt"
+          response_file=".mistral-context/response.json"
+          report_file=".mistral-context/report.md"
+          : > "$prompt_file"
+          append_context() {
+            local file="$1" limit="$2"
+            if [[ -f "$file" ]]; then
+              {
+                printf '\n\n===== DOSYA: %s =====\n' "$file"
+                head -c "$limit" "$file"
+                printf '\n===== DOSYA SONU =====\n'
+              } >> "$prompt_file"
+            fi
+          }
+          cat >> "$prompt_file" <<'PROMPT'
+          Türkçe, dikkatli ve eleştirel bir edebiyat editörü gibi çalış. Yalnızca seçilmiş eseri değerlendir. Yazarın kesin kararlarını koru; AI önerilerini kesin karar gibi sunma. Kaynaklar çelişirse çözüm uydurma. Tam metin yoksa bölüm/cümle düzeyinde eleştiri uydurma. Kullanıcının metnini gereksiz yere kısaltma. Gölge Han: 313 için Burhan'ın oda kaydı, zaman/mekân anormalliği ve 13.12 tarih sürekliliğini koru; kesin tarih uydurma ve 15 Kasım 2026 kullanma. Bir Günlüğüne İnsan Olsaydın? için 07:00–ertesi gün 07:00 çerçevesini koru; A. Turing/Atlas Turing ve Ada kesinleşmemiş fikirlerdir. Dünyanın Sonu için yalnızca kullanıcı tarafından verilen video sürelerini kullan; ilk perde 10 video ve 2:38 notunu koru. Cheri Cheri Lady için 1986, Louie–Lara–Elias aşk üçgeni ve yaklaşık 1000 kelimelik tek parça final hedefini koru. Şeytanın Laneti için yalnızca kaynakta bulunan çekirdek önermeyi kullan; lanet kuralları veya final uydurma.
+          Yalnızca aşağıdaki altı başlığı, tam olarak verilen adlarla ve sırasıyla kullan. Kanıtlanamayan bilgileri "doğrulanamadı" veya "bilinmiyor" olarak işaretle. Önceki rapor varsa ilerlemeyi devral; yeni kanıt olmadan aynı değerlendirmeyi tekrar etme. Kaynak dosyaları değiştirme; yalnızca hedef rapor içeriğini üret. Başka açıklama ekleme.
+          PROMPT
+          append_context "GEMINI.md" 30000
+          append_context "raporlar/yazarlik/gemini-durum.md" 25000
+          append_context ".gemini-writing-context/chatgpt-durum.md" 30000
+          append_context "$README_PATH" 70000
+          append_context "$REPORT_PATH" 50000
+          append_context ".gemini-writing-context/work-changes.patch" 50000
+          append_context ".gemini-writing-context/diff-truncated.txt" 1000
+          append_context "raporlar/gemini/yazarlik-state/$SLUG.json" 5000
+          cat >> "$prompt_file" <<'PROMPT'
+
+          ZORUNLU RAPOR BAŞLIKLARI:
+          ## 1. Eserin Mevcut Durumu
+          ## 2. Anlatı ve Yapı Değerlendirmesi
+          ## 3. Karakterler ve Süreklilik
+          ## 4. Dil, Üslup ve Atmosfer
+          ## 5. Açık Sorular ve Editoryal Riskler
+          ## 6. Önerilen Sonraki Çalışma
+          PROMPT
+          jq -n --arg prompt "$(cat "$prompt_file")" '{model:"mistral-small-latest",temperature:0.2,max_tokens:8192,stream:false,messages:[{role:"system",content:"You are a rigorous Turkish reviewer. Follow scope and evidence limits exactly. Return only the complete Markdown report."},{role:"user",content:$prompt}]}' > .mistral-context/request.json
+          success=false
+          for attempt in 1 2; do
+            http_code="$(curl -sS --connect-timeout 20 --max-time 240 -o "$response_file" -w '%{http_code}' -X POST 'https://api.mistral.ai/v1/chat/completions' -H "Authorization: Bearer $MISTRAL_API_KEY" -H 'Content-Type: application/json' --data-binary @.mistral-context/request.json || true)"
+            if [[ "$http_code" == "200" ]]; then success=true; break; fi
+            echo "::warning::Mistral API HTTP $http_code (deneme $attempt/2)."
+            if [[ "$attempt" == "1" && ( "$http_code" == "429" || "$http_code" =~ ^5[0-9][0-9]$ ) ]]; then sleep 50; else break; fi
+          done
+          if [[ "$success" != "true" ]]; then
+            jq -r '.message // .error.message // "Mistral API isteği başarısız oldu."' "$response_file" 2>/dev/null || true
+            exit 1
+          fi
+          finish_reason="$(jq -r '.choices[0].finish_reason // empty' "$response_file")"
+          if [[ "$finish_reason" != "stop" ]]; then
+            echo "::error::Mistral yanıtı tamamlanmadı (finish_reason=$finish_reason); eksik rapor kaydedilmeyecek."
+            exit 1
+          fi
+          jq -er '.choices[0].message.content | strings' "$response_file" > "$report_file"
+          test -s "$report_file"
+          for heading in \
+            "## 1. Eserin Mevcut Durumu" \
+            "## 2. Anlatı ve Yapı Değerlendirmesi" \
+            "## 3. Karakterler ve Süreklilik" \
+            "## 4. Dil, Üslup ve Atmosfer" \
+            "## 5. Açık Sorular ve Editoryal Riskler" \
+            "## 6. Önerilen Sonraki Çalışma"; do
+            grep -Fqx "$heading" "$report_file" || { echo "::error::Mistral raporunda zorunlu başlık eksik: $heading"; exit 1; }
+          done
+          mv "$report_file" "$REPORT_PATH"
+          echo "provider=mistral" >> "$GITHUB_OUTPUT"
+          echo "input_tokens=$(jq -r '.usage.prompt_tokens // 0' "$response_file")" >> "$GITHUB_OUTPUT"
+          echo "output_tokens=$(jq -r '.usage.completion_tokens // 0' "$response_file")" >> "$GITHUB_OUTPUT"
+          echo "::notice title=Mistral fallback::Gemini başarısız oldu; rapor Mistral ile üretildi ve altı başlık kontrolünden geçti."
+          {
+            echo
+            echo "### Mistral yedek inceleme kaydı — $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            echo "Gemini'nin üç denemesi başarısız olduğu için Mistral yedek sağlayıcı olarak kullanıldı. Eser: $SLUG; devir kimliği: $HANDOFF_ID."
+          } >> raporlar/yazarlik/gemini-durum.md
       - name: Validate report and persist consumed handoff
         id: validate
-        if: steps.inventory.outputs.has_work == 'true' && (steps.gemini.outcome == 'success' || steps.gemini_retry_2.outcome == 'success' || steps.gemini_retry_3.outcome == 'success')
+        if: steps.inventory.outputs.has_work == 'true' && (steps.gemini.outcome == 'success' || steps.gemini_retry_2.outcome == 'success' || steps.gemini_retry_3.outcome == 'success' || steps.mistral.outcome == 'success')
         shell: bash
         run: |
           set -euo pipefail
@@ -369,7 +462,7 @@ jobs:
           test -s raporlar/yazarlik/gemini-durum.md
           mkdir -p raporlar/gemini/yazarlik-state
           source_sha="$(sha256sum "${{ steps.inventory.outputs.readme }}" | cut -d ' ' -f1)"
-          jq -n --arg slug "$slug" --arg commit "$(git rev-parse HEAD)" --arg source_sha "$source_sha" --arg reviewed_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" --argjson handoff_id "$handoff_id" --arg run_id "$GITHUB_RUN_ID" --arg run_attempt "$GITHUB_RUN_ATTEMPT" '{work_slug:$slug,last_reviewed_commit:$commit,source_readme_sha256:$source_sha,last_reviewed_at:$reviewed_at,last_successful_run:$reviewed_at,last_chatgpt_handoff_id:$handoff_id,last_run_id:$run_id,last_run_attempt:$run_attempt,last_status:"success"}' > "raporlar/gemini/yazarlik-state/$slug.json"
+          jq -n --arg slug "$slug" --arg commit "$(git rev-parse HEAD)" --arg source_sha "$source_sha" --arg reviewed_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" --argjson handoff_id "$handoff_id" --arg run_id "$GITHUB_RUN_ID" --arg run_attempt "$GITHUB_RUN_ATTEMPT" --arg provider "${{ steps.mistral.outcome == 'success' && 'mistral' || 'gemini' }}" '{provider:$provider,work_slug:$slug,last_reviewed_commit:$commit,source_readme_sha256:$source_sha,last_reviewed_at:$reviewed_at,last_successful_run:$reviewed_at,last_chatgpt_handoff_id:$handoff_id,last_run_id:$run_id,last_run_attempt:$run_attempt,last_status:"success"}' > "raporlar/gemini/yazarlik-state/$slug.json"
 
       - name: Create or update the single Gemini writing PR
         id: pr
@@ -399,12 +492,15 @@ jobs:
           HAS_WORK: ${{ steps.inventory.outputs.has_work }}
           INVENTORY_OUTCOME: ${{ steps.inventory.outcome }}
           GEMINI_OUTCOME: ${{ (steps.gemini.outcome == 'success' || steps.gemini_retry_2.outcome == 'success' || steps.gemini_retry_3.outcome == 'success') && 'success' || (steps.gemini.outcome == 'failure' || steps.gemini_retry_2.outcome == 'failure' || steps.gemini_retry_3.outcome == 'failure') && 'failure' || 'skipped' }}
+          MISTRAL_OUTCOME: ${{ steps.mistral.outcome }}
+          REVIEW_OUTCOME: ${{ (steps.gemini.outcome == 'success' || steps.gemini_retry_2.outcome == 'success' || steps.gemini_retry_3.outcome == 'success' || steps.mistral.outcome == 'success') && 'success' || (steps.gemini.outcome == 'failure' || steps.gemini_retry_2.outcome == 'failure' || steps.gemini_retry_3.outcome == 'failure' || steps.mistral.outcome == 'failure') && 'failure' || 'skipped' }}
           VALIDATE_OUTCOME: ${{ steps.validate.outcome }}
+          MISTRAL_OUTCOME: ${{ steps.mistral.outcome }}
           PR_OUTCOME: ${{ steps.pr.outcome }}
         run: |
           set -euo pipefail
           mkdir -p .automation-run
-          if [[ "$INVENTORY_OUTCOME" == "failure" || "$GEMINI_OUTCOME" == "failure" || "$VALIDATE_OUTCOME" == "failure" ]]; then
+          if [[ "$INVENTORY_OUTCOME" == "failure" || "$REVIEW_OUTCOME" == "failure" || "$VALIDATE_OUTCOME" == "failure" ]]; then
             status="failed"
           elif [[ "$PR_OUTCOME" == "failure" ]]; then
             status="partial"
@@ -413,7 +509,7 @@ jobs:
           else
             status="no_change"
           fi
-          jq -n --arg workflow "gemini-writing-review" --arg status "$status" --arg run_id "$GITHUB_RUN_ID" --arg run_attempt "$GITHUB_RUN_ATTEMPT" --arg event "$GITHUB_EVENT_NAME" --arg created_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" --arg inventory "${INVENTORY_OUTCOME:-not_run}" --arg gemini "${GEMINI_OUTCOME:-not_run}" --arg validation "${VALIDATE_OUTCOME:-not_run}" --arg pr "${PR_OUTCOME:-not_run}" --arg slug "${{ steps.inventory.outputs.slug }}" --arg handoff "${{ steps.inventory.outputs.handoff_id }}" '{workflow:$workflow,status:$status,run_id:$run_id,run_attempt:$run_attempt,event:$event,created_at:$created_at,steps:{inventory:$inventory,gemini:$gemini,validation:$validation,pull_request:$pr},work_slug:$slug,handoff_id:$handoff}' > .automation-run/run.json
+          jq -n --arg workflow "gemini-writing-review" --arg status "$status" --arg run_id "$GITHUB_RUN_ID" --arg run_attempt "$GITHUB_RUN_ATTEMPT" --arg event "$GITHUB_EVENT_NAME" --arg created_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" --arg inventory "${INVENTORY_OUTCOME:-not_run}" --arg gemini "${GEMINI_OUTCOME:-not_run}" --arg mistral "${MISTRAL_OUTCOME:-not_run}" --arg review "${REVIEW_OUTCOME:-not_run}" --arg validation "${VALIDATE_OUTCOME:-not_run}" --arg pr "${PR_OUTCOME:-not_run}" --arg slug "${{ steps.inventory.outputs.slug }}" --arg handoff "${{ steps.inventory.outputs.handoff_id }}" '{workflow:$workflow,status:$status,run_id:$run_id,run_attempt:$run_attempt,event:$event,created_at:$created_at,steps:{inventory:$inventory,gemini:$gemini,mistral:$mistral,review:$review,validation:$validation,pull_request:$pr},work_slug:$slug,handoff_id:$handoff}' > .automation-run/run.json
           cat .automation-run/run.json
           echo "## Automation health: $status" >> "$GITHUB_STEP_SUMMARY"
           cat .automation-run/run.json >> "$GITHUB_STEP_SUMMARY"
