@@ -13,7 +13,7 @@ Bu depo, yazılım/ürün projeleri ile merkezi envanterde tanımlı edebî eser
 ## Yazılım projeleri
 - `projeler/aktif/`: Kaynak kod mevcutsa gerçek kod, mimari, test, güvenlik, veri bütünlüğü ve performans doğrulaması yap. Kod yoksa eksikliği kanıt olmadan varsayma.
 - `projeler/taslak/`: Kaynak kod denetimi yapıldığı iddiasında bulunma. Mimari tutarlılık, gereksinim netliği, teknik fizibilite, bağımlılıklar, lisans/maliyet riskleri, MVP kapsamı ve kabul kriterlerini değerlendir.
-- Taslak edebî eserler yazılım portföyüne dahil değildir. Gölge Han: 313 ve Bir Günlüğüne İnsan Olsaydın? yalnızca yazarlık iş akışında ele alınır.
+- Taslak edebî eserler yazılım portföyüne dahil değildir. Yazarlık iş akışının tek envanter kaynağı `raporlar/yazarlik/eser-envanteri.json` dosyasıdır; yalnızca bu dosyada listelenen eserleri ele al.
 - Gemini proje otomasyonu her çalışmada en fazla bir taslak yazılım projesini derinlemesine inceler. Öncelik: yeni commit/değişiklik, yarım kalan inceleme, kritik/engelli bulgu, en eski inceleme tarihi. Son yedi gün içinde incelenen ve değişmeyen projeyi yeniden derinlemesine tarama. Yeni değişiklik varsa yedi gün bekleme; değişiklik yoksa Gemini çağrısı yapma.
 - Proje raporlarını proje bazında tut: `raporlar/gemini/taslak/<proje-slug>.md`; durum kayıtlarını `raporlar/gemini/state/<proje-slug>.json` altında tut.
 - ChatGPT denetimi Gemini PR #2'yi doğrudan inceleyebilir; ancak açık PR bulguları henüz main'e birleştirilmediyse bunları **PR önerisi / henüz onaylanmamış** olarak etiketle. Yalnızca main'e birleştirilmiş ve kullanıcıca onaylanmış planlar uygulama yetkisi verir.
