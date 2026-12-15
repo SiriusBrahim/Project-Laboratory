@@ -461,9 +461,96 @@ jobs:
             - En küçük anlamlı sonraki adımı, beklenen çıktıyı ve tamamlanma ölçütünü belirt.
 
             Son kontrolde altı başlığın da bulunduğunu, öneri ile kanıtın karışmadığını ve raporun yalnızca hedef dosyaya yazıldığını doğrula.
+      - name: Mistral fallback review
+        id: mistral
+        if: always() && steps.inventory.outputs.has_project == 'true' && steps.gemini.outcome == 'failure' && steps.gemini_retry_2.outcome == 'failure' && steps.gemini_retry_3.outcome == 'failure'
+        continue-on-error: true
+        shell: bash
+        env:
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          SLUG: ${{ steps.inventory.outputs.slug }}
+          README_PATH: ${{ steps.inventory.outputs.readme }}
+          REPORT_PATH: ${{ steps.inventory.outputs.report }}
+          HANDOFF_ID: ${{ steps.inventory.outputs.handoff_id || '0' }}
+        run: |
+          set -euo pipefail
+          if [[ -z "${MISTRAL_API_KEY:-}" ]]; then
+            echo "::error::MISTRAL_API_KEY secret tanımlı değil; yedek sağlayıcı çağrılamadı."
+            exit 1
+          fi
+          test -s "$README_PATH"
+          mkdir -p .mistral-context
+          prompt_file=".mistral-context/prompt.txt"
+          response_file=".mistral-context/response.json"
+          report_file=".mistral-context/report.md"
+          : > "$prompt_file"
+          append_context() {
+            local file="$1" limit="$2"
+            if [[ -f "$file" ]]; then
+              {
+                printf '\n\n===== DOSYA: %s =====\n' "$file"
+                head -c "$limit" "$file"
+                printf '\n===== DOSYA SONU =====\n'
+              } >> "$prompt_file"
+            fi
+          }
+          cat >> "$prompt_file" <<'PROMPT'
+          Yalnızca seçilmiş yazılım/ürün taslağını incele. Yaratıcı eserler kapsam dışıdır. README dışında kod/test/uygulama durumunu doğrulanmış gibi yazma. Canlı web araştırması yapılmadıysa rakiplerin güncel özellikleri, fiyatları veya pazar durumu hakkında kesin iddia kurma. Öneri, doğrulanmış bilgi ve varsayımları ayır. Önceki rapordaki bulguları devral; yalnızca yeni kanıtla güncelle.
+          Yalnızca aşağıdaki altı başlığı, tam olarak verilen adlarla ve sırasıyla kullan. Kanıtlanamayan bilgileri "doğrulanamadı" veya "bilinmiyor" olarak işaretle. Önceki rapor varsa ilerlemeyi devral; yeni kanıt olmadan aynı değerlendirmeyi tekrar etme. Kaynak dosyaları değiştirme; yalnızca hedef rapor içeriğini üret. Başka açıklama ekleme.
+          PROMPT
+          append_context "GEMINI.md" 30000
+          append_context "$README_PATH" 70000
+          append_context "$REPORT_PATH" 50000
+          append_context ".gemini-context/project-changes.patch" 50000
+          append_context ".gemini-context/project-diff-truncated.txt" 1000
+          append_context "raporlar/gemini/state/$SLUG.json" 5000
+          cat >> "$prompt_file" <<'PROMPT'
+
+          ZORUNLU RAPOR BAŞLIKLARI:
+          ## 1. Teknik Mimari
+          ## 2. Yeni Teknolojiler ve Kullanılabilecek Araçlar
+          ## 3. Özellik Listesi ve Geliştirme Yol Haritası
+          ## 4. Rakip Uygulamalar ve Benzer Projeler
+          ## 5. Eksik Noktalar ve Potansiyel Sorunlar
+          ## 6. Geliştirmeye Hazır mı? (Hazırlık Skoru)
+          PROMPT
+          jq -n --arg prompt "$(cat "$prompt_file")" '{model:"mistral-small-latest",temperature:0.2,max_tokens:8192,stream:false,messages:[{role:"system",content:"You are a rigorous Turkish reviewer. Follow scope and evidence limits exactly. Return only the complete Markdown report."},{role:"user",content:$prompt}]}' > .mistral-context/request.json
+          success=false
+          for attempt in 1 2; do
+            http_code="$(curl -sS --connect-timeout 20 --max-time 240 -o "$response_file" -w '%{http_code}' -X POST 'https://api.mistral.ai/v1/chat/completions' -H "Authorization: Bearer $MISTRAL_API_KEY" -H 'Content-Type: application/json' --data-binary @.mistral-context/request.json || true)"
+            if [[ "$http_code" == "200" ]]; then success=true; break; fi
+            echo "::warning::Mistral API HTTP $http_code (deneme $attempt/2)."
+            if [[ "$attempt" == "1" && ( "$http_code" == "429" || "$http_code" =~ ^5[0-9][0-9]$ ) ]]; then sleep 50; else break; fi
+          done
+          if [[ "$success" != "true" ]]; then
+            jq -r '.message // .error.message // "Mistral API isteği başarısız oldu."' "$response_file" 2>/dev/null || true
+            exit 1
+          fi
+          finish_reason="$(jq -r '.choices[0].finish_reason // empty' "$response_file")"
+          if [[ "$finish_reason" != "stop" ]]; then
+            echo "::error::Mistral yanıtı tamamlanmadı (finish_reason=$finish_reason); eksik rapor kaydedilmeyecek."
+            exit 1
+          fi
+          jq -er '.choices[0].message.content | strings' "$response_file" > "$report_file"
+          test -s "$report_file"
+          for heading in \
+            "## 1. Teknik Mimari" \
+            "## 2. Yeni Teknolojiler ve Kullanılabilecek Araçlar" \
+            "## 3. Özellik Listesi ve Geliştirme Yol Haritası" \
+            "## 4. Rakip Uygulamalar ve Benzer Projeler" \
+            "## 5. Eksik Noktalar ve Potansiyel Sorunlar" \
+            "## 6. Geliştirmeye Hazır mı? (Hazırlık Skoru)"; do
+            grep -Fqx "$heading" "$report_file" || { echo "::error::Mistral raporunda zorunlu başlık eksik: $heading"; exit 1; }
+          done
+          mv "$report_file" "$REPORT_PATH"
+          echo "provider=mistral" >> "$GITHUB_OUTPUT"
+          echo "input_tokens=$(jq -r '.usage.prompt_tokens // 0' "$response_file")" >> "$GITHUB_OUTPUT"
+          echo "output_tokens=$(jq -r '.usage.completion_tokens // 0' "$response_file")" >> "$GITHUB_OUTPUT"
+          echo "::notice title=Mistral fallback::Gemini başarısız oldu; rapor Mistral ile üretildi ve altı başlık kontrolünden geçti."
+          
       - name: Validate generated review report
         id: validate
-        if: steps.inventory.outputs.has_project == 'true' && (steps.gemini.outcome == 'success' || steps.gemini_retry_2.outcome == 'success' || steps.gemini_retry_3.outcome == 'success')
+        if: steps.inventory.outputs.has_project == 'true' && (steps.gemini.outcome == 'success' || steps.gemini_retry_2.outcome == 'success' || steps.gemini_retry_3.outcome == 'success' || steps.mistral.outcome == 'success')
         shell: bash
         run: |
           set -euo pipefail
@@ -495,7 +582,8 @@ jobs:
             --arg reviewed_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
             --arg run_id "$GITHUB_RUN_ID" \
             --arg run_attempt "$GITHUB_RUN_ATTEMPT" \
-            '{project_slug:$slug,last_reviewed_commit:$commit,source_readme_sha256:$source_sha,last_reviewed_at:$reviewed_at,last_successful_run:$reviewed_at,last_run_id:$run_id,last_run_attempt:$run_attempt,last_status:"success"}' \
+            --arg provider "${{ steps.mistral.outcome == 'success' && 'mistral' || 'gemini' }}" \
+            '{provider:$provider,project_slug:$slug,last_reviewed_commit:$commit,source_readme_sha256:$source_sha,last_reviewed_at:$reviewed_at,last_successful_run:$reviewed_at,last_run_id:$run_id,last_run_attempt:$run_attempt,last_status:"success"}' \
             > "raporlar/gemini/state/${{ steps.inventory.outputs.slug }}.json"
           wc -l "$report"
 
@@ -528,12 +616,15 @@ jobs:
           HAS_PROJECT: ${{ steps.inventory.outputs.has_project }}
           INVENTORY_OUTCOME: ${{ steps.inventory.outcome }}
           GEMINI_OUTCOME: ${{ (steps.gemini.outcome == 'success' || steps.gemini_retry_2.outcome == 'success' || steps.gemini_retry_3.outcome == 'success') && 'success' || (steps.gemini.outcome == 'failure' || steps.gemini_retry_2.outcome == 'failure' || steps.gemini_retry_3.outcome == 'failure') && 'failure' || 'skipped' }}
+          MISTRAL_OUTCOME: ${{ steps.mistral.outcome }}
+          REVIEW_OUTCOME: ${{ (steps.gemini.outcome == 'success' || steps.gemini_retry_2.outcome == 'success' || steps.gemini_retry_3.outcome == 'success' || steps.mistral.outcome == 'success') && 'success' || (steps.gemini.outcome == 'failure' || steps.gemini_retry_2.outcome == 'failure' || steps.gemini_retry_3.outcome == 'failure' || steps.mistral.outcome == 'failure') && 'failure' || 'skipped' }}
           VALIDATE_OUTCOME: ${{ steps.validate.outcome }}
+          MISTRAL_OUTCOME: ${{ steps.mistral.outcome }}
           PR_OUTCOME: ${{ steps.pr.outcome }}
         run: |
           set -euo pipefail
           mkdir -p .automation-run
-          if [[ "$INVENTORY_OUTCOME" == "failure" || "$GEMINI_OUTCOME" == "failure" || "$VALIDATE_OUTCOME" == "failure" ]]; then
+          if [[ "$INVENTORY_OUTCOME" == "failure" || "$REVIEW_OUTCOME" == "failure" || "$VALIDATE_OUTCOME" == "failure" ]]; then
             status="failed"
           elif [[ "$PR_OUTCOME" == "failure" ]]; then
             status="partial"
@@ -542,7 +633,7 @@ jobs:
           else
             status="no_change"
           fi
-          jq -n --arg workflow "gemini-project-review" --arg status "$status" --arg run_id "$GITHUB_RUN_ID" --arg run_attempt "$GITHUB_RUN_ATTEMPT" --arg event "$GITHUB_EVENT_NAME" --arg created_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" --arg inventory "${INVENTORY_OUTCOME:-not_run}" --arg gemini "${GEMINI_OUTCOME:-not_run}" --arg validation "${VALIDATE_OUTCOME:-not_run}" --arg pr "${PR_OUTCOME:-not_run}" --arg slug "${{ steps.inventory.outputs.slug }}" '{workflow:$workflow,status:$status,run_id:$run_id,run_attempt:$run_attempt,event:$event,created_at:$created_at,steps:{inventory:$inventory,gemini:$gemini,validation:$validation,pull_request:$pr},project_slug:$slug}' > .automation-run/run.json
+          jq -n --arg workflow "gemini-project-review" --arg status "$status" --arg run_id "$GITHUB_RUN_ID" --arg run_attempt "$GITHUB_RUN_ATTEMPT" --arg event "$GITHUB_EVENT_NAME" --arg created_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" --arg inventory "${INVENTORY_OUTCOME:-not_run}" --arg gemini "${GEMINI_OUTCOME:-not_run}" --arg mistral "${MISTRAL_OUTCOME:-not_run}" --arg review "${REVIEW_OUTCOME:-not_run}" --arg validation "${VALIDATE_OUTCOME:-not_run}" --arg pr "${PR_OUTCOME:-not_run}" --arg slug "${{ steps.inventory.outputs.slug }}" '{workflow:$workflow,status:$status,run_id:$run_id,run_attempt:$run_attempt,event:$event,created_at:$created_at,steps:{inventory:$inventory,gemini:$gemini,mistral:$mistral,review:$review,validation:$validation,pull_request:$pr},project_slug:$slug}' > .automation-run/run.json
           cat .automation-run/run.json
           echo "## Automation health: $status" >> "$GITHUB_STEP_SUMMARY"
           cat .automation-run/run.json >> "$GITHUB_STEP_SUMMARY"
@@ -572,8 +663,9 @@ jobs:
             echo "|---|---|"
             echo "| 1. Proje envanteri | ${INVENTORY_OUTCOME:-çalışmadı} |"
             echo "| 2. Gemini CLI (gemini-3.5-flash-lite; tek proje) | ${GEMINI_OUTCOME:-çalışmadı} |"
-            echo "| 3. Rapor doğrulama | ${VALIDATE_OUTCOME:-çalışmadı} |"
-            echo "| 4. PR oluşturma/güncelleme | ${PR_OUTCOME:-çalışmadı} |"
+            echo "| 3. Mistral yedek | ${MISTRAL_OUTCOME:-çalışmadı} |"
+            echo "| 4. Rapor doğrulama | ${VALIDATE_OUTCOME:-çalışmadı} |"
+            echo "| 5. PR oluşturma/güncelleme | ${PR_OUTCOME:-çalışmadı} |"
             echo
             if [[ "${GEMINI_OUTCOME}" == "failure" ]]; then
               echo "**Durum:** Gemini CLI aşamasında hata oluştu. Ayrıntı için yukarıdaki Gemini adımının loglarını inceleyin."
