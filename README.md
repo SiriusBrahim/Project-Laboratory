@@ -217,3 +217,7 @@ Bu eserler yazılım proje portföyüne dahil değildir. Ayrı yazım otomasyonu
 - **Şeytanın Laneti** — `projeler/taslak/seytanin-laneti/README.md`. “Şeytan” adlı korku kitabı etrafında gelişen hikâye ve senaryo uyarlaması.
 
 Vortex Drift ve İz Game tamamlanmış oyunlar olarak mevcut klasörlerinde korunur; taşınmaz veya silinmez.
+
+## Sabitlenen Sohbetlerden Aktarılan Ek Projeler
+
+Aralık 2026'da sabitlenen sohbetlerden aktarılan beş yazılım/sistem projesi ve dört yazılı eser için ayrıntılı kayıtlar [`EK-PROJELER-INDEKS.md`](EK-PROJELER-INDEKS.md) dosyasında listelenmiştir. Bu kayıtlar mevcut envanterle çakışmayacak ayrı klasörlere eklenmiştir; yazarlık otomasyonlarının kapsamı bu aktarımda değiştirilmemiştir.
