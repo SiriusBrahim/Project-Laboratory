@@ -1,0 +1,15 @@
+# AI Yazar Stüdyosu: Çift Yazar Sistemi & Literary OS
+
+- **Durum:** Aktif / Geliştirme ve Mimari Evrimi
+- **Kaynak Sohbetler:** `proje - ai yazar studio 1`, `proje - ai yazar studio 2`, `proje - AI Yazar Stüdyosu: Çift Yazar Sis...`
+- **İlişkili Proje:** `projeler/aktif/narrative-studio-pro/`
+- **Google Drive Kaynakları:**
+  - [LiteraryOS Klasörü](https://drive.google.com/drive/folders/1rmQb0nMjlk1jrdog8mtqaKIC1sFDdkT_)
+  - [LITERARY OS SINGULARITY MASTER v13](https://docs.google.com/document/d/1lbbMfKhbKukunEFDvU28bECzmLqiZl10OOif2l_HJ6E/edit?usp=drivesdk&ouid=112994991724438787769)
+  - [literary os (v6.2 React Prototipi)](https://docs.google.com/document/d/1Jv6qcmaU4R1xkTAkZ2Pylf8fLn78svN-hljoGukwHBU/edit?usp=drivesdk&ouid=112994991724438787769)
+
+## Sistem Mimarisi
+- **12 Aşamalı (Fixture 01–12) Üretim Hattı:** Hikâye DNA'sı, Karakter Sözleşmeleri, Evren Kuralları, Olay Örgüsü Mimarisi, Sahne Planlama, Çoklu Taslak Üretimi, Dinamik Yeniden Planlama ve Editoryal Tutarlılık Denetimi.
+- **Çift Yazar Sistemi (Double Writer):** Yaratıcı taslak üretimini üstlenen yazar personası ile mantık, tempo, alt metin ve gerilim dengesini denetleyen editör personasının eşzamanlı ve proaktif iş birliği.
+- **Çoklu Yapay Zekâ ve Yedekleme (Fallback):** Her aşama için bağımsız model seçimi (Gemini, Claude, Mistral, Qwen, yerel modeller) ve kota/API hatalarında otomatik yedek modele geçiş.
+- **Veri Bütünlüğü:** Ana olay örgüsü planı ile üretilen taslakların katı izolasyonu, çift katmanlı geçmiş takibi ve spoiler/çelişki önleme duvarı (Plot Firewall).
