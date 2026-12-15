@@ -179,7 +179,7 @@ jobs:
           echo "slug=$slug" >> "$GITHUB_OUTPUT"
           echo "report=$report" >> "$GITHUB_OUTPUT"
           echo "has_project=true" >> "$GITHUB_OUTPUT"
-          echo "::notice title=Review progress::2/3 - ${slug} projesi Gemini'ye gönderilecek"
+          echo "::notice title=Review progress::2/3 - ${slug} projesi Mistral'e gönderilecek"
 
       - name: Run Mistral API review
         id: mistral
@@ -265,7 +265,7 @@ jobs:
           echo "provider=mistral" >> "$GITHUB_OUTPUT"
           echo "input_tokens=$(jq -r '.usage.prompt_tokens // 0' "$response_file")" >> "$GITHUB_OUTPUT"
           echo "output_tokens=$(jq -r '.usage.completion_tokens // 0' "$response_file")" >> "$GITHUB_OUTPUT"
-          echo "::notice title=Mistral fallback::Gemini başarısız oldu; rapor Mistral ile üretildi ve altı başlık kontrolünden geçti."
+          echo "::notice title=Mistral fallback::Rapor Mistral API ile üretildi ve altı başlık kontrolünden geçti."
           
       - name: Validate generated review report
         id: validate
@@ -312,12 +312,12 @@ jobs:
         uses: peter-evans/create-pull-request@v7
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
-          commit-message: "docs: add Gemini project portfolio review"
+          commit-message: "docs: add Mistral project review"
           branch: automation/gemini-project-review
           delete-branch: false
-          title: "Gemini proje portföyü değerlendirmesi"
+          title: "Mistral proje değerlendirmesi"
           body: |-
-            Gemini CLI tarafından proje deposundaki belgeler incelenerek oluşturulan
+            Mistral API tarafından proje deposundaki belgeler incelenerek oluşturulan
             değerlendirme raporu.
 
             - Kaynak proje dosyaları değiştirilmemiştir.
