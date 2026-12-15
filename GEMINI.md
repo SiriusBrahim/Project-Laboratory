@@ -1,6 +1,6 @@
 # GEMINI.md — Ortak Proje ve Yazarlık Çalışma Kuralları
 
-Bu depo, yazılım/ürün projeleri ile iki edebî eserin planlama ve rapor kayıtlarını içerir. Gemini ve ChatGPT ayrı çalışma alanlarına ve açık dosya sahipliğine uyar.
+Bu depo, yazılım/ürün projeleri ile merkezi envanterde tanımlı edebî eserlerin planlama ve rapor kayıtlarını içerir. Gemini ve ChatGPT ayrı çalışma alanlarına ve açık dosya sahipliğine uyar.
 
 ## Ortak kurallar
 1. `main` dalına doğrudan yazma. Yalnızca kendi sabit çalışma dalını/PR'ını kullan; mevcut açık PR varsa aynı dalı devam ettir.
