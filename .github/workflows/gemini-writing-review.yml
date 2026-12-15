@@ -8,23 +8,6 @@ on:
         required: false
         default: false
         type: boolean
-  push:
-    branches:
-      - main
-    paths:
-      - .github/workflows/gemini-writing-review.yml
-      - GEMINI.md
-      - raporlar/yazarlik/gemini-durum.md
-      - raporlar/yazarlik/chatgpt-durum.md
-      - raporlar/yazarlik/eser-envanteri.json
-      - raporlar/gemini/yazarlik/**
-      - eserler/aktif/**
-      - eserler/taslak/**
-      - projeler/aktif/golge-han-313/**
-      - projeler/taslak/bir-gunlugune-insan-olsaydin/**
-      - projeler/taslak/dunyanin-sonu/**
-      - projeler/taslak/cheri-cheri-lady/**
-      - projeler/taslak/seytanin-laneti/**
   schedule:
     # Her gün tetiklenir; tarih kapısı iki günde bir çalıştırır.
     - cron: "0 18 * * *"
@@ -34,7 +17,7 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: gemini-review-shared
+  group: gemini-writing-review
   cancel-in-progress: false
 
 jobs:
