@@ -6,7 +6,7 @@ on:
       force_review:
         description: 'Test amacıyla, son 7 gün içinde incelenmiş olsa da tek bir taslak projeyi yeniden değerlendir'
         required: false
-        default: false
+        default: true
         type: boolean
   schedule:
     # Her gün 06:00 UTC = 09:00 Türkiye saati; ikinci günlük çağrı kota çakışmasını azaltmak için kaldırıldı.
