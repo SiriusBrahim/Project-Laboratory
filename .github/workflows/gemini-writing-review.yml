@@ -187,11 +187,11 @@ jobs:
           gemini_cli_version: latest
           gemini_model: 'gemini-3.5-flash-lite'
           # Gemini CLI retries transient model/API failures with exponential backoff.
-          # Up to ten CLI model attempts; workflow-level retries below handle failed CLI sessions.
+          # Five internal model attempts; workflow-level retries below handle failed CLI sessions.
           settings: |
             {
               "general": {
-                "maxAttempts": 10,
+                "maxAttempts": 5,
                 "retryFetchErrors": true
               },
               "model": {
@@ -248,11 +248,11 @@ jobs:
           gemini_cli_version: latest
           gemini_model: 'gemini-3.5-flash-lite'
           # Gemini CLI retries transient model/API failures with exponential backoff.
-          # Up to ten CLI model attempts; workflow-level retries below handle failed CLI sessions.
+          # Five internal model attempts; workflow-level retries below handle failed CLI sessions.
           settings: |
             {
               "general": {
-                "maxAttempts": 10,
+                "maxAttempts": 5,
                 "retryFetchErrors": true
               },
               "model": {
@@ -309,11 +309,11 @@ jobs:
           gemini_cli_version: latest
           gemini_model: 'gemini-3.5-flash-lite'
           # Gemini CLI retries transient model/API failures with exponential backoff.
-          # Up to ten CLI model attempts; workflow-level retries below handle failed CLI sessions.
+          # Five internal model attempts; workflow-level retries below handle failed CLI sessions.
           settings: |
             {
               "general": {
-                "maxAttempts": 10,
+                "maxAttempts": 5,
                 "retryFetchErrors": true
               },
               "model": {
