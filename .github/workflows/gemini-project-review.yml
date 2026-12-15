@@ -1,4 +1,4 @@
-name: Gemini Project Review
+name: Mistral Project Review
 
 on:
   workflow_dispatch:
@@ -17,7 +17,7 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: gemini-project-review
+  group: mistral-project-review
   cancel-in-progress: false
 
 jobs:
@@ -181,290 +181,9 @@ jobs:
           echo "has_project=true" >> "$GITHUB_OUTPUT"
           echo "::notice title=Review progress::2/3 - ${slug} projesi Gemini'ye gönderilecek"
 
-      - name: Run Gemini CLI review
-        id: gemini
-        continue-on-error: true
-        if: steps.inventory.outputs.has_project == 'true'
-        uses: google-github-actions/run-gemini-cli@v0.1.22
-        env:
-          GEMINI_CLI_TRUST_WORKSPACE: 'true'
-        with:
-          gemini_api_key: ${{ secrets.GEMINI_API_KEY }}
-          gemini_cli_version: latest
-          gemini_model: 'gemini-3.5-flash-lite'
-          # Gemini CLI retries transient model/API failures with exponential backoff.
-          # Five internal model attempts; workflow-level retries below handle failed CLI sessions.
-          settings: |
-            {
-              "general": {
-                "maxAttempts": 5,
-                "retryFetchErrors": true
-              },
-              "model": {
-                "maxSessionTurns": 20,
-                "requestTimeoutMs": 120000
-              }
-            }
-          prompt: |-
-            GEMINI.md kurallarına uy.
-            Bu çalıştırmada yalnızca aşağıda belirtilen tek yazılım/ürün taslak projesini incele. Kitap, hikâye, şiir, şarkı, Suno/BandLab üretimi ve diğer yaratıcı eserler bu iş akışının kapsamı dışındadır; bunlar ayrı yazım otomasyonuyla takip edilir.
-
-            Proje klasörü: projeler/taslak/${{ steps.inventory.outputs.slug }}/
-            Okunabilecek proje kaynak dosyası: ${{ steps.inventory.outputs.readme }}
-            Oluşturulacak rapor: ${{ steps.inventory.outputs.report }}
-
-            KATI KAPSAM SINIRLARI:
-            - GEMINI.md, belirtilen tek README.md, mevcutsa belirtilen Gemini raporunu ve .gemini-context/project-changes.patch dosyasını oku.
-            - .gemini-context/project-changes.patch dosyası son incelenen committen sonraki sınırlı Git farkıdır; yoksa yalnızca README ile ilk baz çizgisi incelemesi yap.
-            - .gemini-context/project-diff-truncated.txt varsa diff'in 50 KB bağlam sınırında kesildiğini belirt; eksik alanları tamamlanmış gibi sunma ve sonraki incelemeye bırak.
-            - Seçilen projeye ait önceki Gemini raporunu ve Gemini durum kaydını dikkate al; tamamlanan işleri, açık maddeleri ve son incelenen commit bilgisini koru.
-            - Aynı v0 analizini tekrar üretme. Yalnızca yeni kanıt, yeni commit veya önceki bulgunun eksik kaldığını gösteren somut gerekçe varsa yeniden değerlendir; gerekçeyi raporda belirt.
-            - Başka hiçbir proje klasörünü, README'yi, kodu veya proje dosyasını açma. Yalnızca yukarıda açıkça izin verilen seçilmiş proje README'si, önceki Gemini raporu ve proje diff'i kullanılabilir.
-            - Portföy taraması, diğer projelerle karşılaştırma veya çapraz proje önceliklendirmesi yapma.
-            - Bir Günlüğüne İnsan Olsaydın? ve Gölge Han: 313 yazım eserleridir; bunları yazılım taslağı olarak inceleme veya raporlama.
-            - Raporu yalnızca belirtilen dosyaya yaz. README, kod, workflow, durum kaydı veya başka dosyaları değiştirme.
-            - README'de bulunmayan uygulama durumunu, kodu, testleri, metrikleri, kullanıcı kararlarını veya özellikleri gerçekmiş gibi yazma.
-            - README dışı kanıt gerektiren her iddiayı "doğrulanamadı" olarak işaretle. Kod tabanının yokluğunu iddia etme; yalnızca kodun bu kapsamda incelenmediğini belirt.
-            - Canlı web araştırması yapmadıysan rakiplerin güncel özelliklerini, fiyatlarını veya pazar durumunu doğrulanmış gibi sunma.
-            - Öneri, doğrulanmış mevcut bilgi ve açık varsayımları birbirinden açıkça ayır.
-
-            TÜRKÇE RAPOR ŞABLONU — aşağıdaki altı başlığı aynı adlarla ve eksiksiz kullan:
-
-            Rapor başında inceleme tarihi, proje adı, kaynak README yolu, önceki baz commit (varsa), incelenen diff kapsamı ve bağlam sınırını belirt. Yalnızca README, önceki Gemini raporu ve diff ile doğrulanabilen iddiaları yaz; incelenmeyen kod alanlarını açıkça belirt.
-            Önceki Gemini raporu varsa kısa bir "Önceki incelemeden devralınan durum" alt bölümü ekle: önceki doğrulanmış bulgular, çözülenler, devam edenler ve bu çalışmada özellikle yeniden ele alınmayan konular.
-
-            ## 1. Teknik Mimari
-            - Belgelenen mevcut mimariyi özetle.
-            - Önerilen bileşenleri ve her bileşenin sorumluluğunu açıkla.
-            - Veri akışını, temel veri varlıklarını/ilişkilerini ve entegrasyon noktalarını öner.
-            - Ölçeklenebilirlik, güvenilirlik, güvenlik ve gözlemlenebilirlik risklerini değerlendir.
-            - Belgelenen gerçeklerle önerileri ayrı etiketle; teknoloji seçimlerini gerekçelendir.
-
-            ## 2. Yeni Teknolojiler ve Kullanılabilecek Araçlar
-            - Projeye gerçekten katkı sağlayabilecek SDK, kütüphane, standart ve servis kategorilerini değerlendir.
-            - Her öneri için kullanım amacı, alternatif, lisans/erişim veya maliyet-kota etkisi ve entegrasyon riski yaz.
-            - Güncel sürüm/fiyat/kota doğrulanmadıysa açıkça belirt; kesin güncel bilgi uydurma.
-            - Gereksiz teknoloji yığını şişirmesinden kaçın; ilk aşamada gerekli olmayanları ertele.
-
-            ## 3. Özellik Listesi ve Geliştirme Yol Haritası
-            - Özellikleri MVP, sonraki fazlar ve ileri seviye olarak önceliklendir.
-            - Her faz için somut teslim çıktısı ve kabul kriteri tanımla.
-            - Bağımlılıkları, teknik ön koşulları ve test/doğrulama yaklaşımını yaz.
-            - En küçük anlamlı ilk geliştirme dilimini belirt.
-
-            ## 4. Rakip Uygulamalar ve Benzer Projeler
-            - README'de adı geçen referansları doğru bağlamda sınıflandır.
-            - Her referansın proje ile örtüşen ve ayrışan yönlerini belirt; doğrulanmamış üstünlük iddiası kurma.
-            - Canlı araştırma yapılmadıysa bunu açıkça yaz ve güncel rekabet/pazar sonucu çıkarmama.
-            - İleride doğrulanması gereken rakip/alternatif araştırma sorularını listele.
-
-            ## 5. Eksik Noktalar ve Potansiyel Sorunlar
-            - Teknik, veri kalitesi, lisans/telif, gizlilik, güvenlik, maliyet, UX ve operasyon risklerini uygun olduğu ölçüde değerlendir.
-            - Her risk için olasılık/etki (Düşük-Orta-Yüksek), azaltma önerisi ve doğrulama ihtiyacını yaz.
-            - Bilinmeyenleri, harici bağımlılıkları ve kullanıcıdan yanıt bekleyen soruları listele.
-            - README dışından doğrulanamayan hususları kesin eksiklik gibi sunma.
-
-            ## 6. Geliştirmeye Hazır mı? (Hazırlık Skoru)
-            - Tek karar ver: Hazır / Kısmen Hazır / Ön Araştırma Gerekli.
-            - 0-100 arası gerekçeli hazırlık skoru ver; puanın ölçütlerini (kapsam, teknik netlik, veri/bağımlılıklar, uygulanabilirlik) açıkla.
-            - Kararın nedenini ve kararı değiştirecek eksik kanıtları yaz.
-            - En küçük anlamlı sonraki adımı, beklenen çıktıyı ve tamamlanma ölçütünü belirt.
-
-            Son kontrolde altı başlığın da bulunduğunu, öneri ile kanıtın karışmadığını ve raporun yalnızca hedef dosyaya yazıldığını doğrula.
-      - name: Wait before Gemini retry (attempt 2)
-        if: always() && steps.gemini.outcome == 'failure'
-        shell: bash
-        run: sleep 65
-
-      - name: Retry Gemini review (attempt 2)
-        id: gemini_retry_2
-        continue-on-error: true
-        if: always() && steps.gemini.outcome == 'failure'
-        uses: google-github-actions/run-gemini-cli@v0.1.22
-        env:
-          GEMINI_CLI_TRUST_WORKSPACE: 'true'
-        with:
-          gemini_api_key: ${{ secrets.GEMINI_API_KEY }}
-          gemini_cli_version: latest
-          gemini_model: 'gemini-3.5-flash-lite'
-          # Gemini CLI retries transient model/API failures with exponential backoff.
-          # Five internal model attempts; workflow-level retries below handle failed CLI sessions.
-          settings: |
-            {
-              "general": {
-                "maxAttempts": 5,
-                "retryFetchErrors": true
-              },
-              "model": {
-                "maxSessionTurns": 20,
-                "requestTimeoutMs": 120000
-              }
-            }
-          prompt: |-
-            GEMINI.md kurallarına uy.
-            Bu çalıştırmada yalnızca aşağıda belirtilen tek yazılım/ürün taslak projesini incele. Kitap, hikâye, şiir, şarkı, Suno/BandLab üretimi ve diğer yaratıcı eserler bu iş akışının kapsamı dışındadır; bunlar ayrı yazım otomasyonuyla takip edilir.
-
-            Proje klasörü: projeler/taslak/${{ steps.inventory.outputs.slug }}/
-            Okunabilecek proje kaynak dosyası: ${{ steps.inventory.outputs.readme }}
-            Oluşturulacak rapor: ${{ steps.inventory.outputs.report }}
-
-            KATI KAPSAM SINIRLARI:
-            - GEMINI.md, belirtilen tek README.md, mevcutsa belirtilen Gemini raporunu ve .gemini-context/project-changes.patch dosyasını oku.
-            - .gemini-context/project-changes.patch dosyası son incelenen committen sonraki sınırlı Git farkıdır; yoksa yalnızca README ile ilk baz çizgisi incelemesi yap.
-            - .gemini-context/project-diff-truncated.txt varsa diff'in 50 KB bağlam sınırında kesildiğini belirt; eksik alanları tamamlanmış gibi sunma ve sonraki incelemeye bırak.
-            - Seçilen projeye ait önceki Gemini raporunu ve Gemini durum kaydını dikkate al; tamamlanan işleri, açık maddeleri ve son incelenen commit bilgisini koru.
-            - Aynı v0 analizini tekrar üretme. Yalnızca yeni kanıt, yeni commit veya önceki bulgunun eksik kaldığını gösteren somut gerekçe varsa yeniden değerlendir; gerekçeyi raporda belirt.
-            - Başka hiçbir proje klasörünü, README'yi, kodu veya proje dosyasını açma. Yalnızca yukarıda açıkça izin verilen seçilmiş proje README'si, önceki Gemini raporu ve proje diff'i kullanılabilir.
-            - Portföy taraması, diğer projelerle karşılaştırma veya çapraz proje önceliklendirmesi yapma.
-            - Bir Günlüğüne İnsan Olsaydın? ve Gölge Han: 313 yazım eserleridir; bunları yazılım taslağı olarak inceleme veya raporlama.
-            - Raporu yalnızca belirtilen dosyaya yaz. README, kod, workflow, durum kaydı veya başka dosyaları değiştirme.
-            - README'de bulunmayan uygulama durumunu, kodu, testleri, metrikleri, kullanıcı kararlarını veya özellikleri gerçekmiş gibi yazma.
-            - README dışı kanıt gerektiren her iddiayı "doğrulanamadı" olarak işaretle. Kod tabanının yokluğunu iddia etme; yalnızca kodun bu kapsamda incelenmediğini belirt.
-            - Canlı web araştırması yapmadıysan rakiplerin güncel özelliklerini, fiyatlarını veya pazar durumunu doğrulanmış gibi sunma.
-            - Öneri, doğrulanmış mevcut bilgi ve açık varsayımları birbirinden açıkça ayır.
-
-            TÜRKÇE RAPOR ŞABLONU — aşağıdaki altı başlığı aynı adlarla ve eksiksiz kullan:
-
-            Rapor başında inceleme tarihi, proje adı, kaynak README yolu, önceki baz commit (varsa), incelenen diff kapsamı ve bağlam sınırını belirt. Yalnızca README, önceki Gemini raporu ve diff ile doğrulanabilen iddiaları yaz; incelenmeyen kod alanlarını açıkça belirt.
-            Önceki Gemini raporu varsa kısa bir "Önceki incelemeden devralınan durum" alt bölümü ekle: önceki doğrulanmış bulgular, çözülenler, devam edenler ve bu çalışmada özellikle yeniden ele alınmayan konular.
-
-            ## 1. Teknik Mimari
-            - Belgelenen mevcut mimariyi özetle.
-            - Önerilen bileşenleri ve her bileşenin sorumluluğunu açıkla.
-            - Veri akışını, temel veri varlıklarını/ilişkilerini ve entegrasyon noktalarını öner.
-            - Ölçeklenebilirlik, güvenilirlik, güvenlik ve gözlemlenebilirlik risklerini değerlendir.
-            - Belgelenen gerçeklerle önerileri ayrı etiketle; teknoloji seçimlerini gerekçelendir.
-
-            ## 2. Yeni Teknolojiler ve Kullanılabilecek Araçlar
-            - Projeye gerçekten katkı sağlayabilecek SDK, kütüphane, standart ve servis kategorilerini değerlendir.
-            - Her öneri için kullanım amacı, alternatif, lisans/erişim veya maliyet-kota etkisi ve entegrasyon riski yaz.
-            - Güncel sürüm/fiyat/kota doğrulanmadıysa açıkça belirt; kesin güncel bilgi uydurma.
-            - Gereksiz teknoloji yığını şişirmesinden kaçın; ilk aşamada gerekli olmayanları ertele.
-
-            ## 3. Özellik Listesi ve Geliştirme Yol Haritası
-            - Özellikleri MVP, sonraki fazlar ve ileri seviye olarak önceliklendir.
-            - Her faz için somut teslim çıktısı ve kabul kriteri tanımla.
-            - Bağımlılıkları, teknik ön koşulları ve test/doğrulama yaklaşımını yaz.
-            - En küçük anlamlı ilk geliştirme dilimini belirt.
-
-            ## 4. Rakip Uygulamalar ve Benzer Projeler
-            - README'de adı geçen referansları doğru bağlamda sınıflandır.
-            - Her referansın proje ile örtüşen ve ayrışan yönlerini belirt; doğrulanmamış üstünlük iddiası kurma.
-            - Canlı araştırma yapılmadıysa bunu açıkça yaz ve güncel rekabet/pazar sonucu çıkarmama.
-            - İleride doğrulanması gereken rakip/alternatif araştırma sorularını listele.
-
-            ## 5. Eksik Noktalar ve Potansiyel Sorunlar
-            - Teknik, veri kalitesi, lisans/telif, gizlilik, güvenlik, maliyet, UX ve operasyon risklerini uygun olduğu ölçüde değerlendir.
-            - Her risk için olasılık/etki (Düşük-Orta-Yüksek), azaltma önerisi ve doğrulama ihtiyacını yaz.
-            - Bilinmeyenleri, harici bağımlılıkları ve kullanıcıdan yanıt bekleyen soruları listele.
-            - README dışından doğrulanamayan hususları kesin eksiklik gibi sunma.
-
-            ## 6. Geliştirmeye Hazır mı? (Hazırlık Skoru)
-            - Tek karar ver: Hazır / Kısmen Hazır / Ön Araştırma Gerekli.
-            - 0-100 arası gerekçeli hazırlık skoru ver; puanın ölçütlerini (kapsam, teknik netlik, veri/bağımlılıklar, uygulanabilirlik) açıkla.
-            - Kararın nedenini ve kararı değiştirecek eksik kanıtları yaz.
-            - En küçük anlamlı sonraki adımı, beklenen çıktıyı ve tamamlanma ölçütünü belirt.
-
-            Son kontrolde altı başlığın da bulunduğunu, öneri ile kanıtın karışmadığını ve raporun yalnızca hedef dosyaya yazıldığını doğrula.
-      - name: Wait before Gemini retry (attempt 3)
-        if: always() && steps.gemini.outcome == 'failure' && steps.gemini_retry_2.outcome == 'failure'
-        shell: bash
-        run: sleep 90
-
-      - name: Retry Gemini review (attempt 3)
-        id: gemini_retry_3
-        continue-on-error: true
-        if: always() && steps.gemini.outcome == 'failure' && steps.gemini_retry_2.outcome == 'failure'
-        uses: google-github-actions/run-gemini-cli@v0.1.22
-        env:
-          GEMINI_CLI_TRUST_WORKSPACE: 'true'
-        with:
-          gemini_api_key: ${{ secrets.GEMINI_API_KEY }}
-          gemini_cli_version: latest
-          gemini_model: 'gemini-3.5-flash-lite'
-          # Gemini CLI retries transient model/API failures with exponential backoff.
-          # Five internal model attempts; workflow-level retries below handle failed CLI sessions.
-          settings: |
-            {
-              "general": {
-                "maxAttempts": 5,
-                "retryFetchErrors": true
-              },
-              "model": {
-                "maxSessionTurns": 20,
-                "requestTimeoutMs": 120000
-              }
-            }
-          prompt: |-
-            GEMINI.md kurallarına uy.
-            Bu çalıştırmada yalnızca aşağıda belirtilen tek yazılım/ürün taslak projesini incele. Kitap, hikâye, şiir, şarkı, Suno/BandLab üretimi ve diğer yaratıcı eserler bu iş akışının kapsamı dışındadır; bunlar ayrı yazım otomasyonuyla takip edilir.
-
-            Proje klasörü: projeler/taslak/${{ steps.inventory.outputs.slug }}/
-            Okunabilecek proje kaynak dosyası: ${{ steps.inventory.outputs.readme }}
-            Oluşturulacak rapor: ${{ steps.inventory.outputs.report }}
-
-            KATI KAPSAM SINIRLARI:
-            - GEMINI.md, belirtilen tek README.md, mevcutsa belirtilen Gemini raporunu ve .gemini-context/project-changes.patch dosyasını oku.
-            - .gemini-context/project-changes.patch dosyası son incelenen committen sonraki sınırlı Git farkıdır; yoksa yalnızca README ile ilk baz çizgisi incelemesi yap.
-            - .gemini-context/project-diff-truncated.txt varsa diff'in 50 KB bağlam sınırında kesildiğini belirt; eksik alanları tamamlanmış gibi sunma ve sonraki incelemeye bırak.
-            - Seçilen projeye ait önceki Gemini raporunu ve Gemini durum kaydını dikkate al; tamamlanan işleri, açık maddeleri ve son incelenen commit bilgisini koru.
-            - Aynı v0 analizini tekrar üretme. Yalnızca yeni kanıt, yeni commit veya önceki bulgunun eksik kaldığını gösteren somut gerekçe varsa yeniden değerlendir; gerekçeyi raporda belirt.
-            - Başka hiçbir proje klasörünü, README'yi, kodu veya proje dosyasını açma. Yalnızca yukarıda açıkça izin verilen seçilmiş proje README'si, önceki Gemini raporu ve proje diff'i kullanılabilir.
-            - Portföy taraması, diğer projelerle karşılaştırma veya çapraz proje önceliklendirmesi yapma.
-            - Bir Günlüğüne İnsan Olsaydın? ve Gölge Han: 313 yazım eserleridir; bunları yazılım taslağı olarak inceleme veya raporlama.
-            - Raporu yalnızca belirtilen dosyaya yaz. README, kod, workflow, durum kaydı veya başka dosyaları değiştirme.
-            - README'de bulunmayan uygulama durumunu, kodu, testleri, metrikleri, kullanıcı kararlarını veya özellikleri gerçekmiş gibi yazma.
-            - README dışı kanıt gerektiren her iddiayı "doğrulanamadı" olarak işaretle. Kod tabanının yokluğunu iddia etme; yalnızca kodun bu kapsamda incelenmediğini belirt.
-            - Canlı web araştırması yapmadıysan rakiplerin güncel özelliklerini, fiyatlarını veya pazar durumunu doğrulanmış gibi sunma.
-            - Öneri, doğrulanmış mevcut bilgi ve açık varsayımları birbirinden açıkça ayır.
-
-            TÜRKÇE RAPOR ŞABLONU — aşağıdaki altı başlığı aynı adlarla ve eksiksiz kullan:
-
-            Rapor başında inceleme tarihi, proje adı, kaynak README yolu, önceki baz commit (varsa), incelenen diff kapsamı ve bağlam sınırını belirt. Yalnızca README, önceki Gemini raporu ve diff ile doğrulanabilen iddiaları yaz; incelenmeyen kod alanlarını açıkça belirt.
-            Önceki Gemini raporu varsa kısa bir "Önceki incelemeden devralınan durum" alt bölümü ekle: önceki doğrulanmış bulgular, çözülenler, devam edenler ve bu çalışmada özellikle yeniden ele alınmayan konular.
-
-            ## 1. Teknik Mimari
-            - Belgelenen mevcut mimariyi özetle.
-            - Önerilen bileşenleri ve her bileşenin sorumluluğunu açıkla.
-            - Veri akışını, temel veri varlıklarını/ilişkilerini ve entegrasyon noktalarını öner.
-            - Ölçeklenebilirlik, güvenilirlik, güvenlik ve gözlemlenebilirlik risklerini değerlendir.
-            - Belgelenen gerçeklerle önerileri ayrı etiketle; teknoloji seçimlerini gerekçelendir.
-
-            ## 2. Yeni Teknolojiler ve Kullanılabilecek Araçlar
-            - Projeye gerçekten katkı sağlayabilecek SDK, kütüphane, standart ve servis kategorilerini değerlendir.
-            - Her öneri için kullanım amacı, alternatif, lisans/erişim veya maliyet-kota etkisi ve entegrasyon riski yaz.
-            - Güncel sürüm/fiyat/kota doğrulanmadıysa açıkça belirt; kesin güncel bilgi uydurma.
-            - Gereksiz teknoloji yığını şişirmesinden kaçın; ilk aşamada gerekli olmayanları ertele.
-
-            ## 3. Özellik Listesi ve Geliştirme Yol Haritası
-            - Özellikleri MVP, sonraki fazlar ve ileri seviye olarak önceliklendir.
-            - Her faz için somut teslim çıktısı ve kabul kriteri tanımla.
-            - Bağımlılıkları, teknik ön koşulları ve test/doğrulama yaklaşımını yaz.
-            - En küçük anlamlı ilk geliştirme dilimini belirt.
-
-            ## 4. Rakip Uygulamalar ve Benzer Projeler
-            - README'de adı geçen referansları doğru bağlamda sınıflandır.
-            - Her referansın proje ile örtüşen ve ayrışan yönlerini belirt; doğrulanmamış üstünlük iddiası kurma.
-            - Canlı araştırma yapılmadıysa bunu açıkça yaz ve güncel rekabet/pazar sonucu çıkarmama.
-            - İleride doğrulanması gereken rakip/alternatif araştırma sorularını listele.
-
-            ## 5. Eksik Noktalar ve Potansiyel Sorunlar
-            - Teknik, veri kalitesi, lisans/telif, gizlilik, güvenlik, maliyet, UX ve operasyon risklerini uygun olduğu ölçüde değerlendir.
-            - Her risk için olasılık/etki (Düşük-Orta-Yüksek), azaltma önerisi ve doğrulama ihtiyacını yaz.
-            - Bilinmeyenleri, harici bağımlılıkları ve kullanıcıdan yanıt bekleyen soruları listele.
-            - README dışından doğrulanamayan hususları kesin eksiklik gibi sunma.
-
-            ## 6. Geliştirmeye Hazır mı? (Hazırlık Skoru)
-            - Tek karar ver: Hazır / Kısmen Hazır / Ön Araştırma Gerekli.
-            - 0-100 arası gerekçeli hazırlık skoru ver; puanın ölçütlerini (kapsam, teknik netlik, veri/bağımlılıklar, uygulanabilirlik) açıkla.
-            - Kararın nedenini ve kararı değiştirecek eksik kanıtları yaz.
-            - En küçük anlamlı sonraki adımı, beklenen çıktıyı ve tamamlanma ölçütünü belirt.
-
-            Son kontrolde altı başlığın da bulunduğunu, öneri ile kanıtın karışmadığını ve raporun yalnızca hedef dosyaya yazıldığını doğrula.
-      - name: Mistral fallback review
+      - name: Run Mistral API review
         id: mistral
-        if: always() && steps.inventory.outputs.has_project == 'true' && steps.gemini.outcome == 'failure' && steps.gemini_retry_2.outcome == 'failure' && steps.gemini_retry_3.outcome == 'failure'
-        continue-on-error: true
+        if: steps.inventory.outputs.has_project == 'true'
         shell: bash
         env:
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
@@ -550,7 +269,7 @@ jobs:
           
       - name: Validate generated review report
         id: validate
-        if: steps.inventory.outputs.has_project == 'true' && (steps.gemini.outcome == 'success' || steps.gemini_retry_2.outcome == 'success' || steps.gemini_retry_3.outcome == 'success' || steps.mistral.outcome == 'success')
+        if: steps.inventory.outputs.has_project == 'true' && steps.mistral.outcome == 'success'
         shell: bash
         run: |
           set -euo pipefail
@@ -582,7 +301,7 @@ jobs:
             --arg reviewed_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
             --arg run_id "$GITHUB_RUN_ID" \
             --arg run_attempt "$GITHUB_RUN_ATTEMPT" \
-            --arg provider "${{ steps.mistral.outcome == 'success' && 'mistral' || 'gemini' }}" \
+            --arg provider "mistral" \
             '{provider:$provider,project_slug:$slug,last_reviewed_commit:$commit,source_readme_sha256:$source_sha,last_reviewed_at:$reviewed_at,last_successful_run:$reviewed_at,last_run_id:$run_id,last_run_attempt:$run_attempt,last_status:"success"}' \
             > "raporlar/gemini/state/${{ steps.inventory.outputs.slug }}.json"
           wc -l "$report"
@@ -609,80 +328,31 @@ jobs:
             raporlar/gemini/taslak/
             raporlar/gemini/state/
 
-      - name: Record automation run health
+      - name: Publish Mistral run summary
         if: always()
         shell: bash
         env:
-          HAS_PROJECT: ${{ steps.inventory.outputs.has_project }}
-          INVENTORY_OUTCOME: ${{ steps.inventory.outcome }}
-          GEMINI_OUTCOME: ${{ (steps.gemini.outcome == 'success' || steps.gemini_retry_2.outcome == 'success' || steps.gemini_retry_3.outcome == 'success') && 'success' || (steps.gemini.outcome == 'failure' || steps.gemini_retry_2.outcome == 'failure' || steps.gemini_retry_3.outcome == 'failure') && 'failure' || 'skipped' }}
-          MISTRAL_OUTCOME: ${{ steps.mistral.outcome }}
-          REVIEW_OUTCOME: ${{ (steps.gemini.outcome == 'success' || steps.gemini_retry_2.outcome == 'success' || steps.gemini_retry_3.outcome == 'success' || steps.mistral.outcome == 'success') && 'success' || (steps.gemini.outcome == 'failure' || steps.gemini_retry_2.outcome == 'failure' || steps.gemini_retry_3.outcome == 'failure' || steps.mistral.outcome == 'failure') && 'failure' || 'skipped' }}
-          VALIDATE_OUTCOME: ${{ steps.validate.outcome }}
-          PR_OUTCOME: ${{ steps.pr.outcome }}
-        run: |
-          set -euo pipefail
-          mkdir -p .automation-run
-          if [[ "$INVENTORY_OUTCOME" == "failure" || "$REVIEW_OUTCOME" == "failure" || "$VALIDATE_OUTCOME" == "failure" ]]; then
-            status="failed"
-          elif [[ "$PR_OUTCOME" == "failure" ]]; then
-            status="partial"
-          elif [[ "$HAS_PROJECT" == "true" ]]; then
-            status="success"
-          else
-            status="no_change"
-          fi
-          jq -n --arg workflow "gemini-project-review" --arg status "$status" --arg run_id "$GITHUB_RUN_ID" --arg run_attempt "$GITHUB_RUN_ATTEMPT" --arg event "$GITHUB_EVENT_NAME" --arg created_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" --arg inventory "${INVENTORY_OUTCOME:-not_run}" --arg gemini "${GEMINI_OUTCOME:-not_run}" --arg mistral "${MISTRAL_OUTCOME:-not_run}" --arg review "${REVIEW_OUTCOME:-not_run}" --arg validation "${VALIDATE_OUTCOME:-not_run}" --arg pr "${PR_OUTCOME:-not_run}" --arg slug "${{ steps.inventory.outputs.slug }}" '{workflow:$workflow,status:$status,run_id:$run_id,run_attempt:$run_attempt,event:$event,created_at:$created_at,steps:{inventory:$inventory,gemini:$gemini,mistral:$mistral,review:$review,validation:$validation,pull_request:$pr},project_slug:$slug}' > .automation-run/run.json
-          cat .automation-run/run.json
-          echo "## Automation health: $status" >> "$GITHUB_STEP_SUMMARY"
-          cat .automation-run/run.json >> "$GITHUB_STEP_SUMMARY"
-
-      - name: Upload automation run record
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: gemini-project-run-${{ github.run_id }}-${{ github.run_attempt }}
-          path: .automation-run/run.json
-          if-no-files-found: error
-          retention-days: 90
-
-      - name: Publish workflow progress summary
-        if: always()
-        shell: bash
-        env:
-          INVENTORY_OUTCOME: ${{ steps.inventory.outcome }}
-          GEMINI_OUTCOME: ${{ (steps.gemini.outcome == 'success' || steps.gemini_retry_2.outcome == 'success' || steps.gemini_retry_3.outcome == 'success') && 'success' || (steps.gemini.outcome == 'failure' || steps.gemini_retry_2.outcome == 'failure' || steps.gemini_retry_3.outcome == 'failure') && 'failure' || 'skipped' }}
-          VALIDATE_OUTCOME: ${{ steps.validate.outcome }}
-          MISTRAL_OUTCOME: ${{ steps.mistral.outcome }}
-          PR_OUTCOME: ${{ steps.pr.outcome }}
+          INVENTORY: ${{ steps.inventory.outcome }}
+          MISTRAL: ${{ steps.mistral.outcome }}
+          VALIDATION: ${{ steps.validate.outcome }}
+          PR: ${{ steps.pr.outcome }}
+          PROJECT: ${{ steps.inventory.outputs.slug }}
+          MODEL: ${{ steps.mistral.outputs.model }}
+          INPUT_TOKENS: ${{ steps.mistral.outputs.input_tokens }}
+          OUTPUT_TOKENS: ${{ steps.mistral.outputs.output_tokens }}
         run: |
           {
-            echo "# Gemini proje incelemesi — çalışma özeti"
+            echo "# Mistral Project Review"
             echo
             echo "| Aşama | Sonuç |"
             echo "|---|---|"
-            echo "| 1. Proje envanteri | ${INVENTORY_OUTCOME:-çalışmadı} |"
-            echo "| 2. Gemini CLI (gemini-3.5-flash-lite; tek proje) | ${GEMINI_OUTCOME:-çalışmadı} |"
-            echo "| 3. Mistral yedek | ${MISTRAL_OUTCOME:-çalışmadı} |"
-            echo "| 4. Rapor doğrulama | ${VALIDATE_OUTCOME:-çalışmadı} |"
-            echo "| 5. PR oluşturma/güncelleme | ${PR_OUTCOME:-çalışmadı} |"
+            echo "| Proje seçimi | ${INVENTORY:-skipped} |"
+            echo "| Mistral API | ${MISTRAL:-skipped} |"
+            echo "| Rapor doğrulama | ${VALIDATION:-skipped} |"
+            echo "| Pull Request | ${PR:-skipped} |"
             echo
-            if [[ "${GEMINI_OUTCOME}" == "failure" && "${MISTRAL_OUTCOME}" == "success" && "${VALIDATE_OUTCOME}" == "success" ]]; then
-              echo "**Durum:** Gemini denemeleri başarısız oldu; Mistral yedek incelemesi raporu üretti ve doğrulama başarıyla tamamlandı."
-            elif [[ "${GEMINI_OUTCOME}" == "failure" && "${MISTRAL_OUTCOME}" == "success" ]]; then
-              echo "**Durum:** Mistral raporu üretti ancak rapor doğrulaması başarısız oldu."
-            elif [[ "${GEMINI_OUTCOME}" == "failure" ]]; then
-              echo "**Durum:** Gemini CLI ve Mistral yedek aşamalarında sorun oluştu. Ayrıntılar ilgili adım loglarında."
-            elif [[ "${VALIDATE_OUTCOME}" == "failure" ]]; then
-              echo "**Durum:** Gemini çalıştı ancak rapor doğrulaması başarısız oldu."
-            elif [[ "${PR_OUTCOME}" == "failure" ]]; then
-              echo "**Durum:** Rapor doğrulandı ancak PR oluşturma/güncelleme aşaması başarısız oldu."
-            elif [[ "${{ steps.inventory.outputs.has_project }}" == "false" ]]; then
-              echo "**Durum:** İncelenmemiş taslak proje kalmadı; yeni Gemini çağrısı yapılmadı."
-            elif [[ "${PR_OUTCOME}" == "success" ]]; then
-              echo "**Durum:** Tek proje incelemesi ve PR aşamaları tamamlandı."
-            else
-              echo "**Durum:** İş akışı tamamlanamadı. Son başarılı aşama yukarıdaki tabloda görülebilir."
-            fi
+            echo "- Proje: ${PROJECT:-yok}"
+            echo "- Model: ${MODEL:-kullanılmadı}"
+            echo "- Girdi tokenı: ${INPUT_TOKENS:-0}"
+            echo "- Çıktı tokenı: ${OUTPUT_TOKENS:-0}"
           } >> "$GITHUB_STEP_SUMMARY"
-
