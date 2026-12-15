@@ -560,7 +560,7 @@ jobs:
         shell: bash
         env:
           INVENTORY_OUTCOME: ${{ steps.inventory.outcome }}
-          GEMINI_OUTCOME: ${{ steps.gemini.outcome }}
+          GEMINI_OUTCOME: ${{ (steps.gemini.outcome == 'success' || steps.gemini_retry_2.outcome == 'success' || steps.gemini_retry_3.outcome == 'success') && 'success' || (steps.gemini.outcome == 'failure' || steps.gemini_retry_2.outcome == 'failure' || steps.gemini_retry_3.outcome == 'failure') && 'failure' || 'skipped' }}
           VALIDATE_OUTCOME: ${{ steps.validate.outcome }}
           PR_OUTCOME: ${{ steps.pr.outcome }}
         run: |
