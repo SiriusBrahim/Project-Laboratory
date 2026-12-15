@@ -34,7 +34,7 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: gemini-writing-review
+  group: gemini-review-shared
   cancel-in-progress: false
 
 jobs:
