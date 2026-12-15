@@ -1,9 +1,6 @@
 name: Gemini Project Review
 
 on:
-  push:
-    paths:
-      - '.github/workflows/gemini-project-review.yml'
   workflow_dispatch:
     inputs:
       force_review:
@@ -136,7 +133,7 @@ jobs:
               priority=1
             fi
 
-            if [[ "${{ github.event_name }}" == "push" || ( "${{ github.event_name }}" == "workflow_dispatch" && "${{ inputs.force_review }}" == "true" ) ]]; then
+            if [[ "${{ github.event_name }}" == "workflow_dispatch" && "${{ inputs.force_review }}" == "true" ]]; then
               needs_review=true
               if (( priority > 2 )); then priority=2; fi
             fi
