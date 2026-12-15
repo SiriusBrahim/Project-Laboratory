@@ -8,7 +8,7 @@ Bu depo yazılım/ürün projelerinin envanteridir. Kitap ve hikâye çalışmal
 - `.github/workflows/gemini-project-review.yml`: Gemini CLI'ın haftalık olarak taslak projeleri inceleyip Pull Request açmasını sağlayan GitHub Actions iş akışı.
 - `projeler/aktif/`: Yapımına başlanmış, aktif geliştirilen veya tamamlanmış yazılım/ürün projeleri (**12 proje**).
 - `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**10 proje**).
-- Kitap ve hikâye kayıtları, mevcut konumlarında korunur ancak yazılım proje portföyü dışında tutulur; yazım otomasyonu bu iki eseri ayrı takip eder.
+- Kitap ve hikâye kayıtları, mevcut konumlarında korunur ancak yazılım proje portföyü dışında tutulur; yazım otomasyonu bu eserleri yazılım proje portföyünden ayrı takip eder.
 
 ## 1. Yapımına Başlanmış / Aktif ve Tamamlanmış Projeler
 
@@ -212,5 +212,8 @@ Bu eserler yazılım proje portföyüne dahil değildir. Ayrı yazım otomasyonu
 
 - **Gölge Han: 313** — mevcut dosya: `projeler/aktif/golge-han-313/README.md`. Kitap metni ve yazarlık asistanı kapsamı birbirinden ayrıştırılarak takip edilir.
 - **Bir Günlüğüne İnsan Olsaydın?** — mevcut dosya: `projeler/taslak/bir-gunlugune-insan-olsaydin/README.md`. Felsefi bilimkurgu/hikâye çalışmasıdır.
+- **Dünyanın Sonu** — `projeler/taslak/dunyanin-sonu/README.md`. Roman taslağı ve perde/sahne temelli görsel-sesli anlatı planı.
+- **Cheri Cheri Lady** — `projeler/taslak/cheri-cheri-lady/README.md`. 1986'da geçen, Louie–Lara–Elias aşk üçgenini konu alan romantik hikâye.
+- **Şeytanın Laneti** — `projeler/taslak/seytanin-laneti/README.md`. “Şeytan” adlı korku kitabı etrafında gelişen hikâye ve senaryo uyarlaması.
 
 Vortex Drift ve İz Game tamamlanmış oyunlar olarak mevcut klasörlerinde korunur; taşınmaz veya silinmez.
