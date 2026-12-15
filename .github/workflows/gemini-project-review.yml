@@ -573,8 +573,8 @@ jobs:
             echo "|---|---|"
             echo "| 1. Proje envanteri | ${INVENTORY_OUTCOME:-çalışmadı} |"
             echo "| 2. Gemini CLI (gemini-3.5-flash-lite; tek proje) | ${GEMINI_OUTCOME:-çalışmadı} |"
-            echo "| 4. Rapor doğrulama | ${VALIDATE_OUTCOME:-çalışmadı} |"
-            echo "| 5. PR oluşturma/güncelleme | ${PR_OUTCOME:-çalışmadı} |"
+            echo "| 3. Rapor doğrulama | ${VALIDATE_OUTCOME:-çalışmadı} |"
+            echo "| 4. PR oluşturma/güncelleme | ${PR_OUTCOME:-çalışmadı} |"
             echo
             if [[ "${GEMINI_OUTCOME}" == "failure" ]]; then
               echo "**Durum:** Gemini CLI denemeleri başarısız oldu. Ayrıntılar ilgili adım loglarında."
