@@ -8,12 +8,6 @@ on:
         required: false
         default: false
         type: boolean
-  push:
-    branches:
-      - main
-    paths:
-      - .github/workflows/gemini-project-review.yml
-      - projeler/taslak/**/README.md
   schedule:
     # Her gün 06:00 UTC = 09:00 Türkiye saati; ikinci günlük çağrı kota çakışmasını azaltmak için kaldırıldı.
     - cron: "0 6 * * *"
@@ -23,7 +17,7 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: gemini-review-shared
+  group: gemini-project-review
   cancel-in-progress: false
 
 jobs:
