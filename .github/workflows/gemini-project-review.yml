@@ -667,8 +667,10 @@ jobs:
             echo "| 4. Rapor doğrulama | ${VALIDATE_OUTCOME:-çalışmadı} |"
             echo "| 5. PR oluşturma/güncelleme | ${PR_OUTCOME:-çalışmadı} |"
             echo
-            if [[ "${GEMINI_OUTCOME}" == "failure" && "${MISTRAL_OUTCOME}" == "success" ]]; then
-              echo "**Durum:** Gemini denemeleri başarısız oldu; Mistral yedek incelemesi raporu üretti ve doğrulama aşamasına aktardı."
+            if [[ "${GEMINI_OUTCOME}" == "failure" && "${MISTRAL_OUTCOME}" == "success" && "${VALIDATE_OUTCOME}" == "success" ]]; then
+              echo "**Durum:** Gemini denemeleri başarısız oldu; Mistral yedek incelemesi raporu üretti ve doğrulama başarıyla tamamlandı."
+            elif [[ "${GEMINI_OUTCOME}" == "failure" && "${MISTRAL_OUTCOME}" == "success" ]]; then
+              echo "**Durum:** Mistral raporu üretti ancak rapor doğrulaması başarısız oldu."
             elif [[ "${GEMINI_OUTCOME}" == "failure" ]]; then
               echo "**Durum:** Gemini CLI ve Mistral yedek aşamalarında sorun oluştu. Ayrıntılar ilgili adım loglarında."
             elif [[ "${VALIDATE_OUTCOME}" == "failure" ]]; then
