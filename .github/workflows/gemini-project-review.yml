@@ -463,6 +463,7 @@ jobs:
             Son kontrolde altı başlığın da bulunduğunu, öneri ile kanıtın karışmadığını ve raporun yalnızca hedef dosyaya yazıldığını doğrula.
       - name: Validate generated review report
         id: validate
+        if: steps.inventory.outputs.has_project == 'true' && (steps.gemini.outcome == 'success' || steps.gemini_retry_2.outcome == 'success' || steps.gemini_retry_3.outcome == 'success')
         shell: bash
         run: |
           set -euo pipefail
