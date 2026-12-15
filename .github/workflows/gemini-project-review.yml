@@ -619,7 +619,6 @@ jobs:
           MISTRAL_OUTCOME: ${{ steps.mistral.outcome }}
           REVIEW_OUTCOME: ${{ (steps.gemini.outcome == 'success' || steps.gemini_retry_2.outcome == 'success' || steps.gemini_retry_3.outcome == 'success' || steps.mistral.outcome == 'success') && 'success' || (steps.gemini.outcome == 'failure' || steps.gemini_retry_2.outcome == 'failure' || steps.gemini_retry_3.outcome == 'failure' || steps.mistral.outcome == 'failure') && 'failure' || 'skipped' }}
           VALIDATE_OUTCOME: ${{ steps.validate.outcome }}
-          MISTRAL_OUTCOME: ${{ steps.mistral.outcome }}
           PR_OUTCOME: ${{ steps.pr.outcome }}
         run: |
           set -euo pipefail
@@ -654,6 +653,7 @@ jobs:
           INVENTORY_OUTCOME: ${{ steps.inventory.outcome }}
           GEMINI_OUTCOME: ${{ (steps.gemini.outcome == 'success' || steps.gemini_retry_2.outcome == 'success' || steps.gemini_retry_3.outcome == 'success') && 'success' || (steps.gemini.outcome == 'failure' || steps.gemini_retry_2.outcome == 'failure' || steps.gemini_retry_3.outcome == 'failure') && 'failure' || 'skipped' }}
           VALIDATE_OUTCOME: ${{ steps.validate.outcome }}
+          MISTRAL_OUTCOME: ${{ steps.mistral.outcome }}
           PR_OUTCOME: ${{ steps.pr.outcome }}
         run: |
           {
@@ -667,8 +667,10 @@ jobs:
             echo "| 4. Rapor doğrulama | ${VALIDATE_OUTCOME:-çalışmadı} |"
             echo "| 5. PR oluşturma/güncelleme | ${PR_OUTCOME:-çalışmadı} |"
             echo
-            if [[ "${GEMINI_OUTCOME}" == "failure" ]]; then
-              echo "**Durum:** Gemini CLI aşamasında hata oluştu. Ayrıntı için yukarıdaki Gemini adımının loglarını inceleyin."
+            if [[ "${GEMINI_OUTCOME}" == "failure" && "${MISTRAL_OUTCOME}" == "success" ]]; then
+              echo "**Durum:** Gemini denemeleri başarısız oldu; Mistral yedek incelemesi raporu üretti ve doğrulama aşamasına aktardı."
+            elif [[ "${GEMINI_OUTCOME}" == "failure" ]]; then
+              echo "**Durum:** Gemini CLI ve Mistral yedek aşamalarında sorun oluştu. Ayrıntılar ilgili adım loglarında."
             elif [[ "${VALIDATE_OUTCOME}" == "failure" ]]; then
               echo "**Durum:** Gemini çalıştı ancak rapor doğrulaması başarısız oldu."
             elif [[ "${PR_OUTCOME}" == "failure" ]]; then
