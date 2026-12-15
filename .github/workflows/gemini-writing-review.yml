@@ -16,9 +16,15 @@ on:
       - GEMINI.md
       - raporlar/yazarlik/gemini-durum.md
       - raporlar/yazarlik/chatgpt-durum.md
+      - raporlar/yazarlik/eser-envanteri.json
       - raporlar/gemini/yazarlik/**
+      - eserler/aktif/**
+      - eserler/taslak/**
       - projeler/aktif/golge-han-313/**
       - projeler/taslak/bir-gunlugune-insan-olsaydin/**
+      - projeler/taslak/dunyanin-sonu/**
+      - projeler/taslak/cheri-cheri-lady/**
+      - projeler/taslak/seytanin-laneti/**
   schedule:
     # Her gün tetiklenir; tarih kapısı iki günde bir çalıştırır.
     - cron: "0 18 * * *"
@@ -48,7 +54,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if [[ "${{ github.event_name }}" != "workflow_dispatch" ]]; then
+          if [[ "${{ github.event_name }}" == "schedule" ]]; then
             today="$(date -u +%F)"
             anchor="2026-12-14"
             today_epoch="$(date -u -d "$today" +%s)"
@@ -85,8 +91,13 @@ jobs:
             cp raporlar/yazarlik/chatgpt-durum.md .gemini-writing-context/chatgpt-durum.md
           fi
 
-          declare -a slugs=("golge-han-313" "bir-gunlugune-insan-olsaydin")
-          declare -a paths=("projeler/aktif/golge-han-313/README.md" "projeler/taslak/bir-gunlugune-insan-olsaydin/README.md")
+          test -s raporlar/yazarlik/eser-envanteri.json
+          declare -a slugs=()
+          declare -a paths=()
+          while IFS="$(printf '\t')" read -r slug readme; do
+            slugs+=("$slug")
+            paths+=("$readme")
+          done < <(jq -r '.works[] | [.slug, .readme] | @tsv' raporlar/yazarlik/eser-envanteri.json)
           selected=""
           selected_slug=""
           selected_report=""
@@ -97,7 +108,10 @@ jobs:
           for i in "${!slugs[@]}"; do
             slug="${slugs[$i]}"
             readme="${paths[$i]}"
-            test -s "$readme"
+            if [[ ! -s "$readme" ]]; then
+              echo "Kaynak henüz main dalında yok; atlanıyor: $slug ($readme)"
+              continue
+            fi
             report="raporlar/gemini/yazarlik/$slug.md"
             state="raporlar/gemini/yazarlik-state/$slug.json"
             last_commit=""
@@ -201,12 +215,17 @@ jobs:
             Bu çalıştırmada tüketilecek ChatGPT devir kimliği: ${{ steps.inventory.outputs.handoff_id }}
 
             Önce GEMINI.md, raporlar/yazarlik/gemini-durum.md, .gemini-writing-context/chatgpt-durum.md (ChatGPT'nin açık PR dalı varsa oradan alınan en güncel kopya), hedef README, yalnızca bu eserin son Gemini raporu ve .gemini-writing-context/work-changes.patch dosyalarını oku.
-            Gemini yalnızca kendi sahiplik alanını günceller: raporlar/yazarlik/gemini-durum.md, raporlar/gemini/yazarlik/<eser>.md ve raporlar/gemini/yazarlik-state/<eser>.json. ChatGPT durum dosyasını veya ChatGPT raporlarını değiştirme.
+            Gemini yalnızca kendi sahiplik alanını günceller: raporlar/yazarlik/gemini-durum.md, raporlar/gemini/yazarlik/<eser>.md ve raporlar/gemini/yazarlik-state/<eser>.json. ChatGPT durum dosyasını veya ChatGPT raporlarını değiştirme. Envanteri ve kaynak README dosyalarını değiştirme.
             Diğer eserin bölümüne ve raporuna dokunma. Kaynak README/el yazmasını kullanıcı izni olmadan değiştirme.
             Önceki ilerlemeyi devral; değişmeyen bulguları tekrarlama. ChatGPT'nin son çalışma günlüğünü, devir kimliğini ve sıradaki adımını dikkate al. Yeni devir kimliği tüketildiğinde kendi JSON durumunda last_chatgpt_handoff_id alanına yaz.
             Kesin yazar kararlarını koru; AI önerilerini kesin karar gibi sunma. Kaynaklar çelişirse çözüm uydurma, kullanıcıya bildir.
+            Eserin özel süreklilik kararlarını önce hedef README ve ChatGPT durum dosyasından çıkar; başka eserin kurallarını buraya taşıma.
             Gölge Han: 313 için Burhan'ın oda kaydı, zaman/mekân anormalliği ve 13.12 tarih sürekliliğini koru; kesin tarih uydurma ve 15 Kasım 2026 kullanma.
             Bir Günlüğüne İnsan Olsaydın? için 07:00–ertesi gün 07:00 çerçevesini koru. A. Turing/Atlas Turing ve Ada konularını kesinleşmemiş fikir olarak tut.
+            Dünyanın Sonu için video/sahne sürelerini yalnızca kullanıcının verdiği sürelerden hesapla; ilk perde 10 video ve 2:38 toplam süre notunu koru, yeni süre uydurma.
+            Cheri Cheri Lady için 1986, Louie–Lara–Elias aşk üçgeni ve yaklaşık 1000 kelimelik tek parça final hedefini koru; bilinmeyen olayları uydurma.
+            Şeytanın Laneti için yalnızca kayıtlı çekirdek önermeyi kullan: Şeytan adlı korku kitabı, kayınvalidenin kitabı bitiremeden denize atması ve yeni kopya alınması. Lanet kuralları veya final uydurma.
+            Diğer eserlerde yalnızca envanter ve README ile desteklenen ayrıntıları kullan; eksik metni/karakterleri/olay örgüsünü icat etme.
             Tam metin yoksa bölüm düzeyinde eleştiri uydurma. Diff kesilmişse bunu raporla. Kaynakta olmayan olay, karakter, diyalog, tarih veya yazar kararı üretme.
             Kullanıcının metnini gereksiz yere kısaltmayı varsayılan çözüm sayma.
 
@@ -248,7 +267,7 @@ jobs:
           delete-branch: false
           title: "Gemini yazarlık değerlendirmesi"
           body: |-
-            Gemini'nin iki edebî eser için hazırladığı artımlı editoryal değerlendirmeler.
+            Gemini'nin merkezi eser envanterindeki edebî eserler için hazırladığı artımlı editoryal değerlendirmeler.
             - Yalnızca Gemini sahipliğindeki durum dosyası ve raporlar değiştirilir.
             - ChatGPT durum dosyasına yazılmaz.
             - Kaynak eser metinleri değiştirilmez.
