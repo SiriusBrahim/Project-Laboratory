@@ -55,7 +55,8 @@ GitHub Actions workflow'ları çalışma özeti ve 90 gün saklanan automation-r
 
 - ChatGPT yalnızca raporlar/yazarlik/chatgpt-durum.md dosyasını ve kendi raporlarını yazar.
 - Gemini yalnızca raporlar/yazarlik/gemini-durum.md, kendi raporlarını ve raporlar/gemini/yazarlik-state/ JSON kayıtlarını yazar.
-- Her eser ayrı handoff kimliği kullanır: golge-han-313 ve bir-gunlugune-insan-olsaydin.
+- Eser envanteri `raporlar/yazarlik/eser-envanteri.json` dosyasında tutulur; mevcut envanter 9 edebî eserdir. Yeni eser ekleme/çıkarma bu manifest üzerinden yapılır.
+- Her eser ayrı handoff kimliği kullanır; slug manifestte tanımlanır. Sabit iki eser varsayımı yapılmaz.
 - ChatGPT yeni ve anlamlı Gemini işi olduğunda ilgili handoff sayısını artırır. Değişiklik yoksa artırmaz.
 - Gemini tükettiği handoff kimliğini kendi JSON durumuna last_chatgpt_handoff_id olarak yazar.
 - Gemini workflow'u ChatGPT'nin automation/chatgpt-writing-review dalı varsa güncel ChatGPT durum dosyasını yalnızca okuma bağlamı olarak alır; bu dosyayı kendi PR'ına eklemez.
@@ -96,7 +97,7 @@ Kodlama otomasyonu ayrıca main dalında onayli-planlar/<project-slug>.json kayd
 ## 10. Maliyet ve kota
 
 - Gemini proje taraması günde bire indirilmiştir.
-- Yazarlık workflow'u iki günlük döngüsünü korur.
+- Yazarlık workflow'u iki günlük döngüsünü korur; her çalıştırmada manifestten tek eser seçer. Kaynak README henüz main'de değilse o eser atlanır.
 - Yeni değişiklik veya tüketilmemiş devir yoksa Gemini çağrısı yapılmaz.
 - Bir çalıştırmada en fazla bir proje veya bir edebî eser derinlemesine incelenir.
 - Kota/429 hatası başarılı rapor üretimi gibi gösterilmez.
@@ -106,3 +107,4 @@ Kodlama otomasyonu ayrıca main dalında onayli-planlar/<project-slug>.json kayd
 
 - 1.0 — 2026-12-13: İlk operasyon rehberi; sahiplik, devir, çalışma sağlığı, takvim, PR ve güvenlik ilkeleri bir araya getirildi.
 - 1.1 — 2026-12-13: ChatGPT yazarlık ve proje denetimi hedef takvimleri netleştirildi; makinece okunabilir onay kaydı şeması eklendi.
+- 1.2 — 2026-12-15: Yazarlık envanteri merkezi JSON manifestine taşındı; Gemini workflow sabit iki eser yerine manifesti tarayacak şekilde genişletildi.
