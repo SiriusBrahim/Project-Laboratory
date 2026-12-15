@@ -54,7 +54,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if [[ "${{ github.event_name }}" != "workflow_dispatch" ]]; then
+          if [[ "${{ github.event_name }}" == "schedule" ]]; then
             today="$(date -u +%F)"
             anchor="2026-12-14"
             today_epoch="$(date -u -d "$today" +%s)"
