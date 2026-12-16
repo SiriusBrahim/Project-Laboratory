@@ -1,17 +1,35 @@
 # SiriusAi Marka, Yıldız Logosu & UI Tasarım Sistemi
 
-- **Tür:** Görsel Tasarım & UI Sistemi
-- **Durum:** Aktif
+- **Tür:** Marka kimliği, ikonografi ve çoklu uygulama UI tasarım sistemi
+- **Durum:** Aktif tasarım dili; ürünler arasında tutarlılık hedefleniyor.
 
-## Özet
+## Amaç
 
-Projeler genelinde kullanılacak koyu tema görsel kimlik ve bileşen sistemi.
+Sirius ailesindeki uygulama ve araçlar için ayırt edilebilir bir görsel dil oluşturmak. Marka varlıkları ile uygulama bazlı UX kararları birbirinden ayrılır; tek bir tasarım dili her uygulamanın kullanılabilirlik gereksinimlerini ezmemelidir.
 
-## Bilinen Detaylar ve Notlar
+## Bilinen Tasarım Yönü
 
-- SVG vektör geometrik yıldız logosu.
-- `#050507` ve `#0a0e1a` koyu tema paleti, glassmorphism kartlar ve yüzen kapsül alt navigasyon çubuğu.
+- Geometrik yıldız/Sirius sembolü ve SVG tabanlı vektör logo.
+- Koyu tema tabanı: `#050507`, `#0a0e1a`.
+- Glassmorphism yüzeyler, katmanlı kartlar ve yüzen kapsül alt navigasyon yaklaşımı.
+- Mobil ekranlarda hiyerarşi, okunabilirlik, dokunma alanları ve erişilebilir kontrast önceliği.
+- Marka işareti; launcher icon, splash, web favicon ve sosyal medya varlıklarında tutarlı kullanılmalı.
 
-## Açık İşler ve Sonraki Adımlar
+## Tasarım Tokenları
 
-- [ ] Güncel kod/durum taraması yap ve öncelikli açık maddeleri güncelle.
+Renk, tipografi, spacing, radius, elevation, motion ve ikon boyutları merkezi token dosyalarında tanımlanmalı. Her uygulama tema tokenlarını kullanabilir ancak ürün bazlı semantik renkleri ayrıca belirleyebilir.
+
+## Teslimatlar
+
+- Logo master SVG ve açık/koyu varyantlar.
+- Android adaptive icon ve Play Store ikon seti.
+- Renk/tipografi/spacing tokenları.
+- Compose ve web için temel bileşen örnekleri.
+- Logo kullanım, minimum boyut ve boşluk kuralları.
+
+## Sonraki Adımlar
+
+1. Onaylı logo master dosyasını tek kaynak olarak belirle.
+2. Renk ve tipografi tokenlarını JSON/CSS/Kotlin formatlarına eşle.
+3. Sirius AI Haber ve diğer uygulamalarda gerçek ekranlarla doğrula.
+4. Marka standardını erişilebilirlik ve platform yönergeleriyle test et.
