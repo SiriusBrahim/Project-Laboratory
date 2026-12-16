@@ -527,8 +527,8 @@ jobs:
         shell: bash
         env:
           HAS_PROJECT: ${{ steps.inventory.outputs.has_project }}
+          PROJECT_SLUG: ${{ steps.inventory.outputs.slug }}
           INVENTORY_OUTCOME: ${{ steps.inventory.outcome }}
-          GEMINI_OUTCOME: ${{ (steps.gemini.outcome == 'success' || steps.gemini_retry_2.outcome == 'success' || steps.gemini_retry_3.outcome == 'success') && 'success' || (steps.gemini.outcome == 'failure' || steps.gemini_retry_2.outcome == 'failure' || steps.gemini_retry_3.outcome == 'failure') && 'failure' || 'skipped' }}
           REVIEW_OUTCOME: ${{ (steps.gemini.outcome == 'success' || steps.gemini_retry_2.outcome == 'success' || steps.gemini_retry_3.outcome == 'success') && 'success' || (steps.gemini.outcome == 'failure' || steps.gemini_retry_2.outcome == 'failure' || steps.gemini_retry_3.outcome == 'failure') && 'failure' || 'skipped' }}
           VALIDATE_OUTCOME: ${{ steps.validate.outcome }}
           PR_OUTCOME: ${{ steps.pr.outcome }}
@@ -544,17 +544,32 @@ jobs:
           else
             status="no_change"
           fi
-          cat .automation-run/run.json
+          jq -n \
+            --arg status "$status" \
+            --arg project "${PROJECT_SLUG:-}" \
+            --arg inventory "$INVENTORY_OUTCOME" \
+            --arg review "$REVIEW_OUTCOME" \
+            --arg validation "$VALIDATE_OUTCOME" \
+            --arg pull_request "$PR_OUTCOME" \
+            --arg run_id "$GITHUB_RUN_ID" \
+            --arg run_attempt "$GITHUB_RUN_ATTEMPT" \
+            --arg commit "$GITHUB_SHA" \
+            --arg workflow "$GITHUB_WORKFLOW" \
+            --arg created_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
+            '{status:$status,project_slug:$project,steps:{inventory:$inventory,gemini:$review,validation:$validation,pull_request:$pull_request},github:{run_id:$run_id,run_attempt:$run_attempt,commit:$commit,workflow:$workflow},created_at:$created_at}' \
+            > .automation-run/run.json
+          test -s .automation-run/run.json
+          jq . .automation-run/run.json
           echo "## Automation health: $status" >> "$GITHUB_STEP_SUMMARY"
           cat .automation-run/run.json >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload automation run record
-        if: always()
+        if: always() && hashFiles('.automation-run/run.json') != ''
         uses: actions/upload-artifact@v4
         with:
           name: gemini-project-run-${{ github.run_id }}-${{ github.run_attempt }}
           path: .automation-run/run.json
-          if-no-files-found: error
+          if-no-files-found: warn
           retention-days: 90
 
       - name: Publish workflow progress summary
