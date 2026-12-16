@@ -6,7 +6,7 @@ on:
       force_review:
         description: 'Test amacıyla, yeni devir/değişiklik olmasa da tek bir eseri yeniden değerlendir'
         required: false
-        default: false
+        default: true
         type: boolean
   schedule:
     # Her gün tetiklenir; tarih kapısı iki günde bir çalıştırır.
