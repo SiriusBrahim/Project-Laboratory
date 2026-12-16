@@ -6,8 +6,8 @@ Bu depo yazılım/ürün projelerinin envanteridir. Kitap ve hikâye çalışmal
 
 - `GEMINI.md` ve `AGENTS.md`: Her iki yapay zeka asistanının uyacağı ortak değerlendirme ve format kuralları.
 - `.github/workflows/gemini-project-review.yml`: Gemini CLI'ın haftalık olarak taslak projeleri inceleyip Pull Request açmasını sağlayan GitHub Actions iş akışı.
-- `projeler/aktif/`: Yapımına başlanmış, aktif geliştirilen veya tamamlanmış yazılım/ürün projeleri (**12 proje**).
-- `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**10 proje**).
+- `projeler/aktif/`: Yapımına başlanmış, aktif geliştirilen veya tamamlanmış yazılım/ürün projeleri (**14 proje**).
+- `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**9 proje**).
 - Kitap ve hikâye kayıtları, mevcut konumlarında korunur ancak yazılım proje portföyü dışında tutulur; yazım otomasyonu bu eserleri yazılım proje portföyünden ayrı takip eder.
 
 ## 1. Yapımına Başlanmış / Aktif ve Tamamlanmış Projeler
@@ -24,6 +24,8 @@ Bu depo yazılım/ürün projelerinin envanteridir. Kitap ve hikâye çalışmal
 | **Bir Yudum E-Mail Archiver & Hikaye İlham Motoru (ilham)** | Python IMAP Otomasyonu & Etkileşimli Dashboard | Tamamlanmış / Aktif | `projeler/aktif/hikaye-ilham-motoru/` |
 | **Quillo** | Belge Okuma & Sesli Podcast Uygulaması | Aktif Prototip | `projeler/aktif/quillo/` |
 | **Narrative Studio Pro & AI Yazar Pipeline'ı** | Çok Ajanlı Kurgu Yazım Sistemi | Aktif Geliştirme | `projeler/aktif/narrative-studio-pro/` |
+| **AI Yazar Stüdyosu: LiteraryOS & Unified** | Yazarlık çalışma ortamı (Electron/React + ayrı PyQt6 hattı) | Aktif / Paralel uygulama hatları | `projeler/aktif/ai-yazar-studyosu-cift-yazar/` |
+| **Public Pulse (Celebrity Score)** | Android (Kotlin, Jetpack Compose, Room, Wikimedia REST) | Aktif Prototip | `projeler/aktif/public-pulse/` |
 | **Geometrik Bulmaca Konsept Üreticileri** | Python (matplotlib) + Canva Tasarım Scriptleri | Aktif / Tamamlanmış | `projeler/aktif/geometrik-bulmaca-ureticisi/` |
 | **SiriusAi Marka, Yıldız Logosu & UI Tasarım Sistemi** | Görsel Tasarım & UI Sistemi | Aktif | `projeler/aktif/siriusai-tasarim-sistemi/` |
 
@@ -200,6 +202,10 @@ Bu depo yazılım/ürün projelerinin envanteridir. Kitap ve hikâye çalışmal
 - **Özet:** Bulut tabanlı uzak cihazlarda APK kurulum ve test süreçlerini otomatize eden iş akışı.
 - Shizuku, FV File Explorer, Samsung Remote Test Lab ve Google Cloud Developer Device Platform (DDP) entegrasyonu.
 
+
+## GitHub Depo Eşleştirmesi
+
+Bağlı hesaptaki 17 deponun proje bazında rolü, gizlilik sınırları ve henüz eşleştirilemeyen kaynak depoları [docs/GITHUB_REPOSITORY_MAP.md](docs/GITHUB_REPOSITORY_MAP.md) içinde tutulur.
 
 ## Birleştirme ve Kaynak Notları
 
