@@ -16,3 +16,8 @@ Otomatik haber toplama, kümeleme, çoklu LLM özetleme ve canlı radyo çalma l
 ## Açık İşler ve Sonraki Adımlar
 
 - [ ] Güncel kod/durum taraması yap ve öncelikli açık maddeleri güncelle.
+
+
+## İlişkili Alt Proje
+
+- [Dinamik Radyo ve Sesli Yayın Modülü](./RADYO_OZELLIGI.md): haber kümeleme, editoryal sentez, TTS segmentleri, playlist, arka plan oynatma ve reklam akışı için ayrıntılı ürün/teknik plan.
