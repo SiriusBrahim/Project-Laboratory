@@ -257,7 +257,7 @@ Bu eserler uygulama/oyun portföyünden ayrı bir yazılı eser koleksiyonudur; 
 - **Tanrıyı Kim Yarattı?** — `eserler/taslak/tanriyi-kim-yaratti/README.md`. Nedensellik ve döngüsel varoluş üzerine spekülatif çalışma.
 - **Dinozorları Yok Eden Uzay Gemisi** — `eserler/taslak/dinozorlari-yok-eden-uzay-gemisi/README.md`. Antik gemi/Watchers mitosuyla ilişkili bilimkurgu taslağı.
 
-Vortex Drift ve İz Game tamamlanmış oyunlar olarak mevcut klasörlerinde korunur; taşınmaz veya silinmez.
+Vortex Drift ve İz Game tamamlanmış oyunlar olarak mevcut proje klasörlerinde korunur; yazılı eser koleksiyonuna taşınmaz.
 
 ## Sabitlenen Sohbetlerden Aktarılan Ek Projeler
 
