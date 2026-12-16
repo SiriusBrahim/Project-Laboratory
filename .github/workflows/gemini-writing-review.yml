@@ -373,7 +373,7 @@ jobs:
 
       - name: Create or update the single Gemini writing PR
         id: pr
-        if: steps.inventory.outputs.has_work == 'true'
+        if: steps.inventory.outputs.has_work == 'true' && steps.validate.outcome == 'success'
         uses: peter-evans/create-pull-request@v7
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -414,17 +414,32 @@ jobs:
           else
             status="no_change"
           fi
-          cat .automation-run/run.json
+          jq -n \
+            --arg status "$status" \
+            --arg slug "${{ steps.inventory.outputs.slug }}" \
+            --arg inventory "$INVENTORY_OUTCOME" \
+            --arg review "$REVIEW_OUTCOME" \
+            --arg validation "$VALIDATE_OUTCOME" \
+            --arg pull_request "$PR_OUTCOME" \
+            --arg run_id "$GITHUB_RUN_ID" \
+            --arg run_attempt "$GITHUB_RUN_ATTEMPT" \
+            --arg commit "$GITHUB_SHA" \
+            --arg workflow "$GITHUB_WORKFLOW" \
+            --arg created_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
+            '{status:$status,work_slug:$slug,steps:{inventory:$inventory,gemini:$review,validation:$validation,pull_request:$pull_request},github:{run_id:$run_id,run_attempt:$run_attempt,commit:$commit,workflow:$workflow},created_at:$created_at}' \
+            > .automation-run/run.json
+          test -s .automation-run/run.json
+          jq . .automation-run/run.json
           echo "## Automation health: $status" >> "$GITHUB_STEP_SUMMARY"
           cat .automation-run/run.json >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload automation run record
-        if: always()
+        if: always() && hashFiles('.automation-run/run.json') != ''
         uses: actions/upload-artifact@v4
         with:
           name: gemini-writing-run-${{ github.run_id }}-${{ github.run_attempt }}
           path: .automation-run/run.json
-          if-no-files-found: error
+          if-no-files-found: warn
           retention-days: 90
 
       - name: Publish workflow summary
