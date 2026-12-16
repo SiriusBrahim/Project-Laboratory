@@ -113,6 +113,10 @@
 - **Sıradaki adım:** Kaynak fikri senaryo yapısına dönüştürürken kitabın korkutucu etkisinin nasıl işlediğini, karakterleri ve finaldeki açıklama düzeyini belirlemek.
 - **Bekleyen kararlar:** Lanetin mekanizması, kitabın içeriği ile gerçek olaylar arasındaki bağ, karakter kadrosu ve final.
 
+### Gemini'ye devir
+<!-- GEMINI_HANDOFF_ID: seytanin-laneti = 1 -->
+- Devir kimliği: 1 — ilk kaynak-sınırlı editoryal inceleme.
+
 
 ## Güncelleme günlüğü
 
