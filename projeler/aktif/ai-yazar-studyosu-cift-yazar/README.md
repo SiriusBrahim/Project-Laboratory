@@ -13,3 +13,23 @@
 - **Çift Yazar Sistemi (Double Writer):** Yaratıcı taslak üretimini üstlenen yazar personası ile mantık, tempo, alt metin ve gerilim dengesini denetleyen editör personasının eşzamanlı ve proaktif iş birliği.
 - **Çoklu Yapay Zekâ ve Yedekleme (Fallback):** Her aşama için bağımsız model seçimi (Gemini, Claude, Mistral, Qwen, yerel modeller) ve kota/API hatalarında otomatik yedek modele geçiş.
 - **Veri Bütünlüğü:** Ana olay örgüsü planı ile üretilen taslakların katı izolasyonu, çift katmanlı geçmiş takibi ve spoiler/çelişki önleme duvarı (Plot Firewall).
+
+
+## Güncel Uygulama Hatları — 16 Aralık 2026
+
+Bu ürün ailesinde iki ayrı uygulama hattı birbirinden ayrılır:
+
+1. **LiteraryOS:** Mevcut Electron/React masaüstü uygulaması; kaynak deposu [SiriusBrahim/literaryos](https://github.com/SiriusBrahim/literaryos). Bu depo kendi kurulum ve çalışma talimatlarını içerir.
+2. **AI Yazar Unified:** Python + PyQt6 tabanlı yerel uygulama; ayrıntılı kayıt [ai-yazar-unified/README.md](../ai-yazar-unified/README.md) altında tutulur. Skeleton-first mimari, JSON/JSONL autosave, history/undo, fixture 01–09 ve fixture başına sağlayıcı seçimi hedeflenir.
+
+Bu iki uygulama hattının veri şemaları, sağlayıcı adaptörleri ve UI katmanları ayrı tutulmalıdır. Kod aktarımı veya birleştirme kararı verilmeden önce ortak domain sözleşmesi ayrıca tanımlanmalıdır.
+
+### TTS Ses Pasaportu
+
+TTS aşaması için gelecekteki ses kimliği sözleşmesi:
+- `voice_provider_id`
+- `speaker/voice_id` veya `seed_hash`
+- SSML / prosody ayarları
+- `notes`
+
+Bu alanlar planlanan veri sözleşmesidir; mevcut LiteraryOS sürümünde çalışır TTS entegrasyonu olduğu anlamına gelmez.
