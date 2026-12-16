@@ -1,52 +1,69 @@
 # Proje Hub — Tüm Projeler ve Taslaklar Envanteri
 
-Bu depo yazılım/ürün projelerinin envanteridir. Kitap ve hikâye çalışmaları ayrı bir yazım otomasyonuyla takip edilir; genel sohbetler ve tekil yaratıcı denemeler proje envanterine alınmaz.
+Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, yaratıcı üretim ve yazılı eser çalışmalarının merkezi envanteridir. Her proje kendi klasöründe bağımsız bir README/spec kaydıyla temsil edilir. Kaynak kodu başka GitHub depolarında bulunan projeler de burada proje kartına sahip olur; bu depo proje kataloğu ve karar hafızasıdır.
 
 ## Klasör Yapısı
 
 - `GEMINI.md` ve `AGENTS.md`: Her iki yapay zeka asistanının uyacağı ortak değerlendirme ve format kuralları.
 - `.github/workflows/gemini-project-review.yml`: Gemini CLI'ın haftalık olarak taslak projeleri inceleyip Pull Request açmasını sağlayan GitHub Actions iş akışı.
-- `projeler/aktif/`: Yapımına başlanmış, aktif geliştirilen veya tamamlanmış yazılım/ürün projeleri (**14 proje**).
-- `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**9 proje**).
-- Kitap ve hikâye kayıtları, mevcut konumlarında korunur ancak yazılım proje portföyü dışında tutulur; yazım otomasyonu bu eserleri yazılım proje portföyünden ayrı takip eder.
+- `projeler/aktif/`: Yapımına başlanmış, aktif geliştirilen veya tamamlanmış yazılım/ürün projeleri (**19 proje kaydı; 20 proje klasörü**).
+- `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**22 proje taslağı**).
+- `eserler/aktif/` ve `eserler/taslak/`: Roman, kısa hikâye, senaryo ve diğer yazılı eserlerin ayrı proje kayıtları.
 
 ## 1. Yapımına Başlanmış / Aktif ve Tamamlanmış Projeler
 
 | Proje | Tür / Teknoloji | Durum | Klasör |
 | :--- | :--- | :--- | :--- |
-| **Cinethos (eski adıyla CineTrack) & CineBabylonTower** | Mobil Uygulama & Web Önizleme (Kotlin, Jetpack Compose, TypeScript/React, TMDB API) | Aktif Geliştirme | `projeler/aktif/cinethos/` |
-| **PixelFang: Snake Maze (SnakeMaze2026Android)** | Android Mobil Oyun (TypeScript/Canvas + Android) | Aktif Geliştirme / Yayında | `projeler/aktif/pixelfang-snake-maze/` |
-| **Vortex Drift (com.vortexdrift.game / Vortex Drift: 313)** | Android Mobil Oyun (Java / Android SDK) | Tamamlanmış | `projeler/aktif/vortex-drift/` |
-| **İz Game (IZ: Labirentin İçinde)** | Android Mobil Oyun | Tamamlanmış | `projeler/aktif/iz-game/` |
-| **Sirius AI Haber** | Web Servisi & Otomasyon Arka Ucu (Cloudflare Workers, D1) | Kurulu / Yayında | `projeler/aktif/sirius-ai-haber/` |
-| **AI Yatırım Araştırma Asistanı (AI_Yatirim_Arastirma_Asistani_bist)** | Masaüstü Finansal Analiz Platformu (Python) | Kurulu / Aktif | `projeler/aktif/ai-yatirim-arastirma-bist/` |
-| **Multi-Agent AI Browser Studio** | Masaüstü Stüdyo & Geliştirici Ortamı (Electron, WebView2 / PySide6) | Aktif Prototip | `projeler/aktif/multi-agent-ai-browser-studio/` |
-| **Bir Yudum E-Mail Archiver & Hikaye İlham Motoru (ilham)** | Python IMAP Otomasyonu & Etkileşimli Dashboard | Tamamlanmış / Aktif | `projeler/aktif/hikaye-ilham-motoru/` |
-| **Quillo** | Belge Okuma & Sesli Podcast Uygulaması | Aktif Prototip | `projeler/aktif/quillo/` |
-| **Narrative Studio Pro & AI Yazar Pipeline'ı** | Çok Ajanlı Kurgu Yazım Sistemi | Aktif Geliştirme | `projeler/aktif/narrative-studio-pro/` |
-| **AI Yazar Stüdyosu: LiteraryOS & Unified** | Yazarlık çalışma ortamı (Electron/React + ayrı PyQt6 hattı) | Aktif / Paralel uygulama hatları | `projeler/aktif/ai-yazar-studyosu-cift-yazar/` |
-| **Public Pulse (Celebrity Score)** | Android (Kotlin, Jetpack Compose, Room, Wikimedia REST) | Aktif Prototip | `projeler/aktif/public-pulse/` |
-| **Geometrik Bulmaca Konsept Üreticileri** | Python (matplotlib) + Canva Tasarım Scriptleri | Aktif / Tamamlanmış | `projeler/aktif/geometrik-bulmaca-ureticisi/` |
-| **SiriusAi Marka, Yıldız Logosu & UI Tasarım Sistemi** | Görsel Tasarım & UI Sistemi | Aktif | `projeler/aktif/siriusai-tasarim-sistemi/` |
+| **Cinethos (eski adıyla CineTrack) & CineBabylonTower** | Android / Web / TMDB / TypeScript / Kotlin | Aktif Geliştirme | `projeler/aktif/cinethos/` |
+| **PixelFang: Snake Maze** | Android / TypeScript / Canvas | Aktif Geliştirme | `projeler/aktif/pixelfang-snake-maze/` |
+| **Vortex Drift: 313** | Android / Java, ayrıca Godot portu | Tamamlanmış / Port ayrı | `projeler/aktif/vortex-drift/` |
+| **İZ: Labirentin İçinde** | Android / Java, raycasting | Tamamlanmış | `projeler/aktif/iz-game/` |
+| **Sirius AI Haber** | Android + haber/radyo backend planı | Aktif | `projeler/aktif/sirius-ai-haber/` |
+| **AI Yatırım Araştırma Asistanı (BIST)** | Python masaüstü finansal analiz | Aktif | `projeler/aktif/ai-yatirim-arastirma-bist/` |
+| **Multi-Agent AI Browser Studio** | Electron / React / Vite | Aktif Prototip | `projeler/aktif/multi-agent-ai-browser-studio/` |
+| **Bir Yudum / Hikâye İlham Motoru** | Python IMAP / Dashboard | Aktif / Tamamlanmış | `projeler/aktif/hikaye-ilham-motoru/` |
+| **Quillo** | Belge okuma / TTS / podcast | Aktif Prototip | `projeler/aktif/quillo/` |
+| **Narrative Studio Pro & AI Yazar Pipeline** | Çok ajanlı yazarlık sistemi | Aktif Geliştirme | `projeler/aktif/narrative-studio-pro/` |
+| **LiteraryOS / AI Yazar Stüdyosu** | Electron / React | Aktif | `projeler/aktif/ai-yazar-studyosu-cift-yazar/` |
+| **AI Yazar Unified** | Python / PyQt6 | İskelet-öncelikli geliştirme | `projeler/aktif/ai-yazar-unified/` |
+| **Public Pulse** | Android / Kotlin / Compose / Room | Aktif Prototip | `projeler/aktif/public-pulse/` |
+| **Geometrik Bulmaca Konsept Üreticileri** | Python / matplotlib / Canva | Aktif / Tamamlanmış | `projeler/aktif/geometrik-bulmaca-ureticisi/` |
+| **SiriusAi Marka ve UI Tasarım Sistemi** | Marka / SVG / UI tokens | Aktif | `projeler/aktif/siriusai-tasarim-sistemi/` |
+| **Spotify & yt-dlp Arşivleme Pipeline** | Python / metadata / medya otomasyonu | Tamamlanmış kaydı | `projeler/aktif/spotify-ytdlp-arsiv/` |
+| **Sıçrayan Kuş (Terminal Flappy Bird)** | Python CLI | Tamamlanmış kaydı | `projeler/aktif/sicrayan-kus-cli/` |
+| **Yolların Tozu & Bozkır Gırtlak Müziği** | Suno / BandLab / ses üretimi | Aktif Üretim | `projeler/aktif/muzik-produksiyon/` |
+| **Monero Sistem Tanılama Kurulumu** | XMRig / HWMonitor / betikler | Kurulu kaydı | `projeler/aktif/xmr-sistem-kurulumu/` |
 
 ## 2. Henüz Yapımına Başlanmamış Taslak ve Fikirler
 
 | Proje | Tür / Alan | Klasör |
 | :--- | :--- | :--- |
-| **Antik Bağlam Ağı (GraphRAG Bilgi Grafiği)** | Araştırma & Bilgi Grafiği Platformu (Python, CIDOC CRM, Neo4j/RDF, Qdrant, GraphRAG) | `projeler/taslak/antik-baglam-agi/` |
-| **Public Pulse (Celebrity Score)** | Mobil / Web Platformu (Kotlin / Jetpack Compose veya Web) | `projeler/taslak/public-pulse/` |
-| **Ücretli Mikro-Doğrulama ('Onaylanma') Uygulaması** | Sosyal Psikoloji & Mikro-Etkileşim Uygulaması | `projeler/taslak/mikro-dogrulama-onaylanma/` |
-| **Multi-Agent Telegram Kripto Piyasa İzleme Botu** | Çok Ajanlı Otomasyon & Telegram Botu | `projeler/taslak/telegram-kripto-izleme/` |
-| **Hibrit ASO & Uygulama Market İstihbarat Platformu** | Analitik & Pazar İstihbaratı Platformu | `projeler/taslak/hibrit-aso-istihbarat/` |
-| **Split-Screen Çoklu Yapay Zeka Tartışma ve Aktarım Konsolu** | Chrome Uzantısı / Web Konsolu | `projeler/taslak/split-screen-ai-konsolu/` |
-| **Kromatik Piramit Sudoku** | 2D / 3D Geometrik Bulmaca Oyunu | `projeler/taslak/kromatik-piramit-sudoku/` |
-| **Kimya / Simya Savaşçısı Oyunu** | Taktik & Savaş Oyunu | `projeler/taslak/kimya-simya-savascisi/` |
-| **Ritim-Zıplayan Top Müzik Üreticisi** | Fizik Tabanlı İnteraktif Ses Oyuncağı | `projeler/taslak/ritim-ziplayan-top/` |
-| **Sanal Android Test İş Akışları (Google Cloud DDP)** | Mobil Test & DevOps Otomasyonu | `projeler/taslak/sanal-android-test-ddp/` |
+| **Antik Bağlam Ağı (GraphRAG)** | Araştırma / bilgi grafiği | `projeler/taslak/antik-baglam-agi/` |
+| **Ücretli Mikro-Doğrulama** | Sosyal psikoloji / mikro-etkileşim | `projeler/taslak/mikro-dogrulama-onaylanma/` |
+| **Multi-Agent Telegram Kripto İzleme** | Kripto piyasa otomasyonu | `projeler/taslak/telegram-kripto-izleme/` |
+| **Hibrit ASO İstihbarat Platformu** | Uygulama market analitiği | `projeler/taslak/hibrit-aso-istihbarat/` |
+| **Split-Screen AI Konsolu** | Çoklu LLM / tarayıcı konsolu | `projeler/taslak/split-screen-ai-konsolu/` |
+| **Kromatik Piramit Sudoku** | 405 hücreli geometrik bulmaca | `projeler/taslak/kromatik-piramit-sudoku/` |
+| **Kimya / Simya Savaşçısı** | Taktik / element tabanlı oyun | `projeler/taslak/kimya-simya-savascisi/` |
+| **Ritim-Zıplayan Top** | Fizik tabanlı müzik oyuncağı | `projeler/taslak/ritim-ziplayan-top/` |
+| **Sanal Android Test İş Akışları** | Bulut mobil test / DevOps | `projeler/taslak/sanal-android-test-ddp/` |
+| **AR Görev ve Yerel Keşif** | AR / konum / yerel işletme ödülleri | `projeler/taslak/ar-gorev-ve-yerel-kesif/` |
+| **Soru-Sınav Uygulaması** | Android eğitim / soru bankası | `projeler/taslak/soru-sinav-uygulamasi/` |
+| **Aritmetik Kutu Bulmacası** | Matematik / puan tabanlı oyun | `projeler/taslak/aritmetik-kutu-bulmaca/` |
+| **Android Icon Pack** | Launcher ikon paketi / tasarım aracı | `projeler/taslak/android-icon-pack/` |
+| **TÜRKÎ CAN** | Kültür / illüstrasyon / marka / beste | `projeler/taslak/turki-can/` |
+| **Bir Günlüğüne İnsan Olsaydın?** | Felsefi bilimkurgu öyküsü | `projeler/taslak/bir-gunlugune-insan-olsaydin/` |
+| **Dünyanın Sonu** | Görsel-sesli bilimkurgu anlatısı | `projeler/taslak/dunyanin-sonu/` |
+| **Cheri Cheri Lady** | 1986 tek mekân aşk üçgeni | `projeler/taslak/cheri-cheri-lady/` |
+| **Şeytanın Laneti** | Korku öyküsü / senaryo | `projeler/taslak/seytanin-laneti/` |
+| **Etkileşimli Web Uygulama Mimarisi** | Web ürün mimarisi | `projeler/taslak/etkilesimli-web-uygulama-mimarisi/` |
+| **Sürdürülebilir Yürüyüş Uygulaması** | Sağlıklı yaşam / alışkanlık uygulaması | `projeler/taslak/surdurulebilir-yuruyus-uygulamasi/` |
+| **Kuran Çeviri Uygulaması** | Metin / çeviri / okuma uygulaması | `projeler/taslak/kuran-ceviri-uygulamasi/` |
+| **Triangle Üçgen Oyunu** | Geometrik / mantık oyunu | `projeler/taslak/triangle-ucgen-oyunu/`
 
-## Proje Detayları (Yazılım / Ürün Projeleri)
+## Proje Detayları (Uygulama, Oyun, Sistem ve Yaratıcı Projeler)
 
-### Aktif ve Tamamlanmış Yazılım Projeleri
+### Aktif ve Tamamlanmış Projeler
 
 #### Cinethos (eski adıyla CineTrack) & CineBabylonTower
 - **Tür:** Mobil Uygulama & Web Önizleme (Kotlin, Jetpack Compose, TypeScript/React, TMDB API)
@@ -157,7 +174,7 @@ Bu depo yazılım/ürün projelerinin envanteridir. Kitap ve hikâye çalışmal
 - SVG vektör geometrik yıldız logosu.
 - `#050507` ve `#0a0e1a` koyu tema paleti, glassmorphism kartlar ve yüzen kapsül alt navigasyon çubuğu.
 
-### Yazılım / Ürün Taslakları
+### Uygulama, Oyun ve Yaratıcı Proje Taslakları
 
 #### Antik Bağlam Ağı (GraphRAG Bilgi Grafiği)
 - **Tür:** Araştırma & Bilgi Grafiği Platformu (Python, CIDOC CRM, Neo4j/RDF, Qdrant, GraphRAG)
@@ -228,7 +245,7 @@ ChatGPT konuşmalarından gelen ek proje kararları ilgili proje README dosyalar
 
 ## Ayrı Yazım Çalışmaları
 
-Bu eserler yazılım proje portföyüne dahil değildir. Ayrı yazarlık envanteri `raporlar/yazarlik/eser-envanteri.json` içinde tutulur. Aşağıdaki kayıtlar proje/özet/süreklilik dokümantasyonudur; tam el yazması veya senaryo metinlerinin depoda bulunduğu anlamına gelmez.
+Bu eserler uygulama/oyun portföyünden ayrı bir yazılı eser koleksiyonudur; yine de her biri bu depoda proje kaydı olarak tutulur. Ayrı yazarlık envanteri `raporlar/yazarlik/eser-envanteri.json` içinde tutulur. Aşağıdaki kayıtlar proje/özet/süreklilik dokümantasyonudur; tam el yazması veya senaryo metinlerinin depoda bulunduğu anlamına gelmez.
 
 - **Gölge Han: 313** — `projeler/aktif/golge-han-313/README.md`. Kitap metni ve yazarlık asistanı kapsamı ayrı takip edilir.
 - **Bir Günlüğüne İnsan Olsaydın?** — `projeler/taslak/bir-gunlugune-insan-olsaydin/README.md`.
@@ -244,4 +261,4 @@ Vortex Drift ve İz Game tamamlanmış oyunlar olarak mevcut klasörlerinde koru
 
 ## Sabitlenen Sohbetlerden Aktarılan Ek Projeler
 
-Aralık 2026'da sabitlenen sohbetlerden aktarılan beş yazılım/sistem projesi ve dört yazılı eser için ayrıntılı kayıtlar [`EK-PROJELER-INDEKS.md`](EK-PROJELER-INDEKS.md) dosyasında listelenmiştir. Bu kayıtlar mevcut envanterle çakışmayacak ayrı klasörlere eklenmiştir; yazarlık otomasyonlarının kapsamı bu aktarımda değiştirilmemiştir.
+Projeler alanındaki sohbetlerden aktarılan uygulama, oyun, sistem, müzik ve yazılı eser projeleri için ayrıntılı kayıtlar [`EK-PROJELER-INDEKS.md`](EK-PROJELER-INDEKS.md) dosyasında listelenmiştir. Bu kayıtlar mevcut envanterle çakışmayacak ayrı klasörlere eklenmiştir; yazarlık otomasyonlarının kapsamı bu aktarımda değiştirilmemiştir.
