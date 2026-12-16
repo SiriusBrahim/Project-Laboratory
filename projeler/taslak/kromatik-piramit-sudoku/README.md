@@ -1,42 +1,67 @@
-# Kromatik Piramit Sudoku
+# Kromatik Piramit Sudoku — 405 Hücreli Geometri
 
-- **Tür:** 2D / 3D Geometrik Bulmaca Oyunu
-- **Durum:** Taslak (Henüz yapımına başlanmadı)
+- **Tür:** Python tabanlı geometrik model / 2D–3D bulmaca altyapısı
+- **Durum:** Geometri spesifikasyonu tanımlandı; Sudoku kural sistemi ve oynanış henüz kesinleştirilmedi.
+- **Geliştirme tercihi:** Önce sayısal geometri ve terminal çıktısı; PNG üretimi temel teslimat değildir.
 
-## Özet
+## 1. Tahta Topolojisi
 
-Kare taban ve 4 üçgen yüzden oluşan açılmış piramit tahtasında renk ve Sudoku mantığını birleştiren oyun.
+Model, merkezde bir kare yüz ve çevresinde dört üçgen yüzden oluşan beş yüzlü piramit açınımını kullanır. Her yüz 9×9 hücre içerir:
 
-## Mevcut Detaylar ve Fikir Notları
+| Yüz | Hücre ID aralığı | Hücre sayısı |
+|---|---:|---:|
+| Merkez | 1–81 | 81 |
+| Üst | 82–162 | 81 |
+| Alt | 163–243 | 81 |
+| Sol | 244–324 | 81 |
+| Sağ | 325–405 | 81 |
+| **Toplam** | **1–405** | **405** |
 
-- Her üçgen yüz 9 üçgensel hücreye bölünür.
-- 1–27 sayı havuzu ve renk kısıt kurallarıyla özgün uzamsal bulmaca mekaniği.
+Hücre kimlikleri yüz aralıkları boyunca benzersiz ve sabittir. Hücre sıralaması, yüzün kendi 9×9 yerel koordinatlarıyla deterministik olarak eşleşmelidir.
 
-## 1. Teknik Mimari
-- *Henüz değerlendirilmedi — AI incelemesi bekliyor.*
+## 2. Hücre Veri Sözleşmesi
 
-## 2. Yeni Teknolojiler ve Kullanılabilecek Araçlar
-- *Henüz değerlendirilmedi — AI incelemesi bekliyor.*
+Her hücre aşağıdaki alanları taşımalıdır:
 
-## 3. Özellik Listesi ve Geliştirme Yol Haritası
-- *Henüz değerlendirilmedi — AI incelemesi bekliyor.*
+- `id`: 1–405 aralığında benzersiz kimlik.
+- `type`: hücre geometrisi/türü.
+- `face`: `center`, `top`, `bottom`, `left`, `right`.
+- `layer`: ilgili yüz üzerindeki katman/halkasal sıra.
+- `position`: yüz içindeki satır-sütun veya yerel koordinat.
+- `orientation`: hücrenin yüz ve komşuluk sistemine göre yönelimi.
+- `center`: hücre merkezinin koordinatı.
+- `vertices`: hücre köşe koordinatları.
+- `color`: hücreye atanmış renk; makine tarafından işlenebilir RGB/hex biçimi.
 
-## 4. Rakip Uygulamalar ve Benzer Projeler
-- *Henüz değerlendirilmedi — AI incelemesi bekliyor.*
+Geometri modeli ile çizim/renderer katmanı ayrılmalıdır. Python terminal çıktısı hücre kimliği, yüz, katman, konum, yönelim, merkez, köşeler ve rengi denetlenebilir biçimde göstermelidir.
 
-## 5. Eksik Noktalar ve Potansiyel Sorunlar
-- *Henüz değerlendirilmedi — AI incelemesi bekliyor.*
+## 3. Uygulama Sırası
 
-## 6. Geliştirmeye Hazır mı? (Hazırlık Değerlendirmesi)
-- **Durum:** Ön Araştırma Gerekli
-- **Sonraki Somut Adım:** İlk teknik mimari ve rakip araştırmasını başlat.
+1. Beş yüzün koordinat sistemlerini ve yüzler arası dönüşüm matrislerini tanımla.
+2. 405 hücreyi deterministik biçimde üret.
+3. Her hücrenin merkezini ve köşe koordinatlarını hesapla.
+4. Aynı yüz ve komşu yüzler arasındaki hücre komşuluklarını çıkar.
+5. Geometri doğrulamalarını yaz: benzersiz ID, yüz başına 81 hücre, geçerli köşe sayısı, çakışma/boşluk kontrolleri.
+6. Terminalde tablo/ASCII görünümü ve makine tarafından okunabilir JSON çıktısı üret.
+7. Ancak geometri doğrulandıktan sonra Sudoku/renk kısıtlarını tanımla.
 
-## ChatGPT Görüşmelerinden Eklenen Alternatif Geometri Tasarımı
+## 4. Henüz Karar Verilmemiş Kurallar
 
-> Önemli: Bu bölüm, Gemini kaynak notundaki “her üçgen yüz 9 hücre / 1–27 havuzu” tarifinden daha ayrıntılı ve farklı bir geometri tarifidir. İki tasarım otomatik olarak birleştirilmemiştir; karar verilmesi gerekir.
+- Sayı havuzunun ve yüzler arası sayı tekrarının kesin kuralı.
+- Satır, sütun, bölge ve yüzler arası komşuluk kısıtları.
+- Renklerin yalnızca görsel katman mı yoksa çözüm kısıtı mı olduğu.
+- Piramit katlanınca hangi hücrelerin fiziksel olarak komşu kabul edileceği.
+- Bulmaca üretimi, çözüm doğrulama ve zorluk derecelendirme algoritmaları.
 
-- Terminal/Python tarafında PNG yerine sayısal geometri modeli oluşturulması istenmiştir.
-- Toplam **405 hücre** tasarımı: merkez kare yüz 1–81; üst yüz 82–162; alt yüz 163–243; sol yüz 244–324; sağ yüz 325–405.
-- Her hücre için `id`, `type`, `face`, `layer`, `position`, `orientation`, `center`, `vertices` ve `color_rgb` alanları düşünülmüştür.
-- Yüz başına 9×9 hücre düzeni; tepe–taban halkaları, ışınlar ve sektörler üzerinden yüz geometrisinin tanımlanması hedeflenmiştir.
-- Bu 405 hücreli model ile kaynak taslaktaki 1–27 sayı havuzu/üçgensel hücre kuralı aynı tasarımın kesinleşmiş parçaları değildir. Önce oyun tahtasının matematiksel topolojisi ve Sudoku kısıtları karara bağlanmalıdır.
+## 5. Önceki Tasarım Notu
+
+Önceki taslakta geçen “her üçgen yüz 9 hücre” ve “1–27 sayı havuzu” yaklaşımı, 405 hücreli 5×81 geometriyle aynı spesifikasyon değildir. Bu eski fikir güncel geometriye otomatik olarak karıştırılmamalıdır; oyun kuralları ayrı bir karar kaydıyla kesinleştirilmelidir.
+
+## 6. Kabul Kriterleri
+
+- Toplam hücre sayısı tam olarak 405 olmalı.
+- Her yüz tam olarak 81 hücre içermeli.
+- ID aralıkları çakışmamalı ve eksiksiz 1–405 kümesini oluşturmalı.
+- Her hücre zorunlu veri sözleşmesi alanlarını taşımalı.
+- Aynı girdiden aynı geometri ve aynı hücre sıralaması üretilmeli.
+- Geometri testi, renderer veya PNG üretimine ihtiyaç duymadan çalışmalı.
