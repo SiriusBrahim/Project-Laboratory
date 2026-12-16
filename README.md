@@ -85,11 +85,18 @@ Bu depo yazılım/ürün projelerinin envanteridir. Kitap ve hikâye çalışmal
 
 #### Sirius AI Haber
 - **Tür:** Web Servisi & Otomasyon Arka Ucu (Cloudflare Workers, D1)
-- **Durum:** Kurulu / Yayında
+- **Durum:** Android istemci deposu mevcut; backend/radyo servisinin ayrı kaynak deposu eşleştirmesi henüz doğrulanmadı.
 - **Özet:** Otomatik haber toplama, kümeleme, çoklu LLM özetleme ve canlı radyo çalma listesi arka ucu.
 - Çoklu LLM özetleme ve hikaye kümeleme (story clustering) boru hattı.
 - Canlı dinamik sesli haber akışı / radyo çalma listesi ve dinamik reklam entegrasyonu.
 - Altyapı Supabase'den Cloudflare Workers + Cloudflare D1 mimarisine taşındı.
+
+#### Public Pulse (Celebrity Score)
+- **Tür:** Android uygulaması (Kotlin, Jetpack Compose, Room, Wikimedia REST API)
+- **Durum:** Aktif prototip; kaynak kodu [SiriusBrahim/public-pulse](https://github.com/SiriusBrahim/public-pulse) deposunda.
+- Ana ekran, sıralamalar, karşılaştırma ve metodoloji sekmeleri; kişi detayları ve oy verme akışı.
+- Yerel Room verisi, Türkçe Wikipedia özetleri ve Wikimedia aylık sayfa görüntülenme verileri.
+- Beğenilebilirlik, popülerlik, kutuplaşma, momentum ve güven düzeyi gibi ayrı metrikler; metodoloji/itiraz şeffaflığı.
 
 #### AI Yatırım Araştırma Asistanı (AI_Yatirim_Arastirma_Asistani_bist)
 - **Tür:** Masaüstü Finansal Analiz Platformu (Python)
@@ -100,11 +107,11 @@ Bu depo yazılım/ürün projelerinin envanteridir. Kitap ve hikâye çalışmal
 - Otomatik HTML portföy tanılama ve analiz raporları üretimi.
 
 #### Multi-Agent AI Browser Studio
-- **Tür:** Masaüstü Stüdyo & Geliştirici Ortamı (Electron, WebView2 / PySide6)
-- **Durum:** Aktif Prototip
-- **Özet:** API anahtarı gerektirmeden Gemini, Claude, ChatGPT ve DeepSeek web arayüzlerini çoklu ajan boru hattında çalıştıran stüdyo.
-- Paralel AI kodlama ajanlarını canlı önizleme penceresiyle yan yana çalıştırma konsepti.
-- Electron masaüstü stüdyosu ve web önizlemesi mevcut.
+- **Tür:** Electron masaüstü stüdyosu + React/Vite web yüzeyi
+- **Durum:** Aktif prototip; kaynak kodu mevcut, uçtan uca kabul denetimi ayrı yapılmalı.
+- **Depo:** [SiriusBrahim/Sirius-AI](https://github.com/SiriusBrahim/Sirius-AI)
+- Electron Main/Preload ve izin listeli IPC köprüsü, `WebContentsView` tabanlı ajan görünümleri, seçici yönetimi, prompt gönderme/yanıt çıkarma, yerel proje dosyası okuma-yazma, yedekleme ve checkpoint işlevleri için kod bulunur.
+- Mimari belgeler ile gerçek kaynak kod arasında tarihsel tutarsızlıklar bulunduğundan, belgeler kaynak dosyalarla yeniden eşleştirilmelidir.
 
 #### Bir Yudum E-Mail Archiver & Hikaye İlham Motoru (ilham)
 - **Tür:** Python IMAP Otomasyonu & Etkileşimli Dashboard
@@ -128,6 +135,13 @@ Bu depo yazılım/ürün projelerinin envanteridir. Kitap ve hikâye çalışmal
 - Uzmanlaşmış ajan rolleri: Worldbuilder, Character Architect, Plot Auditor, Prose Stylist.
 - Drive'daki `01.plan.json` / `02.plan.json` yapılandırılmış plan şemaları ve *Dünyanın Sonu / Yıldızların Laneti* bilimkurgu taslağı.
 
+
+#### AI Yazar Stüdyosu: Çift Yazar Sistemi & LiteraryOS
+- **Tür:** AI destekli masaüstü yazarlık ve editoryal çalışma alanı.
+- **Durum:** Aktif; iki ayrı uygulama hattı vardır.
+- **LiteraryOS:** Electron/React uygulaması, [SiriusBrahim/literaryos](https://github.com/SiriusBrahim/literaryos) deposunda.
+- **AI Yazar Unified:** Python + PyQt6 yerel uygulaması; skeleton-first mimari, JSON/JSONL autosave, history/undo, fixture 01–09 ve fixture başına sağlayıcı seçimi. Ayrıntı: [ai-yazar-unified](./projeler/aktif/ai-yazar-unified/README.md).
+- Gelecekteki TTS için Voice Passport veri sözleşmesi: `voice_provider_id`, `speaker/voice_id` veya `seed_hash`, SSML/prosody ve `notes`. Bu, mevcut TTS entegrasyonunun tamamlandığı anlamına gelmez.
 
 #### Geometrik Bulmaca Konsept Üreticileri
 - **Tür:** Python (matplotlib) + Canva Tasarım Scriptleri
@@ -214,13 +228,17 @@ ChatGPT konuşmalarından gelen ek proje kararları ilgili proje README dosyalar
 
 ## Ayrı Yazım Çalışmaları
 
-Bu eserler yazılım proje portföyüne dahil değildir. Ayrı yazım otomasyonu tarafından takip edilir:
+Bu eserler yazılım proje portföyüne dahil değildir. Ayrı yazarlık envanteri `raporlar/yazarlik/eser-envanteri.json` içinde tutulur. Aşağıdaki kayıtlar proje/özet/süreklilik dokümantasyonudur; tam el yazması veya senaryo metinlerinin depoda bulunduğu anlamına gelmez.
 
-- **Gölge Han: 313** — mevcut dosya: `projeler/aktif/golge-han-313/README.md`. Kitap metni ve yazarlık asistanı kapsamı birbirinden ayrıştırılarak takip edilir.
-- **Bir Günlüğüne İnsan Olsaydın?** — mevcut dosya: `projeler/taslak/bir-gunlugune-insan-olsaydin/README.md`. Felsefi bilimkurgu/hikâye çalışmasıdır.
-- **Dünyanın Sonu** — `projeler/taslak/dunyanin-sonu/README.md`. Roman taslağı ve perde/sahne temelli görsel-sesli anlatı planı.
-- **Cheri Cheri Lady** — `projeler/taslak/cheri-cheri-lady/README.md`. 1986'da geçen, Louie–Lara–Elias aşk üçgenini konu alan romantik hikâye.
-- **Şeytanın Laneti** — `projeler/taslak/seytanin-laneti/README.md`. “Şeytan” adlı korku kitabı etrafında gelişen hikâye ve senaryo uyarlaması.
+- **Gölge Han: 313** — `projeler/aktif/golge-han-313/README.md`. Kitap metni ve yazarlık asistanı kapsamı ayrı takip edilir.
+- **Bir Günlüğüne İnsan Olsaydın?** — `projeler/taslak/bir-gunlugune-insan-olsaydin/README.md`.
+- **Dünyanın Sonu** — `projeler/taslak/dunyanin-sonu/README.md`. Perde/sahne temelli görsel-sesli anlatı planı.
+- **Cheri Cheri Lady** — `projeler/taslak/cheri-cheri-lady/README.md`. 1986'da geçen Louie–Lara–Elias aşk üçgeni.
+- **Şeytanın Laneti** — `projeler/taslak/seytanin-laneti/README.md`. Korku hikâyesi ve senaryo uyarlaması.
+- **Yankı Odası: Altın Saat** — `eserler/aktif/yanki-odasi/README.md`. Kerem, Elif ve 04:17 zaman çapası.
+- **Yansıma ve Yaratıcı** — `eserler/taslak/yansima-ve-yaratici/README.md`. Felsefi kurgu/inceleme taslağı.
+- **Tanrıyı Kim Yarattı?** — `eserler/taslak/tanriyi-kim-yaratti/README.md`. Nedensellik ve döngüsel varoluş üzerine spekülatif çalışma.
+- **Dinozorları Yok Eden Uzay Gemisi** — `eserler/taslak/dinozorlari-yok-eden-uzay-gemisi/README.md`. Antik gemi/Watchers mitosuyla ilişkili bilimkurgu taslağı.
 
 Vortex Drift ve İz Game tamamlanmış oyunlar olarak mevcut klasörlerinde korunur; taşınmaz veya silinmez.
 
