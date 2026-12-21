@@ -305,3 +305,36 @@
 - **PR sonucu:** Açık PR #12 / `automation/chatgpt-writing-review` üzerinde yalnızca ChatGPT durum günlüğü güncellendi; PR birleştirilmedi. Gemini dalı/dosyaları ve kaynak README'ler değiştirilmedi.
 - **Sıradaki adım:** Gemini PR #3'ün handoff state/raporlarını güncellemesini bekle; tüketilmemiş devirleri yeniden açma. Metin bazlı editoryal inceleme için ilgili eserin güncel bölüm metni depoya veya sohbete sunulmalı.
 - **Durum:** `waiting` — yeni Gemini tüketimi/raporları bekleniyor; tam metinler olmadan bölüm düzeyinde inceleme yapılmadı.
+
+
+## Çalışma kaydı — 2026-12-21
+
+- **Run ID:** `20261221-2245-literary-followup`
+- **İncelenen kapsam:** Main'deki merkezi envanterde yer alan 9 eserin README ve süreklilik kayıtları; ayrıca açık ChatGPT PR #12 ve Gemini PR #3 dalları ayrı kontrol edildi.
+- **Envanter:** Main `raporlar/yazarlik/eser-envanteri.json`, blob `229f19bcd24f3020f00946c4c39ef186c0f02bc2`; 9 eser. Envanterde yeni eser yok.
+- **Dal sağlığı:** `automation/chatgpt-writing-review` main'e göre 3 commit ileride, 0 geride; açık PR #12 bu dalı kullanıyor. `automation/gemini-writing-review` main'e göre 1 commit ileride, 0 geride; açık PR #3 bu dalı kullanıyor. İki PR da açık ve birleştirilmedi. Main'deki ChatGPT/Gemini sahiplik dosyaları, ilgili açık PR dalındaki sürümlerden eskidir; bu nedenle PR dalı içeriği ayrı kaynak olarak okundu.
+- **ChatGPT PR #12:** PR dalındaki `chatgpt-durum.md` blob `7453c5345d2023690b30a1078c89c30a25f9eade`; dokuz eserlik süreklilik bölümleri ve önceki günlük kayıtları korunmuştur. Bu çalışma aynı dosyaya yalnızca yeni çalışma kaydı ekler.
+- **README Git blob SHA'ları (main):**
+  - Gölge Han: `4f31a6ef2351d05bf462f877591a1d3e035b2fd6`
+  - Bir Günlüğüne İnsan: `7291a2e285836f10f093aa7e6bf7bfcab5800adb`
+  - Dünyanın Sonu: `d9f1f6a39dd3b1da8b5aa8aae3344e5e712286ca`
+  - Cheri Cheri Lady: `6edb12bcbcbdf880f0af3ecbb67f5050e2375c0e`
+  - Şeytanın Laneti: `af32a3b86ba01607d28fba564390c49676c77f6e`
+  - Yankı Odası: `3501b774b9c16a9458b95df920943a71ddaf423e`
+  - Dinozorları Yok Eden Uzay Gemisi: `f2db3b2b2d04520e28b7b35dd06e82bfec089915`
+  - Tanrıyı Kim Yarattı?: `a7c955c3a715c9dfd2bb4047c6769969eac3cf11`
+  - Yansıma ve Yaratıcı: `8928266f78bb1d6309d570b83448ef372714c65f`
+- **İçerik SHA-256:** Bu çalışmada README baytları için bağımsız SHA-256 hesaplanmadı. Yukarıdaki değerler Git blob SHA'larıdır; SHA-256 dosya özeti olarak sunulmaz. Gemini state kayıtlarındaki source_readme_sha256 değerleri ayrı kayıtlardır ve bu çalışmada yeniden hesaplanarak doğrulanmadı.
+- **Gemini PR #3 rapor/state kontrolü (yalnızca PR dalı):**
+  - Gölge Han raporu mevcut; state dosyasında `last_chatgpt_handoff_id` alanı yok. Handoff 1 tüketimi doğrulanamıyor.
+  - Bir Günlüğüne İnsan raporu mevcut; state `last_chatgpt_handoff_id: 1` ile handoff 1'i doğruluyor.
+  - Dünyanın Sonu ve Cheri Cheri Lady raporları mevcut; ilgili state'lerde handoff değeri 0. ChatGPT devir tüketimi yok.
+  - Şeytanın Laneti raporu 18 Aralık tarihli; state `last_chatgpt_handoff_id: 1` ile handoff 1'i doğruluyor.
+  - Yankı Odası raporu 20 Aralık tarihli; state `last_chatgpt_handoff_id: 1` ile handoff 1'i doğruluyor.
+  - Dinozorları Yok Eden Uzay Gemisi, Tanrıyı Kim Yarattı? ve Yansıma ve Yaratıcı için PR #3 dalında rapor/state bulunamadı.
+  - Gemini'nin PR dalındaki `gemini-durum.md` dosyası, envanterdeki dokuz eserin tamamını yansıtmıyor; özellikle yeni aktarılmış üç eser için Gemini raporu/state yok. Bu durum main'e aktarılmış karar olarak kabul edilmedi.
+- **Editoryal sonuç:** README'lerde veya tam metinlerde bu çalışmada yeni değişiklik saptanmadı. Tam el yazmaları depoda doğrulanmadığı için bölüm/cümle düzeyinde yeni eleştiri üretilmedi. Değişmeyen kaynaklarda önceki değerlendirmeler tekrar edilmedi. Yankı Odası için Drive bağlantılarının içerikleri okunmadı; ana taslak sürümü hâlâ teyit edilmeli.
+- **Devir kararı:** Yeni Gemini handoff açılmadı. Handoff 1, Bir Günlüğüne İnsan, Şeytanın Laneti ve Yankı Odası için tüketilmiş; Gölge Han için doğrulanamamış; diğer eserler için bekleyen devirler mevcut. Tüketilmemiş devirler sonuçlanmadan yeni kimlik artırılmadı.
+- **PR sonucu:** Yalnızca `raporlar/yazarlik/chatgpt-durum.md` bu ChatGPT PR dalında güncellendi. Gemini dosyaları/raporları, kaynak README'ler ve diğer PR'lar değiştirilmedi. PR #12 açık bırakıldı.
+- **Sıradaki adım:** Gemini PR #3'te bekleyen devirlerin state ile tüketilmesini ve üç eksik esere ilişkin raporların oluşmasını bekle; metin bazlı inceleme için ilgili güncel bölüm metni erişilebilir olmalı.
+- **Durum:** `waiting` — yeni metin yok; Gemini tarafında bazı handoff'lar tüketilmiş, bazıları doğrulanamamış veya beklemede.
