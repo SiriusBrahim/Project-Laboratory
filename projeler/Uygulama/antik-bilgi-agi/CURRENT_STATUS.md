@@ -14,3 +14,7 @@
 
 ## Teknik yön
 Kaynaklarda CDLI ve ORACC gibi dijital çivi yazısı korpusları başlangıç veri kaynakları olarak önerildi. OCR, dil işleme, RAG/LLM, knowledge graph ve vektör arama gibi bileşenler tartışıldı; nihai teknoloji stack'i seçilmedi.
+
+## Kanıt modelinde zorunlu ayrım
+
+Henüz veri şeması uygulanmamıştır. Tasarımda eser kaydı, metin/edisyon, çeviri, iddia, kanıt, akademik yorum ve model tarafından üretilen aday ilişki ayrı nesneler olmalıdır. CDLI ve ORACC kaynak önerileridir; entegrasyon veya veri lisansı doğrulaması yapılmış değildir.

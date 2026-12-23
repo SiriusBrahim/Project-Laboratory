@@ -9,3 +9,7 @@
 7. Yanlış kombinasyonların güvenli oyun sonuçlarını tanımla.
 8. Kaynak ekonomisi, ilerleme ve bölüm zorluğunu belirle.
 9. Seçilen motorda prototip yapıp sentez-savaş döngüsünü test et.
+
+## Güvenli prototip sınırı
+
+İlk prototipte yalnızca güvenli ve eğitimsel açıdan basit bir bileşik örneğiyle (H₂O) sentez–silah–düşman etkileşimi denenmelidir. Gerçek kimyasal üretim prosedürleri, tehlikeli maddelerin oranları veya reaksiyon koşulları oyun tasarımına taşınmamalı; tehlikeli içerikler soyut/fantastik etkilere dönüştürülmelidir. Kimyasal doğruluk ile oyun kuralı her tarifte ayrı etiketlenmelidir.

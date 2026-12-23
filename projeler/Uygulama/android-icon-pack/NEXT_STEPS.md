@@ -18,3 +18,7 @@
 - Geleneksel yoğunluk boyutlarını modern uygulamada zorunlu dosya listesi sayma.
 - Launcher entegrasyonunu hedef launcher'ın güncel ve belgelenmiş standardına göre seç.
 - Henüz yapılmamış tasarım, kod, test, paketleme ve yayınlama işlemlerini tamamlandı olarak kaydetme.
+
+## Uygulama öncesi kabul kapısı
+
+İlk prototipten önce hedef launcher ailesi ve entegrasyon standardı seçilmeli; yalnızca Android cihazda çalışması icon pack uyumluluğunu kanıtlamaz. İlk tasarım seti, paket kimlikleri doğrulanmış küçük bir uygulama listesiyle sınanmalı. Bu kapılar geçilmeden geniş ikon kataloğu veya mağaza yayınına yatırım yapılmamalıdır.

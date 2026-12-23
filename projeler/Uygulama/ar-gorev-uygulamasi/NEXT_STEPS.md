@@ -12,3 +12,7 @@ Bu liste kaynak görüşmede kesinleştirilmiş kararları değil, geliştirme i
 8. **Teknik mimari:** Platform, harita/AR altyapısı, backend, veri tabanı, kimlik doğrulama ve güvenlik kararlarını ancak ürün gereksinimleri netleşince ver.
 
 Kullanıcı onayı olmadan bu önerileri kesin ürün kapsamına dönüştürme.
+
+## MVP için kritik doğrulama kapıları
+
+İlk MVP'de AR deneyimi, ödül ekonomisi ve işletme panelinin tamamını aynı anda kurmak yerine tek bir görev–doğrulama–ödül akışı seçilmelidir. Konum tek başına güvenilir görev kanıtı sayılmamalı; görev tipine göre QR/tek kullanımlık işletme kodu veya sunucu doğrulaması değerlendirilmeli. İndirim finansmanı, kullanım sınırı, iptal/iade ve kötüye kullanım kuralları prototip öncesinde tanımlanmalıdır.

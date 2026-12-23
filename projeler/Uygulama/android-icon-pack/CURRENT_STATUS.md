@@ -29,3 +29,5 @@
 ## Kanıt sınırı
 
 Bu durum belgesi yalnızca 23 Aralık 2026 tarihli kaynak sohbet arşivine dayanır. Sonraki sohbetler, kod depoları veya haricî dosyalar bu kayıt kapsamında incelenmemiştir.
+
+**Prototip kabul ölçütü:** En az bir hedef launcher üzerinde ikon paketi kurulup örnek uygulamalara ikon uygulandığı ve eşleşmeyen uygulamalarda bozulma olmadığı test edilmeden uyumluluk tamamlanmış sayılmamalıdır. Bu ölçüt henüz karşılanmış değildir.

@@ -7,3 +7,7 @@
 5. İlk veri kümesinde uzman kaynaklarla doğrulama ve provenance testleri yap.
 6. LLM'yi kaynak bulma/özetleme/aday ilişki çıkarma için kullan; iddia onayı ve kanıt değerlendirmesini izlenebilir kaynaklara bağla.
 7. İlk arayüzde hipotez kartı + kanıt grafiği + alternatif açıklama paneli tasarla.
+
+## İlk dikey dilim ve doğrulama kapısı
+
+İlk prototip, tek bir sınırlı araştırma sorusu ve az sayıda birincil/akademik kaynakla uçtan uca denenmelidir. Her iddia; kaynak kimliği, sayfa/satır konumu, edisyon/çeviri, tarihlendirme, yorumcu ve kanıt türüne bağlanmalıdır. Sistem, doğrudan aktarım iddiası için kronolojik temas ve alternatif açıklama göstermeden ilişkiyi kesinleştirmemelidir.

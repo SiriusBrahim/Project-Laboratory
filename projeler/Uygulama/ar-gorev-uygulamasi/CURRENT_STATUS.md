@@ -28,3 +28,7 @@ Kaynak kodu, veritabanı, API, UI/UX tasarımı, prototip, test, yayın veya iş
 ## Öneri statüsündeki fikirler
 
 Puanlar, rozetler, sosyal görevler, ekip görevleri, AR nesne tarama, kampanyalar, kişiselleştirme ve işletme analitiği asistan önerileridir; kullanıcı onayı olarak yorumlanmamalıdır.
+
+## Ürün riskleri
+
+En kritik çözülmemiş ürün riski, görev tamamlamanın güvenilir biçimde doğrulanması ve gerçek indirimlerin ekonomik olarak sürdürülebilmesidir. AR haritası temel fikirde yer alır; fakat AR'nin her zaman açık olması veya belirli bir AR SDK'sı kullanılması kararlaştırılmamıştır.
