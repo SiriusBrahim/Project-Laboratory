@@ -1,8 +1,8 @@
-# sirius atlantis antika — Sonraki Adımlar
+# Sirius Atlantis / Sirius Antika — Sonraki Adımlar
 
-1. `sources/chatgpt-export-source-index.md` içindeki sohbetleri, `CHATGPT_EXPORT_SOURCE_MANIFEST.md` conversation ID’leriyle orijinal dışa aktarımda aç.
-2. Kaynak sohbetlerdeki ek dosya, görsel, kod ve kararları mevcut README özetiyle karşılaştır.
-3. Güncel GitHub deposu/yerel dosya varsa mevcut durumunu ayrıca doğrula.
-4. Doğrulanmış kararları `DECISIONS.md` içine, kronolojiyi `PROJECT_HISTORY.md` içine işle.
-5. Uygulama projelerinde test/build kanıtı; yazarlık projelerinde son metin/yayın dosyası ile doğrulama yap.
-6. Sonraki adımları somut dosya, test veya metin bölümü referanslarıyla güncelle.
+1. Kullanıcının onayladığı çekirdeği koru: iki isim bağlantılı fakat farklı versiyonları çağrıştırıyor ve yazım isimlerden hareketle ilerleyecek.
+2. “Antika = arşiv/geçmiş” ve “Atlantis = dönüştürücü ileri sistem” ayrımının kullanıcı tarafından benimsenip benimsenmediğini doğrula; şimdilik asistan önerisi olarak tut.
+3. Tür, dönem, gerçeklik düzeyi (bilim kurgu, fantastik veya melez), hedef okur ve serinin kapsamını belirle.
+4. İki yapının ilişkisini, kaynak/teknoloji/zeka kurallarını ve birbirlerine neden ihtiyaç duyduklarını tanımla.
+5. Ana karakterleri, bakış açısını ve ilk kitabın somut çatışmasını oluştur; üçleme planını kesin karar sayma.
+6. Kullanıcı onayıyla bir dünya dosyası ve ilk kitap taslağı hazırla; her yeni kararı DECISIONS.md ve PROJECT_HISTORY.md içinde kaynak türüyle kaydet.

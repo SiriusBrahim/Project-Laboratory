@@ -136,3 +136,14 @@ Bu grup için beş projeye DETAILED_SOURCE_SYNTHESIS.md eklendi. Çocuklarla Bar
 - Vortex Drift 313 — Uygulama/vortex-drift-313 (2026-09-18; üstten görünüş fütüristik motosiklet talebi; araç konsepti kaynak sentezi eklendi).
 
 Bu grupta dört yazarlık projesinin eksik DETAILED_SOURCE_SYNTHESIS.md belgeleri oluşturuldu. Vortex Drift için daha önceki oyun tasarım sentezi korunarak motosiklet konsepti ayrı kaynak belgesiyle eklendi. Kaynak eki 147764.jpg dışa aktarımda listeleniyor ancak görsel içeriği bu işlemde incelenmedi.
+
+
+## 2026-12-24 — Onuncu grup belge iyileştirmesi
+Beş yazarlık projesinin mevcut durum ve sonraki adımlar belgeleri, kaynak sentezleriyle karşılaştırılarak somutlaştırıldı:
+- Bir Günlüğüne İnsan Olsaydın? — Yazarlık/bir-gunlugune-insan-olsaydin. Kaynak indeksinde iki sohbet bulunduğu, ayrıntılı sentezin yalnızca ilkini kapsadığı açıkça kaydedildi; ikinci sohbetin içeriği varsayılmadı.
+- Çocuklarla Barış Mümkün Mü? — Yazarlık/cocuklarla-baris-mumkun-mu. Tam sohbet metninin proje kaynaklarında bulunmadığı ve yalnızca sınırlı konseptin doğrulanabildiği korundu.
+- Şeytanın Gözyaşları — Yazarlık/seytanin-gozyaslari. Kullanıcının açılış fikri ile asistanın fısıltı cümlesi, bölüm planı ve final önerileri ayrıştırıldı.
+- Sirius Atlantis / Sirius Antika — Yazarlık/sirius-atlantis-antika. Kullanıcının isimlerden hareketle seri geliştirme yaklaşımı ile asistanın dünya/üçleme önerileri ayrıldı.
+- Tanrı ile Diyalog — Yazarlık/tanri-ile-diyalog. Özgür irade ve kötülük problemi etrafındaki diyalog taslakları, kesin teolojik hüküm veya tamamlanmış eser olarak sunulmadı.
+
+Bu beş projede CURRENT_STATUS.md ve NEXT_STEPS.md güncellendi. Bir Günlüğüne İnsan Olsaydın? için DETAILED_SOURCE_SYNTHESIS.md kapsam notu da düzeltildi. Ham dışa aktarım JSON'ları GitHub'a yüklenmedi; kaynaklarda bulunmayan ayrıntılar eklenmedi.

@@ -1,8 +1,18 @@
-# cocuklarla baris mumkun mu — Mevcut Durum
+# Çocuklarla Barış Mümkün Mü? — Mevcut Durum
 
-Bu klasör, ChatGPT dışa aktarımındaki proje konuşmalarına dayanarak oluşturulmuş başlangıç arşividir. Kaynak sohbetlerdeki son durum özeti `README.md` içindedir.
+## Proje aşaması
+Tek sohbetlik erken bilim kurgu konsepti. Tam hikâye taslağı veya tamamlanmış eser kanıtı yok.
+
+## Kaynakta doğrulanabilen çekirdek
+- Kaynak kaydı: 2025-10-18 tarihli **Çocuklarla Barış Mümkün Mü?** sohbeti.
+- Mevcut README ve kaynak sentezine göre fikir, uzaylı ırkların gelişi ve insanlarla çatışma/barış olasılığı etrafında şekilleniyor.
+- Kaynak başlığı çocukları öne çıkarsa da mevcut kayıt, çocukların ana karakter, arabulucu, hedef kitle veya yalnızca tematik unsur olduğunu doğrulamıyor.
+
+## Bilgi eksikleri
+Tam mesaj metni bu proje klasöründeki kaynaklarda bulunmadığından esin kaynağı film, karakterler, çatışma nedeni, barış koşulları, bakış açısı, final ve kullanıcı/asistan katkılarının ayrımı bilinmiyor.
+
+## Mevcut varlıklar
+README.md, sources/chatgpt-export-source-index.md ve kapsamı açıkça sınırlanmış sources/DETAILED_SOURCE_SYNTHESIS.md konsept kaydını içerir. Diğer standart proje belgeleri karar ve takip çerçevesidir.
 
 ## Doğrulama sınırı
-- Güncel kod deposu, yerel dosyalar, yayın/dağıtım durumu ve son testler bu arşivleme işleminde bağımsız olarak doğrulanmadı.
-- Bu nedenle “tamamlandı”, “çalışıyor” veya “yayında” gibi durumlar yalnızca kaynak sohbetlerde açıkça doğrulanıyorsa kullanılmalıdır.
-- Belirsiz noktalar doğrulanana kadar açık kabul edilir.
+Bu proje için ayrıntılı olay örgüsü, karakter veya dünya kuralı eklenmemiştir. Tam sohbet transkripti incelenmeden bu alanlarda çıkarım yapılmamalıdır.

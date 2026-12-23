@@ -1,8 +1,8 @@
-# tanri ile diyalog — Sonraki Adımlar
+# Tanrı ile Diyalog — Sonraki Adımlar
 
-1. `sources/chatgpt-export-source-index.md` içindeki sohbetleri, `CHATGPT_EXPORT_SOURCE_MANIFEST.md` conversation ID’leriyle orijinal dışa aktarımda aç.
-2. Kaynak sohbetlerdeki ek dosya, görsel, kod ve kararları mevcut README özetiyle karşılaştır.
-3. Güncel GitHub deposu/yerel dosya varsa mevcut durumunu ayrıca doğrula.
-4. Doğrulanmış kararları `DECISIONS.md` içine, kronolojiyi `PROJECT_HISTORY.md` içine işle.
-5. Uygulama projelerinde test/build kanıtı; yazarlık projelerinde son metin/yayın dosyası ile doğrulama yap.
-6. Sonraki adımları somut dosya, test veya metin bölümü referanslarıyla güncelle.
+1. Ayna karşılaşmasının ana sahnesini ve karakterin Tanrı'ya yönelttiği soruları kullanıcı girdisi olarak koru.
+2. Özgür irade, ilahi önbilgi/kudret, kötülüğe müdahale etmeme, masumların acısı ve ibadet-ödül ilişkisini ayrı argüman başlıkları halinde düzenle.
+3. Her soruda itirazın en güçlü biçimini koru; Tanrı'nın cevabını kolay teselliyle veya “özgürlük her şeyi açıklar” varsayımıyla tartışmayı kapatan bir metne dönüştürme.
+4. Asistanın önceki cevaplarını yaratıcı taslak olarak ele al; bunları İslam kelamının veya başka bir inanç geleneğinin kesin öğretisi gibi sunma.
+5. Ayna Hikâyesi ile aynı evrende olup olmadığını ve anlatının kısa diyalog, öykü veya daha uzun eser formatını kullanıcı kararıyla netleştir.
+6. Diyalogların nihai sırasını ve anlatıcı sesini belirledikten sonra sahne taslağını yaz; kullanıcı onayıyla kesinleşen görüşleri DECISIONS.md içine al.
