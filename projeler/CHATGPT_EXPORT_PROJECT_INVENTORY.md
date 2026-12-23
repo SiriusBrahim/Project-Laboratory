@@ -126,3 +126,13 @@ Bu grup mevcut proje klasörlerine ayrıntılı kaynak sentezi ekleyerek yedi be
 - Çocuklarla Barış Mümkün Mü? — Yazarlık/cocuklarla-baris-mumkun-mu (2025-10-18; 1 sohbet; yalnızca envanter düzeyinde kısa konsept bilgisi).
 
 Bu grup için beş projeye DETAILED_SOURCE_SYNTHESIS.md eklendi. Çocuklarla Barış Mümkün Mü kaydında tam sohbet metni mevcut proje kaynaklarında bulunmadığından sentez açıkça kapsam sınırlı tutuldu; eksik olay örgüsü uydurulmadı.
+
+
+## 2026-12-24 dokuzuncu grup — dört eksik yazarlık sentezi ve Vortex araç tasarımı
+- Dünyanın Sonu — Yazarlık/dunyanin-sonu (2026-03-02 ana sohbet indeksi; 2026-12-22 kaynak raporu; ses/görsel zamanlama kuralları).
+- Gece Yarısı ve Neon Işıkları — Yazarlık/gece-yarisi-ve-neon-isiklari (2025-12-26; 1986 diskotek hikâyesi, ilk taslak ve karakter ilkeleri).
+- Şeytan'ın Laneti — Yazarlık/seytanin-laneti (2025-02-10; korku kitabı, balıklar, kedi, ölüm ilanı ve senaryo taslağı).
+- Sonsuz Merdiven — Yazarlık/sonsuz-merdiven (2026-03-20; kısa felsefi-psikolojik fikir).
+- Vortex Drift 313 — Uygulama/vortex-drift-313 (2026-09-18; üstten görünüş fütüristik motosiklet talebi; araç konsepti kaynak sentezi eklendi).
+
+Bu grupta dört yazarlık projesinin eksik DETAILED_SOURCE_SYNTHESIS.md belgeleri oluşturuldu. Vortex Drift için daha önceki oyun tasarım sentezi korunarak motosiklet konsepti ayrı kaynak belgesiyle eklendi. Kaynak eki 147764.jpg dışa aktarımda listeleniyor ancak görsel içeriği bu işlemde incelenmedi.

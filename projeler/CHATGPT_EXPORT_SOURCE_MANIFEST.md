@@ -278,3 +278,20 @@ Her kaynak 2025/2026 tarihli dışa aktarım sohbet JSON'undan incelendi. Bu be�
 - 2025-10-18 — Çocuklarla Barış Mümkün Mü — 68f42985-0c0c-8329-90b0-5ee52032ef06
 
 Not: Çocuklarla Barış Mümkün Mü için tam sohbet metni bu klasördeki kaynak indeksinde bulunmadığından sentez yalnızca mevcut kısa proje tanımıyla sınırlıdır; transkript ayrıntıları doğrulanmış değildir.
+
+
+## 2026-12-24 — Dokuzuncu grup kaynak sohbetleri
+### Yazarlık / Dünyanın Sonu
+- 2026-03-02 — Dünyanın Sonu - Roman (merkezi kaynak indeksinde).
+- 2026-12-22 — Kaynak sohbet arşivi: 2026-12-22-kaynak-sohbet-arsivi.md.
+### Yazarlık / Gece Yarısı ve Neon Işıkları
+- 2025-12-26 — Cheri cheri Lady - Roman — 694edf64-2e1c-8329-aa07-f64543389cd9
+### Yazarlık / Şeytan'ın Laneti
+- 2025-02-10 — Şeytanın Laneti - Roman (merkezi kaynak indeksinde).
+### Yazarlık / Sonsuz Merdiven
+- 2026-03-20 — Sonsuz Merdiven — 69bd9a47-7934-8331-9c91-4eae0c853071
+### Uygulama / Vortex Drift 313 — ek araç konsepti kaynağı
+- 2026-09-18 — Fütüristik motosiklet tasarımı — 6aad9227-7220-83eb-a7e9-3aa4f726fdc7
+- Ek: 147764.jpg (1080×2316 JPEG; görselin içeriği ayrıca incelenmedi).
+
+Not: Dünyanın Sonu ve Şeytan'ın Laneti için mevcut arşiv belgeleri kendi kapsam notlarını korur; merkezi manifestteki tarih/başlık kayıtları tam sohbetin tamamının incelendiği anlamına gelmez.
