@@ -1,8 +1,20 @@
-# ai yazar studyosu — Mevcut Durum
+# AI Yazar Stüdyosu — Mevcut Durum
 
-Bu klasör, ChatGPT dışa aktarımındaki proje konuşmalarına dayanarak oluşturulmuş başlangıç arşividir. Kaynak sohbetlerdeki son durum özeti `README.md` içindedir.
+## Ürün durumu
+- Ürün vizyonu ve fikstür/pipeline gereksinimleri ayrıntılı olarak tanımlanmıştır.
+- Kaynak export'ta birden fazla HTML/React prototipi, Electron/Node masaüstü iskeleti ve Kotlin Android port talebi vardır.
+- 2026-06-08 itibarıyla kullanıcı önce tüm sistemi değil, iskeleti parça parça şekillendirmek istedi.
+- Kaynak export, tüm fikstürlerin çalışan ve bütünleşik bir uygulamada tamamlandığını kanıtlamaz.
 
-## Doğrulama sınırı
-- Güncel kod deposu, yerel dosyalar, yayın/dağıtım durumu ve son testler bu arşivleme işleminde bağımsız olarak doğrulanmadı.
-- Bu nedenle “tamamlandı”, “çalışıyor” veya “yayında” gibi durumlar yalnızca kaynak sohbetlerde açıkça doğrulanıyorsa kullanılmalıdır.
-- Belirsiz noktalar doğrulanana kadar açık kabul edilir.
+## Güncel çalışma bağlamı
+ChatGPT'nin mevcut proje bağlamında uygulama ai-yazar-unified adıyla yerel PyQt6 projesi olarak tanımlanmıştır; JSON/JSONL tabanlı kayıt, autosave, geçmiş/undo ve fixture-first iskelet yaklaşımı öne çıkar. Bu bilgi kaynak export'un Electron/Node prototipinden ayrıdır ve güncel depo/çalışma ağacı incelenerek doğrulanmalıdır.
+
+## Güvenlik notu
+2026-06-04 kaynak konuşmasında paylaşılan prototip HTML/JS kodunda Mistral API anahtarı sabit metin olarak yer alıyordu. Anahtarın halen geçerli olup olmadığı bilinmiyor. Geçerliyse iptal edilip yenilenmeli; anahtarlar kaynak koduna veya proje arşivine yazılmamalı, yerel secret/env yapılandırmasında tutulmalıdır.
+
+## Doğrulanmamış noktalar
+- Güncel PyQt6 çalışma ağacının tam fixture listesi ve her fixture'ın uygulama durumu.
+- JSON/JSONL şemasının güncel sürümü ve migration davranışı.
+- AI sağlayıcılarının gerçek API erişimi, kota ve fallback akışları.
+- Autosave, undo/redo, revision-output ilişkilerinin test kapsamı.
+- TTS modülünün ve Voice Passport kaydının uygulanma durumu.
