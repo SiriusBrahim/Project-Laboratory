@@ -18,3 +18,7 @@ ChatGPT'nin mevcut proje bağlamında uygulama ai-yazar-unified adıyla yerel Py
 - AI sağlayıcılarının gerçek API erişimi, kota ve fallback akışları.
 - Autosave, undo/redo, revision-output ilişkilerinin test kapsamı.
 - TTS modülünün ve Voice Passport kaydının uygulanma durumu.
+
+## Proje sürekliliği notu — Voice Passport
+
+Proje bağlamında kullanıcı tarafından korunması istenen TTS ses sürekliliği gereksinimi: karakter/ses çıktılarında sağlayıcı ve ses kimliği kaybolmamalı. Planlanan Voice Passport alanları `voice_provider_id`, `voice_id` veya seed hash'i ve SSML/prosody yapılandırmasını kapsar. Bu gereksinimin uygulandığına dair mevcut export kaynaklarında veya bu arşiv denetiminde kod kanıtı yoktur; uygulanmamış/ doğrulanmamış gereksinim olarak tutulmalıdır.

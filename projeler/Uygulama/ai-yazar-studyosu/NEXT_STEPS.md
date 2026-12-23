@@ -27,3 +27,11 @@
 
 ## Kabul ölçütü
 Her fixture için veri kaybı olmadan autosave/undo, tekrarlanabilir AI üretimi, plan-output eşleştirmesi ve kontrollü aktarım kanıtlanmadan fixture tamamlandı sayılmamalıdır.
+
+## Voice Passport — ek gereksinim
+
+- Karakter/ses fikstürü ve üretilen ses çıktısı arasında kalıcı Voice Passport bağlantısı kur.
+- En az `voice_provider_id`, `voice_id` veya seed hash'i ve SSML/prosody ayarlarını sürümlü metadata olarak sakla.
+- Aynı karakter yeniden seslendirildiğinde aynı ses kimliği ve prosody konfigürasyonunun kullanılmasını test et.
+- Sağlayıcı veya model değiştiğinde eski ses pasaportunu sessizce ezme; yeni sürüm oluştur ve değişikliği görünür kıl.
+- Bu alanların UI, JSON/JSONL şeması ve export/import akışındaki uygulanma durumu henüz doğrulanmadı.

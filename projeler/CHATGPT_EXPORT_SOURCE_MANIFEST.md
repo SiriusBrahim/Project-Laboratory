@@ -295,3 +295,22 @@ Not: Çocuklarla Barış Mümkün Mü için tam sohbet metni bu klasördeki kayn
 - Ek: 147764.jpg (1080×2316 JPEG; görselin içeriği ayrıca incelenmedi).
 
 Not: Dünyanın Sonu ve Şeytan'ın Laneti için mevcut arşiv belgeleri kendi kapsam notlarını korur; merkezi manifestteki tarih/başlık kayıtları tam sohbetin tamamının incelendiği anlamına gelmez.
+
+## 2026-12-24 — On birinci grup uygulama kaynak denetimi
+### Uygulama / Cinethos
+- 2026-11-14 — Proje Denetimi — 6af82eef-62f4-83ed-a17b-5034e9580eb0
+- 2026-12-14 — Android_Native (2) — 6b1fc683-3690-83eb-8944-cf47994a9068
+- 2026-12-21 — Dalları Birleştirme — 6b2934cd-f50c-83ed-bbea-28b850c74138
+### Uygulama / AI Yazar Stüdyosu
+- Kaynak export sohbetleri önceki manifest kayıtlarında listelenmiştir. Voice Passport, export dışındaki proje süreklilik gereksinimi olarak ayrıca işaretlendi; kaynak sohbet UUID'si uydurulmadı.
+### Uygulama / Sirius AI Haber
+- 2026-05-03 — Plan Geliştirme Önerileri — 69f7a32b-4fc4-83eb-8a2e-140e462f2813
+- 2026-05-07 — Yama Kodu Eklemek — 69fc8086-b528-83eb-ab83-617855816d24
+- 2026-05-28 — Radyo Özelliği Planı — 6a18d43b-f050-83eb-aaf4-e8920bdd7357
+### Uygulama / Pixelfang: Snake Maze
+- 2026-11-29 — Pixelfang geliştirme ve Android test kontrolü (10) — 6b0c29bf-34c0-83ed-885a-f74dbf911c8f
+- 2026-11-09 — Oyun İnceleme Raporu — 6af200d2-d448-83eb-9af5-37d2f0db9ae1
+### Uygulama / Kromatik Sudoku
+- 2026-11-06 — Kod Hatası Düzeltme — 6aee3f23-a4e8-83eb-852f-e5f6d37cdd72
+
+Bu grup, mevcut kaynak indekslerinde yer alan kayıtları yeniden değerlendirdi; yeni conversation ID veya yeni proje klasörü oluşturulmadı.

@@ -63,3 +63,28 @@ Sohbetlerde ürün önce CineTrack adıyla ele alınmış, daha sonra teknoloji 
 
 ## 5. Kaynak ve güven düzeyi
 Bu sentez, kaynak indeksinde UUID ile listelenen konuşmaların okunabilen metinlerine dayanır. Kod deposu ve ek dosyalar her konuşma için yeniden açılmadığından, uygulandı diye aktarılan bazı işler konuşma raporudur; bağımsız kod doğrulaması değildir.
+
+## 2026-12-24 — Ek kaynak denetimi: Android Native, proxy ve dal konsolidasyonu
+
+### 2026-11-14 — Proje Denetimi
+Kullanıcı, CineTrack deposunun derinlemesine teknik ve UX denetimini istedi; sonraki iki turda güncel GitHub değişiklikleri önceki denetimle karşılaştırılarak tamamlanan, yarım kalan ve yeni önerilen işler ayrıştırıldı. Kaynakta bildirilen bir denetim noktasında 387/387 standart test, 362/362 taste testi ve 11/11 E2E testi başarılıydı; buna rağmen SQLite restore akışında rollback kayıtlarının süreç belleğinde tutulması ve önizleme-onay aralığında revision/hash doğrulamasının eksikliği P0 risk olarak kaldı. Bu sayılar 2026-11-14 tarihli denetim anına aittir; güncel CI sonucu değildir.
+
+### 2026-12-14 — Android_Native (2)
+Kullanıcı, TMDB API anahtarını geçici olarak Android build üzerinden kullanırken uygulamadan bağımsız bir proxy altyapısının da hazırlanmasını istedi. Kaynak konuşmada:
+- Android doğrudan TMDB erişimi geçici çözüm olarak ele alındı; anahtarın APK'ya gömülmesinin çıkarılabilir olduğu açıklandı.
+- Vercel üzerinde `tmdb-proxy-service` API-only altyapısı uygulamaya henüz bağlanmadan hazırlandı.
+- GitHub Actions secret'ının proxy runtime secret'ına otomatik aktarılmadığı ayrıştırıldı.
+- Vercel Preview yapılandırmasında `TMDB_API_KEY` değişkeninin `ANDROID_NATIVE` branch'i için tanımlı olduğu bildirildi.
+- İlk deployment, Vercel Production Branch `master` üzerinden `tmdb-proxy-service` kök dizinini bulamadığı için başarısız oldu; çünkü klasörün yalnızca `ANDROID_NATIVE` dalında bulunduğu belirtildi.
+- Ardından `ANDROID_NATIVE` dalındaki `efaa36d` commit'iyle yeni Preview deployment başlatıldı; son kaynak mesajındaki durum BUILDING idi. Başarılı deployment veya canlı TMDB yanıtı kanıtlanmadı.
+- Kullanıcı, yapılan adımlardan sonra Android derlemesinin başarısız olduğunu bildirdi. Tam Gradle hata çıktısı bu kaynak kesitinde yer almıyor.
+
+### 2026-12-21 — Dalları Birleştirme
+Kullanıcı, Cinethos deposundaki 12 dalın uygun ana dallara aktarılmasını istedi. Asistanın son raporuna göre yalnızca `remediation/full-project-remediation` dalındaki iki dokümantasyon dosyası `master` dalına aktarıldı ve GitHub üzerinden doğrulandı:
+- `docs/audits/BRANCH_CONSOLIDATION_REPORT.md`
+- `docs/DEVELOPMENT_REMEDIATION_PLAN.md`
+
+Kod içeren diğer dallar topluca birleştirilmedi. Bazı dallar test/build hataları veya mimari farklar nedeniyle korumaya alındı; bazıları için silinebilir önerisi verildi. Bu, kullanıcı tarafından dalların silindiği anlamına gelmez. Kullanıcıya bildirilen silme listesi ayrıca kontrol edilmeden dal silme işlemi yapılmış kabul edilmemelidir.
+
+### Güncel yorum
+Bu kaynaklar Cinethos'un web/TypeScript ve Android Native hatlarının birlikte yürüdüğünü, proxy servisinin uygulamaya bağlanmadan hazırlanmasının bilinçli bir ara karar olduğunu ve branch konsolidasyonunun yalnızca güvenli dokümantasyon aktarımıyla sınırlı kaldığını gösterir. Vercel Preview, Android build, TMDB canlı bağlantısı ve kalan branch'ler için güncel doğrulama gerekir.

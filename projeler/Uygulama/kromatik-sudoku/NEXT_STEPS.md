@@ -9,3 +9,9 @@
 7. Python geometri üreticisini terminal çıktısı ve görsel debug ile doğrula.
 8. Sayı yerleşimi için merkez, yön, font bounds ve z-order testleri yaz.
 9. Matematik kilitlendikten sonra oyun motoru/UI/puzzle generator entegrasyonuna geç.
+
+## Geometri kabul kapısı — ek netleştirme
+
+- 405 hücrelik terminal özeti başarılı/istenen çıktı olarak raporlanmamalı; kullanıcı bunu yetersiz buldu.
+- Önce 36 aktif hücreli mega üçgen oyun modeli ile 405 yüzey elemanlı açılmış piramit modelinin farklı veri temsilleri olduğu korunmalı.
+- Sonraki geometri denemesi, yalnızca hücre sayısını yazdırmak yerine kullanıcı tarafından istenen gerçek koordinat/yerleşim görünümünü terminalde doğrulamalı.

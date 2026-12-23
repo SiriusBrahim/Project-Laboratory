@@ -22,3 +22,12 @@ Güncel kod, Supabase şeması/Edge Functions, reklam politikası uyumu, mağaza
 
 ## Kaynak kapsamı ve güncellik
 Kaynak manifestte 2026-05-03, 2026-05-07, 2026-05-20 ve 2026-05-28 tarihli dört sohbet listelenir. Ayrıntılı sentez bu grupta yalnızca 2026-05-20 teknik durum sohbetini tam olarak işler; diğer üç sohbetin ayrıntıları manifestteki kayıtlarıyla korunur, burada yeniden doğrulanmış sayılmaz. Bu nedenle radyo özelliği ve 2026-05-07 yamasının güncel koda uygulanmış olduğu varsayılmamalıdır.
+
+## 2026-12-24 ek kaynak durumu
+
+- Haber toplama/işleme, clustering, kategori, son dakika ve sıfır kesintili DB/API geçişi konuları ayrıntılı plan düzeyinde ele alındı; bu tasarım kararlarının tamamının Supabase'e uygulandığına dair kaynak kanıtı yok.
+- Gemini entegrasyonunda ilk model çağrıları model adı/API sürümü uyumsuzluğu ve free-tier kotası 0 nedeniyle başarısız oldu. Sonraki tekil testte HTTP 200 ve özet metni döndü; bu, üretim seviyesinde sürekli erişim kanıtı değildir.
+- Clustering testlerinde bir örnek batch 10/10 yeni cluster oluşturdu; sonraki debug batch 10/10 işledi, 3 eşleşme ve 7 yeni cluster verdi. Entity extraction ve eşleşme kalitesi hâlâ iyileştirme/ölçüm gerektiriyor.
+- Radyo özelliği yalnızca planlama aşamasındadır. İlk önerilen ürün modeli canlı senkron yayın değil, dinamik playlist tabanlı sesli haber akışıdır.
+
+Bu durum kaynak sohbetlerdeki test çıktıları ve plan önerilerinin özetidir; güncel Supabase deployment'ı veya Android build'i bu arşiv işleminde doğrulanmadı.

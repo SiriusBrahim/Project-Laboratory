@@ -147,3 +147,13 @@ Beş yazarlık projesinin mevcut durum ve sonraki adımlar belgeleri, kaynak sen
 - Tanrı ile Diyalog — Yazarlık/tanri-ile-diyalog. Özgür irade ve kötülük problemi etrafındaki diyalog taslakları, kesin teolojik hüküm veya tamamlanmış eser olarak sunulmadı.
 
 Bu beş projede CURRENT_STATUS.md ve NEXT_STEPS.md güncellendi. Bir Günlüğüne İnsan Olsaydın? için DETAILED_SOURCE_SYNTHESIS.md kapsam notu da düzeltildi. Ham dışa aktarım JSON'ları GitHub'a yüklenmedi; kaynaklarda bulunmayan ayrıntılar eklenmedi.
+
+## 2026-12-24 on birinci grup — uygulama projeleri kaynak/kalite denetimi
+Beş mevcut uygulama projesi tekrar kaynak sohbetleriyle karşılaştırıldı; mükerrer klasör açılmadı:
+- Cinethos — Uygulama/cinethos: 2026-11-14 proje denetimi, 2026-12-14 Android Native/TMDB proxy ve 2026-12-21 dal konsolidasyonu bulguları mevcut durum ve sonraki adımlara eklendi. Proxy deployment/build ve dal silme işlemleri tamamlandı varsayılmadı.
+- AI Yazar Stüdyosu — Uygulama/ai-yazar-studyosu: TTS ses sürekliliği için Voice Passport gereksinimi proje süreklilik notu olarak eklendi; uygulama kanıtı yok.
+- Sirius AI Haber — Uygulama/sirius-ai-haber: 2026-05-03 planlama, 2026-05-07 Gemini/cluster testleri ve 2026-05-28 radyo planı ayrıntılı senteze eklendi. Tekil Gemini HTTP 200 testi üretim entegrasyonu olarak sunulmadı.
+- Pixelfang: Snake Maze — Uygulama/pixelfang-snake-maze: 165 test/Android APK raporuna ek olarak CI güvenlik denetimindeki cross-spawn/glob bulguları ve kullanıcı tarafından açık bırakılan Modern tema/Game Over/UX işleri netleştirildi.
+- Kromatik Sudoku — Uygulama/kromatik-sudoku: Kullanıcının yetersiz bulduğu 405 hücrelik terminal özeti kabul edilmiş nihai geometri olarak sunulmayacak şekilde durum ve kabul ölçütleri netleştirildi.
+
+Yalnızca kaynaklarla desteklenen durumlar eklendi; güncel canlı repo/deployment/build doğrulaması iddia edilmedi.

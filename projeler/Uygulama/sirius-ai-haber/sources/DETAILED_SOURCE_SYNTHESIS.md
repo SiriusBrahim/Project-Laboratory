@@ -63,3 +63,49 @@ Asistan Supabase maliyetini, Compose recomposition yükünü ve reklam yerleşim
 
 ## Sınırlar
 Bu sentez, 2026-05-20 tarihli kullanıcı beyanını kaydeder. Güncel repository, backend, Supabase Edge Functions, build, mağaza yayını ve reklam politikası uygunluğu ayrıca doğrulanmalıdır.
+
+## 2026-12-24 — Eksik üç kaynak sohbetin ayrıntılı sentezi
+
+### 2026-05-03 — Plan Geliştirme Önerileri
+Kullanıcı, kodlama değil planlama aşamasında Supabase üzerinde modüler haber toplama Edge Function'ları ve Android istemcinin kullanacağı son haber tablosunu tasarlamak istedi. Sohbet boyunca plan, tek bir RSS okuyucudan daha geniş bir haber işleme sistemine dönüştü.
+
+**Kullanıcı tarafından plan kapsamına alınan alanlar**
+- RSS kaynaklarının periyodik taranması, ham verinin normalize edilmesi ve kuyruk üzerinden işlenmesi.
+- Haberlerin AI ile özetlenmesi, yinelenen içeriklerin ve aynı olaya ait haberlerin gruplanması.
+- Kategori yönetimi, son dakika etiketi ve zamanla otomatik sona eren son dakika statüsü.
+- Global kaynak ve arama/trend keşfi önerileri; bunlar plan önerisidir, kaynak entegrasyonu yapılmış olduğu anlamına gelmez.
+- Fazlar arasında Android uygulamasının çalışmaya devam etmesi için geriye dönük uyumluluk ve sıfır kesintili veri tabanı geçişi.
+
+**Asistan tarafından önerilen mimari sertleştirmeler — uygulama kararı/gerçekleşme kanıtı değildir**
+- DB seviyesinde idempotency ve unique constraint: ham kaynak URL'si ve normalize/semantic hash için tekillik.
+- SHA-256 content hash ile aynı içeriğe tekrar AI çağrısı yapılmasını önleyen cache.
+- Birden çok kaynakla ilişkiyi JSONB içinde saklamak yerine `news_sources` gibi ilişkisel junction modeline ayırmak.
+- Son dakika kararını yalnızca AI'ın boolean çıktısına bırakmamak; `importance_score` üretip backend'de eşik ve süre belirlemek.
+- `breaking_until` timestamp'i ile süresi dolan breaking etiketini sürekli DB update yapmadan hesaplamak.
+- Düşük öncelikli haberleri silmek yerine saklayıp feed'de göstermeme yaklaşımı.
+- Faz geçişlerinde additive schema changes, nullable yeni alanlar, API v1/v2 paralelliği, feature flag, Expand → Migrate → Contract ve dual-write/shadow-write.
+- Eski Android istemcilerin yeni backend alanları yüzünden kırılmaması için response geriye uyumluluğu.
+
+### 2026-05-07 — Yama Kodu Eklemek
+Kullanıcı, Supabase Edge Function içindeki AI sağlayıcı seçimi/retry akışına API key kontrolü eklemek ve ardından Gemini çağrısı hatalarını gidermek istedi.
+
+**Kaynakta gözlenen test akışı**
+- İlk processor testinde Mistral üzerinden 4 haber işlendi; Gemini-Ana için `models/gemini-1.5-flash` modelinin v1beta API'de bulunmadığı/çağrı metodunu desteklemediği hatası görüldü.
+- Sonraki testte aynı model v1 API için de bulunamadı; Mistral bir öğeyi işlerken diğerleri Gemini nedeniyle retry kuyruğuna döndü.
+- Kullanıcı iş akışını aksatmamak için Mistral'ın 10 haber özetlemesini ve Gemini özetleme için ayrı, sade bir fonksiyon kurulmasını istedi.
+- İlk bağımsız Gemini testinde boş log çıktı; sonraki tanılamada API key'in mevcut olduğu fakat Gemini 2.0 Flash free-tier kotasının 0 olduğu için HTTP 429 / RESOURCE_EXHAUSTED alındığı görüldü.
+- Kullanıcı model/limit ekranını paylaştıktan sonraki bir testte HTTP 200 ve kısa bir haber özeti döndü. Bu, tek test isteğinin başarılı olduğunu gösterir; kalıcı üretim entegrasyonu veya sürekli kota uygunluğu kanıtı değildir.
+
+**Haber clustering testleri**
+- İlk örnek batch: 10 işlendi, 0 başarısız, 0 eşleşme, 10 yeni cluster.
+- Sonraki debug batch: 10 işlendi, 0 başarısız, 3 eşleşme, 7 yeni cluster; DLQ 0.
+- Eşleşmelerden bazıları makul bulundu; entity extraction tarafında Türkçe ek temizleme, genel/işlevsel kelimeleri stop-word listesine alma ve ABD/İran/Irak/İsrail/Lübnan gibi varlıklar için alias normalizasyonu önerildi.
+- Benzerlik eşiğini aceleyle düşürmeme, önce gerçek max-score ve yanlış birleşme oranını ölçme önerildi.
+- Bu testler örnek fonksiyon çıktılarıdır; canlı üretim verisinde uzun süreli doğruluk veya güncel deployment kanıtı değildir.
+
+### 2026-05-28 — Radyo Özelliği Planı
+Kullanıcı yalnızca iş planı oluşturmak istedi; kodlama veya entegrasyon talep etmedi. İlk taslak dört alan içeriyordu: içerik metadata'sı ve storage, playlist endpoint'i, player/background playback, reklam ekleme/analytics/CMS, TTS ile AI haber bülteni ve performans testi.
+
+Asistan önemli bir ürün ayrımı yaptı: cihazda sırayla çalınan dinamik playlist, tüm dinleyicilerin aynı anda aynı yayını dinlediği canlı/senkron internet radyosu değildir. İlk sürüm için önerilen model, AI sesli haber bültenleri, telif riski olmayan jingle/geçiş sesleri ve reklam spotlarıyla çalışan kişisel bir **Sirius Sesli Akış** kanalıdır. Gerçek zamanlı ortak yayın daha sonraki ayrı mimari aşama olarak düşünülmelidir.
+
+Açık kararlar: yayın modeli, müzik/jingle lisansları, TTS sağlayıcısı ve maliyeti, audio hosting/CDN, arka plan playback/lifecycle, reklam sıklığı ve ölçüm modeli, CMS yetkilendirmesi. Kaynak sohbet, radyo özelliğinin uygulandığını veya kullanıma açıldığını göstermez.

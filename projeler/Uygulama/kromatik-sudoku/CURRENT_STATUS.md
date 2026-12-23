@@ -11,3 +11,7 @@
 
 ## Doğrulanmayanlar
 Hücre koordinatları, kenar eşleşmeleri, adjacency/constraint grafiği, tekil çözüm üreten solver, oyun build'i ve testler doğrulanmadı.
+
+## 2026-12-24 geometri kabul notu
+
+Python terminalindeki son deneme yalnızca 81 taban karesi + dört yüzde 81 üçgen = 405 yüzey hücresi özetini ve hücre veri alanlarını yazdırdı. Kullanıcı bu çıktının istediği sonucu vermediğini açıkça belirtti. Bu nedenle 405 sayısı kabul edilmiş nihai oyun topolojisi veya tamamlanmış geometri değildir; geometri üreticisi hâlâ doğrulanmamış prototip aşamasındadır.

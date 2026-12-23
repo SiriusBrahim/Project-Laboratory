@@ -25,3 +25,12 @@
 
 ## Kabul ölçütü
 Her adımda kaynak depo, dal, commit, test komutu, test sonucu ve açık riskler kaydedilmeden iş tamamlandı olarak işaretlenmemelidir.
+
+## 2026-12-24 ek doğrulama işleri
+
+1. `ANDROID_NATIVE` dalındaki son commit'i ve başarısız Gradle build'in tam logunu al; hatayı yeniden üretmeden rastgele değişiklik yapma.
+2. Vercel Preview deployment'ın BUILDING durumundan READY/ERROR sonucuna geçip geçmediğini kontrol et; doğru branch, root directory ve environment kapsamını doğrula.
+3. Proxy endpoint'inden gerçek TMDB yanıtı al; demo/stale response ile canlı yanıtı ayır.
+4. Proxy'yi Android istemciye bağlamadan önce API sözleşmesi, hata/timeout, cache ve secret yönetimi testlerini tamamla.
+5. Dal konsolidasyon raporunu güncel branch listesiyle karşılaştır. Kullanıcıya yalnızca güvenle silinebileceği belirtilen dalları, son commit ve içerik kontrolünden sonra ayrı ayrı bildir; henüz silinmiş varsayma.
+6. SQLite restore için kalıcı rollback/işlem günlüğü ve preview-confirm revision/hash kontrolünü P0 kabul et; eski CI test başarılarını bugünkü doğrulama yerine kullanma.
