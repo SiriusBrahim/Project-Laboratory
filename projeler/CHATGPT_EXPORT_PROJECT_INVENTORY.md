@@ -157,3 +157,16 @@ Beş mevcut uygulama projesi tekrar kaynak sohbetleriyle karşılaştırıldı; 
 - Kromatik Sudoku — Uygulama/kromatik-sudoku: Kullanıcının yetersiz bulduğu 405 hücrelik terminal özeti kabul edilmiş nihai geometri olarak sunulmayacak şekilde durum ve kabul ölçütleri netleştirildi.
 
 Yalnızca kaynaklarla desteklenen durumlar eklendi; güncel canlı repo/deployment/build doğrulaması iddia edilmedi.
+
+
+## 2026-12-24 on ikinci grup — dört yazarlık ve bir uygulama projesi belge derinleştirmesi
+
+Beş projenin CURRENT_STATUS.md ve NEXT_STEPS.md belgeleri kaynak arşivleri ve karar kayıtlarıyla karşılaştırılarak güncellendi:
+
+- Fiziksel Tetris / Pentomino + Soma Küpü — Uygulama/fiziksel-tetris. Fiziksel Tetris, Soma Küpü ve Pentomino+Soma kolları ayrıştırıldı; 27 birim küp ile 60 birim kare arasındaki geometri farkı ve doğrulama gereksinimi belirginleştirildi.
+- Dünyanın Sonu — Yazarlık/dunyanin-sonu. 19 görsel beyanı, Perde I için 158 saniye ve 10 öğelik son sıra ile eski 9/6/4 dağılımı arasındaki fark korundu; ses ölçümü ve senkronizasyon kanıtı olmayan veriler kesinleştirilmedi.
+- Gece Yarısı ve Neon Işıkları — Yazarlık/gece-yarisi-ve-neon-isiklari. 1986/tek gece/tek diskotek çerçevesi, ilk taslaktaki dış mekân çelişkisi, Lara'nın bağımsızlığı ve henüz kararlaştırılmamış karakter/anlatıcı unsurları ayrıştırıldı.
+- Sonsuz Merdiven — Yazarlık/sonsuz-merdiven. Kullanıcının merdiven senaryosu ile asistanın durma/kabullenme önerileri ayrıldı; hikâye finali ve metafizik yorumu açık bırakıldı.
+- Vortex Drift 313 — Uygulama/vortex-drift-313. 2026-09-18 tarihli üstten görünüşlü fütüristik motosiklet talebi, mevcut 2D oyun tasarımına ayrı kaynak girdisi olarak entegre edildi; 147764.jpg görseli incelenmiş gibi gösterilmedi.
+
+Bu grupta 10 proje durum/takip belgesi güncellendi. Kaynak transkriptleri değiştirilmedi; uygulama, build, prototip, ses ölçümü veya fiziksel geometri testi yapılmış gibi kaydedilmedi. Vortex Drift'in yeniden ele alınma nedeni, önceki oyun planına sonradan eklenen araç konsepti kaynağının mevcut durum ve sonraki adımlara entegre edilmesidir.

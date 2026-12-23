@@ -1,41 +1,36 @@
 # Güncel Durum — Gece Yarısı ve Neon Işıkları
 
-**Durum:** İlk tamamlanmış kısa hikâye taslağı mevcut; edebî geliştirme bekliyor. Nihai eser olarak onaylanmamıştır.
+**Durum:** Yaklaşık 1000 kelime hedefiyle hazırlanmış ilk tamamlanmış kısa hikâye taslağı mevcut; nihai eser onayı ve edebî revizyon bekliyor.
 
-## Belirlenmiş proje çerçevesi
-
-- Kısa edebî hikâye / romantik dram.
-- 1986 yılında geçen tek gece.
-- Temel mekân bir 1980'ler diskoteği.
-- Ana karakterler Elias, Lara ve Louie.
-- *Cheri Cheri Lady* romantizm/özlem/idealize edilmiş aşk eksenini; *Brother Louie* rekabet/kıskançlık/arkadaşlık çatışması eksenini besler.
-- Aşk üçgeni ve sahiplenme ile özgürlük arasındaki gerilim temel dramatik çatıdır.
-- Lara'nın kendi iradesi ve bağımsızlığı korunmalıdır.
+## Kullanıcının belirlediği çerçeve
+- Kısa hikâye / romantik dram.
+- 1986 yılında, tek bir gece içinde geçiş.
+- Ana mekân 1980'ler atmosferinde bir diskotek; tek mekân ilkesi.
+- Elias, Lara ve Louie karakterleri.
+- Cheri Cheri Lady romantik özlem ve idealize edilmiş aşkı; Brother Louie rekabet ve kıskançlık çatışmasını besler.
+- Aşk üçgeni, arkadaşlık gerilimi ve sahiplenme/özgürlük teması.
+- Lara'nın bağımsız iradesi korunmalıdır.
 
 ## Mevcut yaratıcı materyal
+Kaynak sohbet arşivinde ilk fikir, karakter rolleri, sahne taslakları, atmosfer önerileri, yüzleşme sahnesi ve ilk tamamlanmış öykü metni bulunur. İlk taslak kaynak arşivin EK A bölümünde korunmuştur.
 
-- İlk fikir ve olay örgüsü.
-- Karakterlerin temel rolleri.
-- Atmosfer ve duyusal anlatım önerileri.
-- İlk sahne taslağı ve yüzleşme sahnesi.
-- Yaklaşık 1000 kelime hedefiyle yazılmış ilk tamamlanmış öykü.
-- Tam hikâye kaynak arşivin EK A bölümünde korunur.
+## Yapısal çelişki
+İlk sahne taslağı ve tamamlanmış öyküde karakterler diskotekten dışarı çıkarak yağmurlu alanda karşılaşır. Bu, kullanıcının belirlediği tek mekân ilkesiyle çelişir. En katı mekân kuralı uygulanacaksa yüzleşme diskoteğin içinde, örneğin arka kapının iç tarafında gerçekleşmelidir; dışarıdaki yağmur kapıdan görülen veya duyulan atmosfer olarak kalabilir.
 
-## Henüz tamamlanmamış / doğrulanmamış
-
-- Anlatıcı ve bakış açısı kararı.
-- Karakterlerin yaşları, geçmişleri ve birbirleriyle ilişkilerinin ayrıntıları.
+## Açık yaratıcı kararlar
+- Anlatıcı ve bakış açısı.
+- Elias, Lara ve Louie'nin yaşları, geçmişleri ve ilişki dinamikleri.
 - Louie'nin motivasyonu ve Lara'nın ona karşı hisleri.
-- Lara'nın bağımsızlığını finale hazırlayan davranış ve seçimler.
-- Tek mekân kuralının sahne düzeyinde uygulanması.
-- 1986 diskotek kültürü, kıyafetler, müzik ekipmanları ve teknoloji araştırması.
-- İki şarkının 1986'da kullanılabilirliği açısından yayın tarihi/kronoloji kontrolü.
-- Hikâyenin kesin kelime sayısı.
+- Lara'nın bağımsızlığını finalden önce gösteren eylemleri.
+- Finalin mevcut taslaktaki biçiminin korunup korunmayacağı.
+- 1986 diskotek kültürü ve kullanılan şarkıların dönemsel uygunluğu.
+- İlk taslağın gerçek kelime sayısı.
 
-## Taslaktaki yapısal çelişki
-
-İlk sahne fikrinde Elias ve Lara kulüpten dışarı çıkar; tamamlanmış ilk taslakta Elias, Louie ve Lara arka kapı dışındaki yağmurlu alanda yüzleşir. Bu durum tek mekân kısıtlamasıyla çelişmektedir. En katı yorumda tüm eylem diskotek içinde kalmalı; yağmur ve dışarısı kapıdan görülen/duyulan atmosfer unsuru olabilir.
+## Asistan önerileri ve taslak ayrımı
+Elias'ın birinci tekil anlatıcı olması, güvenilmez anlatıcı, ayna motifleri ve bazı diyalog/aforizmalar öneri veya ilk taslak materyalidir; nihai kullanıcı kararı sayılmaz. Lara'nın kendi iradesiyle hareket etmesi ise kaynakta güçlü bir kullanıcı tercihi olarak belirtilmiştir.
 
 ## Kanıt sınırı
+Kaynak sohbet arşivi ve ilk öykü taslağı mevcuttur. Bağımsız 1986 tarihsel araştırması, şarkı yayın kronolojisi doğrulaması veya nihai edebî metin onayı bu arşiv çalışmasında yapılmamıştır.
 
-Bu durum belgesi yalnızca 23 Aralık 2026 tarihli kaynak sohbet arşivine dayanır. Başka sohbetler, haricî dosyalar veya bağımsız tarihsel araştırmalar incelenmiş değildir.
+## Arşiv güncelleme notu
+2026-12-24 tarihinde mevcut kaynak arşiviyle karşılaştırılarak durum özeti yenilenmiştir. Kaynak öykü metni değiştirilmemiştir.

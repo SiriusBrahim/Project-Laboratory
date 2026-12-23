@@ -1,32 +1,30 @@
 # Güncel Durum — Roman - Dünyanın Sonu
 
-**Durum:** Yaratıcı geliştirme ve video üretim/kurgu planlama aşaması. Nihai video tamamlandı bilgisi bulunmuyor.
+**Durum:** Özgün anlatı, üç perdeli senaryo düzenlemesi ve görsel prompt çalışması mevcut; video üretim/kurgu tamamlanmış olarak doğrulanmadı.
 
-## Kaynakta tamamlanmış olarak bildirilenler
-
-- Kullanıcının özgün anlatı metni mevcut; tam metin kaynak arşivde korunmuştur.
-- Asistan üç perdeli bir senaryo düzenlemesi hazırlamıştır.
-- Asistan 16 başlık altında görüntü üretim promptları hazırlamıştır.
+## Kaynakta kullanıcı tarafından bildirilenler
+- Özgün kıyamet anlatısı kaynak arşivde korunmuştur.
 - Kullanıcı 19 görsel oluşturduğunu bildirmiştir.
-- Perde I için son bildirilen görsel sırası 10 öğeden oluşmaktadır.
-- Kullanıcı Perde I süresini 2:38 (158 saniye) olarak belirtmiştir.
+- Perde I süresi kullanıcı tarafından 2:38 (158 saniye) olarak belirtilmiştir.
+- Perde I için son bildirilen görsel sırası 10 öğedir.
+- Görsellerin başlangıç, bitiş ve ekranda kalma süreleri seslendirmedeki gerçek cümle/olaylarla eşleştirilmelidir; eşit süre dağıtımı veya varsayımsal perde yüzdeleri kullanılmamalıdır.
 
-## Açık doğrulama konuları
+## Asistan tarafından hazırlanmış materyal
+- Üç perdeli senaryo düzenlemesi.
+- 16 başlık altında görsel üretim promptları.
+- Önceki zaman çizelgesi ve teknik/stil önerileri.
 
-1. Ses dosyasının gerçek toplam süresi bağımsız ölçülmedi. 302.0493 saniye değeri önceki asistan mesajından aktarılmıştır.
-2. Perde I için 9 video bilgisi ile daha sonra verilen 10 öğelik sıralama çelişmektedir.
-3. Önceki asistanın 0:00–2:38 zaman çizelgesi, zaman damgalı transkripsiyon veya ölçüm kanıtıyla desteklenmedi. Kesin kurgu zamanları olarak kullanılmamalıdır.
-4. Perde II ve III'ün kesin süreleri ve görsel sıraları bu kaynak raporda belirlenmemiştir.
-5. Üç perdeli düzenlemenin her ayrıntısının kullanıcı tarafından nihai olarak onaylandığı doğrulanmamıştır.
+Bunlar kaynak materyaldir; her ayrıntısının kullanıcı tarafından nihai olarak onaylandığı veya gerçek ses analiziyle üretildiği doğrulanmış değildir.
 
-## Kullanıcının bağlayıcı zamanlama gereksinimi
+## Açık çelişkiler ve doğrulama durumu
+1. İlk görsel dağılımı Perde I/II/III için 9/6/4 olarak aktarılmıştır; daha sonraki Perde I sıralaması 10 öğe içerir.
+2. Kullanıcının 158 saniyelik Perde I beyanı korunur; gerçek ses dosyası üzerinden bağımsız ölçüm bu arşivde yapılmamıştır.
+3. Önceki asistanın 302.0493 saniye toplam ses süresi bildirimi bağımsız ölçülmemiştir.
+4. Önceki zaman çizelgesinin aritmetik toplamı, gerçek ses cümleleriyle hizalandığını kanıtlamaz.
+5. Perde II ve III'ün kesin süreleri, görsel sıraları ve geçişleri doğrulanmış değildir.
 
-Her görselin başlangıç, bitiş ve ekranda kalma süresi seslendirmedeki ilgili cümle/olayla eşleştirilerek belirlenmelidir. Eşit süre dağıtımı veya varsayımsal perde yüzdeleri kullanılmamalıdır. Ses analizi yapılmadıysa zamanlama doğrulanmış gibi gösterilmemelidir.
+## Üretim durumu
+Kaynaklarda nihai video dosyası, tamamlanmış kurgu, doğrulanmış ses transkripsiyonu veya sesle hizalanmış son zaman çizelgesi kanıtı yoktur. Kullanılan video üretim platformu, kurgu yazılımı, FPS, codec ve export ayarları da belirlenmemiştir.
 
-## Teknik bilgiler
-
-Henüz kaynakta belirlenmemiştir: video/görsel üretim platformu, kurgu yazılımı, görsel dosya adları, klip süreleri, FPS, ses codec'i/örnekleme hızı ve nihai dışa aktarma ayarları.
-
-## Proje kanıt sınırı
-
-Bu durum belgesi yalnızca 22 Aralık 2026 tarihli kaynak sohbet arşivine dayanır. Diğer sohbetlerin, dosyaların veya dış platformların incelendiğini iddia etmez.
+## Çalışma ilkesi
+Ses dosyası erişilebilir olmadan ses tabanlı ölçüm yapılmış gibi davranılmamalıdır. Yeni zamanlama verisi, gerçek transkripsiyon ve zaman damgalarıyla desteklenmeli; kullanıcı beyanı, asistan tahmini ve ölçülmüş veri ayrı etiketlenmelidir.

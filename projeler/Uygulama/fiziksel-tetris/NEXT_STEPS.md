@@ -1,36 +1,28 @@
-# Sonraki Adımlar
+# Fiziksel Tetris / Pentomino + Soma Küpü — Sonraki Adımlar
 
-Aşağıdaki sıra kaynak arşivdeki önerilerden derlenmiştir; kullanıcı onayı olmadan kesinleşmiş ürün veya üretim kararı sayılmaz.
+Aşağıdaki sıra kaynaklardaki fikirlerden ve açık geometrik sorunlardan türetilmiştir; kullanıcı onayı olmadan ürün/üretim kararı sayılmaz.
 
-## 1. En az üç birleşik sistem yaklaşımı geliştir
-Her yaklaşımda şu ölçütleri karşılaştır:
-- Parça sayısı ve geometrisi.
-- Birim kare/küp ölçüsü ve kalınlık.
-- Hedef geometriler ve hacimler.
-- Kullanılacak parça kümeleri.
-- Fiziksel üretim ve bağlantı yöntemi.
-- Oyun kuralları.
-- Matematiksel uygulanabilirlik ve sınırlamalar.
+## 1. Ana ürün kolunu seç
+Fiziksel Tetris'in satır temizleme mekaniği ile Soma/Pentomino statik geometrik bulmacasını ayrı alternatifler olarak değerlendir. İlk prototip için hangisinin hedeflendiğini belirle.
 
-## 2. Geometriyi matematiksel olarak doğrula
-- Soma parçalarının toplam 27 birim küp ve 3×3×3 hedef ilişkisini koru.
-- Pentomino'nun 12×5=60 karelik yapısını dikkate al.
-- 2B Pentomino ile 3B küp parçalarını aynı geometriymiş gibi ele alma.
-- Pentomino'dan küp oluşturma fikrinin hedef hacmini ve parça kalınlığını tanımla.
-- Her görev için en az bir geçerli yerleşim bul; mümkünse çözüm sayısını hesapla.
+## 2. Geometri şartnamesi hazırla
+- Soma Küpü'nün 27 birim küp / 3×3×3 ilişkisini koru.
+- Pentomino'nun 12×5=60 kareden oluşan klasik 2B yapısını açıkça tanımla.
+- 2B parçaların 3B küp parçalarına dönüşmesi gerekiyorsa kalınlık ve birim hücreyi tanımla.
+- Her hedef şeklin hacmini ve hangi parça alt kümesini kullanacağını yaz.
+- Soma ve Pentomino parçalarının aynı fiziksel sette birlikte kullanılabilirliğini varsayma; hesapla.
 
-## 3. Ortak fiziksel standardı belirle
-Geometrik yaklaşım seçildikten sonra birim ölçü, parça kalınlığı, tolerans, renk, malzeme ve bağlantı yöntemini kararlaştır.
+## 3. Bir ilk görev seç ve çözülebilirliğini kanıtla
+Parça koordinatlarını, izin verilen döndürme/yansıtma hareketlerini ve hedef hücreleri tanımla. Backtracking/exact-cover benzeri yerleşim aramasıyla en az bir çözüm bul; çözülemeyen görev kartını yayımlama.
 
-## 4. Görev kartlarını tasarla
-Başlangıç, orta, ileri ve uzman görevleri oluştur. Her kartta hedef şekil, gerekli parçalar, zorluk ve çözüm koşulları yer alsın. Çözülebilirlik doğrulanmadan kartı nihai kabul etme.
+## 4. Fiziksel standart belirle
+Geometri doğrulandıktan sonra birim ölçü, kalınlık, tolerans, malzeme, renk, bağlantı ve üretim yöntemini seç. 2×2×2 cm, PLA, ahşap veya mıknatıs gibi önceki önerileri kullanıcı seçimi olmadan sabitleme.
 
-## 5. İlk prototipi üret
-LEGO, ahşap küpler veya 3D baskı gibi düşük maliyetli seçenekleri değerlendir. Öncelik estetik değil, geometrik uyumluluk ve oynanabilirlik olsun.
+## 5. Düşük maliyetli prototip üret
+Önce tek görev için karton/LEGO/ahşap/3D baskı gibi seçeneklerden birini test et. Montaj, parça dayanımı, kullanım kolaylığı ve çözümün fiziksel uygulanabilirliğini kaydet.
 
-## 6. Oyun kurallarını ve ürün kapsamını kesinleştir
-Oyuncu sayısı, süre, kazanma koşulu, görev seçimi, parça kısıtları, hedef kitle ve genişleme paketlerini tanımla.
+## 6. Oyun kurallarını ve görev sistemini tamamla
+Oyuncu sayısı, süre, kazanma koşulu, ipucu, zorluk derecesi, görev kartı biçimi ve genişleme setlerini belirle.
 
-## 7. Kaynak sohbetleri tamamla
-- Dışa aktarım kaynak envanterindeki Fiziksel Tetris Tasarımı sohbetini orijinal transkript ve varsa ekleriyle karşılaştır.
-- 23.12.2026 tarihli Pentomino + Soma Küpü kaynak arşivindeki açık sorular için kullanıcı kararı al.
+## 7. Fiziksel Tetris kolu devam ederse ayrı mekanik prototip yap
+Satır temizleme ve parçanın kısmi ayrılması sorununu Soma/Pentomino tasarımından ayrı ele al. Mıknatıs, servo, sensör veya LED önerilerini ancak gereksinim ve güvenilirlik testi sonrasında karşılaştır.
