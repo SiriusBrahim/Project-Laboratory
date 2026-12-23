@@ -252,7 +252,7 @@ Not: Library ikili dosyaları bu committe GitHub'a kopyalanmadı.
 ## 2026-12-24 — Yedinci grup kaynak sohbetleri
 ### Yazarlık / Tanrı ile Diyalog
 - 2025-06-04 — Tanrı ile Diyalog — 68402186-f284-8011-aab6-d8b01ba1e20c
-### Uygulama / Men Rabbüke
+### Yazarlık / Men Rabbüke
 - 2026-03-14 — Men Rabbüke Kısa Film — 69b57ee9-a494-832e-b52b-c5187d8c09ea
 ### Yazarlık / Sirius Atlantis / Sirius Antika
 - 2026-07-01 — Sirius Atlantis Antika Roman — 6a445af3-0fb8-83eb-9de0-0ac0b94da1c7

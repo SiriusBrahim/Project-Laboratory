@@ -110,7 +110,7 @@ Library ikili dosyaları bu committe GitHub'a kopyalanmadı; kaynak indekslerind
 
 ## 2026-12-24 yedinci grup — beş proje kaynak sentezi
 - Tanrı ile Diyalog — Yazarlık/tanri-ile-diyalog (2025-06-04; 1 sohbet; özgür irade, kötülük problemi, ilahi müdahale ve José Saramago'nun Kabil diyaloğu).
-- Men Rabbüke — Uygulama/men-rabbuke (2026-03-14; 1 sohbet; 3–4 dakikalık kısa film senaryosu, dış ses Arapça, sahne aksiyonları İngilizce).
+- Men Rabbüke — Yazarlık/men-rabbuke (2026-03-14; 1 sohbet; 3–4 dakikalık kısa film senaryosu, dış ses Arapça, sahne aksiyonları İngilizce).
 - Sirius Atlantis / Sirius Antika — Yazarlık/sirius-atlantis-antika (2026-07-01; 1 sohbet; isimlerden roman evreni ve seri fikri).
 - Bir Günlüğüne İnsan Olsaydın? — Yazarlık/bir-gunlugune-insan-olsaydin (2026-11-14; 1 sohbet; 07.00–07.00 varsayımsal 24 saat anlatısı).
 - Şeytanın Gözyaşları — Yazarlık/seytanin-gozyaslari (2026-10-17; 1 sohbet; çekirdek cümleden psikolojik/felsefi novella taslağı).
