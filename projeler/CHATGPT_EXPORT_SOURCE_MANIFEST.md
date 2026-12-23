@@ -177,9 +177,6 @@ Bazı tek sohbetlik fikirler erken aşama proje klasörleri olarak açılmışt�
 - 2026-12-16 — Eserleri Yazımda Geliştir — `6b22eb22-a7c4-83eb-a439-7b456eec99a7`
 - 2026-12-21 — Otomasyonları Hatırlama — `6b298c02-3c00-83eb-a975-b456cc00063a`
 
-## Kullanıcı tarafından arşiv dışı bırakılan sohbetler
-YouTube Kanalı Rehberi; Şarkı Sözleri Düzenleme; Türkçe Şarkı Düzenleme; Shakira Şarkı; Hüzünlü şarkı promtu; Suno Ağıt Güçlendirme; Şarkı Sözlerini Güçlendir (1); YouTube Nişleri Sıralaması. Bu sohbetlerin UUID'leri kaynak dışa aktarımında mevcut olsa da kullanıcı kararı gereği proje kaynaklarına eklenmez.
-
 
 ## Kullanıcı talimatıyla arşiv dışında bırakılan sohbetler
 Aşağıdaki sohbetler proje envanterine ve proje kaynak indekslerine alınmayacaktır.
