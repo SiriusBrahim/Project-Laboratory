@@ -66,7 +66,7 @@ Aşağıdaki UUID değerleri dışa aktarımdaki `conversation_id` alanlarıdır
 - 2026-10-17 — Son Mesaj - Roman — `6ad3ab20-38c0-83ed-9d28-39461b763061`
 
 ### Çocuklarla Barış Mümkün Mü?
-- 2025-10-18 — Çocuklarla Barış Mümkün Mü — `68f3c4d2-6c34-8329-a6d4-3a8bbbd2aee7`
+- 2025-10-18 — Çocuklarla Barış Mümkün Mü — `68f42985-0c0c-8329-90b0-5ee52032ef06`
 
 ## Yeni Uygulama projeleri
 
