@@ -1,8 +1,24 @@
-# ayna hikayesi — Mevcut Durum
+# Ayna Hikâyesi — Mevcut Durum
 
-Bu klasör, ChatGPT dışa aktarımındaki proje konuşmalarına dayanarak oluşturulmuş başlangıç arşividir. Kaynak sohbetlerdeki son durum özeti `README.md` içindedir.
+**Aşama:** Tek paragraf çekirdek fikir ve ilk konsept taslağı. Tam hikâye, senaryo veya roman yapısı yoktur.
 
-## Doğrulama sınırı
-- Güncel kod deposu, yerel dosyalar, yayın/dağıtım durumu ve son testler bu arşivleme işleminde bağımsız olarak doğrulanmadı.
-- Bu nedenle “tamamlandı”, “çalışıyor” veya “yayında” gibi durumlar yalnızca kaynak sohbetlerde açıkça doğrulanıyorsa kullanılmalıdır.
-- Belirsiz noktalar doğrulanana kadar açık kabul edilir.
+## Kullanıcı tarafından tanımlanan unsurlar
+- Adam bulutların üzerinde dev bir aynanın karşısında uyanır.
+- Öncesini, kimliğini veya oraya nasıl geldiğini hatırlamaz.
+- Uyanış, sanki hayata ilk kez gözlerini açması gibidir.
+- Aynadaki silüet kendisine benzer fakat farklıdır.
+- Yansımanın Tanrı'nın adamın suretindeki yansıması olduğu ortaya çıkar.
+- Hikâye Adam-Tanrı diyaloglarıyla gelişir.
+- *The Man from Earth* benzeri ikili diyalog formu örnek alınır.
+- Melekler ve şeytan hikâyeye dahil edilebilir.
+
+## Asistan tarafından önerilen fakat seçilmemiş unsurlar
+- Adamın insanlığı temsil etmesi.
+- Ayna'nın evreni/geçmişi/ihtimalleri göstermesi.
+- Meleklerin düzeni, şeytanın özgür iradeyi temsil etmesi.
+- Tanrı'nın insanı yalnızlığını anlamak için yaratması.
+- Adamın ilk insan olmaması ve önceki ziyaretçilerin bulunması.
+- Döngü, Tanrı'nın ölümü veya insanın Tanrı olması finalleri.
+
+## Açık noktalar
+Adamın kimliği ve temsil düzeyi, Tanrı'nın konuşma biçimi, teolojik yaklaşım, melek/şeytanın rolü, ayna kuralları, dramatik hedef, olayların gerçekliği ve final belirlenmemiştir.

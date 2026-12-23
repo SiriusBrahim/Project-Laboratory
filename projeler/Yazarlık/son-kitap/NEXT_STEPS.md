@@ -1,8 +1,13 @@
-# son kitap — Sonraki Adımlar
+# Son Kitap — Sonraki Adımlar
 
-1. `sources/chatgpt-export-source-index.md` içindeki sohbetleri, `CHATGPT_EXPORT_SOURCE_MANIFEST.md` conversation ID’leriyle orijinal dışa aktarımda aç.
-2. Kaynak sohbetlerdeki ek dosya, görsel, kod ve kararları mevcut README özetiyle karşılaştır.
-3. Güncel GitHub deposu/yerel dosya varsa mevcut durumunu ayrıca doğrula.
-4. Doğrulanmış kararları `DECISIONS.md` içine, kronolojiyi `PROJECT_HISTORY.md` içine işle.
-5. Uygulama projelerinde test/build kanıtı; yazarlık projelerinde son metin/yayın dosyası ile doğrulama yap.
-6. Sonraki adımları somut dosya, test veya metin bölümü referanslarıyla güncelle.
+1. Sürdürülebilir enerji paragrafının kurguya ait olup olmadığını netleştir; bilinçliyse onu Merkezi Sistem'in standart bilgi paketi olarak sahneye yerleştir, değilse kaynak metnin dışında tut.
+2. Bilgi Standardizasyonu Yasası'nın resmi gerekçesini ve iktidarın gerçek motivasyonunu belirle.
+3. Merkezi Bilgi Dağıtım Sistemi'nin teknik işleyişini, bilgi paketlerinin nasıl üretildiğini ve vatandaşların neden aynı düşünce kalıplarına yöneldiğini tanımla.
+4. Mira'nın sisteme başlangıçtaki inancını, kişisel geçmişini ve kitapları okudukça yaşadığı değişimi dramatize et.
+5. Gizli arşivin kaynağını açıkla: kim oluşturdu, nasıl saklandı, neden Mira erişebildi?
+6. Güvenlik Polisi'nin tespit/arama sürecini ve zihin temizleme işleminin sonuçlarını sahnele.
+7. Veri diskinin saklanma koşullarını ve sonraki kuşaklara ulaşma olasılığını inandırıcı hale getir.
+8. Klasik distopya referanslarının ötesinde özgün bir çatışma ve final seç.
+9. Kısa öyküyü yeniden yazmadan önce 8–12 sahnelik beat sheet hazırla; ardından 1200–2000 kelimelik yeni taslak oluşturmayı değerlendir.
+
+**Kabul ölçütü:** Dünya kuralları, Mira'nın dönüşümü ve finalin nedenselliği belirlenmeden taslak tamamlanmış sayılmamalıdır.

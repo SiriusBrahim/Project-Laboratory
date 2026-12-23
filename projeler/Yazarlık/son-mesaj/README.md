@@ -1,8 +1,12 @@
 # Son Mesaj
 
-Yapay zekâ ile üretilecek 30 saniyelik video senaryosundan kitap/hikâyeye genişletilmek istenen fikir. 2026-10-17’de kısa senaryo ve hikâye taslağı istendi; tam eser doğrulanmadı.
+Psikolojik gerilim, bilim kurgu ve gizem türlerinde; gece yarısı kendisinden geldiğini iddia eden mesajlar alan bir adamın, kapısının ardındaki ses ve kendi kimliğiyle ilgili gerçeği sorguladığı geliştirilebilir kısa öykü/roman fikri.
 
-## Kaynaklar
-[sources/chatgpt-export-source-index.md](sources/chatgpt-export-source-index.md)
+## Çekirdek fikir
+30 saniyelik video fikrinde adam saat 03.13'te bilinmeyen numaradan “Ben sensin. Sakın kapıyı açma.” mesajını alır. Ardından gelecekten geldiği izlenimi veren uyarılar ve kapının arkasından kendi sesini duymasıyla gerilim yükselir. Son mesaj “Teşekkürler. Artık içerideyim.” der; arkasında bir siluet belirir.
 
-> Bu kayıt, dışa aktarımda görülen sohbetlere dayanır. Güncel kod/dosya durumu ayrıca doğrulanmadıkça tamamlanmış kabul edilmez.
+## Genişletme taslağı
+Kısa video fikri daha sonra kısa öykü/roman taslağına çevrilmiştir. Ana karakterin adı ve geçmişindeki olay henüz belirlenmemiştir. Hikâyenin gerçek mekanizması (gelecek benlik, zaman çizgisi, travma/algı bozulması veya başka açıklama) açık bırakılmıştır.
+
+## Temel belgeler
+PROJECT_HISTORY.md, CURRENT_STATUS.md, DECISIONS.md, NEXT_STEPS.md ve sources/DETAILED_SOURCE_SYNTHESIS.md.

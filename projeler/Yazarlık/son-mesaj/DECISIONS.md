@@ -1,9 +1,22 @@
-# son mesaj — Kararlar
+# Son Mesaj — Kararlar ve Tasarım İlkeleri
 
-Bu ilk karar kaydı, `README.md` içinde özetlenen kullanıcı tercihleri ve kaynak sohbetlerde açıkça kabul edilen kararları temel alır.
+## Kaynakta sabit olan çekirdek
+- Başlangıç formatı 30 saniyelik yapay zekâ videosudur.
+- Hikâyeyi daha sonra kitap/kısa öykü olarak geliştirme isteği vardır.
+- Başlangıç atmosferi yağmurlu gece, yalnızlık ve karanlık iç mekândır.
+- Telefon mesajı ile “kapıyı açma” uyarısı temel gizem unsurudur.
+- Kapının arkasından gelen sesin adamın kendi sesi olması ana gerilim kırılmasıdır.
+- Son mesaj ve arkasındaki siluet ters köşe işlevi görür.
 
-## Karar yönetimi
-1. Açık kullanıcı kararı, yalnızca asistan önerisi olan bir maddeden üstündür.
-2. Daha sonraki tarihli açık kullanıcı kararı, aynı konuya ilişkin önceki kararı güncelleyebilir.
-3. Kullanıcının kabul etmediği veya yalnızca öneri olarak kalan maddeler kesin karar sayılmaz.
-4. Çelişkiler çözülmediyse sessizce birleştirilmez; açık soru olarak tutulur.
+## Asistan önerileri; kesinleşmiş karar değildir
+- Erkek karakterin 30'lu yaşlarda, yalnız ve geçmişinde unutmak istediği bir olay bulunan biri olması.
+- Gelecek benlik, alternatif zaman çizgileri veya travmatik algı bozulması açıklamaları.
+- Aynada gecikmeli yansıma finali.
+- 5 bölümlü kısa öykü yapısı.
+
+## Açık kararlar
+- Gerçekten gelecekten mesaj mı geliyor, yoksa başka bir mekanizma mı var?
+- Kapı dışındaki kişi kim/ne?
+- Adamın geçmişindeki olay ve bunun hikâyeye etkisi.
+- Gerçeklik kuralları, anlatıcı, zaman çizgisi ve final.
+- Video için sahne tutarlılığı, karakter görünümü ve üretim aracı.

@@ -1,15 +1,17 @@
 # At Yarışı Analiz Programı
 
-Geçmiş yarış verilerinden her atın kronolojik performans hafızasını oluşturan ve yaklaşan her koşu için kazanma olasılığı/sıralama tahmini üreten veri odaklı analiz sistemi.
+Geçmiş yarışlardan at bazlı kronolojik performans hafızası oluşturarak yaklaşan koşular için olasılık ve sıralama tahmini üretmeyi amaçlayan veri odaklı analiz sistemi.
 
-## Kaynak temelli durum
-İleri seviye prototip; scraper, SQLite, feature engineering ve tahmin hattı üzerinde çok sayıda script/test konuşmada raporlandı. Kod, DB ve CSV bu arşivde olmadığı için bağımsız doğrulama yok.
+## Ürün yaklaşımı
+Önce her atın kendi geçmiş performansı ve form eğilimi; ardından aynı koşudaki rakiplere göre göreli gücü hesaplanır. Tahmin, yalnızca start anında bilinebilen veriyi kullanmalıdır. Kullanıcının açık hedefi bahis/ROI optimizasyonu değil, tahmin sistemidir.
 
-## Kayıtlar
-- [Proje geçmişi](PROJECT_HISTORY.md)
-- [Güncel durum](CURRENT_STATUS.md)
-- [Kararlar](DECISIONS.md)
-- [Sonraki adımlar](NEXT_STEPS.md)
-- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+## Kaynakta raporlanan teknik altyapı
+Liderform verisi için Playwright/network inspection, JSON endpoint keşfi, token/session yönetimi, scraper, SQLite, günlük artımlı güncelleme, veri temizleme, rolling ve race-relative feature'lar, prediction pipeline ve doğrulama scriptleri konuşulmuştur. Bu kod/DB bu arşivde bağımsız incelenmemiştir.
 
-Kapsam: kaynak veri toplama, at/koşu veri modeli, tarihsel performans hafızası, feature engineering, tahmin ve doğrulama.
+## Kritik kalite kapıları
+- Eksik/çift sonuç ve yarış kapsamı doğrulaması.
+- Prediction snapshot ve leakage kontrolü.
+- Tüm hipodrom/koşular için tahmin üretimi; global tekil sonuç döndürme hatasının giderilmesi.
+- Zaman bazlı backtest, kalibrasyon ve yarış bazlı regression testleri.
+
+Ayrıntı: PROJECT_HISTORY.md, CURRENT_STATUS.md, DECISIONS.md, NEXT_STEPS.md ve sources/DETAILED_SOURCE_SYNTHESIS.md.

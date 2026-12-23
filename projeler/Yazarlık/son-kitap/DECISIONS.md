@@ -1,9 +1,29 @@
-# son kitap — Kararlar
+# Son Kitap — Kararlar ve Yaratıcı İlkeler
 
-Bu ilk karar kaydı, `README.md` içinde özetlenen kullanıcı tercihleri ve kaynak sohbetlerde açıkça kabul edilen kararları temel alır.
+## Kullanıcının özgün taslağında yer alan unsurlar
+- Zaman: 2087.
+- Kitaplar müzelerde sergilenen antika nesnelere dönüşmüştür.
+- 2070'te Bilgi Standardizasyonu Yasası çıkarılmıştır.
+- Merkezi Bilgi Dağıtım Sistemi, milyonlarca insanın zihnine onaylı bilgi paketleri aktarır.
+- Mira genç bir teknisyendir.
+- “Kitap_Arşivi_Gizli” adlı yasak dijital arşivi bulur.
+- “1984” ve “Fahrenheit 451” okuması hikâyede doğrudan referans olarak bulunur.
+- Güvenlik Polisi Mira'yı zihin temizleme işlemine götürür.
+- Mira kitapları veri diskine kopyalayıp apartman duvarındaki çatlağa saklar.
+- Zihin temizleme sonrası disk, gelecekte bulunabilecek düşünce mirası olarak kalır.
 
-## Karar yönetimi
-1. Açık kullanıcı kararı, yalnızca asistan önerisi olan bir maddeden üstündür.
-2. Daha sonraki tarihli açık kullanıcı kararı, aynı konuya ilişkin önceki kararı güncelleyebilir.
-3. Kullanıcının kabul etmediği veya yalnızca öneri olarak kalan maddeler kesin karar sayılmaz.
-4. Çelişkiler çözülmediyse sessizce birleştirilmez; açık soru olarak tutulur.
+## Asistan önerileri; kullanıcı kararı olarak alınmamalıdır
+- Nöral implantlar, günlük bilişsel güncelleme ve duygusal eşitleme.
+- Mira'nın geçmişinde kişisel kayıp/aile trajedisi.
+- Diskin polis tarafından bilerek bırakılması veya sistemin kontrollü umut üretmesi.
+- Mira'nın zihninde silinmeyen bir yankı kalması.
+- Mira'nın yalnızca okumakla kalmayıp yazmaya başlaması.
+- Sürdürülebilir enerji metninin Merkezi Sistem'in standart bilgi paketi olarak kullanılması.
+
+## Açık kararlar
+- Sürdürülebilir enerji paragrafı yanlışlıkla mı eklendi, yoksa kurgu içi bilgi paketi mi?
+- Merkezi Sistem'in teknik ve siyasi işleyişi.
+- Mira'nın kişisel motivasyonu ve geçmişi.
+- Kitapların neden yasaklandığına dair resmi gerekçe ile gerçek gerekçe.
+- Diskin bulunması ve direnişin sonraki aşaması.
+- Finalin umutlu, karanlık veya çift anlamlı olması.

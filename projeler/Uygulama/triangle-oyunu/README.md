@@ -1,8 +1,12 @@
 # Triangle / Üçgen Oyunu
 
-Eşkenar üçgende kenara paralel çizgiler ve daralan aralıkların koordinatlarını hesaplayan geometri altyapısı. 2026-11-08’de 60° açı ve 32 birim aralık konuşuldu; tam oyun kurgusu doğrulanmadı.
+Eşkenar üçgen içinde kenara paralel çizgiler üretmek ve bu çizgilerin uç koordinatlarını, üçgenin geometrisine göre hesaplamak için başlatılmış geometri/oyun altyapısı fikri.
 
-## Kaynaklar
-[sources/chatgpt-export-source-index.md](sources/chatgpt-export-source-index.md)
+## Kaynak geometri
+Bir kenarın uçları A=(0,0), B=(144.5,250.3) px olarak verilmiştir. Üçgen eşkenar kabul edilmiş, kenara paralel iç çizgilerin 60° geometri nedeniyle daralması istenmiştir. Kullanıcı 32 birim aralık örneği sormuştur.
 
-> Bu kayıt, dışa aktarımda görülen sohbetlere dayanır. Güncel kod/dosya durumu ayrıca doğrulanmadıkça tamamlanmış kabul edilmez.
+## Kritik doğruluk notu
+Kaynak sohbette verilen son koordinat örneği (18.48,32)–(126.02,218.3), “kenara dik 32 px içeri öteleme” olarak tanımlanan geometriyle tutarlı değildir. Doğru koordinat için üçgenin üçüncü köşesi, koordinat yönü ve aralığın kenara dik mi yoksa başka bir eksende mi ölçüldüğü açıkça tanımlanmalıdır. Bu belgedeki sonraki adımlar matematiksel doğrulama gerektirir.
+
+## Durum
+Tek geometri sohbeti vardır; tam oyun kurgusu, uygulama, çizim motoru veya testler doğrulanmamıştır.

@@ -1,9 +1,17 @@
-# triangle oyunu — Kararlar
+# Triangle / Üçgen Oyunu — Kararlar ve Tasarım İlkeleri
 
-Bu ilk karar kaydı, `README.md` içinde özetlenen kullanıcı tercihleri ve kaynak sohbetlerde açıkça kabul edilen kararları temel alır.
+## Kullanıcı gereksinimleri
+- Eşkenar üçgen geometrisi.
+- Bir kenara paralel iç çizgiler.
+- İçeri doğru gidildikçe çizginin iki uçtan kısalması.
+- 60° iç açıların kesişim geometrisine dahil edilmesi.
+- Koordinatların piksel/birim cinsinden hesaplanması.
 
-## Karar yönetimi
-1. Açık kullanıcı kararı, yalnızca asistan önerisi olan bir maddeden üstündür.
-2. Daha sonraki tarihli açık kullanıcı kararı, aynı konuya ilişkin önceki kararı güncelleyebilir.
-3. Kullanıcının kabul etmediği veya yalnızca öneri olarak kalan maddeler kesin karar sayılmaz.
-4. Çelişkiler çözülmediyse sessizce birleştirilmez; açık soru olarak tutulur.
+## Kaynak varsayımları
+İlk kenar A=(0,0), B=(144.5,250.3) olarak verilmiştir. Bu değerler yaklaşık 60° doğrultusuna ve yaklaşık 289 px kenar uzunluğuna karşılık gelir. Üçüncü köşe kaynakta açıkça verilmediğinden, (289,0) gibi bir köşe konumu yalnızca standart eşkenar üçgen varsayımıdır.
+
+## Matematiksel kural
+Paralel öteleme, kenarın yön vektörüne dik birim normal üzerinden yapılmalıdır. Sabit dik uzaklık d için çizgi, normal yönde d kadar taşınır; yeni uçlar üçgenin diğer iki kenarıyla kesişimden bulunur. Uçlara aynı x/y miktarını eklemek tek başına doğru yöntem değildir.
+
+## Açık kararlar
+Üçüncü köşenin koordinatı, üçgenin yönü, içeri doğru normalin işareti, ölçü birimi/ölçek ve her yeni çizgi için aralığın ölçüm başlangıcı.
