@@ -13,3 +13,6 @@ Backend, mobil istemci, eşleştirme, bildirim, olay kaydı, hile önleme, itira
 
 ## Kritik tasarım boşlukları
 Bir tuzağın geçerli sayılma koşulları, geçerlilik penceresi, oyuncunun farkındalık/itiraz hakkı, zaman damgası otoritesi, bağlantı kopması ve kötüye kullanım önlemleri.
+
+## Adalet ve kötüye kullanım kapısı
+Geçerli tuzak, olayın oyuncuya gösterildiği an, oyuncunun AKLIMDA beyanı ve LADES iddiası sunucu tarafında sıralı olaylar olarak tanımlanmamıştır. İstemci saati tek başına kanıt kabul edilmemeli; gecikmiş bildirim, çevrimdışı etkileşim ve yanlış/tekrarlı iddia için itiraz edilebilir karar akışı gereklidir. Bu kurallar belirlenmeden puan veya ödül sistemi güvenilir kabul edilemez.

@@ -13,3 +13,6 @@
 - IZ: Sıfır Noktası'nın hikâyesel mekanikleri (Düzelticiler, hafıza yazma/silme, yankı kopyaları, çoklu finaller) ile daha yalın labirent/mini map talebinin nasıl birleştirileceği kesinleştirilmemiştir.
 - Hedef platformlar, oyun motoru, bölüm sayısı, oyun süresi, fiyatlandırma ve teknik gereksinimler nihai olarak seçilmemiştir.
 - Hareketin grid tabanlı mı serbest mi olacağı konuşulmuş; serbest hareket + ağır momentum asistan önerisi olarak kalmıştır.
+
+## Prototip kabul sınırı
+Henüz ölçülebilir prototip kabulü yoktur. İlk doğrulama; ana sahnede duvarların görünmesi, mini map'te hiçbir labirent geometrisinin çizilmemesi ve yalnızca yön oku + sınırlı geçmiş izinin gösterilmesi koşullarını birlikte karşılamalıdır. Bu üç davranış doğrulanmadan geniş hikâye/mekanik paketi tamamlanmış kabul edilmemelidir.

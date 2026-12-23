@@ -19,3 +19,6 @@
 
 ## Doğrulama sınırı
 Güncel kod, Supabase şeması/Edge Functions, reklam politikası uyumu, mağaza yayını, üretim metrikleri ve bugünkü build bu arşivleme sırasında bağımsız doğrulanmadı.
+
+## Kaynak kapsamı ve güncellik
+Kaynak manifestte 2026-05-03, 2026-05-07, 2026-05-20 ve 2026-05-28 tarihli dört sohbet listelenir. Ayrıntılı sentez bu grupta yalnızca 2026-05-20 teknik durum sohbetini tam olarak işler; diğer üç sohbetin ayrıntıları manifestteki kayıtlarıyla korunur, burada yeniden doğrulanmış sayılmaz. Bu nedenle radyo özelliği ve 2026-05-07 yamasının güncel koda uygulanmış olduğu varsayılmamalıdır.

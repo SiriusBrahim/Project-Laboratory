@@ -19,3 +19,6 @@ Sunucu tarafı AI anahtarları ve kredi muhasebesi; idempotent işlem kimliği, 
 
 ## Doğrulama sınırı
 Teknoloji seçimi, mağaza fiyatları, gerçek AI maliyeti, dönüşüm oranı, retention ve KVKK uyumluluğu test edilmemiştir.
+
+## Güvenlik ve güven sınırı
+Ürünün mizahi onay üretmesi, kullanıcının anlattığı her davranışı onaylaması anlamına gelmemelidir. Şiddet, tehdit, takip, kendine/başkasına zarar veya ciddi kriz içeren girdiler için güvenli yanıt/ret yönlendirmesi gerekir. Sertifikalar açıkça kurgu/eğlence ürünü olarak işaretlenmeli; gerçek mahkeme, devlet kurumu veya profesyonel psikolojik değerlendirme izlenimi vermemelidir. Özel anlatıların saklanması ve AI sağlayıcısına aktarılması henüz karara bağlanmamıştır.

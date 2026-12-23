@@ -10,3 +10,9 @@
 8. Gerçek para/ödül düşünülürse yasal ve mağaza politikası incelemesi yap; bu inceleme olmadan ödül özelliği ekleme.
 
 **Kabul ölçütü:** Oyun adaleti ve itiraz akışı yazılı olarak tanımlanmadan çok oyunculu geliştirmeye geçilmemelidir.
+
+## MVP kabul testleri
+
+9. Sunucu otoritesindeki olay sıralamasıyla geçerli tuzak, AKLIMDA ve LADES durumlarını deterministik olarak yeniden oynat.
+10. Gecikmiş/çift bildirim, saat farkı, çevrimdışı istemci, tekrar gönderim ve yanlış LADES iddiası senaryolarını test et.
+11. Oyuncu güvenliği için sessize alma, engelleme, raporlama ve itiraz çözümünü MVP kabul kriterine ekle.

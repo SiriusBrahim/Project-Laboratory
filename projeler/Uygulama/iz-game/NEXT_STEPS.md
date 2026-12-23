@@ -6,3 +6,9 @@
 4. 2.5D/raycast sunumun teknik prototipini planla; motor kararı verilmeden teknoloji seçimini kesinleştirme.
 5. Tam oyun tasarım belgesinde bölüm yapısı, bulmaca çeşitleri, düşman/tehdit, ilerleme, erişilebilirlik, mobil kontroller, ses ve gelir modelini tutarlılaştır.
 6. Kodlamaya ancak kullanıcı tasarım kapsamını onayladıktan sonra geç.
+
+## Tasarım doğrulama kapısı
+
+7. Tek ekranlık gri-kutu prototipte görünür duvar, duvarsız mini map, oyuncu yön oku ve sınırlı iz kuyruğunu birlikte doğrula.
+8. İz uzunluğu/silinme süresini kullanıcı testiyle belirle; mini map'in oyuncuya çıkış veya duvar konumu sızdırmadığını test et.
+9. Kullanıcı onayı olmadan asistanın önerdiği Düzelticiler, yankı kopyaları, hafıza enerjisi ve finalleri kesin tasarım kararı olarak uygulama.
