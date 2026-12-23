@@ -1,5 +1,3 @@
-# Son Kitap — ChatGPT Dışa Aktarım Kaynakları
+# Son Kitap — Kaynak İndeksi
 
-- 2026-02-12 — Distopik Kitap Arşivi
-
-Tam mesaj metinleri orijinal `conversations-000.json` ve `conversations-001.json` dosyalarında korunur. Bu dosya kaynak envanteridir; tam transkript değildir. Görsel/ses/video ekleri burada yeniden üretilmez.
+12.02.2026 — Distopik Kitap Arşivi — 698db6ea-fd74-8332-84a9-98a7488a36a7 (5 düğüm/4 mesaj). Tam mesajlar conversations-000.json içindedir. Ayrı Library metin dosyası/ek bulunmadı.

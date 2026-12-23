@@ -1,8 +1,5 @@
 # Pixelfang: Snake Maze
 
-Özel yem türleri, hız/puan etkileri, tema ve Game Over davranışı bulunan Android yılan/labirent oyunu. Son kaynakta modern tema ve Game Over donma sorunları sürüyordu; son kullanıcı testi yapılmamıştı.
+Android odaklı Snake/labirent oyunu. Kullanıcı marka adını Pixelfang: Snake Maze seçti. Modlar Maze, Classic, Time Attack, Survival; özel yemler, kariyer/rütbe, başarımlar ve Klasik/Modern temalar. Kaynak repo bağlantıları [SnakeMaze2026Android](https://github.com/6yildiz9-maker/SnakeMaze2026Android) ve sonraki denetimde [PixelFang-Snake-Maze](https://github.com/SiriusBrahim/PixelFang-Snake-Maze). Denetim belgesindeki paket kimliği: com.aiwhishpers.snakemaze2026. Modern tema ve Game Over donması açık; gerçek cihaz/UX testleri yapılmadı.
 
-## Kaynaklar
-[sources/chatgpt-export-source-index.md](sources/chatgpt-export-source-index.md)
-
-> Bu kayıt yalnızca dışa aktarım sohbetlerine dayanır. Güncel kod/dosya durumu ayrıca doğrulanmadıkça tamamlanmış kabul edilmez.
+Ayrıntılar: PROJECT_HISTORY.md, CURRENT_STATUS.md, DECISIONS.md, NEXT_STEPS.md ve sources/DETAILED_SOURCE_SYNTHESIS.md.

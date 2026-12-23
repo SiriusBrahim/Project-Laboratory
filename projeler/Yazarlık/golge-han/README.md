@@ -1,20 +1,5 @@
-# Gölge Han — 313 Numaralı Oda
+# Gölge Han / 313
 
-Psikolojik/gotik korku ve gizem ekseninde gelişen roman projesi. İlk çekirdek 2025 Haziran'da “313 Numaralı Oda” adlı kısa hikâye olarak ortaya çıktı; 2025 Aralık'ta Gölge Han oteli, kayıp çocuklar, tarihsel kayıtlar, suçluluk, zaman-mekân bozulması ve döngü motifleriyle genişletilerek roman taslağına dönüştü.
+Gotik/psikolojik korku romanı. Gölge Han'ın 313 numaralı odası kayıpları, ihmali ve suçluluğu farklı dönemlerden toplayan zamansız bir döngüdür. Ana anlatıcı Emine Yersiz, kayıp kardeşi Ece'nin izini sürerken otelin hafızasına çekilir. Kapak için kullanıcı AI WHISHPERS yazar adını ve 313 başlığını gündeme getirdi; son baskı dosyası doğrulanmadı.
 
-## Çalışma kimliği
-- Proje/ana mekân adı: Gölge Han.
-- 313, oda numarası ve ana motif olarak korunur.
-- Kitap adı için “313” önerildi; kapağa yazar adı “AI WHISHPERS” yazılması istendi. Bunların nihai yayın kapağında kesinleştiği bu kaynaklarda doğrulanmıyor.
-- Roman 2026 Kasım'da bölüm bölüm yayımlanmakta/sergilenmekte olduğu kullanıcı tarafından belirtildi; platform ve nihai yayın durumu bağımsız doğrulanmadı.
-
-## Temel motifler
-313 ritmi/tıkırtısı, otelin nabzı, kayıp çocuk kayıtları, defter, zaman ve mekânın bozulması, Ece'ye ilişkin suçluluk, otelin rahim/anne metaforu ve anlatıcının otelle bütünleşmesi gibi unsurlar konuşuldu. Bazıları taslak önerisi veya editoryal olasılıktır; nihai kanon olarak kabul edilmemelidir.
-
-## Arşiv belgeleri
-- Proje geçmişi: PROJECT_HISTORY.md
-- Mevcut durum: CURRENT_STATUS.md
-- Kararlar: DECISIONS.md
-- Sonraki adımlar: NEXT_STEPS.md
-- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md
-- Sohbet kaynak indeksi: sources/chatgpt-export-source-index.md
+Ayrıntılar: PROJECT_HISTORY.md, CURRENT_STATUS.md, DECISIONS.md, NEXT_STEPS.md ve sources/DETAILED_SOURCE_SYNTHESIS.md.

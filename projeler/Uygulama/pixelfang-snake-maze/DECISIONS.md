@@ -1,23 +1,3 @@
-# Pixelfang: Snake Maze — Kararlar ve Tasarım İlkeleri
+# Pixelfang: Snake Maze — Kararlar
 
-## Kullanıcı tarafından belirlenen özel yem değerleri
-- Normal: +1 puan, +1 boy; süresiz.
-- Altın: +5 puan, +2 boy; 8 saniye ekranda.
-- Buz: +1 puan, +1 boy; 5 saniye %25 yavaşlama; 9 saniye ekranda.
-- Zehir: -1 puan, -3 boy (minimum uzunluk 3); 4 saniye %20 hızlanma; 12 saniye ekranda.
-- Hayalet: +2 puan, +1 boy; 5 saniye kuyruk geçişi; 7 saniye ekranda.
-- Gizem: Altın, Buz, Zehir veya Hayalet etkilerinden birini seçer; puan/boy etkisini iki kat uygular; 7 saniye ekranda.
-- Bonus: +10 puan, +1 boy; 50 puandan sonra her 10 normal yem sayımında bağımsız ikincil yem; 5 saniye ekranda.
-
-## Görünme sıklığı yaklaşımı
-- Özel yem çıkış aralığı ile özel yem türünün seçilmesi ayrı mekaniklerdir.
-- Normal özel yem türleri 5–10 normal yem aralığında ağırlıklı seçimle çıkar.
-- Gizem, her 20 normal yem döngüsünde öncelikli çıkış hakkına sahiptir.
-- Bonus, 50 puandan sonra her 10 normal yem sayımında bağımsızdır.
-- Gizem ile başka özel yem aynı anda çıkmaya hak kazanırsa Gizem önceliklidir.
-
-## Test ve durum ilkeleri
-- Kullanıcının cihazında doğruladığı sorunlar ile asistanın otomatik test raporları ayrı kaydedilmelidir.
-- Kullanıcı Game Over donmasının ve modern tema sorunlarının devam ettiğini bildirmiştir; bunlar kapalı sayılmamalıdır.
-- Son kullanıcı deneyimi henüz yapılmamıştır.
-- CI/test başarısı, gerçek cihazda hatasız çalışma kanıtı değildir.
+Kullanıcı kararları: Android sürümü; Pixelfang: Snake Maze adı; isim/ikon tasarımı iş planında; özel yem yaklaşma yönü gösterilecek; arka plana geçince ses duracak; ipucu grid'i kapatmayıp 5 sn sonra kaybolan ince bar olacak; skor safe-area içinde. Yem tablosu: Normal +1/+1 süresiz; Altın +5/+2 8sn %18; Buz +1/+1 hız -%25/5sn, 9sn %15; Zehir -1/-3 (min 3), hız +%20/4sn, 12sn %15; Hayalet +2/+1, engel/kuyruk geçişi 5sn, 7sn %12; Gizem seçilen Altın/Buz/Zehir/Hayalet etkisini 2 katlar, 7sn %10; Bonus +10/+1, 50 puandan sonra her 10 yem, 5sn, çok düşük. Kodda uygulama ayrıca doğrulanmalı. Denetim PDF'inde paket kimliği com.aiwhishpers.snakemaze2026 korunacak.

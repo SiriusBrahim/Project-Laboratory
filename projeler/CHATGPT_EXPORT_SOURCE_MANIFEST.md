@@ -221,3 +221,30 @@ Cheri cheri Lady - Roman (694edf64-2e1c-8329-aa07-f64543389cd9) müzikten esinle
 - Ek: Notes_261029_212803.txt — 2,775 byte; Gemini Simya/Kimya Savaşçısı tavsiyesi.
 
 Not: Ek dosyalar Library kaynakları olarak indekslendi; bu committe ikili dosyalar GitHub'a kopyalanmadı.
+
+
+## 2026-12-24 — Altıncı grup kaynak sohbetleri ve Library dosyaları
+### Uygulama / Triangle / Üçgen Oyunu
+- 2026-11-08 — triangle üçgen oyunu taslak — 6af0c88e-10c8-83ed-885d-32ae4b9a1a23
+### Uygulama / Pixelfang: Snake Maze
+- 2026-11-09 — Oyun İnceleme Raporu — 6af200d2-d448-83eb-9af5-37d2f0db9ae1
+- 2026-11-29 — Pixelfang geliştirme ve Android test kontrolü (10) — 6b0c29bf-34c0-83ed-885a-f74dbf911c8f
+- Library: https___github.com_SiriusBrahim_PixelFang-Snake-Ma.pdf (30 sayfa; 27.11.2026); Klasik ve Modern Yılan Oyunu Temaları.png (26.11.2026); PixelFang: Klasik ve Modern Temalar.png (26.11.2026).
+### Yazarlık / Gölge Han / 313
+- 2025-06-14 — 313 Numaralı Oda Genişletmesi — 684cfa7f-9b6c-8011-af48-b281f6b45107
+- 2025-12-13 — Roman geliştirme önerileri — 693daf8e-9998-8325-a34a-dfdddc1a9240
+- 2025-12-14 — Faz 5 öneri güncellemesi — 693ee000-0d64-8327-8479-c9fb099dfa99
+- 2025-12-15 — Kitap kapağı geliştirme — 69402a2d-5ad8-8325-b0d1-0ea17bc548af
+- 2025-12-24 — Metin Düzenleme Önerileri — 694c1bb9-9280-8325-affd-80aceedc4580
+- 2026-11-12 — Editoryal Değerlendirme — 6af62b72-6c6c-83eb-b0b5-6ad7f596c081
+- Library: GÖLGE HAN- 313.pdf (29 sayfa; 30.06.2026 snapshot).
+### Yazarlık / Yankı Odası
+- 2025-12-20 — Mini hikaye fikri — 69471f45-3d28-832c-8745-c235ba259b12
+- 2025-12-31 — Hikaye Geliştirme Tavsiyeleri — 69554793-3d28-832e-9501-ca632de91477
+- 2026-01-30 — Metin Düzenleme Tavsiyeleri — 697d181d-1468-832a-8914-ab3616abbc92
+- 2026-02-05 — genişletme — 6984d145-2ff0-8391-85e5-ddc58dffe5f9
+- 2026-02-05 — inceleme — 6984d233-6938-8326-b601-b0ea52cf9134
+- 2026-03-18 — Metin Düzenleme ve İnceleme — 69ba9ea6-2104-832b-b010-f86532b47a2b (Altın Saat çapraz editoryal materyal; aynı eser bağı kesin değil).
+### Yazarlık / Son Kitap
+- 2026-02-12 — Distopik Kitap Arşivi — 698db6ea-fd74-8332-84a9-98a7488a36a7
+Not: Library ikili dosyaları bu committe GitHub'a kopyalanmadı.
