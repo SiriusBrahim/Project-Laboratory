@@ -49,3 +49,23 @@ Tek seferlik görsel/portre istekleri; genel bilim/felsefe/sağlık/ekonomi sohb
 
 ## Kaynak sınırı
 Kaynak indeksleri tam transkript değildir. Tam mesaj metinleri orijinal dışa aktarım JSON dosyalarındadır. Görsel/ses/video ve diğer ikili ekler indeks dosyalarında yeniden üretilmez. Yalnızca `archive_v2` dalı değiştirilmiştir.
+
+
+## 2026-12-23 tam dışa aktarım eşleştirme denetimi
+
+- İncelenen kaynak: 173 benzersiz sohbet (100 + 73); dışa aktarım JSON'unda ChatGPT Projects üyeliğini doğrulayan `project_id` alanı yoktur.
+- 71 sohbet merkezi manifestte önceden eşleşmişti.
+- 4 çapraz bağlam sohbeti proje kaynak indekslerinde bulunduğu hâlde merkezi manifestte eksikti; bunlar otomatik olarak yeni proje sayılmadı.
+- Kullanıcı kararıyla 3 ek kaynak eşleştirildi: Sonsuz Merdiven (yeni yazarlık kısa hikâyesi), Metin Düzenleme ve İnceleme (Yankı Odası / Altın Saat editörlüğü), Fütüristik motosiklet tasarımı (Vortex Drift 313).
+- Kullanıcı kararıyla 8 sohbet kalıcı proje arşivi dışında bırakıldı: YouTube Kanalı Rehberi; Şarkı Sözleri Düzenleme; Türkçe Şarkı Düzenleme; Shakira Şarkı; Hüzünlü şarkı promtu; Suno Ağıt Güçlendirme; Şarkı Sözlerini Güçlendir (1); YouTube Nişleri Sıralaması.
+- Kalan 87 sohbetin ilk incelemesinde kalıcı Yazarlık/Uygulama projesi niteliği saptanmadı; bu, dışa aktarım metadata'sı nedeniyle ChatGPT Projects üyeliğinin kesin olarak dışlandığı anlamına gelmez.
+- Kişisel sohbet dışa aktarım JSON dosyaları public depoya yüklenmedi.
+
+## Yeni eşleştirmeler
+- Sonsuz Merdiven — 2026-03-20 — `69bd9a47-7934-8331-9c91-4eae0c853071` — `Yazarlık/sonsuz-merdiven`
+- Metin Düzenleme ve İnceleme — 2026-03-18 — `69ba9ea6-2104-832b-b010-f86532b47a2b` — `Yazarlık/yanki-odasi` (Altın Saat bölümünün editoryal incelemesi)
+- Fütüristik motosiklet tasarımı — 2026-09-18 — `6aad9227-7220-83eb-a7e9-3aa4f726fdc7` — `Uygulama/vortex-drift-313` (oyun aracı konsepti)
+- İki Eseri Yazımda Geliştir — 2026-12-14 — `6b203f99-c358-83eb-9c1a-1e13cd7ee68e` — çapraz yazarlık bağlamı
+- Ücretsiz görev limitleri (10) — 2026-12-16 — `6b21d6a8-1844-83ed-b183-77b7fd1e8cd5` — çapraz bağlam; proje üyeliği kesin değil
+- Eserleri Yazımda Geliştir — 2026-12-16 — `6b22eb22-a7c4-83eb-a439-7b456eec99a7` — çapraz yazarlık bağlamı
+- Otomasyonları Hatırlama — 2026-12-21 — `6b298c02-3c00-83eb-a975-b456cc00063a` — çapraz bağlam; proje üyeliği kesin değil

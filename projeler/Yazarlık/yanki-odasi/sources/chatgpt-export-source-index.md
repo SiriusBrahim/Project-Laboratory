@@ -15,3 +15,5 @@ UUID değerleri dışa aktarım dosyalarındaki conversation_id alanlarıdır.
 
 ## Kaynak sınırı
 İlk üç sohbet hikâye çekirdeği, genişletilmiş taslak ve metin revizyonlarını; 5 Şubat sohbetleri ise bölüm genişletme ve editoryal incelemeyi içerir. Tam mesaj gövdeleri orijinal conversations-000.json ve conversations-001.json dosyalarındadır; bu indeks transkript değildir.
+
+- 2026-03-18 — Metin Düzenleme ve İnceleme — 69ba9ea6-2104-832b-b010-f86532b47a2b (Altın Saat bölümünün bölüm bazlı editoryal incelemesi; kullanıcı tarafından Yankı Odası'na bağlandı.)

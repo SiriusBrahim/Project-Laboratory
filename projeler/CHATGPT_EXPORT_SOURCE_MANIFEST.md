@@ -158,3 +158,24 @@ Aşağıdaki UUID değerleri dışa aktarımdaki `conversation_id` alanlarıdır
 
 ## Not
 Bazı tek sohbetlik fikirler erken aşama proje klasörleri olarak açılmıştır; README’lerde durumları açıkça belirtilmiştir. GitHub’daki kaynak indeksleri tam sohbet transkripti değildir. Orijinal JSON dışa aktarımı tam mesaj metinlerinin ve mesaj metadata’sının kaynağıdır.
+
+
+## 2026-12-23 ek eşleştirmeler ve çapraz bağlam
+
+### Yazarlık / Yankı Odası
+- 2026-03-18 — Metin Düzenleme ve İnceleme — `69ba9ea6-2104-832b-b010-f86532b47a2b` (Altın Saat bölümünün editoryal incelemesi; kullanıcı Yankı Odası'na bağladı.)
+
+### Yazarlık / Sonsuz Merdiven
+- 2026-03-20 — Sonsuz Merdiven — `69bd9a47-7934-8331-9c91-4eae0c853071`
+
+### Uygulama / Vortex Drift 313
+- 2026-09-18 — Fütüristik motosiklet tasarımı — `6aad9227-7220-83eb-a7e9-3aa4f726fdc7` (oyundaki araç tasarımı için görsel fikir kaynağı.)
+
+### Çapraz bağlam / sınıflandırması kesinleştirilmemiş
+- 2026-12-14 — İki Eseri Yazımda Geliştir — `6b203f99-c358-83eb-9c1a-1e13cd7ee68e`
+- 2026-12-16 — Ücretsiz görev limitleri (10) — `6b21d6a8-1844-83ed-b183-77b7fd1e8cd5`
+- 2026-12-16 — Eserleri Yazımda Geliştir — `6b22eb22-a7c4-83eb-a439-7b456eec99a7`
+- 2026-12-21 — Otomasyonları Hatırlama — `6b298c02-3c00-83eb-a975-b456cc00063a`
+
+## Kullanıcı tarafından arşiv dışı bırakılan sohbetler
+YouTube Kanalı Rehberi; Şarkı Sözleri Düzenleme; Türkçe Şarkı Düzenleme; Shakira Şarkı; Hüzünlü şarkı promtu; Suno Ağıt Güçlendirme; Şarkı Sözlerini Güçlendir (1); YouTube Nişleri Sıralaması. Bu sohbetlerin UUID'leri kaynak dışa aktarımında mevcut olsa da kullanıcı kararı gereği proje kaynaklarına eklenmez.
