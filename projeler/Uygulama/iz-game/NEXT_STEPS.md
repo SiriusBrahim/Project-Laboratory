@@ -1,8 +1,8 @@
-# iz game — Sonraki Adımlar
+# İZ GAME — Sonraki Adımlar
 
-1. `sources/chatgpt-export-source-index.md` içindeki sohbetleri, `CHATGPT_EXPORT_SOURCE_MANIFEST.md` conversation ID’leriyle orijinal dışa aktarımda aç.
-2. Kaynak sohbetlerdeki ek dosya, görsel, kod ve kararları mevcut README özetiyle karşılaştır.
-3. Güncel GitHub deposu/yerel dosya varsa mevcut durumunu ayrıca doğrula.
-4. Doğrulanmış kararları `DECISIONS.md` içine, kronolojiyi `PROJECT_HISTORY.md` içine işle.
-5. Uygulama projelerinde test/build kanıtı; yazarlık projelerinde son metin/yayın dosyası ile doğrulama yap.
-6. Sonraki adımları somut dosya, test veya metin bölümü referanslarıyla güncelle.
+1. Ana oyun döngüsünü, görünür duvar + duvarsız mini map + kısa yön kuyruğu ilkelerine göre yeniden tanımla.
+2. Mini map davranışını kesinleştir: iz uzunluğu, silinme süresi, dönüşlerde kuyruk şekli, oyuncu oku ve ekran konumu.
+3. IZ: Sıfır Noktası anlatı/mekanik önerilerinden hangilerinin bu çekirdeğe hizmet ettiğini seç; uyumsuz olanları çıkar.
+4. 2.5D/raycast sunumun teknik prototipini planla; motor kararı verilmeden teknoloji seçimini kesinleştirme.
+5. Tam oyun tasarım belgesinde bölüm yapısı, bulmaca çeşitleri, düşman/tehdit, ilerleme, erişilebilirlik, mobil kontroller, ses ve gelir modelini tutarlılaştır.
+6. Kodlamaya ancak kullanıcı tasarım kapsamını onayladıktan sonra geç.

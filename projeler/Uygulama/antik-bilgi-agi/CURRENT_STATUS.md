@@ -1,8 +1,16 @@
-# antik bilgi agi — Mevcut Durum
+# Antik Bilgi Ağı — Mevcut Durum
 
-Bu klasör, ChatGPT dışa aktarımındaki proje konuşmalarına dayanarak oluşturulmuş başlangıç arşividir. Kaynak sohbetlerdeki son durum özeti `README.md` içindedir.
+**Durum: Araştırma sistemi konsepti.** Kaynak sohbetlerde çalışan yazılım, veri koleksiyonu, indeksleme hattı, doğrulanmış bilimsel sonuç veya kullanıcı arayüzü kanıtı yok.
 
-## Doğrulama sınırı
-- Güncel kod deposu, yerel dosyalar, yayın/dağıtım durumu ve son testler bu arşivleme işleminde bağımsız olarak doğrulanmadı.
-- Bu nedenle “tamamlandı”, “çalışıyor” veya “yayında” gibi durumlar yalnızca kaynak sohbetlerde açıkça doğrulanıyorsa kullanılmalıdır.
-- Belirsiz noktalar doğrulanana kadar açık kabul edilir.
+## Tanımlanmış işlevsel alanlar
+- Antik kil tabletler, yazıtlar, papirüsler, el yazmaları, mühürler, heykeller, mezar ve arkeolojik alan kayıtlarını toplama.
+- Metinleri okuma/transkripsiyon, çeviri karşılaştırma, kişi/yer/tarih varlıklarını belirleme.
+- Uygarlıklar arası anlatı, sembol, kişi, olay, gök olayı ve tarihsel temas bağlantıları kurma.
+- Araştırma sorularını hipotezlere ayırma; her hipotezin kanıtlarını ve alternatif açıklamalarını izleme.
+- Bağlantı grafiğinde kaynak, tarih, yorum, güven/kanıt derecesi ve çelişkiyi görünür tutma.
+
+## Araştırma kapsamı örneği
+İnsanlığın kökeni, yaratılış anlatıları, tufan anlatıları, Mezopotamya metinleri ve kutsal metinler arasındaki benzerlik/aktarımı inceleme örneği verildi. İlahi yaratılış gibi metafizik iddiaların, fosil/genetik gibi ampirik olarak test edilebilir iddialarla aynı epistemik sınıfta sunulmaması gerektiği vurgulandı.
+
+## Teknik yön
+Kaynaklarda CDLI ve ORACC gibi dijital çivi yazısı korpusları başlangıç veri kaynakları olarak önerildi. OCR, dil işleme, RAG/LLM, knowledge graph ve vektör arama gibi bileşenler tartışıldı; nihai teknoloji stack'i seçilmedi.

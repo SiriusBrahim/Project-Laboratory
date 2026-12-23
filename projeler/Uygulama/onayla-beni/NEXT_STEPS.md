@@ -1,8 +1,10 @@
-# onayla beni — Sonraki Adımlar
+# Onayla Beni / ApproveMe — Sonraki Adımlar
 
-1. `sources/chatgpt-export-source-index.md` içindeki sohbetleri, `CHATGPT_EXPORT_SOURCE_MANIFEST.md` conversation ID’leriyle orijinal dışa aktarımda aç.
-2. Kaynak sohbetlerdeki ek dosya, görsel, kod ve kararları mevcut README özetiyle karşılaştır.
-3. Güncel GitHub deposu/yerel dosya varsa mevcut durumunu ayrıca doğrula.
-4. Doğrulanmış kararları `DECISIONS.md` içine, kronolojiyi `PROJECT_HISTORY.md` içine işle.
-5. Uygulama projelerinde test/build kanıtı; yazarlık projelerinde son metin/yayın dosyası ile doğrulama yap.
-6. Sonraki adımları somut dosya, test veya metin bölümü referanslarıyla güncelle.
+1. Ürün adını, marka dilini ve eğlence/gerçek hakem sınırını kesinleştir.
+2. 3 temel modu seç; her mod için örnek girdi/çıktı ve kalite kriterleri hazırla.
+3. Sertifika tasarım sistemini ve paylaşım kartı formatlarını prototiple.
+4. AI çıktısı için yapılandırılmış şema, kişiselleştirme kuralları ve zararlı içerik güvenlik katmanı tasarla.
+5. Kredi ledger'ı, atomik harcama, idempotency, üretim başarısızlığında iade ve satın alma doğrulama akışını tasarla.
+6. Veri envanteri, saklama/silme, sağlayıcı veri aktarımı ve KVKK gereksinimlerini netleştir.
+7. Küçük kullanıcı testiyle ilk üretim tamamlama, paylaşım, tekrar kullanım ve birim ekonomi hipotezlerini ölç.
+8. Ölçümler tekrar kullanım ve ödeme isteğini doğrulamadan pahalı ses/video üretimi veya aboneliğe yatırım yapma.

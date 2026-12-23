@@ -1,8 +1,10 @@
-# antik bilgi agi — Proje Geçmişi
+# Antik Bilgi Ağı — Proje Geçmişi
 
-Bu ilk tarihçe kaydı, ChatGPT dışa aktarımındaki kaynak sohbetlerden oluşturulmuştur. Kronolojik sohbet listesi ve kaynak başlıkları `README.md` ile `sources/chatgpt-export-source-index.md` dosyalarında bulunur.
+## 2026-10-24 — Antik Bilgi Ağı Tasarımı (15:01)
+İlk uzun tasarım yanıtında eser toplama, OCR/transkripsiyon/çeviri, varlık çıkarımı, semantik ilişki ağı, hipotez araştırması ve kanıt izlenebilirliği ele alındı. Kullanıcının örneği insanlığın kökeni ve antik/kutsal metinler arasındaki ilişkilerdi.
 
-## Kaynak sınırı
-- Yalnızca dışa aktarımda görülen konuşmalar tarihsel kaynak kabul edilmiştir.
-- Sohbet dışındaki kod, ek dosya, dağıtım veya yayın gelişmeleri tahmin edilmemiştir.
-- Tam kaynak sohbetlere `projeler/CHATGPT_EXPORT_SOURCE_MANIFEST.md` içindeki conversation ID ile dönülebilir.
+## 2026-10-24 — Antik Bilgi Ağı Fikri (14:59)
+Aynı gün oluşturulan diğer sohbet, aynı çekirdek fikri daha geniş biçimde anlattı: antik eserlerden ve dijital arşivlerden kaynak toplama, tarihsel bağlam, farklı açıklamaların test edilmesi, bağlantıların kanıt gücü ve alternatif açıklamaların gösterilmesi. Zaman damgaları başlık sırasından farklı olduğundan kronolojiye göre ikinci kayıt önce gerçekleşmiştir.
+
+## Birleşik değerlendirme
+İki sohbet ayrı ürünler değil, aynı projenin birbirini tamamlayan başlangıç/tasarım konuşmaları olarak bir araya getirildi.

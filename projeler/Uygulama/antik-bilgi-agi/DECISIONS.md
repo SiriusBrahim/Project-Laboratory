@@ -1,9 +1,20 @@
-# antik bilgi agi — Kararlar
+# Antik Bilgi Ağı — Kararlar ve Araştırma İlkeleri
 
-Bu ilk karar kaydı, `README.md` içinde özetlenen kullanıcı tercihleri ve kaynak sohbetlerde açıkça kabul edilen kararları temel alır.
+## Kaynak sohbetlerde açıkça belirlenen proje ilkeleri
+- Projenin amacı antik eser/metinler ve farklı uygarlıklar arasındaki ilişkileri araştırmaktır.
+- Sadece benzerlik göstermek yeterli değildir; ilişkinin hangi kanıta dayandığı görünmelidir.
+- Farklı açıklamalar/hipotezler karşılaştırılmalı; alternatif açıklamalar ve belirsizlikler korunmalıdır.
+- Kaynakların ve yorumların izlenebilirliği temel gereksinimdir.
 
-## Karar yönetimi
-1. Açık kullanıcı kararı, yalnızca asistan önerisi olan bir maddeden üstündür.
-2. Daha sonraki tarihli açık kullanıcı kararı, aynı konuya ilişkin önceki kararı güncelleyebilir.
-3. Kullanıcının kabul etmediği veya yalnızca öneri olarak kalan maddeler kesin karar sayılmaz.
-4. Çelişkiler çözülmediyse sessizce birleştirilmez; açık soru olarak tutulur.
+## Asistan önerileri / kesinleşmemiş
+- OCR ve transkripsiyon hattı, çok dilli NLP, entity resolution, knowledge graph, vector database, RAG ve LLM tabanlı araştırma asistanı.
+- CDLI/ORACC gibi kaynaklardan başlangıç veri alımı.
+- Kaynak güvenilirliği ve kanıt derecesi puanlama.
+Bu öneriler kullanıcı tarafından bu sohbetlerde kesin teknoloji seçimi olarak onaylanmadı.
+
+## Epistemik güvenlik kuralları
+1. Metin benzerliği doğrudan tarihsel aktarımı kanıtlamaz.
+2. Birincil kaynak, modern çeviri, akademik yorum ve popüler iddia ayrı kaynak türleri olarak tutulmalı.
+3. İnanç/metafizik iddialar ile ampirik olarak sınanabilir iddialar aynı kanıt ölçütüne zorlanmamalı.
+4. Çelişkili tarihlendirme ve yorumlar silinmemeli; kaynaklarıyla birlikte gösterilmeli.
+5. LLM tarafından üretilen çıkarım, kaynak kanıtı gibi sunulmamalı.

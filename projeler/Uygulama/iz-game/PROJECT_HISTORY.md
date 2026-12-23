@@ -1,8 +1,16 @@
-# iz game — Proje Geçmişi
+# İZ GAME — Proje Geçmişi
 
-Bu ilk tarihçe kaydı, ChatGPT dışa aktarımındaki kaynak sohbetlerden oluşturulmuştur. Kronolojik sohbet listesi ve kaynak başlıkları `README.md` ile `sources/chatgpt-export-source-index.md` dosyalarında bulunur.
+## 2026-05-23 — Konsept ve kapsam
+Kullanıcı yeni oyun konsepti için ilk aşamada yalnızca planlama istedi; ardından MVP tasarımı istemediğini, oyunun tamamının tasarlanmasını istediğini belirtti. İlk konsept, izlerin navigasyon ve hafıza işlevi gördüğü psikolojik labirent deneyimi olarak genişletildi.
 
-## Kaynak sınırı
-- Yalnızca dışa aktarımda görülen konuşmalar tarihsel kaynak kabul edilmiştir.
-- Sohbet dışındaki kod, ek dosya, dağıtım veya yayın gelişmeleri tahmin edilmemiştir.
-- Tam kaynak sohbetlere `projeler/CHATGPT_EXPORT_SOURCE_MANIFEST.md` içindeki conversation ID ile dönülebilir.
+## Aynı gün — Tam oyun vizyonu
+Asistan; beş ana akt ve final, hafıza/iz türleri, hafıza enerjisi, görsel bozulma, ses navigasyonu, isteğe bağlı düşmanlar ve mobil kontrol fikirleri önerdi. Bunlar tasarım önerileridir; tümü kullanıcı tarafından onaylanmış nihai özellikler sayılmaz.
+
+## Aynı gün — Görsel/teknik yön
+Kullanıcı gerçekçi 3D grafik değil, 3D hissi istedi. 2.5D raycast sunum, minimal/liminal estetik, serbest hareket ve ağır momentum seçenekleri tartışıldı.
+
+## Aynı gün — IZ: Sıfır Noktası
+Asistan oyunu daha geniş bir anlatı ve mekanik sistemiyle yeniden tasarladı: iz düğümleri, kesik izler, başkasının izi, hatırla/unut eylemleri, yankı kopyaları, Düzelticiler ve üç final önerildi.
+
+## 2026-05-23 — Kullanıcı düzeltmesi (belirleyici)
+Kullanıcı, tasarımın istediği modelden saptığını açıkça belirtti: ana görünümde duvarlar/engeller görünür olmalı; bunların gerçekçi dokulu olması gerekmiyor. Sağ üst mini map'te duvarlar görünmemeli; yalnızca oyuncunun gittiği yönler kısa kuyruk iziyle gösterilmeli. Bu açıklama önceki görünmez labirent yaklaşımını geçersiz kılar ve temel tasarımın önceliğidir.

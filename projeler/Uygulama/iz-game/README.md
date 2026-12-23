@@ -1,8 +1,17 @@
-# İZ GAME
+# İZ GAME — IZ: Sıfır Noktası
 
-Oyuncunun labirenti üstten değil içinden gördüğü, duvarları belirgin, mini-map yön izi ve günlük oynama döngüsü olan 2D/3D hissi veren oyun. MVP değil tam tasarım; ileri/geri ve sağ/sol bakış, yana yürüme yok; mini-map izi 3–4 koridorluk kuyruk gibi kaymalı.
+İZ GAME, oyuncunun fiziksel duvarları ve engelleri doğrudan gördüğü; fakat mini map üzerinde labirent geometrisini değil, yalnızca yakın geçmişte yürüdüğü yön/rota izini kısa bir kuyruk olarak gördüğü 2.5D labirent oyunudur. Sohbetin ilerleyen kısmında proje adı ve anlatı kimliği **IZ: Sıfır Noktası** olarak yeniden şekillendi.
+
+## Tasarımın çekirdeği
+- Dünya, 2D üstten planlı bir labirenttir; oyuncuya raycast/2.5D perspektifle önden bakış ve derinlik hissi verilir.
+- Duvarlar/engeller ana oyun görünümünde görünür. Gerçekçi duvar dokusu zorunlu değildir; tek renk/geometrik engeller yeterlidir.
+- Sağ üst mini map duvarları, kapıları veya çıkışı göstermez. Oyuncu yönünü ve kısa süre yaşayan, sınırlı uzunluktaki hareket kuyruğunu gösterir.
+- Oyuncunun yönünü ve geçmiş hareketini anlaması, mini map'i tam haritaya çevirmeden desteklenir.
+- Kullanıcının açık düzeltmesiyle görünmez duvarlar ve görünmez labirent fikri ana tasarımdan çıkarılmıştır.
 
 ## Kaynaklar
-[sources/chatgpt-export-source-index.md](sources/chatgpt-export-source-index.md)
+- [Kaynak indeksi](sources/chatgpt-export-source-index.md)
+- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+- [Proje geçmişi](PROJECT_HISTORY.md) · [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
 
-> Bu kayıt yalnızca dışa aktarım sohbetlerine dayanır. Güncel kod/dosya durumu ayrıca doğrulanmadıkça tamamlanmış kabul edilmez.
+Kodlama henüz bu kaynak sohbette başlamamıştır. Güncel uygulama, motor, build veya yayın durumu doğrulanmamıştır.

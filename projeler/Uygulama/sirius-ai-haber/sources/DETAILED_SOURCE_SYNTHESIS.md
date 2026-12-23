@@ -1,78 +1,65 @@
-# Sirius AI Haber — Ayrıntılı Kaynak Sohbet Sentezi
+# Sirius AI Haber — Ayrıntılı Kaynak Sentezi
 
-## 1. Ürün mimarisi
-20 Mayıs 2026'da kullanıcı mevcut Android uygulamasını şu şekilde tarif etti:
-- Kotlin + Jetpack Compose, Material 3, MVVM ağırlıklı mimari.
-- Supabase/PostgREST veri kaynağı, Ktor/Supabase client.
-- Room yerel veritabanı, DataStore ayarlar, WorkManager arka plan bildirim işleri.
-- mobile_news_feed_v1 üzerinden haber akışı; sonsuz kaydırma; kategori/kaynak filtreleri.
-- Supabase araması ve yerel semantik fallback; detayların ID ile yüklenmesi; cluster_id ile benzer haberler.
-- cached_articles içinde en fazla 100 normal haber; 7 günden eski cache temizliği; bookmark'ların bu sınırdan muaf olması; offline son cache gösterimi.
-- Haber görseli doğrudan veya Open Graph/Twitter meta etiketlerinden URL ile alınır; Supabase'e görsel kopyası yüklenmez; yoksa yerel marka fallback kartı kullanılır.
-- WorkManager bildirimleri kullanıcı zaman aralığı, kaynak ve kategori tercihlerine göre filtrelenir.
-- AdMob banner/native/rewarded reklam akışları bildirilmiştir. Billing iskeleti vardır ancak ürün ID'leri aktif değildir.
-- Haber detayında yerel Sirius AI Analizi kartı: kısa bağlam, kaynak perspektifi, çelişki notu, bilgi güvenilirliği, tarihsel bağlam, dikkat edilmesi gerekenler ve tarafsız özet.
-- Ton/bias sinyali ve arama semantik genişletmesi yerel olarak çalışır; ücretli harici AI çağrısı yapılmadığı belirtilmiştir.
-Bu bölüm, kullanıcının 20 Mayıs'taki beyanıdır; bağımsız kod denetimi değildir.
+## Kaynak kapsamı
+Bu proje için manifestte dört sohbet listelenmiştir: 2026-05-03 plan geliştirme, 2026-05-07 yama kodu, 2026-05-20 teknik durum ve 2026-05-28 radyo planı. Bu batch'te 2026-05-20 tarihli `Sirius AI Haber Yapısı` sohbeti tam metin olarak işlendi. Diğer üç sohbetin ayrıntıları bu sentezde yeniden çıkarılmamış; manifestteki kayıtları korunmuştur.
 
-## 2. Supabase haber toplama ve işleme planı
-3 Mayıs konuşmasında kullanıcı önce planlama istedi. Tasarlanan katmanlar:
-- Collector: RSS ve web discovery kaynaklarından haber toplama.
-- Processor: ham kayıt temizliği/normalizasyonu, AI özetleme ve sınıflandırma.
-- Sync: Android istemciye artımlı senkronizasyon.
-- raw_news_queue, summarized_news, job_queue, sync_tracking ve deleted_news_log gibi veri katmanları.
-- URL idempotency, kaynak hata raporlama, exponential backoff, retry ve DLQ.
-- Kategori yönetimi ve küresel önem skoru.
-- Breaking news için breaking_until timestamp: etiket süresi istemcide kontrol edilir; süre dolunca DB'de sürekli update gerekmez.
-- Yerel ve küresel RSS kaynakları, web discovery ve trend kaynakları planlandı. Kaynakların lisans/robots koşulları ayrıca gözetilmelidir.
+## 2026-05-20 — Kullanıcı tarafından bildirilen teknik durum
+### İstemci ve veri
+- Kotlin + Jetpack Compose, Material 3, MVVM.
+- Supabase/PostgREST; Ktor/Supabase client.
+- Room yerel veritabanı, DataStore ayarlar, WorkManager arka plan işleri.
+- `mobile_news_feed_v1` üzerinden haber feed'i; sonsuz kaydırma.
+- Kategori/kaynak filtreleri; kategori filtresi sekme bazlı ve ana sayfaya sızmıyor.
+- Arama Supabase araması + yerel semantik fallback; haber detayını ID ile sonradan yükleme; benzer haberleri `cluster_id` ile getirme.
 
-## 3. Sıfır kesintili database geçişi
-Kullanıcı üç fazlı backend gelişiminin Android uygulamasını kullanılamaz hâle getirmemesini istedi. Kararlar:
-- Additive changes only; ilk aşamada eski kolonları silme/daraltma yok.
-- v1/v2/v3 API sürümlerini paralel çalıştır.
-- Feature flags ile yeni davranışları kontrollü aç.
-- Yeni Android alanlarını başlangıçta nullable/optional tut.
-- Expand → dual write → backfill → validate → dual read/canary → switch-over → contract.
-- Backfill ve doğrulama bitmeden NOT NULL/constraint ekleme.
-- Monitoring ve rollback her aşamada zorunlu.
-- Migration state machine, migration log ve çok seviyeli rollback önerildi.
-- Kullanıcı Supabase'i bilgisayarına kuramadığını belirtti; Dashboard üzerinden ilerlemek istendi.
+### Offline/cache
+- Normal haberler Room `cached_articles` tablosunda.
+- Cache maksimum 100 haber; 7 günden eski haberler temizleniyor.
+- Bookmark haberleri bu sınırdan muaf.
+- İnternet yokken son cache gösterilebiliyor.
 
-## 4. Edge Function modülerleştirme ve semantik migration
-7 Mayıs konuşmasında:
-- Bir Edge Function içinde birden fazla .ts dosyasına bölünmüş modüler yapı istendi.
-- Deploy updates sırasında types.ts ve diğer parçaların kaybolması sorun olarak raporlandı.
-- Kullanıcı süreci sıfırdan ve çalışan yapıyı bozmadan kurmak istedi.
-- İlk iş adımı: summarized_news tablosundan migrated_to_semantic=false kayıtlarını çekmek; varsayılan batch size 50.
-- Aynı anda tek worker için process_locks tablosu ve 5 dakikalık lock expiry istendi.
-- Semantik anahtar, entity alias normalizasyonu, stopword temizliği, benzerlik/Jaccard ve cluster eşleştirme kodları denendi.
+### Görsel/marka
+- Haber görseli varsa doğrudan URL kullanımı.
+- Görsel yoksa kaynak sayfada `og:image`, `og:image:url`, `twitter:image`, `twitter:image:src` aranması.
+- Görseller Supabase'e yüklenmiyor; URL kullanılıyor.
+- Görsel bulunamazsa yerel Sirius fallback kartı.
+- Gerçek PNG logo splash, üst bar ve launcher/recents ikonunda; bildirim küçük ikonu tek renk vektör.
 
-## 5. Şema uyuşmazlıkları ve test sonuçları
-Kaynak konuşmada görülen somut hatalar:
-- summarized_news.importance_score kolonu yoktu.
-- DLQ sorgusunda news_id alanı varsayıldı; paylaşılan şema id UUID, original_id UUID, source_url, source_name, title, content, image_url, error_message, retry_count, failed_at, status ve created_at alanlarını gösterdi.
-- original_id alanını bigint kabul eden sorgu UUID tip uyuşmazlığı üretti.
-- SQL parçalarının eksik/yanlış bağlamda çalıştırılması nedeniyle AND ve ALTER COLUMN sözdizimi hataları görüldü.
-- Bir denemede 10 kayıt failed=10, dlq=10 oldu; sonraki denemelerde 10 kayıt processed, failed=0 ve dlq=0 olarak raporlandı. Bazı örneklerde matched/created değerleri 3/7 veya 3/5 gibi farklılaştı.
-Bu testler belirli deneme sonuçlarıdır; üretim sisteminin genel doğruluğu olarak genellenmemelidir.
+### Bildirim
+- WorkManager periyodik haber bildirimi.
+- Kullanıcı ayarları: aç/kapat, zaman aralığı, kaynak ve kategori seçimi.
+- Bildirim geçmişi Room'da; okunmamış sayaç ve uygulama içi bildirim paneli.
+- Kaynağa git aksiyonu ve Sirius simgesi.
 
-## 6. Radyo özelliği — plan, uygulama değil
-28 Mayıs'ta kullanıcı yalnızca iş planı istediğini belirtti. Plan:
-- Radyo içeriklerinin ID, URL, tür (müzik/reklam/AI haber), başlık, süre ve aktiflik durumunu tutan veri modeli.
-- Storage ve GET playlist API.
-- Oynat/durdur, parça adı ve ses seviyesi içeren player.
-- Uygulama arka plandayken/ekran kapalıyken playback.
-- Müzik sayısı veya süreye göre reklam araya ekleme.
-- Reklam dinlenme/tamamlama analitiği.
-- İçerik yükleme ve yönetimi için admin CMS.
-Kaynak konuşma, bu özelliklerin uygulandığını değil planlandığını gösterir. Telif hakkı ve müzik lisansları ayrıca çözülmelidir.
+### Gelir
+- AdMob alt banner aktif.
+- Ana sayfada her 5 haberde 1 native reklam alanı.
+- Haber detayında 4 native slot (üst, başlık altı, AI analizi altı, özet sonrası).
+- Native slot cache'leniyor, recomposition/kaydırmada tekrar tekrar yüklenmiyor.
+- Ödüllü reklam ile geliştiriciye destek akışı.
+- Google Play Billing iskeleti var; ürün ID'leri aktif değil, destek paketleri “yakında”.
 
-## 7. Açık konular
-1. Güncel Supabase schema dump ile Edge Function import/deploy bütünlüğü.
-2. Semantik migration worker için 50 kayıtlık batch, 5 dakikalık lock, idempotency ve DLQ uçtan uca doğrulaması.
-3. Android istemcinin gerçek production API sürümü ve DB migration uyumu.
-4. AI analiz kartının son Compose tasarımı ve üretim ekranındaki durumu.
-5. Radyo özelliğinin ürün kapsamına alınma ve lisans koşulları.
+### AI ve kullanıcı özellikleri
+- Yerel Sirius AI Analizi kartı: kısa bağlam, kaynak perspektifi, çelişki notu, bilgi güvenilirliği, tarihsel bağlam, dikkat noktaları, tarafsız özet.
+- Ton/bias sinyali basit yerel metin analiziyle.
+- Semantik arama genişletmesi (ör. enflasyon → ekonomi/faiz/dolar).
+- Kullanıcı beyanına göre ücretli harici AI çağrısı yapılmıyor.
+- Bookmark, okunan haber takibi, paylaşım sayacı, koyu/açık tema, cache temizleme, hakkında/lisans/gizlilik ve bildirim tercihleri.
 
-## 8. Kaynak sınırı
-Bu sentez, source index'teki dört doğrudan konuşmanın okunabilen mesajlarına dayanır. Mayıs 20 Android mimarisi kullanıcı tarafından bildirilen durumdur; Supabase canlı şeması veya güncel APK üzerinde bağımsız doğrulama değildir.
+### Build ve uyarılar
+Kullanıcı build'in başarılı olduğunu bildirdi. `android.disallowKotlinSourceSets=false` aktif kalmalı; kaldırılması mevcut KSP/AGP yapısında sorun çıkarabilir. Deneysel Gradle uyarısı, KSP/Kotlin sürüm uyumsuzluğu ve deprecated API uyarıları build'i o tarihte bozmuyordu.
+
+## Asistanın önerileri (uygulanmış kabul edilmez)
+- Çok kaynaklı olay karşılaştırması, çelişki analizi ve kaynak perspektifi.
+- Güven skorunu kaynak geçmişi, içerik tutarlılığı, tek/çok kaynak ve diğer sinyallerle daha matematiksel kurma.
+- Cluster tabanlı AI timeline.
+- Paging 3 + RemoteMediator, domain/use-case katmanı, realtime/delta sync.
+- Premium AI, günlük briefing, sponsorlu AI kartları, TTS, doomscroll azaltma ve kişiselleştirilmiş bildirim sıralaması.
+- Uzun vadeli “AI destekli gerçeklik filtreleme sistemi” vizyonu.
+Bunlar öneridir; kullanıcı tarafından onaylanmış geliştirme kararı veya mevcut özellik değildir.
+
+## Risk notları
+Asistan Supabase maliyetini, Compose recomposition yükünü ve reklam yerleşimlerinin politika/UX risklerini gündeme getirdi. Bu riskler için bu kaynak sohbetinde test veya çözüm uygulandığı doğrulanmadı.
+
+## Sınırlar
+Bu sentez, 2026-05-20 tarihli kullanıcı beyanını kaydeder. Güncel repository, backend, Supabase Edge Functions, build, mağaza yayını ve reklam politikası uygunluğu ayrıca doğrulanmalıdır.

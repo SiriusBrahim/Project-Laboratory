@@ -1,8 +1,13 @@
 # Onayla Beni / ApproveMe
 
-Kullanıcıların olaylarını/kararlarını/başarılarını anlatarak mizahi veya resmî onay ve sertifika alabildiği uygulama. Slogan: “Her Şeyde Haklısın, Biz de Bunu Tescilliyoruz.” 2026-10-12’de ürün özeti geliştirildi.
+Kullanıcıların günlük olaylarını, kararlarını veya küçük başarılarını anlatarak kişiselleştirilmiş, mizahi/resmî/övgü dolu bir “onay” ve paylaşılabilir sertifika alabildiği mobil mikro-eğlence ürünü. İlk slogan önerisi: “Her Şeyde Haklısın, Biz de Bunu Tescilliyoruz.” Sohbette ApproveMe markası ve ürün stratejisi genişletildi.
+
+## Ürün vaadi
+Kullanıcının anlattığı olayı gerçekten kullanan özgün bir karar/metin üretmek; bunu görsel sertifikaya dönüştürmek; arşivleme ve tek dokunuşla paylaşım sağlamak. Uygulama gerçek mahkeme, psikolojik danışman veya nesnel hakem değildir; eğlence amaçlıdır.
 
 ## Kaynaklar
-[sources/chatgpt-export-source-index.md](sources/chatgpt-export-source-index.md)
+- [Kaynak indeksi](sources/chatgpt-export-source-index.md)
+- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+- [Proje geçmişi](PROJECT_HISTORY.md) · [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
 
-> Bu kayıt, dışa aktarımda görülen sohbetlere dayanır. Güncel kod/dosya durumu ayrıca doğrulanmadıkça tamamlanmış kabul edilmez.
+Kod, backend, ödeme entegrasyonu veya mağaza yayını kaynak sohbetlerde doğrulanmamıştır.
