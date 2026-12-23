@@ -1,15 +1,15 @@
 # Sirius AI Market Scanner
 
-Doğal dildeki piyasa tarama komutlarını doğrulanmış filtre planlarına dönüştüren, TradingView/provider üzerinden salt-okunur tarama yapıp sonuçları raporlayan AI araştırma asistanı.
+TradingView veya izinli piyasa veri sağlayıcıları üzerinde doğal dilde tarama isteğini doğrulanabilir filtre planına dönüştürüp salt-okunur sonuçlar sunan araştırma asistanı.
 
-## Kaynak temelli durum
-Full ürün ve mimari planı var; gerçek repo, çalışan browser agent veya entegrasyon testleri bu arşivde yok.
+## Ürün sınırı
+Bu proje otomatik alım-satım botu değildir. Emir gönderme, hesap üzerinde işlem yapma veya CAPTCHA/anti-bot aşma kapsam dışıdır. Kullanıcı isteği → ScreenerPlan → validator → provider/browser taraması → tablo okuma → puanlama ve raporlama akışı hedeflenir.
 
-## Kayıtlar
-- [Proje geçmişi](PROJECT_HISTORY.md)
-- [Güncel durum](CURRENT_STATUS.md)
-- [Kararlar](DECISIONS.md)
-- [Sonraki adımlar](NEXT_STEPS.md)
-- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+## Mimari
+Command Parser, ScreenerPlan schema, Filter Manifest whitelist, Plan Validator, Risk Guard, Playwright tabanlı Browser Agent, Provider abstraction, Table Reader, Scoring Engine, Report Service ve isteğe bağlı Scheduler/Watchlist/Notifications.
 
-Önerilen nihai ürün adı: Sirius AI Market Scanner. Ürün araştırma asistanıdır; otomatik işlem botu olarak tanımlanmamıştır.
+## Durum
+04.06.2026 tarihli tek kaynak sohbet, ayrıntılı full ürün planı içerir. Bu arşivde çalışan repo, browser agent veya entegrasyon testi kanıtı yoktur. Planlanan fazlar tamamlanmış özellik değildir.
+
+## Temel belgeler
+PROJECT_HISTORY.md, CURRENT_STATUS.md, DECISIONS.md, NEXT_STEPS.md ve sources/DETAILED_SOURCE_SYNTHESIS.md.

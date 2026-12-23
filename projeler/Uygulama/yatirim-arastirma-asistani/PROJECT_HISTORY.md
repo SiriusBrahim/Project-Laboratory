@@ -1,6 +1,13 @@
 # Proje Geçmişi
 
-Kullanıcı yatırım araştırma asistanı geliştirdiğini belirtti. Yanıt mevcut Orchestrator'ı fiyat, temel veri, makro ve haber toplayan; teknik sinyal/sentiment üreten ve skor bazlı sıralama yapan bir omurga olarak değerlendirdi. generate_ai_analysis yalnızca rapor yazıyor; karar ve konuşma katmanı eksik görüldü.
+## 07.04.2026 — Mevcut mimari değerlendirmesi
+Kullanıcı bir yatırım araştırma asistanı geliştirdiğini belirtti. Sohbet yanıtı, mevcut Orchestrator'ı fiyat, temel veri, makro ve haber toplayan; teknik sinyal/sentiment üreten ve skor bazlı sıralama yapan bir omurga olarak değerlendirdi.
 
-## Kaynak kapsamı
-- 69d4fdb5-d36c-832e-bca0-c026078e4ac9
+## Sohbette anılan fonksiyonlar
+Data layer: `fetch_bulk_price_data`, `fetch_bulk_fundamental_data`, `fetch_macro_data`, `fetch_news_for_ticker`. Analysis layer: `analyze_bulk_data`, `generate_trading_signals`, sentiment scoring ve score-based ranking. `generate_ai_analysis()` rapor yazan katman olarak tanımlandı. Kod dışa aktarımda bulunmadığından bu, sohbet içi mimari tarifidir; bağımsız kod incelemesi değildir.
+
+## Önerilen genişleme
+Decision Engine + Conversational Layer; kullanıcı sorusuna göre bağlam toplama, gerekçeli açıklama, skor breakdown ve olay bazlı bildirimler.
+
+## Kaynak
+conversation_id: 69d4fdb5-d36c-832e-bca0-c026078e4ac9 (07.04.2026). Tek kısa sohbet; hedef kullanıcı türü ve ürün dağıtım modeli açık kalmıştır.

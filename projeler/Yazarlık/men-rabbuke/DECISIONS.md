@@ -1,9 +1,17 @@
-# men rabbuke — Kararlar
+# Men Rabbüke — Kararlar ve Yaratıcı İlkeler
 
-Bu ilk karar kaydı, `README.md` içinde özetlenen kullanıcı tercihleri ve kaynak sohbetlerde açıkça kabul edilen kararları temel alır.
+## Kaynak özetinde kayıtlı tercihler
+- Eser kısa film olarak düşünülmüştür.
+- Tematik merkez kabir sorgusudur.
+- Siyah ekran görsel dilin temel unsurudur.
+- “Men Rabbüke?” sorusu tekrarlanan motif olarak kullanılır.
+- Sahne yönergeleri İngilizce, dış ses Arapça kalmalıdır.
 
-## Karar yönetimi
-1. Açık kullanıcı kararı, yalnızca asistan önerisi olan bir maddeden üstündür.
-2. Daha sonraki tarihli açık kullanıcı kararı, aynı konuya ilişkin önceki kararı güncelleyebilir.
-3. Kullanıcının kabul etmediği veya yalnızca öneri olarak kalan maddeler kesin karar sayılmaz.
-4. Çelişkiler çözülmediyse sessizce birleştirilmez; açık soru olarak tutulur.
+## Henüz kesinleştiği doğrulanmayan konular
+- Arapça metnin tam biçimi ve dini/linguistik doğrulaması.
+- Dış sesin kimliği, telaffuzu, performansı ve ses işleme biçimi.
+- Sessizlik, ambiyans, yankı ve diğer ses efektlerinin zamanlaması.
+- Görüntüde siyah ekran dışında kullanılacak öğeler.
+- Nihai süre, final ve jenerik.
+
+Bu açık konular, kaynak sohbetin tam metni incelenmeden kesin karar olarak kaydedilmemelidir.

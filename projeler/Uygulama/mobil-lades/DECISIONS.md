@@ -1,11 +1,17 @@
 # Kararlar ve Tasarım İlkeleri
 
-- Oyunun özü refleks testinden ziyade dalgınlık + psikolojik pusu + sosyal etkileşimdir.
-- Asenkron ilerleyiş ana omurga; gerçek zamanlı mikro anlar ve mini oyunlar destek katmanı olabilir.
-- Oyuncular gizli tuzaklar ve fake aksiyonlar seçer; hediye, mesaj, link, popup ve sanal obje etkileşimleri tuzak olabilir.
-- AKLIMDA eylemi adil ve erişilebilir olmalı.
-- 3 LADES kazanma eşiği korunur.
-- Gerçek ödül/para yalnızca fikir olarak ve yasal çerçeve uyarısıyla anıldı.
+## Kullanıcı tarafından belirtilen çekirdek kural
+- Bir oyuncu diğerine bir şey aldırmaya çalışır.
+- Alan kişi “AKLIMDA” demezse karşı taraf “LADES” diyerek puan kazanır.
+- Geleneksel oyunda çoğunlukla üç lades kazanma eşiği vardır.
 
-## Kanıt ayrımı
-Kullanıcı gereksinimleri, asistan önerileri ve sohbet içinde bildirilen durumlar ayrıntılı sentezde ayrıştırılmıştır. Öneri, uygulanmış karar olarak yorumlanmamalıdır.
+## Asistanın oyun tasarımı önerileri
+- Asenkron ilerleyiş ana model olabilir; gerçek zamanlı mikro anlar destekleyici kalabilir.
+- Gizli tuzak ve fake aksiyonlar; hediye, mesaj, link, popup ve sanal nesnelerle kurulabilir.
+- AKLIMDA eylemi kolay erişilebilir olmalı.
+- Olaylar zaman damgalı kanıtla kaydedilmeli; itiraz mekanizması olmalı.
+- “LADES: Shadow Trap” geçici konsept adıdır; onaylı marka değildir.
+- 24–48 saat tur süresi ve gerçek ödül/para yalnızca öneri/fikir düzeyindedir.
+
+## Açık kararlar
+MVP modu, tur süresi, tuzak geçerlilik penceresi, kanıt/itiraz standardı, arkadaş/rastgele eşleşme, AI rakip, ödül ekonomisi ve çevrimdışı davranış.

@@ -1,15 +1,12 @@
 # Yatırım Araştırma Asistanı
 
-Çok kaynaklı piyasa verisi ve skor motorunu, açıklanabilir analiz ve kullanıcıyla etkileşim kuran yatırım araştırma asistanına dönüştürmek.
+Çok kaynaklı piyasa verisi ve skor motorunu açıklanabilir analiz ve kullanıcıyla etkileşen, salt-okunur yatırım araştırma asistanına dönüştürme projesi.
 
-## Kaynak temelli durum
-Tek kısa sohbet. Orchestrator, data pipeline ve scoring engine mevcut olarak tarif edildi; AI agent/decision katmanı öneri aşamasında. Kod ve testler arşivde yok.
+## Kaynakta tarif edilen mevcut omurga
+Orchestrator; fiyat, temel veri, makro veri ve haber toplama; toplu analiz, teknik sinyal, sentiment ve skor bazlı sıralama. Sohbet yanıtına göre `generate_ai_analysis()` rapor üretir; etkileşimli karar katmanı eksiktir.
 
-## Kayıtlar
-- [Proje geçmişi](PROJECT_HISTORY.md)
-- [Güncel durum](CURRENT_STATUS.md)
-- [Kararlar](DECISIONS.md)
-- [Sonraki adımlar](NEXT_STEPS.md)
-- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+## Önerilen genişletme
+Decision Engine + Conversational Layer, skor bileşenlerinin açıklanması, kullanıcı kontrollü yatırım bağlamı ve olay bazlı bildirim.
 
-Sohbet kapsamı sınırlıdır; ayrıntılar kaynak raporunda özellikle uygulanmış özelliklerle önerileri ayırır.
+## Durum ve sınırlar
+07.04.2026 tarihli tek kısa sohbet. Kaynak kodu, sağlayıcılar, testler veya canlı portföy bağlantısı arşivde yoktur. Otomatik al/sat kapsam dışıdır; yatırım tavsiyesi/karar motoru olarak konumlandırılmamalıdır.

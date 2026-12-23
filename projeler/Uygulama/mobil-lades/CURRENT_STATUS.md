@@ -1,6 +1,15 @@
 # Güncel Durum
 
-Konsept ve oyun döngüsü önerileri var. Asenkron-hibrit model öne çıkıyor; backend, uygulama kodu ve test doğrulanmadı.
+**Aşama:** Oyun konsepti ve önerilen mekanik tasarımı. Uygulama geliştirme doğrulanmadı.
 
-## Doğruluk sınırı
-Bu durum dışa aktarım sohbetlerinde görülen bilgilerle sınırlıdır. Repo, uygulama, veritabanı, dosya eki veya test sonucu ayrıca doğrulanmadıkça tamamlanmış kabul edilmez.
+## Kaynakta bulunan çekirdek
+- İki oyunculu lades.
+- Rakibi bir etkileşime yönlendirme ve “AKLIMDA” demeyi unutma üzerinden LADES iddiası.
+- Geleneksel oyunda üç lades kazanma eşiği.
+- Asistanın önerdiği asenkron ağırlıklı hibrit oyun yaklaşımı.
+
+## Henüz doğrulanmayanlar
+Backend, mobil istemci, eşleştirme, bildirim, olay kaydı, hile önleme, itiraz sistemi, mağaza yayını ve testler.
+
+## Kritik tasarım boşlukları
+Bir tuzağın geçerli sayılma koşulları, geçerlilik penceresi, oyuncunun farkındalık/itiraz hakkı, zaman damgası otoritesi, bağlantı kopması ve kötüye kullanım önlemleri.

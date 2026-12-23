@@ -1,8 +1,18 @@
-# men rabbuke — Mevcut Durum
+# Men Rabbüke — Mevcut Durum
 
-Bu klasör, ChatGPT dışa aktarımındaki proje konuşmalarına dayanarak oluşturulmuş başlangıç arşividir. Kaynak sohbetlerdeki son durum özeti `README.md` içindedir.
+**Arşiv durumu:** Fikir ve yaratıcı tercihleri kaydedilmiş başlangıç projesi. Tam senaryo/prodüksiyon doğrulanmadı.
 
-## Doğrulama sınırı
-- Güncel kod deposu, yerel dosyalar, yayın/dağıtım durumu ve son testler bu arşivleme işleminde bağımsız olarak doğrulanmadı.
-- Bu nedenle “tamamlandı”, “çalışıyor” veya “yayında” gibi durumlar yalnızca kaynak sohbetlerde açıkça doğrulanıyorsa kullanılmalıdır.
-- Belirsiz noktalar doğrulanana kadar açık kabul edilir.
+## Bilinenler
+- Kısa film formatı.
+- Kabir sorgusu teması.
+- Siyah ekran ve tekrarlanan “Men Rabbüke?” sorusu.
+- Sahne yönergeleri İngilizce; dış ses Arapça.
+
+## Bilinmeyenler
+- Tam senaryo ve sahne sırası.
+- Arapça metnin kesin yazımı, telaffuzu ve kaynak doğrulaması.
+- Dış ses oyuncusu, ses tonu, kayıt ve miks tasarımı.
+- Film süresi, görsel/ses geçişleri, kurgu ve yayın durumu.
+
+## Kanıt sınırı
+Yalnızca proje özeti ve kaynak indeksi mevcuttur. Kaynak indeksi tam transkript değildir; belirtilmeyen ayrıntılar varsayılmamalıdır.

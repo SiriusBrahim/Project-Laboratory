@@ -1,16 +1,12 @@
 # Mobil Lades Oyunu
 
-Geleneksel ladesin dalgınlık, psikolojik pusu, blöf ve sosyal etkileşim mekaniklerini iki oyunculu mobil oyuna dönüştürme fikri.
+Geleneksel ladesin dalgınlık, psikolojik pusu, blöf ve sosyal etkileşim mekaniklerini iki oyunculu mobil oyuna dönüştürme konsepti.
 
-## Kaynak temelli durum
-Konsept ve oyun döngüsü önerileri var. Asenkron-hibrit model öne çıkıyor; backend, uygulama kodu ve test doğrulanmadı.
+## Temel oyun döngüsü
+Bir oyuncu diğerini bir etkileşime yönlendirir. Rakip, geçerli etkileşimde “AKLIMDA” demeyi unutursa karşı taraf “LADES” iddiası kazanır. Kaynakta geleneksel oyunun kazanma eşiği genellikle üç lades olarak belirtilmiştir.
 
-## Belgeler
-- [Proje geçmişi](PROJECT_HISTORY.md)
-- [Güncel durum](CURRENT_STATUS.md)
-- [Kararlar](DECISIONS.md)
-- [Sonraki adımlar](NEXT_STEPS.md)
-- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [Kaynak sohbet indeksi](sources/chatgpt-export-source-index.md)
+## Önerilen model
+Asenkron oyun ana omurga; gerçek zamanlı mikro anlar ve mini oyunlar destekleyici olabilir. “LADES: Shadow Trap” asistanın önerdiği geçici addır; kesin ürün adı değildir.
 
-LADES: Shadow Trap asistanın önerdiği geçici konsept adıdır; kullanıcı tarafından kesin ürün adı olarak onaylanmış değildir.
+## Durum
+19.03.2026 tarihli konsept sohbeti. Backend, mobil uygulama, hile önleme veya test kanıtı yoktur. Ayrıntılar PROJECT_HISTORY.md, CURRENT_STATUS.md, DECISIONS.md, NEXT_STEPS.md ve kaynak sentezindedir.

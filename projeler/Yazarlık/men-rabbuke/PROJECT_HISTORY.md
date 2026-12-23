@@ -1,8 +1,10 @@
-# men rabbuke — Proje Geçmişi
+# Men Rabbüke — Proje Geçmişi
 
-Bu ilk tarihçe kaydı, ChatGPT dışa aktarımındaki kaynak sohbetlerden oluşturulmuştur. Kronolojik sohbet listesi ve kaynak başlıkları `README.md` ile `sources/chatgpt-export-source-index.md` dosyalarında bulunur.
+## 14.03.2026 — Kısa film fikri ve biçim tercihleri
+ChatGPT dışa aktarımında “Men Rabbüke Kısa Film” başlıklı proje sohbeti listelenmiştir. Proje kaydında kabir sorgusu teması, siyah ekran, tekrarlanan “Men Rabbüke?” sorusu ve ses tasarımı yer alır.
+
+## Kaynakta görülen dil tercihleri
+Sahne yönergelerinin İngilizce, dış sesin Arapça kalması tercih edilmiştir.
 
 ## Kaynak sınırı
-- Yalnızca dışa aktarımda görülen konuşmalar tarihsel kaynak kabul edilmiştir.
-- Sohbet dışındaki kod, ek dosya, dağıtım veya yayın gelişmeleri tahmin edilmemiştir.
-- Tam kaynak sohbetlere `projeler/CHATGPT_EXPORT_SOURCE_MANIFEST.md` içindeki conversation ID ile dönülebilir.
+Mevcut proje özeti ve kaynak indeksi dışında tam sohbet metni bu belge hazırlanırken yeniden okunamamıştır. Bu nedenle sahne sıralaması, diyalogların tam metni, süre, ses katmanları veya son senaryo sürümü hakkında ek ayrıntı üretilmemiştir. Yayın/prodüksiyon durumu bilinmemektedir.

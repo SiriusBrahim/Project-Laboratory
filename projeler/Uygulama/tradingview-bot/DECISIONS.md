@@ -1,6 +1,16 @@
 # Kararlar ve Tasarım İlkeleri
 
-Playwright browser automation. LLM doğrudan tıklama üretmez; ScreenerPlan'a çevirir ve validator'dan geçirir. Filter Manifest whitelist. Risk Guard ve salt-okunur kullanım. CAPTCHA/anti-bot bypass yok. Provider abstraction, table reader, CSV/JSON export, scoring, reporting, scheduler, watchlist ve notification. Otomatik emir verme kapsam dışı.
+## Kaynakta belirtilen tasarım kararları
+- Browser otomasyonu için Playwright tercih edilmiştir.
+- LLM doğrudan tıklama/eylem üretmez; typed ScreenerPlan oluşturur.
+- Plan, Filter Manifest whitelist ve validator üzerinden geçmeden çalıştırılmaz.
+- Risk Guard ve salt-okunur kullanım temel güvenlik sınırıdır.
+- CAPTCHA veya anti-bot mekanizmalarını aşma yoktur.
+- Provider abstraction, tablo okuyucu ve CSV/JSON dışa aktarımı mimariye dahildir.
+- Otomatik emir verme kapsam dışıdır.
 
-## Kanıt seviyesi
-Açık kullanıcı gereksinimleri, asistan önerileri ve sohbet içinde raporlanan testler kaynak sentezinde ayrı tutulmuştur. Öneriler kullanıcı tarafından onaylanmış/uygulanmış gibi yorumlanmamalıdır.
+## Yol haritası; tamamlanmış karar/iş değildir
+Scoring, reporting, scheduler, watchlist, notifications, CLI/Streamlit, desktop ve API/web paneli full ürün kapsamı olarak önerilmiştir.
+
+## Açık kararlar
+İzinli veri sağlayıcıları, TradingView şartlarına uygun otomasyon sınırı, kullanıcı onayı gerektiren eylemler, LLM sağlayıcı/fallback ve scheduler çalışma ortamı netleştirilmelidir.

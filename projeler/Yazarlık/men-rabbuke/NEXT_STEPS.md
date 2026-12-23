@@ -1,8 +1,11 @@
-# men rabbuke — Sonraki Adımlar
+# Men Rabbüke — Sonraki Adımlar
 
-1. `sources/chatgpt-export-source-index.md` içindeki sohbetleri, `CHATGPT_EXPORT_SOURCE_MANIFEST.md` conversation ID’leriyle orijinal dışa aktarımda aç.
-2. Kaynak sohbetlerdeki ek dosya, görsel, kod ve kararları mevcut README özetiyle karşılaştır.
-3. Güncel GitHub deposu/yerel dosya varsa mevcut durumunu ayrıca doğrula.
-4. Doğrulanmış kararları `DECISIONS.md` içine, kronolojiyi `PROJECT_HISTORY.md` içine işle.
-5. Uygulama projelerinde test/build kanıtı; yazarlık projelerinde son metin/yayın dosyası ile doğrulama yap.
-6. Sonraki adımları somut dosya, test veya metin bölümü referanslarıyla güncelle.
+1. 14.03.2026 tarihli “Men Rabbüke Kısa Film” sohbetinin tam metnini dışa aktarım manifestindeki conversation ID ile yeniden aç.
+2. Tam senaryo, sahne sırası ve tekrarların tam metnini kaynak sohbetten çıkar; bu belgede bulunmayan replikleri üretme.
+3. Arapça “Men Rabbüke?” ifadesinin yazımını, harekelemesini, telaffuzunu ve bağlamını güvenilir dil/din kaynağıyla doğrula.
+4. İngilizce sahne yönergeleri ile Arapça dış ses metnini ayrı senaryo katmanlarında tut.
+5. Siyah ekran, sessizlik, ambiyans, sesin konumu, yankı ve tekrar aralıkları için süreli bir ses tasarım çizelgesi hazırla.
+6. Dış ses kaydı, miks, mastering, görsel kurgu ve erişilebilir altyazı kararlarını ver.
+7. Tam senaryo ve prodüksiyon dosyaları arşive eklendikten sonra mevcut durum belgesini güncelle.
+
+**Kabul ölçütü:** Tam sohbet/senaryo görülmeden eser tamamlandı veya nihai senaryo olarak işaretlenmemelidir.
