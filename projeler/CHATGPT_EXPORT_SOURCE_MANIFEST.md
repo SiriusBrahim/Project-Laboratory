@@ -1,0 +1,160 @@
+# ChatGPT Dışa Aktarım — Kaynak Sohbet Kimlik Manifesti
+
+Kaynak dosyalar: `conversations-000.json` ve `conversations-001.json` (173 sohbet).
+Aşağıdaki UUID değerleri dışa aktarımdaki `conversation_id` alanlarıdır. Tam mesaj metinleri ve eklerin metadata'sı orijinal JSON dosyalarında bulunur. Bu manifest, ilgili kaynağı kayıpsız bulmak için hazırlanmıştır.
+
+## Mevcut proje klasörleri
+
+### Uygulama / Android Icon Pack
+- 2025-01-02 — Icon Pack Oluşturma — `677681b8-fc74-8011-8f6b-c66860a863f6`
+
+### Uygulama / AR Destekli Görev Uygulaması
+- 2025-01-29 — AR Destekli Görev Uygulaması — `679a88bd-b038-8011-8e63-222d015db07c`
+
+### Uygulama / Matematik İşlem Bulmacası
+- 2025-03-13 — Matematik Bulmaca Tasarımı — `67d2fce5-12a4-8011-a008-1cc1d2c60497`
+
+### Yazarlık / Dünyanın Sonu
+- 2026-03-02 — Dünyanın Sonu - Roman — `69a4f805-f694-832d-a753-853686b64db2`
+
+### Yazarlık / Gece Yarısı ve Neon Işıkları
+- 2025-12-26 — Cheri cheri Lady - Roman — `694edf64-2e1c-8329-aa07-f64543389cd9`
+
+### Yazarlık / Şeytanın Laneti
+- 2025-02-10 — Şeytanın Laneti - Roman — `67a9e0b2-cbf8-8011-836f-fa8c3dd97cac`
+
+## Yeni Yazarlık projeleri
+
+### Gölge Han
+- 2025-06-14 — 313 Numaralı Oda Genişletmesi — `684cfa7f-9b6c-8011-af48-b281f6b45107`
+- 2025-12-13 — Roman geliştirme önerileri — `693daf8e-9998-8325-a34a-dfdddc1a9240`
+- 2025-12-14 — Faz 5 öneri güncellemesi — `693ee000-0d64-8327-8479-c9fb099dfa99`
+- 2025-12-15 — Kitap kapağı geliştirme — `69402a2d-5ad8-8325-b0d1-0ea17bc548af`
+- 2025-12-24 — Metin Düzenleme Önerileri — `694c1bb9-9280-8325-affd-80aceedc4580`
+- 2026-11-12 — Editoryal Değerlendirme — `6af62b72-6c6c-83eb-b0b5-6ad7f596c081`
+
+### Yankı Odası
+- 2025-12-20 — Mini hikaye fikri — `69471f45-3d28-832c-8745-c235ba259b12`
+- 2025-12-31 — Hikaye Geliştirme Tavsiyeleri — `69554793-6d24-832e-9501-ca632de91477`
+- 2026-01-30 — Metin Düzenleme Tavsiyeleri — `697d181d-1468-832a-8914-ab3616abbc92`
+- 2026-02-05 — genişletme — `6984d145-2ff0-8391-85e5-ddc58dffe5f9`
+- 2026-02-05 — inceleme — `6984d233-6938-8326-b601-b0ea52cf9134`
+
+### Son Kitap
+- 2026-02-12 — Distopik Kitap Arşivi — `698db6ea-fd74-8332-84a9-98a7498a36a7`
+
+### Tanrı ile Diyalog
+- 2025-06-04 — Tanrı ile Diyalog — `68402186-f284-8011-aab6-d8b01ba1e20c`
+
+### Ayna Hikâyesi
+- 2026-03-09 — Ayna Hikayesi — `69ae3b41-2f38-832b-b72a-3b69b57fcb75`
+
+### Men Rabbüke
+- 2026-03-14 — Men Rabbüke Kısa Film — `69b57ee9-a494-832e-b52b-c5187d8c09ea`
+
+### Sirius Atlantis / Sirius Antika
+- 2026-07-01 — Sirius Atlantis Antika Roman — `6a445af3-0fb8-83eb-9de0-0ac0b94da1c7`
+
+### Bir Günlüğüne İnsan Olsaydın?
+- 2026-11-14 — İnsan Olma Hayali — `6af8b46c-9164-83ed-85ad-aedf867de34a`
+- 2026-11-14 — Metni Birleştir y — `6af8c0a8-41a0-83ed-be00-4d74c2d47d32`
+
+### Şeytanın Gözyaşları
+- 2026-10-17 — Şeytanın Gözyaşları - Roman — `6ad32ee4-2c3c-83ed-9752-67e652d894bd`
+
+### Son Mesaj
+- 2026-10-17 — Son Mesaj - Roman — `6ad3ab20-38c0-83ed-9d28-39461b763061`
+
+### Çocuklarla Barış Mümkün Mü?
+- 2025-10-18 — Çocuklarla Barış Mümkün Mü — `68f3c4d2-6c34-8329-a6d4-3a8bbbd2aee7`
+
+## Yeni Uygulama projeleri
+
+### At Yarışı Analiz Programı
+- 2026-02-12 — At Yarışı Analiz Programı — `698dc8e8-feb4-832f-ae94-5cf4ac78425c`
+
+### AI Yazar Stüdyosu
+- 2026-02-26 — Yapay Zeka Yazar Stüdyosu — `69a07ce5-6e04-8396-af06-70df726b74b7`
+- 2026-03-01 — Profesyonel Versiyon Mimari — `69a4a820-70b4-832f-8e31-6653275358eb`
+- 2026-03-04 — Kotlin Android Uygulaması — `69a7aa20-681c-832f-903f-0591aa4f2972`
+- 2026-06-01 — AI Yazar Atölyesi Pipeline — `6a1d8e20-9964-83eb-a283-a8afbd8e7eaf`
+- 2026-06-04 — İyileştirme Önerileri AI yazar — `6a21ddfa-ca74-8389-839c-3b9b7cdd85cb`
+- 2026-06-10 — Pipeline Taslağı Çıkarma — `6a29cc5c-84d0-83ed-81a3-5cb3f5127ba8`
+- 2026-06-10 — Ücretsiz AI API Seçenekleri — `6a29ed52-ba7c-83eb-a512-2768bc48602f`
+
+### CineTrack / Cinethos
+- 2025-10-30 — Uygulama geliştirme sıralaması — `69039e07-5184-8328-9df0-1e1bd50c9e7b`
+- 2026-10-25 — Kişisel öneri algoritması (1) — `6ade57be-da4c-83eb-99f5-dd10e90b2b9c`
+- 2026-10-27 — Kişisel öneri algoritması (2) — `6ae0b333-0528-83ed-b2b5-6947389f60d4`
+- 2026-11-01 — Zevk Profili Tasarımı — `6ae74246-51e0-83eb-8152-7011ee5ad3b7`
+- 2026-11-04 — Görsel Tasarım İyileştirme — `6aebbcd5-2efc-83eb-a759-1a7bc6bd0793`
+- 2026-11-08 — Uygulama İnceleme Raporu — `6af0cf5c-761c-83ed-81be-864273a00453`
+- 2026-11-14 — Proje Denetimi — `6af82eef-62f4-83ed-a17b-5034e9580eb0`
+- 2026-12-14 — Android_Native (2) — `6b1fc683-3690-83eb-8944-cf47994a9068`
+- 2026-12-15 — Tasarım Önerileri (2) — `6b217b34-ac50-83eb-b3da-99021917d44d`
+- 2026-12-21 — Dalları Birleştirme — `6b2934cd-f50c-83ed-bbea-28b850c74138`
+
+### Sirius AI Haber
+- 2026-05-03 — Plan Geliştirme Önerileri — `69f7a32b-4fc4-83eb-8a2e-140e462f2813`
+- 2026-05-07 — Yama Kodu Eklemek — `69fc8086-b528-83eb-ab83-617855816d24`
+- 2026-05-20 — Sirius AI Haber Yapısı — `6a0dd30b-1e84-83eb-bc50-660248b18a30`
+- 2026-05-28 — Radyo Özelliği Planı — `6a18d43b-f050-83eb-aaf4-e8920bdd7357`
+
+### Sirius Enterprise Nexus (SEN)
+- 2026-04-26 — SEN Modüler Sistem Geliştirmesi — `69ee7564-17e0-83eb-8e59-cbe2f246bc55`
+
+### Vortex Drift 313
+- 2026-05-23 — Vortex drift 313 Yapım Planı — `6a11852d-2920-83eb-814f-92e4b2f6e30b`
+
+### İZ GAME
+- 2026-05-23 — İZ GAME — `6a11d089-5f2c-83eb-b00a-032cd5a6eec8`
+
+### Mobil Testmatik
+- 2026-05-24 — Mobil uygulama Testmatik — `6a1349de-d7f8-83eb-ba21-70d37ff7f428`
+
+### TradingView Bot
+- 2026-06-04 — TradingView Bot Geliştirme — `6a21c418-71e0-8387-9fdd-3600a1b90cab`
+
+### Kromatik Sudoku
+- 2026-06-05 — Kromatik Sudoku Tasarımı — `6a22fc35-c550-83eb-b019-4e829e33a26f`
+- 2026-08-15 — Kromatik Sudoku Projesi — `6a7faced-88b0-83eb-9ae4-ab6a92103553`
+- 2026-09-25 — Piramit Şablonu Oluşturma — `6ab6d05d-4458-83eb-9ed9-83fb2e8c11b7`
+- 2026-11-06 — Kod Hatası Düzeltme — `6aee3f23-a4e8-83eb-852f-e5f6d37cdd72`
+
+### Mobil Lades
+- 2026-03-19 — Mobil Lades Oyunu Tasarımı — `69bc18ce-04e4-8330-8123-02a8b315960a`
+
+### Yatırım Araştırma Asistanı
+- 2026-04-07 — Yatırım Araştırma Asistanı — `69d4fdb5-d36c-832e-bca0-c026078e4ac9`
+
+### PDF → EPUB
+- 2026-01-25 — Web Uygulaması Tavsiyeleri — `6976342f-6f94-8327-a98d-c8f1c5114afd`
+
+### Kitap Parçaları Arşivi
+- 2026-10-23 — Uygulama Planı — `6adbcbee-3564-83ed-b981-e7223a50cb79`
+
+### Antik Bilgi Ağı
+- 2026-10-24 — Antik Bilgi Ağı Tasarımı — `6adcc7e8-b298-83eb-a842-a2fd49b1621a`
+- 2026-10-24 — Antik Bilgi Ağı Fikri — `6adcc834-c720-83ed-b687-7249fe74b501`
+
+### Celebrity Score
+- 2026-10-11 — Skorlama Tavsiyeleri — `6acbbb95-9b38-83eb-96d1-5cc33cb14d2e`
+
+### Onayla Beni / ApproveMe
+- 2026-10-12 — Onayla Beni - Uygulama — `6accbd9c-05f8-83eb-871e-32f30a16454d`
+
+### Element Birleştirme Savaş Oyunu
+- 2026-10-29 — Oyun fikri tasarımı — `6ae3904a-1448-83eb-9d35-68e1e26aeb4d`
+
+### Triangle / Üçgen Oyunu
+- 2026-11-08 — triangle üçgen oyunu taslak — `6af0c88e-10c8-83ed-885d-32ae4b9a1a23`
+
+### Pixelfang: Snake Maze
+- 2026-11-09 — Oyun İnceleme Raporu — `6af200d2-d448-83eb-9af5-37d2f0db9ae1`
+- 2026-11-29 — Pixelfang geliştirme ve Android test kontrolü (10) — `6b0c29bf-34c0-83ed-885a-f74dbf911c8f`
+
+### Fiziksel Tetris
+- 2025-06-08 — Fiziksel Tetris Tasarımı — `68458e6e-ae0c-8011-bbb8-b922564c613d`
+
+## Not
+Bazı tek sohbetlik fikirler erken aşama proje klasörleri olarak açılmıştır; README’lerde durumları açıkça belirtilmiştir. GitHub’daki kaynak indeksleri tam sohbet transkripti değildir. Orijinal JSON dışa aktarımı tam mesaj metinlerinin ve mesaj metadata’sının kaynağıdır.
