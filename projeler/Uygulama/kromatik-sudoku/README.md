@@ -1,15 +1,7 @@
 # Kromatik Sudoku
+Piramit/üçgen geometriyi Sudoku sayıları, renk kuralları, hatlar ve bağlantı kısıtlarıyla birleştiren Android öncelikli geometrik bulmaca.
 
-Dört büyük üçgen yüzün birleşerek tek mega üçgen oluşturduğu, 1–9 sayı seti, üçgen yönleri, renk bölgeleri ve damar/hat ilişkileri üzerine kurulu özgün mantık oyunu.
+## Tasarım evrimi
+İlk GDD 45 hücreli/9 katmanlı piramit; sonraki kullanıcı kararı 4 büyük üçgen × 9 küçük hücre = 36 hücreli mega üçgen; daha sonraki 2D açınım ise kare taban + dört üçgen yüz için 405 yüzey hücreli ayrı geometri modeli.
 
-## Kaynak temelli durum
-Geliştirilmiş B konsepti seçildi. 36 hücre/4 yüz tasarım hedefi var; kesin koordinat, hücre paylaşımı ve constraint solver doğrulaması henüz yok. Final görsel talebi dışa aktarımda yanıtsız kalıyor.
-
-## Kayıtlar
-- [Proje geçmişi](PROJECT_HISTORY.md)
-- [Güncel durum](CURRENT_STATUS.md)
-- [Kararlar](DECISIONS.md)
-- [Sonraki adımlar](NEXT_STEPS.md)
-- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-
-İlk 45 hücreli tasarım eski bir varyanttır; güncel karar 36 hücreli geliştirilmiş B'dir.
+Bu üç topoloji birbirinin yerine geçmez. Nihai oyun tahtası seçilmeden solver/puzzle generator tamamlanmış sayılamaz.

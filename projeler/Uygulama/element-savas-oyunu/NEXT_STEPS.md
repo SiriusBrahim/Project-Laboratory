@@ -1,8 +1,11 @@
-# element savas oyunu — Sonraki Adımlar
+# Sonraki Adımlar — Element Birleştirme Savaş Oyunu
 
-1. `sources/chatgpt-export-source-index.md` içindeki sohbetleri, `CHATGPT_EXPORT_SOURCE_MANIFEST.md` conversation ID’leriyle orijinal dışa aktarımda aç.
-2. Kaynak sohbetlerdeki ek dosya, görsel, kod ve kararları mevcut README özetiyle karşılaştır.
-3. Güncel GitHub deposu/yerel dosya varsa mevcut durumunu ayrıca doğrula.
-4. Doğrulanmış kararları `DECISIONS.md` içine, kronolojiyi `PROJECT_HISTORY.md` içine işle.
-5. Uygulama projelerinde test/build kanıtı; yazarlık projelerinde son metin/yayın dosyası ile doğrulama yap.
-6. Sonraki adımları somut dosya, test veya metin bölümü referanslarıyla güncelle.
+1. Platform, kamera/oyun türü ve kimya gerçekçiliğini seç.
+2. Ana döngüyü tek sayfalık GDD'de kilitle.
+3. Güvenli element/bileşik kataloğu ve oyun içi sentez koşullarını tanımla.
+4. Düşman direnç/zayıflık matrisinde bilimsel gerçek ile kurgu kuralını ayır.
+5. Sentez arayüzü, formül doğrulama ve envanteri tasarla.
+6. Silah/mühimmat yükleme ve savaş sistemini veri odaklı kur.
+7. Yanlış kombinasyonların güvenli oyun sonuçlarını tanımla.
+8. Kaynak ekonomisi, ilerleme ve bölüm zorluğunu belirle.
+9. Seçilen motorda prototip yapıp sentez-savaş döngüsünü test et.

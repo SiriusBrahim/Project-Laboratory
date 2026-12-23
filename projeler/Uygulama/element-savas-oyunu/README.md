@@ -1,8 +1,6 @@
 # Element Birleştirme Savaş Oyunu
+Oyuncunun elementleri birleştirerek bileşik/madde üretmesi, bunu silah veya mühimmata dönüştürmesi ve düşman özelliklerine göre savaşması üzerine erken aşama konsept.
 
-Elementleri birleştirerek silah/araç üretip element temelli düşmanlarla savaşılan oyun. 2026-10-29’da H₂O gibi kombinasyonlar tanımlandı; erken konsept.
+Çekirdek döngü: düşmanı tanı → formülü oluştur → maddeyi silaha yükle → zamanlama/nişan ile savaş. Kullanıcının örneği: 2H + O → H₂O ve alev düşmanına karşı su silahı.
 
-## Kaynaklar
-[sources/chatgpt-export-source-index.md](sources/chatgpt-export-source-index.md)
-
-> Bu kayıt, dışa aktarımda görülen sohbetlere dayanır. Güncel kod/dosya durumu ayrıca doğrulanmadıkça tamamlanmış kabul edilmez.
+Platform, oyun türü ve kimya gerçekçiliği henüz seçilmedi; prototip doğrulanmadı.

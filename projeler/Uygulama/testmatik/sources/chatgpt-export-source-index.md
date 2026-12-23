@@ -1,10 +1,5 @@
-# Kaynak Sohbet İndeksi — Mobil Testmatik
+# Kaynak İndeksi — Mobil Testmatik
 
-- Tarih: 2026-05-24
-- Kaynak dosya: `conversations-001.json`
-- Metin mesajı: 3
-- conversation_id:
-  - `6a1349de-d7f8-83eb-ba21-70d37ff7f428`
-- Ayrıntılı sentez: [DETAILED_SOURCE_SYNTHESIS.md](DETAILED_SOURCE_SYNTHESIS.md)
-
-Bu indeks ham transkript değildir. Tam mesajlar orijinal dışa aktarım JSON dosyalarındadır; ekli ikili dosyalar metin dökümünde yer almayabilir.
+- 2026-05-24 — Mobil uygulama Testmatik — conversation_id: 6a1349de-d7f8-83eb-ba21-70d37ff7f428 — conversations-001.json — 3 mesaj.
+- Ek: Soru-sınav.txt — 6,265 byte, text/plain; önceki sınav hazırlık taslağı, ekran yerleşimleri, Kotlin/Compose, Room, veri modeli ve çizim alanı.
+- Görsel taslak ekran görüntüsü JSON metninde yeniden üretilemiyor.

@@ -1,17 +1,12 @@
-# Güncel Durum
+# Mevcut Durum — Yatırım Araştırma Asistanı
 
-**Kaynakta tarif edilen durum:** Veri toplama, analiz ve scoring omurgası mevcut olarak anlatılmıştır. Bu tarif kod deposundan bağımsız doğrulanmamıştır.
+## Sohbette rapor edilen mevcut yapı
+Data: bulk price, fundamental, macro, news fetch. Analysis: bulk analysis, trading signals, sentiment scoring, score ranking. AI: generate_ai_analysis() rapor üretimi.
 
-## Sohbette bildirilen mevcut katmanlar
-- Fiyat, temel veri, makro veri ve haber toplama fonksiyonları.
-- Toplu analiz, teknik sinyal üretimi, sentiment skoru ve sıralama.
-- `generate_ai_analysis()` ile rapor üretimi.
+Bu, asistanın kod incelemesi sırasında rapor ettiği durumdur; bu arşiv işleminde repo yeniden açılıp doğrulanmadı.
 
-## Eksik görülen katman
-Kullanıcı sorularını yorumlayan, ilgili verileri toplayan ve gerekçeli yanıt oluşturan Decision Engine + Conversational Layer.
+## Önerilen geliştirme alanları
+Decision Engine + Conversational Layer; teknik/temel/sentiment/makro alt skorları; açıklanabilir gerekçe maddeleri; risk/vade/sektör/portföy bağlamı; fiyat/haber/makro olaylarında bildirim; rejime duyarlı ağırlıklar.
 
-## Doğrulama sınırı
-Tek sohbet dışında repo, test, sağlayıcı, canlı portföy veya dağıtım kanıtı yoktur. “Mevcut” olarak tarif edilen fonksiyonlar güncel kodda yeniden kontrol edilmelidir.
-
-## Riskler
-Kaynak timestamp/kalitesi, veri sağlayıcı lisansları, skor kalibrasyonu, look-ahead/survivorship bias, rejim değişiminde ağırlıkların bozulması ve kullanıcı profili gizliliği.
+## Bilinmeyenler
+Repo yolu, veri sağlayıcıları, timestamp/kalite politikası, UI, portföy entegrasyonu, test kapsamı ve canlı bildirim durumu.

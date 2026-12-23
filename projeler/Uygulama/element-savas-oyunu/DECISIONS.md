@@ -1,9 +1,14 @@
-# element savas oyunu — Kararlar
+# Kararlar — Element Birleştirme Savaş Oyunu
 
-Bu ilk karar kaydı, `README.md` içinde özetlenen kullanıcı tercihleri ve kaynak sohbetlerde açıkça kabul edilen kararları temel alır.
+## Kullanıcı tarafından belirlenen
+- Elementler birleştirilerek savaşta kullanılacak madde/silah üretilecek.
+- Alev düşmanına karşı H₂O ile su silahı üretme örneği verildi.
 
-## Karar yönetimi
-1. Açık kullanıcı kararı, yalnızca asistan önerisi olan bir maddeden üstündür.
-2. Daha sonraki tarihli açık kullanıcı kararı, aynı konuya ilişkin önceki kararı güncelleyebilir.
-3. Kullanıcının kabul etmediği veya yalnızca öneri olarak kalan maddeler kesin karar sayılmaz.
-4. Çelişkiler çözülmediyse sessizce birleştirilmez; açık soru olarak tutulur.
+## Öneri olarak kalan
+- Düşmanı tanı → formülü kur → silaha yükle → savaş döngüsü.
+- Element kartları, bileşik ağacı, sentez koşulları, deste özelleştirme.
+- Kule savunması / 2D aksiyon RPG / arcade veya küçük arena.
+- Android / web / PC ve gerçekçi / karma / fantastik kimya tercihi.
+
+## Bilimsel doğruluk ve güvenlik
+Elementleri yan yana koymak her zaman bileşik üretmez; koşullar/reaksiyonlar oyun kuralında ayrıca tanımlanmalı. Tehlikeli kimyasalların gerçek üretim adımları verilmemeli; soyut/fantastik mekanikler tercih edilmeli.

@@ -1,13 +1,6 @@
-# Proje Geçmişi
+# Proje Geçmişi — Yatırım Araştırma Asistanı
 
-## 07.04.2026 — Mevcut mimari değerlendirmesi
-Kullanıcı bir yatırım araştırma asistanı geliştirdiğini belirtti. Sohbet yanıtı, mevcut Orchestrator'ı fiyat, temel veri, makro ve haber toplayan; teknik sinyal/sentiment üreten ve skor bazlı sıralama yapan bir omurga olarak değerlendirdi.
+## 2026-04-07 — Orchestrator değerlendirmesi
+Kullanıcı yatırım araştırma asistanı geliştirdiğini belirtti. Asistan mevcut Orchestrator'ı veri pipeline'ı ve scoring engine olarak değerlendirdi. Yanıtta fetch_bulk_price_data, fetch_bulk_fundamental_data, fetch_macro_data, fetch_news_for_ticker, analyze_bulk_data, generate_trading_signals, sentiment scoring, score-based ranking ve generate_ai_analysis() fonksiyonları kaynak kodda görülen öğeler olarak sayıldı.
 
-## Sohbette anılan fonksiyonlar
-Data layer: `fetch_bulk_price_data`, `fetch_bulk_fundamental_data`, `fetch_macro_data`, `fetch_news_for_ticker`. Analysis layer: `analyze_bulk_data`, `generate_trading_signals`, sentiment scoring ve score-based ranking. `generate_ai_analysis()` rapor yazan katman olarak tanımlandı. Kod dışa aktarımda bulunmadığından bu, sohbet içi mimari tarifidir; bağımsız kod incelemesi değildir.
-
-## Önerilen genişleme
-Decision Engine + Conversational Layer; kullanıcı sorusuna göre bağlam toplama, gerekçeli açıklama, skor breakdown ve olay bazlı bildirimler.
-
-## Kaynak
-conversation_id: 69d4fdb5-d36c-832e-bca0-c026078e4ac9 (07.04.2026). Tek kısa sohbet; hedef kullanıcı türü ve ürün dağıtım modeli açık kalmıştır.
+Asistan, AI fonksiyonunun rapor yazdığını ancak konuşmalı karar/gerekçe katmanının eksik olduğunu belirtti. Decision Engine, conversational layer, explainability, kullanıcı profili ve reaktif olay sistemi önerildi. Kişisel araç/SaaS/otomatik işlem hedefi soruldu; kaynakta kullanıcı yanıtı yok.

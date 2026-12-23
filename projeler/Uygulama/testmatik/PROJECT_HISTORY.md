@@ -1,13 +1,8 @@
-# Proje Geçmişi
+# Proje Geçmişi — Mobil Testmatik
 
-## 24.05.2026 — Android eğitim uygulaması taslağı
-Kullanıcı, seviye profiliyle başlayan ve sınav türü (KPSS/LGS vb.) veya ders (Matematik/Türkçe/Edebiyat vb.) bazında soru bankası seçilebilen Android uygulaması taslağını sundu. İki çalışma biçimi tanımlandı: süre/soru sayısı sınırı olmayan serbest deneme ve sınırlandırılmış gerçek sınav simülasyonu.
+## 2026-05-24 — İlk ürün taslağı
+Kullanıcı Android uygulamasında girişte seviye profili oluşturulmasını, KPSS/LGS gibi sınav veya Matematik/Türkçe/Edebiyat gibi ders üzerinden soru bankası seçilmesini istedi. Deneme modu süre/soru adedi sınırı olmadan, sınav modu ise süre ve soru sayısıyla sınırlı olacak.
 
-## Asistanın ürün önerileri
-Gelişim Modu; zayıf konular ve yanlışlara göre kişiselleştirilmiş tekrar; cevap sonrası güncellenen konu yeterlilik profili; sonuç ekranında doğru/yanlış/boş/net, süre ve konu/zorluk kırılımı; favoriler, yanlışlarım ve günlük hedefler önerildi.
+Aynı sohbetin Soru-sınav.txt eki; ana sayfa, soru çözüm ekranı, ilerleme/dashboard, filtreleme ve profil ekranlarını; sayısal derslerde geniş çizim yüzeyini, sözel derslerde kompakt soru/not alanını; Kotlin + Jetpack Compose, Room ve soru/çözüm veri modellerini içerir.
 
-## Veri modeli önerisi
-Question, StudySession ve AnswerRecord varlıkları; soru kaydı ile banka/paket üyeliğinin ayrı ilişki olması önerildi. Kotlin/Compose ve Room teknoloji seçenekleri olarak belirtildi.
-
-## Kaynak
-conversation_id: 6a1349de-d7f8-83eb-ba21-70d37ff7f428 (24.05.2026). Sohbette anılan taslak görsel dışa aktarım metninde yoktur.
+Asistan, yanlışlar ve zayıf konulara dayalı Gelişim Modu, günlük hedef, konu analizi, AI açıklama ve içerik yönetimi önerdi. Bunlar kullanıcı onaylı karar değil, öneridir.

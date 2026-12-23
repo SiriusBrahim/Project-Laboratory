@@ -194,3 +194,30 @@ Aşağıdaki sohbetler proje envanterine ve proje kaynak indekslerine alınmayac
 - 2026-12-03 — Türkçe Şarkı Düzenleme — 6b11bdcc-84d8-83eb-ab85-d25c3e2a82e1
 
 Cheri cheri Lady - Roman (694edf64-2e1c-8329-aa07-f64543389cd9) müzikten esinlenen bir yazarlık projesidir; Suno/şarkı sözü düzenleme sohbetlerinden ayrı tutulur.
+
+## 2026-12-24 — Beşinci grup kaynak denetimi
+
+### Uygulama / Mobil Testmatik
+- 2026-05-24 — Mobil uygulama Testmatik — 6a1349de-d7f8-83eb-ba21-70d37ff7f428
+- Ek: Soru-sınav.txt — 6,265 byte
+
+### Uygulama / TradingView Bot — Sirius AI Market Scanner
+- 2026-06-04 — TradingView Bot Geliştirme — 6a21c418-71e0-8387-9fdd-3600a1b90cab
+- Ek: Yapıştırılan markdown(1).md — 35,569 byte; full sürüm iş planı
+- Ek: Yapıştırılan markdown.md — birleşik ürün planı/provider abstraction
+
+### Uygulama / Yatırım Araştırma Asistanı
+- 2026-04-07 — Yatırım Araştırma Asistanı — 69d4fdb5-d36c-832e-bca0-c026078e4ac9
+
+### Uygulama / Kromatik Sudoku
+- 2026-06-05 — Kromatik Sudoku Tasarımı — 6a22fc35-c550-83eb-b019-4e829e33a26f
+- 2026-08-15 — Kromatik Sudoku Projesi — 6a7faced-88b0-83eb-9ae4-ab6a92103553
+- 2026-09-25 — Piramit Şablonu Oluşturma — 6ab6d05d-4458-83eb-9ed9-83fb2e8c11b7
+- 2026-11-06 — Kod Hatası Düzeltme — 6aee3f23-a4e8-83eb-852f-e5f6d37cdd72
+- Ekler: Kromatik Sudoku_260605_193059.txt (20,226 byte), Kromatik Sudoku_FİNAL.pdf (91 sayfa), Kromatik Sudoku Piramit Rehberi.png ve geometri/kod referans görselleri.
+
+### Uygulama / Element Birleştirme Savaş Oyunu
+- 2026-10-29 — Oyun fikri tasarımı — 6ae3904a-1448-83eb-9d35-68e1e26aeb4d
+- Ek: Notes_261029_212803.txt — 2,775 byte; Gemini Simya/Kimya Savaşçısı tavsiyesi.
+
+Not: Ek dosyalar Library kaynakları olarak indekslendi; bu committe ikili dosyalar GitHub'a kopyalanmadı.

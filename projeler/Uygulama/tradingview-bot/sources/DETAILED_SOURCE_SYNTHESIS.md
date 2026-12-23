@@ -1,36 +1,22 @@
 # Ayrıntılı Kaynak Sentezi — Sirius AI Market Scanner
 
-## Kaynak künyesi
-- Tarih: 2026-06-04
-- Kaynak: `conversations-001.json`
-- Mesaj: 9
-- conversation_id:
-  - `6a21c418-71e0-8387-9fdd-3600a1b90cab`
+## Kaynaklar
+2026-06-04 TradingView Bot Geliştirme, 6a21c418-71e0-8387-9fdd-3600a1b90cab, 9 mesaj; iki ilişkili full plan belgesi.
 
-## Ürün hedefi ve kronoloji
-Kullanıcı TradingView'de arama/filtreleme yapan yazılı iletişimli browser botu istedi. Başka AI önerileri ve dosyalar birleştirildi; çakışmalarda en iyi yaklaşım seçilerek ayrıntılı plan istendi. Son ürün planı Sirius AI Market Scanner adıyla, MVP'den öte full ürün kapsamı şeklinde düzenlendi.
-
-## Teknik / tasarım sentezi
-## Ürün vizyonu
-Kullanıcı doğal dilde örneğin RSI, hacim ve fiyat aralığına göre tarama ister. Sistem komutu yapılandırılmış ScreenerPlan'a dönüştürür; plan doğrulanır; browser/provider taraması yürür; sonuçlar okunur, puanlanır, CSV/JSON olarak dışa aktarılır ve raporlanır.
+## Kullanıcı hedefi ve kronoloji
+Bilgisayardaki tarayıcıyı AI ile yazılı iletişim üzerinden kontrol edip TradingView'de hisse arama/filtreleme yapmak. İlk örnekte LLM çıktısının doğrudan Selenium aksiyonuna dönüşmesi temel kusurdu. Kullanıcı başka AI önerilerini ve dosyaları birleştirmeyi istedi; Playwright ve doğrulanmış plan akışı benimsendi. Ardından full sürüm ürün planı talep edildi.
 
 ## Mimari
-Command Parser; Plan Validator; Risk Guard; Filter Manifest; Browser Agent; Market Data Provider abstraction; Table Reader; Screener/Scoring Engine; Report Service; Scheduler, Watchlist ve bildirim. CLI/Streamlit, desktop arayüzü ve API/web paneli full ürün planında yer alır. Retry, resource management, selector fallback, tablo okuma sağlamlığı, CSV export ve LLM abstraction diğer önerilerle birleştirildi.
+Core: Pydantic modeller, rule-based + LLM command parser, filter manifest, plan validator, risk guard, assumptions/disclaimer. Market: provider base, TradingView visual provider, lisanslı provider, mock/CSV provider, ProviderRouter. Browser: Playwright agent, selectors, session manager, retry/backoff, resource management. Services: screener, table reader, CSV/JSON/Markdown export, report, scheduler, notifier. Interfaces: CLI, Streamlit, PySide6 desktop, FastAPI/web. Storage: exports, logs, runs, audit metadata.
 
-## Tasarım kararları
-Playwright, Selenium yerine tercih edildi. LLM'nin ürettiği eylem doğrudan çalıştırılmaz; önce whitelist/typed plan doğrulanır. Headless varsayılanı kapalı önerildi; gözlemlenebilir browser akışı tercih edilir. Anti-bot/CAPTCHA aşma yoktur. TradingView'in şartları, otomasyon sınırları ve veri lisansı incelenmelidir. Plan otomatik emir gönderme yetkisi tanımlamaz.
+## Güvenlik ve uyumluluk
+Plan, TradingView otomatik veri toplama, screen scraping, data mining ve yeniden dağıtım sınırlamalarını vurgular. TradingView kontrollü görsel/manuel araştırma katmanı; lisanslı sağlayıcılar ana veri kaynağı olarak önerilir. Otomatik emir, broker entegrasyonu, CAPTCHA aşma, proxy rotasyonu, bot gizleme, agresif scraping ve ticari veri dağıtımı kapsam dışıdır. Bu, kaynak dokümanındaki yaklaşımın sentezidir; güncel hukuki görüş değildir.
 
-## Full planın fazları
-Uyumluluk ve sınırlar; domain model; manifest/validator; command parser; provider katmanı; TradingView visual provider; table reader/export; screener/scoring; reporting; CLI/Streamlit; scheduler/watchlist; desktop; API/web panel. Bunlar planlanan teslimatlar olup tamamlanmış iş olarak kaydedilmemelidir.
+## Kalite/operasyon
+Retry/backoff, kalıcı oturum, selector fallback, dinamik tablo kolonları, stale element sonrası tekrar okuma, satır limiti, export doğrulaması, failed-filter raporu ve audit log. Parser >%90, filtre başarısı >%85, tarama <30 sn, coverage >%80 KPI hedefleri olarak yazılmıştır; ölçüm sonucu değildir.
 
-## Açık konular
-Ekli dosyalar JSON metninde yer almayabilir; dosya bazlı birleştirme tekrar doğrulanmalı. TradingView DOM/selector değişimleri, izinli veri sağlayıcı, LLM maliyet/fallback, kullanıcı onayı gerektiren eylemler ve scheduler çalışma ortamı karara bağlanmalıdır.
-
-## Mevcut kararların özeti
-Playwright browser automation. LLM doğrudan tıklama üretmez; ScreenerPlan'a çevirir ve validator'dan geçirir. Filter Manifest whitelist. Risk Guard ve salt-okunur kullanım. CAPTCHA/anti-bot bypass yok. Provider abstraction, table reader, CSV/JSON export, scoring, reporting, scheduler, watchlist ve notification. Otomatik emir verme kapsam dışı.
-
-## Açık işler
-Repo ve ekli plan dosyalarını karşılaştır. TradingView kullanım koşulları ve veri lisansını incele. ScreenerPlan schema + manifest + validator uygula. Provider abstraction ve gözlemlenebilir Playwright agent kur. Table reader/export testleri yaz. Scheduler ve bildirimleri idempotent job olarak tasarla.
+## Karar/öneri ayrımı
+Playwright, typed plan, whitelist, validator, risk guard ve provider abstraction çekirdek tasarım tercihleridir. UI, scheduler, Telegram/e-posta, desktop ve API yol haritasıdır. Kaynaklarda çalışan uygulama veya test kanıtı yok.
 
 ## Kaynak sınırı
-Bu belge, sohbet mesajlarının sentezidir; ham transkript veya uygulama kaynak kodu değildir. Görsel, ekli dosya, CSV, kod ve diğer ikili payload'lar JSON metin dökümünde eksik olabilir. Sohbet içinde bildirilen komut çıktıları bağımsız çalıştırma doğrulaması sayılmaz.
+Bu belge sohbet ve ilişkilendirilmiş eklerin sentezidir; ham transkript değildir. Önerilen mimari/kod, bağımsız repo veya test kanıtı olmadan uygulanmış sayılmaz.

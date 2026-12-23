@@ -1,19 +1,17 @@
-# Kromatik Sudoku — Kararlar ve Tasarım İlkeleri
+# Kararlar — Kromatik Sudoku
 
-## Kullanıcı tarafından seçilen temel geometri
-- Dört büyük üçgen yüz birleşerek tek mega üçgen oluşturur.
-- A üstte yukarı bakan; B alt-sol yukarı bakan; C alt-sağ yukarı bakan; D alt-orta aşağı bakan yerleşimdedir.
-- Her büyük yüz 9 küçük üçgen hücreden oluşur.
-- Tasarım hedefi 36 aktif hücredir; pasif hücre yoktur.
-- Sayı kümesi 1–9 olarak korunur.
+## Kullanıcı kararları
+- Klasik kare Sudoku yerine piramit/üçgen geometri.
+- 36 hücreli tasarımda dört büyük üçgen tek mega üçgen oluşturur; altta üç, üstte bir.
+- Her büyük üçgen 9 küçük hücre; toplam 36 aktif hücre; pasif hücre yok.
+- A üst, B alt-sol, C alt-sağ, D alt-orta ters yönlü.
+- Sayı havuzu 1–9; tekrar kısıtları tüm tahta değil tanımlı yüz/hat/bölge bazında.
+- Önce iş planı ve geometri; geometri kilitlenmeden kod/puzzle üretimi değil.
+- Daha sonraki altyapı talebi: PNG yerine programatik hücre verisi ve Python terminal görünümü.
 
-## Kısıt yaklaşımı
-- Tüm tahtada tek bir global tekrar yasağı uygulanmaz.
-- Tekrar kısıtları yüz, hat ve bölge bazında tanımlanır.
-- H1 yatay, H2 sol çapraz, H3 sağ çapraz hatları tasarım katmanlarıdır; kesin hücre üyelikleri henüz belirlenmemiştir.
+## Ayrı tasarım sürümleri
+1. 45 hücreli 9 katmanlı ilk GDD.
+2. 36 aktif hücreli dört üçgen mega üçgen.
+3. 405 yüzey hücreli kare taban + dört üçgen yüz açınımı.
 
-## Sürüm ayrımı
-45 hücreli/9 katmanlı ilk piramit tasarımı tarihsel varyanttır. Seçilen güncel konsept 36 hücreli geliştirilmiş B'dir.
-
-## Kanıt ilkesi
-Asistanın önerdiği renk/hat/solver ayrıntıları kullanıcı tarafından açıkça onaylanmış kararlarla karıştırılmamalıdır. Koordinat ve topoloji doğrulanmadan üretici/solver tamamlandı sayılmaz.
+Bunlar aynı topoloji değildir. Nihai oyun modeli ve 2D/3D ilişki açık karara ihtiyaç duyar.

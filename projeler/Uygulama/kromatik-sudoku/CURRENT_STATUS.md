@@ -1,20 +1,13 @@
-# Kromatik Sudoku — Güncel Durum
+# Mevcut Durum — Kromatik Sudoku
 
-## Seçilen konsept
-- Dört büyük üçgen yüz: A üstte; B alt-sol; C alt-sağ; D alt-orta.
-- Her yüz 9 küçük üçgen hücre içerir.
-- Tasarım hedefi 36 aktif benzersiz hücre ve pasif hücre olmamasıdır.
-- Sayılar 1–9 aralığındadır.
-- Tekrar yasağı tüm tahtaya global uygulanmaz; yüz/hat/bölge kısıtları üzerinden tanımlanmalıdır.
-- Geliştirilmiş B konsepti seçilmiştir.
+## Kaynaklardaki tasarım varlıkları
+- Full GDD: renk fazları, hayalet/zincir/çift tahta/ters dünya, zaman çarkı, ipuçları, modlar, başarımlar, leaderboard, ekonomi.
+- 36 aktif hücreli mega üçgen: dört büyük üçgen × dokuz küçük hücre; A üst, B alt-sol, C alt-sağ, D alt-orta ters; pasif hücre yok; sayı havuzu 1–9.
+- Açılmış 3D piramit: kare taban ve dört üçgen yüz; her yüzde ve tabanda 9×9 hücre; hücre ID'leri.
+- Python terminal geometri üretimi ve hücre merkezi/vertices veri modeli denemesi.
 
-## Henüz kanıtlanmamış / çözülmemiş
-- Dört yüzün hücre üyelikleri ile 36 benzersiz hücre sayısının topolojik olarak tutarlı olup olmadığı.
-- Hücrelerin kesin koordinatları, ID'leri ve yönelimleri.
-- Ortak kenarların ve komşuluk grafiğinin tam tanımı.
-- H1 yatay, H2 sol çapraz, H3 sağ çapraz kısıt kümelerinin kesin hücre listeleri.
-- Ortak hücrelerin her yüzün 1–9 sayı setiyle çelişmeden çalışması.
-- Geçerli ve tekil çözüm üreten constraint solver.
-- 2026-09 ve 2026-11 takip sohbetlerindeki değişikliklerin tam sentezi.
+## Ayrı topolojiler
+36 hücreli oyun tahtası ile 405 yüzey hücreli açınım aynı model değil. Ortak kenar hücreleri, yüz üyelikleri ve benzersiz hücre sayısı netleştirilmeden birleştirilmemeli.
 
-Geometri ve hücre üyelikleri makinece doğrulanabilir bir modelde tanımlanmadan puzzle generator veya tamamlanmış oyun durumu ilan edilmemelidir.
+## Doğrulanmayanlar
+Hücre koordinatları, kenar eşleşmeleri, adjacency/constraint grafiği, tekil çözüm üreten solver, oyun build'i ve testler doğrulanmadı.

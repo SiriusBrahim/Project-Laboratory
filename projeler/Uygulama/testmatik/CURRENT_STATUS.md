@@ -1,18 +1,13 @@
-# Güncel Durum
+# Mevcut Durum — Mobil Testmatik
 
-**Aşama:** Ürün tasarım taslağı. Uygulama geliştirme veya yayın doğrulanmadı.
+## Kullanıcı gereksinimleri
+- Android uygulaması ve seviye profili.
+- Sınav veya ders bazlı soru bankası seçimi.
+- Süresiz/sınırsız deneme modu.
+- Süre ve soru adedi sınırlı sınav modu.
 
-## Kullanıcı tarafından tarif edilen çekirdek
-- Başlangıçta seviye profili.
-- Sınav türü veya ders bazında soru bankası seçimi.
-- Serbest deneme: süre ve soru sayısı sınırı olmadan çalışma.
-- Sınav modu: süre ve soru sayısıyla sınav simülasyonu.
+## Ek dosyada bulunan tasarım önerileri
+Sayısal derslerde yaklaşık %40 soru alanı ve %60 çizim/çözüm alanı; sözel derslerde kompakt soru ve kısa not/işaretleme alanı. Kotlin + Compose, domain/data katmanları, Room, opsiyonel API, Canvas çizimi ve JSON soru içeriği önerilmiş.
 
-## Asistan önerileri
-Gelişim Modu, konu yeterlilik puanı, yanlış tekrarları, günlük set, sonuç analizi ve favoriler. Bu özelliklerin kabulü ayrıca doğrulanmalıdır.
-
-## Teknik öneriler
-Kotlin/Compose ve Room; henüz uygulandığına dair kanıt yoktur.
-
-## Açık eksikler
-Soru içeriklerinin kaynağı/lisansı, kullanıcı ve profil modeli, seviye güncelleme algoritması, çevrimdışı çalışma/senkronizasyon, erişilebilirlik, soru doğruluğu ve ölçme-değerlendirme kalitesi belirlenmemiştir. Repo, build ve test kaydı yoktur.
+## Bilinmeyenler
+Seviye ölçüm algoritması, içerik kaynağı, repo, çalışan uygulama, APK, build ve test durumu doğrulanmadı. Gelişim Modu asistan önerisidir.

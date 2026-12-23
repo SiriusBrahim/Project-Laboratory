@@ -87,3 +87,14 @@ Aşağıdaki sohbetler proje envanterine ve proje kaynak indekslerine alınmayac
 - 2026-12-03 — Türkçe Şarkı Düzenleme — 6b11bdcc-84d8-83eb-ab85-d25c3e2a82e1
 
 Cheri cheri Lady - Roman (694edf64-2e1c-8329-aa07-f64543389cd9) müzikten esinlenen bir yazarlık projesidir; Suno/şarkı sözü düzenleme sohbetlerinden ayrı tutulur.
+
+## 2026-12-24 beşinci grup — ayrıntılı kaynak denetimi
+
+Yedi standart belge her proje için güncellendi/tamamlandı:
+- Mobil Testmatik — Uygulama/testmatik (1 sohbet + Soru-sınav.txt)
+- TradingView Bot / Sirius AI Market Scanner — Uygulama/tradingview-bot (1 sohbet + 2 plan belgesi)
+- Yatırım Araştırma Asistanı — Uygulama/yatirim-arastirma-asistani (1 sohbet)
+- Kromatik Sudoku — Uygulama/kromatik-sudoku (4 sohbet + GDD TXT, final PDF, rehber PNG ve geometri görselleri)
+- Element Birleştirme Savaş Oyunu — Uygulama/element-savas-oyunu (1 sohbet + Gemini tavsiye notu)
+
+Kaynak önerileri kullanıcı kararlarından ayrıldı; repo/build/test kanıtı olmayan işler tamamlanmış olarak işaretlenmedi.

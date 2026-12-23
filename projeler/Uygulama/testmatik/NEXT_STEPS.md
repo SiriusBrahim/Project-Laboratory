@@ -1,12 +1,11 @@
-# Sonraki Adımlar
+# Sonraki Adımlar — Mobil Testmatik
 
-1. Kaynak sohbette anılan ekran/taslak görseli yeniden temin et; mevcut akışla karşılaştır.
-2. İlk sürümün sınav ve ders kapsamını, soru içerik kaynağını ve lisansını belirle.
-3. Kullanıcı, seviye profili, sınav, ders, konu, soru, banka üyeliği ve cevap kayıtlarını normalize et.
-4. Serbest deneme ve sınav modu için ayrı oturum durum makineleri tanımla.
-5. Gelişim Modu önerisinin kabul edilip edilmediğini netleştir; onaylanırsa tekrar algoritmasını tasarla.
-6. Konu yeterlilik puanı, net hesabı, süre metrikleri ve sonuç ekranı formüllerini yazılı hale getir.
-7. Çevrimdışı kullanım, veri yedekleme ve senkronizasyon kararlarını ver.
-8. Soru doğruluğu, açıklama kalitesi, erişilebilirlik ve performans için test planı hazırla.
-
-**Kabul ölçütü:** Ürün taslağı, çalışan Android uygulaması veya doğrulanmış sınav sistemi olarak sunulmamalıdır.
+1. Soru-sınav.txt ve ekran taslaklarını tek ürün akışında birleştir.
+2. Seviye profili, seviye belirleme testi ve profil güncelleme kurallarını tanımla.
+3. Sınav–ders–konu–banka–soru ilişkilerini normalize et.
+4. Deneme ve sınav oturumlarının süre, soru seçimi, boş bırakma ve teslim kurallarını yaz.
+5. Sayısal/sözel çözüm yüzeyleri, çizim/not saklama ve erişilebilirliği tasarla.
+6. Sonuç metrikleri: doğru/yanlış/boş/net, süre, konu ve zorluk kırılımı.
+7. Çevrimdışı kullanım, içerik güncelleme, yedekleme ve senkronizasyon kararlarını ver.
+8. Gelişim modu eklenirse tekrar algoritmasını açıklanabilir kıl.
+9. Repo ve gerçek cihaz üzerinde build/test yap.

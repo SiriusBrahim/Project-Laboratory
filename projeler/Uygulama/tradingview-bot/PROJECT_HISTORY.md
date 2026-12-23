@@ -1,13 +1,8 @@
-# Proje Geçmişi
+# Proje Geçmişi — Sirius AI Market Scanner
 
-## 04.06.2026 — Ürün vizyonu ve mimari plan
-Kullanıcı, TradingView üzerinde arama/filtreleme yapabilen yazılı iletişimli browser botu istedi. Farklı AI önerileri ve dosyalardan gelen yaklaşımların birleştirilerek ayrıntılı full ürün planı hazırlanması talep edildi. Ürün planı “Sirius AI Market Scanner” adıyla şekillendi.
+## 2026-06-04 — Browser bot ve full ürün planı
+Kullanıcı TradingView üzerinde doğal dil ile hisse arama/filtreleme yapabilen bilgisayar tarayıcı botu istedi. İlk inceleme, Selenium scriptinde LLM cevabının doğrudan tıklamaya çevrilmesini, filtre doğrulama, selector dayanıklılığı, log ve sonuç doğrulama eksiklerini belirtti.
 
-## Planın kapsamı
-Doğal dil komutlarının ScreenerPlan'a çevrilmesi; whitelist ve validator ile güvenli doğrulama; Playwright/provider taraması; tablo okuma; CSV/JSON export; scoring ve raporlama; scheduler/watchlist/bildirim; CLI/Streamlit, desktop ve API/web paneli.
+Kullanıcı başka AI tavsiyeleri ve dosyaları birleştirmeyi, çakışmada en iyi yaklaşımı seçmeyi ve detaylı iş planı hazırlamayı istedi. Birleşik mimari Playwright, komut → doğrulanmış plan → browser aksiyonu → sonuç okuma akışına geçti.
 
-## Karar kanıtı
-Playwright, typed plan, salt-okunur kullanım ve anti-bot bypass yasağı kaynak sentezinde tasarım kararları olarak kaydedilmiştir. Faz listesi yol haritasıdır; kod teslimatı veya test sonucu değildir.
-
-## Kaynak
-conversation_id: 6a21c418-71e0-8387-9fdd-3600a1b90cab (04.06.2026).
+Sonraki istek full sürüm planıydı. Plan; provider abstraction, lisanslı veri kaynakları, CLI/Streamlit, desktop/web/API, scheduler, watchlist, bildirim, raporlama, güvenlik ve KPI'ları kapsadı. Bunlar planlanan teslimatlardır; uygulanmış modüller değildir.

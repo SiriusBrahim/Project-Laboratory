@@ -1,12 +1,12 @@
-# Sonraki Adımlar
+# Sonraki Adımlar — Sirius AI Market Scanner
 
-1. Kaynak sohbetinde anılan ekli plan dosyalarını yeniden temin edip mevcut planla karşılaştır.
-2. TradingView kullanım koşulları, otomasyon sınırları ve veri lisansını incele; izinli provider seçeneklerini belirle.
-3. ScreenerPlan için typed schema, Filter Manifest ve validator testleri oluştur.
-4. Risk Guard içinde salt-okunur eylem izin listesini uygula; emir/hesap işlemi yollarını dışla.
-5. Playwright agent için gözlemlenebilirlik, timeout, retry, selector fallback ve kaynak kullanım limitlerini tanımla.
-6. Table Reader ve CSV/JSON export için fixture tabanlı testler yaz.
-7. Scoring ve raporlamayı ayrı modüller olarak doğrula.
-8. Scheduler/notification eklenecekse idempotent job, retry ve hata kurtarma davranışını test et.
-
-**Kabul ölçütü:** Kod, lisans/uyumluluk kontrolü ve otomasyon testleri kanıtlanmadan ürün çalışıyor veya tamamlandı olarak işaretlenmemelidir.
+1. Gerçek repo/kodu ve iki ek iş planını karşılaştır.
+2. TradingView kullanım şartları, veri lisansı ve otomasyon sınırlarını resmi/güncel kaynaklardan doğrula.
+3. ScreenerPlan → ProviderRouter → ProviderResult sözleşmesini sabitle.
+4. Pydantic modelleri, manifest, validator ve muğlak komut testlerini yaz.
+5. Emir/broker ve anti-bot eylemlerini reddeden risk guard negatif testlerini oluştur.
+6. İzinli browser akışını kullanıcı onayı ve audit log ile tasarla; selector fallback/retry testleri ekle.
+7. Table reader, stale element, eksik kolon ve export doğrulaması yap.
+8. Lisanslı/mock provider'ı TradingView'den bağımsız çalıştır.
+9. Scheduler, bildirim ve raporlama idempotency kurallarını tanımla.
+10. KPI hedeflerini testlerle ölç; hedefleri sonuç gibi sunma.

@@ -1,11 +1,11 @@
-# Kromatik Sudoku — Sonraki Adımlar
+# Sonraki Adımlar — Kromatik Sudoku
 
-1. 36 benzersiz hücreye kalıcı ID ver ve koordinat/yönelimlerini tanımla.
-2. A/B/C/D yüzlerinin hücre üyeliklerini listele; hücre paylaşımı varsa bunu açıkça belirt.
-3. Dört yüzün 9 hücreli yapısı ile toplam 36 benzersiz hücre hedefinin matematiksel tutarlılığını doğrula.
-4. Ortak kenarları ve komşuluk grafiğini oluştur.
-5. H1, H2, H3 ve renk/bölge kısıtlarının her biri için hücre kümelerini kesinleştir.
-6. Her yüzün 1–9 sayı setinin ortak hücrelerde çelişmediğini doğrula.
-7. Constraint solver ile en az bir geçerli çözüm ve mümkünse tekil çözüm kanıtı üret.
-8. 2026-09-25 ve 2026-11-06 sohbetlerini tam metinden inceleyerek şablon ve hata düzeltme geçmişini güncelle.
-9. Geometri/solver doğrulandıktan sonra final tasarım görseli ve mobil UX aşamasına geç.
+1. Nihai oyun tahtasının 36 hücreli model mi, 405 yüzey hücreli açınım mı olduğunu kararlaştır.
+2. Hücre ID, koordinat, yön, yüz ve katman alanlarını tanımla.
+3. Dört yüzün kenar eşleşmelerini ve kare taban bağlantılarını listele.
+4. Benzersiz hücre sayısı ile yüz üyelik sayısını ayır; ortak hücre üyeliklerini modelle.
+5. Yüz/hat/katman/bölge/renk constraint setlerini formalize et.
+6. Solver ile tutarlılık, çözülebilirlik ve tekil çözüm testi yap.
+7. Python geometri üreticisini terminal çıktısı ve görsel debug ile doğrula.
+8. Sayı yerleşimi için merkez, yön, font bounds ve z-order testleri yaz.
+9. Matematik kilitlendikten sonra oyun motoru/UI/puzzle generator entegrasyonuna geç.

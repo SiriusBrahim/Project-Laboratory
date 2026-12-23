@@ -1,16 +1,10 @@
-# Güncel Durum
+# Mevcut Durum — Sirius AI Market Scanner
 
-**Aşama:** Ürün ve mimari planı; uygulama doğrulanmadı.
+## Planlanan mimari
+Python 3.11+, Pydantic v2, Playwright; rule-based + LLM parser; ScreenerPlan/ScreenerFilter; Filter Manifest; Plan Validator; Risk Guard; ProviderRouter; TradingView visual, lisanslı, mock/CSV provider; browser session, selector fallback, retry/backoff; table reader; CSV/JSON/Markdown export; rapor, scheduler, notifier; CLI/Streamlit, PySide6 ve FastAPI/web arayüzleri.
 
-## Kaynakta tarif edilen hedef mimari
-- Doğal dil komut ayrıştırıcı ve ScreenerPlan veri sözleşmesi.
-- Filter Manifest whitelist, Plan Validator ve Risk Guard.
-- Playwright browser agent ve provider abstraction.
-- Table Reader, scoring, CSV/JSON export ve raporlama.
-- İsteğe bağlı scheduler, watchlist ve bildirimler.
+## Risk sınırları
+TradingView otomatik veri toplama/scraping ve yeniden dağıtım şartları plan dokümanında kısıtlı olarak ele alınır. TradingView kontrollü görsel araştırma katmanı olarak; lisanslı veri sağlayıcılar ana veri katmanı olarak önerilmiştir. Güncel şartlar ve lisanslar üretim öncesi yeniden incelenmelidir.
 
 ## Doğrulanmayanlar
-Bu arşivde kaynak kodu, çalışan repo, gerçek TradingView entegrasyonu, veri lisansı onayı, otomasyon testi veya dağıtım kanıtı bulunmuyor. Full ürün fazları tamamlanmış olarak sunulmamalıdır.
-
-## Teknik riskler
-TradingView DOM/selector değişimleri, kullanım koşulları ve veri lisansı, izinli provider seçimi, LLM fallback/maliyetleri, browser gözlemlenebilirliği ve scheduler idempotency.
+Repo, çalışan kod, selector başarısı, canlı tarama, KPI ölçümleri, build ve E2E test sonucu yok.

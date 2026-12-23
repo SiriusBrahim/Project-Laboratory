@@ -1,12 +1,12 @@
 # Mobil Testmatik
+Android odaklı, seviye profiline göre sınav veya ders bazlı soru bankaları sunan; deneme ve sınav modları bulunan kişisel sınav hazırlık uygulaması.
 
-Seviye profili, sınav/ders bazlı soru bankaları, serbest deneme, sınav simülasyonu ve kişiselleştirilmiş gelişim akışı sunması hedeflenen Android eğitim uygulaması.
+- İlk girişte seviye profili.
+- KPSS/LGS gibi sınav veya Matematik/Türkçe/Edebiyat gibi ders bazlı banka seçimi.
+- Deneme: süre ve soru sayısı sınırı yok.
+- Sınav: tanımlı süre ve soru sayısı.
+- Ek taslakta sayısal/sözel soru çözüm ekranı, çizim alanı ve Kotlin/Compose + Room önerileri bulunur.
 
-## Kullanıcı gereksinimi
-İlk kullanımda seviye profili; KPSS/LGS gibi sınav türü veya Matematik/Türkçe/Edebiyat gibi ders seçimi; soru bankası; serbest deneme ve süre/soru sayısı sınırlı sınav simülasyonu.
+Durum: konsept/tasarım. Repo, APK, build veya test doğrulanmadı.
 
-## Önerilen ürün genişletmeleri
-Yanıtta Gelişim Modu, yanlış tekrarı, konu yeterlilik profili, günlük set, favoriler ve sonuç analizi önerilmiştir. Bunlar kullanıcı tarafından kesin onaylanmış/uygulanmış kabul edilmemelidir.
-
-## Teknik durum
-Kotlin/Compose ve Room yalnızca teknoloji önerileridir. Kod, build, test veya yayın kanıtı yoktur. Kaynak görsel dışa aktarım metninde bulunmamaktadır.
+Belgeler: [Geçmiş](PROJECT_HISTORY.md) · [Durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md) · [Kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)

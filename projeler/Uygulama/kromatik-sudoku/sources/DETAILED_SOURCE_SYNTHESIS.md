@@ -1,40 +1,24 @@
 # Ayrıntılı Kaynak Sentezi — Kromatik Sudoku
 
 ## Kaynak künyesi
-- Tarih: 2026-06-05 / 2026-08-15
-- Kaynak: `conversations-001.json + conversations-000.json`
-- Mesaj: 24
-- conversation_id:
-  - `6a22fc35-c550-83eb-b019-4e829e33a26f`
-  - `6a7faced-88b0-83eb-9ae4-ab6a92103553`
+Dört sohbet: 2026-06-05 (6a22fc35-c550-83eb-b019-4e829e33a26f), 2026-08-15 (6a7faced-88b0-83eb-9ae4-ab6a92103553), 2026-09-25 (6ab6d05d-4458-83eb-9ed9-83fb2e8c11b7), 2026-11-06 (6aee3f23-a4e8-83eb-852f-e5f6d37cdd72). Ekler: GDD TXT, final PDF, piramit rehberi PNG ve geometri/kod görselleri.
 
-## Ürün hedefi ve kronoloji
-5 Haziran 2026'da 45 hücreli katmanlı piramit ve renk/hat sistemi tasarlandı; sonra kullanıcı 4 büyük üçgen × 9 hücreli mega üçgen yapısını netleştirdi. 15 Ağustos'ta A/B/C çözümleri karşılaştırıldı; önceki fikre en uygun geliştirilmiş B seçildi. Son mesaj, bitmiş tasarım görseli talebidir.
+## Haziran — full sürüm GDD ve geometri
+Kullanıcı MVP/faz planı değil, full sürüm tasarım istedi. GDD; renk fazları, hayalet hücreler, zincir, çift tahta, tersine dünya, zaman çarkı, ipuçları, tek/çok oyunculu modlar, profil, başarımlar, leaderboard, ekonomi, görsel/işitsel stil ve üretim organizasyonunu içerir. İlk tahta 45 hücreli, 9 katmanlı piramit ve beş mantık bölgesiydi. Kullanıcı 1–9 sayı havuzunu koruyup tekrar kısıtlarını tanımlı bölgelerde uygulamayı değerlendirdi.
 
-## Teknik / tasarım sentezi
-## Tasarım sürümleri
-İlk konuşmada 45 hücreli, 9 katmanlı piramit; 5 mantık bölgesi, 3 damar hattı ve 5 renk bölgesi önerildi. Bu erken tasarım, sonradan kullanıcının seçtiği 4×9=36 hücreli topolojiyle aynı değildir; iki sürüm ayrıştırılmalıdır. Sayı sınırının kaldırılması tartışıldı; 1–9 korunup tekrarların tüm tahta yerine tanımlı katman/hat/bölge gruplarında kısıtlanması önerildi.
+Kullanıcı üçgenleri dokuz küçük hücreye bölmek istedi. Üç büyük üçgenin tabanda yerleşimi, açık üst kenarlar ve pasif hücre sorunları nedeniyle reddedildi. Son kullanıcı tarifi dört büyük üçgenin tek mega üçgen oluşturmasıdır: altta üç, üstte bir; her büyük üçgen dokuz küçük hücre; toplam 36 aktif hücre. A üst, B alt-sol, C alt-sağ, D alt-orta ters yönlü; pasif hücre yok.
 
-## Kullanıcı geometrisinin kesinleşmesi
-Her büyük üçgen 9 küçük üçgen hücreden oluşmalı; dört büyük üçgen birleşerek mega üçgen oluşturmalı. Yan yana üç üçgenin yalnız tabanda temas etmesi üstte açık alan bırakır; pasif hücreler de bir yüzün 9 hücre sayısını bozabilir. Kullanıcı yerleşimi netleştirdi: altta üç büyük üçgen, üstte bir büyük üçgen. Ortadaki alt üçgen ters yönlü olduğunda dört yüzün tek mega üçgen oluşturabileceği önerildi.
+## Ağustos — Geliştirilmiş B
+Kullanıcı A: 9×9'u piramit yüzeyine sarmak; B: üçgen yüzleri gerçek üçgensel hücrelerle kurmak; C: taban + modifikatör alternatiflerini sundu. Önceki 4 üçgenli tasarımla en uyumlu Geliştirilmiş B üzerinde adım adım ilerlemeyi seçti. Geometri matematiği kesinleşmeden puzzle generator'a geçilmemesi önerildi.
 
-## A/B/C değerlendirmesi
-A: 9×9 grid'i piramit yüzeyine sarmak; klasik Sudoku matematiği temiz fakat piramit görsel kabuk olabilir. B: üçgen yüzler; özgünlük ve önceki konseptle uyum en yüksek. C: taban + modifikatör; daha kolay ama özgün geometri daha zayıf. Geliştirilmiş B seçildi.
+## Eylül — 2D açılmış kare tabanlı piramit
+Kullanıcı kare taban ve dört üçgen yüzü 2D açınım halinde çizdirmek istedi; her üçgen yüz 9×9 üçgen hücre, taban 9×9 kare ve kısa hücre kodları. Kenarların eşit olması ve her üçgen yüzün 9 büyük üçgen × 9 küçük hücre hiyerarşisi istendi.
 
-## Kilitlenen konsept
-A üstte yukarı bakan; B alt-sol yukarı bakan; C alt-sağ yukarı bakan; D alt-orta aşağı bakan. Her biri 9 hücre, toplam 36 aktif hücre. Pasif hücre yok. 1–9 sayı havuzu korunur. H1 yatay, H2 sol çapraz, H3 sağ çapraz hatları; beş renk sınıfı (sarı, kırmızı, mavi, mor, beyaz) ve üç damar (merkez, sol çapraz, sağ çapraz) mekanik/görsel katmanlar olarak konuşuldu.
+## Kasım — programatik geometri
+Kullanıcı hücre merkezlerine otomatik sayı basan kodda hata bildirdi. PNG export değil, oyun altyapısı için Python terminalinde geometri görmek istedi. Deneme çıktısı 81 taban karesi ve dört yüz × 81 üçgen olmak üzere 405 hücre özetledi; kullanıcı sonucu yetersiz buldu. Hücre alanları id, type, face, layer, position, orientation, center, vertices ve color_rgb olarak raporlandı.
 
-## Kritik matematiksel belirsizlik
-Dört yüz ortak hücre paylaşıyorsa 4×9 yüz üyeliği ile 36 benzersiz hücre hesabı çakışabilir; paylaşmıyorsa fiziksel komşuluk ve kenar bağlantısı ayrıca modellenmelidir. Her yüzün 1–9 seti, ortak hücrelerde tutarlı olmalıdır. Hücrelerin kesin koordinatları, yüz üyelikleri, komşuluk grafiği ve constraint listeleri henüz yoktur.
-
-## Son istek
-Kullanıcı bitmiş tasarım görselini istedi; dışa aktarımda son kullanıcı mesajından sonra asistan yanıtı veya doğrulanmış görsel bulunmuyor. Bu nedenle görsel tamamlandı olarak kaydedilmedi.
-
-## Mevcut kararların özeti
-4 büyük üçgen, her biri 9 küçük üçgen = 36 aktif hücre. A üstte; B alt-sol ve C alt-sağ yukarı; D alt-orta aşağı bakan. Pasif hücre yok. Sayılar 1–9; global tekrar yasağı yok, tekrar kısıtları yüz/hat/bölge bazında. Koordinatlar kilitlenmeden puzzle generator yok.
-
-## Açık işler
-36 benzersiz hücre için koordinat/ID tanımla. A/B/C/D yüz üyeliklerini ve ortak kenarları açıkça listele. H1 yatay, H2 sol çapraz, H3 sağ çapraz constraint setlerini tanımla. 1–9 setlerinin ortak hücrelerle tutarlılığını test et. Solver ile geçerli ve tekil çözüm kanıtla; sonra final görsel ve mobil UX.
+## Kritik ayrım ve risk
+36 hücreli oyun tahtası ile 405 yüzey hücreli açınım aynı topoloji değildir. Yüz üyeliği ve fiziksel benzersiz hücre sayısı ayrılmalı; ortak kenar hücrelerinin çoklu yüz üyeliği modellenmeli. Koordinat/adjacency/constraint grafiği doğrulanmadan solver veya tekil çözüm iddiası yapılamaz.
 
 ## Kaynak sınırı
-Bu belge, sohbet mesajlarının sentezidir; ham transkript veya uygulama kaynak kodu değildir. Görsel, ekli dosya, CSV, kod ve diğer ikili payload'lar JSON metin dökümünde eksik olabilir. Sohbet içinde bildirilen komut çıktıları bağımsız çalıştırma doğrulaması sayılmaz.
+Bu belge sohbet ve ilişkilendirilmiş eklerin sentezidir; ham transkript değildir. Önerilen mimari/kod, bağımsız repo veya test kanıtı olmadan uygulanmış sayılmaz.

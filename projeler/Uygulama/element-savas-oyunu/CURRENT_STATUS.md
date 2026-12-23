@@ -1,8 +1,13 @@
-# element savas oyunu — Mevcut Durum
+# Mevcut Durum — Element Birleştirme Savaş Oyunu
 
-Bu klasör, ChatGPT dışa aktarımındaki proje konuşmalarına dayanarak oluşturulmuş başlangıç arşividir. Kaynak sohbetlerdeki son durum özeti `README.md` içindedir.
+## Kullanıcı fikri
+Element birleştirme, savaşta kullanılacak madde/silah üretiminin zorunlu parçası. Örnek: H₂O üretip alev düşmanına su silahı kullanmak.
 
-## Doğrulama sınırı
-- Güncel kod deposu, yerel dosyalar, yayın/dağıtım durumu ve son testler bu arşivleme işleminde bağımsız olarak doğrulanmadı.
-- Bu nedenle “tamamlandı”, “çalışıyor” veya “yayında” gibi durumlar yalnızca kaynak sohbetlerde açıkça doğrulanıyorsa kullanılmalıdır.
-- Belirsiz noktalar doğrulanana kadar açık kabul edilir.
+## Ek Gemini notu
+Düşman zayıflığını tanıma, doğru formülü sentezleme, mühimmat yükleme ve savaş. Element kartları/deste özelleştirme, yanlış kombinasyon riski, sentez efektleri. Alternatifler: kule savunması, 2D action RPG, hyper-casual/arcade.
+
+## Asistan önerisi
+Kimya tabanlı aksiyon-bulmaca; küçük arena; ilk prototipte sınırlı element/madde/düşman. Kullanıcı henüz platform, tür ve kimya gerçekçiliği seçmedi.
+
+## Güvenlik
+Ek notta HCl, KNO3/barut, termit ve Cl2 gibi tehlikeli örnekler geçiyor. Bunlar gerçek üretim tariflerine dönüştürülmemeli; güvenli, soyut oyun etkileri kullanılmalı.
