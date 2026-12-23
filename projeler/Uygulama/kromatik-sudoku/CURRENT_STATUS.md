@@ -1,6 +1,20 @@
-# Güncel Durum
+# Kromatik Sudoku — Güncel Durum
 
-Geliştirilmiş B konsepti seçildi. 36 hücre/4 yüz tasarım hedefi var; kesin koordinat, hücre paylaşımı ve constraint solver doğrulaması henüz yok. Final görsel talebi dışa aktarımda yanıtsız kalıyor.
+## Seçilen konsept
+- Dört büyük üçgen yüz: A üstte; B alt-sol; C alt-sağ; D alt-orta.
+- Her yüz 9 küçük üçgen hücre içerir.
+- Tasarım hedefi 36 aktif benzersiz hücre ve pasif hücre olmamasıdır.
+- Sayılar 1–9 aralığındadır.
+- Tekrar yasağı tüm tahtaya global uygulanmaz; yüz/hat/bölge kısıtları üzerinden tanımlanmalıdır.
+- Geliştirilmiş B konsepti seçilmiştir.
 
-## Doğruluk notu
-Bu durum yalnızca dışa aktarım sohbetlerinde görülen bilgiye dayanır. Kod deposu, çalışan servis, dosya eki veya gerçek veritabanı bu raporla otomatik olarak doğrulanmış sayılmaz.
+## Henüz kanıtlanmamış / çözülmemiş
+- Dört yüzün hücre üyelikleri ile 36 benzersiz hücre sayısının topolojik olarak tutarlı olup olmadığı.
+- Hücrelerin kesin koordinatları, ID'leri ve yönelimleri.
+- Ortak kenarların ve komşuluk grafiğinin tam tanımı.
+- H1 yatay, H2 sol çapraz, H3 sağ çapraz kısıt kümelerinin kesin hücre listeleri.
+- Ortak hücrelerin her yüzün 1–9 sayı setiyle çelişmeden çalışması.
+- Geçerli ve tekil çözüm üreten constraint solver.
+- 2026-09 ve 2026-11 takip sohbetlerindeki değişikliklerin tam sentezi.
+
+Geometri ve hücre üyelikleri makinece doğrulanabilir bir modelde tanımlanmadan puzzle generator veya tamamlanmış oyun durumu ilan edilmemelidir.
