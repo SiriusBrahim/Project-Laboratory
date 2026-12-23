@@ -116,3 +116,13 @@ Library ikili dosyaları bu committe GitHub'a kopyalanmadı; kaynak indekslerind
 - Şeytanın Gözyaşları — Yazarlık/seytanin-gozyaslari (2026-10-17; 1 sohbet; çekirdek cümleden psikolojik/felsefi novella taslağı).
 
 Bu grup mevcut proje klasörlerine ayrıntılı kaynak sentezi ekleyerek yedi belgeli arşiv standardını tamamladı. Kaynak önerileri kullanıcı kararlarından ayrı tutuldu; mevcut altı belge değiştirilmedi.
+
+
+## 2026-12-24 sekizinci grup — beş proje kaynak sentezi
+- Android Icon Pack — Uygulama/android-icon-pack (2025-01-02; 1 sohbet; ikon paketi fikri ve launcher entegrasyonu).
+- AR Görev Uygulaması — Uygulama/ar-gorev-uygulamasi (2025-01-29; 1 sohbet; yerel işletme, görev ödülü ve AR haritası).
+- Fiziksel Tetris / Pentomino + Soma Küpü — Uygulama/fiziksel-tetris (2025-06-08 manifest kaydı; ilişkili ayrıntılı fikir arşivi 2026-12-23).
+- Matematik İşlem Bulmacası — Uygulama/matematik-islem-bulmacasi (2025-03-13; 1 sohbet; oyun gereksinimleri ve puan/ilerleme sistemi).
+- Çocuklarla Barış Mümkün Mü? — Yazarlık/cocuklarla-baris-mumkun-mu (2025-10-18; 1 sohbet; yalnızca envanter düzeyinde kısa konsept bilgisi).
+
+Bu grup için beş projeye DETAILED_SOURCE_SYNTHESIS.md eklendi. Çocuklarla Barış Mümkün Mü kaydında tam sohbet metni mevcut proje kaynaklarında bulunmadığından sentez açıkça kapsam sınırlı tutuldu; eksik olay örgüsü uydurulmadı.

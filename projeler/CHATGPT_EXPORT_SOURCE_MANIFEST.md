@@ -262,3 +262,19 @@ Not: Library ikili dosyaları bu committe GitHub'a kopyalanmadı.
 - 2026-10-17 — Şeytanın Gözyaşları - Roman — 6ad32ee4-2c3c-83ed-9752-67e652d894bd
 
 Her kaynak 2025/2026 tarihli dışa aktarım sohbet JSON'undan incelendi. Bu beş klasördeki önceki altı belge korunmuş, yalnızca eksik DETAILED_SOURCE_SYNTHESIS.md eklendi.
+
+
+## 2026-12-24 — Sekizinci grup kaynak sohbetleri
+### Uygulama / Android Icon Pack
+- 2025-01-02 — Icon Pack Oluşturma — 677681b8-fc74-8011-8f6b-c66860a863f6
+### Uygulama / AR Destekli Görev Uygulaması
+- 2025-01-29 — AR Destekli Görev Uygulaması — 679a88bd-b038-8011-8e63-222d015db07c
+### Uygulama / Fiziksel Tetris / Pentomino + Soma Küpü
+- 2025-06-08 — Fiziksel Tetris Tasarımı — 68458e6e-ae0c-8011-bbb8-b922564c613d
+- İlişkili kaynak arşivi: 2026-12-23-pentomino-soma-kupu-kaynak-sohbet-arsivi.md
+### Uygulama / Matematik İşlem Bulmacası
+- 2025-03-13 — Matematik Bulmaca Tasarımı — 67d2fce5-12a4-8011-a008-1cc1d2c60497
+### Yazarlık / Çocuklarla Barış Mümkün Mü?
+- 2025-10-18 — Çocuklarla Barış Mümkün Mü — 68f42985-0c0c-8329-90b0-5ee52032ef06
+
+Not: Çocuklarla Barış Mümkün Mü için tam sohbet metni bu klasördeki kaynak indeksinde bulunmadığından sentez yalnızca mevcut kısa proje tanımıyla sınırlıdır; transkript ayrıntıları doğrulanmış değildir.
