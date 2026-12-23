@@ -1,8 +1,29 @@
-# ai yazar studyosu — Sonraki Adımlar
+# AI Yazar Stüdyosu — Sonraki Adımlar
 
-1. `sources/chatgpt-export-source-index.md` içindeki sohbetleri, `CHATGPT_EXPORT_SOURCE_MANIFEST.md` conversation ID’leriyle orijinal dışa aktarımda aç.
-2. Kaynak sohbetlerdeki ek dosya, görsel, kod ve kararları mevcut README özetiyle karşılaştır.
-3. Güncel GitHub deposu/yerel dosya varsa mevcut durumunu ayrıca doğrula.
-4. Doğrulanmış kararları `DECISIONS.md` içine, kronolojiyi `PROJECT_HISTORY.md` içine işle.
-5. Uygulama projelerinde test/build kanıtı; yazarlık projelerinde son metin/yayın dosyası ile doğrulama yap.
-6. Sonraki adımları somut dosya, test veya metin bölümü referanslarıyla güncelle.
+## 1. Güncel kaynak ağacını sabitle
+- ai-yazar-unified deposunun güncel ana dalını, teknoloji yığınını ve giriş noktalarını doğrula.
+- Eski HTML/React/Electron/Kotlin prototiplerini güncel PyQt6 çalışma ağacından ayır; yalnızca seçilen özellikleri taşı.
+- Kodda gömülü API anahtarlarını tara; geçerli olabilecek anahtarları iptal/yenile.
+
+## 2. Veri modelini ve iskeleti doğrula
+- Proje, fixture, plan, subplan, revision, output, provider config ve history varlıklarının şemasını netleştir.
+- JSON/JSONL autosave, atomik yazma, undo/redo ve crash recovery testlerini tanımla.
+- 01 Taslak, 02 Proje DNA, 03 Karakterler, 04 Dünya/Mekân için mevcut iskeleti doğrula; 05–09 fixture adlarını tahmin etmeden kaynak dosyadan tamamla.
+
+## 3. Pipeline
+- Her fixture için input → plan → generation → revision(s) → output(s) akışını kur.
+- Alt plan-output eşleştirmesi ve ana plan seçimini kalıcılaştır.
+- Sonraki fixture'a tekil/toplu aktarım ve manuel refresh davranışını test et.
+- Kullanıcının seçmediği AI önerilerini otomatik olarak kanonik proje verisine yazma.
+
+## 4. AI yönlendirme
+- Sağlayıcı/model ayarlarını fixture bazında tanımla.
+- Hızlı görevler ve uzun metin görevleri için farklı yönlendirme politikaları kur.
+- Timeout, rate-limit, kota, retry, fallback ve sağlayıcı hata raporlamasını test et.
+
+## 5. TTS ve yayınlanabilir çıktı
+- Voice Passport veri sözleşmesini tasarla; TTS entegrasyonunu kullanıcı istediği son aşamaya bırak.
+- Dışa aktarma, belge sürümü ve yayın öncesi doğrulama akışını ayrıca tanımla.
+
+## Kabul ölçütü
+Her fixture için veri kaybı olmadan autosave/undo, tekrarlanabilir AI üretimi, plan-output eşleştirmesi ve kontrollü aktarım kanıtlanmadan fixture tamamlandı sayılmamalıdır.
