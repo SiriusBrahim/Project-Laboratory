@@ -1,8 +1,15 @@
 # Kromatik Sudoku
 
-Kare taban ve dört üçgen yüzden oluşan piramit geometrisinde renk/damar kurallarıyla çalışan sudoku. Hücreler: merkez 1–81, üst 82–162, alt 163–243, sol 244–324, sağ 325–405; her hücrede geometri/konum/renk alanları. Nihai motor entegrasyonu doğrulanmadı.
+Dört büyük üçgen yüzün birleşerek tek mega üçgen oluşturduğu, 1–9 sayı seti, üçgen yönleri, renk bölgeleri ve damar/hat ilişkileri üzerine kurulu özgün mantık oyunu.
 
-## Kaynaklar
-[sources/chatgpt-export-source-index.md](sources/chatgpt-export-source-index.md)
+## Kaynak temelli durum
+Geliştirilmiş B konsepti seçildi. 36 hücre/4 yüz tasarım hedefi var; kesin koordinat, hücre paylaşımı ve constraint solver doğrulaması henüz yok. Final görsel talebi dışa aktarımda yanıtsız kalıyor.
 
-> Bu kayıt yalnızca dışa aktarım sohbetlerine dayanır. Güncel kod/dosya durumu ayrıca doğrulanmadıkça tamamlanmış kabul edilmez.
+## Kayıtlar
+- [Proje geçmişi](PROJECT_HISTORY.md)
+- [Güncel durum](CURRENT_STATUS.md)
+- [Kararlar](DECISIONS.md)
+- [Sonraki adımlar](NEXT_STEPS.md)
+- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+
+İlk 45 hücreli tasarım eski bir varyanttır; güncel karar 36 hücreli geliştirilmiş B'dir.

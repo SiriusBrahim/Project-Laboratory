@@ -1,9 +1,6 @@
-# tradingview bot — Kararlar
+# Kararlar ve Tasarım İlkeleri
 
-Bu ilk karar kaydı, `README.md` içinde özetlenen kullanıcı tercihleri ve kaynak sohbetlerde açıkça kabul edilen kararları temel alır.
+Playwright browser automation. LLM doğrudan tıklama üretmez; ScreenerPlan'a çevirir ve validator'dan geçirir. Filter Manifest whitelist. Risk Guard ve salt-okunur kullanım. CAPTCHA/anti-bot bypass yok. Provider abstraction, table reader, CSV/JSON export, scoring, reporting, scheduler, watchlist ve notification. Otomatik emir verme kapsam dışı.
 
-## Karar yönetimi
-1. Açık kullanıcı kararı, yalnızca asistan önerisi olan bir maddeden üstündür.
-2. Daha sonraki tarihli açık kullanıcı kararı, aynı konuya ilişkin önceki kararı güncelleyebilir.
-3. Kullanıcının kabul etmediği veya yalnızca öneri olarak kalan maddeler kesin karar sayılmaz.
-4. Çelişkiler çözülmediyse sessizce birleştirilmez; açık soru olarak tutulur.
+## Kanıt seviyesi
+Açık kullanıcı gereksinimleri, asistan önerileri ve sohbet içinde raporlanan testler kaynak sentezinde ayrı tutulmuştur. Öneriler kullanıcı tarafından onaylanmış/uygulanmış gibi yorumlanmamalıdır.

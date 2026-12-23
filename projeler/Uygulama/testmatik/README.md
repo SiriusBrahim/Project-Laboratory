@@ -1,8 +1,15 @@
 # Mobil Testmatik
 
-Seviye profiline göre KPSS/LGS veya ders bazlı soru bankaları, deneme ve soru çözme modları sunan Android uygulama fikri. 2026-05-24’te temel kullanıcı profili ve soru bankası kapsamı tanımlandı; kod/ilerleme doğrulanmadı.
+Seviye profili, sınav/ders bazlı soru bankaları, serbest deneme, sınav simülasyonu ve kişiselleştirilmiş gelişim akışları sunan Android eğitim uygulaması.
 
-## Kaynaklar
-[sources/chatgpt-export-source-index.md](sources/chatgpt-export-source-index.md)
+## Kaynak temelli durum
+Ürün tasarım taslağı. Sohbette Kotlin/Compose ve Room önerileri var; kod, build/test veya yayın bilgisi bulunmuyor.
 
-> Bu kayıt, dışa aktarımda görülen sohbetlere dayanır. Güncel kod/dosya durumu ayrıca doğrulanmadıkça tamamlanmış kabul edilmez.
+## Kayıtlar
+- [Proje geçmişi](PROJECT_HISTORY.md)
+- [Güncel durum](CURRENT_STATUS.md)
+- [Kararlar](DECISIONS.md)
+- [Sonraki adımlar](NEXT_STEPS.md)
+- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+
+Üçüncü Gelişim Modu, asistanın ürün farklılaştırıcı önerisidir; kullanıcı onayı/uygulaması ayrıca doğrulanmalıdır.

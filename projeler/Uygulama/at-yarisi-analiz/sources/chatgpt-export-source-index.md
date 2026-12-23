@@ -1,5 +1,10 @@
-# At Yarışı Analiz Programı — ChatGPT Dışa Aktarım Kaynakları
+# Kaynak Sohbet İndeksi — At Yarışı Analiz Programı
 
-- 2026-02-12 — At Yarışı Analiz Programı
+- Tarih: 2026-02-12
+- Kaynak dosya: `conversations-000.json`
+- Metin mesajı: 122
+- conversation_id:
+  - `698dc8e8-feb4-832f-ae94-5cf4ac78425c`
+- Ayrıntılı sentez: [DETAILED_SOURCE_SYNTHESIS.md](DETAILED_SOURCE_SYNTHESIS.md)
 
-Tam mesaj metinleri orijinal `conversations-000.json` ve `conversations-001.json` dosyalarında korunur. Bu dosya kaynak envanteridir; tam transkript değildir. Görsel/ses/video ekleri burada yeniden üretilmez.
+Bu indeks ham transkript değildir. Tam mesajlar orijinal dışa aktarım JSON dosyalarındadır; ekli ikili dosyalar metin dökümünde yer almayabilir.

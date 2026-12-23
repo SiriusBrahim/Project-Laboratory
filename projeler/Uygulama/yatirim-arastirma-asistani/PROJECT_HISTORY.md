@@ -1,8 +1,6 @@
-# yatirim arastirma asistani — Proje Geçmişi
+# Proje Geçmişi
 
-Bu ilk tarihçe kaydı, ChatGPT dışa aktarımındaki kaynak sohbetlerden oluşturulmuştur. Kronolojik sohbet listesi ve kaynak başlıkları `README.md` ile `sources/chatgpt-export-source-index.md` dosyalarında bulunur.
+Kullanıcı yatırım araştırma asistanı geliştirdiğini belirtti. Yanıt mevcut Orchestrator'ı fiyat, temel veri, makro ve haber toplayan; teknik sinyal/sentiment üreten ve skor bazlı sıralama yapan bir omurga olarak değerlendirdi. generate_ai_analysis yalnızca rapor yazıyor; karar ve konuşma katmanı eksik görüldü.
 
-## Kaynak sınırı
-- Yalnızca dışa aktarımda görülen konuşmalar tarihsel kaynak kabul edilmiştir.
-- Sohbet dışındaki kod, ek dosya, dağıtım veya yayın gelişmeleri tahmin edilmemiştir.
-- Tam kaynak sohbetlere `projeler/CHATGPT_EXPORT_SOURCE_MANIFEST.md` içindeki conversation ID ile dönülebilir.
+## Kaynak kapsamı
+- 69d4fdb5-d36c-832e-bca0-c026078e4ac9

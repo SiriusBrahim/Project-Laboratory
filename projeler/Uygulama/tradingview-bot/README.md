@@ -1,8 +1,15 @@
-# TradingView Bot
+# Sirius AI Market Scanner
 
-Doğal dille TradingView’de hisse arama, filtreleme ve tarayıcı etkileşimi yapması düşünülen bot. 2026-06-04’te kod örneği ve tam sürüm planı ele alındı; çalışan sistem doğrulanmadı. Salt okunur araştırma ile emir/işlem yetkisi ayrılmalı.
+Doğal dildeki piyasa tarama komutlarını doğrulanmış filtre planlarına dönüştüren, TradingView/provider üzerinden salt-okunur tarama yapıp sonuçları raporlayan AI araştırma asistanı.
 
-## Kaynaklar
-[sources/chatgpt-export-source-index.md](sources/chatgpt-export-source-index.md)
+## Kaynak temelli durum
+Full ürün ve mimari planı var; gerçek repo, çalışan browser agent veya entegrasyon testleri bu arşivde yok.
 
-> Bu kayıt, dışa aktarımda görülen sohbetlere dayanır. Güncel kod/dosya durumu ayrıca doğrulanmadıkça tamamlanmış kabul edilmez.
+## Kayıtlar
+- [Proje geçmişi](PROJECT_HISTORY.md)
+- [Güncel durum](CURRENT_STATUS.md)
+- [Kararlar](DECISIONS.md)
+- [Sonraki adımlar](NEXT_STEPS.md)
+- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+
+Önerilen nihai ürün adı: Sirius AI Market Scanner. Ürün araştırma asistanıdır; otomatik işlem botu olarak tanımlanmamıştır.

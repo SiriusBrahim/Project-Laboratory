@@ -1,9 +1,6 @@
-# at yarisi analiz — Kararlar
+# Kararlar ve Tasarım İlkeleri
 
-Bu ilk karar kaydı, `README.md` içinde özetlenen kullanıcı tercihleri ve kaynak sohbetlerde açıkça kabul edilen kararları temel alır.
+Önce atın kendi geçmiş performansı, sonra rakiplerine göre göreli performans. Tahmin anında mevcut olmayan sonuç alanları feature olamaz. Statik token saklanmaz. Artımlı/idempotent güncelleme, WAL, unique constraints, indeksler ve kalite kontrolleri gerekir. Ana hedef tahmin; kullanıcı ROI/bahis değil, tahmin odaklı sistem istedi. Zaman bazlı split ve leakage kontrolü zorunlu.
 
-## Karar yönetimi
-1. Açık kullanıcı kararı, yalnızca asistan önerisi olan bir maddeden üstündür.
-2. Daha sonraki tarihli açık kullanıcı kararı, aynı konuya ilişkin önceki kararı güncelleyebilir.
-3. Kullanıcının kabul etmediği veya yalnızca öneri olarak kalan maddeler kesin karar sayılmaz.
-4. Çelişkiler çözülmediyse sessizce birleştirilmez; açık soru olarak tutulur.
+## Kanıt seviyesi
+Açık kullanıcı gereksinimleri, asistan önerileri ve sohbet içinde raporlanan testler kaynak sentezinde ayrı tutulmuştur. Öneriler kullanıcı tarafından onaylanmış/uygulanmış gibi yorumlanmamalıdır.

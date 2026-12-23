@@ -1,8 +1,6 @@
-# kromatik sudoku — Mevcut Durum
+# Güncel Durum
 
-Bu klasör, ChatGPT dışa aktarımındaki proje konuşmalarına dayanarak oluşturulmuş başlangıç arşividir. Kaynak sohbetlerdeki son durum özeti `README.md` içindedir.
+Geliştirilmiş B konsepti seçildi. 36 hücre/4 yüz tasarım hedefi var; kesin koordinat, hücre paylaşımı ve constraint solver doğrulaması henüz yok. Final görsel talebi dışa aktarımda yanıtsız kalıyor.
 
-## Doğrulama sınırı
-- Güncel kod deposu, yerel dosyalar, yayın/dağıtım durumu ve son testler bu arşivleme işleminde bağımsız olarak doğrulanmadı.
-- Bu nedenle “tamamlandı”, “çalışıyor” veya “yayında” gibi durumlar yalnızca kaynak sohbetlerde açıkça doğrulanıyorsa kullanılmalıdır.
-- Belirsiz noktalar doğrulanana kadar açık kabul edilir.
+## Doğruluk notu
+Bu durum yalnızca dışa aktarım sohbetlerinde görülen bilgiye dayanır. Kod deposu, çalışan servis, dosya eki veya gerçek veritabanı bu raporla otomatik olarak doğrulanmış sayılmaz.

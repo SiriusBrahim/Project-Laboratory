@@ -1,8 +1,15 @@
 # At Yarışı Analiz Programı
 
-SQLite tabanlı yarış verileri, at performans özellikleri ve tahmin pipeline’ı. Artımlı güncelleme, WAL/indeksler, feature tablosu, QA ve relative performance ele alındı. Hedef bahis/ROI değil tahmin. Son canlı testte tek tahmin/tek sürpriz at çıktısı ve eksik koşu kapsamı bildirildi; QA açık.
+Geçmiş yarış verilerinden her atın kronolojik performans hafızasını oluşturan ve yaklaşan her koşu için kazanma olasılığı/sıralama tahmini üreten veri odaklı analiz sistemi.
 
-## Kaynaklar
-[sources/chatgpt-export-source-index.md](sources/chatgpt-export-source-index.md)
+## Kaynak temelli durum
+İleri seviye prototip; scraper, SQLite, feature engineering ve tahmin hattı üzerinde çok sayıda script/test konuşmada raporlandı. Kod, DB ve CSV bu arşivde olmadığı için bağımsız doğrulama yok.
 
-> Bu kayıt yalnızca dışa aktarım sohbetlerine dayanır. Güncel kod/dosya durumu ayrıca doğrulanmadıkça tamamlanmış kabul edilmez.
+## Kayıtlar
+- [Proje geçmişi](PROJECT_HISTORY.md)
+- [Güncel durum](CURRENT_STATUS.md)
+- [Kararlar](DECISIONS.md)
+- [Sonraki adımlar](NEXT_STEPS.md)
+- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+
+Kapsam: kaynak veri toplama, at/koşu veri modeli, tarihsel performans hafızası, feature engineering, tahmin ve doğrulama.

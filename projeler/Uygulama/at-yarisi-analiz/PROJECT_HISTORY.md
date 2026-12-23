@@ -1,8 +1,6 @@
-# at yarisi analiz — Proje Geçmişi
+# Proje Geçmişi
 
-Bu ilk tarihçe kaydı, ChatGPT dışa aktarımındaki kaynak sohbetlerden oluşturulmuştur. Kronolojik sohbet listesi ve kaynak başlıkları `README.md` ile `sources/chatgpt-export-source-index.md` dosyalarında bulunur.
+12 Şubat 2026'da 20 günlük geçmişle başlayan hedef 200 güne genişledi. Liderform JS sayfasında Playwright ve beş paralel browser denendi; network interception ile Next.js JSON endpoint'i keşfedildi. Sonuç ayrıntılarının ayrı servis ve auth gerektirdiği görüldü. Token manager, same-origin çağrı, JSON scraper, günlük artımlı güncelleme, veri temizleme, rolling features, race-relative features ve prediction pipeline geliştirildi. Kullanıcı son olarak CSV'ye göre SQL şeması istedi.
 
-## Kaynak sınırı
-- Yalnızca dışa aktarımda görülen konuşmalar tarihsel kaynak kabul edilmiştir.
-- Sohbet dışındaki kod, ek dosya, dağıtım veya yayın gelişmeleri tahmin edilmemiştir.
-- Tam kaynak sohbetlere `projeler/CHATGPT_EXPORT_SOURCE_MANIFEST.md` içindeki conversation ID ile dönülebilir.
+## Kaynak kapsamı
+- 698dc8e8-feb4-832f-ae94-5cf4ac78425c

@@ -1,8 +1,3 @@
-# kromatik sudoku — Sonraki Adımlar
+# Sonraki Adımlar
 
-1. `sources/chatgpt-export-source-index.md` içindeki sohbetleri, `CHATGPT_EXPORT_SOURCE_MANIFEST.md` conversation ID’leriyle orijinal dışa aktarımda aç.
-2. Kaynak sohbetlerdeki ek dosya, görsel, kod ve kararları mevcut README özetiyle karşılaştır.
-3. Güncel GitHub deposu/yerel dosya varsa mevcut durumunu ayrıca doğrula.
-4. Doğrulanmış kararları `DECISIONS.md` içine, kronolojiyi `PROJECT_HISTORY.md` içine işle.
-5. Uygulama projelerinde test/build kanıtı; yazarlık projelerinde son metin/yayın dosyası ile doğrulama yap.
-6. Sonraki adımları somut dosya, test veya metin bölümü referanslarıyla güncelle.
+36 benzersiz hücre için koordinat/ID tanımla. A/B/C/D yüz üyeliklerini ve ortak kenarları açıkça listele. H1 yatay, H2 sol çapraz, H3 sağ çapraz constraint setlerini tanımla. 1–9 setlerinin ortak hücrelerle tutarlılığını test et. Solver ile geçerli ve tekil çözüm kanıtla; sonra final görsel ve mobil UX.

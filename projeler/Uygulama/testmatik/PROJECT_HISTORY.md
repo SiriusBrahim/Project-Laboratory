@@ -1,8 +1,6 @@
-# testmatik — Proje Geçmişi
+# Proje Geçmişi
 
-Bu ilk tarihçe kaydı, ChatGPT dışa aktarımındaki kaynak sohbetlerden oluşturulmuştur. Kronolojik sohbet listesi ve kaynak başlıkları `README.md` ile `sources/chatgpt-export-source-index.md` dosyalarında bulunur.
+Kullanıcı Android mobil uygulama taslağını sundu: başlangıçta seviye profili, KPSS/LGS gibi sınav türü veya Matematik/Türkçe/Edebiyat gibi ders bazlı bankalar; deneme ve sınav modları. Yanıt soru bankası, çözüm ekranı, sonuç analizi, veri modeli ve gelişim/tekrar döngüsünü detaylandırdı.
 
-## Kaynak sınırı
-- Yalnızca dışa aktarımda görülen konuşmalar tarihsel kaynak kabul edilmiştir.
-- Sohbet dışındaki kod, ek dosya, dağıtım veya yayın gelişmeleri tahmin edilmemiştir.
-- Tam kaynak sohbetlere `projeler/CHATGPT_EXPORT_SOURCE_MANIFEST.md` içindeki conversation ID ile dönülebilir.
+## Kaynak kapsamı
+- 6a1349de-d7f8-83eb-ba21-70d37ff7f428

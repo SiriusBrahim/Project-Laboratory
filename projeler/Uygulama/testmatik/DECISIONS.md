@@ -1,9 +1,6 @@
-# testmatik — Kararlar
+# Kararlar ve Tasarım İlkeleri
 
-Bu ilk karar kaydı, `README.md` içinde özetlenen kullanıcı tercihleri ve kaynak sohbetlerde açıkça kabul edilen kararları temel alır.
+Soru bankası sınav/ders/konu/zorluk eksenlerinde filtrelenmeli. Deneme modu süre ve soru adedi sınırı olmadan çalışmalı; sınav modu sınırlandırılmış simülasyon. Gelişim modu zayıf konular ve yanlış tekrarına odaklanır. Soru kaydı ile banka/paket üyeliği ayrılmalı. Question, StudySession, AnswerRecord varlıkları önerildi. Seviye profili cevaplarla yaşayan profile dönüşmeli.
 
-## Karar yönetimi
-1. Açık kullanıcı kararı, yalnızca asistan önerisi olan bir maddeden üstündür.
-2. Daha sonraki tarihli açık kullanıcı kararı, aynı konuya ilişkin önceki kararı güncelleyebilir.
-3. Kullanıcının kabul etmediği veya yalnızca öneri olarak kalan maddeler kesin karar sayılmaz.
-4. Çelişkiler çözülmediyse sessizce birleştirilmez; açık soru olarak tutulur.
+## Kanıt seviyesi
+Açık kullanıcı gereksinimleri, asistan önerileri ve sohbet içinde raporlanan testler kaynak sentezinde ayrı tutulmuştur. Öneriler kullanıcı tarafından onaylanmış/uygulanmış gibi yorumlanmamalıdır.
