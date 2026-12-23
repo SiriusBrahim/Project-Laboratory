@@ -1,6 +1,9 @@
-# PDF → EPUB Dönüştürücü — ChatGPT Kaynak Envanteri
+# Kaynak Sohbet İndeksi — PDF → EPUB Dönüştürücü
 
-- 2026-01-25 — Web Uygulaması Tavsiyeleri (önceki dışa aktarım envanterinde listelenen kaynak sohbet; tam transkript bu dosyada bulunmaz).
-- 2026-12-23 — PDF → EPUB Dönüştürücü — Ayrıntılı proje geliştirme ve teknik karar arşivi: [tam kaynak arşiv](2026-12-23-pdf-epub-donusturucu-kaynak-sohbet-arsivi.md).
+- Tarih: 2026-01-25
+- Kaynak dosya: conversations-000.json
+- Mesaj sayısı: 16
+- conversation_id: 6976342f-6f94-8327-a98d-c8f1c5114afd
+- Ayrıntılı sentez: [DETAILED_SOURCE_SYNTHESIS.md](DETAILED_SOURCE_SYNTHESIS.md)
 
-Kaynak sohbet arşivleri `sources/` altında ayrı dosyalar olarak saklanır. Bu envanter, tam transkriptlerin yerine geçmez. Görsel/ses/video ekleri yeniden üretilmez.
+Bu indeks ham transkript değildir. Tam mesaj metni orijinal dışa aktarım JSON dosyasındadır; ekli dosyalar ayrıca doğrulanmalıdır.

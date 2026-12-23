@@ -1,8 +1,9 @@
-# celebrity score — Sonraki Adımlar
+# Sonraki Adımlar
 
-1. `sources/chatgpt-export-source-index.md` içindeki sohbetleri, `CHATGPT_EXPORT_SOURCE_MANIFEST.md` conversation ID’leriyle orijinal dışa aktarımda aç.
-2. Kaynak sohbetlerdeki ek dosya, görsel, kod ve kararları mevcut README özetiyle karşılaştır.
-3. Güncel GitHub deposu/yerel dosya varsa mevcut durumunu ayrıca doğrula.
-4. Doğrulanmış kararları `DECISIONS.md` içine, kronolojiyi `PROJECT_HISTORY.md` içine işle.
-5. Uygulama projelerinde test/build kanıtı; yazarlık projelerinde son metin/yayın dosyası ile doğrulama yap.
-6. Sonraki adımları somut dosya, test veya metin bölümü referanslarıyla güncelle.
+1. Skor taksonomisini ve matematiğini kesinleştir; ağırlık toplamı ve polarization rolünü düzelt.
+2. MVP için 100 ünlü ve 3 gösterge kapsamını onayla; kategorileri tanımla.
+3. Veri kaynaklarının API/ToS/lisans, güncelleme sıklığı ve ölçüm tanımını çıkar.
+4. Kullanıcı oylarında hesap güveni, rate limit, brigading ve bot tespitini tasarla.
+5. Bayesian/Wilson düzeltme, time decay ve confidence hesaplarını simüle et.
+6. Puan neden değişti ekranı ve itiraz sürecini tasarla.
+7. KVKK, kişilik hakları ve moderasyon riskini hukuki incelemeye sun.

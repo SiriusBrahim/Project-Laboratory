@@ -1,8 +1,6 @@
-# celebrity score — Proje Geçmişi
+# Proje Geçmişi
 
-Bu ilk tarihçe kaydı, ChatGPT dışa aktarımındaki kaynak sohbetlerden oluşturulmuştur. Kronolojik sohbet listesi ve kaynak başlıkları `README.md` ile `sources/chatgpt-export-source-index.md` dosyalarında bulunur.
+Kullanıcı Black Mirror/Nosedive esinli ünlü sevilirliği ve popülerliği puanlayan uygulama fikri sundu. Ayrıntılı ürün tarifinde skor boyutları, veri kaynakları, zaman ağırlığı, Nosedive mekanikleri, manipülasyon önlemleri, etik/hukuk ve üç fazlı yol haritası tanımlandı. Asistan, ağırlık toplamı ve tartışmalılık cezasındaki tutarsızlığı işaretleyip MVP'de tek genel puan yerine ayrı göstergeler önerdi.
 
-## Kaynak sınırı
-- Yalnızca dışa aktarımda görülen konuşmalar tarihsel kaynak kabul edilmiştir.
-- Sohbet dışındaki kod, ek dosya, dağıtım veya yayın gelişmeleri tahmin edilmemiştir.
-- Tam kaynak sohbetlere `projeler/CHATGPT_EXPORT_SOURCE_MANIFEST.md` içindeki conversation ID ile dönülebilir.
+## Kaynak
+- 2026-10-11 — 6acbbb95-9b38-83eb-96d1-5cc33cb14d2e

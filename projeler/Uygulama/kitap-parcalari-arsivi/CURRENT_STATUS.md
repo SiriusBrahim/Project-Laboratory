@@ -1,8 +1,6 @@
-# kitap parcalari arsivi — Mevcut Durum
+# Güncel Durum
 
-Bu klasör, ChatGPT dışa aktarımındaki proje konuşmalarına dayanarak oluşturulmuş başlangıç arşividir. Kaynak sohbetlerdeki son durum özeti `README.md` içindedir.
+Ayrıntılı ürün/mimari planı ve metadata katmanları tasarlandı. Python + PyQt6 masaüstü uygulaması önerildi; kod veya PDF koleksiyonu işlenmiş olarak doğrulanmadı.
 
-## Doğrulama sınırı
-- Güncel kod deposu, yerel dosyalar, yayın/dağıtım durumu ve son testler bu arşivleme işleminde bağımsız olarak doğrulanmadı.
-- Bu nedenle “tamamlandı”, “çalışıyor” veya “yayında” gibi durumlar yalnızca kaynak sohbetlerde açıkça doğrulanıyorsa kullanılmalıdır.
-- Belirsiz noktalar doğrulanana kadar açık kabul edilir.
+## Doğruluk sınırı
+Bu durum dışa aktarım sohbetlerinde görülen bilgilerle sınırlıdır. Repo, uygulama, veritabanı, dosya eki veya test sonucu ayrıca doğrulanmadıkça tamamlanmış kabul edilmez.

@@ -1,18 +1,16 @@
 # PDF → EPUB Dönüştürücü
 
-Python/Flask tabanlı, PDF dosyalarını EPUB'a dönüştürmeyi hedefleyen web uygulaması. Kaynak sohbetlerde PDF metin çıkarma, OCR fallback, HTML temizleme, bölüm tespiti, arka plan job yönetimi ve ZIP indirme akışı tanımlanmıştır.
+PDF kitaplarını OCR ve metin temizleme desteğiyle, e-kitap okuyucularında profesyonel tipografi ve semantik bölüm yapısıyla görüntülenen EPUB dosyalarına dönüştüren web uygulaması.
 
-## Proje kapsamı
-- Mevcut ana kullanım: PDF → EPUB.
-- Uzun vadeli hedef: ortak normalize belge modeli üzerinden birden fazla giriş/çıkış formatını desteklemek.
-- Kalite hedefleri: profesyonel EPUB tipografisi, doğru bölüm/paragraf yapısı, Türkçe karakterler, OCR ve çoklu PDF desteği.
+## Kaynak temelli durum
+Flask/Python uygulaması ve app.py incelenmiş; OCR fallback ve metin işleme yaklaşımı tarif edilmiş. EPUB üretim katmanının profesyonelleştirilmesi için epub_builder.py taslağı hazırlanmış/önerilmiş; entegrasyon ve test doğrulanmamış.
 
-## Öncelikli açık sorun
-Yan yana iki kitap sayfası içeren PDF'lerde EPUB çıktısında sayfa başlangıçlarında görülen anlamsız karakterlerin kaynağı henüz bulunmamıştır. Önceki iki genel metin temizleme denemesi sorunu çözmemiştir. Ham PDF metni, blok/koordinat verisi ve OCR çıktısı karşılaştırılmadan yeni temizleme kuralı eklenmemelidir.
+## Belgeler
+- [Proje geçmişi](PROJECT_HISTORY.md)
+- [Güncel durum](CURRENT_STATUS.md)
+- [Kararlar](DECISIONS.md)
+- [Sonraki adımlar](NEXT_STEPS.md)
+- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+- [Kaynak sohbet indeksi](sources/chatgpt-export-source-index.md)
 
-## Kaynaklar
-- [ChatGPT dışa aktarım kaynak envanteri](sources/chatgpt-export-source-index.md)
-- [23.12.2026 ayrıntılı kaynak sohbet arşivi](sources/2026-12-23-pdf-epub-donusturucu-kaynak-sohbet-arsivi.md)
-
-## Durum notu
-Bu klasör proje arşividir; güncel kod deposu veya yerel çalışma ağacı bu işlem sırasında doğrulanmamıştır. Kaynak sohbetlerde mevcut olduğu belirtilen özellikler, güncel sürümde çalıştıkları anlamına gelmez.
+Bu klasörde ayrıca 23.12.2026 tarihli ayrıntılı kaynak sohbet arşivi bulunmaktadır. Bu sentez, 25.01.2026 tarihli dışa aktarım kaynağını ve mevcut teknik arşivi birlikte referanslar.

@@ -1,8 +1,6 @@
-# celebrity score — Mevcut Durum
+# Güncel Durum
 
-Bu klasör, ChatGPT dışa aktarımındaki proje konuşmalarına dayanarak oluşturulmuş başlangıç arşividir. Kaynak sohbetlerdeki son durum özeti `README.md` içindedir.
+Kapsamlı ürün tarifi ve puanlama önerileri mevcut. MVP tasarımı var; uygulama, veri sağlayıcı entegrasyonu ve canlı skor doğrulanmadı.
 
-## Doğrulama sınırı
-- Güncel kod deposu, yerel dosyalar, yayın/dağıtım durumu ve son testler bu arşivleme işleminde bağımsız olarak doğrulanmadı.
-- Bu nedenle “tamamlandı”, “çalışıyor” veya “yayında” gibi durumlar yalnızca kaynak sohbetlerde açıkça doğrulanıyorsa kullanılmalıdır.
-- Belirsiz noktalar doğrulanana kadar açık kabul edilir.
+## Doğruluk sınırı
+Bu durum dışa aktarım sohbetlerinde görülen bilgilerle sınırlıdır. Repo, uygulama, veritabanı, dosya eki veya test sonucu ayrıca doğrulanmadıkça tamamlanmış kabul edilmez.

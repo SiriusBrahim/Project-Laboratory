@@ -1,9 +1,9 @@
-# vortex drift 313 — Kararlar
+# Kararlar ve Tasarım İlkeleri
 
-Bu ilk karar kaydı, `README.md` içinde özetlenen kullanıcı tercihleri ve kaynak sohbetlerde açıkça kabul edilen kararları temel alır.
+- Oyun tasarımı 2D Android arcade olarak tarif edildi; menüde 3D hisli neon otoyol atmosferi istenmesi tam 3D oynanış kararı değildir.
+- Godot 4 + GDScript, Android 8+, dikey portrait, 60 FPS ve tek parmak/swipe/tap önerildi; uygulanmış karar olarak doğrulanmadı.
+- Core loop: run → risk al → near miss → combo → hız/müzik/VFX artışı → zincir bozulursa run biter.
+- Faz/renk sistemi, ritim penceresi, enerji, combo ve ileride Flow Director derinlik katmanlarıdır.
 
-## Karar yönetimi
-1. Açık kullanıcı kararı, yalnızca asistan önerisi olan bir maddeden üstündür.
-2. Daha sonraki tarihli açık kullanıcı kararı, aynı konuya ilişkin önceki kararı güncelleyebilir.
-3. Kullanıcının kabul etmediği veya yalnızca öneri olarak kalan maddeler kesin karar sayılmaz.
-4. Çelişkiler çözülmediyse sessizce birleştirilmez; açık soru olarak tutulur.
+## Kanıt ayrımı
+Kullanıcı gereksinimleri, asistan önerileri ve sohbet içinde bildirilen durumlar ayrıntılı sentezde ayrıştırılmıştır. Öneri, uygulanmış karar olarak yorumlanmamalıdır.

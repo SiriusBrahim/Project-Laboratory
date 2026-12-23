@@ -1,5 +1,9 @@
-# Kitap Parçaları Arşivleme Uygulaması — ChatGPT Dışa Aktarım Kaynakları
+# Kaynak Sohbet İndeksi — Kitap Parçaları Arşivleme Uygulaması
 
-- 2026-10-23 — Uygulama Planı
+- Tarih: 2026-10-23
+- Kaynak dosya: conversations-000.json
+- Mesaj sayısı: 8
+- conversation_id: 6adbcbee-3564-83ed-b981-e7223a50cb79
+- Ayrıntılı sentez: [DETAILED_SOURCE_SYNTHESIS.md](DETAILED_SOURCE_SYNTHESIS.md)
 
-Tam mesaj metinleri orijinal `conversations-000.json` ve `conversations-001.json` dosyalarında korunur. Bu dosya kaynak envanteridir; tam transkript değildir. Görsel/ses/video ekleri burada yeniden üretilmez.
+Bu indeks ham transkript değildir. Tam mesaj metni orijinal dışa aktarım JSON dosyasındadır; ekli dosyalar ayrıca doğrulanmalıdır.

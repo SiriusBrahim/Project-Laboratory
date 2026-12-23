@@ -1,9 +1,11 @@
-# kitap parcalari arsivi — Kararlar
+# Kararlar ve Tasarım İlkeleri
 
-Bu ilk karar kaydı, `README.md` içinde özetlenen kullanıcı tercihleri ve kaynak sohbetlerde açıkça kabul edilen kararları temel alır.
+- Hedef yalnızca PDF metadata'sı çıkarmak değil; metnin içeriğini, kavramlarını, atmosferini ve diğer metinlerle ilişkisini tanımlamak.
+- Teknik alanlar: dosya adı/yolu, boyut, sayfa sayısı, karakter/kelime sayısı, PDF metadata, text-vs-scan/OCR gereksinimi.
+- Anlamsal alanlar: tür/alt tür, anlatım biçimi, bakış açısı, kişiler/yerler/tarihsel olaylar, soyut kavramlar ve temalar.
+- Python + PyQt6 masaüstü, yerel dosyalar, ileride vektör indeks ve LLM sağlayıcısı önerildi.
+- İlişki keşfi benzer parçalar, ortak kavramlar ve karşıt fikir adaylarını bulmalı.
+- CineTrack'e aktarım, film ilişkileri için ayrı uyarlamadır; kitap PDF arşivinin CineTrack'e taşınması değildir.
 
-## Karar yönetimi
-1. Açık kullanıcı kararı, yalnızca asistan önerisi olan bir maddeden üstündür.
-2. Daha sonraki tarihli açık kullanıcı kararı, aynı konuya ilişkin önceki kararı güncelleyebilir.
-3. Kullanıcının kabul etmediği veya yalnızca öneri olarak kalan maddeler kesin karar sayılmaz.
-4. Çelişkiler çözülmediyse sessizce birleştirilmez; açık soru olarak tutulur.
+## Kanıt ayrımı
+Kullanıcı gereksinimleri, asistan önerileri ve sohbet içinde bildirilen durumlar ayrıntılı sentezde ayrıştırılmıştır. Öneri, uygulanmış karar olarak yorumlanmamalıdır.

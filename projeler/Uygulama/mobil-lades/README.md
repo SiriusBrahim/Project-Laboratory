@@ -1,8 +1,16 @@
 # Mobil Lades Oyunu
 
-Geleneksel lades oyununu dikkat/hafıza üzerinden iki oyunculu mobil deneyime dönüştürme fikri. 2026-03-19’da oyun fikri ve çok oyunculu mekanikler konuşuldu; kod doğrulanmadı.
+Geleneksel ladesin dalgınlık, psikolojik pusu, blöf ve sosyal etkileşim mekaniklerini iki oyunculu mobil oyuna dönüştürme fikri.
 
-## Kaynaklar
-[sources/chatgpt-export-source-index.md](sources/chatgpt-export-source-index.md)
+## Kaynak temelli durum
+Konsept ve oyun döngüsü önerileri var. Asenkron-hibrit model öne çıkıyor; backend, uygulama kodu ve test doğrulanmadı.
 
-> Bu kayıt, dışa aktarımda görülen sohbetlere dayanır. Güncel kod/dosya durumu ayrıca doğrulanmadıkça tamamlanmış kabul edilmez.
+## Belgeler
+- [Proje geçmişi](PROJECT_HISTORY.md)
+- [Güncel durum](CURRENT_STATUS.md)
+- [Kararlar](DECISIONS.md)
+- [Sonraki adımlar](NEXT_STEPS.md)
+- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+- [Kaynak sohbet indeksi](sources/chatgpt-export-source-index.md)
+
+LADES: Shadow Trap asistanın önerdiği geçici konsept adıdır; kullanıcı tarafından kesin ürün adı olarak onaylanmış değildir.

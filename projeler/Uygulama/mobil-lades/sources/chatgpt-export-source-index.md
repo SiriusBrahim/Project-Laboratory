@@ -1,5 +1,9 @@
-# Mobil Lades Oyunu — ChatGPT Dışa Aktarım Kaynakları
+# Kaynak Sohbet İndeksi — Mobil Lades Oyunu
 
-- 2026-03-19 — Mobil Lades Oyunu Tasarımı
+- Tarih: 2026-03-19
+- Kaynak dosya: conversations-000.json
+- Mesaj sayısı: 4
+- conversation_id: 69bc18ce-04e4-8330-8123-02a8b315960a
+- Ayrıntılı sentez: [DETAILED_SOURCE_SYNTHESIS.md](DETAILED_SOURCE_SYNTHESIS.md)
 
-Tam mesaj metinleri orijinal `conversations-000.json` ve `conversations-001.json` dosyalarında korunur. Bu dosya kaynak envanteridir; tam transkript değildir. Görsel/ses/video ekleri burada yeniden üretilmez.
+Bu indeks ham transkript değildir. Tam mesaj metni orijinal dışa aktarım JSON dosyasındadır; ekli dosyalar ayrıca doğrulanmalıdır.

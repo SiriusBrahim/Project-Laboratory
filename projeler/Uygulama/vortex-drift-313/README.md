@@ -1,8 +1,16 @@
 # Vortex Drift 313
 
-Taslak dosyalardan geliştirilecek Android oyunu; menü ve 3D hisli görsel tasarım planı. 2026-05-23’te yapım planı istendi; çalışan oyun kodu doğrulanmadı.
+Android için 2D neon-arcade / endless runner. Near miss, faz/renk değişimi, combo ve ritmik hızlanma ile oyuncuda flow state üretmeyi hedefler.
 
-## Kaynaklar
-[sources/chatgpt-export-source-index.md](sources/chatgpt-export-source-index.md)
+## Kaynak temelli durum
+Kaynak sohbet ayrıntılı yapım planı ve yazılı ana menü tasarımı içeriyor. Godot 4 önerilmiş; kod veya çalışan Android build doğrulanmıyor.
 
-> Bu kayıt, dışa aktarımda görülen sohbetlere dayanır. Güncel kod/dosya durumu ayrıca doğrulanmadıkça tamamlanmış kabul edilmez.
+## Belgeler
+- [Proje geçmişi](PROJECT_HISTORY.md)
+- [Güncel durum](CURRENT_STATUS.md)
+- [Kararlar](DECISIONS.md)
+- [Sonraki adımlar](NEXT_STEPS.md)
+- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+- [Kaynak sohbet indeksi](sources/chatgpt-export-source-index.md)
+
+Vortex Drift için kullanıcı kod değil yapım planı istedi. Menü 3D hisli olabilir; oynanış 2D mobil arcade olarak tarif edilmiştir.

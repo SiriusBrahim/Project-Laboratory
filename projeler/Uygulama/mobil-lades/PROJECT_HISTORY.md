@@ -1,8 +1,6 @@
-# mobil lades — Proje Geçmişi
+# Proje Geçmişi
 
-Bu ilk tarihçe kaydı, ChatGPT dışa aktarımındaki kaynak sohbetlerden oluşturulmuştur. Kronolojik sohbet listesi ve kaynak başlıkları `README.md` ile `sources/chatgpt-export-source-index.md` dosyalarında bulunur.
+Kullanıcı gerçek ladesin temel kuralını anlattı: bir taraf diğerine bir şey aldırmaya çalışır; alan kişi aklımda demezse karşı taraf lades diyerek puan alır; genellikle üç lades kazanır. Asistan gerçek zamanlı, asenkron ve AI rakipli modelleri sundu; ardından bunları LADES: Shadow Trap adlı hibrit öneride birleştirdi.
 
-## Kaynak sınırı
-- Yalnızca dışa aktarımda görülen konuşmalar tarihsel kaynak kabul edilmiştir.
-- Sohbet dışındaki kod, ek dosya, dağıtım veya yayın gelişmeleri tahmin edilmemiştir.
-- Tam kaynak sohbetlere `projeler/CHATGPT_EXPORT_SOURCE_MANIFEST.md` içindeki conversation ID ile dönülebilir.
+## Kaynak
+- 2026-03-19 — 69bc18ce-04e4-8330-8123-02a8b315960a

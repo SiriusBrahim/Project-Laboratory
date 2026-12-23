@@ -1,8 +1,8 @@
-# vortex drift 313 — Sonraki Adımlar
+# Sonraki Adımlar
 
-1. `sources/chatgpt-export-source-index.md` içindeki sohbetleri, `CHATGPT_EXPORT_SOURCE_MANIFEST.md` conversation ID’leriyle orijinal dışa aktarımda aç.
-2. Kaynak sohbetlerdeki ek dosya, görsel, kod ve kararları mevcut README özetiyle karşılaştır.
-3. Güncel GitHub deposu/yerel dosya varsa mevcut durumunu ayrıca doğrula.
-4. Doğrulanmış kararları `DECISIONS.md` içine, kronolojiyi `PROJECT_HISTORY.md` içine işle.
-5. Uygulama projelerinde test/build kanıtı; yazarlık projelerinde son metin/yayın dosyası ile doğrulama yap.
-6. Sonraki adımları somut dosya, test veya metin bölümü referanslarıyla güncelle.
+1. Taslak PDF'leri ve güncel Android repo/build'i karşılaştır.
+2. Core loop ve input hissi için oynanabilir prototipi doğrula.
+3. Near-miss mesafesi, combo, faz değişimi ve zorluk eğrisi için sayısal tasarım çıkar.
+4. Menü bilgi mimarisi ve navigasyon akışını kesinleştir.
+5. Android performansı, ekran oranları, local save ve leaderboard kararlarını test et.
+6. Diğer Vortex belgelerindeki skor-ekonomi mekaniklerini ayrı kaynak ve sürüm olarak eşleştir.

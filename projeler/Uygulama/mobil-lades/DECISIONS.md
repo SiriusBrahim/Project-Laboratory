@@ -1,9 +1,11 @@
-# mobil lades — Kararlar
+# Kararlar ve Tasarım İlkeleri
 
-Bu ilk karar kaydı, `README.md` içinde özetlenen kullanıcı tercihleri ve kaynak sohbetlerde açıkça kabul edilen kararları temel alır.
+- Oyunun özü refleks testinden ziyade dalgınlık + psikolojik pusu + sosyal etkileşimdir.
+- Asenkron ilerleyiş ana omurga; gerçek zamanlı mikro anlar ve mini oyunlar destek katmanı olabilir.
+- Oyuncular gizli tuzaklar ve fake aksiyonlar seçer; hediye, mesaj, link, popup ve sanal obje etkileşimleri tuzak olabilir.
+- AKLIMDA eylemi adil ve erişilebilir olmalı.
+- 3 LADES kazanma eşiği korunur.
+- Gerçek ödül/para yalnızca fikir olarak ve yasal çerçeve uyarısıyla anıldı.
 
-## Karar yönetimi
-1. Açık kullanıcı kararı, yalnızca asistan önerisi olan bir maddeden üstündür.
-2. Daha sonraki tarihli açık kullanıcı kararı, aynı konuya ilişkin önceki kararı güncelleyebilir.
-3. Kullanıcının kabul etmediği veya yalnızca öneri olarak kalan maddeler kesin karar sayılmaz.
-4. Çelişkiler çözülmediyse sessizce birleştirilmez; açık soru olarak tutulur.
+## Kanıt ayrımı
+Kullanıcı gereksinimleri, asistan önerileri ve sohbet içinde bildirilen durumlar ayrıntılı sentezde ayrıştırılmıştır. Öneri, uygulanmış karar olarak yorumlanmamalıdır.

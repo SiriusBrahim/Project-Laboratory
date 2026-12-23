@@ -69,3 +69,21 @@ Kaynak indeksleri tam transkript değildir. Tam mesaj metinleri orijinal dışa 
 - Ücretsiz görev limitleri (10) — 2026-12-16 — `6b21d6a8-1844-83ed-b183-77b7fd1e8cd5` — çapraz bağlam; proje üyeliği kesin değil
 - Eserleri Yazımda Geliştir — 2026-12-16 — `6b22eb22-a7c4-83eb-a439-7b456eec99a7` — çapraz yazarlık bağlamı
 - Otomasyonları Hatırlama — 2026-12-21 — `6b298c02-3c00-83eb-a975-b456cc00063a` — çapraz bağlam; proje üyeliği kesin değil
+
+
+## Kullanıcı talimatıyla arşiv dışında bırakılan sohbetler
+Aşağıdaki sohbetler proje envanterine ve proje kaynak indekslerine alınmayacaktır.
+
+### YouTube kanal / niş çalışmaları
+- 2025-06-17 — YouTube Kanalı Rehberi — 6850bb35-0ec0-8011-8c75-de41d338b387
+- 2026-10-06 — YouTube Nişleri Sıralaması — 6ac4d125-bdfc-83eb-a2ab-bae5d1e0163f
+
+### Suno ve şarkı / söz düzenleme çalışmaları
+- 2026-01-09 — Shakira Şarkı — 6961615a-05c8-8325-9f76-493f93cb73c0
+- 2026-01-12 — Hüzünlü şarkı promtu — 69648868-5ac0-8332-936b-b13e1e7a07c0
+- 2026-04-10 — Şarkı Sözleri Düzenleme — 69d9706c-1520-8330-87b9-05ee0f1b16f8
+- 2026-11-15 — Şarkı Sözlerini Güçlendir (1) — 6afa37d1-408c-83ed-ad65-392aea32764e
+- 2026-11-29 — Suno Ağıt Güçlendirme — 6b0c3a65-37a0-83eb-849e-902a72ffa48a
+- 2026-12-03 — Türkçe Şarkı Düzenleme — 6b11bdcc-84d8-83eb-ab85-d25c3e2a82e1
+
+Cheri cheri Lady - Roman (694edf64-2e1c-8329-aa07-f64543389cd9) müzikten esinlenen bir yazarlık projesidir; Suno/şarkı sözü düzenleme sohbetlerinden ayrı tutulur.

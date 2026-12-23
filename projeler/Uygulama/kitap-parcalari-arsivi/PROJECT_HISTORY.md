@@ -1,8 +1,6 @@
-# kitap parcalari arsivi — Proje Geçmişi
+# Proje Geçmişi
 
-Bu ilk tarihçe kaydı, ChatGPT dışa aktarımındaki kaynak sohbetlerden oluşturulmuştur. Kronolojik sohbet listesi ve kaynak başlıkları `README.md` ile `sources/chatgpt-export-source-index.md` dosyalarında bulunur.
+Kullanıcı e-posta arşivinden indirdiği yaklaşık 1000 PDF kitap parçasını tanımlamak ve aramak için program istedi. Önce teknik metadata alanları, ardından anlamsal kimlik, analiz motoru ve ilişki keşfi tasarlandı. Kullanıcı ilişki keşfi haritasının CineTrack'e uyarlanmasını ve ilgili CineTrack sohbetine aktarılmasını istedi.
 
-## Kaynak sınırı
-- Yalnızca dışa aktarımda görülen konuşmalar tarihsel kaynak kabul edilmiştir.
-- Sohbet dışındaki kod, ek dosya, dağıtım veya yayın gelişmeleri tahmin edilmemiştir.
-- Tam kaynak sohbetlere `projeler/CHATGPT_EXPORT_SOURCE_MANIFEST.md` içindeki conversation ID ile dönülebilir.
+## Kaynak
+- 2026-10-23 — 6adbcbee-3564-83ed-b981-e7223a50cb79

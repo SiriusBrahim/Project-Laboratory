@@ -1,5 +1,9 @@
-# Celebrity Score / Public Pulse — ChatGPT Dışa Aktarım Kaynakları
+# Kaynak Sohbet İndeksi — Celebrity Score / Public Pulse
 
-- 2026-10-11 — Skorlama Tavsiyeleri
+- Tarih: 2026-10-11
+- Kaynak dosya: conversations-000.json
+- Mesaj sayısı: 8
+- conversation_id: 6acbbb95-9b38-83eb-96d1-5cc33cb14d2e
+- Ayrıntılı sentez: [DETAILED_SOURCE_SYNTHESIS.md](DETAILED_SOURCE_SYNTHESIS.md)
 
-Tam mesaj metinleri orijinal `conversations-000.json` ve `conversations-001.json` dosyalarında korunur. Bu dosya kaynak envanteridir; tam transkript değildir. Görsel/ses/video ekleri burada yeniden üretilmez.
+Bu indeks ham transkript değildir. Tam mesaj metni orijinal dışa aktarım JSON dosyasındadır; ekli dosyalar ayrıca doğrulanmalıdır.
