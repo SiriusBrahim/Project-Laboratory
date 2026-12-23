@@ -248,3 +248,17 @@ Not: Ek dosyalar Library kaynakları olarak indekslendi; bu committe ikili dosya
 ### Yazarlık / Son Kitap
 - 2026-02-12 — Distopik Kitap Arşivi — 698db6ea-fd74-8332-84a9-98a7488a36a7
 Not: Library ikili dosyaları bu committe GitHub'a kopyalanmadı.
+
+## 2026-12-24 — Yedinci grup kaynak sohbetleri
+### Yazarlık / Tanrı ile Diyalog
+- 2025-06-04 — Tanrı ile Diyalog — 68402186-f284-8011-aab6-d8b01ba1e20c
+### Uygulama / Men Rabbüke
+- 2026-03-14 — Men Rabbüke Kısa Film — 69b57ee9-a494-832e-b52b-c5187d8c09ea
+### Yazarlık / Sirius Atlantis / Sirius Antika
+- 2026-07-01 — Sirius Atlantis Antika Roman — 6a445af3-0fb8-83eb-9de0-0ac0b94da1c7
+### Yazarlık / Bir Günlüğüne İnsan Olsaydın?
+- 2026-11-14 — İnsan Olma Hayali — 6af8b46c-9164-83ed-85ad-aedf867de34a
+### Yazarlık / Şeytanın Gözyaşları
+- 2026-10-17 — Şeytanın Gözyaşları - Roman — 6ad32ee4-2c3c-83ed-9752-67e652d894bd
+
+Her kaynak 2025/2026 tarihli dışa aktarım sohbet JSON'undan incelendi. Bu beş klasördeki önceki altı belge korunmuş, yalnızca eksik DETAILED_SOURCE_SYNTHESIS.md eklendi.
