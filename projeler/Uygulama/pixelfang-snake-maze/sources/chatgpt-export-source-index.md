@@ -1,12 +1,12 @@
 # Pixelfang: Snake Maze — Kaynak İndeksi
 
 ## Doğrudan sohbetler
-- 2026-11-09 — Oyun İnceleme Raporu — `6af200d2-d448-83eb-9af5-37d2f0db9ae1` — 67 mesaj.
-- 2026-11-29 — Pixelfang geliştirme ve Android test kontrolü (10) — `6b0c29bf-34c0-83ed-885a-f74dbf911c8f` — 24 mesaj.
+- 2026-11-09 — Oyun İnceleme Raporu — 6af200d2-d448-83eb-9af5-37d2f0db9ae1 — 67 mesaj.
+- 2026-11-29 — Pixelfang geliştirme ve Android test kontrolü (10) — 6b0c29bf-34c0-83ed-885a-f74dbf911c8f — 24 mesaj.
 
 ## Library kaynak ekleri
-- `https___github.com_SiriusBrahim_PixelFang-Snake-Ma.pdf` — 30 sayfa, 1,232,758 byte; PR #7 ve önceki PR'ların teknik denetimi, test/CI kanıtları ve P0–P5 yol haritası. Library: `libfile_9ed02ae2f10081919e750a8232376a7b`.
-- `Klasik ve Modern Yılan Oyunu Temaları.png` — 1,684,055 byte; klasik/modern ana menü ve oynanış ekranlarının karşılaştırmalı görseli. Library: `libfile_6ad0ac04fce48191b8b81c3b5e43d39f`.
-- `PixelFang: Klasik ve Modern Temalar.png` — 1,893,833 byte; ikinci tema karşılaştırma görseli. Library: `libfile_bc420c7accd481919777fe45fccfb06f`.
+- https___github.com_SiriusBrahim_PixelFang-Snake-Ma.pdf — 30 sayfa, 1,232,758 byte; PR #7 ve önceki PR'ların teknik denetimi, test/CI kanıtları ve P0–P5 yol haritası. Library: libfile_9ed02ae2f10081919e750a8232376a7b.
+- Klasik ve Modern Yılan Oyunu Temaları.png — 1,684,055 byte, 1224×1285; klasik/modern ana menü ve oynanış ekranlarının karşılaştırmalı görseli. Library: libfile_6ad0ac04fce48191b8b81c3b5e43d39f.
+- PixelFang: Klasik ve Modern Temalar.png — 1,893,833 byte, 1536×1024; ikinci tema karşılaştırma görseli. Library: libfile_bc420c7accd481919777fe45fccfb06f.
 
-Bu üç ikili kaynak Library'de doğrulandı; GitHub'a binary olarak aktarılmadı. Bu nedenle proje klasöründe kaynak dosyalarının kendileri bulunmuyor; yalnızca bu indeks ve sentez, kaynakların varlığını/provenansını belgeliyor.
+Bu üç ikili kaynak Library'de doğrulandı ve bu düzeltme turunda binary dosyaları çalışma alanına materialize edildi. GitHub'a binary olarak aktarılmadılar. Bu nedenle proje klasöründe kaynak dosyalarının kendileri bulunmuyor; yalnızca bu indeks ve sentez, kaynakların varlığını/provenansını belgeliyor.
