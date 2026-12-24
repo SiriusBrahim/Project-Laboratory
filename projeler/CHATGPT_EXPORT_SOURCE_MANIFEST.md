@@ -498,3 +498,12 @@ Aşağıdaki üç sohbetin aynı fiziksel kafe/mekân tasarımının ardışık 
 - 2026-06-15 — Görsel Düzenleme Talebi — `6a304525-f0ac-83eb-9d48-cb529f3ebe3c`: kişisel fotoğrafın profesyonel portreye dönüştürülmesi; cilt/saç, kıyafet, ayakkabı, ofis/stüdyo arka planı ve ışık düzenleme talebi. Bir fotoğraf eki (1868×4000) mevcut.
 
 Görsel ekleri bu kaynak incelemesinde dosya olarak GitHub'a aktarılmadı. Bu yedi sohbetin hiçbiri mevcut yazarlık/uygulama proje klasörlerine eşlenmedi.
+
+
+## 2026-12-24 — Kullanıcı talimatıyla fiziksel proje kategorisi açılması
+Önceki yirmi birinci grup kaydında taksonomi dışı bırakılan **Doğal Kafe / Bahçe & Lezzet** projesi, kullanıcının fiziksel projeler için ayrı klasör oluşturulmasına izin vermesi üzerine projeler/Fiziksel/dogal-kafe-bahce-lezzet/ altına alındı. Kaynak sohbetleri:
+- 2026-05-03 — Kafe-Havuz Projesi Görselleştirmesi — 69f7b85b-d5dc-83eb-8395-e34fe3abe282
+- 2026-05-04 — Konteyner Kafe Tasarımı — 69f8c754-592c-83eb-930d-26be75bd08b0
+- 2026-05-04 — Kafe-Proje Çizimi Talebi — 69f8d338-c820-83eb-a3e0-8169913fa992
+
+Kaynak JSON'unda 6 görsel eki metadata'sı bulunur. İki ek bu çalışma ortamında materialize edildi, ancak hiçbiri GitHub'a yüklenmedi; kalan dört ek bu oturumda çözümlenemedi. Durum proje kaynak indeksinde ve sources/images/IMAGE_ASSETS_PENDING.md içinde kayıtlıdır. Önceki grup 21 karar notu, bu kullanıcı talimatıyla güncellenmiştir.

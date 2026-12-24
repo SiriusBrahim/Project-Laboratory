@@ -259,3 +259,12 @@ Tanrı ile Diyalog klasörünün yedi standart belgesi yeni çapraz kaynağı ve
 Proje çiziminde çözülmemiş kaynak tutarsızlıkları: 1 dönüm bilgisi ile kenar uzunluklarının geometrik ilişkisi doğrulanmadı; asistan yanıtları havuz sayısı, konteyner alanı ve pergola ölçülerinde farklı taslaklar verdi; 40×26 dikdörtgen varsayımı gerçek asimetrik parseli kanıtlamıyor. `kafe_proje_plan.dxf` bağlantısı sohbet metninde yer alıyor, ancak dosya içeriği exportta bulunmadığı ve GitHub'a yüklenmediği için dosyanın varlığı/çizim doğruluğu doğrulanmış sayılmadı. Kaynaklarda toplam 6 referans görsel eki var; görseller bu committe GitHub'a aktarılmadı.
 
 Diğer yedi sohbet proje dışıdır: Kuşların İletişimi 3D mi? (bilimsel/felsefi soru), Animasyon Yeniden Oluşturma (genel fotogerçekçi prompt), Fotoğraf Düzenleme Talebi, Viking Savaşçı Portresi, Görsel Oluşturma Talebi (gece sokak görseli), Venom Temalı Görsel ve Görsel Düzenleme Talebi (tek seferlik kişisel görsel işleri). Yeni Yazarlık/Uygulama proje klasörü açılmadı.
+
+
+## 2026-12-24 — Fiziksel proje kategorisinin açılması
+Kullanıcının açık izniyle fiziksel projeler için ayrı kategori oluşturuldu:
+- **Doğal Kafe / Bahçe & Lezzet** — Fiziksel/dogal-kafe-bahce-lezzet. Üç kaynak sohbeti tek gerçek mekân projesi altında birleştirildi. Proje 80–100 kişilik rustik/aile dostu kafe, iki katlı konteyner operasyon yapısı, VIP teras, pergola, bahçe/havuz ve çocuk alanı konseptini kapsar.
+- Kaynak parsel tarifi: 1 dönüm/1000 m² beyanı ve 40×26×11×19 m kenarlar. Geometri doğrulanmış değildir.
+- Proje klasöründe yedi standart belge ve görsel ek envanteri oluşturuldu.
+- Kaynak JSON'unda 6 görsel eki bulunur; 2'si bu oturumda materialize edilmiştir, ancak GitHub'a binary aktarım tamamlanmamıştır. Kalan 4 ek erişilememiştir. **GitHub'a yüklenen görsel sayısı: 0.**
+- Sohbetteki kafe_proje_plan.dxf sandbox bağlantısı dosya içeriğiyle doğrulanmadığından arşive eklenmedi.
