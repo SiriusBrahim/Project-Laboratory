@@ -44,6 +44,11 @@ Kaynaklar: `conversations-000.json` (100) ve `conversations-001.json` (73), topl
 - İZ GAME — `Uygulama/iz-game`
 - Antik Bilgi Ağı — `Uygulama/antik-bilgi-agi`
 
+## Kullanıcı talebiyle arşivden çıkarılan proje
+
+- **KPSS Tercih Analizi ve Excel Otomasyonu** — `Uygulama/kpss-tercih-analizi` klasörü ve yedi proje belgesi 2026-12-24 tarihinde kullanıcı talebiyle kaldırıldı.
+- Bu proje, aktif proje klasörleri listesinde yer almaz. Dört kaynak sohbet yalnızca silme denetim izi olarak kaynak manifestinde tutulur; ham dışa aktarım JSON'ları ve Library ekleri bu işlemle silinmemiştir.
+
 ## Kapsam dışı / ayrıca değerlendirilmesi gerekenler
 Tek seferlik görsel/portre istekleri; genel bilim/felsefe/sağlık/ekonomi sohbetleri; fiziksel işletme/mimari tasarımlar; kullanıcı talebiyle arşivden çıkarılmış KPSS tercih/Excel projesi; otomasyon yönetimi ve arşivleme talimatları mevcut Yazarlık/Uygulama kategorilerine zorla yerleştirilmedi. Tek sohbetlik erken fikirlerin bir kısmı ayrı klasör olarak açıldı; durumları README’de konsept/erken aşama olarak belirtiliyor.
 
