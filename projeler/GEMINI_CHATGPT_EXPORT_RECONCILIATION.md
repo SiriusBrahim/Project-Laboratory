@@ -19,9 +19,9 @@ Bu 83 klasörün tümü Yazarlık/Uygulama/Fiziksel proje değildir. Arşivde ge
 | projeler/Uygulama | 30 |
 | projeler/Yazarlık | 19 |
 | projeler/Fiziksel | 4 |
-| **Toplam** | **53** |
+| **Toplam** | **54** |
 
-Toplam **48 proje klasörüne** sources/gemini-chatgpt-export-reference.md eklendi. Bu dosyalar kaynak sohbet adlarını, Gemini/ChatGPT sayımlarını, tarihleri, içerik kapsamını ve belirsizlikleri kaydeder. İlgili README dosyalarına bağlantı eklendi.
+Toplam **49 proje klasörüne** sources/gemini-chatgpt-export-reference.md eklendi. Bu dosyalar kaynak sohbet adlarını, Gemini/ChatGPT sayımlarını, tarihleri, içerik kapsamını ve belirsizlikleri kaydeder. İlgili README dosyalarına bağlantı eklendi.
 
 ## Yeni açılan 13 proje klasörü
 
@@ -38,6 +38,7 @@ Toplam **48 proje klasörüne** sources/gemini-chatgpt-export-reference.md eklen
 - [Kötü Karakter Tasarımı](Yazarlık/kotu-karakter-tasarimi/README.md)
 - [Sonsuz Merdiven Düşünce Deneyi](Yazarlık/sonsuz-merdiven-dusunce-deneyi/README.md)
 - [Podcast Projesi](Yazarlık/podcast-projesi/README.md)
+- [YouTube Film Tanıtım Shorts](Yazarlık/youtube-film-tanitim-shorts/README.md)
 
 ### Fiziksel
 - [Soma / Pentomino Bulmacası](Fiziksel/soma-pentomino-bulmacasi/README.md)
@@ -60,7 +61,7 @@ Toplam **48 proje klasörüne** sources/gemini-chatgpt-export-reference.md eklen
 ## Kullanıcı kapsamı nedeniyle dışarıda tutulanlar
 
 - KPSS tercih/Excel projeleri.
-- YouTube nişleri sıralaması ve YouTube Film Tanıtım Shorts sohbeti.
+- YouTube nişleri sıralaması. YouTube Film Tanıtım Shorts, YouTube nişleri sohbetinden ayrı tekil bir içerik fikri olduğu için korundu.
 - Suno ve şarkı sözü düzenleme sohbetleri.
 - Diger altındaki genel bilim, din, felsefe, sağlık, yatırım ve tek seferlik konu koleksiyonları bu güncellemede proje klasörlerine dönüştürülmedi. Bunlar ayrı bir araştırma/konu arşivi kategorisi olarak tanımlanmadı.
 - Ust_Marka/sirius-brahim-kisisel-marka kişisel marka klasörü, mevcut üç kategoriye zorla yerleştirilmedi. Marka kategorisi bulunmadığından bu turda taşınmadı.
@@ -76,6 +77,9 @@ Toplam **48 proje klasörüne** sources/gemini-chatgpt-export-reference.md eklen
 Bunlar mevcut arşivde korunmuştur; bu ZIP'teki Diger koleksiyonlarından kesin kaynak eşleştirmesi yapılmadığı için zorla birleştirilmemiştir.
 
 ## Ham sohbetler ve ikili ekler — aktarım sınırı
+
+- Kaynak ZIP'te mevcut proje klasörleriyle eşleşen **231 ham sohbet Markdown dosyası** (toplam **19.087.703 bayt**) tespit edildi. Bu sayım; YouTube nişleri sohbetini dışarıda bırakır, YouTube Film Tanıtım Shorts fikrini dahil eder ve ayrı eşleşmemiş TradingView Bot sohbetini kapsar.
+- **Önemli güvenlik kapısı:** GitHub deposu şu anda **public**. Ham sohbetler kişisel yazışmalar ve olası gizli anahtar/kimlik bilgileri içerebileceğinden 231 dosyanın tamamını herkese açık dala aktarmadım. Toplu ham transkript aktarımı, depo private olduktan sonra veya kullanıcı herkese açık yayın riskini açıkça onayladıktan sonra yapılmalıdır.
 
 - Bu güncellemede ham sohbet Markdown dosyaları ve ZIP'in tamamı GitHub'a kopyalanmadı. Her proje için kaynak dosya adları, sayımlar ve içerik özeti referans belgelerine işlendi; tam ham metinler kullanıcı tarafından sağlanan ZIP'te kalıyor.
 - ZIP'te bulunan görsel/PDF/diğer ikili dosyalar da bu işlemde GitHub'a yüklenmedi. Daha önceki ChatGPT kaynak görsel/PDF denetimleri ve metadata kayıtları korunmuştur.
