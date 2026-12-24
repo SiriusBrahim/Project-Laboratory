@@ -21,3 +21,8 @@ Kotlin + Jetpack Compose tabanlı Android haber uygulaması. Kaynak sohbetlerde 
 - [Proje geçmişi](PROJECT_HISTORY.md) · [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
 
 Bu özellik ve durumlar kullanıcı tarafından sohbet içinde bildirilen bilgilerdir; burada güncel repository/build doğrulaması yapılmamıştır.
+
+## Birleşik Gemini + ChatGPT dışa aktarımı
+- Kaynak sohbet: **15** (Gemini 10, ChatGPT 5); toplam **506 mesaj**.
+- Kaynak kronolojisi ve ek kapsam: [Gemini + ChatGPT kaynak referansı](sources/gemini-chatgpt-export-reference.md).
+- Gemini kayıtları RSS, Supabase veri/işleme akışı, clustering ve veritabanı operasyonlarını; ChatGPT kayıtları plan, yama, logo, Android durum ve radyo fikrini kapsar.
