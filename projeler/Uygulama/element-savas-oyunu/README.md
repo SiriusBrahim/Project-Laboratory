@@ -4,3 +4,8 @@ Oyuncunun elementleri birleştirerek bileşik/madde üretmesi, bunu silah veya m
 Çekirdek döngü: düşmanı tanı → formülü oluştur → maddeyi silaha yükle → zamanlama/nişan ile savaş. Kullanıcının örneği: 2H + O → H₂O ve alev düşmanına karşı su silahı.
 
 Platform, oyun türü ve kimya gerçekçiliği henüz seçilmedi; prototip doğrulanmadı.
+
+
+## Gemini + ChatGPT dışa aktarımı
+- Kaynak sohbet: **2** (Gemini 1, ChatGPT 1); **4 mesaj**.
+- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
