@@ -8,4 +8,10 @@ Bu kategori, kalıcı nitelikteki fiziksel mekân, yapı, ürün ve mühendislik
 - Teknik çizim, statik, ruhsat, maliyet ve saha ölçümleri doğrulanmadıkça konsept önerisi veya taslak olarak işaretlenir.
 
 ## Projeler
+- [Antarktika Keşif Karakolu](antarktika-kesif-karakolu/README.md)
 - [Doğal Kafe / Bahçe & Lezzet](dogal-kafe-bahce-lezzet/README.md)
+- [Katlanabilir Buggy](katlanabilir-buggy/README.md)
+- [Soma / Pentomino Bulmacası](soma-pentomino-bulmacasi/README.md)
+
+## Genel envanter
+- [Gemini + ChatGPT birleşik dışa aktarım eşleştirme raporu](../GEMINI_CHATGPT_EXPORT_RECONCILIATION.md)
