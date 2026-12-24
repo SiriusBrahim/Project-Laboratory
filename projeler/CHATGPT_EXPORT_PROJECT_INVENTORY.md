@@ -271,7 +271,7 @@ Kullanıcının açık izniyle fiziksel projeler için ayrı kategori oluşturul
 - **Doğal Kafe / Bahçe & Lezzet** — Fiziksel/dogal-kafe-bahce-lezzet. Üç kaynak sohbeti tek gerçek mekân projesi altında birleştirildi. Proje 80–100 kişilik rustik/aile dostu kafe, iki katlı konteyner operasyon yapısı, VIP teras, pergola, bahçe/havuz ve çocuk alanı konseptini kapsar.
 - Kaynak parsel tarifi: 1 dönüm/1000 m² beyanı ve 40×26×11×19 m kenarlar. Geometri doğrulanmış değildir.
 - Proje klasöründe yedi standart belge ve görsel ek envanteri oluşturuldu.
-- Kaynak JSON'unda 6 görsel eki bulunur; 2'si bu oturumda materialize edilmiştir, ancak GitHub'a binary aktarım tamamlanmamıştır. Kalan 4 ek erişilememiştir. **GitHub'a yüklenen görsel sayısı: 0.**
+- Kaynak JSON'unda 7 sohbet görseli bulunur; 3'ü (120837.jpg, 120827.png, 123384.png) materialize edilmiştir, 4 pointer erişilememiştir. Ayrıca ayrı bir Library render'ı materialize edilmiştir. **GitHub'a yüklenen binary görsel sayısı: 0.**
 - Sohbetteki kafe_proje_plan.dxf sandbox bağlantısı dosya içeriğiyle doğrulanmadığından arşive eklenmedi.
 
 
