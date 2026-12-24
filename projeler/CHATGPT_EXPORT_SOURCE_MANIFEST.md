@@ -443,3 +443,28 @@ Dışa aktarım JSON'undan aşağıdaki 10 sohbetin metin düğümleri incelendi
 - **Zaman Paradoksu ve Terminator** — 2026-01-22 — `6971d5e2-96f4-8326-a01d-6ae7c2a9be76` — Bootstrap paradoksu, öz-tutarlılık, dallanan zaman çizgileri ve John Connor'ın özgür iradesi üzerine 4 metin düğümlü düşünsel sohbet; bağımsız yazarlık eseri/uygulama geliştirme kararı yok.
 
 Bu grupta 10 sohbetin tamamı metin içeriği bakımından incelendi. Görsel ek içeriği metin dışa aktarımından doğrulanamayan sohbetlerde bu sınır ayrıca belirtildi. Yeni proje klasörü veya proje çapraz eşleşmesi oluşturulmadı; ham dışa aktarım JSON'ları GitHub'a yüklenmedi.
+
+
+## 2026-12-24 — Kullanıcı sınıflandırma düzeltmeleri
+
+- V'Ger devam filmi önerisi (690651ee-de90-8330-b4cf-2abf87f33084): Önceki 19. grup denetimindeki “proje değil” sonucu nihai kapatma kararı sayılmayacaktır. Kullanıcı, sohbetin yazarlık potansiyeli taşıyabileceğini belirtti. Kayıt yeniden değerlendirme bekleyen yazarlık adayı olarak açık tutulur; henüz yazarlık projesi veya eser klasörü oluşturulmaz.
+- Rüya Yorumu Freud Perspektifi (6781b83d-c77c-8011-9558-d08ceffee1c8): Kullanıcı bunun yalnızca kişisel rüya yorumlama sohbeti olduğunu, proje olmadığını netleştirdi. Erteleme kaldırıldı; proje kuyruğunda değildir.
+- Görsel oluşturma/düzenleme sohbetleri varsayılan olarak tek seferlik/eğlencelik işlerdir. Marka logosu, uygulama arayüzü/tasarımı veya bir hikâyeyi canlandıran proje görselleri doğrudan proje bağlantısı kanıtı varsa istisnadır. Görsel dosyasının sohbet JSON'unda bulunması, GitHub'a aktarıldığı anlamına gelmez; kaynak, erişilebilirlik ve GitHub aktarım durumu ayrı kaydedilmelidir.
+
+
+## 2026-12-24 — Yirminci grup kaynak kapsam denetimi
+
+Dışa aktarım JSON'undan aşağıdaki 10 sohbetin kullanıcı ve asistan metin düğümleri incelendi:
+
+- Samanyolu Dalgalanması ve Uranüs — 2026-01-22 — 6971f752-5e80-8331-ad7b-7312fa152b61: galaktik warp, çevresel madde ve Uranüs halkaları üzerine genel astronomi/fizik sorusu; kalıcı proje değil.
+- Fotoğrafla Video Promptu — 2026-01-24 — 69744cf1-617c-8333-9be3-6628588a27ff: tek bir referans fotoğraf için image-to-video promptu; bir görsel eki var, devam eden film/oyun projesi bağı yok.
+- Atom altı yapılar — 2026-01-25 — 69768329-40ac-832c-9772-da83d1923c0b: atom, kuarklar, Standart Model ve kuantum alanları üzerine genel bilimsel açıklama talebi.
+- Nomak vs Twilight Vampirleri — 2026-02-04 — 698365fa-2c7c-8331-97b5-3d4923612f62: Blade ve Twilight evrenleri arasında kurgu karakter güç kıyaslaması; özgün eser geliştirme veya proje kararı yok.
+- Portre Yeniden Oluşturma — 2026-03-04 — 69a79da8-6580-8329-ac56-df3ff08e4186: kullanıcının yüzünü referans alarak tek seferlik portre oluşturma talebi; iki görsel eki var, proje bağı yok.
+- Bozkurt ve Boğa Tasviri — 2026-03-05 — 69a99d51-3038-8325-b16b-1fe9a1060a22: İspanya ve Türkiye bayraklı formalarla bozkurt/boğa görseli için tek cümlelik üretim talebi; devam eden tasarım projesi yok.
+- Fotoğraf netleştirme isteği — 2026-03-19 — 69bc4db8-f8a8-832e-9e11-f4e903fb84d0: aile fotoğraflarının, annenin gençlik portresinin güncel fotoğrafla referanslanarak restorasyonu; beş görsel eki var, kişisel tek seferlik iş.
+- Çerçeve Boşluğunu Kaldır — 2026-03-25 — 69c3cabb-2fa0-8331-a573-27cb4662a077: tek görselde çerçeve boşluğunu kaldırma talebi; bir PNG eki var, proje bağı yok.
+- Yüksek Kaliteli Fotoğraf — 2026-04-01 — 69ccd7a2-39c4-832b-9be8-db8af8e81760: tek fotoğrafı yüksek kaliteli hale getirme talebi; bir JPEG eki var, proje bağı yok.
+- Logo değerlendirmesi — 2026-04-06 — 69d384e7-b2d0-8327-87cf-d0dc216e59a4: SIRIUSAI kelime markalı teknoloji/AI logosunun üç görsel iterasyonu üzerine geri bildirim. Mevcut Sirius AI Haber uygulamasıyla olası marka ilişkisi nedeniyle çapraz proje adayı olarak işaretlendi; sohbet metni bu logonun kesin olarak uygulamanın nihai logosu olduğunu doğrulamıyor. Üç görsel eki dışa aktarım kaydında mevcut; bu işlemde GitHub'a kopyalanmadı.
+
+Bu grupta yeni proje klasörü açılmadı. İlk dokuz sohbet tek seferlik/genel içerik olarak proje dışı bırakıldı. SIRIUSAI logo sohbeti, marka/uygulama tasarımı istisnası kapsamında Sirius AI Haber ile olası ilişki notuyla ilgili proje kaynak indeksine eklendi; nihai logo kararı veya dosyanın uygulamada kullanıldığı iddia edilmedi.

@@ -31,3 +31,7 @@ Kaynak manifestte 2026-05-03, 2026-05-07, 2026-05-20 ve 2026-05-28 tarihli dört
 - Radyo özelliği yalnızca planlama aşamasındadır. İlk önerilen ürün modeli canlı senkron yayın değil, dinamik playlist tabanlı sesli haber akışıdır.
 
 Bu durum kaynak sohbetlerdeki test çıktıları ve plan önerilerinin özetidir; güncel Supabase deployment'ı veya Android build'i bu arşiv işleminde doğrulanmadı.
+
+
+## 2026-12-24 — Marka varlığı kaynak notu
+2026-04-06 tarihli Logo değerlendirmesi sohbetinde SIRIUSAI yazılı bir logo için üç görsel iterasyon değerlendirilmiştir. Bunun Sirius AI Haber uygulamasının markası olma ihtimali vardır, ancak kaynak sohbet doğrudan uygulama bağlantısını ve onaylanmış nihai sürümü kanıtlamaz. Mevcut uygulama logosu veya mağaza varlığıyla aynı olduğu varsayılmamalıdır. Üç görsel kaynak JSON eklerinde bulunur; bu arşiv commitinde GitHub'a aktarılmamıştır.

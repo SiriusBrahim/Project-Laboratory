@@ -109,3 +109,12 @@ Kullanıcı yalnızca iş planı oluşturmak istedi; kodlama veya entegrasyon ta
 Asistan önemli bir ürün ayrımı yaptı: cihazda sırayla çalınan dinamik playlist, tüm dinleyicilerin aynı anda aynı yayını dinlediği canlı/senkron internet radyosu değildir. İlk sürüm için önerilen model, AI sesli haber bültenleri, telif riski olmayan jingle/geçiş sesleri ve reklam spotlarıyla çalışan kişisel bir **Sirius Sesli Akış** kanalıdır. Gerçek zamanlı ortak yayın daha sonraki ayrı mimari aşama olarak düşünülmelidir.
 
 Açık kararlar: yayın modeli, müzik/jingle lisansları, TTS sağlayıcısı ve maliyeti, audio hosting/CDN, arka plan playback/lifecycle, reklam sıklığı ve ölçüm modeli, CMS yetkilendirmesi. Kaynak sohbet, radyo özelliğinin uygulandığını veya kullanıma açıldığını göstermez.
+
+
+## 2026-12-24 — 2026-04-06 Logo değerlendirmesi (ilişkisi belirsiz marka kaynağı)
+
+Kaynak sohbet 69d384e7-b2d0-8327-87cf-d0dc216e59a4, SIRIUSAI kelime markalı bir AI/teknoloji logosunun ilk değerlendirmesini ve ardından iki görsel güncellemesini içerir. Asistan geri bildirimleri; yıldız/geometrik sembol, devre/circuit detayları, AI harflerinin vurgusu, glow/kontrast, küçük ölçekte okunabilirlik ve primary/secondary/icon varyantları üzerinedir. Kullanıcı üç farklı görsel iterasyon sundu; ancak sohbet içinde nihai sürümün açıkça seçildiği veya logonun Sirius AI Haber Android uygulamasında kullanıldığı doğrulanmıyor.
+
+**Arşiv kararı:** SIRIUSAI adı ve mevcut Sirius AI Haber projesi nedeniyle olası marka ilişkisi kaydedildi; kesin proje varlığı/uygulama logosu olarak kanonlaştırılmadı. Bu kaynaktaki öneriler tasarım değerlendirmesidir; kullanıcı tarafından onaylanmış kararlar gibi yorumlanmamalıdır.
+
+**Görsel dosyası durumu:** Dışa aktarım JSON'unda üç görsel eki bulunur (her biri 1408×768; kaynak asset pointer kimlikleri: file_0000000030b8720a88809a9afff74f61, file_0000000089b47243a52c9b63c7bfc243, file_0000000095347246a2dd97dfb27794a0). Bu committe görsel dosyaları GitHub'a yüklenmedi; bu metinsel sentez görsellerin yerine geçmez. Kullanım/nihai seçim için orijinal dışa aktarım ekleri ayrıca açılmalıdır.

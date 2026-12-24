@@ -6,3 +6,5 @@
 - 2026-05-28 — Radyo Özelliği Planı — `6a18d43b-f050-83eb-aaf4-e8920bdd7357`
 
 2026-05-20 sohbeti, kullanıcının o tarihteki Android istemci mimarisini, cache, haber akışı, görsel, bildirim, reklam, AI ve build durumunu ayrıntılı biçimde bildirdiği kaynaktır. Tam mesajlar orijinal dışa aktarım JSON dosyalarında korunur; bu dosya tam transkript değildir.
+
+- 2026-04-06 — Logo değerlendirmesi — 69d384e7-b2d0-8327-87cf-d0dc216e59a4 — ilişkisi doğrulanmamış marka kaynağı adayı; SIRIUSAI kelime markalı logo için üç görsel iterasyon. Sirius AI Haber ile olası bağ nedeniyle burada listelenmiştir; kesin uygulama bağlantısı/nihai logo onayı yoktur. Görsel ekleri orijinal export JSON'unda mevcut, GitHub'a aktarılmadı.

@@ -11,3 +11,6 @@ Kullanıcı Android uygulamasının mimarisini, veri akışını, cache, görsel
 
 ## 2026-05-28 — Radyo özelliği planı
 Kaynak manifestte radyo özelliği planlama sohbeti bulunur; kaynakta planlama olarak sınıflandırılmıştır, tamamlanmış özellik sayılmaz.
+
+## 2026-04-06 — SIRIUSAI logo değerlendirmesi (ilişki adayı)
+Dışa aktarımda SIRIUSAI kelime markalı teknoloji/AI logosunun üç görsel iterasyonu üzerine değerlendirme sohbeti bulundu. Marka adı mevcut Sirius AI Haber projesiyle olası ilişki gösterse de sohbet, logonun bu uygulamaya ait olduğunu veya son sürümün onaylandığını açıkça belirtmiyor. Bu nedenle kayıt ilişkili marka kaynağı adayı olarak tutulur; nihai ürün varlığı sayılmaz.

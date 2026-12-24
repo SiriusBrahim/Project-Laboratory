@@ -241,3 +241,12 @@ Tanrı ile Diyalog klasörünün yedi standart belgesi yeni çapraz kaynağı ve
 ## 2026-12-24 — On dokuzuncu grup kaynak kapsam denetimi
 
 10 sohbet kaynak JSON'undan incelendi: En yakın yıldızlar, Çizim yapma talebi, 5 saniyelik video promptu, Fotoğraf düzenleme isteği, Kendini tanımlama isteği, İsim önerisi ve kelime oyunu, V'Ger devam filmi önerisi, Yüz yerleştirme promptu, Cinematic Portrait Request ve Zaman Paradoksu ve Terminator. Kalıcı Yazarlık/Uygulama projesi veya mevcut proje klasörüne güvenilir kaynak eşleşmesi saptanmadı. V'Ger için iki film fikri ve devam eden felsefi konuşma bulunmakla birlikte, kullanıcı tarafından sürdürülen eser geliştirme kararı verilmedi. Böcek ilaçlama firması adı arayışı da işletme/marka projesi başlatıldığı anlamına gelmiyor. Görsel talepler tekil düzenleme/üretim iş akışları olarak sınıflandırıldı. Yeni klasör açılmadı; ham JSON GitHub'a aktarılmadı.
+
+
+## 2026-12-24 — Yirminci grup kapsam denetimi
+
+10 yeni sohbet incelendi. Proje dışı genel/tek seferlik sohbetler: Samanyolu Dalgalanması ve Uranüs (astronomi), Fotoğrafla Video Promptu (tek fotoğrafa video promptu), Atom altı yapılar (bilimsel açıklama), Nomak vs Twilight Vampirleri (mevcut kurgu evrenleri arasında güç kıyaslaması), Portre Yeniden Oluşturma (kişisel portre), Bozkurt ve Boğa Tasviri (tek seferlik görsel), Fotoğraf netleştirme isteği (aile fotoğrafı restorasyonu), Çerçeve Boşluğunu Kaldır ve Yüksek Kaliteli Fotoğraf (tek görsel düzenleme/iyileştirme).
+
+**Çapraz proje adayı:** Logo değerlendirmesi (69d384e7-b2d0-8327-87cf-d0dc216e59a4), SIRIUSAI marka işareti üzerine üç iterasyonlu değerlendirme içeriyor. Sirius AI Haber ile olası bağlantısı nedeniyle o projenin kaynak indeksine ve sentezine belirsizlik açıkça belirtilerek eklendi. Uygulama logosu olduğu veya nihai sürüm olarak onaylandığı doğrulanmadı.
+
+**Kullanıcı sınıflandırma düzeltmeleri:** Rüya Yorumu Freud Perspektifi proje değildir ve inceleme kuyruğundan çıkarılmıştır. V'Ger devam filmi sohbeti yazarlık potansiyeli nedeniyle yeniden değerlendirme bekleyen adaydır; henüz proje olarak açılmamıştır. Görsel talepleri varsayılan olarak tek seferlik işlerdir; marka/arayüz/proje hikâye görselleri ancak somut proje bağı varsa istisnadır. Görsel eklerinin dışa aktarımda bulunması GitHub'da saklandıkları anlamına gelmez.
