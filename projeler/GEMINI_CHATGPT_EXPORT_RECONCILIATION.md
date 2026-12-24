@@ -1,0 +1,89 @@
+# Gemini + ChatGPT Birleşik Proje Dışa Aktarımı — Eşleştirme ve Güncelleme Raporu
+
+**Kaynak:** Kullanıcının sağladığı tum_projeler_tam_export.zip  
+**Hedef:** Yalnızca archive_v2 dalı
+
+## Kaynak arşivinin kapsamı
+
+ZIP ana indeksi şu büyüklükleri bildiriyor:
+- **83** klasörlenmiş proje/konu kümesi
+- **623** ham sohbet: 524 Gemini, 99 ChatGPT
+- **5.797 mesaj**
+
+Bu 83 klasörün tümü Yazarlık/Uygulama/Fiziksel proje değildir. Arşivde genel konu koleksiyonları, tek seferlik sohbetler, marka çalışması ve iş fikirleri de bulunur.
+
+## archive_v2 güncel proje yapısı
+
+| Kategori | Proje klasörü |
+|---|---:|
+| projeler/Uygulama | 30 |
+| projeler/Yazarlık | 19 |
+| projeler/Fiziksel | 4 |
+| **Toplam** | **53** |
+
+Toplam **48 proje klasörüne** sources/gemini-chatgpt-export-reference.md eklendi. Bu dosyalar kaynak sohbet adlarını, Gemini/ChatGPT sayımlarını, tarihleri, içerik kapsamını ve belirsizlikleri kaydeder. İlgili README dosyalarına bağlantı eklendi.
+
+## Yeni açılan 13 proje klasörü
+
+### Uygulama
+- [Algoritmik Ticaret Araştırma Sistemi](Uygulama/algoritmik-ticaret-arastirma/README.md)
+- [Kur’an Çeviri Uygulaması](Uygulama/kuran-ceviri-uygulamasi/README.md)
+- [İlham Uygulaması](Uygulama/ilham-uygulamasi/README.md)
+- [Outlook E-posta Arşivleme](Uygulama/outlook-eposta-arsivleme/README.md)
+- [Spotify Playlist Scraper](Uygulama/spotify-playlist-scraper/README.md)
+- [Etkileşimli Film Afişi Duvarı](Uygulama/web-uygulama-gelistirme/README.md)
+
+### Yazarlık / içerik
+- [AI Whispers](Yazarlık/ai-whispers/README.md)
+- [Kötü Karakter Tasarımı](Yazarlık/kotu-karakter-tasarimi/README.md)
+- [Sonsuz Merdiven Düşünce Deneyi](Yazarlık/sonsuz-merdiven-dusunce-deneyi/README.md)
+- [Podcast Projesi](Yazarlık/podcast-projesi/README.md)
+
+### Fiziksel
+- [Soma / Pentomino Bulmacası](Fiziksel/soma-pentomino-bulmacasi/README.md)
+- [Antarktika Keşif Karakolu](Fiziksel/antarktika-kesif-karakolu/README.md)
+- [Katlanabilir Buggy](Fiziksel/katlanabilir-buggy/README.md)
+
+## Mevcut klasörlere eşleştirme ve önemli ayrımlar
+
+- ZIP Is_Fikirleri/havuzlu-kafe-tasarimi → mevcut [Doğal Kafe / Bahçe & Lezzet](Fiziksel/dogal-kafe-bahce-lezzet/README.md). Ham klasörde 6 dosya bulunmasına karşın ZIP README'si 5 yazıyordu; dosya bazlı sayım (Gemini 2, ChatGPT 4, 31 mesaj) esas alındı.
+- ZIP Uygulama/dort-islem-bulmaca-oyunu → mevcut [Matematik İşlem Bulmacası](Uygulama/matematik-islem-bulmacasi/README.md). Aynı oyun gereksinimleri nedeniyle ikinci klasör açılmadı.
+- ZIP Yazarlık/dunyanin-sonu-kisa-filmi → [Men Rabbüke](Yazarlık/men-rabbuke/README.md). Kabir sorgusu temalı kısa film, kıyamet/son dünya hikâyesinden ayrıldı.
+- ZIP Yazarlık/seytanin-laneti içindeki 2025 “Şeytan” kitabı sohbeti ve 2026 “Şeytanın Gözyaşları” sohbeti, mevcut iki ayrı yazarlık klasörüne bölündü.
+- ZIP Uygulama/algoritmik-ticaret-arastirma ayrı proje olarak tutuldu; TradingView Bot veya Yatırım Araştırma Asistanı ile aynı sistem olduğu varsayılmadı.
+- ZIP Uygulama/yatirim-arastirma-asistani içindeki TradingView kaynakları ayrıca mevcut [TradingView Bot](Uygulama/tradingview-bot/README.md) klasörüne referanslandı.
+- Antarktika Keşif Karakolu, Vortex Drift motosiklet oyunu klasöründen ayrılarak Fiziksel kategorisine alındı.
+- ZIP Is_Fikirleri/podcast-projesi → Yazarlık kategorisinde [Podcast Projesi](Yazarlık/podcast-projesi/README.md).
+- AI Whispers için yalnızca 2025-06-17 AI hikâye kanalı sohbeti alındı; 2026-10-06 YouTube nişleri sıralaması dahil edilmedi.
+- “Gece Yarısı ve Neon Işıkları” müzikten esinlenen kurgu projesidir; şarkı sözü düzenleme/Suno arşivi değildir ve bu nedenle korundu.
+
+## Kullanıcı kapsamı nedeniyle dışarıda tutulanlar
+
+- KPSS tercih/Excel projeleri.
+- YouTube nişleri sıralaması ve YouTube Film Tanıtım Shorts sohbeti.
+- Suno ve şarkı sözü düzenleme sohbetleri.
+- Diger altındaki genel bilim, din, felsefe, sağlık, yatırım ve tek seferlik konu koleksiyonları bu güncellemede proje klasörlerine dönüştürülmedi. Bunlar ayrı bir araştırma/konu arşivi kategorisi olarak tanımlanmadı.
+- Ust_Marka/sirius-brahim-kisisel-marka kişisel marka klasörü, mevcut üç kategoriye zorla yerleştirilmedi. Marka kategorisi bulunmadığından bu turda taşınmadı.
+
+## Beş mevcut klasör için bu ZIP'te doğrudan eşleşme bulunamadı
+
+- Uygulama/fiziksel-tetris
+- Uygulama/kitap-parcalari-arsivi
+- Uygulama/triangle-oyunu
+- Yazarlık/cocuklarla-baris-mumkun-mu
+- Yazarlık/tanri-ile-diyalog
+
+Bunlar mevcut arşivde korunmuştur; bu ZIP'teki Diger koleksiyonlarından kesin kaynak eşleştirmesi yapılmadığı için zorla birleştirilmemiştir.
+
+## Ham sohbetler ve ikili ekler — aktarım sınırı
+
+- Bu güncellemede ham sohbet Markdown dosyaları ve ZIP'in tamamı GitHub'a kopyalanmadı. Her proje için kaynak dosya adları, sayımlar ve içerik özeti referans belgelerine işlendi; tam ham metinler kullanıcı tarafından sağlanan ZIP'te kalıyor.
+- ZIP'te bulunan görsel/PDF/diğer ikili dosyalar da bu işlemde GitHub'a yüklenmedi. Daha önceki ChatGPT kaynak görsel/PDF denetimleri ve metadata kayıtları korunmuştur.
+- Bu nedenle proje belgeleri çapraz kaynaklarla zenginleştirilmiştir; ancak GitHub deposu ZIP'in ham sohbet ve ek dosyalarının birebir kayıpsız kopyası değildir.
+
+## Kalite ve karar ayrımı
+
+- Asistan önerileri kullanıcı tarafından onaylanmış karar gibi yazılmadı.
+- Eksik ekler, çözülemeyen kaynak eşleşmeleri ve uygulanmamış özellikler açıkça belirtildi.
+- Aynı ZIP klasöründe bulunmak, ayrı fikirlerin tek ürün/kanon olduğunu kanıtlamaz.
+- Canlı kod, build, deployment, mühendislik hesabı, test veya finansal performans kanıtı olmayan hiçbir çalışma tamamlanmış sayılmadı.
