@@ -31,3 +31,9 @@ Görsel süreleri eşit dağıtım veya varsayımsal perde oranlarıyla belirlen
 - [Kararlar ve kaynak ayrımı](./DECISIONS.md)
 - [Sonraki adımlar](./NEXT_STEPS.md)
 - [Kaynak sohbet arşivi](./sources/2026-12-22-kaynak-sohbet-arsivi.md)
+
+
+## Gemini + ChatGPT dışa aktarımı
+- Kaynak sohbet: **2** (Gemini 1, ChatGPT 1); **25 mesaj**.
+- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
+- ZIP'teki kayıt, mevcut 2026-12-22 raporuna ek olarak 2026-02-23 Gemini anlatı sohbetini ve 2026-03-02 ChatGPT roman sohbetini içerir; bunların aynı sahne/versiyon olduğu varsayılmamalıdır.
