@@ -14,3 +14,8 @@ Flask/Python uygulaması ve app.py incelenmiş; OCR fallback ve metin işleme ya
 - [Kaynak sohbet indeksi](sources/chatgpt-export-source-index.md)
 
 Bu klasörde ayrıca 23.12.2026 tarihli ayrıntılı kaynak sohbet arşivi bulunmaktadır. Bu sentez, 25.01.2026 tarihli dışa aktarım kaynağını ve mevcut teknik arşivi birlikte referanslar.
+
+
+## Gemini + ChatGPT dışa aktarımı
+- Kaynak sohbet: **2** (Gemini 1, ChatGPT 1); **23 mesaj**.
+- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
