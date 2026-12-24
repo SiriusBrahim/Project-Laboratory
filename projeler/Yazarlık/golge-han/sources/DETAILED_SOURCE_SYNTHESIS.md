@@ -40,11 +40,14 @@ Tekrarlayan motifler: 313 ve 03:13; 3-1-3 tıkırtı; sarı duvarlar; rutubet ve
 | 1964 | Ayşe Araz'ın kaybolması | Asaf Araz'ın kişisel kayıp ve suçluluk ekseni. |
 | 1965 | Belediye ruhsat kaydı ve Asaf Araz'ın günlüğü | Eski yetimhane binasının Gölge Han Oteli'ne dönüştürülmesi; Asaf'ın binayı satın alması. |
 | 1987 | Yangın ve Elara'nın günlüğü | Otelin kapanması, kayıp/yangın geçmişi ve Elara katmanı. |
-| 1998 | Burhan'ın eski 313 kaydı | 2026 editoryal sohbetinde geçmiş kayıt ile anlatıcının bugünkü kaydını karşılaştırmak için önerilen tarih. |
+| 1998 | Burhan'ın eski 313 kaydı | PDF snapshot'ında açıkça yazılı eski kayıt; güncel kayıt aynı isim için “Bugün” der. Açılış notu 13.12 tarihini yıl vermeden gösterir. |
 | 2010 | Metin Yalçın gazete kupürü | Otelden çıkan bir misafirin dönüşümünü gösteren dış kanıt; “Umut” ve “Aynı” bölümlerini destekleyen ara belge olarak konumlandırılması tartışıldı. |
 | 2025 | Defterin bulunması / arşiv notu | 47 farklı el yazısı, aynı 313 odası ve yıkım ekibinin binaya girmeyi reddetmesi. |
 
 Tarihsel belgeler kurmaca dünya içi belgelerdir; gerçek tarihsel kayıt oldukları iddia edilmemelidir. PDF snapshot'ında 1884, 1932, 1965, 1987, 2010 ve 2025 katmanları bulunur. 1964 Ayşe kaybı ile 1965 Asaf satın alımı arasındaki ilişki hikâye içi kronolojidir.
+
+### 13.12 notu ve Burhan kaydı — tarih doğrulaması
+PDF'nin açılışında Emine'ye bırakılan notta 13.12 / 20:00 yazılıdır; yıl yoktur. Burhan'ın güncel defter kaydı “Bugün”, geriye dönük kayıt ise 1998 tarihini taşır. Metindeki 27 yıllık fark, anlatının şimdiki zamanını 2025 kabul edersek 13 Aralık 2025 yorumuyla uyumludur; ancak bu yıl PDF'de açıkça yazmadığı için kesinleşmiş kanon olarak kaydedilmemelidir. 15.11.2026 tarihi PDF'de bulunmaz ve 13.12 notuyla çelişir; kaynak dayanağı olmadan kullanılmamalıdır.
 
 ## Bölüm ve sahne yapısı
 
