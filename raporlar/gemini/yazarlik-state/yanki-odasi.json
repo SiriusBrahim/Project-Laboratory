@@ -1,0 +1,12 @@
+{
+  "provider": "gemini",
+  "work_slug": "yanki-odasi",
+  "last_reviewed_commit": "9af0058ffa6c8b08b49844f8a15cd25600867465",
+  "source_readme_sha256": "db3a5b9a8f416440fabce2b19a872010861ddc920b2303c97c4ea7347eb0b301",
+  "last_reviewed_at": "2026-12-20T20:57:01Z",
+  "last_successful_run": "2026-12-20T20:57:01Z",
+  "last_chatgpt_handoff_id": 1,
+  "last_run_id": "50678661417",
+  "last_run_attempt": "1",
+  "last_status": "success"
+}
