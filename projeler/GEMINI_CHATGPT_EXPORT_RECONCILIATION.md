@@ -17,13 +17,13 @@ Bu 83 klasörün tümü Yazarlık/Uygulama/Fiziksel proje değildir. Arşivde ge
 | Kategori | Proje klasörü |
 |---|---:|
 | projeler/Uygulama | 30 |
-| projeler/Yazarlık | 19 |
+| projeler/Yazarlık | 20 |
 | projeler/Fiziksel | 4 |
 | **Toplam** | **54** |
 
 Toplam **49 proje klasörüne** sources/gemini-chatgpt-export-reference.md eklendi. Bu dosyalar kaynak sohbet adlarını, Gemini/ChatGPT sayımlarını, tarihleri, içerik kapsamını ve belirsizlikleri kaydeder. İlgili README dosyalarına bağlantı eklendi.
 
-## Yeni açılan 13 proje klasörü
+## Yeni açılan 14 proje klasörü
 
 ### Uygulama
 - [Algoritmik Ticaret Araştırma Sistemi](Uygulama/algoritmik-ticaret-arastirma/README.md)
