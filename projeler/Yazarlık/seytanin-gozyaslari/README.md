@@ -6,3 +6,10 @@
 [sources/chatgpt-export-source-index.md](sources/chatgpt-export-source-index.md)
 
 > Bu kayıt, dışa aktarımda görülen sohbetlere dayanır. Güncel kod/dosya durumu ayrıca doğrulanmadıkça tamamlanmış kabul edilmez.
+
+
+## Gemini + ChatGPT dışa aktarımı
+
+- Bu klasöre eşleşen kaynak: **1 ChatGPT sohbeti / 4 mesaj**.
+- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
+- ZIP'te “Şeytanın Laneti” ile aynı klasörde yer alsa da başlık ve çekirdek fikir farklı olduğu için ayrı tutulmuştur.
