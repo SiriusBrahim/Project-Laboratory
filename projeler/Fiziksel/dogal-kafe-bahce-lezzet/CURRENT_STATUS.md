@@ -4,7 +4,7 @@
 **Uygulama projesi:** Doğrulanmadı.  
 **Saha ölçümü:** Doğrulanmadı.  
 **CAD/DXF dosyası:** Sohbette bağlantısı verilmiş, dosya baytları kaynak dışa aktarımında bulunmuyor; doğrulanmadı.  
-**Görsel arşivleme:** Kaynakta 6 ek metadata'sı var. 2 görsel bu oturumda materialize edildi; GitHub'a yükleme henüz doğrulanmadı. 4 görsel eki dosya olarak erişilemedi.
+**Görsel arşivleme:** Dört kaynak sohbette toplam 7 image asset pointer kaydı var. Üç özgün sohbet görseli (`120837.jpg`, `120827.png`, `123384.png`) bu düzeltme turunda materialize edildi; kalan 4 pointer dosya olarak çözümlenemedi. Ayrıca `Simetrik Bahçeli Modern Ev Planı.png` adlı ayrı Library render'ı materialize edildi. **GitHub'a binary yüklenen görsel sayısı: 0.**
 
 ## Kullanıcı tarafından açıkça belirtilenler
 - Konsept adı: “Doğal Kafe - Bahçe & Lezzet”.
