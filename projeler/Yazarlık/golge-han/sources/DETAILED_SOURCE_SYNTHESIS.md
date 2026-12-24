@@ -2,7 +2,7 @@
 
 ## Kaynak kapsamı ve güven düzeyi
 
-Bu sentez, altı doğrudan kaynak sohbeti, 2026-06-30 tarihli 29 sayfalık Library PDF snapshot'ı ve 2026-11-12 tarihli editoryal değerlendirme sohbetini birlikte ele alır. PDF, daha sonraki revizyonların son hâli değildir; güncel/nihai basım dosyası olarak kabul edilmemelidir. Son metin dosyası kullanıcı tarafından bu sohbet arşivinde ayrıca yüklenmediği için, aşağıdaki bazı bölüm sıraları ve başlıklar çalışma sürümü olarak işaretlenir.
+Bu sentez, altı doğrudan kaynak sohbeti, 2026-06-30 tarihli 8 sayfalık Library PDF snapshot'ı ve 2026-11-12 tarihli editoryal değerlendirme sohbetini birlikte ele alır. PDF, daha sonraki revizyonların son hâli değildir; güncel/nihai basım dosyası olarak kabul edilmemelidir. Son metin dosyası kullanıcı tarafından bu sohbet arşivinde ayrıca yüklenmediği için, aşağıdaki bazı bölüm sıraları ve başlıklar çalışma sürümü olarak işaretlenir.
 
 Doğrudan kaynak sohbetleri:
 - 2025-06-14 — 313 Numaralı Oda Genişletmesi — `684cfa7f-9b6c-8011-af48-b281f6b45107`
@@ -51,7 +51,7 @@ PDF'nin açılışında Emine'ye bırakılan notta 13.12 / 20:00 yazılıdır; y
 
 ## Bölüm ve sahne yapısı
 
-2026-06-30 PDF snapshot'ında görülen başlık/akış izleri arasında “Çağrı”, “Mesafe”, “Eşik”, “Yükseliş”, “Kayıp Eşyalar”, “Kayıplar”, “Burhan”, “Yüzleşme”, “Elara'nın Günlüğü”, “Kayıt Dışı”, “Ece'nin Fısıltısı”, “313/-1”, “Umut”, “Aynı”, “313 Saplantısı”, “313/2sn”, “Asaf Araz'ın Günlüğü” ve “Arşiv Notu” bulunur.
+2026-06-30 tarihli, 8 sayfalık PDF snapshot'ında görülen başlık/akış izleri arasında “Çağrı”, “Mesafe”, “Eşik”, “Yükseliş”, “Kayıp Eşyalar”, “Kayıplar”, “Burhan”, “Yüzleşme”, “Elara'nın Günlüğü”, “Kayıt Dışı”, “Ece'nin Fısıltısı”, “313/-1”, “Umut”, “Aynı”, “313 Saplantısı”, “313/2sn”, “Asaf Araz'ın Günlüğü” ve “Arşiv Notu” bulunur.
 
 Daha sonraki başlık çalışmasında kullanıcı şu başlık havuzunu ve ara belge/flashback kollarını paylaştı: Çağrı, Mesafe, Eşik, Yükseliş, Yüzleşme, Kayıt Dışı, Kayıp Eşyalar, Kayıplar, Burhan ve Gece Yarısı, Gizli Oda, Kayıt 1: Yetimhane, Umut, Aynı, Gazete 2010 kaydı, 313/-1 flashback'i, Ece'nin Fısıltısı, 313/2 sn flashback'i, Yemek Salonu, Asaf Araz'ın Günlüğü, İhmal flashback'i, Tevlîdhane kaydı, Belediye Notu, Final ve Arşiv Notu. Bu liste bir başlık/yerleşim çalışma listesidir; son sıralama ve numaralandırma kesinleşmiş sayılmamalıdır. Özellikle “Kayıt 3” ve “Flashback 2” etiketlerinin birden fazla kullanılması, yayın öncesi numaralandırma denetimi gerektirir.
 
