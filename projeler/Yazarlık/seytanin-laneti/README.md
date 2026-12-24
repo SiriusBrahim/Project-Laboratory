@@ -77,3 +77,10 @@ Sekiz sahnelik kısa film senaryosu da ilk taslaktır. Ana karakter için kullan
 Önerilen sıra: özgün olay örgüsünü tutarlı hâle getirmek; karakterleri tanımlamak; lanet ve kedi-ömür bağlantısını kurmak; kitap/balık sürekliliğini düzeltmek; finali kararlaştırmak; ardından senaryoyu profesyonel formata geçirmek.
 
 **Kaynak ayrımı:** Kullanıcı fikirleri özgün proje girdisidir. Hikâyeleştirme, Sühela adı, ek korku sahneleri ve sekiz sahnelik uyarlama asistan taslaklarıdır. Kullanıcı onayı olmadan bunlar kesin kanon sayılmamalıdır.
+
+
+## Gemini + ChatGPT dışa aktarımı
+
+- Bu klasöre eşleşen kaynak: **1 ChatGPT sohbeti / 4 mesaj**.
+- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
+- ZIP'teki 2026 “Şeytanın Gözyaşları” sohbeti ayrı proje klasörüne ayrılmıştır.
