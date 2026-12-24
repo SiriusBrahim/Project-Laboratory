@@ -12,3 +12,10 @@ Bu klasör ChatGPT dışa aktarımındaki proje sohbetine dayanan başlangıç k
 
 ## Belgeler
 PROJECT_HISTORY.md, CURRENT_STATUS.md, DECISIONS.md, NEXT_STEPS.md ve sources/chatgpt-export-source-index.md.
+
+
+## Gemini + ChatGPT dışa aktarımı
+
+- Kaynak sohbet: **1** (Gemini 0, ChatGPT 1); **4 mesaj**.
+- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
+- ZIP'teki “Dünyanın Sonu Kısa Filmi” klasörü, bu Men Rabbüke kısa film projesine eşleştirilmiştir; kıyamet temalı “Dünyanın Sonu” romanından ayrıdır.
