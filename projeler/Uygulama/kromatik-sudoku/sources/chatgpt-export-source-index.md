@@ -5,4 +5,4 @@
 3. 2026-09-25 — Piramit Şablonu Oluşturma — 6ab6d05d-4458-83eb-9ed9-83fb2e8c11b7 — conversations-001.json.
 4. 2026-11-06 — Kod Hatası Düzeltme — 6aee3f23-a4e8-83eb-852f-e5f6d37cdd72 — conversations-001.json.
 
-Ekler: Kromatik Sudoku_260605_193059.txt (20,226 byte); Kromatik Sudoku_FİNAL.pdf (91 sayfa); Kromatik Sudoku Piramit Rehberi.png; sonraki iki geometri/kod sohbetindeki görsel referanslar. İkili ekler bu committe GitHub'a kopyalanmadı.
+Ekler: Kromatik Sudoku_260605_193059.txt (20,226 byte); Kromatik Sudoku_FİNAL.pdf (91 sayfa); Kromatik Sudoku Piramit Rehberi.png; sonraki iki geometri/kod sohbetindeki görsel referanslar. GDD metin eki Library'den doğrulanarak `sources/Kromatik Sudoku_260605_193059.txt` konumuna eklendi. Final PDF, rehber PNG ve sonraki iki geometri/kod sohbetindeki görsel ekler henüz GitHub'a aktarılmadı.

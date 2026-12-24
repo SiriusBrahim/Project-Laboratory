@@ -1,0 +1,475 @@
+KROMATIK SUDOKU — TAM OYUN TASARIM DOKÜMANI
+
+1. OYUN ÖZETİ (Elevator Pitch)
+
+"Sudoku'nun sinir sistemi. Hafıza, renk ve hızın çarpıştığı çok fazlı bir bulmaca deneyimi."
+
+Kromatik Sudoku, klasik Sudoku kurallarını renk-faz mekaniği, hayalet hücreler ve risk-ödül dengesi ile yeniden yorumlar. Her çözülen tahta bir sonraki "faza" geçişi tetikler — renk şeması değişir, kurallar evrilir, zihin zorlanır.
+
+───
+
+1. OYUN DÖNGÜSÜ (Game Loop)
+
+┌─────────────────────────────────────────────────────────┐
+│  1. TAHTA YÜKLE (Renk Fazı X)                          │
+│     ↓                                                   │
+│  2. HÜCRE DOLDUR / İPUCU AL / ZAMAN ÇARKI KULLAN       │
+│     ↓                                                   │
+│  3. SATIR/SÜTUN/BÖLGE TAMAMLANINCA → KONTROL            │
+│     ↓                                                   │
+│  4. YANLIŞ? → ZAMAN ÇARKI DARALIR + RENK SOLMASI       │
+│     DOĞRU? → PARLAMA EFEKTİ + PUAN ARTIŞI              │
+│     ↓                                                   │
+│  5. TÜM TAHTA TAMAM? → FAZ GEÇİŞİ (Yeni Renk + Kurallar)│
+│     SÜRE BİTTİ? → OYUN BİTTİ / YENİDEN DENE             │
+│     ↓                                                   │
+│  6. DÖNGÜ TEKRAR (Zorluk artar)                         │
+└─────────────────────────────────────────────────────────┘
+
+
+───
+
+1. ÇEKİRDEK MEKANİKLER (Core Mechanics)
+
+3.1 Temel Kurallar (Tüm Modlar İçin)
+
+Kural Açıklama 
+Satır Kuralı Her satırda 1-9 rakamları bir kez geçer 
+Sütun Kuralı Her sütunda 1-9 rakamları bir kez geçer 
+Bölge Kuralı Her 3x3 bölgede 1-9 rakamları bir kez geçer 
+Renk Kuralı Aynı renkteki hücrelerin toplamı belirli bir eşiği geçemez
+
+3.2 Faz (Phase) Sistemi
+
+Her tahta tamamlandığında yeni bir "Faz" başlar. Her faz:
+
+Faz Renk Şeması Yeni Mekanik Zorluk Çarpanı 
+Faz 1: Neon Sarı Sarı + Siyah + Gri Temel Sudoku 1.0x 
+Faz 2: Turuncu Ateş Turuncu + Koyu Gri Hayalet Hücreler (3 saniyede bir kaybolur) 1.2x 
+Faz 3: Kızıl Tehlike Kırmızı + Siyah Zincir Kuralı (Bir hücre, komşusundan ±1 farklı olmalı) 1.5x 
+Faz 4: Mor Sis Mor + Lacivert Çift Tahta (İki tahta arasında geçiş yaparak çöz) 1.8x 
+Faz 5: Beyaz Delik Beyaz + Gri Tersine Dünya (Kurallar ters: Aynı sayılar yan yana olmalı) 2.0x 
+Faz 6+ Rastgele rotasyon Kombinasyon mekanikleri 2.0x+
+
+3.3 Risk-Ödül Mekaniği: Zaman Çarkı
+
+┌────────────────────────────────────────┐
+│         ZAMAN ÇARKI (Örnek)            │
+│                                        │
+│   [████████░░░░░░░░░░] 40% kaldı       │
+│                                        │
+│   • Her doğru hamle: +2%               │
+│   • Her yanlış hamle: -10%             │
+│   • İpucu kullanma: -5%                │
+│   • "Kıl Payı" (Near-Miss): -2%        │
+│                                        │
+│   Çark %0 olursa: OYUN BİTTİ           │
+│   Çark %100 olursa: BONUS FAZ          │
+└────────────────────────────────────────┘
+
+
+Kıl Payı (Near-Miss): Yanlış sayıyı doğru bölgeye, yanlış hücreye koyduysan. Oyuncu "neredeyse" bildiğini hisseder, ceza hafif olur ama vardır.
+
+3.4 İpucu Sistemi (Stratejik Derinlik)
+
+İpucu Türü Maliyet Efekt 
+Parıltı 5% Zaman Çarkı Tek hücre doğru sayıyı gösterir (3 saniye) 
+Renk Dumanı 10% Zaman Çarkı Tüm boş hücrelerin "olasılık aralığını" renklerle gösterir 
+Zaman Dondurma 15% Zaman Çarkı 15 saniye boyunca çark durur, hayalet hücreler görünür kalır 
+Faz Atlama 25% Zaman Çarkı Mevcut tahtayı atla, bir sonraki faza geç (puan cezası)
+
+───
+
+1. OYUN MODLARI
+
+4.1 Tek Oyuncu
+
+Mod Açıklama Süre Skorlama 
+IQ Testi Görseldeki gibi sabit, önceden tasarlanmış tahtalar Zaman sınırı yok Hamle sayısı + süre 
+Sonsuz Kromatik Fazlar sonsuz döngü Zaman Çarkı Çarpan x Kalan Süre 
+Hayalet Maratonu Sadece Faz 2+ mekanikleri Zaman Çarkı Hayalet hücre sayısı bonusu 
+Günlük Mücadele Her gün aynı tahta (global leaderboard) Zaman Çarkı Hamle + süre karşılaştırması 
+Öğretici Faz 1'e kadar, ipucu bedava Yumuşak limit Skor yok
+
+4.2 Çok Oyuncu
+
+Mod Açıklama 
+Eş Zamanlı Yarış Aynı tahtayı aynı anda çöz, rakibin ekranında hayalet görüntüleri belirir 
+Faz Savaşı Her tur bir faz, en hızlı geçen tur kazanır (best-of-5) 
+Asimetrik Bir oyuncu "hayalet" (hücreleri gizler), diğeri "çözücü" (ipucu verir)
+
+───
+
+1. İLERLEME VE META-SİSTEM
+
+5.1 Oyuncu Profili
+
+┌─────────────────────────────────────────┐
+│  OYUNCU: [Kullanıcı Adı]                │
+│                                         │
+│  ▸ Toplam IQ Puanı: 4,250               │
+│  ▸ Mevcut Faz: 3 (Kızıl Tehlike)        │
+│  ▸ En Yüksek Faz: 7                     │
+│  ▸ Favori Mod: Sonsuz Kromatik          │
+│  ▸ Başarımlar: 12/50                    │
+│                                         │
+│  ▸ İstatistikler:                       │
+│    - Çözülen tahta: 342                 │
+│    - Kıl payı sayısı: 89                │
+│    - İpucu kullanımı: 45%               │
+│    - Ortalama hamle süresi: 4.2 sn      │
+└─────────────────────────────────────────┘
+
+
+5.2 Başarımlar (Achievements)
+
+Başarım Koşul Ödül 
+Dahi Faz 5'i ilk kez geç Profil rozeti 
+Kıl Payı Ustası 50 near-miss yapmadan tahta çöz Sarı tema kilidi 
+İpucsuz 10 tahta ipucu kullanmadan çöz "Saf Zeka" rozeti 
+Hız Canavarı Tahtayı 60 saniyede çöz Hızlı animasyonlar 
+Hayalet Avcısı Hayalet modunda Faz 4'e ulaş Mor tema kilidi
+
+5.3 Lider Tabloları
+
+• Global: Tüm oyuncular arası (puan bazlı)
+• Haftalık: Haftalık sıfırlanan (aktif tutma)
+• Arkadaşlar: Sosyal etkileşim
+• Faz Bazlı: Her faz için ayrı leaderboard (adil karşılaştırma)
+
+───
+
+1. GÖRSEL VE SES TASARIMI
+
+6.1 Renk Paleti (Faz Bazlı)
+
+Faz 1 (Neon Sarı):
+  Arka Plan:    #0A0A0A (Gece Siyahı)
+  Hücre Dolu:   #333333 (Koyu Gri)
+  Hücre Boş:    #1A1A1A (Yumuşak Siyah)
+  Vurgu:        #FFD700 (Neon Sarı)
+  Sayı:         #FFFFFF (Beyaz)
+  Hata:         #FF4444 (Kırmızı)
+  Başarı:       #00FF88 (Yeşil)
+
+Faz 2 (Turuncu Ateş):
+  Arka Plan:    #0D0D0D
+  Hücre Dolu:   #4A2500 (Turuncu-Gri)
+  Vurgu:        #FF6B00 (Neon Turuncu)
+  Hayalet:      Opaklık %20, turuncu parıltı
+
+Faz 3 (Kızıl Tehlike):
+  Arka Plan:    #1A0000 (Kızıl Siyah)
+  Vurgu:        #FF0033 (Neon Kırmızı)
+  Zincir:       Beyaz çizgiler hücreler arası
+
+Faz 4 (Mor Sis):
+  Arka Plan:    #0A001A
+  Vurgu:        #9D00FF (Neon Mor)
+  Çift Tahta:   İki tahta yarı saydam üst üste
+
+Faz 5 (Beyaz Delik):
+  Arka Plan:    #FFFFFF (Tersine)
+  Hücre Dolu:   #CCCCCC
+  Vurgu:        #000000 (Siyah)
+  Sayı:         #000000
+
+
+6.2 Animasyonlar ve Efektler
+
+Etkinlik Efekt Süre 
+Hücre seçimi Hafif büyütme + sarı parlama 0.2 sn 
+Doğru hamle Sayı "yükselir" + yeşil parıltı 0.5 sn 
+Yanlış hamle Ekran sarsılma + kırmızı dalga 0.8 sn 
+Satır tamamlama Satır yanıp sönme + ses 1.0 sn 
+Faz geçişi Ekran "renk değişimi" geçişi 2.0 sn 
+Hayalet kaybolma Opaklık %100 → %0 + solma 0.5 sn 
+Zaman çarkı kritik Çark kırmızı yanıp sönme Sürekli
+
+6.3 Ses Tasarımı
+
+Kategori Örnek Ses Amaç 
+UI Mekanik tıklama, yumuşak "pop" Hücre seçimi 
+Doğru Yüksek perdeli "ding" Pozitif geri bildirim 
+Yanlış Bas perdeli "buzz" Negatif geri bildirim 
+Faz Geçişi Synthwave yükselişi Başarı hissi 
+Arka Plan Lo-fi synthwave (Faz 1-2), Industrial (Faz 3+) Atmosfer 
+Kritik Çark Hızlanan metronom Urgency
+
+───
+
+1. EKONOMİ VE MONETİZASYON
+
+7.1 Para Birimleri
+
+Birim Kazanma Harcama 
+IQ Puanı Tahta çözme, başarımlar Kozmetik, tema kilidi 
+Kromatik Kristal (Premium) Satın alma, haftalık ödül İpucu yenileme, özel temalar, reklam kaldırma 
+Faz Bileti (Günlük) Giriş, günlük görev Günlük mücadele katılım
+
+7.2 Monetizasyon Modeli
+
+┌─────────────────────────────────────────┐
+│  ÜCRETSİZ OYUNCU                        │
+│  • Tüm modlar açık                      │
+│  • Günlük 3 ipucu hakkı                 │
+│  • Reklam: Her 3 tahta sonrası          │
+│  • Tek kozmetik tema                    │
+│                                         │
+│  PREMIUM ($`4.99/ay veya `$19.99 tek)     │
+│  • Sınırsız ipucu                       │
+│  • Reklamsız                            │
+│  • Tüm temalar açık                     │
+│  • Özel "Premium" rozeti                │
+│  • Haftalık 50 Kristal                  │
+│                                         │
+│  MAĞAZA (A La Carte)                    │
+│  • Tema paketi: 100 Kristal             │
+│  • Ses paketi: 100 Kristal              │
+│  • Faz atlama hakkı (5'li): 50 Kristal  │
+└─────────────────────────────────────────┘
+
+
+───
+
+1. DOSYA YAPISI (Proje Mimarisi)
+
+KromatikSudoku/
+├── 📁 docs/                          # Dokümantasyon
+│   ├── GDD.md                        # Bu doküman
+│   ├── ArtBible.md                   # Görsel referanslar, paletler
+│   ├── AudioBible.md                 # Ses referansları, formatlar
+│   ├── MonetizationPlan.md           # Ekonomi detayları
+│   └── Localization.md               # Çeviri planı (TR, EN, DE, JP)
+│
+├── 📁 assets/                        # Ham üretim dosyaları
+│   ├── 📁 art/
+│   │   ├── 📁 source/                # .psd, .ai, .fig kaynaklar
+│   │   ├── 📁 concepts/              # Konsept çizimleri
+│   │   ├── 📁 ui/                    # UI elementleri (butonlar, çerçeveler)
+│   │   ├── 📁 themes/                # Faz bazlı tema assetleri
+│   │   │   ├── neon_yellow/
+│   │   │   ├── orange_fire/
+│   │   │   ├── red_danger/
+│   │   │   ├── purple_mist/
+│   │   │   └── white_hole/
+│   │   ├── 📁 animations/            # Spine/After Effects exportları
+│   │   └── 📁 particles/             # Parçacık efektleri
+│   │
+│   ├── 📁 audio/
+│   │   ├── 📁 source/                # .wav, .aiff kaynaklar
+│   │   ├── 📁 music/                 # Arka plan müzikleri (loop)
+│   │   │   ├── menu_theme/
+│   │   │   ├── phase1_lofi/
+│   │   │   ├── phase2_upbeat/
+│   │   │   ├── phase3_industrial/
+│   │   │   └── phase4_ambient/
+│   │   ├── 📁 sfx/                   # Ses efektleri
+│   │   │   ├── ui/
+│   │   │   ├── gameplay/
+│   │   │   └── feedback/
+│   │   └── 📁 voice/                 # Varsa seslendirme
+│   │
+│   └── 📁 fonts/                     # Yazı tipleri
+│       ├── Orbitron-Bold.ttf         # Başlıklar (sci-fi)
+│       ├── Rajdhani-Regular.ttf      # Sayılar
+│       └── Inter-Regular.ttf         # UI metin
+│
+├── 📁 src/                           # KAYNAK KOD (Bu dokümanda yok)
+│   ├── (Oyun motoruna göre düzenlenir)
+│   └── ...
+│
+├── 📁 config/                        # Yapılandırma dosyaları
+│   ├── puzzles/                      # Önceden tasarlanmış tahtalar (JSON)
+│   │   ├── daily/
+│   │   ├── campaign/
+│   │   └── tutorial/
+│   ├── phases/                       # Faz tanımları
+│   │   ├── phase1.json
+│   │   ├── phase2.json
+│   │   └── ...
+│   ├── achievements.json             # Başarım tanımları
+│   ├── leaderboard_config.json       # Skorlama kuralları
+│   └── localization/                 # Çeviri dosyaları
+│       ├── en.json
+│       ├── tr.json
+│       └── ...
+│
+├── 📁 tools/                         # Üretim araçları
+│   ├── puzzle_generator/             # Sudoku üreteci (Python)
+│   ├── difficulty_analyzer/          # Zorluk analiz aracı
+│   └── theme_preview/                # Tema önizleyici
+│
+├── 📁 tests/                         # Test planları ve sonuçları
+│   ├── balance_tests/                # Zorluk dengelemesi
+│   ├── usability_tests/              # Kullanılabilirlik
+│   └── performance_tests/            # Performans
+│
+├── 📁 marketing/                     # Pazarlama materyalleri
+│   ├── screenshots/                  # Mağaza görselleri
+│   ├── trailers/                     # Tanıtım videoları
+│   ├── social_media/                 # Sosyal medya içerikleri
+│   └── press_kit/                    # Basın kiti
+│
+├── 📁 build/                         # Derleme çıktıları (gitignore)
+│
+├── README.md                         # Proje açıklaması
+├── LICENSE                           # Lisans
+├── .gitignore
+└── CHANGELOG.md                      # Sürüm notları
+
+
+───
+
+1. ÜRETİM PIPELINE (Gantt Diyagramı Mantığı)
+
+9.1 Fazlar ve Süreler
+
+Faz Süre Çıktı Bağımlılık 
+Pre-Production 2-3 hafta GDD onayı, prototip kapsamı Yok 
+Vertical Slice 4-5 hafta Faz 1-2 çalışır, tek tahta Pre-Prod 
+Alpha 6-8 hafta Tüm mekanikler, 3 mod Vertical Slice 
+Beta 4-6 hafta Tüm içerik, monetizasyon, QA Alpha 
+Gold Master 2-3 hafta Final build, mağaza hazırlığı Beta 
+Live Ops Sürekli Günlük mücadele, etkinlikler, güncellemeler Launch
+
+9.2 Detaylı Pipeline
+
+HAFTA  1   2   3   4   5   6   7   8   9  10  11  12  13  14  15  16  17  18  19  20  21  22  23+
+       │   │   │   │   │   │   │   │   │   │   │   │   │   │   │   │   │   │   │   │   │   │   │
+PRE-   ████████████
+PROD   Tasarım dokümantasyonu
+       Konsept sanatı
+       Teknik araştırma
+       Motor seçimi
+       Prototip kapsamı
+       │
+VERTICAL████   ████████████████████
+SLICE  │       Temel Sudoku mekaniği
+       │       Faz 1 görsel tasarımı
+       │       Temel UI/UX
+       │       Ses prototipi
+       │       İlk tahta üretimi
+       │       │
+ALPHA  │       │   ████████████████████████████████████████
+       │       │   Faz 2-5 mekanikleri
+       │       │   Tüm oyun modları (temel)
+       │       │   Lider tabloları (offline)
+       │       │   Başarım sistemi
+       │       │   İlk 100 tahta
+       │       │   Ses/music tamamlanması
+       │       │   │
+BETA   │       │   │   │   │   │   │   ████████████████████████████████████
+       │       │   │   │   │   │   │   Monetizasyon entegrasyonu
+       │       │   │   │   │   │   │   Sosyal özellikler
+       │       │   │   │   │   │   │   Çeviri (4 dil)
+       │       │   │   │   │   │   │   QA ve bug fix
+       │       │   │   │   │   │   │   Performans optimizasyonu
+       │       │   │   │   │   │   │   │
+GOLD   │       │   │   │   │   │   │   │   │   │   │   │   ████████████████
+MASTER │       │   │   │   │   │   │   │   │   │   │   │   Final test
+       │       │   │   │   │   │   │   │   │   │   │   │   Mağaza gönderimi
+       │       │   │   │   │   │   │   │   │   │   │   │   Marketing push
+       │       │   │   │   │   │   │   │   │   │   │   │   │
+LIVE   │       │   │   │   │   │   │   │   │   │   │   │   │   │   │   │   │   │   │   │   │   │
+OPS    │       │   │   │   │   │   │   │   │   │   │   │   │   │   │   │   │   │   │   │   │   │
+       Günlük mücadele
+       Sezonluk etkinlikler
+       Yeni fazlar (DLC)
+       Topluluk geri bildirimi
+       Dengeleme güncellemeleri
+
+
+9.3 Ekip Yapısı (Öneri)
+
+Rol Sayı Sorumluluk 
+Oyun Tasarımcısı 1 GDD, mekanik dengeleme, ekonomi 
+Programcı 2 Oyun motoru, backend, API 
+2D Sanatçı 2 UI, karakter/efekt, animasyon 
+Ses Tasarımcısı 1 Müzik, SFX, ses implementasyonu 
+Matematikçi/Puzzle Tasarımcısı 1 Tahta üretimi, zorluk analizi 
+QA Testçi 1 Bug raporlama, denge testi 
+Toplam 8 kişi
+
+───
+
+1. TEKNİK GEREKSİNİMLER
+
+10.1 Hedef Platformlar
+
+Platform Öncelik Teknik Not 
+iOS P1 iPhone 8+, iPad desteği 
+Android P1 API 24+, çeşitli ekran boyutları 
+Web (PWA) P2 Instant play, sosyal paylaşım 
+Steam (PC) P3 Daha sonra, klavye desteği
+
+10.2 Performans Hedefleri
+
+• Yükleme süresi: < 3 saniye (tahta başına)
+• FPS: 60 sabit (mobil)
+• APK boyutu: < 100 MB
+• Bellek kullanımı: < 200 MB
+
+───
+
+1. TEST VE KALİTE PLANI
+
+11.1 Test Türleri
+
+Test Amaç Yöntem 
+Denge Testi Her fazın zorluğu adil mi? AI solver ile çözüm süresi ölçümü 
+Kullanılabilirlik UI anlaşılır mı? 5-10 dış testçi, gözlem 
+Stres Testi Faz 10+ performansı? Otomatik faz atlama simülasyonu 
+Monetizasyon Ödeme duvarı hissi? A/B testi, dönüşüm oranları 
+Lokalizasyon Çeviriler doğru mu? Yerel konuşmacı kontrolü
+
+11.2 Puzzle Üretim Kalitesi
+
+Her üretilen tahta için:
+├── Tek çözüm var mı? (Uniqueness check)
+├── Zorluk skoru nedir? (Empty cells + required techniques)
+├── Çözüm süresi tahmini? (AI benchmark)
+├── İnsan testçi onayı? (En az 3 kişi)
+└── Veritabanına kayıt (metadata ile)
+
+
+───
+
+1. RİSK ANALİZİ
+
+Risk Olasılık Etki Önlem 
+Sudoku pazarı doygun Orta Yüksek Benzersiz mekaniklerle farklılaşma 
+Zorluk dengesi bozuk Yüksek Yüksek AI solver + geniş test havuzu 
+Performans (eski cihazlar) Orta Orta Düşük kalite modu, asset optimizasyonu 
+Çeviri hataları Düşük Orta Yerel konuşmacı kontrolü 
+Monetizasyon direnci Orta Orta Cömert ücretsiz model, reklam seçeneği
+
+───
+
+1. BAŞARI METRİKLERİ (KPI'lar)
+
+Metrik Hedef (İlk 3 Ay) Ölçüm 
+İndirme 100,000 Mağaza analytics 
+D1 Retention %40 Firebase 
+D7 Retention %15 Firebase 
+D30 Retention %8 Firebase 
+ARPDAU 0.05 Monetizasyon paneli 
+Ortalama Seans Süresi 12 dk Analytics 
+Faz 3'e Ulaşan Oyuncu %20 Oyun içi event
+
+───
+
+1. GÜNCELLEME YOL HARİTASI (Post-Launch)
+
+Sürüm İçerik Tahmini Tarih 
+v1.0 Launch: Faz 1-5, 3 mod T0 
+v1.1 Yeni tema: "Cyberpunk" T0 + 1 ay 
+v1.2 Çok oyuncu modları T0 + 2 ay 
+v1.3 Faz 6-8: "Kuantum" mekanikleri T0 + 3 ay 
+v2.0 "Yaratıcı Mod": Oyuncu tahta üretimi T0 + 6 ay
+
+───
+
+Bu doküman, oyunun kodlanmadan önce ihtiyaç duyulan her şeyi kapsar. Ekip bu dokümana göre üretime başlayabilir, sanatçılar ArtBible'a, ses tasarımcısı AudioBible'a, programcılar ise teknik gereksinimlere göre çalışabilir.
+
+Belirli bir bölümü daha detaylandırmamı ister misin? Örneğin puzzle üretim algoritması (matematiksel) veya UI wireframe'leri (ekran ekran tanımları)?
