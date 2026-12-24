@@ -11,3 +11,10 @@ Karakter, başı ve sonu görünmeyen sonsuz bir merdivende uyanır. Yukarı ç�
 
 ## Durum
 Erken fikir aşaması. Tam hikâye, karakter, olay örgüsü ve final henüz belirlenmedi.
+
+
+## Gemini + ChatGPT dışa aktarımı
+
+- Kaynak sohbet: **2** (Gemini 2, ChatGPT 0); **6 mesaj**.
+- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
+- Bu klasör 13 Bulut hikâyesidir; 2026-03-20 tarihli bağımsız Sonsuz Merdiven düşünce deneyi ayrı klasörde tutulur.
