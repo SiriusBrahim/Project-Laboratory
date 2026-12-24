@@ -404,3 +404,24 @@ Bu grupta aşağıdaki 10 sohbetin dışa aktarım JSON'undaki metin içerikleri
 - **Kupa Tasarımı Yorumları** — 2025-05-26 — `6833c437-8e38-8011-86d8-4f865db6f137` — Önce ABD, ardından Türkiye temalı kupa grafiği; kullanıcı Bozkurt ve Atatürk silueti, 1923 tarihi ve tipografi/kompozisyon revizyonları istedi. Son bölümde beyaz zemin, siyah karakalem, yandan çadır, büyük kamp ateşi, çam ağaçları ve üstte nokta yıldızlardan oluşan yeni görsel tarifine geçti. Bir dizi görsel tasarım talebi olsa da kalıcı yazarlık eseri veya yazılım ürünü değil.
 
 **Sınıflandırma notu:** Logo Tasarımı Konsepti ile Altın Rengi Kodu arasında kişisel marka kimliği bakımından olası bağ vardır. Bu bağ korunmuştur; ancak yeni bir kategori veya proje klasörü kullanıcı kararı olmadan oluşturulmamıştır. Diğer sohbetler tek seferlik bilgi, görsel veya düşünsel talepler olarak kaydedilmiştir. Ham dışa aktarım JSON'ları GitHub'a yüklenmedi.
+
+
+## 2026-12-24 — On sekizinci grup kaynak kapsam denetimi
+
+Bu grupta aşağıdaki 10 sohbetin dışa aktarım JSON'undaki metin içerikleri incelendi. Yalnızca **Özgürlük ve Sorumluluk** sohbeti, Tanrı ile Diyalog yazarlık projesiyle olası tematik devamlılık gösterdiği için çapraz kaynak olarak ilişkilendirildi. Diğer dokuz sohbet mevcut Yazarlık/Uygulama taksonomisinde kalıcı proje olarak doğrulanmadı.
+
+- **Dengeli Portföy Oluşturma** — 2025-05-28 — `68366416-05e4-8011-a4b0-69723e4100ce` — Kullanıcının verdiği çekirdek/uydu model portföy metnini tabloya, grafiklere ve PDF'ye dönüştürme talebi. Kişisel yatırım planı veya sürdürülen yazılım/araştırma ürünü değil; tek seferlik finansal içerik düzenleme/görselleştirme.
+- **Neon tarzı görsel** — 2025-05-30 — `6839de72-87dc-8011-989b-ff85f49f2e40` — Örnek görsele benzer yeşil neon para temalı görsel üretimi ve karşılaştırması. Tekil görsel tasarım talebi; marka/ürün projesi doğrulanmadı.
+- **Profesyonel Tasarım İsteği** — 2025-05-31 — `683b3f02-4e80-8011-9da1-4b1a55c56a1f` — “Ölüm bizi ayırana kadar” mesajlı romantik tasarımın profesyonelleştirilmesi, İngilizce ifade ve görsel iyileştirme önerileri. Tek seferlik tasarım iterasyonu.
+- **Özgürlük ve Sorumluluk** — 2025-06-04 — `68404f19-24e8-8011-a377-4a5e5476a07c` — Özgür irade, kötülük problemi, Tanrı'nın müdahalesi, Kabil-Habil anlatısı ve ilahi adalet üzerine iki metnin birleştirilmesi ve kısaltılması. 2025-06-04 tarihli **Tanrı ile Diyalog** sohbetindeki aynı temalarla güçlü bağ gösterir. Aynı eserin parçası olduğuna dair kanıt olmadığından “tematik çapraz kaynak; eser eşleşmesi kesin değil” statüsüyle ilişkilendirildi.
+- **Duvar Kağıdı Tasarımı** — 2025-06-05 — `68410e2a-9668-8011-8d0d-caaabd0a6b3f` — Bardak üzerindeki görselin duvar kâğıdına dönüştürülmesi için tek cümlelik görsel düzenleme talebi. Kaynak görsel metin dışa aktarımında görünür değil; bağımsız proje kanıtı yok.
+- **Kurbanın Anlamı ve Değişimi** — 2025-06-06 — `68430aac-4230-8011-a80d-2be826ff7e87` — Kurban ibadetinin günümüzdeki maddi/duygusal anlamı üzerine kullanıcının deneme paragrafını düzenleme ve genişletme talebi. Tek seferlik yazı düzenleme; devam eden eser/proje bağlantısı kanıtlanmadı.
+- **Görsel Tasarım Talebi** — 2025-06-07 — `6843e8d3-4830-8011-9ec3-9ffd8411346d` — Beyaz zeminde Boston/Red Sox tipografili görsel oluşturma talebi. Tekil spor temalı grafik; kalıcı ürün veya marka projesi değil.
+- **Altın Şerit Ekleme** — 2025-06-07 — `6843fdc6-2edc-8011-820b-5dc9200c15bd` — Bir görselin üst ve alt kenarına altın şerit eklenmesi. Bağlı görsel metin dışa aktarımında görünmediğinden hangi önceki tasarıma ait olduğu kesinleştirilemedi; tek seferlik görsel düzenleme olarak tutuldu.
+- **Öbür Gün Tercihi** — 2025-06-15 — `684e25c1-349c-8011-b907-0c72ab89b021` — Nazım Hikmet'e atfedilen kısa şiirde “yarın” yerine “öbür gün” kullanımının anlamı üzerine edebî yorum. Tek seferlik şiir çözümlemesi; yeni eser geliştirme süreci değil.
+- **Uzay Fotoğrafı İsteği** — 2025-06-15 — `684f5307-d66c-8011-88e9-9f818921e4fc` — “Houston, we have a problem” sözüne uygun retro 1970'ler NASA estetiğinde, ardından 21:9 oranında görsel üretme talebi. Tek seferlik görsel üretim.
+
+### Proje bağlantısı
+- **Tanrı ile Diyalog** — `Yazarlık/tanri-ile-diyalog`: “Özgürlük ve Sorumluluk” sohbeti kaynak indeksine ve ayrıntılı senteze çapraz kaynak olarak eklendi. Eser eşleşmesinin kesin olmadığı proje belgelerinde belirtildi; yeni proje klasörü açılmadı.
+
+Bu grupta dokuz sohbet proje klasörüne alınmadı. Tam transkriptler GitHub'a kopyalanmadı; kaynak UUID'leri ve kapsam kararları kaydedildi.

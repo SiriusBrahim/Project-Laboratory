@@ -6,3 +6,6 @@
 4. Asistanın önceki cevaplarını yaratıcı taslak olarak ele al; bunları İslam kelamının veya başka bir inanç geleneğinin kesin öğretisi gibi sunma.
 5. Ayna Hikâyesi ile aynı evrende olup olmadığını ve anlatının kısa diyalog, öykü veya daha uzun eser formatını kullanıcı kararıyla netleştir.
 6. Diyalogların nihai sırasını ve anlatıcı sesini belirledikten sonra sahne taslağını yaz; kullanıcı onayıyla kesinleşen görüşleri DECISIONS.md içine al.
+
+
+7. “Özgürlük ve Sorumluluk” sohbetinin Tanrı ile Diyalog'un aynı eseri olup olmadığını kullanıcıya sor; doğrulanana kadar çapraz kaynak statüsünü koru.

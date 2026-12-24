@@ -229,3 +229,10 @@ Bu turda yeni proje klasörü açılmadı. Manifestteki 173 toplam kaynak sayıs
 - **Hayatta Kalma Planı**, **Esprili Karikatür Fikri**, **İnsanlık Amacı Felsefesi**, **Korku Karakteri Tasarımı**, **Kalp Krizi İlk Yardım**, **Güneşe Bakınca Görülen İz**, **Ceket Motifi Görseli** ve **Kupa Tasarımı Yorumları**: sırasıyla varsayımsal para kazanma senaryosu, tek seferlik karikatür, felsefi sohbet, tek karakter görseli, sağlık bilgisi, art görüntü açıklaması, motif görseli ve kupa/grafik tasarım iterasyonları. Mevcut Yazarlık/Uygulama taksonomisinde kalıcı proje olarak doğrulanmadılar.
 
 Bu grup için yeni proje klasörü açılmadı. Logo ile ilgili iki sohbetin olası ortak kişisel marka bağlamı kaybolmaması için manifestte ayrı ayrı ve çapraz ilişki notuyla tutuldu. Önceki genel envanter sayıları, grup bazlı kaynak denetimi ilerledikçe yeniden hesaplanmalıdır; tarihsel ilk inceleme sayıları tamamlanma göstergesi olarak kullanılmamalıdır.
+
+
+## 2026-12-24 on sekizinci grup — 10 sohbet kaynak kapsam denetimi
+
+10 sohbetin tam metin içerikleri dışa aktarım JSON'undan incelendi. Yalnızca **Özgürlük ve Sorumluluk** (2025-06-04, `68404f19-24e8-8011-a377-4a5e5476a07c`) Tanrı ile Diyalog projesiyle güçlü tematik bağ gösterdi; aynı eserin parçası olduğu kesin olmadığından çapraz kaynak olarak eklendi. Diğer dokuz sohbet (Dengeli Portföy Oluşturma, Neon tarzı görsel, Profesyonel Tasarım İsteği, Duvar Kağıdı Tasarımı, Kurbanın Anlamı ve Değişimi, Görsel Tasarım Talebi, Altın Şerit Ekleme, Öbür Gün Tercihi, Uzay Fotoğrafı İsteği) tek seferlik finansal içerik düzenleme, görsel tasarım, yazı düzenleme veya şiir yorumlama talepleri olarak sınıflandırıldı. Yeni proje klasörü açılmadı.
+
+Tanrı ile Diyalog klasörünün yedi standart belgesi yeni çapraz kaynağı ve eşleşme belirsizliğini yansıtacak biçimde güncellendi.
