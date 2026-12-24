@@ -11,3 +11,7 @@ Sistem yalnızca benzerlik bulmamalı; her bağlantının hangi birincil/ikincil
 - [Proje geçmişi](PROJECT_HISTORY.md) · [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
 
 Konsept aşamasıdır; çalışan veri tabanı, crawler, bilgi grafiği veya araştırma motoru doğrulanmamıştır.
+
+## Gemini + ChatGPT dışa aktarımı
+- Kaynak sohbet: **3** (Gemini 1, ChatGPT 2); **10 mesaj**.
+- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
