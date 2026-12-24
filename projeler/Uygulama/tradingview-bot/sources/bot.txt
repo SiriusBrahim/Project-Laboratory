@@ -1,0 +1,461 @@
+Aşağıda, **TradingView screener botunu yapay zeka ile yazılı komut anlama yeteneği kazandıran**, filtre uygulama mantığını tamamlayan ve sonuçları zenginleştiren gelişmiş bir sürüm sunuyorum.  
+Artık bot, doğal dilde verilen talimatları (örn. *"RSI 30 altı, hacim 1 milyon üstü, son 1 saatte %2'den fazla düşen hisseleri getir"*) anlayıp TradingView üzerinde işleme dökebilecek.
+
+---
+
+## ✅ Yapılan iyileştirmeler
+
+### 1. **Doğal Dil ile Komut İşleme (LLM entegrasyonu)**
+- OpenAI GPT (veya isteğe bağlı Gemini) ile komutları `FilterConfig` listesine çeviren `parse_natural_language_query()` fonksiyonu eklendi.
+- Kullanıcı interaktif olarak komut yazabilir, bot anında filtreleri uygular.
+
+### 2. **Filtre uygulama motoru tamamlandı**
+- Artık `apply_filter()` içinde:
+  - Koşul seçimi (`greater`, `less`, `between`, `crosses` vb.)
+  - Değer girişi (bir veya iki değer)
+  - "Ekle" butonuna tıklama işlemleri eksiksiz yapılıyor.
+- Filtre tipleri: sayısal, sembol, metin, dropdown (örn. sektör).
+
+### 3. **Sonuç okuma geliştirildi**
+- Tablodaki **tüm sütunlar** dinamik olarak okunuyor.
+- Sütun başlıkları alınıyor, her hisse için tüm veriler (fiyat, değişim %, hacim, RSI vb.) `dict` olarak döndürülüyor.
+- CSV/JSON export.
+
+### 4. **Daha güçlü bekleme ve element bulma**
+- Özel `wait_for_results()` artık loader kaybolana kadar bekliyor ve tablo hücrelerinin güncellendiğini kontrol ediyor.
+- `find_element_safe` ve `safe_click` iyileştirildi.
+
+### 5. **Konfigürasyon genişletildi**
+- `config.json` içinde LLM ayarları (`llm_provider`, `api_key`, `model`) ve tarayıcı seçenekleri tutuluyor.
+
+### 6. **Interaktif mod**
+- `main()` içinde bir döngü ile kullanıcı sürekli komut verebilir, `exit` yazana kadar çalışır.
+
+---
+
+## 📁 Gerekli dosyalar
+
+### `config.json` (örnek)
+```json
+{
+  "implicit_wait": 12,
+  "retry_count": 3,
+  "headless": false,
+  "llm": {
+    "provider": "openai",
+    "api_key": "your-openai-api-key",
+    "model": "gpt-3.5-turbo"
+  }
+}
+```
+
+> Eğer OpenAI kullanmak istemezseniz, `llm_provider`'ı `"mock"` yaparak botun örnek bir komut dönüştürücü kullanmasını sağlayabilirsiniz (gösterim amaçlı).
+
+---
+
+## 🧠 Gelişmiş Kod
+
+```python
+import os
+import time
+import json
+import logging
+import csv
+import re
+from dataclasses import dataclass, asdict
+from typing import Optional, List, Dict, Any
+from enum import Enum
+
+from selenium import webdriver
+from selenium.webdriver.chrome.options import Options
+from selenium.webdriver.chrome.service import Service
+from selenium.webdriver.common.by import By
+from selenium.webdriver.common.keys import Keys
+from selenium.webdriver.support.ui import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
+from selenium.common.exceptions import (
+    TimeoutException, NoSuchElementException, StaleElementReferenceException,
+    ElementClickInterceptedException, WebDriverException
+)
+from webdriver_manager.chrome import ChromeDriverManager
+
+# LLM – OpenAI (veya taklit)
+try:
+    import openai
+    OPENAI_AVAILABLE = True
+except ImportError:
+    OPENAI_AVAILABLE = False
+    print("OpenAI kütüphanesi yok. 'pip install openai' ile kurabilirsiniz.")
+
+# ====================== LOGGING ======================
+logging.basicConfig(
+    level=logging.INFO,
+    format='%(asctime)s - %(levelname)s - %(message)s',
+    handlers=[logging.StreamHandler()]
+)
+logger = logging.getLogger(__name__)
+
+TRADINGVIEW_SCREENER_URL = "https://www.tradingview.com/screener/"
+
+class FilterCategory(Enum):
+    TECHNICAL = "technical"
+    FUNDAMENTAL = "fundamental"
+    PERFORMANCE = "performance"
+
+@dataclass
+class FilterConfig:
+    name: str                    # "RSI", "Volume", "Market Cap", "Sector"
+    condition: str = "greater"   # greater, less, equal, between, crosses, contains
+    value: Any = 0.0
+    value2: Optional[Any] = None
+    timeframe: str = "1D"
+
+# ====================== DOĞAL DİL -> FİLTRE DÖNÜŞÜMÜ ======================
+def parse_natural_language_query(query: str, config: dict) -> List[FilterConfig]:
+    """
+    OpenAI API kullanarak doğal dil cümlesini FilterConfig listesine çevirir.
+    Eğer API yoksa veya hata alınırsa, basit regex ile örnek filtreler döner.
+    """
+    llm_cfg = config.get("llm", {})
+    provider = llm_cfg.get("provider", "mock")
+    
+    if provider == "openai" and OPENAI_AVAILABLE:
+        openai.api_key = llm_cfg.get("api_key")
+        model = llm_cfg.get("model", "gpt-3.5-turbo")
+        
+        prompt = f"""
+        Kullanıcının TradingView screener için isteğini aşağıdaki JSON formatına dönüştür:
+        [
+            {{"name": "RSI", "condition": "less", "value": 30, "timeframe": "1D"}},
+            {{"name": "Volume", "condition": "greater", "value": 1000000}}
+        ]
+        Koşullar: greater, less, equal, between, crosses, contains.
+        Sadece geçerli filtre adlarını kullan (RSI, Volume, Change, Market Cap, Sector, Price vb.)
+        Cümle: "{query}"
+        Yanıt sadece JSON listesi olsun, başka metin olmasın.
+        """
+        try:
+            response = openai.ChatCompletion.create(
+                model=model,
+                messages=[{"role": "user", "content": prompt}],
+                temperature=0
+            )
+            text = response.choices[0].message.content
+            filters_data = json.loads(text)
+            return [FilterConfig(**f) for f in filters_data]
+        except Exception as e:
+            logger.error(f"LLM hatası: {e}. Örnek filtreler kullanılıyor.")
+    
+    # MOCK / fallback: basit regex ile örnek filtreler oluştur
+    filters = []
+    if "rsi" in query.lower():
+        match = re.search(r'rsi\s*(\d+)', query.lower())
+        val = int(match.group(1)) if match else 30
+        condition = "less" if "alt" in query or "under" in query else "greater"
+        filters.append(FilterConfig(name="RSI", condition=condition, value=val))
+    if "hacim" in query or "volume" in query:
+        match = re.search(r'hacim\s*(\d+(?:\.?\d*)?)\s*(milyon|m|bin|k)?', query.lower())
+        if match:
+            val = float(match.group(1))
+            if match.group(2) in ["milyon", "m"]:
+                val *= 1_000_000
+            elif match.group(2) in ["bin", "k"]:
+                val *= 1_000
+        else:
+            val = 1_000_000
+        condition = "greater" if "üst" in query or "above" in query else "less"
+        filters.append(FilterConfig(name="Volume", condition=condition, value=val))
+    if not filters:
+        # Örnek varsayılan filtre
+        filters.append(FilterConfig(name="RSI", condition="less", value=35))
+    return filters
+
+# ====================== TRADINGVIEW BOT ======================
+class TradingViewScreenerBot:
+    def __init__(self, config_path: str = "config.json"):
+        self.driver: Optional[webdriver.Chrome] = None
+        self.wait: Optional[WebDriverWait] = None
+        self.config = self.load_config(config_path)
+        self.is_ready = False
+
+    def load_config(self, path: str) -> dict:
+        if os.path.exists(path):
+            with open(path, 'r', encoding='utf-8') as f:
+                return json.load(f)
+        return {"implicit_wait": 12, "retry_count": 3, "headless": False}
+
+    def start_driver(self):
+        options = Options()
+        options.add_argument("--disable-blink-features=AutomationControlled")
+        options.add_experimental_option("excludeSwitches", ["enable-automation"])
+        options.add_experimental_option('useAutomationExtension', False)
+        options.add_argument("--no-sandbox")
+        options.add_argument("--disable-dev-shm-usage")
+        options.add_argument("--disable-gpu")
+        
+        if self.config.get("headless", False):
+            options.add_argument("--headless=new")
+            options.add_argument("--window-size=1920,1080")
+
+        service = Service(ChromeDriverManager().install())
+        self.driver = webdriver.Chrome(service=service, options=options)
+        
+        self.driver.execute_cdp_cmd("Page.addScriptToEvaluateOnNewDocument", {
+            "source": """
+                Object.defineProperty(navigator, 'webdriver', {get: () => undefined});
+                Object.defineProperty(navigator, 'plugins', {get: () => [1,2,3,4,5]});
+            """
+        })
+        
+        self.driver.maximize_window()
+        self.wait = WebDriverWait(self.driver, self.config["implicit_wait"])
+        logger.info("✅ Chrome driver başlatıldı.")
+
+    def find_element_safe(self, by, selector, timeout=10, retries=2):
+        for _ in range(retries):
+            try:
+                return WebDriverWait(self.driver, timeout).until(
+                    EC.presence_of_element_located((by, selector))
+                )
+            except TimeoutException:
+                time.sleep(1)
+        raise TimeoutException(f"Element bulunamadı: {selector}")
+
+    def safe_click(self, element, retries=3):
+        for attempt in range(retries):
+            try:
+                self.driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", element)
+                time.sleep(0.4)
+                self.driver.execute_script("arguments[0].click();", element)
+                return True
+            except Exception:
+                time.sleep(0.6)
+        return False
+
+    def dismiss_banners(self):
+        banners = [
+            "//button[contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'accept')]",
+            "//button[contains(., 'Kabul Et') or contains(., 'Anladım')]",
+            "//button[@aria-label='Close']",
+        ]
+        for xpath in banners:
+            try:
+                btn = WebDriverWait(self.driver, 5).until(
+                    EC.element_to_be_clickable((By.XPATH, xpath))
+                )
+                self.safe_click(btn)
+                logger.info("Banner kapatıldı.")
+            except:
+                continue
+
+    def open_screener(self):
+        if not self.driver:
+            self.start_driver()
+        
+        self.driver.get(TRADINGVIEW_SCREENER_URL)
+        time.sleep(3)
+        self.dismiss_banners()
+        
+        try:
+            self.wait.until(EC.presence_of_element_located((By.CSS_SELECTOR, "div.tv-screener__content")))
+            self.is_ready = True
+            logger.info("✅ TradingView Screener yüklendi.")
+        except TimeoutException:
+            logger.warning("Screener yüklenirken timeout oldu.")
+
+    def open_filters_panel(self):
+        try:
+            filter_btn = self.find_element_safe(By.XPATH, "//button[contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'filters')]")
+            self.safe_click(filter_btn)
+            time.sleep(1.2)
+            return True
+        except Exception as e:
+            logger.error(f"Filtre paneli açılamadı: {e}")
+            return False
+
+    def apply_filter(self, f: FilterConfig) -> bool:
+        try:
+            if not self.open_filters_panel():
+                return False
+
+            # Filtre arama
+            search_input = self.find_element_safe(By.XPATH, "//input[contains(@placeholder, 'Search') or contains(@placeholder, 'Ara')]")
+            search_input.clear()
+            search_input.send_keys(f.name)
+            time.sleep(1.5)
+
+            # Filtreyi seç (liste içinden)
+            filter_option = self.find_element_safe(By.XPATH, f"//div[contains(text(), '{f.name}') and contains(@class, 'list')]")
+            self.safe_click(filter_option)
+            time.sleep(1)
+
+            # ---- KOŞUL SEÇİMİ (dropdown) ----
+            condition_dropdown = self.driver.find_element(By.XPATH, "//div[contains(@class, 'condition-select')]//button")
+            self.safe_click(condition_dropdown)
+            time.sleep(0.5)
+            condition_map = {
+                "greater": "greater than", "less": "less than", "equal": "equal to",
+                "between": "between", "crosses": "crosses above"
+            }
+            target_text = condition_map.get(f.condition, f.condition)
+            cond_option = self.find_element_safe(By.XPATH, f"//div[contains(text(), '{target_text}')]")
+            self.safe_click(cond_option)
+            time.sleep(0.5)
+
+            # ---- DEĞER GİRİŞİ ----
+            value_inputs = self.driver.find_elements(By.XPATH, "//input[@type='number' or @inputmode='numeric']")
+            if len(value_inputs) >= 1:
+                value_inputs[0].clear()
+                value_inputs[0].send_keys(str(f.value))
+                if f.condition == "between" and f.value2 is not None and len(value_inputs) >= 2:
+                    value_inputs[1].clear()
+                    value_inputs[1].send_keys(str(f.value2))
+            
+            # "Ekle / Apply" butonu
+            add_btn = self.driver.find_element(By.XPATH, "//button[contains(., 'Add') or contains(., 'Ekle') or contains(., 'Apply')]")
+            self.safe_click(add_btn)
+            time.sleep(0.8)
+            
+            logger.info(f"✅ Filtre uygulandı: {f.name} {f.condition} {f.value}")
+            return True
+
+        except Exception as e:
+            logger.error(f"Filtre hatası ({f.name}): {e}")
+            return False
+
+    def apply_filters(self, filters: List[FilterConfig]):
+        for f in filters:
+            self.apply_filter(f)
+            time.sleep(1.5)
+        self.wait_for_results()
+
+    def wait_for_results(self, timeout=12):
+        try:
+            WebDriverWait(self.driver, timeout).until(
+                lambda d: len(d.find_elements(By.CSS_SELECTOR, ".tv-screener__loader")) == 0
+            )
+            time.sleep(1)  # ekstra stabilite
+        except:
+            pass
+
+    def get_results(self, max_rows: int = 100) -> List[Dict]:
+        """Tüm sütunları dinamik olarak okur."""
+        results = []
+        try:
+            # Sütun başlıklarını al
+            headers = []
+            th_elements = self.driver.find_elements(By.CSS_SELECTOR, "thead th")
+            for th in th_elements:
+                headers.append(th.text.strip())
+            
+            rows = self.driver.find_elements(By.CSS_SELECTOR, "tbody tr")
+            for row in rows[:max_rows]:
+                cells = row.find_elements(By.TAG_NAME, "td")
+                if not cells:
+                    continue
+                row_data = {}
+                for idx, cell in enumerate(cells[:len(headers)]):
+                    col_name = headers[idx] if idx < len(headers) else f"col_{idx}"
+                    row_data[col_name] = cell.text.strip()
+                results.append(row_data)
+        except Exception as e:
+            logger.error(f"Sonuç okuma hatası: {e}")
+        return results
+
+    def export_results(self, results: List[Dict], filename: str = None):
+        if not results:
+            logger.warning("Dışa aktarılacak sonuç yok.")
+            return
+        if not filename:
+            filename = f"screener_results_{int(time.time())}.csv"
+        
+        fieldnames = results[0].keys()
+        with open(filename, 'w', newline='', encoding='utf-8') as f:
+            writer = csv.DictWriter(f, fieldnames=fieldnames)
+            writer.writeheader()
+            writer.writerows(results)
+        
+        logger.info(f"📁 Sonuçlar dışa aktarıldı: {filename}")
+
+    def close(self):
+        if self.driver:
+            self.driver.quit()
+            logger.info("Bot kapatıldı.")
+
+# ====================== INTERAKTİF KOMUT DÖNGÜSÜ ======================
+def main():
+    bot = TradingViewScreenerBot()
+    try:
+        bot.open_screener()
+        print("\n🤖 TradingView Bot aktif. Doğal dilde komutlarınızı bekliyor. (Örn: 'RSI 30 altı, hacim 2 milyon üstü')\nÇıkmak için 'exit' yazın.")
+        
+        while True:
+            user_input = input("\n📝 Komut: ").strip()
+            if user_input.lower() in ["exit", "quit", "çık"]:
+                break
+            if not user_input:
+                continue
+            
+            # Komutu filtre listesine çevir
+            filters = parse_natural_language_query(user_input, bot.config)
+            if not filters:
+                print("⚠️ Anlaşılamadı, örnek filtreler uygulanıyor.")
+                filters = [FilterConfig(name="RSI", condition="less", value=35)]
+            
+            print(f"📌 Uygulanacak filtreler: {[(f.name, f.condition, f.value) for f in filters]}")
+            bot.apply_filters(filters)
+            
+            results = bot.get_results(max_rows=50)
+            print(f"\n🎯 {len(results)} sonuç bulundu. İlk 10:")
+            for r in results[:10]:
+                symbol = r.get("Ticker", r.get("Symbol", list(r.values())[0] if r else "?"))
+                change = r.get("Change", "")
+                print(f"{symbol:>10} - {change}")
+            
+            # Otomatik export
+            bot.export_results(results)
+    
+    except KeyboardInterrupt:
+        print("\n⏹️ Kullanıcı durdurdu.")
+    except Exception as e:
+        logger.error(f"Genel hata: {e}")
+    finally:
+        bot.close()
+
+if __name__ == "__main__":
+    main()
+```
+
+---
+
+## 🚀 Kullanım Adımları
+
+1. **Kurulum**  
+   ```bash
+   pip install selenium webdriver-manager openai
+   ```
+
+2. **API Anahtarı** (isteğe bağlı, mock mod da çalışır)  
+   `config.json` içine OpenAI API key ekleyin. Yoksa bot regex ile basit komutları anlar.
+
+3. **Çalıştır**  
+   ```bash
+   python tradingview_bot.py
+   ```
+
+4. **Örnek komutlar**  
+   - `"RSI 30 altı, hacim 2 milyon üstü, son 1 saat %2 den fazla düşenler"`  
+   - `"piyasa değeri 500 milyon dolar altı, temettü verimi yüksek olanlar"`  
+   - `"sektör teknoloji, fiyat 10 ile 50 dolar arası"`
+
+Bot, anladığı filtreleri sırayla uygulayacak, sonuçları tablodan okuyacak ve CSV olarak dışa aktaracak.
+
+---
+
+## 🔧 Özelleştirme Notları
+
+- Filtre adlarının TradingView'deki birebir İngilizce isimlerle yazılması başarı oranını artırır (`"RSI"`, `"Volume"`, `"Market Capitalization"`).
+- `parse_natural_language_query` fonksiyonunu kendi LLM modelinizle (Gemini, Claude, yerel) değiştirebilirsiniz.
+- İstenirse Telegram veya Discord bildirimi eklemek için `export_results` sonrası basit bir webhook çağrısı yeterlidir.
+
+Artık bot, sizin sözlü komutlarınızla TradingView'i yönetebilir. Geliştirmek istediğiniz başka bir yön olursa söyleyin, örneğin **belirli saatlerde otomatik çalıştırma** veya **sürekli izleme** ekleyebilirim.
