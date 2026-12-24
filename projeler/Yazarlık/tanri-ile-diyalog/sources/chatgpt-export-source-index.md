@@ -1,6 +1,6 @@
 # Tanrı ile Diyalog — ChatGPT Dışa Aktarım Kaynakları
 
-- 2025-06-04 — Tanrı ile Diyalog
+- 2025-06-04 — Tanrı ile Diyalog — `68402186-f284-8011-aab6-d8b01ba1e20c`
 - 2025-06-04 — Özgürlük ve Sorumluluk (tematik bağ; kesin eşleşme değil)
 
 Tam mesaj metinleri orijinal `conversations-000.json` ve `conversations-001.json` dosyalarında korunur. Bu dosya kaynak envanteridir; tam transkript değildir. Görsel/ses/video ekleri burada yeniden üretilmez.
