@@ -1,0 +1,169 @@
+Harika bir fikir! Sınav Hazırlık Uygulaması için kapsamlı bir plan hazırlıyorum. Mobil Android uygulaması olacağı için React Native veya Flutter gibi cross-platform çözümler düşünebiliriz, ancak sadece Android odaklıysak native Kotlin daha performanslı olur.
+
+───
+
+📋 Uygulama Planı: "Sınava Hazır"
+
+1. Temel Özellikler & Ekranlar
+
+Ekran Açıklama 
+Ana Sayfa Ders kategorileri (Matematik, Türkçe, Fen, Sosyal, KPSS Genel Kültür vb.) 
+Soru Çözüm Ekranı Ana etkileşim alanı - üstte soru, altta çözüm alanı 
+İlerleme/Dashboard Çözülen soru sayısı, doğru/yanlış istatistikleri, günlük hedef 
+Soru Bankası Filtreleme (konu, zorluk, sınav tipi) 
+Profil & Ayarlar Sınav tipi seçimi (İlkokul/Lise/KPSS)
+
+───
+
+1. Soru Çözüm Ekranı Layout'u
+
+Sayısal Dersler (Matematik, Geometri, Fen):
+
+┌─────────────────────────┐
+│  [Soru #1 - Büyük Alan] │  ← Soru metni/formül/resim
+│                         │
+│  ~%40 ekran             │
+├─────────────────────────┤
+│  [Çözüm Alanı - Geniş]  │  ← Boş kağıt hissi, çizim yapılabilir
+│                         │     Not alma, formül yazma
+│  ~%60 ekran             │
+│  [Kalem/Eraser/Renk]    │
+└─────────────────────────┘
+        [A] [B] [C] [D] [E]  ← Cevap şıkları (altta veya yanda)
+
+
+Sözel Dersler (Türkçe, Tarih, Coğrafya, KPSS Genel Kültür):
+
+┌─────────────────────────┐
+│  [Soru #1]              │  ← Kompakt soru alanı
+├─────────────────────────┤
+│  [Soru #2]              │  ← İkinci soru (isteğe bağlı)
+├─────────────────────────┤
+│  [Çözüm Alanı - Kısa]   │  ← Not alma, paragraf altı çizme
+│  ~%25 ekran             │     Kelime işaretleme
+└─────────────────────────┘
+        [A] [B] [C] [D] [E]
+
+
+───
+
+1. Teknik Mimarisi
+
+📱 Android Uygulaması (Kotlin + Jetpack Compose)
+├── UI Layer
+│   ├── Compose Screens (Ana Sayfa, Soru, İstatistik)
+│   └── Custom Components (Çizim Canvas, Formül Editörü)
+├── Domain Layer  
+│   ├── Soru Yönetimi (Soru tipi, zorluk, konu)
+│   ├── Çözüm Takibi (Doğru/Yanlış, süre, notlar)
+│   └── Kullanıcı İlerlemesi
+└── Data Layer
+    ├── Local DB (Room) - çevrimdışı çalışma
+    ├── Remote API (opsiyonel) - yeni sorular, senkronizasyon
+    └── Asset'ler - gömülü soru bankası (başlangıç için)
+
+
+───
+
+1. Veri Modeli (Örnek)
+
+kotlin
+// Ders/Sınav Kategorisi
+enum class SinavTipi { ILKOKUL, ORTAOKUL, LISE, YKS, KPSS, ALES }
+
+// Soru yapısı
+data class Soru(
+    val id: String,
+    val ders: Ders,           // MATEMATIK, TURKCE, FEN, SOSYAL...
+    val sinavTipi: SinavTipi,
+    val zorluk: Zorluk,       // KOLAY, ORTA, ZOR
+    val konu: String,         // "Türev", "Paragraf", "Osmanlı Tarihi"
+    val soruMetni: String,
+    val gorselUrl: String?,   // Formül, grafik, harita
+    val secenekler: List<String>, // ["A) ...", "B) ..."]
+    val dogruCevap: Int,      // 0=A, 1=B...
+    val cozumAciklamasi: String,
+    val cozumAdimlari: List<String>? // Sayısal için adım adım
+)
+
+// Kullanıcı etkileşimi
+data class CozumKaydi(
+    val soruId: String,
+    val verilenCevap: Int?,
+    val cozumSuresi: Int,     // saniye
+    val cizimNotlari: Bitmap?, // Canvas'ta çizilenler
+    val yanitNotu: String?,   // Yazılan notlar
+    val tarih: Long
+)
+
+
+───
+
+1. Özellik Önceliklendirme (MVP → Gelişmiş)
+
+Aşama Özellikler Süre (Tahmini) 
+MVP v1.0 Temel soru gösterimi, şık seçimi, doğru/yanlış kontrolü, basit istatistik 2-3 hafta 
+v1.1 Çizim/Not alma alanı (Canvas), sayfa düzeni (sayısal/sözel) +1 hafta 
+v1.2 Soru bankası filtreleme, günlük hedef, streak +1 hafta 
+v2.0 Çevrimdışı çalışma (Room DB), bulut senkronizasyon, hesap sistemi +2-3 hafta 
+v2.1 AI destekli açıklama, video çözüm entegrasyonu +2 hafta
+
+───
+
+1. Soru Çözüm Ekranı İçin Teknik Detaylar
+
+Canvas Çizim Alanı:
+• Canvas + Path kullanarak parmak/kalem ile çizim
+• Renk seçici (kırmızı, mavi, siyah, yeşil)
+• Silgi modu
+• Çizimi kaydetme (her soru için ayrı bitmap)
+• Zoom/Pan desteği (formüllerde yakınlaştırma)
+
+Formül Desteği (Matematik için):
+• Basit: Unicode karakterler (², ³, √, π, ∑)
+• İleri: MathJax veya KaTeX entegrasyonu (WebView ile)
+• Veya basit bir formül editörü (üst simge, alt simge, kesir)
+
+───
+
+1. Soru İçeriği & Veri Kaynağı
+
+Başlangıç için:
+• Gömülü JSON/XML dosyası ile 50-100 örnek soru
+• Her sınav tipi için 20'şer soru
+
+İleri seviye:
+• Admin paneli (Firebase/Backend) ile soru ekleme
+• Kullanıcıların soru bildirmesi (hata/yanlış soru)
+• AI ile soru üretimi (opsiyonel)
+
+───
+
+1. UI/UX Önerileri
+
+• Karanlık Mod: Uzun çalışma saatleri için göz yorgunluğunu azaltma
+• Odak Modu: Bildirimleri kapatma, tam ekran soru çözümü
+• Pomodoro Timer: 25 dk çalışma / 5 dk mola entegrasyonu
+• Sesli Okuma: Sözel sorular için TTS (Text-to-Speech)
+• İlerleme Çubuğu: "Bugün 15/20 soru çözdünüz"
+
+───
+
+1. Geliştirme Adımları (Başlangıç)
+
+1. Proje Kurulumu - Android Studio, Jetpack Compose template
+2. Navigasyon - Bottom Bar (Ana Sayfa / Soru Bankası / İstatistik / Profil)
+3. Soru Ekranı Tasarımı - Sayısal/Sözel layout'ları
+4. Basit Soru Modeli - JSON'dan soru yükleme
+5. Cevaplama Mekaniği - Şık seçimi, doğru/yanlış feedback
+6. İstatistik Ekranı - Basit grafikler (doğru/yanlış oranı)
+7. Çizim Alanı - Canvas implementasyonu
+
+───
+
+Bu plan size uygun mu? Özellikle şu konularda detaylandırmamı ister misiniz:
+
+• Teknik stack (Kotlin mi, Flutter mı?)
+• Soru çizim alanının detaylı implementasyonu
+• Soru veritabanı yapısı ve içerik yönetimi
+• Monetizasyon (ücretsiz + reklam, premium abonelik vb.)
