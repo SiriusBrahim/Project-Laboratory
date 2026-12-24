@@ -229,7 +229,7 @@ Not: Ek dosyalar Library kaynakları olarak indekslendi; bu committe ikili dosya
 ### Uygulama / Pixelfang: Snake Maze
 - 2026-11-09 — Oyun İnceleme Raporu — 6af200d2-d448-83eb-9af5-37d2f0db9ae1
 - 2026-11-29 — Pixelfang geliştirme ve Android test kontrolü (10) — 6b0c29bf-34c0-83ed-885a-f74dbf911c8f
-- Library: https___github.com_SiriusBrahim_PixelFang-Snake-Ma.pdf (30 sayfa; 27.11.2026); Klasik ve Modern Yılan Oyunu Temaları.png (26.11.2026); PixelFang: Klasik ve Modern Temalar.png (26.11.2026).
+- Library: https___github.com_SiriusBrahim_PixelFang-Snake-Ma.pdf (8 sayfa; 27.11.2026); Klasik ve Modern Yılan Oyunu Temaları.png (26.11.2026); PixelFang: Klasik ve Modern Temalar.png (26.11.2026).
 ### Yazarlık / Gölge Han / 313
 - 2025-06-14 — 313 Numaralı Oda Genişletmesi — 684cfa7f-9b6c-8011-af48-b281f6b45107
 - 2025-12-13 — Roman geliştirme önerileri — 693daf8e-9998-8325-a34a-dfdddc1a9240
@@ -237,7 +237,7 @@ Not: Ek dosyalar Library kaynakları olarak indekslendi; bu committe ikili dosya
 - 2025-12-15 — Kitap kapağı geliştirme — 69402a2d-5ad8-8325-b0d1-0ea17bc548af
 - 2025-12-24 — Metin Düzenleme Önerileri — 694c1bb9-9280-8325-affd-80aceedc4580
 - 2026-11-12 — Editoryal Değerlendirme — 6af62b72-6c6c-83eb-b0b5-6ad7f596c081
-- Library: GÖLGE HAN- 313.pdf (29 sayfa; 30.06.2026 snapshot).
+- Library: GÖLGE HAN- 313.pdf (8 sayfa; 30.06.2026 snapshot).
 ### Yazarlık / Yankı Odası
 - 2025-12-20 — Mini hikaye fikri — 69471f45-3d28-832c-8745-c235ba259b12
 - 2025-12-31 — Hikaye Geliştirme Tavsiyeleri — 69554793-6d24-832e-9501-ca632de91477
@@ -477,8 +477,8 @@ Bu grupta dışa aktarım JSON'undaki 10 sohbetin kullanıcı/asistan metin dü�
 ### Taksonomi dışı fiziksel mekân projesi — Doğal Kafe / Bahçe & Lezzet
 Aşağıdaki üç sohbetin aynı fiziksel kafe/mekân tasarımının ardışık geliştirme kayıtları olduğu değerlendirildi:
 - 2026-05-03 — Kafe-Havuz Projesi Görselleştirmesi — `69f7b85b-d5dc-83eb-8395-e34fe3abe282`: 1 dönüm (1000 m²) olarak tarif edilen, işaretli araziye yerleşecek proje için mimari çizim/görselleştirme talebi. Sohbetin asistan yanıtında çalışma butik resort/konaklama ve havuz bileşenleriyle de tarif edilmiş; kullanıcının devamında mimari çizim istemesi aynı mekân konseptinin tasarım aşamasını gösteriyor. Bir referans görsel eki (1524×2032) mevcut.
-- 2026-05-04 — Konteyner Kafe Tasarımı — `69f8c754-592c-83eb-930d-26be75bd08b0`: 40m × 26m × 11m × 19m kenarlı asimetrik alan için rustik, aile dostu kafe konsepti; iki katlı ahşap kaplamalı konteyner, mutfak/servis/depo/WC, üst katta VIP oturma ve teras, süs havuzları, L biçimli pergola, açık oturma, çocuk oyun alanı, sıcak aydınlatma, altyapı ve maliyet optimizasyonu. İki referans görsel eki (1168×784 ve 1403×752) mevcut.
-- 2026-05-04 — Kafe-Proje Çizimi Talebi — `69f8d338-c820-83eb-a3e0-8169913fa992`: “Doğal Kafe - Bahçe & Lezzet” adıyla ayrıntılı tasarım brief'i. Hedef kapasite 80–100; 40/26/19/11m kenar kullanımı, konteyner konumu, alt katta 35m² operasyon, üst katta 30m² VIP alanı ve 8m² teras, 3 süs havuzu, L pergola (20m + 12m kollar), 80–100 kişi hedefi, çocuk alanı, aydınlatma, 2026 maliyet tahminleri, ruhsat/statik/yangın/tesisat riskleri ve 4–6 haftalık faz planı. Kullanıcı daha sonra kırmızı sınırla belirtilen gerçek araziye oturtma ve çevredeki yeşil alan/yol ayrımını açıklama taleplerini ekledi. Üç referans görsel eki (513×275, 513×275, 609×342) mevcut.
+- 2026-05-04 — Konteyner Kafe Tasarımı — `69f8c754-592c-83eb-930d-26be75bd08b0`: 40m × 26m × 11m × 19m kenarlı asimetrik alan için rustik, aile dostu kafe konsepti; iki katlı ahşap kaplamalı konteyner, mutfak/servis/depo/WC, üst katta VIP oturma ve teras, süs havuzları, L biçimli pergola, açık oturma, çocuk oyun alanı, sıcak aydınlatma, altyapı ve maliyet optimizasyonu. İki referans görsel eki var (export metadata: 1168×784 ve 1403×752). Erişilebilir iki PNG uzantılı binary dosya gerçekte JPEG kodludur; 120827.png 1536×823 (144,337 byte), 123384.png 1536×863 (57,035 byte).
+- 2026-05-04 — Kafe-Proje Çizimi Talebi — `69f8d338-c820-83eb-a3e0-8169913fa992`: “Doğal Kafe - Bahçe & Lezzet” adıyla ayrıntılı tasarım brief'i. Hedef kapasite 80–100; 40/26/19/11m kenar kullanımı, konteyner konumu, alt katta 35m² operasyon, üst katta 30m² VIP alanı ve 8m² teras, 3 süs havuzu, L pergola (20m + 12m kollar), 80–100 kişi hedefi, çocuk alanı, aydınlatma, 2026 maliyet tahminleri, ruhsat/statik/yangın/tesisat riskleri ve 4–6 haftalık faz planı. Kullanıcı daha sonra kırmızı sınırla belirtilen gerçek araziye oturtma ve çevredeki yeşil alan/yol ayrımını açıklama taleplerini ekledi. Üç referans görsel eki var (export metadata: 513×275, 513×275, 609×342); erişilebilir binary dosyaların gerçek boyutları kaynak indeksinde ayrıca kaydedilmiştir.
 
 **Önemli belirsizlikler ve kaynak uyarıları:**
 - 1 dönüm/1000 m² bilgisi ile 40m × 26m × 11m × 19m kenar tarifinin aynı parseli ne ölçüde temsil ettiği, arazi ölçüm krokisi ve açı/koordinatlar olmadan doğrulanamıyor.
