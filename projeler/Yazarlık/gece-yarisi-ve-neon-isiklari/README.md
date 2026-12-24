@@ -38,3 +38,9 @@ Kaynak arşivin EK A bölümünde sohbet sırasında oluşturulmuş ilk tamamlan
 - [Kararlar](./DECISIONS.md)
 - [Sonraki adımlar](./NEXT_STEPS.md)
 - [Kaynak sohbet arşivi](./sources/2026-12-23-kaynak-sohbet-arsivi.md)
+
+
+## Gemini + ChatGPT dışa aktarımı
+- Kaynak sohbet: **1** (Gemini 0, ChatGPT 1); **10 mesaj**.
+- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
+- ZIP, tek gece/tek diskotek, 1986, Elias–Lara–Louie ve Modern Talking şarkılarından esinlenen romantik dram taslağını doğrular; şarkı sözü düzenleme/Suno içeriği değildir.
