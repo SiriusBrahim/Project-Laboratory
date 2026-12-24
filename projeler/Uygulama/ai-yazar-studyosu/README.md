@@ -21,3 +21,10 @@ Dışa aktarımda HTML/JS ve React prototipleri, Electron/Node yerel uygulama ko
 - Sohbet kaynak indeksi: sources/chatgpt-export-source-index.md
 
 > Kaynak sohbetlerde paylaşılan kod örnekleri farklı prototip sürümlerine aittir; tek bir güncel uygulama kod tabanı gibi kabul edilmemelidir.
+
+
+## Birleşik Gemini + ChatGPT dışa aktarımı
+- Kaynak sohbet: **30** (Gemini 23, ChatGPT 7); toplam **548 mesaj**.
+- Birleşik kaynak listesi ve kapsam notu: [Gemini + ChatGPT kaynak referansı](sources/gemini-chatgpt-export-reference.md).
+- Bu dışa aktarımda kişisel sohbet botu, API gerektirmeyen tarayıcı üzerinden Gemini/ChatGPT kullanımı, kodlama tarayıcısı, Literary OS sürümleri, fikstür/pipeline tasarımı ve yerel/ücretsiz model seçenekleri de yer alıyor.
+- Bu referans, mevcut PyQt6 çalışma bağlamını veya Voice Passport gereksinimini geriye dönük olarak değiştirmez; eski prototip ve fikirler ayrı tarihsel aşamalardır.
