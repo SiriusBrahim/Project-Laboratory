@@ -10,18 +10,19 @@ Kaynak dışa aktarımı: conversations-000.json / conversations-001.json. Bu in
 | 2026-09-23 | Kafe Tasarımı | 6ab44650-f070-83eb-9e24-d5732eff31be | Kat planı geometrisini mutlak koruma şartıyla fotogerçekçi peyzaj/malzeme görselleştirme talebi; 40×26 dikdörtgen ifadesi önceki asimetrik parsel tarifiyle çelişir. |
 
 ## Ekler
-Kaynak JSON'unda toplam 6 adet image asset pointer kaydı bulunur:
+Kaynak JSON'unda toplam **7 adet image asset pointer** kaydı bulunur: ilk üç sohbetten 6, 2026-09-23 tarihli Kafe Tasarımı sohbetinden 1.
 
 | Kaynak sohbet | Görsel boyutu (px) | Asset pointer | Erişim durumu |
 |---|---:|---|---|
-| Kafe-Havuz Projesi Görselleştirmesi | 1524×2032 | file_000000006b5071f4adb0b4dcd472b311 | Bu işlemde çözümlenemedi |
-| Konteyner Kafe Tasarımı | 1168×784 | file_00000000211c72469be745e826ab4f1e | Bu işlemde çözümlenemedi |
-| Konteyner Kafe Tasarımı | 1403×752 | file_000000005428720a853128058d8faa8f | Bu işlemde çözümlenemedi |
-| Kafe-Proje Çizimi Talebi | 513×275 | file_000000006f18724688edea46166d13e8 | Bu işlemde çözümlenemedi |
-| Kafe-Proje Çizimi Talebi | 513×275 | file_00000000742c71fd9d45b63b61727749 | Dosya bu oturumda materialize edildi; GitHub'a yüklenmedi |
-| Kafe-Proje Çizimi Talebi | 609×342 | file_00000000599471f8954cb545199cdef8 | Dosya bu oturumda materialize edildi; GitHub'a yüklenmedi |
+| Kafe-Havuz Projesi Görselleştirmesi | 1524×2032 | `file_000000006b5071f4adb0b4dcd472b311` | Bu Library görünümünde çözümlenemedi |
+| Konteyner Kafe Tasarımı | 1168×784 | `file_00000000211c72469be745e826ab4f1e` | Bu Library görünümünde çözümlenemedi |
+| Konteyner Kafe Tasarımı | 1403×752 | `file_000000005428720a853128058d8faa8f` | Bu Library görünümünde çözümlenemedi |
+| Kafe-Proje Çizimi Talebi | 513×275 | `file_000000006f18724688edea46166d13e8` | Bu Library görünümünde çözümlenemedi |
+| Kafe-Proje Çizimi Talebi | 513×275 | `file_00000000742c71fd9d45b63b61727749` | `120827.png` olarak materialize edildi; GitHub'a yüklenmedi |
+| Kafe-Proje Çizimi Talebi | 609×342 | `file_00000000599471f8954cb545199cdef8` | `123384.png` olarak materialize edildi; GitHub'a yüklenmedi |
+| Kafe Tasarımı | 1168×784 | `file_000000009bfc8243bb04ec869c870f1e` | `120837.jpg` olarak materialize edildi; GitHub'a yüklenmedi |
 
-Görsellerin ikili içeriği GitHub'a aktarılmadı. Bu nedenle arşivde görsel dosyası varmış gibi bağlantı verilmez. Kullanıcı tarafından işaretlenen parsel sınırı, çevre yeşil alanı ve yol ayrımı, kaynak sohbet metninde de açıkça tarif edilmiştir.
+Görsellerin ikili içeriği GitHub'a aktarılmadı. Bu nedenle arşivde görsel dosyası varmış gibi bağlantı verilmez. Erişilebilir üç sohbet görseli ve ayrı Library render'ı yerel çalışma alanına materialize edilmiştir; dört sohbet pointer'ı hâlâ çözümlenememiştir. Kullanıcı tarafından işaretlenen parsel sınırı, çevre yeşil alanı ve yol ayrımı, kaynak sohbet metninde de açıkça tarif edilmiştir.
 
 ## Ek Library görseli — kaynak render, GitHub'a yüklenmedi
 - Dosya: Simetrik Bahçeli Modern Ev Planı.png
