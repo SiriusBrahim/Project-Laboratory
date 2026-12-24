@@ -15,7 +15,7 @@ Youtube'da içerik üretmek için film tanıtımıyla ilgili short videolar olu�
 
 [2025-01-22 23:34] **Asistan**
 
-Film tanıtımıyla ilgili kısa videolar oluşturmak için yapay zeka destekli birçok araç kullanabilirsiniz. Aşağıda sizin ihtiyaçlarınıza uygun olabilecek bazı popüler ve etkili araçları sıralayabilirsiniz.
+Film tanıtımıyla ilgili kısa videolar oluşturmak için yapay zeka destekli birçok araç kullanabilirsiniz. Aşağıda sizin ihtiyaçlarınıza uygun olabilecek bazı popüler ve etkili araçları sıraladım.
 
 ### **1. Video Montaj ve Düzenleme Araçları**
 - **[Runway ML](https://runwayml.com/):** Yapay zeka ile sahne kesme, renk düzenleme ve efekt ekleme için ideal bir araç. Basit arayüzüyle kısa video oluşturmak oldukça kolaydır.
