@@ -14,3 +14,8 @@ Kaynak sohbet ayrıntılı yapım planı ve yazılı ana menü tasarımı içeri
 - [Kaynak sohbet indeksi](sources/chatgpt-export-source-index.md)
 
 Vortex Drift için kullanıcı kod değil yapım planı istedi. Menü 3D hisli olabilir; oynanış 2D mobil arcade olarak tarif edilmiştir.
+
+
+## Gemini + ChatGPT dışa aktarımı
+- Kaynak sohbet: **4** (Gemini 2, ChatGPT 2); **24 mesaj**.
+- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
