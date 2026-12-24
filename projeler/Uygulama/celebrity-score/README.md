@@ -14,3 +14,9 @@ Kapsamlı ürün tarifi ve puanlama önerileri mevcut. MVP tasarımı var; uygul
 - [Kaynak sohbet indeksi](sources/chatgpt-export-source-index.md)
 
 Kullanıcının ayrıntılı ürün tarifi ile asistanın matematiksel düzeltme önerileri ayrı tutulur. MVP'nin nihai skor formülü henüz kilitlenmemiştir.
+
+
+## Gemini + ChatGPT dışa aktarımı
+- Kaynak sohbet: **4** (Gemini 3, ChatGPT 1); **29 mesaj**.
+- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
+- Telefon karşılaştırma fikri, Celebrity Score ve PublicPulse konuşmalarında aynı klasöre konmuş olsa da kaynaklar bunların tek ürün olduğunu kanıtlamaz; CineTrack'e ait pasajlar da ayrı tutulmalıdır.
