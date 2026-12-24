@@ -14,7 +14,6 @@ Uygulama ve oyun projeleri bu klasörde tutulur. Her proje kendi alt klasöründ
 - [fiziksel-tetris](./fiziksel-tetris/)
 - [iz-game](./iz-game/)
 - [kitap-parcalari-arsivi](./kitap-parcalari-arsivi/)
-- [kpss-tercih-analizi](./kpss-tercih-analizi/)
 - [kromatik-sudoku](./kromatik-sudoku/)
 - [matematik-islem-bulmacasi](./matematik-islem-bulmacasi/)
 - [mobil-lades](./mobil-lades/)
