@@ -240,13 +240,13 @@ Not: Ek dosyalar Library kaynakları olarak indekslendi; bu committe ikili dosya
 - Library: GÖLGE HAN- 313.pdf (29 sayfa; 30.06.2026 snapshot).
 ### Yazarlık / Yankı Odası
 - 2025-12-20 — Mini hikaye fikri — 69471f45-3d28-832c-8745-c235ba259b12
-- 2025-12-31 — Hikaye Geliştirme Tavsiyeleri — 69554793-3d28-832e-9501-ca632de91477
+- 2025-12-31 — Hikaye Geliştirme Tavsiyeleri — 69554793-6d24-832e-9501-ca632de91477
 - 2026-01-30 — Metin Düzenleme Tavsiyeleri — 697d181d-1468-832a-8914-ab3616abbc92
 - 2026-02-05 — genişletme — 6984d145-2ff0-8391-85e5-ddc58dffe5f9
 - 2026-02-05 — inceleme — 6984d233-6938-8326-b601-b0ea52cf9134
 - 2026-03-18 — Metin Düzenleme ve İnceleme — 69ba9ea6-2104-832b-b010-f86532b47a2b (Altın Saat çapraz editoryal materyal; aynı eser bağı kesin değil).
 ### Yazarlık / Son Kitap
-- 2026-02-12 — Distopik Kitap Arşivi — 698db6ea-fd74-8332-84a9-98a7488a36a7
+- 2026-02-12 — Distopik Kitap Arşivi — 698db6ea-fd74-8332-84a9-98a7498a36a7
 Not: Library ikili dosyaları bu committe GitHub'a kopyalanmadı.
 
 ## 2026-12-24 — Yedinci grup kaynak sohbetleri
@@ -531,6 +531,11 @@ Bu grupta bir fiziksel proje eşleşmesi işlendi; aile soyağacı kaydı kullan
 ### Kullanıcı talebiyle arşivden çıkarılan proje
 - KPSS Tercih Analizi ve Excel Otomasyonu (Uygulama/kpss-tercih-analizi) klasörü kullanıcı talebiyle 2026-12-24 tarihinde kaldırıldı.
 - Projeyi oluşturan dört KPSS Promptu Hazırlama sohbeti ve bunların dışa aktarım ekleri ham ChatGPT dışa aktarım JSON'larında kalır; bu işlem kaynak JSON'ları veya Library dosyalarını silmez.
+- Kaynak sohbetler (aktif proje klasörü eşleşmesi değil; yalnızca silme/audit izi):
+  - 2026-12-17 — KPSS Promptu Hazırlama — 6b244056-3e64-83ed-a1a4-7072e174cab7 — conversations-001.json
+  - 2026-12-18 — KPSS Promptu Hazırlama (1) — 6b2525aa-67dc-83eb-9618-9033737c9a07 — conversations-001.json
+  - 2026-12-18 — KPSS Promptu Hazırlama (2) — 6b253339-c0b8-83eb-bd97-6fba1572dd76 — conversations-001.json
+  - 2026-12-18 — KPSS Promptu Hazırlama (3) — 6b254616-0fd8-83ed-8617-177d3ad2ea18 — conversations-001.json
 - Bu not yalnızca arşiv değişikliğinin denetim izidir.
 
 ### Proje klasörü açılmayan sohbetler
