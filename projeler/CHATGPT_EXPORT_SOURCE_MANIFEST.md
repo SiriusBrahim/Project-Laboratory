@@ -484,7 +484,7 @@ Aşağıdaki üç sohbetin aynı fiziksel kafe/mekân tasarımının ardışık 
 - 1 dönüm/1000 m² bilgisi ile 40m × 26m × 11m × 19m kenar tarifinin aynı parseli ne ölçüde temsil ettiği, arazi ölçüm krokisi ve açı/koordinatlar olmadan doğrulanamıyor.
 - Sohbetlerdeki asistan taslakları bazı noktalarda tutarsız: 2 havuz/3 havuz; 30–35m²/35m² alt kat; pergola ölçüleri ve yerleşim; ayrıca bir yanıt parseli 40×26 dikdörtgen kabul ederek asimetrik geometriyi sadeleştirmiş. Bunlar kullanıcı tarafından kesinleşmiş uygulama kararları sayılmamalı.
 - Bir asistan mesajı `kafe_proje_plan.dxf` adlı CAD dosyasının oluşturulduğunu ve sandbox bağlantısı verdiğini iddia ediyor. Dışa aktarım JSON'unda yalnızca bağlantı metni mevcut; dosyanın baytları/gerçek DXF içeriği bu kaynaklardan doğrulanamadı ve GitHub'a aktarılmış değil.
-- Sohbetlerde görünen toplam 6 referans görsel eki kaynak dışa aktarımında mevcut; bu committe görsellerin kendisi GitHub'a yüklenmedi. Görsellerin sohbet/ek kaynağında bulunması GitHub arşivinde bulunduğu anlamına gelmez.
+- Kaynak sohbetlerde toplam 7 image asset pointer kaydı bulunur; 3'ü materialize edildi, 4'ü çözümlenemedi. Ayrıca ayrı bir Library render dosyası materialize edildi. Bu binary dosyaların hiçbiri GitHub'a yüklenmedi. Görsellerin sohbet/ek kaynağında bulunması GitHub arşivinde bulunduğu anlamına gelmez.
 
 **Arşiv kararı:** Bu, kalıcı ve somut bir fiziksel mekân/işletme tasarım projesidir; tek seferlik görsel talebi değildir. Ancak mevcut depo taksonomisi yalnızca `projeler/Yazarlık` ve `projeler/Uygulama` klasörlerini tanımladığından yeni proje klasörü açılmadı ve yazılım projesi gibi sınıflandırılmadı. Üç kaynak, “taksonomi dışı fiziksel proje — sınıflandırma/klasör kararı bekliyor” statüsüyle manifestte tutuldu.
 
