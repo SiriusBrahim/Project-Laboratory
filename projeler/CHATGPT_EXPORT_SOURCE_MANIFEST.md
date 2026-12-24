@@ -203,8 +203,8 @@ Cheri cheri Lady - Roman (694edf64-2e1c-8329-aa07-f64543389cd9) müzikten esinle
 
 ### Uygulama / TradingView Bot — Sirius AI Market Scanner
 - 2026-06-04 — TradingView Bot Geliştirme — 6a21c418-71e0-8387-9fdd-3600a1b90cab
-- Ek: Yapıştırılan markdown(1).md — 35,569 byte; full sürüm iş planı
-- Ek: Yapıştırılan markdown.md — birleşik ürün planı/provider abstraction
+- Ekler: `bot.txt` (18,998 byte), `bot(1).txt` (26,245 byte), `bot2.txt` (36,396 byte) ve `Yapıştırılan markdown(1).md` (35,569 byte); özgün eklerin tamamı GitHub proje kaynaklarına aktarıldı.
+- “Yapıştırılan markdown.md” ayrı bir Library/export eki olarak bulunamadı; birleşik ürün planı kaynak sohbetindeki asistan yanıtında yer alır.
 
 ### Uygulama / Yatırım Araştırma Asistanı
 - 2026-04-07 — Yatırım Araştırma Asistanı — 69d4fdb5-d36c-832e-bca0-c026078e4ac9
@@ -554,7 +554,7 @@ Bu denetim turunda, yalnızca `archive_v2` dalında aşağıdaki doğrulanmış 
 - Proje envanterinden KPSS klasörünü aktif proje gibi gösteren eski kayıt kaldırıldı; kaldırma denetim izi korundu.
 - Kaynak indekslerine, kaynak JSON'larıyla doğrulanan eksik sohbet UUID'leri eklendi: Android Icon Pack, AR Görev Uygulaması, Fiziksel Tetris, Matematik İşlem Bulmacası, Ayna Hikâyesi, Bir Günlüğüne İnsan Olsaydın?, Çocuklarla Barış Mümkün Mü?, Dünyanın Sonu, Men Rabbüke, Şeytanın Gözyaşları, Şeytanın Laneti, Sirius Atlantis / Sirius Antika, Son Mesaj ve Tanrı ile Diyalog. Gölge Han'ın çapraz kaynak UUID'leri de tam kimliklerle yazıldı.
 - Doğal Kafe'nin proje geçmişi kronolojik sıraya alındı; 6 sohbet içi görsel eki ile 1 ayrı Library render dosyası ayrıştırıldı.
-- Library'deki özgün metin ekleri doğrulanarak şu dosyalara eklendi: `projeler/Uygulama/element-savas-oyunu/sources/Notes_261029_212803.txt` (2,775 byte), `projeler/Uygulama/kromatik-sudoku/sources/Kromatik Sudoku_260605_193059.txt` (20,226 byte), `projeler/Uygulama/testmatik/sources/Soru-sınav.txt` (6,265 byte), `projeler/Uygulama/tradingview-bot/sources/Yapıştırılan markdown(1).md` (35,569 byte).
+- Library'deki özgün metin ekleri doğrulanarak şu dosyalara eklendi: `projeler/Uygulama/element-savas-oyunu/sources/Notes_261029_212803.txt` (2,775 byte), `projeler/Uygulama/kromatik-sudoku/sources/Kromatik Sudoku_260605_193059.txt` (20,226 byte), `projeler/Uygulama/testmatik/sources/Soru-sınav.txt` (6,265 byte), `projeler/Uygulama/tradingview-bot/sources/Yapıştırılan markdown(1).md` (35,569 byte), ayrıca aynı sohbetteki özgün `bot.txt`, `bot(1).txt` ve `bot2.txt` kod ekleri (18,998 / 26,245 / 36,396 byte).
 - Gölge Han ve Yankı Odası ayrıntılı kaynak sentezleri, kaynak sohbetler ve mevcut Library snapshot bilgileriyle genişletildi. Yankı Odası'ndaki 2026-03-18 çapraz editoryal sohbetin aynı esere aitliği kesin kabul edilmedi.
 
 PDF ve görsel biçimindeki kaynak eklerin Library'de bulunması GitHub'a yüklendikleri anlamına gelmez. Kromatik Sudoku final PDF/rehber görseli, Pixelfang teknik PDF/tema görselleri, Gölge Han PDF snapshot'ı ve diğer erişilebilir ikili medya dosyaları bu düzeltme turunda GitHub'a binary olarak aktarılmadı; ilgili kaynak indekslerinde Library/pending durumu korunur.
