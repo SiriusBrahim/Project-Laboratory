@@ -290,7 +290,7 @@ Kırmızı Dalí Bıyığı Joker, Karakalem Harf Tekniği, Krallık Tasarımı 
 - **Akışı Bozan Cümle** — 2026-12-19 — 6b26dc18-015c-83ed-b0c8-1dca333c169e: lise düzeyi bilgi taraması, soru planı ve Test Kayıtları tablosundaki kümülatif başarı formülleri üzerine kişisel çalışma/Excel danışmanlığı. KPSS tercih otomasyonundan farklı bir takip akışı; bu tek sohbetten bağımsız ürün/proje çıkarılmadı.
 - **Esprili Cevap Yazma** — 2026-12-20 — 6b27ba25-00e4-83eb-8ef7-852f647a2ca9: kişisel sohbet için mizahi/hafif flörtöz yanıt taslakları; proje değil.
 
-Dört KPSS sohbeti tek proje altında birleştirildi; kalan üç sohbet genel/kişisel kullanım olarak sınıflandırıldı. Kaynak JSON dosyaları değiştirilmedi ve GitHub'a yüklenmedi.
+Bu yedili grubun dört KPSS sohbeti kullanıcı talebiyle kaldırılan proje olarak yalnızca silme denetim izinde tutulur; diğer üç sohbet proje dışı olarak sınıflandırılmıştır. Ham kaynak JSON dosyaları değiştirilmemiş ve GitHub'a yüklenmemiştir.
 
 
 ## 2026-12-24 — Kullanıcı talebiyle kaldırılan proje kaydı

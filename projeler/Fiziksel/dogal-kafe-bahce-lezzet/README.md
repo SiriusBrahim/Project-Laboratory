@@ -3,7 +3,7 @@
 **Kategori:** Fiziksel Proje  
 **Durum:** Konsept ve ön yerleşim geliştirme; uygulama projesi doğrulanmış değil.  
 **Kaynak dönemi:** 3 Mayıs–23 Eylül 2026  
-**Kaynak sohbet:** 4 ChatGPT sohbeti, 7 görsel eki; ayrıca Library'de ilişkili 1 render dosyası.
+**Kaynak sohbet:** 4 ChatGPT sohbeti, toplam 6 sohbet görsel eki; ayrıca Library'de ilişkili 1 ayrı render dosyası.
 
 ## Amaç
 Kırsal/yeşil çevrede, aile dostu ve rustik karakterli; standart ve premium oturma deneyimini birleştiren bir bahçe kafesi tasarlamak. Kaynak brief'te hedef kapasite 80–100 kişi olarak belirtilmiştir.
