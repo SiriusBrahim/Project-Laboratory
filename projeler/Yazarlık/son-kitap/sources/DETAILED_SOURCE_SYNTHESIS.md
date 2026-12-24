@@ -1,3 +1,5 @@
 # Son Kitap — Ayrıntılı Kaynak Sentezi
 
+- Ana kaynak sohbeti: 2026-02-12 — Distopik Kitap Arşivi — `698db6ea-fd74-8332-84a9-98a7498a36a7`.
+
 Dünya: 2087'de kitaplar müzelerdeki antikalardır. Merkezi Bilgi Dağıtım Sistemi bilgiyi doğrudan zihinlere aktarır. 2070 Bilgi Standardizasyonu Yasası kitapları verimsiz bilgi aracı saymış; yalnızca sistemin onayladığı standart bilgi paketleri kalmıştır. Mira teknisyendir; Kitap_Arşivi_Gizli dosyasında yüzlerce yasak roman/şiir/felsefe kitabı bulur. 1984 ve Fahrenheit 451 okudukça sistemi sorgular. Güvenlik polisi erişimini tespit eder. Mira kitapları veri diskine kopyalayıp duvar çatlağına saklar; ardından zihni zararlı bilgilerden temizlenir ve itaatkâr vatandaşa dönüşür. Disk geleceğe kalmış umut/direniş izidir. Temalar: sansür, bilgi tekeli, düşünce standardizasyonu, hafıza/kimlik kontrolü. Asistan önerileri: üç perde, 1200–1500 kelime, kişisel kayıp, sistem mimarisi, yakalanmayı genişletme, steril polis dili, özgün final; bunlar kullanıcı kararı değil. Açık: arşivi kimin kurduğu, diski kimin bulacağı, zihin temizliğinin tam başarıp başarmadığı, kısa öykü/roman formatı.
