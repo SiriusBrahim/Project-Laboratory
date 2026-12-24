@@ -28,3 +28,9 @@
 
 ## Arşiv kararı
 Bu proje fiziksel mekân projesidir ve projeler/Fiziksel/ kategorisine alınmıştır. Kaynak görsellerinin varlığı ve GitHub'a yüklenmesi ayrı durum alanlarıyla izlenir. Kaynak sohbetinde geçen sandbox DXF bağlantısı, dosyanın mevcut/indirilebilir olduğunu kanıtlamaz.
+
+## 2026-09-23 kaynak talimatı
+- Kullanıcının kesin talebi: kaynak mimari planın geometrisini ve bütün sabit mimari öğelerini değiştirmeden korumak; yalnızca iç yüzey, mobilya, malzeme, aydınlatma ve peyzaj görselleştirmesini iyileştirmek.
+- Görsel sunum talebi: dikey kuş bakışı/ortografik görünüm; perspektif kaçışı, ölçü yazıları, etiket, logo ve filigran olmaması.
+- İstemde sayılan yerleşim öğeleri (merkezi konteyner/teras, iki pergola, haç biçimli fıskiye, kare havuzlar, üç araçlık otopark, giriş ve çocuk alanı) bu sohbetin plan görselleştirme tarifidir; uygulama projesi onayı değildir.
+- 40×26 m dikdörtgen parsel ifadesi, daha önceki 40×26×11×19 m asimetrik sınırla çelişir. Kullanıcı bu çelişkiyi çözmeden hiçbir geometriyi nihai kabul etme.

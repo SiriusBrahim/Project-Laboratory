@@ -13,3 +13,8 @@ Kullanıcı parsel sınırını kırmızı çizgiyle, çevresindeki yeşil alan�
 
 ## 2026-12-24 — Arşiv sınıflandırması düzeltmesi
 Kullanıcı, fiziksel projeler için ayrı klasör oluşturulmasına ve mevcut görsellerin yüklenmesine izin verdi. Proje projeler/Fiziksel/dogal-kafe-bahce-lezzet/ altına alındı. Görsel dosyalarının GitHub aktarımı ayrıca doğrulanmadıkça tamamlanmış kabul edilmeyecek.
+
+## 2026-09-23 — Kat planı geometrisini koruma talebi
+“Kafe Tasarımı” sohbetinde kullanıcı, yüklenen kat planını tek geometrik doğruluk kaynağı olarak tanımladı. Dış sınır, duvarlar, oda sınırları, açıklıklar, pencereler, balkonlar, kolonlar, şaftlar ve sabit işlevsel bölgeler değiştirilmeyecek; yalnızca kilitli mimari sınırlar içindeki yüzey, mobilya, aydınlatma, malzeme ve peyzaj görselleştirmesi iyileştirilecekti. İstenen sunum tam tepeden, ortografik ve perspektif kaçışı olmadan olmalıydı. Prompt; merkezi beyaz konteyner ve ahşap teras, iki üst köşe pergolası, haç biçimli fıskiye, kare havuzlar, üç araçlık otopark, giriş kapısı ve çocuk oyun alanını tarif eder.
+
+Bu sohbetin parsel tanımı 40 m × 26 m dikdörtgendir. Önceki kaynaklardaki 40×26×11×19 m asimetrik parsel tarifiyle uyuşmadığından iki geometri birleştirilmedi; kaynak planın kendisi görülmeden hangisinin geçerli olduğu kesinleştirilemez.

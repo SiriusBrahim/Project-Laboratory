@@ -10,3 +10,10 @@ Kaynak sohbetlerin export JSON'unda 6 görsel eki metadata'sı tespit edildi. İ
 - 609×342 — Kafe-Proje Çizimi Talebi — materialize edildi, GitHub'a yüklenmedi.
 
 **Durum:** 0/6 GitHub'a aktarılmış. Bu belge görsellerin arşivde mevcut olduğu anlamına gelmez; yalnızca kaynak ve aktarım durumunu kaydeder.
+
+## 2026-09-23 — Kafe Tasarımı ekleri
+- Kaynak sohbeti 6ab44650-f070-83eb-9e24-d5732eff31be: 1168×784 JPEG, 264,705 byte (source JSON asset pointer file_000000009bfc8243bb04ec869c870f1e). Kaynak dosyanın binary içeriği bu işlemde alınamadı.
+- İlişkili Library görseli: Simetrik Bahçeli Modern Ev Planı.png, 1531×1027, 3,201,232 byte, PNG. Library'den materialize edildi; GitHub'a yüklenmedi.
+
+**Güncel toplam:** Kaynak sohbetlerde 7 image attachment metadata kaydı. Bunların GitHub'a binary aktarımı doğrulanmış değildir. Library render'ı ayrıca mevcuttur, ancak GitHub'a aktarılmış değildir.
+

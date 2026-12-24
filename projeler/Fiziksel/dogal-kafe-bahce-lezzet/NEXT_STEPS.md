@@ -28,3 +28,8 @@
 - Kaynakta bulunan 6 görselin tamamı yeniden erişilebilir hale getirildiğinde orijinal dosyaları sources/images/ altına ekle.
 - Şu an materialize edilebilen iki görseli GitHub'a binary olarak aktarmak için dosya aktarım yolu gerekir; mevcut GitHub metin/blob connector akışı bu çalışma alanındaki dosya yolunu doğrudan kabul etmiyor.
 - Sohbette bağlantısı verilmiş kafe_proje_plan.dxf dosyasını kullanıcıdan veya orijinal çalışma alanından temin et; dosya doğrulanmadan mevcut arşive ekleme.
+
+## Yeni kaynak işi
+- “Kafe Tasarımı” sohbetindeki kaynak plan ve Library render dosyasını kaynak/çıktı olarak ayrı ayrı tanımla.
+- Orijinal plan görselini ve Library render'ını binary olarak sources/images/ altına aktar; ancak dosyalar GitHub'a gerçekten yüklenip açılabildiği doğrulanmadan durumlarını “yüklenmiş” olarak değiştirme.
+- Parsel geometrisi için 40×26 dikdörtgen ile 40×26×11×19 asimetrik tanımlarını kullanıcıdan/ölçülü krokiden doğrula.

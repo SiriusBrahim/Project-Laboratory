@@ -33,3 +33,10 @@
 7. Maliyet tahmini güncel yerel tekliflerle yenilenmeli.
 
 Bu aşamada proje, uygulanabilir mimari/statik proje veya ruhsat dosyası olarak sunulamaz.
+
+## Yeni kaynak — 2026-09-23 Kafe Tasarımı
+Kullanıcı, kat planının mimari geometrisinin değişmez kalmasını isteyen ayrıntılı bir görüntü düzenleme talimatı verdi. Bu, tasarımın yeni bir geometriyle baştan kurulması değil, mevcut planın malzeme/peyzaj/ışık kalitesinin yükseltilmesi isteğidir.
+
+**Yeni belirsizlik:** Bu istemde 40×26 m dikdörtgen parselden söz edilir. Önceki proje brief'i ise 40×26×11×19 m asimetrik parseli tarif eder. Bu farklılık çözülene kadar 40×26 dikdörtgen ölçüsü kesinleşmiş proje kararı değildir.
+
+Library'de aynı görsel tarifle ilişkili “Simetrik Bahçeli Modern Ev Planı.png” adlı 3,201,232 byte PNG (1531×1027) bulundu ve yerel çalışma alanına materialize edildi. Bu dosya kaynak sohbetindeki 1168×784 JPEG referans görseliyle aynı dosya değildir; ilişkili render/çıktı olarak ayrı kaydedilmiştir. GitHub'a binary aktarım yapılamadığı için dosya GitHub'da mevcut değildir.

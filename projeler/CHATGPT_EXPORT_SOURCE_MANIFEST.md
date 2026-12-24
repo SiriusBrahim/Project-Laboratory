@@ -507,3 +507,20 @@ Görsel ekleri bu kaynak incelemesinde dosya olarak GitHub'a aktarılmadı. Bu y
 - 2026-05-04 — Kafe-Proje Çizimi Talebi — 69f8d338-c820-83eb-a3e0-8169913fa992
 
 Kaynak JSON'unda 6 görsel eki metadata'sı bulunur. İki ek bu çalışma ortamında materialize edildi, ancak hiçbiri GitHub'a yüklenmedi; kalan dört ek bu oturumda çözümlenemedi. Durum proje kaynak indeksinde ve sources/images/IMAGE_ASSETS_PENDING.md içinde kayıtlıdır. Önceki grup 21 karar notu, bu kullanıcı talimatıyla güncellenmiştir.
+
+
+## 2026-12-24 — Yirmi ikinci grup kapsam denetimi
+
+- Kırmızı Dalí Bıyığı Joker — 2026-06-23 — 6a39fcf5-ca48-83ed-8f5f-52c37771a1de: kişisel fotoğrafta Joker görünümüne yönelik birkaç düzenleme denemesi; kalıcı eser/marka/uygulama projesi değil.
+- Karakalem Harf Tekniği — 2026-06-26 — 6a3f0172-41ac-83eb-9b21-11114b1fee36: İBRAHİM harfleriyle portre oluşturma talimatı; tek seferlik tipografik görsel denemesi.
+- Krallık Tasarımı İsteği — 2026-07-12 — 6a53f37f-5804-83eb-b86a-74b567190c0c: kişiselleştirilmiş kurgusal krallık posteri; bağımsız dünya/roman/oyun projesi başlatılmadı.
+- Arka plan düzenlemesi — 2026-07-24 — 6a63d099-fc1c-83eb-9753-c56089a0ce88: kişisel fotoğraf arka planını sade iki renkli monogram düzenine çevirme; kalıcı marka sistemi veya kimlik projesi kararı yok.
+- Soy Ağacı Görselleştirme — 2026-09-04 — 6a9a9b36-612c-83eb-b937-ba0293894526: tek poster isteğinin ötesinde, aile tarihini belge ve çevrim içi arşivlerle genişletme araştırması. Yeni klasör: projeler/Araştırma/aile-tarihi-soy-agaci/. Aile bireylerinin adları, tarihleri, yerleri, orijinal belge ve poster kişisel veri içerdiğinden GitHub'a kopyalanmadı; Library'deki poster ayrı kaydedildi.
+- 80ler Portresi — 2026-09-07 — 6a9ef88c-75d0-83ed-bc3c-551b32f94c90: üç görsel iterasyonlu tek seferlik portre dönüşümü; proje bağı yok.
+- Kişiselleştirilmiş Kutu Tasarla — 2026-09-21 — 6ab1848d-7ab0-83eb-b3cf-efce65aa45b3: kişisel temalı kutu görseli; tek seferlik ürün görselleştirme.
+- Film Karakterine Dönüşüm — 2026-09-22 — 6ab2d6e2-ed84-83eb-b098-633c41ac1458: kişisel fotoğrafı seçilen film karakterine dönüştürme; tek seferlik görsel.
+- Kafe Tasarımı — 2026-09-23 — 6ab44650-f070-83eb-9e24-d5732eff31be: mevcut Doğal Kafe projesine eklendi. Kaynak plan geometrisini mutlak koruma ve peyzaj/malzeme render'ı talimatı. 40×26 dikdörtgen ifadesi önceki 40×26×11×19 m asimetrik parsel tarifiyle çelişir; karar olarak sabitlenmedi. Sohbette 1168×784 JPEG eki vardır. Library'de ilişkili Simetrik Bahçeli Modern Ev Planı.png render'ı (1531×1027, 3,201,232 byte) bulundu ve materialize edildi; GitHub binary aktarımı doğrulanmadı.
+- Galeri oluşturma — 2026-10-20 — 6ad784cb-d69c-83eb-a5cb-49438ffa6d28: ChatGPT içinde etkileşimli görsel deneyim fikirleri ve yıldız yaşam döngüsü SVG örneği; kullanıcıya ait sürdürülen uygulama projesi değil.
+
+Bu grupta iki kalıcı araştırma/fiziksel proje eşleşmesi işlendi; sekiz sohbet tek seferlik/genel çalışma olarak proje klasörlerine alınmadı. Görsel dosyalarının Library'de bulunması GitHub'a yüklendikleri anlamına gelmez.
+
