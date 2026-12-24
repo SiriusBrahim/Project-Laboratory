@@ -544,3 +544,17 @@ Bu grupta bir fiziksel proje eşleşmesi işlendi; aile soyağacı kaydı kullan
 - 2026-12-20 — Esprili Cevap Yazma — 6b27ba25-00e4-83eb-8ef7-852f647a2ca9 — conversations-001.json — kişisel sohbet için esprili/hafif flörtöz yanıt taslakları; proje değil.
 
 Bu denetimle 173 sohbetlik dışa aktarımda kalan yedi sohbetin tamamı incelenmiştir. Ham dışa aktarım JSON dosyaları arşive kopyalanmamıştır.
+
+
+## 2026-12-24 — Arşiv bütünlüğü düzeltme kaydı
+
+Bu denetim turunda, yalnızca `archive_v2` dalında aşağıdaki doğrulanmış düzeltmeler yapıldı:
+
+- Merkezi manifest, iki yazım hatalı sohbet UUID'si düzeltilerek ve kullanıcı talebiyle kaldırılan KPSS projesinin dört kaynak sohbeti silme/audit notuna ayrı ayrı eklenerek dışa aktarımın **173 benzersiz sohbet kimliğiyle** eşleşecek hâle getirildi. KPSS sohbetleri aktif proje eşleşmesi değildir; ham JSON'larda korunur.
+- Proje envanterinden KPSS klasörünü aktif proje gibi gösteren eski kayıt kaldırıldı; kaldırma denetim izi korundu.
+- Kaynak indekslerine, kaynak JSON'larıyla doğrulanan eksik sohbet UUID'leri eklendi: Android Icon Pack, AR Görev Uygulaması, Fiziksel Tetris, Matematik İşlem Bulmacası, Ayna Hikâyesi, Bir Günlüğüne İnsan Olsaydın?, Çocuklarla Barış Mümkün Mü?, Dünyanın Sonu, Men Rabbüke, Şeytanın Gözyaşları, Şeytanın Laneti, Sirius Atlantis / Sirius Antika, Son Mesaj ve Tanrı ile Diyalog. Gölge Han'ın çapraz kaynak UUID'leri de tam kimliklerle yazıldı.
+- Doğal Kafe'nin proje geçmişi kronolojik sıraya alındı; 6 sohbet içi görsel eki ile 1 ayrı Library render dosyası ayrıştırıldı.
+- Library'deki özgün metin ekleri doğrulanarak şu dosyalara eklendi: `projeler/Uygulama/element-savas-oyunu/sources/Notes_261029_212803.txt` (2,775 byte), `projeler/Uygulama/kromatik-sudoku/sources/Kromatik Sudoku_260605_193059.txt` (20,226 byte), `projeler/Uygulama/testmatik/sources/Soru-sınav.txt` (6,265 byte), `projeler/Uygulama/tradingview-bot/sources/Yapıştırılan markdown(1).md` (35,569 byte).
+- Gölge Han ve Yankı Odası ayrıntılı kaynak sentezleri, kaynak sohbetler ve mevcut Library snapshot bilgileriyle genişletildi. Yankı Odası'ndaki 2026-03-18 çapraz editoryal sohbetin aynı esere aitliği kesin kabul edilmedi.
+
+PDF ve görsel biçimindeki kaynak eklerin Library'de bulunması GitHub'a yüklendikleri anlamına gelmez. Kromatik Sudoku final PDF/rehber görseli, Pixelfang teknik PDF/tema görselleri, Gölge Han PDF snapshot'ı ve diğer erişilebilir ikili medya dosyaları bu düzeltme turunda GitHub'a binary olarak aktarılmadı; ilgili kaynak indekslerinde Library/pending durumu korunur.

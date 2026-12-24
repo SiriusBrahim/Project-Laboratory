@@ -6,7 +6,7 @@ Beş doğrudan sohbet ve bir olası çapraz editoryal sohbet bulunur:
 - 2025-12-20 — Mini hikaye fikri — `69471f45-3d28-832c-8745-c235ba259b12`
 - 2025-12-31 — Hikaye Geliştirme Tavsiyeleri — `69554793-6d24-832e-9501-ca632de91477`
 - 2026-01-30 — Metin Düzenleme Tavsiyeleri — `697d181d-1468-832a-8914-ab3616abbc92`
-- 2026-02-05 — genişletme — `6984d145-2ff0-8326-b601-b0ea52cf9134`
+- 2026-02-05 — genişletme — `6984d145-2ff0-8391-85e5-ddc58dffe5f9`
 - 2026-02-05 — inceleme — `6984d233-6938-8326-b601-b0ea52cf9134`
 - 2026-03-18 — Metin Düzenleme ve İnceleme — `69ba9ea6-2104-832b-b010-f86532b47a2b` (Altın Saat/Sessiz Mükemmeliyet metninin aynı romanın parçası olduğu kesin değil; çapraz kaynak adayıdır).
 
