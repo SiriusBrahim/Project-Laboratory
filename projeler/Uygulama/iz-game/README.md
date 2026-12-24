@@ -15,3 +15,7 @@
 - [Proje geçmişi](PROJECT_HISTORY.md) · [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
 
 Kodlama henüz bu kaynak sohbette başlamamıştır. Güncel uygulama, motor, build veya yayın durumu doğrulanmamıştır.
+
+## Gemini + ChatGPT dışa aktarımı
+- Kaynak sohbet: **5** (Gemini 4, ChatGPT 1); **132 mesaj**.
+- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
