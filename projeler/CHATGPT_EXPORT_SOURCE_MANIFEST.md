@@ -354,3 +354,14 @@ Not: Bu grupta mevcut kaynak sentezleri korunmuş; durum ve sonraki adım belgel
 - 2026-10-21 — HTML CSS Öğrenme — `6ad933f2-6930-83ed-bff1-f859aff1d352` — conversations-001.json — 3 kullanıcı mesajı, 1 görsel eki; HTML/CSS öğrenme ve başlangıç düzeyi hata yardımı, geliştirilmekte olan yazılım projesi değil.
 
 Bu denetim kaynakların silinmesi veya dışa aktarım JSON'larının değiştirilmesi anlamına gelmez. Dört kayıt mevcut proje taksonomisine zorla eklenmemiştir.
+
+
+## 2026-12-24 — On beşinci grup kaynak kapsam denetimi
+
+- 2025-02-28 — Kötü Karakter Tasarımı — `67c2286c-7fac-8011-b06f-06f5f6a26e51` — conversations-000.json — Tek mesajlık karakter yaratma isteği. Magnus Vex adı, geçmişi, motivasyonu, güçleri ve rakibi asistan tarafından üretilmiştir; kullanıcı tarafından kabul edilmiş karakter kanonu veya bağımsız roman/oyun projesi kaydı yoktur.
+- 2025-05-11 — Kurgusal Karakter Betimlemesi — `6820d2b4-aa34-8011-a4b3-e9e70ec0b84a` — conversations-000.json — Tek seferlik görsel referans betimlemesi. Korku karakterinin görünüşü ve atmosferi tarif edilmiştir; bağımsız eser veya uygulama geliştirme süreci tanımlanmamıştır.
+- 2026-02-28 — Yıldızlararası Seyahat ve Erişim — `69a2990e-4094-832d-bef3-6cfcf5c0554d` — conversations-000.json — Yıldızlararası yolculuk, kriyo-uyku, keşif arzusu ve erişim eşitsizliği üzerine düşünsel sohbet. Kullanıcı bir roman/oyun projesi veya yazılım ürünü başlatmamıştır.
+- 2026-09-09 — Katlanabilir Araç Tasarımı — `6aa1c49a-c5f4-83eb-8c3a-915b4812646e` — conversations-001.json — Kullanıcı referans görsel/video tasarımındaki aracın buggy olduğunu belirtip gerçek mekanik prensiplere uygun katlanabilir tasarım istemiştir. Referans MP4 bu metin incelemesinde görüntülenemedi; tasarım/kinematik, kilitleme, rijitlik, süspansiyon ve güvenlik çözümü üretilmiş değildir. Fiziksel araç konsepti mevcut Yazarlık/Uygulama taksonomisine uymamaktadır.
+- 2026-11-01 — Korku teması uygulama — `6ae70e17-8834-83eb-bef1-fa3da9849f00` — conversations-001.json — Tek cümlelik korku teması uygulama talebi; bağımsız yazılım projesi, ürün kapsamı veya geliştirme planı değildir. Görsel/tema düzenleme isteği olarak sınıflandırıldı.
+
+Bu beş sohbet genel/tek seferlik içerik veya fiziksel tasarım niteliğinde olduğundan Yazarlık/Uygulama proje klasörlerine eşlenmedi. Kaynakların asıl metinleri dışa aktarım JSON dosyalarında korunur.

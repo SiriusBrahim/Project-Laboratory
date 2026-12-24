@@ -191,3 +191,14 @@ Beş projenin CURRENT_STATUS.md ve NEXT_STEPS.md belgeleri kaynak kapsamı/karar
 - **HTML CSS Öğrenme** — `6ad933f2-6930-83ed-bff1-f859aff1d352`. HTML/CSS önizleme aracı arayışı ve başlangıç düzeyi öğrenme yardımı; kullanıcının geliştirdiği bir yazılım projesi olarak tanımlanmamış.
 
 Bu beşli denetimde yalnızca Antik Bilgi Ağı mevcut proje olarak doğrulandı. Diğer kayıtlar kaynak envanterinde kapsam gerekçeleriyle tutuldu; yeni proje klasörü açılmadı.
+
+
+## 2026-12-24 on beşinci grup — beş sohbet kapsam denetimi
+
+- **Kötü Karakter Tasarımı** — `67c2286c-7fac-8011-b06f-06f5f6a26e51` — Tek mesajlık karakter yaratma isteği. Magnus Vex adı, geçmişi, motivasyonu, güçleri ve rakibi asistan tarafından üretilmiştir; kullanıcı tarafından kabul edilmiş karakter kanonu veya bağımsız roman/oyun projesi kaydı yoktur.
+- **Kurgusal Karakter Betimlemesi** — `6820d2b4-aa34-8011-a4b3-e9e70ec0b84a` — Tek seferlik görsel referans betimlemesi. Korku karakterinin görünüşü ve atmosferi tarif edilmiştir; bağımsız eser veya uygulama geliştirme süreci tanımlanmamıştır.
+- **Yıldızlararası Seyahat ve Erişim** — `69a2990e-4094-832d-bef3-6cfcf5c0554d` — Yıldızlararası yolculuk, kriyo-uyku, keşif arzusu ve erişim eşitsizliği üzerine düşünsel sohbet. Kullanıcı bir roman/oyun projesi veya yazılım ürünü başlatmamıştır.
+- **Katlanabilir Araç Tasarımı** — `6aa1c49a-c5f4-83eb-8c3a-915b4812646e` — Kullanıcı referans görsel/video tasarımındaki aracın buggy olduğunu belirtip gerçek mekanik prensiplere uygun katlanabilir tasarım istemiştir. Referans MP4 bu metin incelemesinde görüntülenemedi; tasarım/kinematik, kilitleme, rijitlik, süspansiyon ve güvenlik çözümü üretilmiş değildir. Fiziksel araç konsepti mevcut Yazarlık/Uygulama taksonomisine uymamaktadır.
+- **Korku teması uygulama** — `6ae70e17-8834-83eb-bef1-fa3da9849f00` — Tek cümlelik korku teması uygulama talebi; bağımsız yazılım projesi, ürün kapsamı veya geliştirme planı değildir. Görsel/tema düzenleme isteği olarak sınıflandırıldı.
+
+Beş kaydın hiçbiri mevcut Yazarlık/Uygulama proje klasörlerine alınmadı. Bu karar, sohbetlerin dışa aktarım JSON'undan silindiği anlamına gelmez; yalnızca proje arşivi taksonomisine dahil edilmediklerini belirtir.
