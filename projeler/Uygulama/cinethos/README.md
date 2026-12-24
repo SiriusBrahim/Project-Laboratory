@@ -30,3 +30,9 @@ Film ve dizi keşfi, kişisel izleme profili ve öneri motoru odağındaki tek k
 - Sohbet kaynak indeksi: sources/chatgpt-export-source-index.md
 
 > Bu arşiv konuşma kayıtlarını ve kullanıcı kararlarını belgelendirir. Kodun güncel derlenebilirliği, canlı proxy durumu ve uzak veri eşitlemesi ayrıca doğrulanmalıdır.
+
+
+## Birleşik Gemini + ChatGPT dışa aktarımı
+- Kaynak sohbet: **32** (Gemini 22, ChatGPT 10); toplam **741 mesaj**.
+- Kaynak kronolojisi, dosya adları ve ek kapsam: [Gemini + ChatGPT kaynak referansı](sources/gemini-chatgpt-export-reference.md).
+- Gemini kaynakları ilk film/dizi takip prototipinden ürünün keşif, zevk profili ve Android/web geliştirme aşamalarına uzanır. Mevcut Cinethos adı, son kullanıcı tercihleri ve 2026-12-24 denetim notları korunmuştur.
