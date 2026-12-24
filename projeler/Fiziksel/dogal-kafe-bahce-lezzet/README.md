@@ -3,7 +3,7 @@
 **Kategori:** Fiziksel Proje  
 **Durum:** Konsept ve ön yerleşim geliştirme; uygulama projesi doğrulanmış değil.  
 **Kaynak dönemi:** 3 Mayıs–23 Eylül 2026  
-**Kaynak sohbet:** 4 ChatGPT sohbeti, toplam 6 sohbet görsel eki; ayrıca Library'de ilişkili 1 ayrı render dosyası.
+**Kaynak sohbet:** 6 sohbet / 31 mesaj (Gemini 2, ChatGPT 4); ayrıca 6 sohbet görsel eki ve Library'de ilişkili 1 ayrı render dosyası.
 
 ## Amaç
 Kırsal/yeşil çevrede, aile dostu ve rustik karakterli; standart ve premium oturma deneyimini birleştiren bir bahçe kafesi tasarlamak. Kaynak brief'te hedef kapasite 80–100 kişi olarak belirtilmiştir.
@@ -28,6 +28,7 @@ Kırsal/yeşil çevrede, aile dostu ve rustik karakterli; standart ve premium ot
 - [Kararlar ve belirsizlikler](DECISIONS.md)
 - [Sonraki adımlar](NEXT_STEPS.md)
 - [Kaynak indeksi](sources/chatgpt-export-source-index.md)
+- [Gemini + ChatGPT birleşik kaynak referansı](sources/gemini-chatgpt-export-reference.md)
 - [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
 - [Görsel ek envanteri](sources/images/IMAGE_ASSETS_PENDING.md)
 
