@@ -506,7 +506,7 @@ Görsel ekleri bu kaynak incelemesinde dosya olarak GitHub'a aktarılmadı. Bu y
 - 2026-05-04 — Konteyner Kafe Tasarımı — 69f8c754-592c-83eb-930d-26be75bd08b0
 - 2026-05-04 — Kafe-Proje Çizimi Talebi — 69f8d338-c820-83eb-a3e0-8169913fa992
 
-Kaynak JSON'unda 6 görsel eki metadata'sı bulunur. İki ek bu çalışma ortamında materialize edildi, ancak hiçbiri GitHub'a yüklenmedi; kalan dört ek bu oturumda çözümlenemedi. Durum proje kaynak indeksinde ve sources/images/IMAGE_ASSETS_PENDING.md içinde kayıtlıdır. Önceki grup 21 karar notu, bu kullanıcı talimatıyla güncellenmiştir.
+Kaynak JSON'unda 7 sohbet görseli metadata kaydı bulunur. Üçü (120837.jpg, 120827.png, 123384.png) bu çalışma ortamında materialize edildi; kalan dört pointer çözümlenemedi. Ayrıca ayrı bir Library render'ı materialize edildi. GitHub'a binary yükleme yapılmadı. Durum proje kaynak indeksinde ve sources/images/IMAGE_ASSETS_PENDING.md içinde kayıtlıdır. Önceki grup 21 karar notu, bu kullanıcı talimatıyla güncellenmiştir.
 
 
 ## 2026-12-24 — Yirmi ikinci grup kapsam denetimi
