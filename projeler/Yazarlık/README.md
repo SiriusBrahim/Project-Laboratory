@@ -22,6 +22,7 @@ Roman, kısa hikâye, senaryo, podcast ve diğer yazılı/içerik projeleri bu k
 - [sonsuz-merdiven-dusunce-deneyi](./sonsuz-merdiven-dusunce-deneyi/)
 - [tanri-ile-diyalog](./tanri-ile-diyalog/)
 - [yanki-odasi](./yanki-odasi/)
+- [youtube-film-tanitim-shorts](./youtube-film-tanitim-shorts/)
 
 ## Genel envanter
 - [Gemini + ChatGPT birleşik dışa aktarım eşleştirme raporu](../GEMINI_CHATGPT_EXPORT_RECONCILIATION.md)
