@@ -278,3 +278,16 @@ Kullanıcının açık izniyle fiziksel projeler için ayrı kategori oluşturul
 ### Proje klasörü açılmayan sohbetler
 Kırmızı Dalí Bıyığı Joker, Karakalem Harf Tekniği, Krallık Tasarımı İsteği, Arka plan düzenlemesi, Soy Ağacı Görselleştirme (kullanıcı talebiyle arşivden çıkarıldı), 80ler Portresi, Kişiselleştirilmiş Kutu Tasarla, Film Karakterine Dönüşüm ve Galeri oluşturma; tek seferlik kişisel görsel/etkileşim denemeleri veya genel fikir keşfi olarak sınıflandırıldı.
 
+
+
+## 2026-12-24 yirmi üçüncü grup — son 7 sohbetin kaynak kapsam denetimi
+
+### Yeni proje klasörü
+- **KPSS Tercih Analizi ve Excel Otomasyonu** — Uygulama/kpss-tercih-analizi: 2026-12-17/18 tarihli dört ayrı “KPSS Promptu Hazırlama” sohbeti tek Excel tabanlı tercih filtreleme ve sıralama projesi altında birleştirildi. Beş sayfalı çalışma kitabı, dinamik mezuniyet kodları, tüm NİT sütunlarında OR filtresi, özel koşul elemesi ve taban/tavan puan-kontenjan/il-ilçe değerlendirmesi kaynak sentezine işlendi. PDF/XLS/XLSX ekleri bu committe GitHub'a kopyalanmadı.
+
+### Proje klasörü açılmayan sohbetler
+- **Kuranda Yaratılış Evreleri** — 2026-11-29 — 6b0ca987-8440-83eb-b96f-8b5f7ffaf063: bilimsel kozmoloji kronolojisi ile Kur'an'daki altı yevm anlatısını karşılaştıran tekil tartışma; bağımsız araştırma veya yazarlık projesi kararı yok.
+- **Akışı Bozan Cümle** — 2026-12-19 — 6b26dc18-015c-83ed-b0c8-1dca333c169e: lise düzeyi bilgi taraması, soru planı ve Test Kayıtları tablosundaki kümülatif başarı formülleri üzerine kişisel çalışma/Excel danışmanlığı. KPSS tercih otomasyonundan farklı bir takip akışı; bu tek sohbetten bağımsız ürün/proje çıkarılmadı.
+- **Esprili Cevap Yazma** — 2026-12-20 — 6b27ba25-00e4-83eb-8ef7-852f647a2ca9: kişisel sohbet için mizahi/hafif flörtöz yanıt taslakları; proje değil.
+
+Dört KPSS sohbeti tek proje altında birleştirildi; kalan üç sohbet genel/kişisel kullanım olarak sınıflandırıldı. Kaynak JSON dosyaları değiştirilmedi ve GitHub'a yüklenmedi.

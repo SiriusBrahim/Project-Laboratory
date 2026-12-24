@@ -524,3 +524,20 @@ Kaynak JSON'unda 6 görsel eki metadata'sı bulunur. İki ek bu çalışma ortam
 
 Bu grupta bir fiziksel proje eşleşmesi işlendi; aile soyağacı kaydı kullanıcı talebiyle arşivden çıkarıldı. Diğer sekiz sohbet tek seferlik/genel çalışma olarak proje klasörlerine alınmadı. Görsel dosyalarının Library'de bulunması GitHub'a yüklendikleri anlamına gelmez.
 
+
+
+## 2026-12-24 — Yirmi üçüncü grup kaynak sohbetleri
+
+### Uygulama / KPSS Tercih Analizi ve Excel Otomasyonu
+- 2026-12-17 — KPSS Promptu Hazırlama — 6b244056-3e64-83ed-a1a4-7072e174cab7 — conversations-001.json — 162 mesaj düğümü; 3 ek metadata kaydı.
+- 2026-12-18 — KPSS Promptu Hazırlama (1) — 6b2525aa-67dc-83eb-9618-9033737c9a07 — conversations-001.json — 57 mesaj düğümü.
+- 2026-12-18 — KPSS Promptu Hazırlama (2) — 6b253339-c0b8-83eb-bd97-6fba1572dd76 — conversations-001.json — 54 mesaj düğümü; 1 ek metadata kaydı.
+- 2026-12-18 — KPSS Promptu Hazırlama (3) — 6b254616-0fd8-83ed-8617-177d3ad2ea18 — conversations-001.json — 52 mesaj düğümü; 1 ek metadata kaydı.
+- Kaynak ekleri: iki ÖSYM PDF'si, KPSS_2026_2_Tercih_Otomasyonu-v3.xlsx, ÖSYM Aday İşlemleri Sistemi - Sınav Başvuru Kayıt Bilgileri.pdf ve il/ilçe nüfus/yoğunluk XLS dosyası. Dosya kimlikleri ve boyutları proje kaynak indeksinde kayıtlıdır; binary'ler GitHub'a yüklenmemiştir.
+
+### Proje klasörü açılmayan sohbetler
+- 2026-11-29 — Kuranda Yaratılış Evreleri — 6b0ca987-8440-83eb-b96f-8b5f7ffaf063 — conversations-001.json — Kur'an'daki altı yevm anlatısı ve kozmolojik/biyolojik evrelerin karşılaştırılması üzerine tekil tartışma.
+- 2026-12-19 — Akışı Bozan Cümle — 6b26dc18-015c-83ed-b0c8-1dca333c169e — conversations-001.json — lise düzeyi bilgi değerlendirmesi, soru planı ve kümülatif başarı formülü üzerine kişisel çalışma tablosu danışmanlığı; KPSS tercih Excel projesinden ayrı, bağımsız ürün kararı yok.
+- 2026-12-20 — Esprili Cevap Yazma — 6b27ba25-00e4-83eb-8ef7-852f647a2ca9 — conversations-001.json — kişisel sohbet için esprili/hafif flörtöz yanıt taslakları; proje değil.
+
+Bu denetimle 173 sohbetlik dışa aktarımda kalan yedi sohbetin tamamı incelenmiştir. Ham dışa aktarım JSON dosyaları arşive kopyalanmamıştır.
