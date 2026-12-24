@@ -11,3 +11,8 @@ Kullanıcının anlattığı olayı gerçekten kullanan özgün bir karar/metin 
 - [Proje geçmişi](PROJECT_HISTORY.md) · [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
 
 Kod, backend, ödeme entegrasyonu veya mağaza yayını kaynak sohbetlerde doğrulanmamıştır.
+
+## Gemini + ChatGPT dışa aktarımı
+- Kaynak sohbet: **3** (Gemini 2, ChatGPT 1); **11 mesaj**.
+- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
+- Yürüyüşe dayalı ödül/gelir modeli ile kişiselleştirilmiş onay uygulaması ayrı fikirlerdir; tek bir ürün gibi birleştirilmemelidir.
