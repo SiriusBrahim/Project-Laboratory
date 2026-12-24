@@ -528,12 +528,10 @@ Bu grupta bir fiziksel proje eşleşmesi işlendi; aile soyağacı kaydı kullan
 
 ## 2026-12-24 — Yirmi üçüncü grup kaynak sohbetleri
 
-### Uygulama / KPSS Tercih Analizi ve Excel Otomasyonu
-- 2026-12-17 — KPSS Promptu Hazırlama — 6b244056-3e64-83ed-a1a4-7072e174cab7 — conversations-001.json — 162 mesaj düğümü; 3 ek metadata kaydı.
-- 2026-12-18 — KPSS Promptu Hazırlama (1) — 6b2525aa-67dc-83eb-9618-9033737c9a07 — conversations-001.json — 57 mesaj düğümü.
-- 2026-12-18 — KPSS Promptu Hazırlama (2) — 6b253339-c0b8-83eb-bd97-6fba1572dd76 — conversations-001.json — 54 mesaj düğümü; 1 ek metadata kaydı.
-- 2026-12-18 — KPSS Promptu Hazırlama (3) — 6b254616-0fd8-83ed-8617-177d3ad2ea18 — conversations-001.json — 52 mesaj düğümü; 1 ek metadata kaydı.
-- Kaynak ekleri: iki ÖSYM PDF'si, KPSS_2026_2_Tercih_Otomasyonu-v3.xlsx, ÖSYM Aday İşlemleri Sistemi - Sınav Başvuru Kayıt Bilgileri.pdf ve il/ilçe nüfus/yoğunluk XLS dosyası. Dosya kimlikleri ve boyutları proje kaynak indeksinde kayıtlıdır; binary'ler GitHub'a yüklenmemiştir.
+### Kullanıcı talebiyle arşivden çıkarılan proje
+- KPSS Tercih Analizi ve Excel Otomasyonu (Uygulama/kpss-tercih-analizi) klasörü kullanıcı talebiyle 2026-12-24 tarihinde kaldırıldı.
+- Projeyi oluşturan dört KPSS Promptu Hazırlama sohbeti ve bunların dışa aktarım ekleri ham ChatGPT dışa aktarım JSON'larında kalır; bu işlem kaynak JSON'ları veya Library dosyalarını silmez.
+- Bu not yalnızca arşiv değişikliğinin denetim izidir.
 
 ### Proje klasörü açılmayan sohbetler
 - 2026-11-29 — Kuranda Yaratılış Evreleri — 6b0ca987-8440-83eb-b96f-8b5f7ffaf063 — conversations-001.json — Kur'an'daki altı yevm anlatısı ve kozmolojik/biyolojik evrelerin karşılaştırılması üzerine tekil tartışma.
