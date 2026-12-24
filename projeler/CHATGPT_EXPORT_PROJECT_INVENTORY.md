@@ -279,5 +279,5 @@ Kullanıcının açık izniyle fiziksel projeler için ayrı kategori oluşturul
 - Aile Tarihi ve Soy Ağacı Araştırması — Araştırma/aile-tarihi-soy-agaci: 2026-09-04 tarihli Soy Ağacı Görselleştirme (6a9a9b36-612c-83eb-b937-ba0293894526) sohbeti. Araştırma yöntemleri ve kaynak kimliği arşivlendi; aile bireylerinin kişisel verileri, orijinal kayıt ve poster GitHub'a aktarılmadı.
 
 ### Proje klasörü açılmayan sohbetler
-Kırmızı Dalí Bıyığı Joker, Karakalem Harf Tekniği, Krallık Tasarımı İsteği, Arka plan düzenlemesi, 80ler Portresi, Kişiselleştirilmiş Kutu Tasarla, Film Karakterine Dönüşüm ve Galeri oluşturma; tek seferlik kişisel görsel/etkileşim denemeleri veya genel fikir keşfi olarak sınıflandırıldı.
+Kırmızı Dalí Bıyığı Joker, Karakalem Harf Tekniği, Krallık Tasarımı İsteği, Arka plan düzenlemesi, Soy Ağacı Görselleştirme (kullanıcı talebiyle arşivden çıkarıldı), 80ler Portresi, Kişiselleştirilmiş Kutu Tasarla, Film Karakterine Dönüşüm ve Galeri oluşturma; tek seferlik kişisel görsel/etkileşim denemeleri veya genel fikir keşfi olarak sınıflandırıldı.
 
