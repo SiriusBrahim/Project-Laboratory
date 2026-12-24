@@ -11,3 +11,8 @@ Bir modülün veya servisin çökmesi ya da saldırıya uğraması halinde arız
 - [Proje geçmişi](PROJECT_HISTORY.md) · [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
 
 Bu kayıt mimari tasarım konuşmasına dayanır; uygulama kodu, canlı sistem veya üretim dağıtımı doğrulanmamıştır.
+
+## Gemini + ChatGPT dışa aktarımı
+- Kaynak sohbet: **3** (Gemini 2, ChatGPT 1); **26 mesaj**.
+- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
+- SiriusAi marka/logo tasarımı ile Sirius Enterprise Nexus kurumsal mimari taslağı ilişkili bağlamda gruplanmıştır; aynı teslimat veya canlı sistem olarak doğrulanmamıştır.
