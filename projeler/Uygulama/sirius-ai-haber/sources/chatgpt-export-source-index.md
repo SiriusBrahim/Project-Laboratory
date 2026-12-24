@@ -8,3 +8,11 @@
 2026-05-20 sohbeti, kullanıcının o tarihteki Android istemci mimarisini, cache, haber akışı, görsel, bildirim, reklam, AI ve build durumunu ayrıntılı biçimde bildirdiği kaynaktır. Tam mesajlar orijinal dışa aktarım JSON dosyalarında korunur; bu dosya tam transkript değildir.
 
 - 2026-04-06 — Logo değerlendirmesi — 69d384e7-b2d0-8327-87cf-d0dc216e59a4 — ilişkisi doğrulanmamış marka kaynağı adayı; SIRIUSAI kelime markalı logo için üç görsel iterasyon. Sirius AI Haber ile olası bağ nedeniyle burada listelenmiştir; kesin uygulama bağlantısı/nihai logo onayı yoktur. Görsel ekleri orijinal export JSON'unda mevcut, GitHub'a aktarılmadı.
+
+
+## Görsel ekler — AI analiz ekranı ve kod yama sohbeti
+
+- `Screenshot_20260520_192740_Sirius AI Haber.jpg` — 532×2048 JPEG; Library binary 184,523 byte; SHA-256 `eafb73bb137a6f4e36a1c7be8fad041b6001f1f8fd81c787dbe7eb07db1e389a`; Library `libfile_84db1ed44f588191bcecf9b10b0a6ba9`. Ekran, haber detayındaki “Sirius AI Analizi” kartını ve güven sinyalleri/özet bölümlerini gösterir. Dışa aktarım JSON'undaki aynı pointer için boyut 1,069,308 byte olarak raporlanmıştır; mevcut Library binary boyutu farklıdır. Boyut uyuşmazlığı kayda alındı.
+- 2026-05-07 “Yama Kodu Eklemek” sohbetindeki dört görsel pointer'ı: `file_00000000ec00724384d927f285e15cf1` (1920×1080, 200,651 byte), `file_00000000560471f4a90d1cf253b177d3` (1920×1080, 320,464 byte), `file_00000000d50871fd94214564410d00f0` (1920×1080, 176,033 byte), `file_00000000a6e071f89d5b7da30338e323` (1920×1080, 358,792 byte). Bu pointer'lar mevcut Library listesinde çözümlenemedi; binary içerikleri GitHub'a aktarılmadı.
+
+Bu eklerin binary dosyaları GitHub'a yüklenmedi; indeks yalnızca doğrulanmış mevcut binary ile çözümlenemeyen export pointer'larını birbirinden ayırır.
