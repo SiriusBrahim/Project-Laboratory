@@ -10,3 +10,10 @@ Kısa video fikri daha sonra kısa öykü/roman taslağına çevrilmiştir. Ana 
 
 ## Temel belgeler
 PROJECT_HISTORY.md, CURRENT_STATUS.md, DECISIONS.md, NEXT_STEPS.md ve sources/DETAILED_SOURCE_SYNTHESIS.md.
+
+
+## Gemini + ChatGPT dışa aktarımı
+
+- Kaynak sohbet: **1** (Gemini 0, ChatGPT 1); **4 mesaj**.
+- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
+- Video fikrinden öykü taslağına genişleyen sohbetin asistan taslakları nihai kullanıcı onayı sayılmamıştır.
