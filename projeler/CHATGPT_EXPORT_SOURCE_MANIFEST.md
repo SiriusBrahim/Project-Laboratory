@@ -338,3 +338,19 @@ Bu grup, mevcut kaynak indekslerinde yer alan kayıtları yeniden değerlendirdi
 - Konu: çok boyutlu kamuoyu algısı skoru, veri kaynakları, zaman ağırlığı, manipülasyon önlemleri, etik/hukuk ve üç fazlı ürün planı.
 
 Not: Bu grupta mevcut kaynak sentezleri korunmuş; durum ve sonraki adım belgeleri kaynak kapsamı, kullanıcı kararı/asistan önerisi ayrımı ve teknik doğrulama sınırlarıyla güçlendirilmiştir. Ham dışa aktarım JSON dosyaları GitHub'a yüklenmemiştir.
+
+
+## 2026-12-24 — On dördüncü grup kapsam denetimi
+
+### Mevcut proje yeniden doğrulaması
+- **Uygulama / Antik Bilgi Ağı** — 2026-10-24 — Antik Bilgi Ağı Tasarımı — `6adcc7e8-b298-83eb-a842-a2fd49b1621a`
+- **Uygulama / Antik Bilgi Ağı** — 2026-10-24 — Antik Bilgi Ağı Fikri — `6adcc834-c720-83ed-b687-7249fe74b501`
+- Mevcut klasörde README, PROJECT_HISTORY, CURRENT_STATUS, DECISIONS, NEXT_STEPS, kaynak indeksi ve ayrıntılı sentez doğrulandı; tekrar yazılmadı.
+
+### Proje taksonomisine alınmayan, ancak denetlenen kaynaklar
+- 2026-01-08 — Antarktika Araç Tasarımı — `695fc116-6ea0-8326-a4d6-e2f3accbf545` — conversations-000.json — 9 kullanıcı mesaj düğümü, 1 görsel eki. Mobil araştırma karakolu, hibrit hareket/enerji, yaşam destek, keşif robotları ve 3–4 kişilik mürettebat için tasarım/fizibilite tartışması. Fiziksel mühendislik konsepti olduğu için mevcut Yazarlık/Uygulama klasörlerine yerleştirilmedi; ayrı fiziksel tasarım kategorisi açılırsa yeniden ele alınabilir.
+- 2026-03-20 — Geleceğin Medeniyet Senaryoları — `69bd0c84-f270-8330-aaa2-976bbb4fa471` — conversations-000.json — 1 kullanıcı mesajı; genel gelecek/medeniyet tartışması.
+- 2026-05-29 — KOMPLO TEORİSİ — `6a19877b-c7ec-83eb-b31e-c458c659e73d` — conversations-000.json — 2 kullanıcı mesajı; yaratıcı fikir ve başka yapay zekâların yanıtlarına dair değerlendirme, bağımsız eser/proje kararı yok.
+- 2026-10-21 — HTML CSS Öğrenme — `6ad933f2-6930-83ed-bff1-f859aff1d352` — conversations-001.json — 3 kullanıcı mesajı, 1 görsel eki; HTML/CSS öğrenme ve başlangıç düzeyi hata yardımı, geliştirilmekte olan yazılım projesi değil.
+
+Bu denetim kaynakların silinmesi veya dışa aktarım JSON'larının değiştirilmesi anlamına gelmez. Dört kayıt mevcut proje taksonomisine zorla eklenmemiştir.

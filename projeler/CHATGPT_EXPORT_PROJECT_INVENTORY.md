@@ -180,3 +180,14 @@ Beş mevcut proje, dışa aktarım JSON kayıtları ve mevcut kaynak sentezleriy
 - Celebrity Score / Public Pulse — Uygulama/celebrity-score: 2026-10-11 tarihli 8 mesaj; %95 ağırlık toplamı, Polarization belirsizliği, zaman ağırlığı örnekleri ve MVP önerilerinin karar statüsü ayrıştırıldı.
 
 Beş projenin CURRENT_STATUS.md ve NEXT_STEPS.md belgeleri kaynak kapsamı/karar ayrımı ve doğrulama sınırlarıyla güncellendi. Hiçbir uygulama, kod, entegrasyon veya deployment tamamlanmış olarak işaretlenmedi.
+
+
+## 2026-12-24 on dördüncü grup — beş kayıt kapsam denetimi
+
+- **Antik Bilgi Ağı** — mevcut `Uygulama/antik-bilgi-agi` klasörü yeniden denetlendi. İki kaynak sohbeti tek proje altında; yedi standart belge mevcut. Yeni klasör veya mükerrer kayıt oluşturulmadı.
+- **Antarktika Araç Tasarımı** — `695fc116-6ea0-8326-a4d6-e2f3accbf545`. Dokuz kullanıcı mesaj düğümü ve bir görsel eki bulunan kapsamlı mobil araştırma karakolu/araç mühendisliği konsepti. Yazarlık veya yazılım uygulaması değil; mevcut `Yazarlık/Uygulama` taksonomisine uymadığı için proje klasörüne zorla yerleştirilmedi. Ayrı fiziksel mühendislik kategorisi açılırsa yeniden sınıflandırılabilir.
+- **Geleceğin Medeniyet Senaryoları** — `69bd0c84-f270-8330-aaa2-976bbb4fa471`. Tek soruluk gelecek/medeniyet tartışması; bağımsız yazarlık eseri veya uygulama gereksinimi oluşturmadığından genel keşif sohbeti olarak kaldı.
+- **KOMPLO TEORİSİ** — `6a19877b-c7ec-83eb-b31e-c458c659e73d`. Yaratıcı komplo teorisi fikri ve yapay zekâ yanıtlarının değerlendirilmesi; ayrı roman/uygulama projesi kararı veya geliştirme planı yok.
+- **HTML CSS Öğrenme** — `6ad933f2-6930-83ed-bff1-f859aff1d352`. HTML/CSS önizleme aracı arayışı ve başlangıç düzeyi öğrenme yardımı; kullanıcının geliştirdiği bir yazılım projesi olarak tanımlanmamış.
+
+Bu beşli denetimde yalnızca Antik Bilgi Ağı mevcut proje olarak doğrulandı. Diğer kayıtlar kaynak envanterinde kapsam gerekçeleriyle tutuldu; yeni proje klasörü açılmadı.
