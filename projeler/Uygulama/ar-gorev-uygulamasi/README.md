@@ -23,3 +23,8 @@ Henüz teknoloji, platform, mimari, tasarım dili, görev doğrulama sistemi, ö
 ## Çalışma ilkesi
 
 Kaynak sohbet arşivindeki kullanıcı gereksinimleri ile asistan önerileri ayrı tutulmalıdır. Önerilen özellikler kullanıcı tarafından onaylanmadıkça kesin gereksinim sayılmaz.
+
+
+## Gemini + ChatGPT dışa aktarımı
+- Kaynak sohbet: **1** (Gemini 0, ChatGPT 1); **2 mesaj**.
+- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
