@@ -23,3 +23,13 @@ Bu indeks doğrudan ilgili sohbetleri ve yalnızca bağlam sağlayan ortak sohbe
 İlk Uygulama Planı sohbetinin ana konusu PDF metin parçalarının anlamsal arşivlenmesidir; yalnızca ilişki keşfi haritasının CineTrack'e uyarlanması talebi Cinethos/CineTrack bağlamına alınmıştır. Bu nedenle o sohbetin tamamı Cinethos gereksinimi sayılmamalıdır.
 
 Tam mesaj gövdeleri orijinal conversations-000.json ve conversations-001.json dosyalarındadır. Bu indeks transkriptin kendisi değildir.
+
+
+## Library kaynak ekleri — teknik denetim PDF'leri
+
+Aşağıdaki dört PDF, Cinethos'un web/Android sürümleri ve master dalı için üretilmiş bağımsız denetim/yol haritası kayıtlarıdır. Binary dosyalar Library'de doğrulandı ve bu turda materialize edilerek sayfa sayısı, boyut ve SHA-256 kontrolü yapıldı; hiçbiri GitHub'a binary olarak yüklenmedi.
+
+- `Cinethos master — Teknik, Mimari ve Ürün Denetim Raporu (copy).PDF` — 20.11.2026; 15 sayfa; 813,483 byte; SHA-256 `ff74abbc3d8c2c49f63891985352cbddb4553f7f7226600aadcdf4b8a8c0cea6`; Library `libfile_610c1518bb6081919d1f78ad189f2770`.
+- `Qwen ve mistral.pdf` — 21.11.2026 tarihli Cinethos master branch QA/algoritma/UI-UX değerlendirmesi; 91 sayfa; 9,815,227 byte; SHA-256 `66507568dca229dbe7518b04aaaeaa5cd25942a183e38ae48293e9c0bcfebdc6`; Library `libfile_3ef416a81e7081919f93a4dccd1d32ea`.
+- `Cinethos — HTML → Android Native Bağımsız Denetim ve Nihai Yol Haritası.PDF` — 04.12.2026; 14 sayfa; 1,218,725 byte; SHA-256 `e4d305a3fdbb24a4240fc2b371e80055ad8615988e2fea031bbc3e4996b101ca`; Library `libfile_b563bea9fb8481919cf2a02b5786a602`.
+- `Cinethos HTML–Android Çapraz Denetim Raporu (5 Aralık 2026).pdf` — 05.12.2026; 10 sayfa; 499,544 byte; SHA-256 `a72dd88462de711b38a613636d24181338709b7aed54f570e20232afc00bf57c`; Library `libfile_48576f67dad081919e94560d2f00cbe3`.
