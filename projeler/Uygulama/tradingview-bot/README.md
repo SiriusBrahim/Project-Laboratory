@@ -6,3 +6,8 @@ Temel akış: komut → typed ScreenerPlan → whitelist/validasyon → risk kon
 Kapsam dışı: otomatik al-sat, broker bağlantısı, CAPTCHA/anti-bot aşma, proxy rotasyonu, agresif scraping ve lisanssız veri dağıtımı. Repo/kod/build/E2E kanıtı kaynaklarda yok.
 
 [Kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+
+
+## Gemini + ChatGPT dışa aktarımı
+- Kaynak sohbet: **2** (Gemini 1, ChatGPT 1).
+- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
