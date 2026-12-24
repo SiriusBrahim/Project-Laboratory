@@ -229,7 +229,7 @@ Not: Ek dosyalar Library kaynakları olarak indekslendi; bu committe ikili dosya
 ### Uygulama / Pixelfang: Snake Maze
 - 2026-11-09 — Oyun İnceleme Raporu — 6af200d2-d448-83eb-9af5-37d2f0db9ae1
 - 2026-11-29 — Pixelfang geliştirme ve Android test kontrolü (10) — 6b0c29bf-34c0-83ed-885a-f74dbf911c8f
-- Library: https___github.com_SiriusBrahim_PixelFang-Snake-Ma.pdf (8 sayfa; 27.11.2026); Klasik ve Modern Yılan Oyunu Temaları.png (26.11.2026); PixelFang: Klasik ve Modern Temalar.png (26.11.2026).
+- Library: https___github.com_SiriusBrahim_PixelFang-Snake-Ma.pdf (30 sayfa; 27.11.2026; pdfinfo ile doğrulandı); Klasik ve Modern Yılan Oyunu Temaları.png (26.11.2026); PixelFang: Klasik ve Modern Temalar.png (26.11.2026).
 ### Yazarlık / Gölge Han / 313
 - 2025-06-14 — 313 Numaralı Oda Genişletmesi — 684cfa7f-9b6c-8011-af48-b281f6b45107
 - 2025-12-13 — Roman geliştirme önerileri — 693daf8e-9998-8325-a34a-dfdddc1a9240
@@ -237,7 +237,7 @@ Not: Ek dosyalar Library kaynakları olarak indekslendi; bu committe ikili dosya
 - 2025-12-15 — Kitap kapağı geliştirme — 69402a2d-5ad8-8325-b0d1-0ea17bc548af
 - 2025-12-24 — Metin Düzenleme Önerileri — 694c1bb9-9280-8325-affd-80aceedc4580
 - 2026-11-12 — Editoryal Değerlendirme — 6af62b72-6c6c-83eb-b0b5-6ad7f596c081
-- Library: GÖLGE HAN- 313.pdf (8 sayfa; 30.06.2026 snapshot).
+- Library: GÖLGE HAN- 313.pdf (29 sayfa; 30.06.2026 snapshot; pdfinfo ile doğrulandı).
 ### Yazarlık / Yankı Odası
 - 2025-12-20 — Mini hikaye fikri — 69471f45-3d28-832c-8745-c235ba259b12
 - 2025-12-31 — Hikaye Geliştirme Tavsiyeleri — 69554793-6d24-832e-9501-ca632de91477
