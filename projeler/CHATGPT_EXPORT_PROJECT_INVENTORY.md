@@ -202,3 +202,22 @@ Bu beşli denetimde yalnızca Antik Bilgi Ağı mevcut proje olarak doğrulandı
 - **Korku teması uygulama** — `6ae70e17-8834-83eb-bef1-fa3da9849f00` — Tek cümlelik korku teması uygulama talebi; bağımsız yazılım projesi, ürün kapsamı veya geliştirme planı değildir. Görsel/tema düzenleme isteği olarak sınıflandırıldı.
 
 Beş kaydın hiçbiri mevcut Yazarlık/Uygulama proje klasörlerine alınmadı. Bu karar, sohbetlerin dışa aktarım JSON'undan silindiği anlamına gelmez; yalnızca proje arşivi taksonomisine dahil edilmediklerini belirtir.
+
+
+## 2026-12-24 on altıncı grup — 10 sohbetin kaynak kapsam denetimi
+
+Dışa aktarım JSON'undan 10 sohbetin mesaj içerikleri incelendi; kalıcı Yazarlık/Uygulama projesi niteliği saptanmadı:
+- Gezegen X'nin varlığı belirsiz. — 2024-06-25: tek soruluk astronomi bilgisi.
+- Matrix Simülasyonu İpuçları — 2024-06-30: genel düşünsel soru.
+- Film Türü Önerileri — 2024-07-26: kişisel film önerisi alışverişi.
+- Trend Videolarını Bulma — 2024-08-16: genel trend keşif yöntemleri.
+- Dyson Küresi Nedir — 2024-09-09: bilimsel açıklama ve tek seferlik görselleştirme talepleri.
+- Yoksulluk sınırı Aralık 2024 — 2024-12-04: ekonomik veri ve tahmin hesapları.
+- Ahşap kutu tasarımı — 2025-01-18: tek seferlik kişiselleştirilmiş fiziksel ürün görseli.
+- Yapay Zeka Video Araçları — 2025-01-22: film tanıtım kısa videoları için araç tavsiyesi; sürdürülen kanal/proje tanımlanmamış.
+- Uzaydan Kinetik Silah — 2025-02-11: tek soruluk kavram bilgisi.
+- Ünlü Karakterler Karikatürü — 2025-02-15: tek seferlik görseldeki kişileri tanıma isteği.
+
+**Ertelendi:** 2025-01-11 tarihli Rüya Yorumu Freud Perspektifi (6781b83d-c77c-8011-9558-d08ceffee1c8), birden fazla uzun anlatı içerdiği için bu turda ayrıntılı incelenmedi. Sonraki gruba bırakıldı.
+
+Bu turda yeni proje klasörü açılmadı. Manifestteki 173 toplam kaynak sayısı değişmedi; 10 yeni sohbet kapsam gerekçeleriyle kaydedildi.

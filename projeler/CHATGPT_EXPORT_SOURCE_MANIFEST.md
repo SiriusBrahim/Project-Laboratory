@@ -365,3 +365,24 @@ Bu denetim kaynakların silinmesi veya dışa aktarım JSON'larının değiştir
 - 2026-11-01 — Korku teması uygulama — `6ae70e17-8834-83eb-bef1-fa3da9849f00` — conversations-001.json — Tek cümlelik korku teması uygulama talebi; bağımsız yazılım projesi, ürün kapsamı veya geliştirme planı değildir. Görsel/tema düzenleme isteği olarak sınıflandırıldı.
 
 Bu beş sohbet genel/tek seferlik içerik veya fiziksel tasarım niteliğinde olduğundan Yazarlık/Uygulama proje klasörlerine eşlenmedi. Kaynakların asıl metinleri dışa aktarım JSON dosyalarında korunur.
+
+
+## 2026-12-24 — On altıncı grup kaynak kapsam denetimi
+
+Bu grupta 10 sohbetin dışa aktarım JSON'undaki metin içerikleri incelendi. Hiçbiri mevcut Yazarlık/Uygulama taksonomisinde kalıcı bir proje olarak tanımlanmadı; yeni proje klasörü açılmadı.
+
+- 2024-06-25 — Gezegen X'nin varlığı belirsiz. — `fa4793a1-206c-4c9b-a6fd-f4727d465059` — Gezegen X/Planet Nine'ın varlığı hakkında tek soruluk bilimsel bilgi talebi; proje veya araştırma çalışması planı yok.
+- 2024-06-30 — Matrix Simülasyonu İpuçları — `9a69a869-f21d-4e94-9c2b-adb600905bb6` — Simülasyonda yaşadığını fark etme üzerine tek soruluk düşünsel sohbet; eser veya uygulama geliştirme süreci yok.
+- 2024-07-26 — Film Türü Önerileri — `10b83bfb-80f4-4a9e-b8d1-63efa06c9901` — Bilim kurgu film önerileri ve izlenmiş filmlere göre ek öneriler; kalıcı film/medya ürünü projesi değil.
+- 2024-08-16 — Trend Videolarını Bulma — `c267f790-9fc0-47af-bafc-484a56da5d08` — İnternette popüler videoları bulma yöntemleri hakkında genel bilgi talebi; içerik üretim projesi tanımlanmamış.
+- 2024-09-09 — Dyson Küresi Nedir — `66df74c0-349c-8011-a8eb-1481bf0cde1f` — Dyson küresi ve Dyson balonları hakkında açıklama/örnek görsel talepleri; tek seferlik bilimsel görselleştirme, ürün veya uygulama projesi değil.
+- 2024-12-04 — Yoksulluk sınırı Aralık 2024 — `674fe986-8754-8011-bd87-0fc1af03d69b` — Güncel yoksulluk/açlık sınırı ve 10 yıllık tahmin hesapları; tekil ekonomik bilgi/hesaplama sohbeti.
+- 2025-01-18 — Ahşap kutu tasarımı — `678bceef-5b54-8011-8149-c1774276ff96` — Ölçüleri ve sedir ağacı belirtilen kişiselleştirilmiş kutu için görsel tasarım ve yazı/motif revizyonları; üretim planı veya kalıcı ürün projesi yok.
+- 2025-01-22 — Yapay Zeka Video Araçları — `6791804f-4b6c-8011-b4c3-540f156f9893` — Film tanıtımı için kısa video üretim araçları hakkında tek seferlik tavsiye; kanal/ürün kapsamı veya sürdürülen üretim projesi tanımlanmamış. Bu kayıt, kullanıcının hariç tuttuğu YouTube nişleri sohbetiyle aynı kayıt değildir.
+- 2025-02-11 — Uzaydan Kinetik Silah — `67abb626-ed90-8011-b0f4-0edb593dd2a5` — Uzaydan kinetik etki konseptinin adını soran tek soruluk bilgi talebi; proje geliştirme niyeti yok.
+- 2025-02-15 — Ünlü Karakterler Karikatürü — `67b06b8c-3ac4-8011-a342-3aa91aeb7a03` — Bir karikatürdeki tanınmış kişileri belirleme talebi; tek seferlik görsel tanıma/yorumlama. Kaynak görselin kendisi bu metin denetiminde bağımsız doğrulanmadı.
+
+### Ertelenen uzun sohbet
+- 2025-01-11 — Rüya Yorumu Freud Perspektifi — `6781b83d-c77c-8011-9558-d08ceffee1c8` — Birden fazla uzun rüya anlatısı ve farklı yorumlama talepleri içerdiğinden bu grupta ayrıntılı incelemeye alınmadı. Sonraki gruplardan birine ertelendi; henüz sınıflandırılmış veya tamamlanmış sayılmaz.
+
+Bu gruptaki 10 incelenmiş kaynağın hiçbiri proje klasörüne alınmadı. Dışa aktarım JSON'ları değişmedi ve GitHub'a yüklenmedi.
