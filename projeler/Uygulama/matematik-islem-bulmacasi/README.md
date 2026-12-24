@@ -23,3 +23,9 @@ Dört temel matematik işlemini kutucuk doldurma mekaniğiyle birleştiren, puan
 - [Kaynak sohbet arşivi](sources/2026-12-23-kaynak-sohbet-arsivi.md)
 
 Kaynak rapordaki öneriler, kullanıcı tarafından onaylanmış kararlar olarak yorumlanmamalıdır.
+
+
+## Birleşik Gemini + ChatGPT dışa aktarımı
+- Kaynak sohbet: **1** (Gemini 0, ChatGPT 1); **2 mesaj**.
+- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
+- ZIP'teki `dort-islem-bulmaca-oyunu` kaydı bu mevcut klasörle aynı oyun gereksinimlerini taşıdığından ikinci proje klasörü oluşturulmadı.
