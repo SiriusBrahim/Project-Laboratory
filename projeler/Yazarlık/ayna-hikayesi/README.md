@@ -13,3 +13,9 @@ Yaratılışın amacı, özgür irade, iyilik/kötülük, insanın Tanrı'yla il
 
 ## Belgeler
 PROJECT_HISTORY.md, CURRENT_STATUS.md, DECISIONS.md, NEXT_STEPS.md ve sources/DETAILED_SOURCE_SYNTHESIS.md.
+
+
+## Gemini + ChatGPT dışa aktarımı
+- Kaynak sohbet: **6** (Gemini 1, ChatGPT 5); **23 mesaj**.
+- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
+- Kaynak gruplaması Matrix simülasyonu, özgürlük/sorumluluk ve yaratılış tartışmalarını da içerir; aynı klasörde bulunmaları bunların tamamının hikâye kanonu olduğunu göstermez.
