@@ -383,7 +383,7 @@ Bu grupta 10 sohbetin dışa aktarım JSON'undaki metin içerikleri incelendi. H
 - 2025-02-15 — Ünlü Karakterler Karikatürü — `67b06b8c-3ac4-8011-a342-3aa91aeb7a03` — Bir karikatürdeki tanınmış kişileri belirleme talebi; tek seferlik görsel tanıma/yorumlama. Kaynak görselin kendisi bu metin denetiminde bağımsız doğrulanmadı.
 
 ### Ertelenen uzun sohbet
-- 2025-01-11 — Rüya Yorumu Freud Perspektifi — `6781b83d-c77c-8011-9558-d08ceffee1c8` — Birden fazla uzun rüya anlatısı ve farklı yorumlama talepleri içerdiğinden bu grupta ayrıntılı incelemeye alınmadı. Sonraki gruplardan birine ertelendi; henüz sınıflandırılmış veya tamamlanmış sayılmaz.
+- 2025-01-11 — Rüya Yorumu Freud Perspektifi — `6781b83d-c77c-8011-9558-d08ceffee1c8` — Kullanıcı düzeltmesine göre yalnızca kişisel rüya yorumlama sohbetidir; proje değildir ve proje inceleme kuyruğunda değildir.
 
 Bu gruptaki 10 incelenmiş kaynağın hiçbiri proje klasörüne alınmadı. Dışa aktarım JSON'ları değişmedi ve GitHub'a yüklenmedi.
 
@@ -468,3 +468,33 @@ Dışa aktarım JSON'undan aşağıdaki 10 sohbetin kullanıcı ve asistan metin
 - Logo değerlendirmesi — 2026-04-06 — 69d384e7-b2d0-8327-87cf-d0dc216e59a4: SIRIUSAI kelime markalı teknoloji/AI logosunun üç görsel iterasyonu üzerine geri bildirim. Mevcut Sirius AI Haber uygulamasıyla olası marka ilişkisi nedeniyle çapraz proje adayı olarak işaretlendi; sohbet metni bu logonun kesin olarak uygulamanın nihai logosu olduğunu doğrulamıyor. Üç görsel eki dışa aktarım kaydında mevcut; bu işlemde GitHub'a kopyalanmadı.
 
 Bu grupta yeni proje klasörü açılmadı. İlk dokuz sohbet tek seferlik/genel içerik olarak proje dışı bırakıldı. SIRIUSAI logo sohbeti, marka/uygulama tasarımı istisnası kapsamında Sirius AI Haber ile olası ilişki notuyla ilgili proje kaynak indeksine eklendi; nihai logo kararı veya dosyanın uygulamada kullanıldığı iddia edilmedi.
+
+
+## 2026-12-24 — Yirmi birinci grup kaynak kapsam denetimi
+
+Bu grupta dışa aktarım JSON'undaki 10 sohbetin kullanıcı/asistan metin düğümleri ve görünür ek metadata'sı incelendi.
+
+### Taksonomi dışı fiziksel mekân projesi — Doğal Kafe / Bahçe & Lezzet
+Aşağıdaki üç sohbetin aynı fiziksel kafe/mekân tasarımının ardışık geliştirme kayıtları olduğu değerlendirildi:
+- 2026-05-03 — Kafe-Havuz Projesi Görselleştirmesi — `69f7b85b-d5dc-83eb-8395-e34fe3abe282`: 1 dönüm (1000 m²) olarak tarif edilen, işaretli araziye yerleşecek proje için mimari çizim/görselleştirme talebi. Sohbetin asistan yanıtında çalışma butik resort/konaklama ve havuz bileşenleriyle de tarif edilmiş; kullanıcının devamında mimari çizim istemesi aynı mekân konseptinin tasarım aşamasını gösteriyor. Bir referans görsel eki (1524×2032) mevcut.
+- 2026-05-04 — Konteyner Kafe Tasarımı — `69f8c754-592c-83eb-930d-26be75bd08b0`: 40m × 26m × 11m × 19m kenarlı asimetrik alan için rustik, aile dostu kafe konsepti; iki katlı ahşap kaplamalı konteyner, mutfak/servis/depo/WC, üst katta VIP oturma ve teras, süs havuzları, L biçimli pergola, açık oturma, çocuk oyun alanı, sıcak aydınlatma, altyapı ve maliyet optimizasyonu. İki referans görsel eki (1168×784 ve 1403×752) mevcut.
+- 2026-05-04 — Kafe-Proje Çizimi Talebi — `69f8d338-c820-83eb-a3e0-8169913fa992`: “Doğal Kafe - Bahçe & Lezzet” adıyla ayrıntılı tasarım brief'i. Hedef kapasite 80–100; 40/26/19/11m kenar kullanımı, konteyner konumu, alt katta 35m² operasyon, üst katta 30m² VIP alanı ve 8m² teras, 3 süs havuzu, L pergola (20m + 12m kollar), 80–100 kişi hedefi, çocuk alanı, aydınlatma, 2026 maliyet tahminleri, ruhsat/statik/yangın/tesisat riskleri ve 4–6 haftalık faz planı. Kullanıcı daha sonra kırmızı sınırla belirtilen gerçek araziye oturtma ve çevredeki yeşil alan/yol ayrımını açıklama taleplerini ekledi. Üç referans görsel eki (513×275, 513×275, 609×342) mevcut.
+
+**Önemli belirsizlikler ve kaynak uyarıları:**
+- 1 dönüm/1000 m² bilgisi ile 40m × 26m × 11m × 19m kenar tarifinin aynı parseli ne ölçüde temsil ettiği, arazi ölçüm krokisi ve açı/koordinatlar olmadan doğrulanamıyor.
+- Sohbetlerdeki asistan taslakları bazı noktalarda tutarsız: 2 havuz/3 havuz; 30–35m²/35m² alt kat; pergola ölçüleri ve yerleşim; ayrıca bir yanıt parseli 40×26 dikdörtgen kabul ederek asimetrik geometriyi sadeleştirmiş. Bunlar kullanıcı tarafından kesinleşmiş uygulama kararları sayılmamalı.
+- Bir asistan mesajı `kafe_proje_plan.dxf` adlı CAD dosyasının oluşturulduğunu ve sandbox bağlantısı verdiğini iddia ediyor. Dışa aktarım JSON'unda yalnızca bağlantı metni mevcut; dosyanın baytları/gerçek DXF içeriği bu kaynaklardan doğrulanamadı ve GitHub'a aktarılmış değil.
+- Sohbetlerde görünen toplam 6 referans görsel eki kaynak dışa aktarımında mevcut; bu committe görsellerin kendisi GitHub'a yüklenmedi. Görsellerin sohbet/ek kaynağında bulunması GitHub arşivinde bulunduğu anlamına gelmez.
+
+**Arşiv kararı:** Bu, kalıcı ve somut bir fiziksel mekân/işletme tasarım projesidir; tek seferlik görsel talebi değildir. Ancak mevcut depo taksonomisi yalnızca `projeler/Yazarlık` ve `projeler/Uygulama` klasörlerini tanımladığından yeni proje klasörü açılmadı ve yazılım projesi gibi sınıflandırılmadı. Üç kaynak, “taksonomi dışı fiziksel proje — sınıflandırma/klasör kararı bekliyor” statüsüyle manifestte tutuldu.
+
+### Proje dışı / tek seferlik sohbetler
+- 2026-04-13 — Kuşların İletişimi 3D mi? — `69dd0c0a-7864-8327-976c-c91f4c792613`: kuş iletişiminin lineer insan dilinden farklı ve çok katmanlı/uzamsal olup olamayacağı üzerine tek seferlik bilimsel-felsefi soru; eser geliştirme kararı yok.
+- 2026-04-13 — Animasyon Yeniden Oluşturma — `69dd58f0-9df8-832c-97c9-b6a2a07dbd1d`: tek bir animasyon karesini gerçekçi insan/çevreye dönüştürme ve genel kısa fotogerçekçi prompt isteme; belirli bir yazarlık/oyun projesiyle bağ kurulmadı. Bir görsel eki (1919×1079) mevcut.
+- 2026-06-10 — Fotoğraf Düzenleme Talebi — `6a292be8-e4f8-83eb-a037-88a523fb473a`: kişisel fotoğrafı Instagram hikâyesi için doğal biçimde iyileştirme, ardından ışık/ten dokusu ve sinematik portre promptları; tek seferlik kişisel görsel düzenleme. Bir fotoğraf eki (1580×3392) mevcut.
+- 2026-06-10 — Viking Savaşçı Portresi — `6a29326f-ba3c-83eb-a3ab-9ac514fc5a66`: aynı Viking portresi isteğinin ayrı sohbeti; tek seferlik kişisel stil dönüşümü. Bir fotoğraf eki (768×1280) mevcut.
+- 2026-06-11 — Görsel Oluşturma Talebi — `6a29ff68-5ac0-83eb-90c6-cb639077d5e8`: gece 03:23 atmosferli sokak lambası/boş yol görseli ve Instagram müzik önerisi; tek seferlik görsel paylaşım fikri. Bir görsel eki (784×1168) mevcut.
+- 2026-06-15 — Venom Temalı Görsel — `6a2fdc50-f00c-83eb-9f11-3eb95d66d6a3`: kişisel fotoğrafı Venom temalı atmosfere dönüştürme ve beden dönüşümü talebi; tek seferlik görsel düzenleme, kalıcı eser/oyun projesi değil. Bir fotoğraf eki (768×1365) mevcut.
+- 2026-06-15 — Görsel Düzenleme Talebi — `6a304525-f0ac-83eb-9d48-cb529f3ebe3c`: kişisel fotoğrafın profesyonel portreye dönüştürülmesi; cilt/saç, kıyafet, ayakkabı, ofis/stüdyo arka planı ve ışık düzenleme talebi. Bir fotoğraf eki (1868×4000) mevcut.
+
+Görsel ekleri bu kaynak incelemesinde dosya olarak GitHub'a aktarılmadı. Bu yedi sohbetin hiçbiri mevcut yazarlık/uygulama proje klasörlerine eşlenmedi.
