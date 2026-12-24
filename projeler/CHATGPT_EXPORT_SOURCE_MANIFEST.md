@@ -425,3 +425,21 @@ Bu grupta aşağıdaki 10 sohbetin dışa aktarım JSON'undaki metin içerikleri
 - **Tanrı ile Diyalog** — `Yazarlık/tanri-ile-diyalog`: “Özgürlük ve Sorumluluk” sohbeti kaynak indeksine ve ayrıntılı senteze çapraz kaynak olarak eklendi. Eser eşleşmesinin kesin olmadığı proje belgelerinde belirtildi; yeni proje klasörü açılmadı.
 
 Bu grupta dokuz sohbet proje klasörüne alınmadı. Tam transkriptler GitHub'a kopyalanmadı; kaynak UUID'leri ve kapsam kararları kaydedildi.
+
+
+## 2026-12-24 — On dokuzuncu grup kaynak kapsam denetimi
+
+Dışa aktarım JSON'undan aşağıdaki 10 sohbetin metin düğümleri incelendi. Hiçbirinde mevcut Yazarlık/Uygulama taksonomisinde kalıcı proje veya mevcut proje klasörüne güvenilir kaynak eşleşmesi doğrulanmadı; yeni klasör açılmadı.
+
+- **En yakın yıldızlar** — 2025-06-21 — `6856784d-4884-8011-bce1-dc862a539b89` — Güneş/Proxima Centauri ve yıldızın özdevinimi üzerine 8 metin düğümlü astronomi soru-cevap sohbeti; araştırma/ürün projesi yok.
+- **Çizim yapma talebi** — 2025-08-21 — `68a78f31-34f0-832c-9add-6d37ab429724` — Labubu benzeri karakter çizimi için iki kullanıcı mesajı; tek seferlik görsel talebi. Referans görsellerin görsel içeriği bu metin denetiminde bağımsız incelenmedi.
+- **5 saniyelik video promptu** — 2025-08-24 — `68aa749a-73f8-8321-a903-3f71eddf5dd2` — Ses efektleri dahil genel amaçlı kısa video promptu talebi; devam eden kanal veya video üretim projesi tanımlanmamış.
+- **Fotoğraf düzenleme isteği** — 2025-10-07 — `68e559ba-1760-8331-9ee1-683681edf582` — Portre ile yapay arka planın ışık/renk uyumunu düzenleme; ilk denemede yüzün değişmesi üzerine kullanıcının kimlik koruma düzeltmesi. Tek fotoğraf düzenleme iş akışı; bağımsız proje değil.
+- **Kendini tanımlama isteği** — 2025-10-21 — `68f7d743-4790-8327-b989-3c63b742a022` — Sohbet geçmişine dayanarak kişilik tanımı ve iş görüşmesindeki “5 yıl sonra” sorusuna örnek cevap; kişisel danışma niteliğinde, eser/uygulama projesi değil.
+- **İsim önerisi ve kelime oyunu** — 2025-11-01 — `69062a46-f38c-8326-bdf8-afe4bdff669f` — Böcek ilaçlama firması için kelime oyunlu marka adı arayışı; “Haşerender” ve “Pestfender” önerileri konuşuldu. Kullanıcının işletme kurma/marka projesi başlattığına dair kanıt yok.
+- **V'Ger devam filmi önerisi** — 2025-11-01 — `690651ee-de90-8330-b4cf-2abf87f33084` — Star Trek/V'Ger için iki olası devam filmi, final replikleri ve bilgi kavramı üzerine yaratıcı/felsefi sohbet. Kullanıcı önerileri beğendi; ancak senaryo/roman geliştirme kararı veya sürdürülen eser üretimi başlatılmadı.
+- **Yüz yerleştirme promptu** — 2026-01-06 — `695d7602-7da8-8329-816a-bb6ced3d9f55` — 14 metin düğümlü, portreye yüz yerleştirme ve sinematik görünüm promptu iterasyonları; tekil görsel düzenleme iş akışı. Görsellerin kendisi bu metin denetiminde bağımsız doğrulanmadı.
+- **Cinematic Portrait Request** — 2026-01-20 — `696f5784-0ebc-832e-9a28-246f5a9cfce9` — Kaynak fotoğrafın kimliğini koruyan sinematik portre düzenleme promptu; tek mesajlık görsel düzenleme talebi, bağımsız proje değil.
+- **Zaman Paradoksu ve Terminator** — 2026-01-22 — `6971d5e2-96f4-8326-a01d-6ae7c2a9be76` — Bootstrap paradoksu, öz-tutarlılık, dallanan zaman çizgileri ve John Connor'ın özgür iradesi üzerine 4 metin düğümlü düşünsel sohbet; bağımsız yazarlık eseri/uygulama geliştirme kararı yok.
+
+Bu grupta 10 sohbetin tamamı metin içeriği bakımından incelendi. Görsel ek içeriği metin dışa aktarımından doğrulanamayan sohbetlerde bu sınır ayrıca belirtildi. Yeni proje klasörü veya proje çapraz eşleşmesi oluşturulmadı; ham dışa aktarım JSON'ları GitHub'a yüklenmedi.
