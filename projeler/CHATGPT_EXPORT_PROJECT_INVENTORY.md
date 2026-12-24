@@ -107,8 +107,8 @@ Kaynak önerileri kullanıcı kararlarından ayrıldı; repo/build/test kanıtı
 
 ## 2026-12-24 altıncı grup — beş proje derinleştirmesi
 - Triangle / Üçgen Oyunu — Uygulama/triangle-oyunu (1 sohbet; koordinat geometrisi, 32 birim mesafe tanımı açık).
-- Pixelfang: Snake Maze — Uygulama/pixelfang-snake-maze (2 sohbet; 8 sayfalık teknik denetim PDF'i ve 2 tema görseli Library'de).
-- Gölge Han / 313 — Yazarlık/golge-han (6 doğrudan sohbet; 8 sayfalık GÖLGE HAN- 313.pdf snapshot).
+- Pixelfang: Snake Maze — Uygulama/pixelfang-snake-maze (2 sohbet; 30 sayfalık teknik denetim PDF'i ve 2 tema görseli Library'de).
+- Gölge Han / 313 — Yazarlık/golge-han (6 doğrudan sohbet; 29 sayfalık GÖLGE HAN- 313.pdf snapshot).
 - Yankı Odası — Yazarlık/yanki-odasi (5 doğrudan sohbet + 1 çapraz editoryal sohbet).
 - Son Kitap — Yazarlık/son-kitap (1 sohbet; 2087 distopya ilk taslağı).
 Library ikili dosyaları bu committe GitHub'a kopyalanmadı; kaynak indekslerinde kimlik ve kapsamları kaydedildi. Öneriler kullanıcı kararlarından ayrı tutuldu.
