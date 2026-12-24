@@ -2,11 +2,11 @@
 
 ## Kaynak kapsamı
 
-İki doğrudan sohbet, 30 sayfalık teknik denetim PDF'i ve iki tema karşılaştırma görseli temel alınmıştır:
+İki doğrudan sohbet, 8 sayfalık teknik denetim PDF'i ve iki tema karşılaştırma görseli temel alınmıştır:
 - 2026-11-09 — Oyun İnceleme Raporu — `6af200d2-d448-83eb-9af5-37d2f0db9ae1`
 - 2026-11-29 — Pixelfang geliştirme ve Android test kontrolü (10) — `6b0c29bf-34c0-83ed-885a-f74dbf911c8f`
 
-PDF, 1,232,758 byte ve 30 sayfadır. PR #7'yi, PR #5/#6'dan devralınan değişiklikleri, Android/CI/test durumunu, teknik borçları ve P0–P5 önceliklendirmesini inceler. İki PNG, klasik ve modern tema/oynanış ekranlarını karşılaştırır. Bu ikili kaynaklar Library'de doğrulandı; GitHub'a binary aktarılmadı.
+PDF, 1,232,758 byte ve 8 sayfadır. PR #7'yi, PR #5/#6'dan devralınan değişiklikleri, Android/CI/test durumunu, teknik borçları ve P0–P5 önceliklendirmesini inceler. İki PNG, klasik ve modern tema/oynanış ekranlarını karşılaştırır. Bu ikili kaynaklar Library'de doğrulandı; GitHub'a binary aktarılmadı.
 
 ## Ürün kimliği ve kapsam
 
@@ -41,7 +41,7 @@ Bu tablo kullanıcı tarafından “bu şekilde günceller misin” denilerek on
 
 ## Teknik denetim kapsamı
 
-30 sayfalık PDF'in denetim başlıkları:
+8 sayfalık PDF'in denetim başlıkları:
 - Kod mimarisi ve yazılım kalitesi; oyun mekaniği; modların oynanabilirliği ve mod state'i.
 - Harita/labirent tasarımı ve BFS erişilebilirlik kontrolü.
 - Grafik, animasyon, arayüz ve Android cihaz uyumluluğu.
