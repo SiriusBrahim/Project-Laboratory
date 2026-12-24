@@ -18,8 +18,8 @@ Kaynak JSON'unda toplam **7 adet image asset pointer** kaydı bulunur: ilk üç 
 | Konteyner Kafe Tasarımı | 1168×784 | `file_00000000211c72469be745e826ab4f1e` | Bu Library görünümünde çözümlenemedi |
 | Konteyner Kafe Tasarımı | 1403×752 | `file_000000005428720a853128058d8faa8f` | Bu Library görünümünde çözümlenemedi |
 | Kafe-Proje Çizimi Talebi | 513×275 | `file_000000006f18724688edea46166d13e8` | Bu Library görünümünde çözümlenemedi |
-| Kafe-Proje Çizimi Talebi | 513×275 | `file_00000000742c71fd9d45b63b61727749` | `120827.png` olarak materialize edildi; GitHub'a yüklenmedi |
-| Kafe-Proje Çizimi Talebi | 609×342 | `file_00000000599471f8954cb545199cdef8` | `123384.png` olarak materialize edildi; GitHub'a yüklenmedi |
+| Kafe-Proje Çizimi Talebi | 513×275 | `file_00000000742c71fd9d45b63b61727749` | `120827.png` olarak materialize edildi (144,337 byte); görselde kırmızı sınırla işaretlenmiş parsel ve çevresindeki yeşil alan/yol görülür; GitHub'a yüklenmedi |
+| Kafe-Proje Çizimi Talebi | 609×342 | `file_00000000599471f8954cb545199cdef8` | `123384.png` olarak materialize edildi (57,035 byte); görselde aynı parselin kırmızı/pembe sınırı, kahverengi yol ve yeşil çevre alanı işaretlenmiştir; GitHub'a yüklenmedi |
 | Kafe Tasarımı | 1168×784 | `file_000000009bfc8243bb04ec869c870f1e` | `120837.jpg` olarak materialize edildi; GitHub'a yüklenmedi |
 
 Görsellerin ikili içeriği GitHub'a aktarılmadı. Bu nedenle arşivde görsel dosyası varmış gibi bağlantı verilmez. Erişilebilir üç sohbet görseli ve ayrı Library render'ı yerel çalışma alanına materialize edilmiştir; dört sohbet pointer'ı hâlâ çözümlenememiştir. Kullanıcı tarafından işaretlenen parsel sınırı, çevre yeşil alanı ve yol ayrımı, kaynak sohbet metninde de açıkça tarif edilmiştir.
