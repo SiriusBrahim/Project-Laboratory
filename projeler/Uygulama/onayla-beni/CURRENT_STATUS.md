@@ -22,3 +22,9 @@ Teknoloji seçimi, mağaza fiyatları, gerçek AI maliyeti, dönüşüm oranı, 
 
 ## Güvenlik ve güven sınırı
 Ürünün mizahi onay üretmesi, kullanıcının anlattığı her davranışı onaylaması anlamına gelmemelidir. Şiddet, tehdit, takip, kendine/başkasına zarar veya ciddi kriz içeren girdiler için güvenli yanıt/ret yönlendirmesi gerekir. Sertifikalar açıkça kurgu/eğlence ürünü olarak işaretlenmeli; gerçek mahkeme, devlet kurumu veya profesyonel psikolojik değerlendirme izlenimi vermemelidir. Özel anlatıların saklanması ve AI sağlayıcısına aktarılması henüz karara bağlanmamıştır.
+
+## 2026-12-24 kaynak denetimi — ürün kararlarının ayrımı
+
+Kaynak sohbet `6accbd9c-05f8-83eb-871e-32f30a16454d` (2026-10-12) beş metin içeren mesaj düğümüyle temsil edilir. Kullanıcının çekirdek fikri; gündelik olay/karar/başarı anlatımından kişiselleştirilmiş mizahi veya övgülü çıktı ve paylaşılabilir sertifika üretimidir. İlk konseptte ücretsiz başlangıç kredisi ve mikro ödeme düşüncesi geçer; fiyat, kredi miktarı veya ticari modelin nihai kararı verilmiş değildir.
+
+Beş onay modu, ilk sürümde üç mod, abonelikten kaçınma ve kredi muhasebesi gibi ayrıntılar asistanın ürün stratejisi önerileridir. Bunlar kullanıcı tarafından seçilmiş/uygulanmış özellikler olarak okunmamalıdır.

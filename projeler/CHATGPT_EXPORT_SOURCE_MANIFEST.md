@@ -314,3 +314,27 @@ Not: Dünyanın Sonu ve Şeytan'ın Laneti için mevcut arşiv belgeleri kendi k
 - 2026-11-06 — Kod Hatası Düzeltme — 6aee3f23-a4e8-83eb-852f-e5f6d37cdd72
 
 Bu grup, mevcut kaynak indekslerinde yer alan kayıtları yeniden değerlendirdi; yeni conversation ID veya yeni proje klasörü oluşturulmadı.
+
+## 2026-12-24 on üçüncü grup — beş uygulama projesi kaynak denetimi
+
+### Uygulama / İZ GAME
+- 2026-05-23 — İZ GAME — `6a11d089-5f2c-83eb-b00a-032cd5a6eec8` — conversations-000.json — 51 metin içeren mesaj düğümü.
+- Kaynak kapsamı: konsept, tam oyun tasarımı, görsel/teknik yön ve mini map/duvar davranışına ilişkin son kullanıcı düzeltmesi. İlk mesajdaki konsept eki dışa aktarım metninde görünmediğinden ayrıca doğrulanmış sayılmadı.
+
+### Uygulama / Kitap Parçaları Arşivleme Uygulaması
+- 2026-10-23 — Uygulama Planı — `6adbcbee-3564-83ed-b981-e7223a50cb79` — conversations-001.json — 8 metin mesajı.
+- Konu: yaklaşık 1000 PDF için teknik/anlamsal kimlik; ilişki keşfi yaklaşımının CineTrack'e uyarlanması ayrı çapraz proje talebi olarak ele alındı.
+
+### Uygulama / Onayla Beni / ApproveMe
+- 2026-10-12 — Onayla Beni - Uygulama — `6accbd9c-05f8-83eb-871e-32f30a16454d` — conversations-001.json — 5 metin içeren mesaj düğümü.
+- Konu: kişiselleştirilmiş eğlence/onay çıktısı, sertifika, ses/görsel, kredi/mikro ödeme fikri; ürün stratejisi önerileri kullanıcı kararı olarak kabul edilmedi.
+
+### Uygulama / Sirius Enterprise Nexus
+- 2026-04-26 — SEN Modüler Sistem Geliştirmesi — `69ee7564-17e0-83eb-8e59-cbe2f246bc55` — conversations-000.json — 12 metin mesajı.
+- Konu: Universal UI, Python backend, AI Engine, Security & Resilience, Data Layer; V1/V2/V3 mimari evrimi.
+
+### Uygulama / Celebrity Score / Public Pulse
+- 2026-10-11 — Skorlama Tavsiyeleri — `6acbbb95-9b38-83eb-96d1-5cc33cb14d2e` — conversations-001.json — 8 mesaj.
+- Konu: çok boyutlu kamuoyu algısı skoru, veri kaynakları, zaman ağırlığı, manipülasyon önlemleri, etik/hukuk ve üç fazlı ürün planı.
+
+Not: Bu grupta mevcut kaynak sentezleri korunmuş; durum ve sonraki adım belgeleri kaynak kapsamı, kullanıcı kararı/asistan önerisi ayrımı ve teknik doğrulama sınırlarıyla güçlendirilmiştir. Ham dışa aktarım JSON dosyaları GitHub'a yüklenmemiştir.

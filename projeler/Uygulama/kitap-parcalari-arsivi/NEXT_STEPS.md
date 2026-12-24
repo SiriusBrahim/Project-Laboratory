@@ -13,3 +13,10 @@
 8. Orijinal PDF'lere yazmayan, checksum tabanlı ve yeniden başlatılabilir ingestion kuyruğu kur.
 9. OCR/çıkarım hatalarını dosya bazında raporla; kaynak sayfa numarası ve metin konumunu her anlamsal iddiaya bağla.
 10. Yedekleme/geri yükleme, silme, telif/kişisel veri ve harici LLM sağlayıcısına aktarım kararlarını gerçek koleksiyon üzerinde çalışmadan önce yazılı hale getir.
+
+## 2026-12-24 kaynak denetimi — ilk doğrulama dilimi
+
+1. Gerçek koleksiyonun erişilebilir bir kopyasında önce 10 temsilî PDF ile read-only pilot yap; 1000 sayısı kullanıcı beyanıdır, doğrulanmış dosya sayısı değildir.
+2. Her anlamsal etiket/özet/varlık için kaynak sayfa ve metin aralığı sakla; modelin çıkarımı ile PDF'te açıkça bulunan bilgiyi ayır.
+3. Embedding benzerliği, ortak kavram ve karşıt fikir ilişkilerini tek bir “benzerlik skoru”na indirgeme; ilişki tipini ve kanıtını ayrı göster.
+4. CineTrack'e aktarılacak ilişki keşfi yaklaşımını ayrı bir entegrasyon notu olarak tut; bu uygulamanın PDF, kullanıcı verisi veya kodunu CineTrack deposuna taşımayı varsayma.

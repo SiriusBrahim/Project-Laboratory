@@ -14,3 +14,10 @@
 9. Riskli anlatılar için sınıflandırma ve güvenli yanıt politikasını örneklerle test et; otomatik övgü üretimini her girdiye uygulama.
 10. Sertifika şablonlarında kurgu/eğlence ibaresini görünür kıl; resmî mühür veya gerçek kurum kimliğini taklit etme.
 11. Ham ses/metin saklama süresi, silme talebi, sağlayıcı aktarımı ve kredi iadesi kayıtlarını KVKK ve mağaza gereksinimleriyle birlikte netleştir.
+
+## 2026-12-24 kaynak denetimi — karar ve güvenlik kapıları
+
+1. Kullanıcıyla marka, onay modları ve ilk ücretli çıktı modelini kesinleştirmeden asistanın beş mod önerisini ürün gereksinimine dönüştürme.
+2. İlk prototipte zararlı/tehlikeli anlatıları otomatik olarak övmeyen sınıflandırma ve güvenli yanıt politikasını zorunlu kabul et.
+3. Sertifika dilini kurgu/eğlence olarak açıkça etiketle; gerçek mahkeme, devlet kurumu, psikolog veya resmî onay izlenimi verme.
+4. Ödeme modelini fiyat varsayımıyla değil, üretim başı maliyet, başarısız üretimde iade ve küçük kullanıcı testiyle doğrula.

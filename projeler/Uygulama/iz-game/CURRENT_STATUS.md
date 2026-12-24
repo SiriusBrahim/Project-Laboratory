@@ -16,3 +16,9 @@
 
 ## Prototip kabul sınırı
 Henüz ölçülebilir prototip kabulü yoktur. İlk doğrulama; ana sahnede duvarların görünmesi, mini map'te hiçbir labirent geometrisinin çizilmemesi ve yalnızca yön oku + sınırlı geçmiş izinin gösterilmesi koşullarını birlikte karşılamalıdır. Bu üç davranış doğrulanmadan geniş hikâye/mekanik paketi tamamlanmış kabul edilmemelidir.
+
+## 2026-12-24 kaynak kapsamı ve karar önceliği
+
+Kaynak sohbet `6a11d089-5f2c-83eb-b00a-032cd5a6eec8` (2026-05-23) dışa aktarımında 51 metin içeren mesaj düğümüyle temsil edilir. İlk mesajda mevcut konsept dosyasına atıf vardır; dosyanın içeriği dışa aktarım metninde görünmediğinden bu ekin ayrıntıları doğrulanmış kabul edilmemelidir.
+
+Bu denetimde karar önceliği yeniden netleştirildi: kullanıcının son düzeltmesi olan **ana sahnede görünür duvarlar, mini map'te duvar/harita geometrisi olmaması ve yalnızca kısa yön/geçmiş izi gösterilmesi** önceki “görünmez labirent” yaklaşımından üstündür. IZ: Sıfır Noktası anlatısı, Düzelticiler, hafıza enerjisi, yankı kopyaları ve çoklu finaller asistan önerisi statüsündedir.

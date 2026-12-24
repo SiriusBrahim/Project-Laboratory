@@ -12,3 +12,9 @@
 7. Tek ekranlık gri-kutu prototipte görünür duvar, duvarsız mini map, oyuncu yön oku ve sınırlı iz kuyruğunu birlikte doğrula.
 8. İz uzunluğu/silinme süresini kullanıcı testiyle belirle; mini map'in oyuncuya çıkış veya duvar konumu sızdırmadığını test et.
 9. Kullanıcı onayı olmadan asistanın önerdiği Düzelticiler, yankı kopyaları, hafıza enerjisi ve finalleri kesin tasarım kararı olarak uygulama.
+
+## 2026-12-24 kaynak denetimi — tasarım kilidi
+
+1. İlk tasarım prototipinin kabul ölçütlerini yalnızca kullanıcının son düzeltmesine göre yaz: ana sahnede duvarlar görünür; mini map'te duvarlar ve labirent şekli görünmez; oyuncu oku ve kısa, geçici iz kuyruğu görünür.
+2. Dışa aktarımda içeriği bulunmayan ilk konsept ekini erişilmiş gibi kullanma; dosya ayrıca temin edilirse ayrı kaynak olarak indeksle.
+3. Anlatı ve mekanik önerilerini (Düzelticiler, yankı kopyaları, hafıza enerjisi, finaller) çekirdek labirent prototipinden ayrı tut; kullanıcı onayı olmadan tasarım kararı yapma.
