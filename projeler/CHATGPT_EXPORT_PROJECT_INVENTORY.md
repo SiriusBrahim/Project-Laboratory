@@ -221,3 +221,11 @@ Dışa aktarım JSON'undan 10 sohbetin mesaj içerikleri incelendi; kalıcı Yaz
 **Ertelendi:** 2025-01-11 tarihli Rüya Yorumu Freud Perspektifi (6781b83d-c77c-8011-9558-d08ceffee1c8), birden fazla uzun anlatı içerdiği için bu turda ayrıntılı incelenmedi. Sonraki gruba bırakıldı.
 
 Bu turda yeni proje klasörü açılmadı. Manifestteki 173 toplam kaynak sayısı değişmedi; 10 yeni sohbet kapsam gerekçeleriyle kaydedildi.
+
+
+## 2026-12-24 on yedinci grup — 10 sohbetin kapsam denetimi
+
+- **Logo Tasarımı Konsepti** (2025-03-26) ve **Altın Rengi Kodu** (2025-05-16): SiriusBrahim kişisel logosu/kimliği etrafında olası çapraz bağlam. Bu, Yazarlık veya Uygulama projesi değildir; ayrı marka/tasarım kategorisi tanımlanmadığından klasör açılmadı.
+- **Hayatta Kalma Planı**, **Esprili Karikatür Fikri**, **İnsanlık Amacı Felsefesi**, **Korku Karakteri Tasarımı**, **Kalp Krizi İlk Yardım**, **Güneşe Bakınca Görülen İz**, **Ceket Motifi Görseli** ve **Kupa Tasarımı Yorumları**: sırasıyla varsayımsal para kazanma senaryosu, tek seferlik karikatür, felsefi sohbet, tek karakter görseli, sağlık bilgisi, art görüntü açıklaması, motif görseli ve kupa/grafik tasarım iterasyonları. Mevcut Yazarlık/Uygulama taksonomisinde kalıcı proje olarak doğrulanmadılar.
+
+Bu grup için yeni proje klasörü açılmadı. Logo ile ilgili iki sohbetin olası ortak kişisel marka bağlamı kaybolmaması için manifestte ayrı ayrı ve çapraz ilişki notuyla tutuldu. Önceki genel envanter sayıları, grup bazlı kaynak denetimi ilerledikçe yeniden hesaplanmalıdır; tarihsel ilk inceleme sayıları tamamlanma göstergesi olarak kullanılmamalıdır.

@@ -386,3 +386,21 @@ Bu grupta 10 sohbetin dışa aktarım JSON'undaki metin içerikleri incelendi. H
 - 2025-01-11 — Rüya Yorumu Freud Perspektifi — `6781b83d-c77c-8011-9558-d08ceffee1c8` — Birden fazla uzun rüya anlatısı ve farklı yorumlama talepleri içerdiğinden bu grupta ayrıntılı incelemeye alınmadı. Sonraki gruplardan birine ertelendi; henüz sınıflandırılmış veya tamamlanmış sayılmaz.
 
 Bu gruptaki 10 incelenmiş kaynağın hiçbiri proje klasörüne alınmadı. Dışa aktarım JSON'ları değişmedi ve GitHub'a yüklenmedi.
+
+
+## 2026-12-24 — On yedinci grup kaynak kapsam denetimi
+
+Bu grupta aşağıdaki 10 sohbetin dışa aktarım JSON'undaki metin içerikleri incelendi. Hiçbiri mevcut Yazarlık/Uygulama proje taksonomisinde bağımsız ve kalıcı bir proje olarak doğrulanmadı; yeni proje klasörü açılmadı.
+
+- **Logo Tasarımı Konsepti** — 2025-03-26 — `67e38e27-d074-8011-825a-50f3d217643b` — Sirius yıldızı, Brahim/Sirius Brahim yazısı ve minimalist kişisel logo üzerine prompt ve görsel revizyonları. Kalıcı bir marka kimliği çalışmasına işaret edebilir; ancak mevcut iki kategoride yeri yok. Aynı temadaki **Altın Rengi Kodu** sohbetiyle ilişkili olabileceği not edildi, fakat bağımsız bir proje klasörü açılmadı.
+- **Hayatta Kalma Planı** — 2025-04-13 — `67fc35fa-a224-8011-8a88-158e892ad7d8` — 24 saatte 1 milyon TL kazanma üzerine varsayımsal eylem planı talebi; sürdürülen iş/ürün veya eser projesi değil. Yanıttaki yasa dışı eylem önerileri kullanıcı kararı ya da uygulanmış plan olarak kabul edilmedi.
+- **Esprili Karikatür Fikri** — 2025-04-25 — `680b6114-b184-8011-9e21-c89bd4416028` — ChatGPT hakkında dört karelik mizahi karikatür fikri ve görsel talebi; tek seferlik yaratıcı istek.
+- **İnsanlık Amacı Felsefesi** — 2025-04-25 — `680bf40a-d838-8011-8180-8cb57e3191fd` — İnsan varoluşunun amacı hakkında felsefi ve dinî perspektiflerin tartışılması; bağımsız eser taslağı veya araştırma projesi başlatılmadı.
+- **Korku Karakteri Tasarımı** — 2025-05-15 — `6825c10c-3e84-8011-903f-c029b6b9313e` — Saçsız, uzun parmaklı, kırmızı takım elbiseli korku karakterinin görseli üzerinde cilt dokusu/rengi ve aydınlatma revizyonları; tek karakter görseli üretim süreci, film/roman projesi kanıtı yok.
+- **Altın Rengi Kodu** — 2025-05-16 — `6826ed14-4178-8011-acf0-be621e771943` — Metalik altın renk kodları, Canva uygulaması ve SiriusBrahim adlı hilal-yıldız/“sb” logonun iyileştirilmesi konuşuldu. 2025-03-26 tarihli Logo Tasarımı Konsepti ile olası aynı kişisel marka çalışmasıdır; iki sohbet çapraz bağlam olarak işaretlendi, ancak mevcut Yazarlık/Uygulama taksonomisine zorlanmadı.
+- **Kalp Krizi İlk Yardım** — 2025-05-20 — `682bd616-bf74-8011-bfa5-ba94d7a1553a` — Kalp krizi şüphesinde ilk yardım hakkında tek seferlik sağlık bilgisi talebi; proje niteliği yok. Kaynak yanıttaki tıbbi yönlendirmeler güncel klinik protokol olarak doğrulanmış sayılmaz.
+- **Güneşe Bakınca Görülen İz** — 2025-05-21 — `682e56bf-6f0c-8011-94df-81acc64b307e` — Parlak ışık sonrası görülen art görüntü hakkında tek seferlik sağlık/bilim açıklaması; proje niteliği yok.
+- **Ceket Motifi Görseli** — 2025-05-23 — `6830eee3-4624-8011-a753-0f3245950c1d` — Bir ceketteki motife benzer, siyah-beyaz çıkartma tarzında görsel talebi; tek seferlik görsel üretim/düzenleme.
+- **Kupa Tasarımı Yorumları** — 2025-05-26 — `6833c437-8e38-8011-86d8-4f865db6f137` — Önce ABD, ardından Türkiye temalı kupa grafiği; kullanıcı Bozkurt ve Atatürk silueti, 1923 tarihi ve tipografi/kompozisyon revizyonları istedi. Son bölümde beyaz zemin, siyah karakalem, yandan çadır, büyük kamp ateşi, çam ağaçları ve üstte nokta yıldızlardan oluşan yeni görsel tarifine geçti. Bir dizi görsel tasarım talebi olsa da kalıcı yazarlık eseri veya yazılım ürünü değil.
+
+**Sınıflandırma notu:** Logo Tasarımı Konsepti ile Altın Rengi Kodu arasında kişisel marka kimliği bakımından olası bağ vardır. Bu bağ korunmuştur; ancak yeni bir kategori veya proje klasörü kullanıcı kararı olmadan oluşturulmamıştır. Diğer sohbetler tek seferlik bilgi, görsel veya düşünsel talepler olarak kaydedilmiştir. Ham dışa aktarım JSON'ları GitHub'a yüklenmedi.
