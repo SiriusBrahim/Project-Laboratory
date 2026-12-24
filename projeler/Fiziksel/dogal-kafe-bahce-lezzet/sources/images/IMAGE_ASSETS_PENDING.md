@@ -6,8 +6,8 @@ Kaynak sohbetlerin export JSON'unda 7 image asset pointer metadata kaydı tespit
 - 1168×784 — Konteyner Kafe Tasarımı — erişilemedi.
 - 1403×752 — Konteyner Kafe Tasarımı — erişilemedi.
 - 513×275 — Kafe-Proje Çizimi Talebi — erişilemedi.
-- 513×275 — Kafe-Proje Çizimi Talebi — materialize edildi, GitHub'a yüklenmedi.
-- 609×342 — Kafe-Proje Çizimi Talebi — materialize edildi (123384.png), GitHub'a yüklenmedi.
+- 513×275 — Kafe-Proje Çizimi Talebi — materialize edildi (120827.png, 144,337 byte); kırmızı sınırla işaretlenmiş parsel, çevre yeşil alan ve yol seçiliyor; GitHub'a yüklenmedi.
+- 609×342 — Kafe-Proje Çizimi Talebi — materialize edildi (123384.png, 57,035 byte); parsel sınırı, kahverengi yol ve yeşil çevre alanı renklerle ayrılmış; GitHub'a yüklenmedi.
 - 1168×784 — Kafe Tasarımı — materialize edildi (120837.jpg), GitHub'a yüklenmedi.
 
 **Durum:** 0/7 sohbet görseli GitHub'a aktarılmıştır. Üç sohbet görseli materialize edildi; dört pointer erişilemedi. Ayrı Library render'ı da GitHub'a yüklenmedi. Bu belge görsellerin GitHub arşivinde mevcut olduğu anlamına gelmez; yalnızca kaynak ve aktarım durumunu kaydeder.
