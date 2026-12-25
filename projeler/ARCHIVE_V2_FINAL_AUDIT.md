@@ -1,45 +1,76 @@
-# archive_v2 — Son Denetim Raporu
+# archive_v2 — Güncel Yapısal ve Kaynak Denetimi
 
-**Denetim tarihi:** 2026-12-24  
+**Denetim tarihi:** 2026-12-25  
 **Denetlenen dal:** `archive_v2`  
-**Denetim öncesi HEAD:** `f18408291de5f294ee1637d42057aaf49267f1ad`
+**Denetim öncesi commit:** `20c840706fa53599d4589c5667cc2d8e49481eb7`  
+**Kapsam:** Git ağacı, proje klasörleri, standart doküman seti, kaynak referansları ve ham sohbet aktarım sınırı.
 
-## 1. Yapısal doğrulama
+## 1. Dal ve depo sınırları
 
-- Git ağacı recursive olarak eksiksiz döndü (`truncated: false`).
-- Denetim öncesi ağaçta 368 kayıt vardı.
-- 39 proje klasörü doğrulandı: 24 `Uygulama`, 15 `Yazarlık`.
-- Her proje klasöründe şu yedi standart dosyanın tamamı mevcut:
-  - `README.md`
-  - `PROJECT_HISTORY.md`
-  - `CURRENT_STATUS.md`
-  - `DECISIONS.md`
-  - `NEXT_STEPS.md`
-  - `sources/DETAILED_SOURCE_SYNTHESIS.md`
-  - `sources/chatgpt-export-source-index.md`
-- Proje kökü yalnızca `projeler/`; projeler `projeler/Uygulama/` veya `projeler/Yazarlık/` altında.
-- İç içe `archive_v2` dizini, ham `conversations-000.json` / `conversations-001.json` dosyaları veya dosya yolu/uzantısında belirgin anahtar/secret dosyası tespit edilmedi.
-- Kullanıcının hariç tuttuğu sekiz YouTube/Suno/şarkı sohbeti proje klasörlerine veya kaynak dosya yollarına eklenmemiş. Hariç tutma kayıtları merkezi manifestte denetim izi olarak tutuluyor.
+- Yalnızca `archive_v2` hedeflenmiştir.
+- Denetlenen Git ağacının kökünde yalnızca `projeler/` dizini bulunur.
+- İç içe `archive_v2/` dizini yoktur.
+- Depo görünürlüğü denetim sırasında **public** olarak doğrulanmıştır.
+- Kullanıcının son talimatı doğrultusunda ham sohbetler ve ZIP arşivi GitHub'a yüklenmemiştir.
+- `main` dalına bu denetim kapsamında değişiklik yapılmamıştır.
 
-## 2. Kaynak indeksinde düzeltilen hata
+## 2. Proje envanteri — doğrulanmış sayım
 
-`projeler/Yazarlık/yanki-odasi/sources/chatgpt-export-source-index.md` içindeki “31.12.2025 Hikaye Geliştirme Tavsiyeleri” sohbet UUID'sinin bir karakter grubu hatalıydı. Merkezi kaynak manifestindeki kayıtla karşılaştırılarak `69554793-6d24-832e-9501-ca632de91477` olarak düzeltildi.
+Recursive Git ağacı `truncated: false` ile eksiksiz döndü. Proje klasörleri, dosya yolları değil Git tree kayıtları esas alınarak sayıldı.
 
-## 3. Kaynak ve kayıpsızlık sınırları
+| Kategori | Proje klasörü |
+|---|---:|
+| `projeler/Uygulama` | 30 |
+| `projeler/Yazarlık` | 20 |
+| `projeler/Fiziksel` | 4 |
+| **Toplam** | **54** |
 
-- Merkezi envanter, dışa aktarımın 173 sohbet içerdiğini; 71 önceki eşleşme, 4 çapraz bağlam kaydı, kullanıcı kararıyla eklenen 3 eşleştirme, hariç tutulan 8 sohbet ve ilk incelemede proje niteliği saptanmayan 87 sohbet şeklinde sınıflandırıldığını kaydediyor.
-- GitHub'daki kaynak indeksleri ve ayrıntılı sentezler tam sohbet transkripti değildir. Tam mesaj gövdeleri orijinal dışa aktarım JSON dosyalarında kalır; bu iki JSON dosyası depoya yüklenmemiştir.
-- Library'deki PDF, PNG, TXT ve görsel eklerin bir bölümü yalnızca kaynak indekslerinde kimlik/kapsam bilgisiyle kayıtlıdır; ikili dosyaların tümü `archive_v2` içine kopyalanmış değildir. Kaynak belgeleri bu sınırı belirtiyor.
-- Bu nedenle arşiv, proje devri için yapılandırılmış dokümantasyon sağlar; ancak ham transkriptler ve tüm ikili ekler depoda bulunmadığından kendi başına tam, bağımsız bir kaynak paketi olarak nitelenemez.
+Bu sayım, proje dizinlerinin doğrudan kategori altındaki Git tree kayıtlarına göre yapılmıştır; kategori `README.md` dosyaları proje klasörü sayılmamıştır.
 
-## 4. İşlevsel doğrulama sınırı
+## 3. Standart doküman kontrolü
 
-Bu denetim GitHub dosya ağacı, belge varlığı, seçilmiş kaynak indeksleri ve commit geçmişi üzerindedir. Projelerin kodu, build'leri, APK'ları, canlı servisleri, veri kaynakları veya fiziksel prototipleri topluca çalıştırılmadı. Proje belgelerinde bu tür doğrulamalar yapılmış gibi kabul edilmemelidir.
+54 proje klasörünün tamamında aşağıdaki altı temel dosya mevcuttur:
+
+- `README.md`
+- `PROJECT_HISTORY.md`
+- `CURRENT_STATUS.md`
+- `DECISIONS.md`
+- `NEXT_STEPS.md`
+- `sources/DETAILED_SOURCE_SYNTHESIS.md`
+
+Kaynak referanslarının kapsama göre dağılımı:
+
+- 49 proje klasöründe `sources/gemini-chatgpt-export-reference.md` bulunur.
+- 40 proje klasöründe `sources/chatgpt-export-source-index.md` bulunur.
+- ChatGPT kaynak indeksi bulunmayan 14 proje için bu dosya zorunlu kabul edilmemiştir; doğrudan ChatGPT dışa aktarımı eşleşmesi olmayan projelerde dosya varmış gibi gösterilmemiştir.
+
+## 4. Kaynak kapsamı ve ham veri sınırı
+
+Birleşik Gemini + ChatGPT ZIP dışa aktarım raporu şu kaynak kapsamını bildirir:
+
+- 83 proje/konu kümesi
+- 623 ham sohbet: 524 Gemini ve 99 ChatGPT
+- 5.797 mesaj
+
+ChatGPT'ye özgü iki dışa aktarım JSON dosyasının envanteri ayrıca 173 sohbet (100 + 73) olarak tutulur. Bu iki sayı farklı kaynak kümelerini ifade eder ve birbirinin yerine kullanılmamalıdır.
+
+- Ham sohbet Markdown transkriptleri, `conversations-000.json`, `conversations-001.json` ve ZIP arşivinin kendisi bu dala yüklenmemiştir.
+- Proje sentezleri, kaynak indeksleri ve eşleştirme belgeleri ham mesajların birebir kopyası değildir.
+- Kaynak ZIP'te mevcut proje klasörleriyle eşleşen 231 ham sohbet Markdown dosyası (19.087.703 bayt) bulunduğu önceki eşleştirme raporunda kayıtlıdır; bunlar bu güncellemede de GitHub'a aktarılmamıştır.
+- Görsel, PDF ve diğer ikili eklerin tamamı depoda bulunmaz. Kaynak indekslerinde belirtilmeleri, ikili içeriğin GitHub'a aktarıldığı anlamına gelmez.
+
+Dolayısıyla bu depo, proje devri için yapılandırılmış dokümantasyon ve kaynak izlenebilirliği sağlar; ham transkriptler ve tüm ekler dahil tam, bağımsız bir kaynak kopyası değildir.
 
 ## 5. Denetim sonucu
 
-**Yapısal durum: geçti.** Standart belge seti ve hedef dal/kategori yapısı tamdır.  
-**Kaynak izlenebilirliği: kısmi geçti.** Merkezi manifest ve kaynak indeksleri mevcuttur; bir UUID yazım hatası bu committe düzeltilmiştir.  
-**Tam kaynak/ek bütünlüğü: kapsam dışı / tamamlanmamış.** Ham JSON'lar ve tüm ikili ekler GitHub'a yüklenmediği için kayıpsız, kendi kendine yeterli tam arşiv iddiası yapılmamaktadır.
+| Kontrol | Sonuç |
+|---|---|
+| Hedef dal `archive_v2` | Geçti |
+| Proje kategorileri ve toplam sayım | Geçti |
+| 54/54 temel doküman seti | Geçti |
+| Kaynak referanslarının kapsam ayrımı | Geçti |
+| Ham sohbetlerin yüklenmemesi | Kullanıcı talimatına uygun |
+| Tüm ham eklerin bağımsız kopyası | Kapsam dışı / mevcut değil |
+| Kod, build, deployment veya fiziksel prototip doğrulaması | Bu denetimin kapsamı dışında |
 
-Yalnızca `archive_v2` dalı hedeflenmiştir. Bu rapor, kod veya proje uygulaması doğrulaması değildir.
+Bu denetim belge ve Git ağacı doğrulamasıdır; projelerin uygulama kodunun, build'lerinin, canlı servislerinin veya fiziksel prototiplerinin çalıştığını kanıtlamaz.

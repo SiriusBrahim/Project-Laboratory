@@ -6,6 +6,7 @@
 - [Fiziksel projeler](Fiziksel/README.md)
 
 ## Arşiv denetimleri
+- [Güncel archive_v2 yapısal ve kaynak denetimi](ARCHIVE_V2_FINAL_AUDIT.md)
 - [Gemini + ChatGPT birleşik dışa aktarım eşleştirme raporu](GEMINI_CHATGPT_EXPORT_RECONCILIATION.md)
 - [ChatGPT dışa aktarım proje envanteri](CHATGPT_EXPORT_PROJECT_INVENTORY.md)
 - [ChatGPT dışa aktarım kaynak manifesti](CHATGPT_EXPORT_SOURCE_MANIFEST.md)
