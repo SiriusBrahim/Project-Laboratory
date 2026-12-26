@@ -2,8 +2,13 @@
 
 Gotik/psikolojik korku romanı. Gölge Han'ın 313 numaralı odası kayıpları, ihmali ve suçluluğu farklı dönemlerden toplayan zamansız bir döngüdür. Ana anlatıcı Emine Yersiz, kayıp kardeşi Ece'nin izini sürerken otelin hafızasına çekilir. Kapak için kullanıcı AI WHISHPERS yazar adını ve 313 başlığını gündeme getirdi; son baskı dosyası doğrulanmadı.
 
-Ayrıntılar: PROJECT_HISTORY.md, CURRENT_STATUS.md, DECISIONS.md, NEXT_STEPS.md ve sources/DETAILED_SOURCE_SYNTHESIS.md.
-
+## Belgeler
+- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
+- [Proje geçmişi](PROJECT_HISTORY.md)
+- [Mevcut durum](CURRENT_STATUS.md)
+- [Kararlar](DECISIONS.md)
+- [Sonraki adımlar](NEXT_STEPS.md)
+- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
 
 ## Gemini + ChatGPT dışa aktarımı
 - Kaynak sohbet: **11** (Gemini 5, ChatGPT 6); **417 mesaj**.

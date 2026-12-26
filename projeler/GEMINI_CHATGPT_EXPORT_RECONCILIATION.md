@@ -135,3 +135,15 @@ Dört uygulama projesine kaynak kronolojisi/karar takip belgesi eklendi:
 - Mobil Testmatik — seviye profili, soru bankası, deneme ve sınav modu gereksinimleri kaydedildi; ekran görüntüsü/teknoloji önerileri kanıt sınırıyla ayrıldı.
 
 Ham sohbetler, ekran görüntüleri ve ekler yüklenmedi.
+
+
+## 2026-12-26 — Beşinci belge karşılaştırma grubu (Yazarlık)
+
+Beş yazarlık projesine ZIP kaynaklarından türetilmiş zaman çizelgesi/karar takip belgeleri eklendi:
+- AI Whispers — yalnızca 2025-06-17 AI hikâye kanalı kaydı dahil edildi; 2026-10-06 YouTube Nişleri Sıralaması açıkça hariç tutuldu.
+- Gece Yarısı ve Neon Işıkları — 1986, tek gece/tek diskotek, Elias–Lara–Louie ve müzikal esin kaynakları kaydedildi; ilk taslak nihai metin sayılmadı.
+- Gölge Han / 313 — roman, Faz 5, kapak ve Kasım 2026 editoryal aşamaları kronolojik işlendi. 2026-12-28/29 tarihli gelecek kayıtları, denetim tarihi 2026-12-26 olduğundan doğrulama beklemek üzere dışarıda bırakıldı.
+- Yankı Odası — 10 bölümlü Kerem/Elif anlatısı, editoryal aşamalar ve kullanıcının yeniden yazım yerine inceleme istemesi kaydedildi; Faz 5 notu Gölge Han ile karışmaması için buraya taşınmadı.
+- YouTube Film Tanıtım Shorts — AI Whispers'tan ayrı içerik projesi olarak korundu.
+
+Ham sohbet transkriptleri ve ek dosyalar yüklenmedi. Tüm README dosyalarına zaman çizelgesi bağlantısı eklendi.

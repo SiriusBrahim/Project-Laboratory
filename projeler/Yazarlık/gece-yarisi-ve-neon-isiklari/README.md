@@ -32,13 +32,12 @@ Kaynak arşivin EK A bölümünde sohbet sırasında oluşturulmuş ilk tamamlan
 - Hikâyenin yaklaşık 1000 kelime hedefi ölçülmedi.
 
 ## Belge haritası
-
 - [Proje geçmişi](./PROJECT_HISTORY.md)
 - [Güncel durum](./CURRENT_STATUS.md)
 - [Kararlar](./DECISIONS.md)
 - [Sonraki adımlar](./NEXT_STEPS.md)
 - [Kaynak sohbet arşivi](./sources/2026-12-23-kaynak-sohbet-arsivi.md)
-
+- [Birleşik zaman çizelgesi ve karar takibi](./TIMELINE_VE_KARARLAR.md)
 
 ## Gemini + ChatGPT dışa aktarımı
 - Kaynak sohbet: **1** (Gemini 0, ChatGPT 1); **10 mesaj**.

@@ -17,3 +17,4 @@ Bu proje, AI Whispers adlı yapay zekâ hikâye kanalı fikrinden ayrıdır. Kul
 - [Proje geçmişi](PROJECT_HISTORY.md)
 - [Kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
 - [Kaynak referansı](sources/gemini-chatgpt-export-reference.md)
+- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
