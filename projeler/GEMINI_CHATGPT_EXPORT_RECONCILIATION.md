@@ -159,3 +159,15 @@ Beş yazarlık projesine kaynak zaman çizelgesi eklendi; proje klasöründeki k
 - Son Mesaj — 30 saniyelik video fikrinden öykü/roman taslağına gelişim kaydedildi; asistan taslakları nihai kullanıcı kararı sayılmadı.
 
 Beş README dosyasına zaman çizelgesi bağlantısı eklendi. Ham sohbetler ve ek dosyalar yüklenmedi.
+
+
+## 2026-12-26 — Yedinci belge karşılaştırma grubu (Yazarlık)
+
+Beş yazarlık projesine zaman çizelgesi eklendi ve aynı klasörde duran farklı fikirler ayrıştırıldı:
+- Kötü Karakter Tasarımı — yalnızca özgün kötü karakter yaratma fikri kaydedildi; belirli eser/evren uydurulmadı.
+- Sirius Atlantis / Sirius Antika — doğrudan roman kaynağı 2026-07-01 konuşması olarak ayrıldı; genel astronomi/uzay ve komplo sohbetleri kanon kabul edilmedi.
+- Sonsuz Merdiven Düşünce Deneyi — bağımsız düşünce deneyi olarak korundu; “Sonsuz Merdiven / 13 Bulut” ile bağlantı varsayılmadı.
+- Şeytanın Laneti — 2025 korku kitabı fikri ayrı tutuldu.
+- Şeytanın Gözyaşları — 2026 açılış cümlesinden gelişen farklı eser olarak ayrı zaman çizelgesi oluşturuldu.
+
+Şeytanın Laneti ve Şeytanın Gözyaşları README'leri, kaynak sayımı ve proje ayrımı açısından hizalandı. Ham sohbetler ve ek dosyalar yüklenmedi.
