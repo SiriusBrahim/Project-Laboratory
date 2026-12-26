@@ -8,12 +8,15 @@ Psikolojik gerilim, bilim kurgu ve gizem türlerinde; gece yarısı kendisinden 
 ## Genişletme taslağı
 Kısa video fikri daha sonra kısa öykü/roman taslağına çevrilmiştir. Ana karakterin adı ve geçmişindeki olay henüz belirlenmemiştir. Hikâyenin gerçek mekanizması (gelecek benlik, zaman çizgisi, travma/algı bozulması veya başka açıklama) açık bırakılmıştır.
 
-## Temel belgeler
-PROJECT_HISTORY.md, CURRENT_STATUS.md, DECISIONS.md, NEXT_STEPS.md ve sources/DETAILED_SOURCE_SYNTHESIS.md.
-
+## Belgeler
+- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
+- [Proje geçmişi](PROJECT_HISTORY.md)
+- [Mevcut durum](CURRENT_STATUS.md)
+- [Kararlar](DECISIONS.md)
+- [Sonraki adımlar](NEXT_STEPS.md)
+- [Kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
 
 ## Gemini + ChatGPT dışa aktarımı
-
 - Kaynak sohbet: **1** (Gemini 0, ChatGPT 1); **4 mesaj**.
 - [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
 - Video fikrinden öykü taslağına genişleyen sohbetin asistan taslakları nihai kullanıcı onayı sayılmamıştır.

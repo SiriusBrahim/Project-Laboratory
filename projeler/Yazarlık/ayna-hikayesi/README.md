@@ -12,8 +12,12 @@ Kullanıcı, *The Man from Earth* benzeri iki karakterli, diyalog ağırlıklı 
 Yaratılışın amacı, özgür irade, iyilik/kötülük, insanın Tanrı'yla ilişkisi ve ilahi yalnızlık. Tanrı'nın yalnızlık için insanı yarattığı veya adamın ilk insan olmadığı gibi fikirler asistanın alternatif önerileridir; kanonik gerçek olarak seçilmemiştir.
 
 ## Belgeler
-PROJECT_HISTORY.md, CURRENT_STATUS.md, DECISIONS.md, NEXT_STEPS.md ve sources/DETAILED_SOURCE_SYNTHESIS.md.
-
+- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
+- [Proje geçmişi](PROJECT_HISTORY.md)
+- [Mevcut durum](CURRENT_STATUS.md)
+- [Kararlar](DECISIONS.md)
+- [Sonraki adımlar](NEXT_STEPS.md)
+- [Kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
 
 ## Gemini + ChatGPT dışa aktarımı
 - Kaynak sohbet: **6** (Gemini 1, ChatGPT 5); **23 mesaj**.

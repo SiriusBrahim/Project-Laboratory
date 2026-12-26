@@ -147,3 +147,15 @@ Beş yazarlık projesine ZIP kaynaklarından türetilmiş zaman çizelgesi/karar
 - YouTube Film Tanıtım Shorts — AI Whispers'tan ayrı içerik projesi olarak korundu.
 
 Ham sohbet transkriptleri ve ek dosyalar yüklenmedi. Tüm README dosyalarına zaman çizelgesi bağlantısı eklendi.
+
+
+## 2026-12-26 — Altıncı belge karşılaştırma grubu (Yazarlık)
+
+Beş yazarlık projesine kaynak zaman çizelgesi eklendi; proje klasöründeki konu kümeleri otomatik biçimde tek kanon kabul edilmedi:
+- Ayna Hikâyesi — yalnızca 2026-03-09 aynadaki yansıma/Tanrı hikâyesi sohbetleri dahil edildi; Matrix simülasyonu, Tanrı ile Diyalog ve yaratılış evreleri sohbetleri ayrıldı.
+- Bir Günlüğüne İnsan Olsaydın? — yalnızca 2026-11-14 24 saatlik insan olma hikâyesi ve açılış metni dahil edildi; 2025 genel sohbetleri hariç tutuldu.
+- Dünyanın Sonu — 2026-02/03 roman kaynakları ile 2026-12-22 sinematik video raporu ayrı format/versiyonlar olarak kaydedildi; aynı anlatı oldukları varsayılmadı.
+- Son Kitap — 2087/Mira distopyası ana eser olarak ayrıştırıldı; Sarı/Emine, Google Books ve Kitap Parçaları Arşivi sohbetleri aynı eser olduğu doğrulanmadığından açık bırakıldı.
+- Son Mesaj — 30 saniyelik video fikrinden öykü/roman taslağına gelişim kaydedildi; asistan taslakları nihai kullanıcı kararı sayılmadı.
+
+Beş README dosyasına zaman çizelgesi bağlantısı eklendi. Ham sohbetler ve ek dosyalar yüklenmedi.
