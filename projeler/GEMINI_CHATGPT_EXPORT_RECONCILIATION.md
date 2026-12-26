@@ -198,3 +198,12 @@ Dört README'ye zaman çizelgesi bağlantısı eklendi. Ham sohbetler, kod arşi
 ## 2026-12-26 — Onuncu belge karşılaştırma grubu
 
 ZIP'teki `Yazarlık/dunyanin-sonu-kisa-filmi` kaynak klasörü, daha önce belirlenen eşleştirme doğrultusunda mevcut `Yazarlık/men-rabbuke` projesine bağlandı. 2026-03-14 kısa film storyboard/sahne akışı için zaman çizelgesi eklendi; kıyamet temalı `Dünyanın Sonu` romanıyla ayrı tutuldu. README bağlantısı eklendi. Ham sohbet ve storyboard/görsel ekleri yüklenmedi.
+
+
+## 2026-12-26 — On birinci belge karşılaştırma grubu (eksik zaman çizelgeleri)
+
+Önceki 40 zaman çizelgesine ek olarak 14 proje için kaynak sentezleri/manifest kayıtlarına dayalı zaman çizelgesi oluşturuldu:
+- Uygulama: Algoritmik Ticaret Araştırma Sistemi, Fiziksel Tetris, İlham Uygulaması, Kitap Parçaları Arşivleme, Kur’an Çeviri Uygulaması, Outlook E-posta Arşivleme, Spotify Playlist Scraper, TradingView Bot, Triangle / Üçgen Oyunu, Etkileşimli Film Afişi Duvarı.
+- Yazarlık: Çocuklarla Barış Mümkün Mü?, Podcast Projesi, Sonsuz Merdiven, Tanrı ile Diyalog.
+
+Eksik transkript/manifest kayıtları tam sohbet incelenmiş gibi sunulmadı; kullanıcı kararı ile asistan önerileri ayrıldı. TradingView Bot / Yatırım Araştırma Asistanı / Algoritmik Ticaret ayrı tutuldu; Triangle / Üçgen Oyunu Kromatik Sudoku'dan ayrı korundu; iki Sonsuz Merdiven kaydının aynı eser olduğu varsayılmadı. Ham sohbetler, ZIP, JSON dışa aktarımları ve ikili ekler yüklenmedi.

@@ -99,3 +99,19 @@ Zaman çizelgeleri ham sohbet transkriptleri değildir; tarih, kaynak dosya adı
 - 40 zaman çizelgesi dosyası mevcut: 20 Uygulama, 16 Yazarlık, 4 Fiziksel.
 - Git tree içinde `ham_sohbetler`, `conversations-000.json` veya `conversations-001.json` yolu bulunmadı.
 - Depo görünürlüğü **public** olarak doğrulandı; bu nedenle ham transkript aktarımına başlanmadı.
+
+
+## 8. Kaynak zaman çizelgeleri — ikinci tamamlama turu (2026-12-26)
+
+Önceki 40 zaman çizelgesine ek olarak, zaman çizelgesi bulunmayan 14 proje için mevcut kaynak sentezleri ve manifest kayıtları incelenerek belge oluşturuldu.
+
+| Kategori | Önceki | Bu tur | Güncel toplam |
+|---|---:|---:|---:|
+| Uygulama | 20 | 10 | 30 |
+| Yazarlık | 16 | 4 | 20 |
+| Fiziksel | 4 | 0 | 4 |
+| **Toplam** | **40** | **14** | **54** |
+
+Bu turdaki projeler: Algoritmik Ticaret Araştırma Sistemi, Fiziksel Tetris, İlham Uygulaması, Kitap Parçaları Arşivleme, Kur’an Çeviri Uygulaması, Outlook E-posta Arşivleme, Spotify Playlist Scraper, TradingView Bot, Triangle / Üçgen Oyunu, Etkileşimli Film Afişi Duvarı, Çocuklarla Barış Mümkün Mü?, Podcast Projesi, Sonsuz Merdiven ve Tanrı ile Diyalog.
+
+Bazı kaynaklar yalnızca sohbet başlığı/manifest veya sentez düzeyindedir. Eksik içerik açıkça belirtilmiş, olay örgüsü veya teknik karar uydurulmamıştır. Asistan önerileri kullanıcı kararı olarak işaretlenmemiştir. Ham sohbetler, ZIP, JSON dışa aktarımları ve ikili ekler aktarılmamıştır.
