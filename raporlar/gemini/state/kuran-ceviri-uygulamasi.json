@@ -1,0 +1,11 @@
+{
+  "provider": "gemini",
+  "project_slug": "kuran-ceviri-uygulamasi",
+  "last_reviewed_commit": "fa18d6cd7ab328390a35de01d008a081a6628834",
+  "source_readme_sha256": "720a7c0afd6825fa864ca1aee196fd6c62f5d6a512b7bd8f6d706132a8b2ff9f",
+  "last_reviewed_at": "2026-12-16T16:59:51Z",
+  "last_successful_run": "2026-12-16T16:59:51Z",
+  "last_run_id": "49850468357",
+  "last_run_attempt": "1",
+  "last_status": "success"
+}
