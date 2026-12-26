@@ -113,3 +113,14 @@ ZIP'teki kaynak sohbetlerden türetilen zaman çizelgesi ve karar takip kayıtla
 - İZ GAME — beş kaynak sohbetin kronolojisi ve kullanıcının doğrudan belirttiği 2.5D/mini-map kontrolleri kaydedildi; eksik konsept ekleri not edildi.
 
 Kromatik Sudoku zaman çizelgesindeki 2026-11-08 üçgen oyunu ve 2026-11-10 ritim/bilye sohbetleri başka proje bağlamlarıyla karışma riski taşıdığından bu gruba aktarılmadı; ayrı eşleştirme incelemesine bırakıldı. Ham sohbetler ve ikili ekler yüklenmedi.
+
+
+## 2026-12-26 — Üçüncü belge karşılaştırma grubu
+
+Dört uygulama projesine zaman çizelgesi/karar takip belgesi eklendi:
+- Kromatik Sudoku — tasarım evrimi 45/36/405 hücreli farklı topolojiler olarak ayrı ayrı kaydedildi. Triangle / Üçgen Oyunu ve ritim-bilye sohbetleri Sudoku kapsamından ayrıldı.
+- Pixelfang: Snake Maze — 2026-02–11 arası kaynaklar, marka seçimi, Android teknik denetimleri ve açık hata/test sınırları kronolojik olarak işlendi.
+- Sirius AI Haber — RSS, Supabase, Edge Function, Android istemci, clustering ve radyo konuşmaları birleştirildi; sohbet içinde bildirilen teknik durumun güncel build kanıtı olmadığı korundu.
+- Vortex Drift 313 — araba oyunu kökeni ve motosiklet görsel istekleri kaydedildi; Antarktika Keşif Karakolu araç fikri ayrı tutuldu.
+
+Bu güncelleme yalnızca türetilmiş zaman çizelgelerini ve README bağlantılarını ekler. Ham sohbetler, kod ekleri, CI logları ve görseller GitHub'a aktarılmadı.

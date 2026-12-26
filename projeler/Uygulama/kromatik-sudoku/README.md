@@ -1,4 +1,5 @@
 # Kromatik Sudoku
+
 Piramit/üçgen geometriyi Sudoku sayıları, renk kuralları, hatlar ve bağlantı kısıtlarıyla birleştiren Android öncelikli geometrik bulmaca.
 
 ## Tasarım evrimi
@@ -6,8 +7,11 @@ Piramit/üçgen geometriyi Sudoku sayıları, renk kuralları, hatlar ve bağlan
 
 Bu üç topoloji birbirinin yerine geçmez. Nihai oyun tahtası seçilmeden solver/puzzle generator tamamlanmış sayılamaz.
 
+## Kaynaklar
+- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
+- [Kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+- [Kaynak referansı](sources/gemini-chatgpt-export-reference.md)
 
 ## Birleşik Gemini + ChatGPT dışa aktarımı
 - Kaynak sohbet: **10** (Gemini 5, ChatGPT 5); toplam **187 mesaj**.
-- Kaynak dosya listesi ve erken tasarım evrimi: [Gemini + ChatGPT kaynak referansı](sources/gemini-chatgpt-export-reference.md).
 - Dışa aktarım, Kromatik Sudoku'nun piramit/üçgen topoloji tartışmalarının yanında ritimle etkileşimli bilye oyunu fikrini de içeriyor. Bu erken fikir, ana Sudoku topolojisiyle otomatik olarak birleştirilmemiştir.
