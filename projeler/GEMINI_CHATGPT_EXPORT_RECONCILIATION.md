@@ -182,3 +182,14 @@ Dört fiziksel proje kaydına kaynak zaman çizelgesi eklendi:
 - Doğal Kafe / Bahçe & Lezzet — 2026-05/09 tasarım konuşmaları birleştirildi; parsel ölçüsü çelişkisi ve eksik plan/görsel ekleri korundu.
 
 Dört README'ye zaman çizelgesi bağlantısı eklendi. Ham sohbetler, CAD dosyaları, görseller ve diğer ikili ekler yüklenmedi.
+
+
+## 2026-12-26 — Dokuzuncu belge karşılaştırma grubu (büyük uygulamalar)
+
+Dört uygulama projesine zaman çizelgesi eklendi:
+- AI Yazar Stüdyosu / Literary OS — Şubat–Kasım 2026 arasındaki prototip, pipeline, fikstür, çoklu sağlayıcı, masaüstü/Android ve API'siz tarayıcı aşamaları işlendi. Eski prototipler güncel PyQt6 çalışma bağlamından ayrıldı.
+- Cinethos / CineTrack — 2025 ilk takip uygulaması fikrinden 2026 web, zevk profili, öneri motoru, veri senkronizasyonu, Android Native/TMDB proxy ve dal birleştirme aşamalarına kadar ana kilometre taşları işlendi. Konu dışı EKOK sohbeti çıkarıldı.
+- Sirius Enterprise Nexus — SiriusAi marka/logo bağlamı ile 2026-04-26 kurumsal mimari konuşması ayrıştırıldı; çalışan platform/deployment kanıtı olmadığı belirtildi.
+- Yatırım Araştırma Asistanı — 2026-03/04 doğrudan araştırma asistanı konuşmaları işlendi. TradingView Bot ve Algoritmik Ticaret Araştırma Sistemi ayrı projeler olarak korundu; aynı ürün sayılmadı.
+
+Dört README'ye zaman çizelgesi bağlantısı eklendi. Ham sohbetler, kod arşivleri, API anahtarları, CI logları ve ekler yüklenmedi.

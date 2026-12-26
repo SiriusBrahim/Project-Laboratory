@@ -22,15 +22,15 @@ Film ve dizi keşfi, kişisel izleme profili ve öneri motoru odağındaki tek k
 - Görsel tasarım talebinde açıkça istendiğinde yalnızca görünüm değiştirilmeli; veri/hafıza davranışı değiştirilmemelidir.
 
 ## Arşiv belgeleri
-- Proje geçmişi: PROJECT_HISTORY.md
-- Mevcut durum: CURRENT_STATUS.md
-- Kararlar: DECISIONS.md
-- Sonraki adımlar: NEXT_STEPS.md
-- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md
-- Sohbet kaynak indeksi: sources/chatgpt-export-source-index.md
+- [Proje geçmişi](PROJECT_HISTORY.md)
+- [Mevcut durum](CURRENT_STATUS.md)
+- [Kararlar](DECISIONS.md)
+- [Sonraki adımlar](NEXT_STEPS.md)
+- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+- [Sohbet kaynak indeksi](sources/chatgpt-export-source-index.md)
+- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
 
 > Bu arşiv konuşma kayıtlarını ve kullanıcı kararlarını belgelendirir. Kodun güncel derlenebilirliği, canlı proxy durumu ve uzak veri eşitlemesi ayrıca doğrulanmalıdır.
-
 
 ## Birleşik Gemini + ChatGPT dışa aktarımı
 - Kaynak sohbet: **32** (Gemini 22, ChatGPT 10); toplam **741 mesaj**.

@@ -13,15 +13,15 @@ Tek kullanıcılı, modüler bir yazarlık atölyesi. Amaç yalnızca metin üre
 Dışa aktarımda HTML/JS ve React prototipleri, Electron/Node yerel uygulama kodu ve Kotlin Android portu talebi görülür. Güncel çalışma bağlamında ai-yazar-unified yerel PyQt6 uygulaması olarak ele alınmaktadır; bu güncel teknoloji durumu kaynak export içindeki eski prototiplerle karıştırılmamalı, repo incelenerek teyit edilmelidir.
 
 ## Arşiv belgeleri
-- Proje geçmişi: PROJECT_HISTORY.md
-- Mevcut durum: CURRENT_STATUS.md
-- Kararlar: DECISIONS.md
-- Sonraki adımlar: NEXT_STEPS.md
-- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md
-- Sohbet kaynak indeksi: sources/chatgpt-export-source-index.md
+- [Proje geçmişi](PROJECT_HISTORY.md)
+- [Mevcut durum](CURRENT_STATUS.md)
+- [Kararlar](DECISIONS.md)
+- [Sonraki adımlar](NEXT_STEPS.md)
+- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+- [Sohbet kaynak indeksi](sources/chatgpt-export-source-index.md)
+- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
 
 > Kaynak sohbetlerde paylaşılan kod örnekleri farklı prototip sürümlerine aittir; tek bir güncel uygulama kod tabanı gibi kabul edilmemelidir.
-
 
 ## Birleşik Gemini + ChatGPT dışa aktarımı
 - Kaynak sohbet: **30** (Gemini 23, ChatGPT 7); toplam **548 mesaj**.
