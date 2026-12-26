@@ -21,9 +21,9 @@ Dört temel matematik işlemini kutucuk doldurma mekaniğiyle birleştiren, puan
 - [Kararlar ve gereksinimler](DECISIONS.md)
 - [Sonraki adımlar](NEXT_STEPS.md)
 - [Kaynak sohbet arşivi](sources/2026-12-23-kaynak-sohbet-arsivi.md)
+- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
 
 Kaynak rapordaki öneriler, kullanıcı tarafından onaylanmış kararlar olarak yorumlanmamalıdır.
-
 
 ## Birleşik Gemini + ChatGPT dışa aktarımı
 - Kaynak sohbet: **1** (Gemini 0, ChatGPT 1); **2 mesaj**.

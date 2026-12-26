@@ -102,3 +102,14 @@ ZIP içindeki türetilmiş zaman çizelgesi/karar takip notları, ham sohbetler 
 - At Yarışı Analiz Programı — ZIP klasörü `at-yarisi-analiz-programi`, mevcut repo klasörü `Uygulama/at-yarisi-analiz` ile eşleştirildi.
 
 Her zaman çizelgesi yalnızca tarih, kaynak dosya adı, doğrulanabilen talep/karar ve açık noktaları taşır. Ham sohbet transkriptleri, ZIP ve ikili ekler GitHub'a aktarılmadı. Dört proje README'sine yeni belge bağlantısı eklendi. Mevcut ayrıntılı proje sentezleri, daha zayıf/genel ZIP metinleriyle değiştirilmedi.
+
+
+## 2026-12-26 — İkinci belge karşılaştırma grubu
+
+ZIP'teki kaynak sohbetlerden türetilen zaman çizelgesi ve karar takip kayıtları, eşleşmesi doğrulanan dört mevcut uygulama projesine eklendi:
+- Celebrity Score / Public Pulse — telefon benzerliği sohbetinin aynı ürün olduğu varsayılmadan ayrı/çözümlenmemiş bağlam olarak işaretlendi.
+- Matematik İşlem Bulmacası — ZIP'teki `dort-islem-bulmaca-oyunu` klasörü mevcut proje ile eşleştirildi; mükerrer klasör açılmadı.
+- Element Birleştirme Savaş Oyunu — iki kaynak (Gemini ve ChatGPT) kronolojik olarak kaydedildi; eksik tavsiye eki açık bırakıldı.
+- İZ GAME — beş kaynak sohbetin kronolojisi ve kullanıcının doğrudan belirttiği 2.5D/mini-map kontrolleri kaydedildi; eksik konsept ekleri not edildi.
+
+Kromatik Sudoku zaman çizelgesindeki 2026-11-08 üçgen oyunu ve 2026-11-10 ritim/bilye sohbetleri başka proje bağlamlarıyla karışma riski taşıdığından bu gruba aktarılmadı; ayrı eşleştirme incelemesine bırakıldı. Ham sohbetler ve ikili ekler yüklenmedi.
