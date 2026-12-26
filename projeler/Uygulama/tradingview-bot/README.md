@@ -11,3 +11,7 @@ Kapsam dışı: otomatik al-sat, broker bağlantısı, CAPTCHA/anti-bot aşma, p
 ## Gemini + ChatGPT dışa aktarımı
 - Kaynak sohbet: **2** (Gemini 1, ChatGPT 1).
 - [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
+
+## Zaman çizelgesi
+
+[Kaynaklara dayalı zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md).

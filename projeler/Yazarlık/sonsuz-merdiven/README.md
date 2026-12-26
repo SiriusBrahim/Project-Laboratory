@@ -18,3 +18,7 @@ Erken fikir aşaması. Tam hikâye, karakter, olay örgüsü ve final henüz bel
 - Kaynak sohbet: **2** (Gemini 2, ChatGPT 0); **6 mesaj**.
 - [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
 - Bu klasör 13 Bulut hikâyesidir; 2026-03-20 tarihli bağımsız Sonsuz Merdiven düşünce deneyi ayrı klasörde tutulur.
+
+## Zaman çizelgesi
+
+[Kaynaklara dayalı zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md).

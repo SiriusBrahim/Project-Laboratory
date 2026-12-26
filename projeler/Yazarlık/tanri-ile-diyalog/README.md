@@ -6,3 +6,7 @@ Bulutların üzerindeki dev aynanın karşısında kendini bulan kişinin özgü
 [sources/chatgpt-export-source-index.md](sources/chatgpt-export-source-index.md)
 
 > Bu kayıt yalnızca dışa aktarım sohbetlerine dayanır. Güncel kod/dosya durumu ayrıca doğrulanmadıkça tamamlanmış kabul edilmez.
+
+## Zaman çizelgesi
+
+[Kaynaklara dayalı zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md).

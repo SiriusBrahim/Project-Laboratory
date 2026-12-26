@@ -12,3 +12,7 @@ Podcast yayını başlatma fikri. İlk konuşmada sinema/bilimkurgu, yazılım/o
 - [Kaynak referansı](sources/gemini-chatgpt-export-reference.md)
 
 **Durum:** Konu keşfi; seçilmiş format, isim, hedef kitle veya yayın planı yoktur.
+
+## Zaman çizelgesi
+
+[Kaynaklara dayalı zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md).
