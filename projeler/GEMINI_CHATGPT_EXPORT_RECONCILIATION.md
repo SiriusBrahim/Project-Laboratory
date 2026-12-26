@@ -193,3 +193,8 @@ Dört uygulama projesine zaman çizelgesi eklendi:
 - Yatırım Araştırma Asistanı — 2026-03/04 doğrudan araştırma asistanı konuşmaları işlendi. TradingView Bot ve Algoritmik Ticaret Araştırma Sistemi ayrı projeler olarak korundu; aynı ürün sayılmadı.
 
 Dört README'ye zaman çizelgesi bağlantısı eklendi. Ham sohbetler, kod arşivleri, API anahtarları, CI logları ve ekler yüklenmedi.
+
+
+## 2026-12-26 — Onuncu belge karşılaştırma grubu
+
+ZIP'teki `Yazarlık/dunyanin-sonu-kisa-filmi` kaynak klasörü, daha önce belirlenen eşleştirme doğrultusunda mevcut `Yazarlık/men-rabbuke` projesine bağlandı. 2026-03-14 kısa film storyboard/sahne akışı için zaman çizelgesi eklendi; kıyamet temalı `Dünyanın Sonu` romanıyla ayrı tutuldu. README bağlantısı eklendi. Ham sohbet ve storyboard/görsel ekleri yüklenmedi.
