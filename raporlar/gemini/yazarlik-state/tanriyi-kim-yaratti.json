@@ -1,0 +1,12 @@
+{
+  "provider": "gemini",
+  "work_slug": "tanriyi-kim-yaratti",
+  "last_reviewed_commit": "5b00613d44d9f0fe59118d7b7556e8a1b8490fcf",
+  "source_readme_sha256": "b860d1e4e25d1674704c854882854a83ce41ed5dd5a04bcdfaf1f0a9bc85ba4b",
+  "last_reviewed_at": "2026-12-24T22:21:17Z",
+  "last_successful_run": "2026-12-24T22:21:17Z",
+  "last_chatgpt_handoff_id": 1,
+  "last_run_id": "51677164652",
+  "last_run_attempt": "1",
+  "last_status": "success"
+}

@@ -53,8 +53,49 @@
 
 ### Gemini çalışma günlüğü
 - **Başlangıç durumu (2026-12-13):** Çekirdek fikir ve kimlik belirsizliği notları devralındı; tamamlanmış Gemini editoryal raporu henüz yok.
-- **Sıradaki adım:** İlgili README, ChatGPT durum kaydı ve son Gemini raporunu karşılaştır; yalnızca yeni kanıt/devir varsa değerlendir.
-- **Son güncelleme:** 2026-12-13 — sahipliği ayrılmış Gemini durum dosyası oluşturuldu.
+- **Güncelleme (2026-12-15):** ChatGPT devir kimliği 1 (`last_chatgpt_handoff_id: 1`) tüketildi; konsept, süreklilik notları ve ChatGPT durum kayıtları değerlendirilerek ilk Gemini editoryal raporu (`raporlar/gemini/yazarlik/bir-gunlugune-insan-olsaydin.md`) oluşturuldu.
+- **Sıradaki adım:** 24 saatlik sahne iskeleti (saatlik deneyim ve dramatik işlevler) çalışmalarının geliştirilmesi bekleniyor.
+- **Son güncelleme:** 2026-12-15 — ilk Gemini editoryal raporu tamamlandı ve state dosyası güncellendi.
+
+## Eser 3 — Dünyanın Sonu
+
+**Kaynak:** `projeler/taslak/dunyanin-sonu/README.md`
+**Gemini raporu:** `raporlar/gemini/yazarlik/dunyanin-sonu.md`
+
+### Korunacak yazar tercihleri ve süreklilik
+- Roman tasarımı ile çoklu medya (video/ses/senaryo) eşleştirme çalışması birlikte yürütülür.
+- İlk perde için 10 video planlandığı ve ilk görselin gökyüzündeki ışık sarmalı olduğu korunmalı.
+- İlk perde toplam süresi 2 dakika 38 saniye olarak alınmalı; video süreleri yalnızca kullanıcının açıkça verdiği sürelerden hesaplanmalı, tahmin edilmemeli.
+- Ses dosyasındaki sahne sıralaması esas alınmalı; video süreleri ile ses zaman kodları karıştırılmamalı.
+
+### Açık kararlar
+- Zaman çizelgesindeki sahne başlangıçları ve toplam süre eşleştirmesi henüz son hâline getirilmedi.
+- Romanın olay örgüsü, karakter kadrosu ve finali henüz doğrulanmadı.
+
+### Gemini çalışma günlüğü
+- **Güncelleme (2026-12-16):** ChatGPT tarafından oluşturulan `dunyanin-sonu` README ve süreklilik notları temel alınarak ilk Gemini editoryal inceleme raporu (`raporlar/gemini/yazarlik/dunyanin-sonu.md`) ve durum JSON dosyası oluşturuldu.
+- **Sıradaki adım:** Kullanıcının verdiği ses/sahne sıralaması ile sürelerin tek zaman çizelgesinde eşleştirilmesi ve roman olay örgüsü taslağının eklenmesi bekleniyor.
+- **Son güncelleme:** 2026-12-16 — ilk Dünyanın Sonu Gemini raporu tamamlandı.
+
+## Eser 4 — Cheri Cheri Lady
+
+**Kaynak:** `projeler/taslak/cheri-cheri-lady/README.md`
+**Gemini raporu:** `raporlar/gemini/yazarlik/cheri-cheri-lady.md`
+
+### Korunacak yazar tercihleri ve süreklilik
+- Hikâyenin 1986 yılında geçmesi ve Louie, Lara ve Elias arasındaki aşk üçgeni korunmalı.
+- Dönem atmosferi (popüler diskotek, neon ışıklar, yağmurla ıslanmış sokaklar) hikâyenin temel dekorunu oluşturmalı.
+- Kullanıcının istediği yaklaşık 1000 kelimelik, finali olan, tek parça hikâye hedefi esas alınmalı.
+- Bilinçli karakter geçmişleri ve olay örgüsü detayları uydurulmamalı.
+
+### Açık kararlar
+- Üç karakterin geçmişleri ve üçgenin kesin çözüm noktaları henüz doğrulanmadı.
+- Tam taslak metin üretilmeden biçimsel kısaltma veya metin eleştirisi yapılmamalı.
+
+### Gemini çalışma günlüğü
+- **Güncelleme (2026-12-16):** ChatGPT tarafından oluşturulan `cheri-cheri-lady` README ve süreklilik notları temel alınarak ilk Gemini editoryal inceleme raporu (`raporlar/gemini/yazarlik/cheri-cheri-lady.md`) ve durum JSON dosyası oluşturuldu.
+- **Sıradaki adım:** Karakter ilişkilerini ve çatışma noktalarını netleştiren sahne/taslak metin çalışmalarının beklenmesi.
+- **Son güncelleme:** 2026-12-16 — ilk Cheri Cheri Lady Gemini raporu tamamlandı.
 
 ## Gemini devir tüketim kaydı
 

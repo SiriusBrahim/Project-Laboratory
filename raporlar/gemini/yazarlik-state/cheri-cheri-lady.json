@@ -1,0 +1,12 @@
+{
+  "provider": "gemini",
+  "work_slug": "cheri-cheri-lady",
+  "last_reviewed_commit": "fa18d6cd7ab328390a35de01d008a081a6628834",
+  "source_readme_sha256": "121e4dc2d9756a9a67097889115530493c7d62f5cd2a1c034dd2c15fa65a629b",
+  "last_reviewed_at": "2026-12-16T08:17:05Z",
+  "last_successful_run": "2026-12-16T08:17:05Z",
+  "last_chatgpt_handoff_id": 0,
+  "last_run_id": "49751279850",
+  "last_run_attempt": "1",
+  "last_status": "success"
+}
