@@ -1,0 +1,11 @@
+{
+  "provider": "gemini",
+  "project_slug": "kimya-simya-savascisi",
+  "last_reviewed_commit": "577f05bfb3e8c844ecff992865a423ff4dec71e0",
+  "source_readme_sha256": "d62378f71b6af39d08ac6e152bebf5450250cb2c54abd74aec914c7a5d3b76d3",
+  "last_reviewed_at": "2026-12-16T00:08:41Z",
+  "last_successful_run": "2026-12-16T00:08:41Z",
+  "last_run_id": "49680416345",
+  "last_run_attempt": "1",
+  "last_status": "success"
+}

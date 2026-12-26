@@ -1,0 +1,11 @@
+{
+  "provider": "gemini",
+  "project_slug": "seytanin-laneti",
+  "last_reviewed_commit": "5b00613d44d9f0fe59118d7b7556e8a1b8490fcf",
+  "source_readme_sha256": "bd0e50050ef3fb410d271c74e419e6893e9c779f6089208e30ac7f2508e1b1d0",
+  "last_reviewed_at": "2026-12-24T13:23:42Z",
+  "last_successful_run": "2026-12-24T13:23:42Z",
+  "last_run_id": "51593885073",
+  "last_run_attempt": "1",
+  "last_status": "success"
+}

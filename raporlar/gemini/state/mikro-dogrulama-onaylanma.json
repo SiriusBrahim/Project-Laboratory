@@ -1,0 +1,11 @@
+{
+  "provider": "gemini",
+  "project_slug": "mikro-dogrulama-onaylanma",
+  "last_reviewed_commit": "9af0058ffa6c8b08b49844f8a15cd25600867465",
+  "source_readme_sha256": "7f557a1d4d16ce33eaab639a09acdaa1fa54b79b4f7ca84898e67cd963e4662a",
+  "last_reviewed_at": "2026-12-21T14:28:36Z",
+  "last_successful_run": "2026-12-21T14:28:36Z",
+  "last_run_id": "50822105623",
+  "last_run_attempt": "1",
+  "last_status": "success"
+}

@@ -1,0 +1,11 @@
+{
+  "provider": "gemini",
+  "project_slug": "aritmetik-kutu-bulmaca",
+  "last_reviewed_commit": "9af0058ffa6c8b08b49844f8a15cd25600867465",
+  "source_readme_sha256": "0eee31929bcc45a0a2f38ef0987ee8ea8b220bcc9a3c2873967c178b5343ee17",
+  "last_reviewed_at": "2026-12-20T11:44:18Z",
+  "last_successful_run": "2026-12-20T11:44:18Z",
+  "last_run_id": "50620634010",
+  "last_run_attempt": "1",
+  "last_status": "success"
+}
