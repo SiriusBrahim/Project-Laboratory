@@ -13,3 +13,7 @@ Outlook e-postalarını seçili klasör/alt klasörlerden toplu biçimde dışa 
 - [Gemini + ChatGPT kaynak referansı](sources/gemini-chatgpt-export-reference.md)
 
 Gizli kimlik bilgileri, e-posta adresleri ve tenant/account tanımlayıcıları bu arşiv özetine kopyalanmamıştır.
+
+## Zaman çizelgesi
+
+[Kaynaklara dayalı zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md).

@@ -9,3 +9,7 @@ Kullanıcı `6yildiz9-maker/ilham` GitHub deposunu ve daha sonra yerel dosyayı 
 - [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
 - [Proje geçmişi](PROJECT_HISTORY.md) · [Kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
 - [Gemini + ChatGPT kaynak referansı](sources/gemini-chatgpt-export-reference.md)
+
+## Zaman çizelgesi
+
+[Kaynaklara dayalı zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md).

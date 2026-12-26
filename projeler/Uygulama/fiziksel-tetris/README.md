@@ -30,3 +30,7 @@ Klasik Soma ve Pentomino aynı geometrik birim sistemine sahip değildir. Ortak 
 Depodaki ChatGPT dışa aktarım kaynak envanteri, Fiziksel Tetris Tasarımı başlıklı ilişkili bir sohbeti 08.06.2025 tarihine yerleştiriyor. Pentomino + Soma Küpü kaynak arşivinin kendi belge tarihi ise 23.12.2026 olarak verilmiştir. Bu iki tarih farklı kaynak kayıtlarını ifade eder; biri diğerinin yerine geçirilmemiştir.
 
 Dışa aktarım envanteri tam transkript değildir. Tam kaynak mesajlar orijinal dışa aktarım JSON dosyalarında korunur; bu klasördeki tarihli kaynak arşivi ise 23.12.2026 tarihli fikir geliştirme kaydını içerir.
+
+## Zaman çizelgesi
+
+[Kaynaklara dayalı zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md).

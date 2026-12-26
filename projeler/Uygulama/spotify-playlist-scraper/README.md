@@ -14,3 +14,7 @@ Spotify çalma listelerinden parça adı/sanatçı verisi çıkarmak, yer işare
 - [Gemini + ChatGPT kaynak referansı](sources/gemini-chatgpt-export-reference.md)
 
 **Kanıt sınırı:** Tarama/indirme sayıları sohbet içindeki kullanıcı bildirimleridir; güncel Spotify erişimi, yasal kullanım koşulları veya dosyaların doğruluğu bağımsız doğrulanmamıştır.
+
+## Zaman çizelgesi
+
+[Kaynaklara dayalı zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md).

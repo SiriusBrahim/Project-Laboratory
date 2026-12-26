@@ -14,3 +14,7 @@ Ayrıntılı ürün/mimari planı ve metadata katmanları tasarlandı. Python + 
 - [Kaynak sohbet indeksi](sources/chatgpt-export-source-index.md)
 
 İlişki keşfi haritasının CineTrack'e uyarlanması aynı kaynak sohbette ayrıca istenmiştir. Bu cross-project bağlantı, kitap arşivi uygulamasının kendi kapsamıyla karıştırılmamalıdır.
+
+## Zaman çizelgesi
+
+[Kaynaklara dayalı zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md).
