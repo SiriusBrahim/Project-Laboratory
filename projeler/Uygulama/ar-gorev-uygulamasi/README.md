@@ -24,6 +24,8 @@ Henüz teknoloji, platform, mimari, tasarım dili, görev doğrulama sistemi, ö
 
 Kaynak sohbet arşivindeki kullanıcı gereksinimleri ile asistan önerileri ayrı tutulmalıdır. Önerilen özellikler kullanıcı tarafından onaylanmadıkça kesin gereksinim sayılmaz.
 
+## Belge haritası
+- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
 
 ## Gemini + ChatGPT dışa aktarımı
 - Kaynak sohbet: **1** (Gemini 0, ChatGPT 1); **2 mesaj**.

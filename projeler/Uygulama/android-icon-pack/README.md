@@ -37,7 +37,7 @@ Android Studio, PNG ikon kaynakları, `appfilter.xml`, manifest yapılandırmas�
 - [Kararlar ve kaynak ayrımı](./DECISIONS.md)
 - [Sonraki adımlar](./NEXT_STEPS.md)
 - [Kaynak sohbet arşivi](./sources/2026-12-23-kaynak-sohbet-arsivi.md)
-
+- [Birleşik zaman çizelgesi ve karar takibi](./TIMELINE_VE_KARARLAR.md)
 
 ## Gemini + ChatGPT dışa aktarımı
 - Kaynak sohbet: **1** (Gemini 0, ChatGPT 1); **2 mesaj**.

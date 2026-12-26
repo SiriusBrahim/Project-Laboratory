@@ -15,7 +15,7 @@ Liderform verisi için Playwright/network inspection, JSON endpoint keşfi, toke
 - Zaman bazlı backtest, kalibrasyon ve yarış bazlı regression testleri.
 
 Ayrıntı: PROJECT_HISTORY.md, CURRENT_STATUS.md, DECISIONS.md, NEXT_STEPS.md ve sources/DETAILED_SOURCE_SYNTHESIS.md.
-
+- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md).
 
 ## Gemini + ChatGPT dışa aktarımı
 - Kaynak sohbet: **1** (Gemini 0, ChatGPT 1); **125 mesaj**.

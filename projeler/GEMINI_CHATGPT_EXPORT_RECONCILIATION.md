@@ -91,3 +91,14 @@ Bunlar mevcut arşivde korunmuştur; bu ZIP'teki Diger koleksiyonlarından kesin
 - Eksik ekler, çözülemeyen kaynak eşleşmeleri ve uygulanmamış özellikler açıkça belirtildi.
 - Aynı ZIP klasöründe bulunmak, ayrı fikirlerin tek ürün/kanon olduğunu kanıtlamaz.
 - Canlı kod, build, deployment, mühendislik hesabı, test veya finansal performans kanıtı olmayan hiçbir çalışma tamamlanmış sayılmadı.
+
+
+## 2026-12-26 — Birinci belge karşılaştırma grubu
+
+ZIP içindeki türetilmiş zaman çizelgesi/karar takip notları, ham sohbetler yüklenmeden dört mevcut uygulama projesine eklendi:
+- Android Icon Pack — `Uygulama/android-icon-pack/TIMELINE_VE_KARARLAR.md`.
+- Antik Bilgi Ağı — `Uygulama/antik-bilgi-agi/TIMELINE_VE_KARARLAR.md`.
+- AR Görev Uygulaması — ZIP klasörü `ar-gorev-ve-yerel-odul-uygulamasi`, mevcut repo klasörü `Uygulama/ar-gorev-uygulamasi` ile eşleştirildi.
+- At Yarışı Analiz Programı — ZIP klasörü `at-yarisi-analiz-programi`, mevcut repo klasörü `Uygulama/at-yarisi-analiz` ile eşleştirildi.
+
+Her zaman çizelgesi yalnızca tarih, kaynak dosya adı, doğrulanabilen talep/karar ve açık noktaları taşır. Ham sohbet transkriptleri, ZIP ve ikili ekler GitHub'a aktarılmadı. Dört proje README'sine yeni belge bağlantısı eklendi. Mevcut ayrıntılı proje sentezleri, daha zayıf/genel ZIP metinleriyle değiştirilmedi.
