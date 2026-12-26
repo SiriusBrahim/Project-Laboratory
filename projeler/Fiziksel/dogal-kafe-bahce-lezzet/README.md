@@ -23,6 +23,7 @@ Kırsal/yeşil çevrede, aile dostu ve rustik karakterli; standart ve premium ot
 - Görsel eklerinin 2 tanesi bu çalışma ortamında erişilebilir kılındı; diğer 4 ekin ikili dosyası çözümlenemedi. Hiçbir görsel GitHub'a yüklenmiş olarak gösterilmemektedir.
 
 ## Belgeler
+- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
 - [Proje geçmişi](PROJECT_HISTORY.md)
 - [Mevcut durum](CURRENT_STATUS.md)
 - [Kararlar ve belirsizlikler](DECISIONS.md)
@@ -33,4 +34,4 @@ Kırsal/yeşil çevrede, aile dostu ve rustik karakterli; standart ve premium ot
 - [Görsel ek envanteri](sources/images/IMAGE_ASSETS_PENDING.md)
 
 ## 2026-09-23 kaynak genişlemesi
-“Kafe Tasarımı” sohbeti mevcut projeye eklendi. Kullanıcı, mevcut kat planının mimari geometrisinin mutlak biçimde korunmasını; yalnızca malzeme, peyzaj ve görsel sunumun geliştirilmesini istedi. Kaynak isteminde 40 m × 26 m dikdörtgen parsel ifadesi yer alır; bu, önceki 40×26×11×19 m asimetrik parsel tanımıyla çeliştiğinden yeni ve kesin parsel kararı sayılmamıştır. Ayrıntı için kaynak indeksi ve senteze bakınız.
+“Kafe Tasarımı” sohbeti mevcut projeye eklendi. Kullanıcı, mevcut kat planının mimari geometrisinin mutlak biçimde korunmasını; yalnızca malzeme, peyzaj ve görsel sunumun geliştirilmesini istedi. Kaynak isteminde 40 m × 26 m dikdörtgen parsel ifadesi yer alır; bu, önceki 40×26×11×19 m asimetrik parsel tanımıyla çeliştiğinden yeni ve kesin parsel kararı sayılmamıştır.

@@ -8,6 +8,7 @@ Fiziksel Tetris fikrindeki satır temizleme ve şekil parçalama sorunlarından 
 - Kullanıcı Pentomino şekilleriyle küp oluşturma ve alternatif şekiller için görev kartları fikrini eklemiştir.
 
 ## Belgeler
+- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
 - [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
 - [Proje geçmişi](PROJECT_HISTORY.md) · [Kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
 - [Kaynak referansı](sources/gemini-chatgpt-export-reference.md)

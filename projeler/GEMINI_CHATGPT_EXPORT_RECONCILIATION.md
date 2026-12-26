@@ -171,3 +171,14 @@ Beş yazarlık projesine zaman çizelgesi eklendi ve aynı klasörde duran farkl
 - Şeytanın Gözyaşları — 2026 açılış cümlesinden gelişen farklı eser olarak ayrı zaman çizelgesi oluşturuldu.
 
 Şeytanın Laneti ve Şeytanın Gözyaşları README'leri, kaynak sayımı ve proje ayrımı açısından hizalandı. Ham sohbetler ve ek dosyalar yüklenmedi.
+
+
+## 2026-12-26 — Sekizinci belge karşılaştırma grubu (Fiziksel projeler)
+
+Dört fiziksel proje kaydına kaynak zaman çizelgesi eklendi:
+- Soma / Pentomino Bulmacası — Fiziksel Tetris'ten Soma/Pentomino fikrine yönelme ve açık oyun/üretim soruları kaydedildi.
+- Antarktika Keşif Karakolu — 3–4 kişilik mobil araştırma karakolu konsepti ve mühendislik doğrulama eksikleri işlendi.
+- Katlanabilir Buggy — tek kaynaklı fizibilite sorusu; AKK'den ayrı tutuldu.
+- Doğal Kafe / Bahçe & Lezzet — 2026-05/09 tasarım konuşmaları birleştirildi; parsel ölçüsü çelişkisi ve eksik plan/görsel ekleri korundu.
+
+Dört README'ye zaman çizelgesi bağlantısı eklendi. Ham sohbetler, CAD dosyaları, görseller ve diğer ikili ekler yüklenmedi.
