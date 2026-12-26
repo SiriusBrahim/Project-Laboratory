@@ -1,6 +1,6 @@
 # archive_v2 — Güncel Yapısal ve Kaynak Denetimi
 
-**Denetim tarihi:** 2026-12-25  
+**Denetim tarihi:** 2026-12-26  
 **Denetlenen dal:** `archive_v2`  
 **Denetim öncesi commit:** `20c840706fa53599d4589c5667cc2d8e49481eb7`  
 **Kapsam:** Git ağacı, proje klasörleri, standart doküman seti, kaynak referansları ve ham sohbet aktarım sınırı.
@@ -74,3 +74,28 @@ Dolayısıyla bu depo, proje devri için yapılandırılmış dokümantasyon ve 
 | Kod, build, deployment veya fiziksel prototip doğrulaması | Bu denetimin kapsamı dışında |
 
 Bu denetim belge ve Git ağacı doğrulamasıdır; projelerin uygulama kodunun, build'lerinin, canlı servislerinin veya fiziksel prototiplerinin çalıştığını kanıtlamaz.
+
+
+## 6. Kaynak zaman çizelgeleri — 2026-12-26 güncellemesi
+
+ZIP içindeki proje bazlı `TIMELINE_VE_KARARLAR.md` kaynakları karşılaştırıldı. Mevcut GitHub proje yapısıyla eşleşmesi doğrulanan **40 proje** için bu dosya oluşturuldu ve her ilgili README'ye bağlantı eklendi:
+
+| Kategori | Zaman çizelgesi |
+|---|---:|
+| Uygulama | 20 |
+| Yazarlık | 16 |
+| Fiziksel | 4 |
+| **Toplam** | **40** |
+
+Eşleştirme sırasında aynı ZIP klasöründe bulunmanın aynı ürün/kanon anlamına gelmediği esas alındı. Özellikle AI Whispers / YouTube Nişleri, Kromatik Sudoku / Üçgen Oyunu, Şeytanın Laneti / Şeytanın Gözyaşları, Son Kitap / Kitap Parçaları Arşivi, Yatırım Araştırma Asistanı / TradingView Bot ve Dünyanın Sonu / Men Rabbüke ayrımları belgelendi.
+
+Zaman çizelgeleri ham sohbet transkriptleri değildir; tarih, kaynak dosya adı, kullanıcı tarafından belirtilen kararlar, açık noktalar ve kaynak sınırlarını özetler. Ham sohbet Markdown, `conversations-000.json`, `conversations-001.json`, ZIP ve ikili ekler GitHub'a yüklenmedi.
+
+## 7. Son doğrulama
+
+- Denetim anındaki `archive_v2` HEAD: `f472364673dd62a19c577bce9bd4c4d8f9298de4`.
+- Recursive Git tree eksiksiz döndü (`truncated: false`).
+- 54 proje klasörünün 54'ünde altı temel belge seti mevcut.
+- 40 zaman çizelgesi dosyası mevcut: 20 Uygulama, 16 Yazarlık, 4 Fiziksel.
+- Git tree içinde `ham_sohbetler`, `conversations-000.json` veya `conversations-001.json` yolu bulunmadı.
+- Depo görünürlüğü **public** olarak doğrulandı; bu nedenle ham transkript aktarımına başlanmadı.
