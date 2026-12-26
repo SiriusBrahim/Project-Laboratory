@@ -8,9 +8,12 @@ Bir oyuncu diğerini bir etkileşime yönlendirir. Rakip, geçerli etkileşimde 
 ## Önerilen model
 Asenkron oyun ana omurga; gerçek zamanlı mikro anlar ve mini oyunlar destekleyici olabilir. “LADES: Shadow Trap” asistanın önerdiği geçici addır; kesin ürün adı değildir.
 
-## Durum
-19.03.2026 tarihli konsept sohbeti. Backend, mobil uygulama, hile önleme veya test kanıtı yoktur. Ayrıntılar PROJECT_HISTORY.md, CURRENT_STATUS.md, DECISIONS.md, NEXT_STEPS.md ve kaynak sentezindedir.
+## Belgeler
+- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
+- [Proje geçmişi](PROJECT_HISTORY.md) · [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
 
+## Durum
+19.03.2026 tarihli konsept sohbeti. Backend, mobil uygulama, hile önleme veya test kanıtı yoktur.
 
 ## Gemini + ChatGPT dışa aktarımı
 - Kaynak sohbet: **2** (Gemini 1, ChatGPT 1); **9 mesaj**.

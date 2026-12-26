@@ -124,3 +124,14 @@ Dört uygulama projesine zaman çizelgesi/karar takip belgesi eklendi:
 - Vortex Drift 313 — araba oyunu kökeni ve motosiklet görsel istekleri kaydedildi; Antarktika Keşif Karakolu araç fikri ayrı tutuldu.
 
 Bu güncelleme yalnızca türetilmiş zaman çizelgelerini ve README bağlantılarını ekler. Ham sohbetler, kod ekleri, CI logları ve görseller GitHub'a aktarılmadı.
+
+
+## 2026-12-26 — Dördüncü belge karşılaştırma grubu
+
+Dört uygulama projesine kaynak kronolojisi/karar takip belgesi eklendi:
+- Mobil Lades — Gemini ve ChatGPT kaynakları birleştirildi; asenkron/gerçek zamanlı model önerileri kesin ürün kararı olarak sunulmadı.
+- Onayla Beni / ApproveMe — kişiselleştirilmiş onay ürünü ile 2026-07-15 yürüyüşe dayalı ödül fikri ayrı tutuldu; tek ürün oldukları varsayılmadı.
+- PDF → EPUB Dönüştürücü — mevcut uygulama koduna ilişkin 2026-01-25 ChatGPT ve Gemini konuşmaları kaydedildi; dışa aktarımda bulunmayan ek dosya not edildi.
+- Mobil Testmatik — seviye profili, soru bankası, deneme ve sınav modu gereksinimleri kaydedildi; ekran görüntüsü/teknoloji önerileri kanıt sınırıyla ayrıldı.
+
+Ham sohbetler, ekran görüntüleri ve ekler yüklenmedi.

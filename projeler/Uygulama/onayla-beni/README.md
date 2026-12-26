@@ -8,6 +8,7 @@ Kullanıcının anlattığı olayı gerçekten kullanan özgün bir karar/metin 
 ## Kaynaklar
 - [Kaynak indeksi](sources/chatgpt-export-source-index.md)
 - [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
 - [Proje geçmişi](PROJECT_HISTORY.md) · [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
 
 Kod, backend, ödeme entegrasyonu veya mağaza yayını kaynak sohbetlerde doğrulanmamıştır.
