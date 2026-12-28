@@ -39,7 +39,7 @@ Her kanonik proje klasöründe şu temel belgeler bulunmalıdır:
 - `TIMELINE_VE_KARARLAR.md`
 - `sources/DETAILED_SOURCE_SYNTHESIS.md`
 
-Güncel recursive Git ağacı doğrulamasında bu yedi dosyanın 56 proje klasörünün tamamında bulunması beklenen kontrol maddesidir. Kaynak içeriğinin ham transkriptle aynı şey olmadığı, her proje sentezinde ayrıca belirtilmelidir.
+Doğrulama sonucu: 56 projenin tamamında bu yedi dosyanın yedisi de mevcuttur; eksik standart belge sayısı 0'dır. Kaynak içeriğinin ham transkriptle aynı şey olmadığı, her proje sentezinde ayrıca belirtilmelidir.
 
 ## 5. Kaynak kapsamı ve ham veri sınırı
 Kaynak ZIP indeksi daha önce 83 proje/konu kümesi, 623 ham sohbet (524 Gemini, 99 ChatGPT) ve 5.797 mesaj bildirir. Bu kümelerin tümü bağımsız proje değildir; genel konu koleksiyonları ve tek seferlik sohbetler ayrı tutulmuştur.
