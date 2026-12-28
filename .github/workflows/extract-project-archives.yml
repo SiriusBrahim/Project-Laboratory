@@ -1,0 +1,49 @@
+name: Extract project archives (archive_v2)
+
+on:
+  push:
+    branches:
+      - archive_v2
+    paths:
+      - "25 uygulama.zip"
+      - "Yazarlik.zip"
+      - "diğer projeler.zip"
+      - ".github/workflows/extract-project-archives.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout archive_v2
+        uses: actions/checkout@v4
+        with:
+          ref: archive_v2
+
+      - name: Extract project files (exclude raw chat exports)
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p extracted
+          for archive in "25 uygulama.zip" "Yazarlik.zip" "diğer projeler.zip"; do
+            test -f "$archive"
+            name="${archive%.zip}"
+            mkdir -p "extracted/$name"
+            unzip -q "$archive" -d "extracted/$name"
+          done
+          # Raw conversation exports are not included in the artifact.
+          find extracted -type d \( -iname 'ham_sohbetler' -o -iname 'raw_chats' -o -iname 'raw-chats' -o -iname 'conversations' -o -iname 'chat_exports' \) -prune -exec rm -rf {} +
+          find extracted -type f \( -iname 'conversations-*.json' -o -iname '*raw_chat*.json' -o -iname '*raw-chat*.json' \) -delete
+          echo "Extracted files (raw chat exports excluded):"
+          find extracted -type f | sort
+
+      - name: Upload extracted project files
+        uses: actions/upload-artifact@v4
+        with:
+          name: archive-v2-extracted-project-files
+          path: extracted/
+          if-no-files-found: error
+          retention-days: 7
