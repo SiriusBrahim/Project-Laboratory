@@ -1,0 +1,115 @@
+// supabase/functions/news-collector/index.ts
+
+import { createClient } from "jsr:@supabase/supabase-js@2";
+
+// ==========================================
+// HABER KAYNAKLARI LİSTESİ (RSS & JSON)
+// ==========================================
+const NEWS_SOURCES = [
+  { name: 'Anadolu Ajansı', url: 'https://www.aa.com.tr/tr/rss/default?cat=guncel' },
+  { name: 'TRT Haber', url: 'https://www.trthaber.com/manset_articles.rss' },
+  { name: 'NTV', url: 'https://www.ntv.com.tr/gundem.rss' },
+  { name: 'Hürriyet', url: 'http://www.hurriyet.com.tr/rss/anasayfa' },
+  { name: 'Milliyet', url: 'http://www.milliyet.com.tr/rss/rssNew/gundemRss.xml' },
+  { name: 'Habertürk', url: 'https://www.haberturk.com/rss/manset.xml' },
+  { name: 'Sözcü', url: 'https://www.sozcu.com.tr/feeds-son-dakika' },
+  { name: 'Cumhuriyet', url: 'https://www.cumhuriyet.com.tr/rss/son_dakika.xml' },
+  { name: 'Sabah', url: 'https://www.sabah.com.tr/rss/gundem.xml' },
+  { name: 'En Son Haber', url: 'https://www.ensonhaber.com/rss/ensonhaber.xml' },
+  { name: 'BBC Türkçe', url: 'https://feeds.bbci.co.uk/turkce/rss.xml' },
+  { name: 'Webrazzi', url: 'https://webrazzi.com/feed/', category: 'Teknoloji' }, // Özel kategori
+  { name: 'ShiftDelete', url: 'https://shiftdelete.net/feed', category: 'Teknoloji' },
+  { name: 'Bigpara', url: 'https://bigpara.hurriyet.com.tr/rss/', category: 'Ekonomi' },
+  { name: 'Euronews TR', url: 'https://tr.euronews.com/rss?level=vertical&type=all' }
+];
+
+Deno.serve(async (req) => {
+  const supabase = createClient(
+    Deno.env.get("SUPABASE_URL")!,
+    Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!
+  );
+
+  let inserted = 0;
+
+  for (const source of SOURCES) {
+    try {
+      const res = await fetch(source.rss, {
+        headers: { "User-Agent": "Mozilla/5.0 (compatible; NewsBot/1.0)" }
+      });
+      const xml = await res.text();
+      const items = parseRSS(xml);
+
+      for (const item of items.slice(0, 10)) {
+        const articleRes = await fetch(item.link, {
+          headers: { "User-Agent": "Mozilla/5.0 (compatible; NewsBot/1.0)" }
+        });
+        const html = articleRes.ok ? await articleRes.text() : "";
+        const content = stripHtml(html);
+
+        const { error } = await supabase
+          .from("raw_news_queue")
+          .upsert({
+            source_url: item.link,
+            source_name: source.name,
+            title: item.title,
+            content: content.substring(0, 10000),
+            image_url: item.imageUrl || null,
+            status: 'pending'
+          }, { onConflict: 'source_url' });
+
+        if (!error) inserted++;
+      }
+    } catch (err) {
+      console.error(`${source.name} hatası:`, err.message);
+    }
+  }
+
+  return new Response(JSON.stringify({ 
+    success: true, 
+    inserted,
+    timestamp: new Date().toISOString()
+  }));
+});
+
+function parseRSS(xml: string): any[] {
+  const items = [];
+  const itemRegex = /<item>(.*?)<\/item>/gs;
+  const titleRegex = /<title>(.*?)<\/title>/;
+  const linkRegex = /<link>(.*?)<\/link>/;
+  
+  let match;
+  while ((match = itemRegex.exec(xml)) !== null) {
+    const content = match[1];
+    const title = titleRegex.exec(content)?.[1] || '';
+    const link = linkRegex.exec(content)?.[1] || '';
+    if (title && link) items.push({ title, link });
+  }
+  return items.slice(0, 10);
+}
+
+// news-collector/index.ts - stripHtml fonksiyonunu DEĞİŞTİR
+
+function stripHtml(html: string): string {
+  return html
+    // Script ve style tag'lerini kaldır (içerikleriyle birlikte)
+    .replace(/<script\b[^<]*(?:(?!<\/script>)<[^<]*)*<\/script>/gi, ' ')
+    .replace(/<style\b[^<]*(?:(?!<\/style>)<[^<]*)*<\/style>/gi, ' ')
+    // Navigasyon ve footer elementlerini kaldır
+    .replace(/<nav\b[^<]*(?:(?!<\/nav>)<[^<]*)*<\/nav>/gi, ' ')
+    .replace(/<footer\b[^<]*(?:(?!<\/footer>)<[^<]*)*<\/footer>/gi, ' ')
+    .replace(/<header\b[^<]*(?:(?!<\/header>)<[^<]*)*<\/header>/gi, ' ')
+    // HTML entity'leri decode et
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#x27;/g, "'")
+    .replace(/&#39;/g, "'")
+    .replace(/&#[0-9]+;/g, ' ') // Sayısal entity'ler
+    // Tüm HTML tag'lerini kaldır
+    .replace(/<[^>]+>/g, ' ')
+    // Fazla boşlukları temizle
+    .replace(/\s+/g, ' ')
+    .trim();
+}

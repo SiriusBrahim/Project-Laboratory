@@ -1,8 +1,27 @@
 # YouTube Film Tanıtım Shorts — Kaynak Sentezi
 
-- Kaynak: ChatGPT, 2025-01-22; 1 sohbet / 2 mesaj.
-- Kullanıcının talebi: YouTube'da film tanıtımıyla ilgili Shorts videoları oluşturmak için AI destekli program önerileri.
-- Asistanın önerileri kategorilere ayrılmıştır: video montajı, seslendirme/dublaj, görsel/sahne üretimi, altyazı/metin, fragman kurgusu, müzik/ses efektleri.
-- Örnek olarak Runway, Pictory, Canva, Premiere Pro, Descript, Play.ht, Murf, Kaiber, D-ID, Midjourney/DALL·E, Kapwing, Filmora, VEED, Epidemic Sound ve AIVA anılmıştır.
-- Bu araç adları 2025 tarihli asistan önerileridir; güncel fiyat, erişilebilirlik ve yetenekleri doğrulanmış değildir.
-- Kullanıcı belirli bir aracı seçmemiştir.
+## Kaynak kapsamı
+
+- Ham kaynaklar: 1 sohbet / 2 mesaj (Gemini 0, ChatGPT 1).
+- Her ham sohbet dosyası olduğu gibi `ham_sohbetler/` altında saklanır.
+
+## Kaynak listesi ve kapsam
+
+- 2025-01-22 [ChatGPT] `chatgpt_2025-01-22_yapay-zeka-video-araclar.md` — 2 mesaj — YouTube’da film tanıtım Shorts videoları üretmek için yapay zekâ araçları soruldu; bu ayrı bir içerik fikridir, AI Whispers kanalıyla özdeş olduğu kanıtlanmamıştır.
+
+## Sınırlar
+
+Bu sentez sohbet başlıkları ve ilk kullanıcı taleplerinden çıkarılmıştır. Sohbetlerdeki ekler dışa aktarımda yoksa ek içeriği hakkında çıkarım yapılmamıştır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Güncel Harici Kaynak Durumu
+
+- Doğrulanmış harici kaynak sayısı: 0.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

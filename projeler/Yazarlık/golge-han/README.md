@@ -1,16 +1,32 @@
-# Gölge Han / 313
+# Gölge Han: 313
 
-Gotik/psikolojik korku romanı. Gölge Han'ın 313 numaralı odası kayıpları, ihmali ve suçluluğu farklı dönemlerden toplayan zamansız bir döngüdür. Ana anlatıcı Emine Yersiz, kayıp kardeşi Ece'nin izini sürerken otelin hafızasına çekilir. Kapak için kullanıcı AI WHISHPERS yazar adını ve 313 başlığını gündeme getirdi; son baskı dosyası doğrulanmadı.
+- Kategori: Yazarlik
+- Ham konuşma dosyası: 11 (6 ChatGPT, 5 Gemini; `ham_sohbetler/`)
+- Kapsam: Gölge Han / 313 numaralı oda romanı ve bunun tanıtım, kapak ve bölüm editörlüğü konuşmaları.
 
 ## Belgeler
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
-- [Proje geçmişi](PROJECT_HISTORY.md)
-- [Mevcut durum](CURRENT_STATUS.md)
-- [Kararlar](DECISIONS.md)
-- [Sonraki adımlar](NEXT_STEPS.md)
-- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
 
-## Gemini + ChatGPT dışa aktarımı
-- Kaynak sohbet: **11** (Gemini 5, ChatGPT 6); **417 mesaj**.
-- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
-- Kaynaklar 313 Numaralı Oda kısa korku metninden roman bölümlerine, kapak/tanıtım ve 2026 Kasım editoryal değerlendirmesine uzanır.
+- `CURRENT_STATUS.md` — Sohbetlerde doğrudan doğrulanabilen son çalışma durumu.
+- `DECISIONS.md` — Desteklenen kararlar, değişen tercihler ve açık sorular.
+- `NEXT_STEPS.md` — Henüz yanıtı veya doğrulaması olmayan işler.
+- `PROJECT_HISTORY.md` — Kaynak dosyaların kronolojik özeti.
+- `TIMELINE_VE_KARARLAR.md` — Kaynak/dosya bazlı zaman çizelgesi, karar yaşam döngüsü ve kaynaklar arası tutarlılık.
+- `ham_sohbetler/` — Ham kayıtlar; değiştirilmemiştir.
+
+## Kapsam notu
+
+Bu notlar yalnızca listelenen ham konuşmalara dayanır. Başka klasörlerdeki kayıtlar, içeriği doğrudan Gölge Han'a ait olduğu açıkça görülen durumlar dışında bu projenin karar kanıtı sayılmamıştır. Sohbetlerdeki Canvas oluşturma veya yayımlama bildirimleri bağımsız olarak doğrulanmış dosya ya da yayın durumu anlamına gelmez.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `5`, ChatGPT `6`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **5**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

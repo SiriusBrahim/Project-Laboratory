@@ -1,8 +1,18 @@
-# Spotify Playlist Scraper — Proje Geçmişi
+# Spotify Playlist Scraper - Proje Geçmişi
 
-- **2026-03-08:** Spotify playlist verilerini çıkaran bookmark uygulaması isteği; Web API, Premium/Client ID, embed ve public playlist erişimi tartışıldı.
-- **2026-03-08–09:** Bookmarklet/DOM kaydırma ile playlist'in tüm parçalarını tarama; 7.277 parça hedefi, eksik metadata, JSON kayıt/duplicate ve Excel dışa aktarma sorunları.
-- **2026-03-10–11:** yt-dlp/FFmpeg indirme denemeleri; batch dosyası, Deno runtime, Türkçe karakterler, mevcut dosyayı atlama ve başarısız indirme raporu talepleri.
-- **2026-03-11:** Kullanıcı bazı denemelerde 1.309 şarkının indirildiğini bildirdi; bunun tam ve doğrulanmış liste olduğu kanıtlanmadı.
+## Sohbet kronolojisi
 
-Kaynak 2 Gemini sohbetidir; farklı denemelerdeki sayılar birbirinin yerine geçen kesin sonuçlar değildir.
+- 2026-03-08 - 2026-03-08_gemini-kullanildi-uygulamalari.md - 7 mesaj
+- 2026-03-08 - 2026-03-08_spotify-sarki-yeni.md - 63 mesaj
+
+## Kaynak sınırı
+
+Bu kronoloji ham sohbet dosyalarının tarih ve mesaj metadata'sına dayanır.
+Bir konuşmada geçen bildirimler güncel canlı sistem durumu olarak kabul edilmemelidir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

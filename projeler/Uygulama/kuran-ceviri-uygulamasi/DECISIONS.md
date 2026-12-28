@@ -1,9 +1,18 @@
-# Kur’an Çeviri Uygulaması — Kararlar
+# Kur’an Çeviri Uygulaması - Kararlar
 
-## Kullanıcının açıkça belirttiği tercihler
-- İlk hedef kişisel kullanım; herkese açık gelişmiş sürüm sonraki olasılıktır.
-- Onaylanan cümle çevirileri sure bazlı dosyaya otomatik kaydedilmeli ve düzenlemede ilgili dosya güncellenmelidir.
-- Kelime başına birden çok Türkçe anlam tutulmalı ve kullanıcı seçimi mümkün olmalıdır.
+## Doğrulanmış kararlar
 
-## Karar olmayan öneriler
-Corpus Coranicum/dijital sözlüklerden veri alma, kök/vezin tablosu, PostgreSQL/SQLite, Python/FastAPI, React, kısa surelerle MVP ve meal karşılaştırma alanı asistan önerileridir; kullanıcı tarafından kesinleştirilmiş değildir.
+- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
+- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
+
+## Belirtilmemiş / Açık soru
+
+- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
+- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

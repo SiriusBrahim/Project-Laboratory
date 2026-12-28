@@ -1,18 +1,20 @@
-# Sirius Enterprise Nexus — Sonraki Adımlar
+# SiriusAi Marka/Logo ve Sirius Enterprise Nexus — Kaynakta açık kalanlar
 
-1. İş alanlarını (bounded contexts) ve her birinin sahip olduğu veri/iş kurallarını tanımla.
-2. Güvenlik ve arıza senaryolarını tehdit modeli + failure-mode analiziyle çıkar; her modül için failure domain belirle.
-3. V1 modüler monolit için minimum deployable architecture, API sözleşmeleri ve modül sınırlarını çiz.
-4. V1'den V2'ye geçiş kriterlerini belirle: trafik, ekip bağımsızlığı, izolasyon ihtiyacı, operasyon maliyeti.
-5. Kimlik/erişim, secret yönetimi, audit log, ağ segmentasyonu ve zero-trust gereksinimlerini somutlaştır.
-6. Veri yedekliliği için RPO/RTO, restore testleri, multi-region ve air-gap senaryolarını tasarla.
-7. Observability için SLI/SLO, log/metric/trace, alert ve incident runbook tanımla.
-8. Teknoloji seçimini bu gereksinimlerden sonra yap; öneri listesini doğrudan stack kararı olarak kabul etme.
+## Kaynakta açık kalanlar
+- SiriusAi logosunun nihai geometrisi, renkleri ve onaylanmış görsel çıktısı belirtilmedi (2026-04-06; `2026-04-06_biraz-yildiz-isik.md`, `2026-04-06_yapay-siriusai-modern.md`).
+- SEN’in gerçek ürün kapsamı, V1 özellikleri ve kesin teknoloji/bulut seçimi netleşmedi (2026-04-26; `chatgpt_2026-04-26_sen-moduler-sistem-gelistirmesi.md`).
+- AWS/Azure diyagramları talep/öneri seviyesinde; kaynak oluşturma veya çalışan sistem kanıtı yok.
 
-## 2026-12-24 kaynak denetimi — aşamalı mimari kabul ölçütü
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-1. V1 için modüler monolitin bounded context, modül içi veri sahipliği ve sözleşmelerini tanımla; V2 mikroservislere geçişi peşinen zorunlu kılma.
-2. Her modül için arıza alanı, bağımlılık zinciri, kimlik/secret sınırı, kuyruk/backpressure ve degrade-mode davranışını tanımla.
-3. V2'ye geçişi trafik, ekip bağımsızlığı, izolasyon ihtiyacı ve operasyon maliyeti ölçütlerine bağla.
-4. RTO/RPO, SLI/SLO, restore tatbikatı ve olay müdahale runbook'u belirlemeden “self-healing”, “air-gap” veya “asla çökmez” iddialarını kabul etme.
-5. V3 Control Plane, digital twin ve AI orchestrator gibi ileri bileşenleri ancak V1/V2 gereksinimleri ve işletim kapasitesi doğrulandıktan sonra değerlendir.
+- Ham sohbet kaynakları: Gemini `2`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

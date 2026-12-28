@@ -1,9 +1,18 @@
 # Soma / Pentomino Fiziksel Bulmacası — Kararlar
 
-## Kullanıcı tarafından belirtilenler
-- Fiziksel Tetris'in satır temizleme/şekil parçalama zorluğu pratik engel olarak görülmüştür.
-- Soma Küpü daha uygulanabilir alternatif olarak değerlendirilmiştir.
-- Pentomino ile küp oluşturma ve alternatif görev şekilleri içeren kartlar fikri kullanıcı tarafından belirtilmiştir.
+## Kullanıcının açıkça belirttiği karar ve tercihler
 
-## Açık noktalar
-Parça geometrisi, Soma/Pentomino setlerinin nasıl birleştirileceği, üretim malzemesi, ölçüler, zorluk kademeleri ve fiziksel prototip henüz kararlaştırılmamıştır. Asistanın üretim/malzeme önerileri nihai karar değildir.
+- Fiziksel Tetris yerine Soma/Pentomino birleşimini araştırmak kullanıcı önerisidir.
+- Küp ve görev kartları olası oyun biçimleridir; nihai kurallar değildir.
+
+## Açık sorular
+
+- Parça seti, yaş grubu, kazanma koşulları, malzeme ve üretim yöntemi belirtilmemiştir.
+- Fiziksel prototip veya test yoktur.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

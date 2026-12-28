@@ -1,30 +1,17 @@
-# Onayla Beni / ApproveMe — Mevcut Durum
+# Yürüyüş Ödülü ve OnaylaBeni Fikirleri — Mevcut Durum
 
-**Durum: Ürün fikri ve tasarım/strateji aşaması.** Kaynak sohbette uygulama kodu, backend, ödeme entegrasyonu, çalışan AI servisi, sertifika üretim motoru veya yayın kanıtı yok.
+2026-07-15’te kullanıcı yürüyüşe dayalı ödül ve gelir fikrini sordu; gelir/token önerileri asistan tarafından verildi. 2026-10-12’de kullanıcı ayrı bir onaylanma uygulaması fikrini, her onay için cüzi ücret almayı ve koddan önce yapıyı detaylandırmayı istedi. Kod, kesin fiyat, ödeme entegrasyonu veya kullanıcı testi kanıtı yoktur. Kaynak: `2026-07-15_puan-sistemin-sadece.md` (2026-07-15); `2026-10-12_onay-kullanici-kullanicinin.md` (2026-10-12); `chatgpt_2026-10-12_onayla-beni-uygulama.md` (2026-10-12).
 
-## Ürün akışı (önerilen)
-1. Kullanıcı olayını metinle veya sesle anlatır.
-2. Onay modu ve çıktı biçimini seçer.
-3. AI olayı anladığını kısa bir ön izlemeyle gösterir.
-4. Kredi/ödeme onayı alınır.
-5. AI yapılandırılmış sonuç üretir.
-6. Şablon motoru sertifika/PNG oluşturur.
-7. Kullanıcı paylaşır veya arşivine kaydeder.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-## Kaynaklarda önerilen modlar
-Büyük Haklılık Mahkemesi, Ego Takviye Ünitesi, Sarkazm Bakanlığı, İç Sesim Yanımda, Efsane Modu. İlk sürüm için ilk üç mod önerilmiştir; bu öneri kesin kullanıcı kararı değildir.
+- Ham sohbet kaynakları: Gemini `2`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Önerilen teknik/iş modeli
-Sunucu tarafı AI anahtarları ve kredi muhasebesi; idempotent işlem kimliği, başarısız üretimde kredi iadesi; yapılandırılmış AI çıktısından yerel/şablon tabanlı sertifika üretimi; tekli ve paket kredi satışı; aboneliği tekrar kullanım kanıtlanana kadar erteleme.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## Doğrulama sınırı
-Teknoloji seçimi, mağaza fiyatları, gerçek AI maliyeti, dönüşüm oranı, retention ve KVKK uyumluluğu test edilmemiştir.
-
-## Güvenlik ve güven sınırı
-Ürünün mizahi onay üretmesi, kullanıcının anlattığı her davranışı onaylaması anlamına gelmemelidir. Şiddet, tehdit, takip, kendine/başkasına zarar veya ciddi kriz içeren girdiler için güvenli yanıt/ret yönlendirmesi gerekir. Sertifikalar açıkça kurgu/eğlence ürünü olarak işaretlenmeli; gerçek mahkeme, devlet kurumu veya profesyonel psikolojik değerlendirme izlenimi vermemelidir. Özel anlatıların saklanması ve AI sağlayıcısına aktarılması henüz karara bağlanmamıştır.
-
-## 2026-12-24 kaynak denetimi — ürün kararlarının ayrımı
-
-Kaynak sohbet `6accbd9c-05f8-83eb-871e-32f30a16454d` (2026-10-12) beş metin içeren mesaj düğümüyle temsil edilir. Kullanıcının çekirdek fikri; gündelik olay/karar/başarı anlatımından kişiselleştirilmiş mizahi veya övgülü çıktı ve paylaşılabilir sertifika üretimidir. İlk konseptte ücretsiz başlangıç kredisi ve mikro ödeme düşüncesi geçer; fiyat, kredi miktarı veya ticari modelin nihai kararı verilmiş değildir.
-
-Beş onay modu, ilk sürümde üç mod, abonelikten kaçınma ve kredi muhasebesi gibi ayrıntılar asistanın ürün stratejisi önerileridir. Bunlar kullanıcı tarafından seçilmiş/uygulanmış özellikler olarak okunmamalıdır.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

@@ -1,24 +1,38 @@
-# AI Yazar Stüdyosu — Mevcut Durum
+# AI Yazar Uygulaması / AI Yazar ve Anlatı Mimarisi Uygulaması / Dilekçe Stüdyosu AI / Kişisel Sohbet Botu / Kodlama İçin Yapay Zekâ Tarayıcısı / Literary OS - AI Yazar Stüdyosu / Ollama ve Yerel Yapay Zekâ - Mevcut Durum
 
-## Ürün durumu
-- Ürün vizyonu ve fikstür/pipeline gereksinimleri ayrıntılı olarak tanımlanmıştır.
-- Kaynak export'ta birden fazla HTML/React prototipi, Electron/Node masaüstü iskeleti ve Kotlin Android port talebi vardır.
-- 2026-06-08 itibarıyla kullanıcı önce tüm sistemi değil, iskeleti parça parça şekillendirmek istedi.
-- Kaynak export, tüm fikstürlerin çalışan ve bütünleşik bir uygulamada tamamlandığını kanıtlamaz.
+## Kaynaklardan görülen durum
 
-## Güncel çalışma bağlamı
-ChatGPT'nin mevcut proje bağlamında uygulama ai-yazar-unified adıyla yerel PyQt6 projesi olarak tanımlanmıştır; JSON/JSONL tabanlı kayıt, autosave, geçmiş/undo ve fixture-first iskelet yaklaşımı öne çıkar. Bu bilgi kaynak export'un Electron/Node prototipinden ayrıdır ve güncel depo/çalışma ağacı incelenerek doğrulanmalıdır.
+- Sohbet arşivinde bu bağlamda 23 konuşma bulunmuştur.
+- Konuşmaların somut proje kararları ve raporlanan durumları ham sohbetlerde korunmuştur.
 
-## Güvenlik notu
-2026-06-04 kaynak konuşmasında paylaşılan prototip HTML/JS kodunda Mistral API anahtarı sabit metin olarak yer alıyordu. Anahtarın halen geçerli olup olmadığı bilinmiyor. Geçerliyse iptal edilip yenilenmeli; anahtarlar kaynak koduna veya proje arşivine yazılmamalı, yerel secret/env yapılandırmasında tutulmalıdır.
+## Öne çıkan kullanıcı taleplerinden örnekler
 
-## Doğrulanmamış noktalar
-- Güncel PyQt6 çalışma ağacının tam fixture listesi ve her fixture'ın uygulama durumu.
-- JSON/JSONL şemasının güncel sürümü ve migration davranışı.
-- AI sağlayıcılarının gerçek API erişimi, kota ve fallback akışları.
-- Autosave, undo/redo, revision-output ilişkilerinin test kapsamı.
-- TTS modülünün ve Voice Passport kaydının uygulanma durumu.
+- burada api key hatası alıyorum bunun sebebi nedir ve düzeltebilir misin?
+- ekteki dosya ai yazar uygulamasının taslak versiyonları. bana kod yazma. sadece uygulamanın tüm versiyonlarını birleştirip bir pipline yapmanı istiyorum. yani bana çıktıyı en profesyonel sağlayan bir uygulama atölyesi istiyorum.
+- ai yazar uygulamasının kod harici alt başlıklarının görselleştirilmesi için aşağıdaki yapıyı düşünüyorum. önerilerinle iyileştirir misin? # 01. Taslak Giriş – Pencere Tasarımı Aşağıda, **Taslak Giriş** fikstürünün her bir alt başlığının kullanıcı arayüzünde nasıl görüneceğini, hangi bileşenlerden oluşacağını görselleştiren metinsel bir tasarım bulacaksınız. Kod veya teknik tanım yok, sadece görsel düzen. --- ## 01.01 Yeni Taslak Oluştur **Pencere öğesi:** Üst araç çubuğunda bir **buton** - Buton
+- aşağıdaki pipeline 'a sahip. ana başlıkların fikstür şeklinde solda göründüğü ve açılış birin fikstürün göründüğü uygulama görseli oluştur. --- # AI Yazar Uygulaması – Tam Pipeline Tasarımı (Başlık Hiyerarşisi) ## 01. Taslak Giriş - 01.01 Yeni Taslak Oluştur - 01.02 Taslak Türü Seçimi - 01.03 Ham Girdi Alanı - 01.04 Yardımcı Girdi Alanları - 01.05 Dosya / Metin İçe Aktarma - 01.06 İlk Temizleme - 01.07 AI Ön Okuma - 01.08 Taslak Sınıflandırma - 01.09 Taslak Çekirdeği Oluşturma - 01.10 Eksik Bilg
+- Büyük Birleşik Uygulama Planı V3.5 adlı Gemini Canvas oluşturuldu
+- planı canvasa ekle. ekran görüntülerinki alanlar içinde iyileştirme tavsiyelerini plana entegre et
+- Kullanıldı: Gemini Uygulamaları
+- _(Boş kullanıcı mesajı)_
+- Benim Bir klonum gibi olan sohbet botu nasıl oluşturabilirim.
+- Bana çok basit bir tarayıcı uygulaması lazım. Gemini ve chatgpt yapay zekalarını api gerektirmeden hesabımla tarayıcı üzerinden buluşturacağız. Mobilden veya bilgisayardan kullanılabilir basit bir uygulama nasıl yapabilirim
 
-## Proje sürekliliği notu — Voice Passport
+## Belirtilmemiş / Açık soru
 
-Proje bağlamında kullanıcı tarafından korunması istenen TTS ses sürekliliği gereksinimi: karakter/ses çıktılarında sağlayıcı ve ses kimliği kaybolmamalı. Planlanan Voice Passport alanları `voice_provider_id`, `voice_id` veya seed hash'i ve SSML/prosody yapılandırmasını kapsar. Bu gereksinimin uygulandığına dair mevcut export kaynaklarında veya bu arşiv denetiminde kod kanıtı yoktur; uygulanmamış/ doğrulanmamış gereksinim olarak tutulmalıdır.
+- Güncel kod, derleme veya canlı sistem durumu bağımsız olarak doğrulanmamıştır.
+- Sohbetlerde tamamlandı olarak belirtilmeyen işler doğrulanmış tamamlanmış iş sayılmamıştır.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `23`, ChatGPT `7`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **4**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

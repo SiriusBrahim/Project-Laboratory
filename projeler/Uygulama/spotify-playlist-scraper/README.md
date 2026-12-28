@@ -1,20 +1,30 @@
-# Spotify Playlist Scraper / Bookmark ve Medya Dışa Aktarma Araçları
+# Spotify Playlist Scraper
 
-Spotify çalma listelerinden parça adı/sanatçı verisi çıkarmak, yer işareti oluşturmak ve dışa aktarmak için başlatılan; daha sonra tarayıcı otomasyonu ve yt-dlp tabanlı medya indirme denemelerine genişleyen araç çalışması.
+- Kategori: Uygulama
+- Depo durumu: Yeni
+- Ham sohbet sayısı: 2
 
-## Kaynakta görülen ana aşamalar
-- Spotify Web API ve Premium/Developer hesabı kısıtları üzerine tartışma.
-- Public playlist embed/DOM tarama ve bookmarklet ile kaydırmalı listeleri okuma denemeleri.
-- JSON/Excel dışa aktarma, duplicate/eksik kayıt ve liste sonuna kadar tarama sorunları.
-- Daha sonra yt-dlp/FFmpeg ile indirme yardımcı akışı; Türkçe karakterli dosya adları, hata kaydı, mevcut dosyayı atlama ve indirme başarısı üzerinde yinelemeler.
+## Kapsam
 
-## Belgeler
-- [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
-- [Proje geçmişi](PROJECT_HISTORY.md) · [Kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [Gemini + ChatGPT kaynak referansı](sources/gemini-chatgpt-export-reference.md)
+Bu klasör, Gemini sohbet geçmişinde Spotify Playlist Scraper bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
 
-**Kanıt sınırı:** Tarama/indirme sayıları sohbet içindeki kullanıcı bildirimleridir; güncel Spotify erişimi, yasal kullanım koşulları veya dosyaların doğruluğu bağımsız doğrulanmamıştır.
+## Sonuçların kapsam sınırı
 
-## Zaman çizelgesi
+- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
+- Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
+- Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
 
-[Kaynaklara dayalı zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md).
+## Arşiv belgeleri
+
+- Mevcut durum: CURRENT_STATUS.md
+- Kararlar: DECISIONS.md
+- Sonraki adımlar: NEXT_STEPS.md
+- Proje geçmişi: PROJECT_HISTORY.md
+- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

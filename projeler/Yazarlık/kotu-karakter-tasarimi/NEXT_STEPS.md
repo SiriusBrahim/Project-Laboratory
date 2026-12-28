@@ -1,7 +1,15 @@
-# Kötü Karakter Tasarımı — Teyit Gerekenler
+# Kötü Karakter Tasarımı — Teyit gerekenler
 
-1. Karakterin yer alacağı eser/evreni belirle.
-2. Asistanın oluşturduğu Magnus Vex taslağının kullanılmasını isteyip istemediğini teyit et.
-3. Motivasyon, sınırlar, zayıflıklar ve karşı karakteri kullanıcı kararlarıyla yeniden tasarla.
+Aşağıdakiler öneridir; tamamlanmış iş veya kullanıcı taahhüdü değildir.
 
-Bunlar öneridir; tamamlanmış iş değildir.
+1. Karakterin yer alacağı türü, hedefini, motivasyonunu ve çatışmasını belirle.
+2. Kullanıcının seçmediği asistan fikirlerini kanon sayma.
+
+- Yeni kararlar alınırsa tarih ve ham kaynakla kaydedilmelidir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

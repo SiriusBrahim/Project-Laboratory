@@ -1,24 +1,32 @@
-# İZ GAME — Mevcut Durum
+# İz Game Labirent Oyunu - Mevcut Durum
 
-**Durum: Konsept/tasarım aşaması.** Kaynak sohbet yalnızca planlama ve tasarım konuşması içeriyor; kodlama, oyun motoru projesi, prototip, build, test veya mağaza yayını kanıtı yok.
+## Kaynaklardan görülen durum
 
-## Son geçerli oyun modeli
-- 2D planlı labirent, oyuncuya 2.5D/raycast perspektifinden sunulur.
-- Duvarlar ve engeller ana ekranda görünür.
-- Mini map'te labirent geometrisi/duvarlar görünmez.
-- Mini map yalnızca oyuncu yönünü ve kısa, kuyruk benzeri geçmiş rota izini gösterir.
-- İz kuyruğu kısa ve geçicidir; tam harita yerine geçmez.
+- Sohbet arşivinde bu bağlamda 4 konuşma bulunmuştur.
+- Konuşmaların somut proje kararları ve raporlanan durumları ham sohbetlerde korunmuştur.
 
-## Açık belirsizlikler
-- IZ: Sıfır Noktası'nın hikâyesel mekanikleri (Düzelticiler, hafıza yazma/silme, yankı kopyaları, çoklu finaller) ile daha yalın labirent/mini map talebinin nasıl birleştirileceği kesinleştirilmemiştir.
-- Hedef platformlar, oyun motoru, bölüm sayısı, oyun süresi, fiyatlandırma ve teknik gereksinimler nihai olarak seçilmemiştir.
-- Hareketin grid tabanlı mı serbest mi olacağı konuşulmuş; serbest hareket + ağır momentum asistan önerisi olarak kalmıştır.
+## Öne çıkan kullanıcı taleplerinden örnekler
 
-## Prototip kabul sınırı
-Henüz ölçülebilir prototip kabulü yoktur. İlk doğrulama; ana sahnede duvarların görünmesi, mini map'te hiçbir labirent geometrisinin çizilmemesi ve yalnızca yön oku + sınırlı geçmiş izinin gösterilmesi koşullarını birlikte karşılamalıdır. Bu üç davranış doğrulanmadan geniş hikâye/mekanik paketi tamamlanmış kabul edilmemelidir.
+- yeni bir mobil android oyun tasarlıyorum. ekte projenin konsept tasarımı planı var. bu planı geliştirir misin? tüm güncellenmiş tüm planı detaylandırır mısın?
+- yeni tavsiyelerle şekillenmiş oyun yapısı. ancak hala istediğim gibi değil. duvarların sınırları net değil. oyuncu sürekli aynı alana kısılmış gibi hissediyor. duvarlarda belirgin desenler ile oyuncuya yardımcı olabilir miyiz
+- köklü değişiklikler istemiyorum. sadece analiz et dosyaları. hatalı yerleri düzeltme önerisinde bulun. ana menü tasarımı çok sıkışık duruyor. herşey üst üste binmiş gibi görünüyor. burayı düzeltelim. ana menü tuşlarını sola reklam alanıyla çakışmayacak şekilde yerleştirelim. ana menüdeki ücretsiz çapa butonunu sağa destek ol butonu üzerine yerleştirelim. ayrıca ayarlar bölümünde de iyileştirme yapmak lazım. ses ayar değişikleri + ve - butonlarıyla ve ses barının üzerindeki seviye noktasının kayd
+- iz game labirent oyunun ekran görüntüsünden sorunu tespit edebilir ve çözüm önerisi sunabilir misin?
 
-## 2026-12-24 kaynak kapsamı ve karar önceliği
+## Belirtilmemiş / Açık soru
 
-Kaynak sohbet `6a11d089-5f2c-83eb-b00a-032cd5a6eec8` (2026-05-23) dışa aktarımında 51 metin içeren mesaj düğümüyle temsil edilir. İlk mesajda mevcut konsept dosyasına atıf vardır; dosyanın içeriği dışa aktarım metninde görünmediğinden bu ekin ayrıntıları doğrulanmış kabul edilmemelidir.
+- Güncel kod, derleme veya canlı sistem durumu bağımsız olarak doğrulanmamıştır.
+- Sohbetlerde tamamlandı olarak belirtilmeyen işler doğrulanmış tamamlanmış iş sayılmamıştır.
 
-Bu denetimde karar önceliği yeniden netleştirildi: kullanıcının son düzeltmesi olan **ana sahnede görünür duvarlar, mini map'te duvar/harita geometrisi olmaması ve yalnızca kısa yön/geçmiş izi gösterilmesi** önceki “görünmez labirent” yaklaşımından üstündür. IZ: Sıfır Noktası anlatısı, Düzelticiler, hafıza enerjisi, yankı kopyaları ve çoklu finaller asistan önerisi statüsündedir.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `4`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **54**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

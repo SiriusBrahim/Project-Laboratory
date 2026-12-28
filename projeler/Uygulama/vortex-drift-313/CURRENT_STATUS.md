@@ -1,30 +1,16 @@
-# Vortex Drift 313 — Mevcut Durum
+# Vortex Drift: 313 — Mevcut Durum
 
-**Aşama:** Oyun tasarım dokümanı ve görsel konsept geliştirme. Çalışan oyun, kaynak kodu, Android build veya oynanabilir prototip bu arşivde doğrulanmadı.
+- 2026-05-10: Eski el konsolu araba oyunlarından esinlenen 2D aksiyon fikri (Gemini, 8 mesaj); kullanıcı bunu Vortex Drift'in ilk fikri olarak ilişkilendirdi.
+- 2026-05-23: Android oyun yapım planı ve menü metni talebi (ChatGPT, 9 mesaj); dış taslakların bir bölümü mevcut değil.
+- 2026-09-18: Üstten görünümlü futuristik motosiklet görseli isteği (Gemini ve ChatGPT, 7 mesaj).
 
-## Ana oyun tasarım sohbeti (2026-05-23)
-- 2D Android arcade / endless-flow oyunu olarak tarif edilmiştir.
-- Temel vaat: güvenli sürüşten çok kontrollü risk alarak flow state oluşturmak.
-- Ana döngü: run başlat → risk al → near miss → combo → hız/müzik/VFX yoğunluğu artışı → zincir bozulursa run biter.
-- Faz/renk değişimi, ritim penceresi, enerji ve ileride Flow Director gibi sistemler tasarım katmanlarıdır.
-- Ana menü için RUN BAŞLAT, GARAJ, LEADERBOARD, GÖREVLER, MAĞAZA ve AYARLAR başlıkları önerilmiştir.
+Toplam: Gemini 2, ChatGPT 2; 4 sohbet / 24 mesaj. Sohbetlerde kod, çalışan build, test veya yayımlama kanıtı yoktur. Asistan önerileri kullanıcı kararı sayılmaz.
 
-## Ek araç konsepti sohbeti (2026-09-18)
-Kullanıcı bir oyun için **üstten görünüşlü fütüristik motosiklet** tasarlanmasını istedi. Bu kaynak, Vortex Drift araç tasarımı için fikir girdisi olarak indekslenmiştir.
-- Ekli 147764.jpg dosyası dışa aktarım kaydında 1080×2316 JPEG olarak listelenir.
-- Görselin içeriği bu arşiv güncellemesinde incelenmedi.
-- Motosikletin silueti, renkleri, malzemesi, motor/tekerlek düzeni, animasyonu, hitbox ölçüsü veya oyuna eklenip eklenmediği doğrulanmış değildir.
+AKK Gemini ham sohbeti Antarktika Keşif Karakolu projesine taşınmıştır. `birlesik_kaynaklar/onceki-vortex-drift-313/` altındaki önceki birleştirilmiş snapshot tarihsel kayıt olarak korunur; aktif proje kaynaklarına dahil değildir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Teknoloji ve uygulama durumu
-Godot 4 + GDScript, Android portrait, 60 FPS, Android 8+, tek parmak/swipe/tap ve leaderboard entegrasyonları kaynakta önerilen seçeneklerdir; uygulanmış teknoloji veya test sonucu olarak kabul edilmemelidir. Menüde 3D hissi veren neon otoyol görseli, 3D oynanış kararı anlamına gelmez.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## Açık işler
-- Güncel repo, build ve taslak PDF'leri karşılaştırılmalı.
-- Core loop ve kontrol hissi oynanabilir prototiple doğrulanmalı.
-- Motosiklet konsepti erişilebilir olduğunda incelenmeli; üstten görünüşte okunabilir siluet, yön, ölçek ve çarpışma alanı belirlenmeli.
-- Araç görseli ile oyun içi kamera, hız, engel ölçeği ve hitbox arasında tutarlılık kurulmalı.
-- Near-miss, combo, faz/renk ve zorluk eğrisi sayısallaştırılmalı.
-- Menü akışı, kayıt, performans ve leaderboard kararları test edilmeli.
-
-## Kanıt sınırı
-İki kaynak sohbetin kapsamı farklıdır: Mayıs sohbeti oyun tasarımı/menü planını, Eylül sohbeti ise üstten görünüşlü motosiklet tasarımı talebini içerir. Eylül ek görseli burada görsel olarak incelenmedi; bu nedenle görünüş ayrıntıları hakkında çıkarım yapılmamıştır.
+- Dış kaynak dosyası sayısı: **5**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

@@ -1,17 +1,25 @@
-# Kararlar — Kromatik Sudoku
+# Mermer Ritim Oyunu / Piramit Sudoku Oyunu - Kararlar
 
-## Kullanıcı kararları
-- Klasik kare Sudoku yerine piramit/üçgen geometri.
-- 36 hücreli tasarımda dört büyük üçgen tek mega üçgen oluşturur; altta üç, üstte bir.
-- Her büyük üçgen 9 küçük hücre; toplam 36 aktif hücre; pasif hücre yok.
-- A üst, B alt-sol, C alt-sağ, D alt-orta ters yönlü.
-- Sayı havuzu 1–9; tekrar kısıtları tüm tahta değil tanımlı yüz/hat/bölge bazında.
-- Önce iş planı ve geometri; geometri kilitlenmeden kod/puzzle üretimi değil.
-- Daha sonraki altyapı talebi: PNG yerine programatik hücre verisi ve Python terminal görünümü.
+## Doğrulanmış kararlar
 
-## Ayrı tasarım sürümleri
-1. 45 hücreli 9 katmanlı ilk GDD.
-2. 36 aktif hücreli dört üçgen mega üçgen.
-3. 405 yüzey hücreli kare taban + dört üçgen yüz açınımı.
+- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
+- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
 
-Bunlar aynı topoloji değildir. Nihai oyun modeli ve 2D/3D ilişki açık karara ihtiyaç duyar.
+## Belirtilmemiş / Açık soru
+
+- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
+- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `5`, ChatGPT `5`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **7**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

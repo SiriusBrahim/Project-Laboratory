@@ -1,24 +1,18 @@
 # Ayna Hikâyesi — Mevcut Durum
 
-**Aşama:** Tek paragraf çekirdek fikir ve ilk konsept taslağı. Tam hikâye, senaryo veya roman yapısı yoktur.
+## Ham sohbetlerden doğrulananlar
 
-## Kullanıcı tarafından tanımlanan unsurlar
-- Adam bulutların üzerinde dev bir aynanın karşısında uyanır.
-- Öncesini, kimliğini veya oraya nasıl geldiğini hatırlamaz.
-- Uyanış, sanki hayata ilk kez gözlerini açması gibidir.
-- Aynadaki silüet kendisine benzer fakat farklıdır.
-- Yansımanın Tanrı'nın adamın suretindeki yansıması olduğu ortaya çıkar.
-- Hikâye Adam-Tanrı diyaloglarıyla gelişir.
-- *The Man from Earth* benzeri ikili diyalog formu örnek alınır.
-- Melekler ve şeytan hikâyeye dahil edilebilir.
+- Aynadaki Tanrı/Yaratıcı ile diyalog fikrinin yanına kullanıcı isteğiyle Matrix simülasyonu, yaratılış evreleri ve özgürlük/sorumluluk sohbetleri arşivlendi. Bu gruplama yeni unsurların tamamının hikâye kanonu olduğunu göstermez.
+- Kaynak toplamı: Gemini 1, ChatGPT 5; 6 sohbet / 23 mesaj.
 
-## Asistan tarafından önerilen fakat seçilmemiş unsurlar
-- Adamın insanlığı temsil etmesi.
-- Ayna'nın evreni/geçmişi/ihtimalleri göstermesi.
-- Meleklerin düzeni, şeytanın özgür iradeyi temsil etmesi.
-- Tanrı'nın insanı yalnızlığını anlamak için yaratması.
-- Adamın ilk insan olmaması ve önceki ziyaretçilerin bulunması.
-- Döngü, Tanrı'nın ölümü veya insanın Tanrı olması finalleri.
+## Belirtilmemiş / açık sorular
 
-## Açık noktalar
-Adamın kimliği ve temsil düzeyi, Tanrı'nın konuşma biçimi, teolojik yaklaşım, melek/şeytanın rolü, ayna kuralları, dramatik hedef, olayların gerçekliği ve final belirlenmemiştir.
+- Hangi fikirlerin nihai eser/proje kapsamına gireceği yalnızca ham sohbetlerden kesinleşmiyor.
+- Asistan önerileri kullanıcı tarafından açıkça benimsenmedikçe karar değildir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

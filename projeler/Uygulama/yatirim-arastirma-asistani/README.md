@@ -1,17 +1,16 @@
 # Yatırım Araştırma Asistanı
 
-Mevcut piyasa verisi toplama ve skor bazlı analiz omurgasını, kullanıcı sorularını yanıtlayan ve her sonucu gerekçeleriyle açıklayan bir araştırma asistanına dönüştürme fikri.
+- Kategori: Uygulama
+- Ham sohbet: Gemini 7, ChatGPT 2; toplam 9 sohbet / 52 mesaj
+- Arşivde ilişkilendirilen kollar: yatırım araştırma asistanı, TradingView screener ve videodaki botu inceleyen keşif sohbeti.
 
-Kaynakta rapor edilen katmanlar: fiyat/temel/makro/haber verisi, analiz, trading signal, sentiment scoring, sıralama ve AI raporu. Önerilen eksik katman: Decision Engine + Conversational Layer.
+Mart-Nisan 2026 yatırım analiz/modül sohbetleri, Haziran 2026 TradingView screener planı ve Mart 2026 video botu keşfi, kullanıcının talimatıyla tek arşiv proje ağacında birleştirildi. Bu, kod tabanında teknik bütünleşme kanıtı değildir. Videodaki Polymarket/LLM fikri ile TradingView screener konuşmaları kaynaklarda ayrı amaçlardır.
 
-## Belgeler
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
-- [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
-- [Kaynak referansı](sources/gemini-chatgpt-export-reference.md)
+Önceki bileşen belgeleri `birlesik_kaynaklar/` altında korunur. Eksik kod/ekler, Canvas içerikleri ve canlı/test durumu ham arşivden doğrulanamıyor.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-Durum: tek sohbetlik mimari değerlendirme; repo/build/test doğrulanmadı.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## Gemini + ChatGPT dışa aktarımı
-- Kaynak sohbet: **9** (Gemini 7, ChatGPT 2); **52 mesaj**.
-- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
-- TradingView Bot ve Algoritmik Ticaret Araştırma Sistemi ayrı projelerdir. ZIP'teki bazı TradingView kaynakları Yatırım Araştırma Asistanı klasöründe çapraz/önceki bağlam olarak da görünür; bu, aynı ürün olduklarını göstermez.
+- Dış kaynak dosyası sayısı: **7**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

@@ -1,15 +1,28 @@
-# Proje Geçmişi — Kromatik Sudoku
+# Mermer Ritim Oyunu / Piramit Sudoku Oyunu - Proje Geçmişi
 
-## 2026-06-05 — Full GDD ve ilk piramit
-Kullanıcı MVP/faz yol haritası değil, full oyun tasarımı istedi. İlk GDD renk fazları, hayalet hücre, zincir, çift tahta, tersine dünya, zaman çarkı, ipuçları, oyun modları, başarımlar, liderlik, ekonomi ve üretim pipeline'ını içeriyordu. İlk geometri 45 hücreli, 9 katmanlı piramit ve beş mantık bölgesiydi. Kullanıcı 1–9 sayı havuzunu korumayı, tekrarları tüm tahta yerine tanımlı katman/hat/bölgelerde sınırlamayı tartıştı.
+## Sohbet kronolojisi
 
-Kullanıcı büyük üçgenlerin birleşerek tek mega üçgen oluşturmasını istedi. Son tarif: altta üç büyük üçgen, üstte bir büyük üçgen; her biri 9 küçük üçgen hücre; toplam 36 aktif hücre. A üst, B alt-sol, C alt-sağ, D alt-orta ters yönlü. Pasif hücre fikrinden vazgeçildi.
+- 2026-06-05 - 2026-06-05_piramit-sudoku-full.md - 7 mesaj
+- 2026-08-14 - 2026-08-14_pyramid-with-game.md - 3 mesaj
+- 2026-08-31 - 2026-08-31_ucgen-piramit-hayir.md - 55 mesaj
+- 2026-09-25 - 2026-09-25_ucgen-kare-kucuk.md - 9 mesaj
+- 2026-11-10 - 2026-11-10_oyun-midi-bilyenin.md - 1 mesaj
 
-## 2026-08-15 — Geliştirilmiş B
-Kullanıcı A: 9×9'u piramit yüzeyine sarma, B: üçgen yüzler, C: taban + modifikatör seçeneklerini karşılaştırdı. Önceki 4 üçgenli plana en uygun Geliştirilmiş B seçilerek matematiğin geometri öncesinde kilitlenmesi istendi.
+## Kaynak sınırı
 
-## 2026-09-25 — Açılmış piramit şablonu
-Kullanıcı kare taban ve dört üçgen yüzlü piramidi 2D açınım halinde istedi. Her üçgen yüz 9×9 küçük üçgen, kare taban 9×9 kare; hücrelere kısa ID. Kenarların eşitliği ve her yüzün 9 büyük üçgen × 9 küçük hücre hiyerarşisi talep edildi.
+Bu kronoloji ham sohbet dosyalarının tarih ve mesaj metadata'sına dayanır.
+Bir konuşmada geçen bildirimler güncel canlı sistem durumu olarak kabul edilmemelidir.
 
-## 2026-11-06 — Python hücre geometrisi
-Kullanıcı hücre merkezlerine sayı yerleştiren kodda hata bildirdi. PNG export istemedi; oyun altyapısı için Python terminalinde geometriyi görmek istedi. Bir deneme 81 taban karesi + dört yüzde 81'er üçgen = 405 hücre özetledi; kullanıcı yalnız özet aldığını ve sonucu istemediği gibi bulduğunu belirtti.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `5`, ChatGPT `5`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **7**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

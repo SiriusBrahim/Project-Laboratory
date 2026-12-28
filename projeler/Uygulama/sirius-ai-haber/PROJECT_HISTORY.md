@@ -1,16 +1,33 @@
-# Sirius AI Haber — Proje Geçmişi
+# Sirius AI Haber Uygulaması - Proje Geçmişi
 
-## 2026-05-03 — Plan ve geliştirme önerileri
-Kaynak manifestte proje planını geliştirme üzerine bir sohbet bulunur.
+## Sohbet kronolojisi
 
-## 2026-05-07 — Yama kodu
-Kaynak manifestte uygulamaya yama kodu ekleme üzerine bir sohbet bulunur. Bu arşivleme işlemi o sohbetteki kodun güncel branch'e uygulanıp uygulanmadığını doğrulamaz.
+- 2026-04-16 - 2026-04-16_supabase-text-const.md - 191 mesaj
+- 2026-04-17 - 2026-04-17_haber-github-veri.md - 13 mesaj
+- 2026-05-04 - 2026-05-04_adli-gemini-canvas.md - 3 mesaj
+- 2026-05-04 - 2026-05-04_migration-text-default.md - 5 mesaj
+- 2026-05-06 - 2026-05-06_gemini-const-supabase.md - 55 mesaj
+- 2026-05-09 - 2026-05-09_cluster-const-title.md - 53 mesaj
+- 2026-05-12 - 2026-05-12_database-operations-adli.md - 1 mesaj
+- 2026-05-13 - 2026-05-13_database-operations-adli.md - 1 mesaj
+- 2026-05-15 - 2026-05-15_haber-sirius-google.md - 10 mesaj
+- 2026-05-28 - 2026-05-28_reklam-haber-muzik.md - 2 mesaj
 
-## 2026-05-20 — Teknik durum ve mimari değerlendirme
-Kullanıcı Android uygulamasının mimarisini, veri akışını, cache, görsel, bildirim, reklam, AI ve kullanıcı özelliklerini ayrıntılı biçimde bildirdi. Build'in başarılı olduğunu, belirli Gradle/KSP uyarılarının bulunduğunu ifade etti. Asistandan katkı/iyileştirme önerileri istedi.
+## Kaynak sınırı
 
-## 2026-05-28 — Radyo özelliği planı
-Kaynak manifestte radyo özelliği planlama sohbeti bulunur; kaynakta planlama olarak sınıflandırılmıştır, tamamlanmış özellik sayılmaz.
+Bu kronoloji ham sohbet dosyalarının tarih ve mesaj metadata'sına dayanır.
+Bir konuşmada geçen bildirimler güncel canlı sistem durumu olarak kabul edilmemelidir.
 
-## 2026-04-06 — SIRIUSAI logo değerlendirmesi (ilişki adayı)
-Dışa aktarımda SIRIUSAI kelime markalı teknoloji/AI logosunun üç görsel iterasyonu üzerine değerlendirme sohbeti bulundu. Marka adı mevcut Sirius AI Haber projesiyle olası ilişki gösterse de sohbet, logonun bu uygulamaya ait olduğunu veya son sürümün onaylandığını açıkça belirtmiyor. Bu nedenle kayıt ilişkili marka kaynağı adayı olarak tutulur; nihai ürün varlığı sayılmaz.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `10`, ChatGPT `4`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **40**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

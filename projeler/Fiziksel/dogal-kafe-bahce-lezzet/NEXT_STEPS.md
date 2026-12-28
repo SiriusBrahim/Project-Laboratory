@@ -1,36 +1,20 @@
-# Sonraki Adımlar
+# Havuzlu Kafe Tasarımı — Sonraki Adımlar
 
-## Öncelik 1 — Parsel doğrulaması
-- Ölçülü kroki veya koordinatlı aplikasyon planı temin et.
-- Dört köşenin koordinatlarını, kenar açılarını, yol cephesini ve kotları doğrula.
-- 1000 m² alan beyanını ölçümle karşılaştır.
-- İmar ve ruhsat koşullarını ilgili belediyeden/uzmanlardan doğrula.
+1. Yetkili saha ölçümünü ve parsel şeklini belirle; 40×26×11×19 m sınır tanımı ile `chatgpt_2026-09-23_kafe-tasar-m.md` içindeki 40×26 m dikdörtgen tarifinin aynı saha olup olmadığını netleştir.
+2. Tasarım brief'ini kilitle: yüzme havuzu mu, süs havuzları mı; havuz ölçüsü 6×9 m mi, başka bir ölçü mü; 11×17 m kapalı alan korunacak mı. Kaynaklarda farklı talepler/öneriler var.
+3. Ekli saha görsellerini, CAD iddiasındaki çıktıyı ve çizimlerin ölçülerini gerçek proje dosyalarıyla doğrula. Bu arşivde ek içerikleri mevcut değil.
+4. Ancak kapsam netleştikten sonra lisanslı mimar/mühendis ve ilgili yerel makamlarla uygulama, güvenlik, erişilebilirlik, ruhsat ve maliyet doğrulaması yap. Asistanın yaklaşık maliyet/ROI rakamlarını gerçekleşmiş bilgi olarak kullanma.
 
-## Öncelik 2 — Tasarım brief'ini sabitleme
-- Tek bir konteyner ölçüsü/adedi ve alt-üst kat programı seç.
-- Havuz sayısı ve boyutlarını kararlaştır.
-- Pergola L ölçülerini ve oturma kapasitesini netleştir.
-- Giriş, servis, tedarik, yaya dolaşımı ve acil erişim akslarını belirle.
-- Çocuk alanı güvenliği ve görüş kontrolünü tanımla.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-## Öncelik 3 — Profesyonel proje
-- Mimar tarafından ölçekli vaziyet planı, kat planları, kesitler ve görünüşler.
-- İnşaat mühendisi tarafından temel, konteyner birleşimleri, üst kat ve pergola taşıyıcı hesabı.
-- Elektrik, mekanik, temiz/pis su, drenaj ve aydınlatma projeleri.
-- Yangın güvenliği, erişilebilirlik, WC ve mutfak hijyeni kontrolü.
+- Ham sohbet kaynakları: Gemini `1`, ChatGPT `4`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Öncelik 4 — Bütçe ve uygulama
-- Yerel tedarikçilerden konteyner, çelik, ahşap, pergola, havuz, peyzaj ve altyapı teklifleri.
-- Metraj ve keşif özeti; beklenmeyen gider payı.
-- Ruhsat/izin takvimi ve fazlı uygulama planı.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## Arşiv işleri
-- Dışa aktarımda 7 image asset pointer kaydı var; bunlardan 3'ü (`120837.jpg`, `120827.png`, `123384.png`) Library'den materialize edildi, 4 pointer çözümlenemedi.
-- Ayrı Library render'ı `Simetrik Bahçeli Modern Ev Planı.png` de materialize edildi.
-- Dört erişilebilir binary dosya GitHub'a henüz yüklenmedi. Mevcut GitHub bağlantısı dosya yolu kabul etmediği ve bu oturumda binary upload yolu bulunmadığı için yükleme doğrulanamadı; `sources/images/` içine aktarılmadan yüklenmiş gibi işaretleme.
-- Sohbette bağlantısı verilmiş kafe_proje_plan.dxf dosyasını kullanıcıdan veya orijinal çalışma alanından temin et; dosya doğrulanmadan mevcut arşive ekleme.
-
-## Yeni kaynak işi
-- “Kafe Tasarımı” sohbetindeki `120837.jpg` kaynak planını ve `Simetrik Bahçeli Modern Ev Planı.png` Library render'ını ayrı kaynak/çıktı olarak tut.
-- Erişilebilir üç sohbet görseli ve ayrı Library render'ı için GitHub binary upload yapılabildiğinde `sources/images/` altına aktar; GitHub'da açılarak doğrulanmadan durumlarını “yüklenmiş” olarak değiştirme.
-- Parsel geometrisi için 40×26 dikdörtgen ile 40×26×11×19 asimetrik tanımlarını kullanıcıdan/ölçülü krokiden doğrula.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

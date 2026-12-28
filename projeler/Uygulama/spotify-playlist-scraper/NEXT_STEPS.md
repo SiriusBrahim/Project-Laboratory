@@ -1,7 +1,19 @@
-# Spotify Playlist Scraper — Teyit Gerektirenler
+# Spotify Playlist Scraper - Sonraki Adımlar
 
-1. Ürünün hedefini netleştir: playlist metaverisi/bookmark mı, medya indirme mi, yoksa ayrı araçlar mı?
-2. Spotify'ın güncel API, embed ve kullanım koşullarını resmi kaynaklardan doğrula; erişim kısıtlarını aşan yöntemleri varsayılan çözüm sayma.
-3. Liste taramasında toplam parça sayısı, sıra numarası, duplicate ve metadata eksiklerini bağımsız test verisiyle karşılaştır.
-4. JSON/Excel dışa aktarımında kayıt sayısı, encoding, Türkçe karakter ve veri bütünlüğü testleri ekle.
-5. İndirme aracı ayrı tutulacaksa lisans/telif ve sağlayıcı şartlarını netleştir; başarısızlık loglarını ve mevcut dosya kontrolünü doğrula.
+## Belge öncelikleri
+
+1. İlgili ham sohbetlerdeki somut görevleri kaynak bazında doğrula.
+2. Proje için yeni kararları ayrı bir kayıtla belgele.
+3. Tamamlanmış üretim, test ve dağıtım kanıtlarını kaynaklarla eşleştir.
+
+## Kabul ölçütü
+
+- Yeni adım yalnızca sohbet geçmişi veya bağımsız doğrulanmış kanıtla desteklenmelidir.
+- Riskler ve bilinmeyenler açıkça bırakılmalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

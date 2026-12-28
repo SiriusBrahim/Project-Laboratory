@@ -1,3 +1,26 @@
-# Yankı Odası — Sonraki Adımlar
+# Hikâye Editörlüğü / Yankı Odası - Sonraki Adımlar
 
-1. 10 bölüm için olay/bedensel ipucu/gerçek karşılık tablosu kur. 2. 8. bölümü 9. bölümdeki idrake bağla. 3. Basınç, ağrı, toz, karanlık, nefes ve hareket kısıtını kademeli yerleştir. 4. Finali duyusal eşleşmelerle kur. 5. 5. bölümü kısaltmadan ritim, tekrar ve benzetmeleri düzenle. 6. Altın Saat/Sessiz Mükemmeliyet'in aynı esere ait olup olmadığını kesinleştir. 7. Son metin ve yayın durumunu doğrula.
+## Belge öncelikleri
+
+1. İlgili ham sohbetlerdeki somut görevleri kaynak bazında doğrula.
+2. Proje için yeni kararları ayrı bir kayıtla belgele.
+3. Tamamlanmış üretim, test ve dağıtım kanıtlarını kaynaklarla eşleştir.
+
+## Kabul ölçütü
+
+- Yeni adım yalnızca sohbet geçmişi veya bağımsız doğrulanmış kanıtla desteklenmelidir.
+- Riskler ve bilinmeyenler açıkça bırakılmalıdır.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `19`, ChatGPT `6` (toplam 25 sohbet / 536 mesaj).
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **2**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

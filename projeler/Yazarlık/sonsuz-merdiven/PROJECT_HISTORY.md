@@ -1,9 +1,18 @@
-# Sonsuz Merdiven — Proje Geçmişi
+# 13 Bulut Hikâyesi - Proje Geçmişi
 
-## 2026-03-20 — Çekirdek senaryo
-Kullanıcı, karakterin başı ve sonu görünmeyen çok yüksek bir merdivende uyanması fikrini ortaya koydu. Karakter önce aşağı inmeyi, sonra yukarı tırmanmayı dener; iki yönde de bir sona ulaşamaz ve yorulur.
+## Sohbet kronolojisi
 
-İlk tartışmada merdivenin yalnızca fiziksel bir engel değil, zihinsel/algısal bir tuzak olabileceği; hareket etmeyi bırakmak, sistemin sunduğu iki seçeneğin dışına çıkmak ve kabullenme gibi olasılıklar ele alındı.
+- 2026-10-22 - 2026-10-22_bulut-bolum-adli.md - 1 mesaj
+- 2026-10-22 - 2026-10-22_chapter-will-your.md - 5 mesaj
 
 ## Kaynak sınırı
-Şu anki dışa aktarım kaydında bu fikir için tek bir sohbet bulunuyor. Bu sohbet bir kısa hikâye taslağı değil, çekirdek senaryo ve fikir tartışmasıdır.
+
+Bu kronoloji ham sohbet dosyalarının tarih ve mesaj metadata'sına dayanır.
+Bir konuşmada geçen bildirimler güncel canlı sistem durumu olarak kabul edilmemelidir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

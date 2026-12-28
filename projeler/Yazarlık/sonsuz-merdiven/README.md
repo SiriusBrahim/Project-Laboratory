@@ -1,24 +1,30 @@
-# Sonsuz Merdiven
+# 13 Bulut Hikâyesi
 
-## Proje türü
-Kısa hikâye / felsefi-psikolojik alegori.
+- Kategori: Yazarlik
+- Depo durumu: Mevcut
+- Ham sohbet sayısı: 2
 
-## Çekirdek fikir
-Karakter, başı ve sonu görünmeyen sonsuz bir merdivende uyanır. Yukarı çıkmak ve aşağı inmek sonuç vermedikçe fiziksel çaba ile çözüm arama döngüsünü sorgular. Hikâyenin merkezinde çıkış arayışı, algı, kabullenme ve kuralları bozma temaları bulunur.
+## Kapsam
 
-## Kaynak
-- 2026-03-20 — Sonsuz Merdiven — `69bd9a47-7934-8331-9c91-4eae0c853071`
+Bu klasör, Gemini sohbet geçmişinde 13 Bulut Hikâyesi bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
 
-## Durum
-Erken fikir aşaması. Tam hikâye, karakter, olay örgüsü ve final henüz belirlenmedi.
+## Sonuçların kapsam sınırı
 
+- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
+- Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
+- Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
 
-## Gemini + ChatGPT dışa aktarımı
+## Arşiv belgeleri
 
-- Kaynak sohbet: **2** (Gemini 2, ChatGPT 0); **6 mesaj**.
-- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
-- Bu klasör 13 Bulut hikâyesidir; 2026-03-20 tarihli bağımsız Sonsuz Merdiven düşünce deneyi ayrı klasörde tutulur.
+- Mevcut durum: CURRENT_STATUS.md
+- Kararlar: DECISIONS.md
+- Sonraki adımlar: NEXT_STEPS.md
+- Proje geçmişi: PROJECT_HISTORY.md
+- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Zaman çizelgesi
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-[Kaynaklara dayalı zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md).
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

@@ -1,21 +1,25 @@
-# İZ GAME — Kararlar ve Tasarım İlkeleri
+# İz Game Labirent Oyunu - Kararlar
 
-## Kullanıcının açık kararları
-1. Önce planlama yapılacak; kodlama daha sonra.
-2. MVP tasarımı değil, tam oyunun tasarımı hedefleniyor.
-3. Gerçekçi 3D grafik şart değil; 3D hissi veren görsel sunum isteniyor.
-4. Ana oyun görünümünde duvarlar/engeller görünür olmalı; tek renk engel olabilir.
-5. Sağ üst mini map'te duvarlar görünmemeli.
-6. Mini map oyuncunun gittiği yönleri kısa kuyruk iziyle göstermeli.
+## Doğrulanmış kararlar
 
-## Sonraki düzeltmeyle geçersiz kalan ilk varsayımlar
-- Görünmez duvarlar ve görünmez labirent, kullanıcının istediği model değildir.
-- Mini map'in harita geometrisini açması veya duvarları göstermesi istenmiyor.
-- “Oyuncu haritanın kendisidir” şeklindeki ilk konsept, mini map ve görünür duvar gereksiniminin yerine geçemez.
+- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
+- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
 
-## Asistan önerisi / henüz kesinleşmemiş
-- IZ: Sıfır Noktası anlatısı; hafıza katmanları, Düzelticiler, yankı kopyaları, üç final.
-- 2.5D raycast yaklaşımı.
-- Serbest hareket ve ağır momentum.
-- Beş aktlı yapı, iz türleri, hafıza enerjisi, düşman sistemi ve premium tek satın alma.
-Bu maddeler kullanıcı tarafından ayrıca onaylanmadıkça öneri statüsündedir.
+## Belirtilmemiş / Açık soru
+
+- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
+- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `4`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **54**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

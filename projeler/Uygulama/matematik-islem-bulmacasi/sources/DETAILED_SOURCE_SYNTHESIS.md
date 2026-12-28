@@ -1,48 +1,36 @@
-# Ayrıntılı Kaynak Sentezi — Matematik İşlem Bulmacası
+# Dört İşlem Bulmaca Oyunu — Kaynak Sentezi
 
-## Kaynak ve kapsam
-- 2025-03-13 — Matematik Bulmaca Tasarımı — `67d2fce5-12a4-8011-a008-1cc1d2c60497` — conversations-000.json.
-- Ayrıntılı kaynak: [2026-12-23-kaynak-sohbet-arsivi.md](2026-12-23-kaynak-sohbet-arsivi.md).
-- Bu sentez, klasördeki kapsamlı kaynak arşivinde kaydedilen gereksinimleri düzenler; ham transkript veya çalışan yazılım değildir.
+## Kaynak kapsamı
 
-## Oyun fikri
-Dört temel matematik işlemini kutucuk doldurma mekaniğiyle birleştiren, zorluk seçimi, puanlama ve kademeli ilerleme içeren mobil uyumlu bir matematik bulmacası.
+- Ham kaynak: 1 sohbet, 2 mesaj.
+- Ham metinler `ham_sohbetler/` altında korunur.
 
-## Kullanıcının belirttiği gereksinimler
-- Toplama, çıkarma, çarpma ve bölme işlemleri.
-- Kolay, Orta ve Zor zorluk seçimi.
-- Doğru cevapta sırasıyla +1, +2, +3; yanlış cevapta -1, -2, -3 puan.
-- Doğru kutucuk yeşil, yanlış kutucuk kırmızı olmalı.
-- Yanlış cevapta doğru sonuç gösterilmeli.
-- Doğru veya yanlış cevaplanan kutucuk kilitlenmeli; tekrar cevap kabul etmemeli.
-- Çok haneli cevaplarda ilk rakam girildiğinde erken doğrulama yapılmamalı; giriş tamamlanınca kontrol edilmeli.
-- Acemi, Usta ve Efsane ana kademeleri; her birinde 10 alt seviye.
-- Acemi için alt seviye başına 5, Usta için 10, Efsane için 25 doğru cevap eşiği belirtilmiştir.
-- Doğru/yanlış yanıt animasyonları ve responsive mobil arayüz istenmiştir.
+## Doğrulanmış içerik
 
-## Asistanın tasarım katkısı
-Gereksinimler tek bir oyun tasarım promptunda birleştirilmiştir. Ayrıca cevap durumları, puan fonksiyonu, ilerleme veri yapısı ve test senaryoları önerilmiştir. Bu algoritmalar kaynakta uygulanmış kod veya test sonucu değildir.
+- Kolay/orta/zor modları ve doğru/yanlış puanları 1/2/3 olarak belirtilmiştir.
+- Doğru hücre yeşil, yanlış hücre kırmızı; tekrar yanıt engeli, yanlış cevabın gösterimi ve cevap animasyonları istenmiştir.
+- Acemi/usta/efsane kademeleri 10 alt seviyeli; kademe geçiş eşikleri sırasıyla 5/10/25 doğru cevaptır.
+- Mobil uyum istenmiştir.
 
-## Sayısal model
-- 3 zorluk seviyesi ve 3 ana başarı kademesi.
-- Her kademede 10 alt seviye; toplam 30 alt seviye.
-- Alt seviye eşikleri sıralı ve birikimli varsayılırsa 50 + 100 + 250 = 400 doğru cevap gerekir. Bu toplam yalnızca varsayımsal hesaplamadır; kademeler arası geçiş, sayaç sıfırlama ve eşiklerin nasıl işletileceği kesinleştirilmemiştir.
+## Kaynaklar
 
-## Açık tasarım kararları
-- Bulmaca ızgarasının boyutu ve üretim algoritması.
-- Zorluklara göre sayı aralıkları ve işlem karmaşıklığı.
-- Bölme işleminde tam bölme/kalan, sıfıra bölme ve negatif sonuç kuralları.
-- Tek haneli cevapların hangi olayla tamamlanacağı.
-- Oyun bitiş koşulu, süreli/süresiz mod ve negatif toplam puan sınırı.
-- Ana kademeler arası geçiş ve sayaç davranışı.
-- Rekor, veri saklama, çevrimdışı çalışma, ses ve ödül/rozet sistemi.
-- Programlama dili, oyun motoru ve görsel kimlik.
+- ChatGPT: `ham_sohbetler/chatgpt_2025-03-13_matematik-bulmaca-tasar-m.md` — 2 mesaj — Puan, hata yönetimi ve ilerleme kuralları olan mobil dört işlem bulmacası istemi.
 
-## Hata/gereksinim ayrımı
-Kaynakta çift haneli girişin ilk rakamla yanlış sayılması ve doğru cevaplanan kutucuğun yeniden yanıtlanabilmesi sorunları belirtilmiştir. Bunlar kaynak sohbet sırasında bildirilen davranışlardır; mevcut bir uygulamanın bugün de aynı hataları taşıdığı veya düzeltilmiş olduğu sonucuna varılamaz. İstenen çözüm; giriş tamamlanınca doğrulama ve her cevap sonrası kutucuğun kalıcı kilitlenmesidir.
+## Sınırlar
 
-## Mevcut durum
-Kaynak arşivinde kod, prototip, arayüz, test veya dağıtım kanıtı yoktur. Proje gereksinim tanımlama aşamasındadır.
+- Bulmaca üretimi, işlem önceliği, sayı aralığı, oturum akışı ve erişilebilirlik belirtilmemiştir.
+- İki haneli yanıtın ilk hanede yanlış sayılması sorun olarak belirtilmiş, teknik çözüm tasarlanmamıştır.
+- Platform/prototip yoktur.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Devralma önceliği
-Önce matematiksel soru üretim kuralları ve cevap girişinin tamamlanma davranışı kesinleştirilmeli; ardından puanlama, kilitleme ve ilerleme mantığı birim testleriyle doğrulanmalıdır. Görsel tasarım ve mobil uyumluluk bundan sonra uygulanabilir.
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Güncel Harici Kaynak Durumu
+
+- Doğrulanmış harici kaynak sayısı: 0.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

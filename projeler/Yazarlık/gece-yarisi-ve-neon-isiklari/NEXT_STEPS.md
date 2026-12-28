@@ -1,23 +1,23 @@
-# Sonraki Adımlar — Gece Yarısı ve Neon Işıkları
+# Sonraki Adımlar
 
-## 1. Önce yaratıcı kararları netleştir
-- Elias'ın birinci tekil anlatımı mı, üçüncü tekil sınırlı bakış mı kullanılacak?
-- Louie'nin Lara'ya yaklaşmasının gerçek motivasyonu ne?
-- Elias ve Louie'nin arkadaşlık geçmişi nedir?
-- Lara'nın Louie'ye karşı hisleri ve kendi hedefi nedir?
-- Mevcut final korunacak mı, değişecek mi?
+Kaynakta cevabı olmayan sorular:
+- - “Gece Yarısı ve Neon Işıkları” nihai başlık mı?
+- - Tek mekân yalnızca diskotek içi mi, kapı önü/arka kapı da dahil mi?
+- - 1986, iki şarkı esini, kaset ve Lara’nın finalde bağımsız seçimi kesin öğeler mi?
+- - Asistanın 1000 kelimelik taslağı kabul edildi mi; bakış açısı ve karakter geçmişleri net mi?
 
-## 2. Tek mekân kısıtını çöz
-Kullanıcının temel ilkesi diskotek içinde tek mekândır. İlk taslak ve tamamlanmış metindeki dışarı çıkma sahnelerini kullanıcıyla değerlendir. Kural korunacaksa yüzleşmeyi diskoteğin içindeki arka kapı/vestiyer gibi bir alana taşı; dışarıdaki yağmuru yalnızca kapıdan görülen veya duyulan atmosfer olarak kullan.
+Bunlar teyit gerektiren noktalar; kullanıcı taahhüdü değildir. Yalnızca ChatGPT kaynağı `chatgpt_2025-12-26_cheri-cheri-lady-roman.md` (2025-12-26) incelendi; Gemini sohbeti yok. Ham transkript değiştirilmemiştir.
 
-## 3. Lara'nın karakter yayını sahne düzeyinde kur
-Lara'nın bağımsızlığı yalnızca finaldeki bir konuşmayla açıklanmasın. Hikâyenin önceki bölümlerinde seçimleri, sınırları ve arzuları görünür olsun. Onu iki erkek arasındaki rekabetin ödülüne dönüştürme.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-## 4. Dönem doğrulaması yap
-1986 diskotek kültürü, kıyafetler, müzik ekipmanları, dans ve sosyal atmosfer için güvenilir tarihsel kaynaklar kullan. Cheri Cheri Lady ve Brother Louie'nin yayın tarihlerini doğrula; hikâyenin zaman çizgisiyle uyumluluğunu kontrol et.
+- Ham sohbet kaynakları: Gemini `0`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## 5. İlk taslağı kontrollü biçimde revize et
-Önce mevcut kaynak arşivdeki EK A metnini temel al. Kullanıcıyla onaylanan kararları uygula; asistan önerilerini sessizce kanonlaştırma. Yaklaşık 1000 kelime hedefini gerçek kelime sayımıyla ölç.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## 6. Son edebî denetim
-Diyalog doğallığı, karakter motivasyonları, zaman/mekân bütünlüğü, ritim, tekrarlar ve müzik geçişlerini kontrol et. Yeni sürümü ayrı dosya/sürüm olarak sakla; kaynak arşivdeki ilk taslağı değiştirme.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

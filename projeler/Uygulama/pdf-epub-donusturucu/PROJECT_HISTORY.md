@@ -1,13 +1,22 @@
-# Proje Geçmişi
+# PDF–EPUB Dönüştürücü — Proje geçmişi
 
-## 25.01.2026 — İlk teknik inceleme
-Kullanıcı Flask/Python tabanlı PDF→EPUB uygulamasını ve örnek dosyaları paylaştı. `app.py` içindeki PDF analiz, OCR fallback, metin temizleme, bölüm tespiti, EPUB üretimi ve job akışı ele alındı. EPUB görünümü profesyonel bulunmadı; özel `epub_builder.py` taslağı önerildi. Entegrasyon ve kalite testi doğrulanmadı.
-
-## 25.01.2026 — PDF metnindeki bozulma ve çoklu dosya
-Yan yana kitap sayfaları içeren PDF'lerde sayfa başlangıçlarında anlamsız karakterler bildirildi. Kısa paragraf birleştirme ve görünmez karakter temizleme önerileri sorunu çözmedi. Kök neden analizi yapılmadan yeni regex eklenmemesi gerektiği kaydedildi. Çoklu PDF için dosya bazlı metadata ve isteğe bağlı toplu uygulama önerildi; mevcut kodda alanların ortak kullanıldığı raporlandı.
-
-## 23.12.2026 — Ayrıntılı kaynak arşivi
-Kaynak sohbet arşivi, teknik akışa ek olarak `app.py` içindeki kapak kaydetme koşulunun erişilemez olduğunu ve EPUB builder taslağındaki kapak paketleme, XML/XHTML ve bölüm ayrıştırma eksiklerini kaydetti. Bunlar güncel kodda yeniden doğrulanması gereken kaynak bulgularıdır.
+## Ham sohbet kayıtları
+- 2026-01-25–26 — Gemini, 7 mesaj: uygulama/OCR, bozuk karakter, header-footer, kapak, format modu, mobil yayın; `2026-01-25_text-image-sayfa.md`.
+- 2026-01-25 — ChatGPT, 16 mesaj: uygulama/çıktı kalitesi, EPUB builder, converter mimarisi, OCR satır başı, metadata; `chatgpt_2026-01-25_web-uygulamas-tavsiyeleri.md`. Eklerin konuşmada anılması mevcut kod doğrulaması değildir.
 
 ## Kaynak sınırı
-Bu geçmiş, dışa aktarım sentezi ve kaynak sohbet arşivini birleştirir. Uygulamanın güncel deposu veya ekli PDF/EPUB dosyaları bu belgeyle yeniden denetlenmiş sayılmaz.
+Asistan önerileri kullanıcı tarafından kabul edilmiş veya uygulanmış sayılmaz.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `1`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

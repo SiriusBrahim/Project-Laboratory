@@ -1,21 +1,20 @@
-# PDF → EPUB Dönüştürücü
+# PDF–EPUB Dönüştürücü
 
-PDF kitaplarını OCR ve metin temizleme desteğiyle, e-kitap okuyucularında profesyonel tipografi ve semantik bölüm yapısıyla görüntülenen EPUB dosyalarına dönüştüren web uygulaması.
+Ocak 2026 konuşmaları PDF→EPUB web sayfası; OCR, EPUB görünümü, çoklu PDF metaverisi, kapak/dosya türü ve mobil yayınlama sorularını kapsar.
 
-## Kaynak temelli durum
-Flask/Python uygulaması ve app.py incelenmiş; OCR fallback ve metin işleme yaklaşımı tarif edilmiş. EPUB üretim katmanının profesyonelleştirilmesi için epub_builder.py taslağı hazırlanmış/önerilmiş; entegrasyon ve test doğrulanmamış.
+## Kapsam
+Bu notlar ham konuşmalara dayanır. Öneriler karar sayılmaz; kod, test ve canlı sistem durumu bağımsız olarak doğrulanmamıştır.
 
-## Belgeler
-- [Proje geçmişi](PROJECT_HISTORY.md)
-- [Güncel durum](CURRENT_STATUS.md)
-- [Kararlar](DECISIONS.md)
-- [Sonraki adımlar](NEXT_STEPS.md)
-- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [Kaynak sohbet indeksi](sources/chatgpt-export-source-index.md)
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-Bu klasörde ayrıca 23.12.2026 tarihli ayrıntılı kaynak sohbet arşivi bulunmaktadır. Bu sentez, 25.01.2026 tarihli dışa aktarım kaynağını ve mevcut teknik arşivi birlikte referanslar.
+- Ham sohbet kaynakları: Gemini `1`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Gemini + ChatGPT dışa aktarımı
-- Kaynak sohbet: **2** (Gemini 1, ChatGPT 1); **23 mesaj**.
-- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

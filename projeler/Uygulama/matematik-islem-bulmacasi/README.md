@@ -1,31 +1,28 @@
-# Matematik İşlem Bulmacası
+# Dört İşlem Bulmaca Oyunu
 
-Dört temel matematik işlemini kutucuk doldurma mekaniğiyle birleştiren, puanlama ve 30 alt seviyeli ilerleme sistemi içeren responsive eğitsel oyun.
+- Kategori: Uygulama
+- Arşiv durumu: Yeni proje çekirdeği
+- Ham sohbet: 1 (ChatGPT 1); 2 mesaj
 
-**Durum:** Fikir ve gereksinim tanımlama aşaması. Kaynak arşivde kod, çalışan prototip, tasarım dosyası veya test sonucu bulunmuyor.
+## Kapsam
 
-## Temel gereksinimler
-- Toplama, çıkarma, çarpma ve bölme.
-- Kolay / Orta / Zor zorluk seçimi.
-- Doğru cevap: +1 / +2 / +3; yanlış cevap: -1 / -2 / -3.
-- Doğru kutucuk yeşil, yanlış kutucuk kırmızı.
-- Yanlış cevapta doğru sonuç gösterimi.
-- Doğru veya yanlış yanıtlanmış kutucukların yeniden cevaplanamaması.
-- Çok haneli giriş tamamlanmadan cevap kontrolü yapılmaması.
-- Acemi, Usta ve Efsane kademelerinde 10'ar alt seviye.
-- Doğru/yanlış animasyonları ve responsive arayüz.
+Dört İşlem Bulmaca Oyunu için yalnızca ham sohbetlerde desteklenen içerik arşivlenmiştir.
 
-## Proje belgeleri
-- [Proje geçmişi](PROJECT_HISTORY.md)
-- [Güncel durum](CURRENT_STATUS.md)
-- [Kararlar ve gereksinimler](DECISIONS.md)
-- [Sonraki adımlar](NEXT_STEPS.md)
-- [Kaynak sohbet arşivi](sources/2026-12-23-kaynak-sohbet-arsivi.md)
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
+## Kaynaklar
 
-Kaynak rapordaki öneriler, kullanıcı tarafından onaylanmış kararlar olarak yorumlanmamalıdır.
+- ChatGPT: `ham_sohbetler/chatgpt_2025-03-13_matematik-bulmaca-tasar-m.md` — 2 mesaj — Puan, hata yönetimi ve ilerleme kuralları olan mobil dört işlem bulmacası istemi.
 
-## Birleşik Gemini + ChatGPT dışa aktarımı
-- Kaynak sohbet: **1** (Gemini 0, ChatGPT 1); **2 mesaj**.
-- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
-- ZIP'teki `dort-islem-bulmaca-oyunu` kaydı bu mevcut klasörle aynı oyun gereksinimlerini taşıdığından ikinci proje klasörü oluşturulmadı.
+## Kanıt sınırı
+
+Asistan/Grok önerileri kullanıcı kararı veya doğrulanmış teknik gerçek sayılmaz. Eksik ekler ve açık sorular aşağıdaki belgelerde belirtilmiştir. Uygulanmış ürün ya da doğrulanmış mühendislik iddiası yoktur.
+
+## Belgeler
+
+`CURRENT_STATUS.md` · `DECISIONS.md` · `NEXT_STEPS.md` · `PROJECT_HISTORY.md` · `TIMELINE_VE_KARARLAR.md` · `sources/DETAILED_SOURCE_SYNTHESIS.md` · `sources/chatgpt-export-source-index.md`<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

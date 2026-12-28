@@ -1,9 +1,14 @@
-# Antarktika Keşif Karakolu — Teyit Gerekenler
+# Antarktika Keşif Karakolu (AKK) — Teyit Gerektirenler
 
-1. Görev senaryosunu (mobil seyir, sabit üs, insanlı/insansız) ayrı ayrı tanımla.
-2. Mürettebat, görev süresi, taşıma/lojistik sınırları ve temel yaşam destek gereksinimlerini sabitle.
-3. Kütle, zemin basıncı, güç/ısı bütçesi, hareket ve güvenlik hesaplarını kaynaklı mühendislik analiziyle yap.
-4. Temel sistemleri asistanın ileri konsept önerilerinden ayır.
-5. CAD, malzeme seçimi, uzman incelemesi ve saha testini ayrı doğrulama kapıları olarak planla.
+Aşağıdakiler arşivdeki belirsizlikleri kapatmak için öneridir; kullanıcı taahhüdü veya tamamlanmış iş değildir.
 
-Bu maddeler öneridir; tamamlanmış mühendislik çalışması değildir.
+1. Zorunlu alt sistemleri ve insanlı/insansız senaryoları ayır.
+2. Alt sistemlerin güç, ısı, kütle, lojistik ve güvenliğini kaynaklı hesaplarla incele.
+3. Üretilebilir ilk sürüm için varsayımsal özellikleri temel sistemlerden ayır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

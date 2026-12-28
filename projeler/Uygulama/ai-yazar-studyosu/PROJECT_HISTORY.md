@@ -1,34 +1,46 @@
-# AI Yazar Stüdyosu — Proje Geçmişi
+# AI Yazar Uygulaması / AI Yazar ve Anlatı Mimarisi Uygulaması / Dilekçe Stüdyosu AI / Kişisel Sohbet Botu / Kodlama İçin Yapay Zekâ Tarayıcısı / Literary OS - AI Yazar Stüdyosu / Ollama ve Yerel Yapay Zekâ - Proje Geçmişi
 
-## 2026-02-26 — Çok sürümlü AI yazar prototipleri
-- Kullanıcı profesyonel bir AI yazar stüdyosu istedi; ilk HTML prototipleri Gemini ve Mistral gibi sağlayıcılarla çalışacak şekilde ele alındı.
-- Kullanıcının kendi kullanımı için geliştirme yapıldığı netleşti; ilk aşamada çok kullanıcılı hesap/üyelik katmanı gereksiz görüldü.
-- Birden fazla yapay zekâ tarafından üretilmiş farklı sürümler karşılaştırıldı; iyi özelliklerin birleştirilmesi istendi.
-- UI sadeleştirilirken ayrıntılı yazı üretim menülerinin, hikâye mimarisinin, gerilim/duygu/detay parametrelerinin ve çıktı analizinin kaybolması kullanıcı tarafından geri bildirim konusu yapıldı.
-- İstenen kapsam roman, deneysel edebiyat, senaryo/dramatik yapı, seri içerik ve akademik metin üretimine genişledi.
-- Kullanıcı prompt/metin/dosya (PDF/TXT) girişinden üretim, analiz, revizyon ve çıktı aşamasına kadar eksiksiz bir iş akışı istedi.
+## Sohbet kronolojisi
 
-## 2026-03-04 — Android port talebi
-- React/Firebase tabanlı bir kodun Kotlin Android dosyalarına dönüştürülmesi istendi.
-- Bu, Android port/alternatif prototip talebidir; sonraki yerel masaüstü mimarisinin Android'e geçtiğini tek başına kanıtlamaz.
-
-## 2026-06-01 — Pipeline sentezi
-- Kullanıcı birden fazla taslak sürümünü birleştirerek profesyonel bir atölye pipeline'ı oluşturulmasını istedi; açıkça kod yazılmamasını, önce mimari/pipeline tasarlanmasını belirtti.
-
-## 2026-06-04 — Yerel uygulama incelemesi ve AI sağlayıcıları
-- Paylaşılan programın teknik ve görsel açıdan incelenmesi istendi.
-- Sohbet içindeki inceleme kaydında Electron/Node bileşenleri (server.js, electron/main.js, public/app.js, package.json) ele alındı; localhost bağlama, CORS, atomik JSON yazımı ve retry davranışında iyileştirmeler raporlandı.
-- Ücretsiz API sağlayıcıları ve birden fazla anahtarı farklı görevlerde kullanma fikri konuşuldu.
-- Prototip HTML kodunda bir Mistral API anahtarının sabit kodlandığı görüldü; bu değer bu arşive kopyalanmamıştır.
-
-## 2026-06-08–10 — Fikstür mimarisi ve aşamalı iskelet
-- Kullanıcı “önce iskelet” yaklaşımını ve parça parça ilerlemeyi açıkça istedi.
-- 01 Taslak, 02 Proje DNA, 03 Karakterler ve 04 Dünya/Mekân gibi birbirinden ayrılmış fikstürler şekillendirildi.
-- Fikstürlerin aynı proje verisinden beslenmesi, ancak kendi alt başlıkları ve düzenleme alanlarıyla ayrılması istendi.
-- Her fikstürde AI önerileri seçenekli sunulmalı; kullanıcı seçebilmeli ve fikstürün AI sağlayıcısı bağımsız atanabilmelidir.
-- Her fikstürde güncelleme/yenileme aksiyonu, otomatik kaydetme, geçmiş ve geri alma ihtiyacı tanımlandı.
-- Her fikstür için ayrı düzenleme/komut dosyası; ana taslak plan ve alt taslak planlar; birden fazla revizyon ve çıktı; tekil veya toplu aktarım; alt plan-çıktı eşleştirmesi ve ana plan seçimi istendi.
-- Romanın tek seferde AI'ya gönderilmesi yerine parçalara bölünmesi temel kullanım gerekçesi olarak açıklandı.
+- 2026-02-01 - 2026-02-01_whatsapp-google-eger.md - 4 mesaj
+- 2026-02-25 - 2026-02-25_const-state-text.md - 98 mesaj
+- 2026-02-25 - 2026-02-25_kullanildi-gemini-uygulamalari.md - 1 mesaj
+- 2026-02-26 - 2026-02-26_gemini-kullanildi-uygulamalari.md - 6 mesaj
+- 2026-02-27 - 2026-02-27_writer-studio-elite.md - 1 mesaj
+- 2026-02-28 - 2026-02-28_gemini-literary-adli.md - 13 mesaj
+- 2026-03-01 - 2026-03-01_gemini-adli-canvas.md - 23 mesaj
+- 2026-03-02 - 2026-03-02_gemini-adli-canvas.md - 8 mesaj
+- 2026-03-02 - 2026-03-02_production-audit-blueprint.md - 4 mesaj
+- 2026-03-03 - 2026-03-03_literary-sovereign-adli.md - 1 mesaj
+- 2026-03-06 - 2026-03-06_gemini-literary-adli.md - 4 mesaj
+- 2026-03-10 - 2026-03-10_dilekce-yapay-olay.md - 5 mesaj
+- 2026-04-16 - 2026-04-16_gemini-kullanildi-uygulamalari.md - 4 mesaj
+- 2026-04-16 - 2026-04-16_gorsel-dosya-yazi.md - 3 mesaj
+- 2026-06-01 - 2026-06-01_karakter-sahne-mekan.md - 16 mesaj
+- 2026-06-08 - 2026-06-08_metin-karakter-pencere.md - 67 mesaj
+- 2026-06-08 - 2026-06-08_sahne-karakter-kontrolu.md - 5 mesaj
+- 2026-06-13 - 2026-06-13_buyuk-birlesik-uygulama.md - 6 mesaj
+- 2026-06-13 - 2026-06-13_ekran-entegre-yeni.md - 8 mesaj
+- 2026-10-03 - 2026-10-03_ollama-github-alan.md - 1 mesaj
+- 2026-10-17 - 2026-10-17_ucretsiz-ollama-openrouter.md - 2 mesaj
+- 2026-10-21 - 2026-10-21_chatgpt-gemini-chrome.md - 4 mesaj
+- 2026-11-16 - 2026-11-16_yapay-plan-tarayici.md - 4 mesaj
 
 ## Kaynak sınırı
-Bu tarihçe farklı prototiplerin aynı ürün fikrinin evrimine katkısını gösterir; HTML, React, Electron, Kotlin ve yerel masaüstü uygulaması kodlarını tek sürüm olarak birleştirmez.
+
+Bu kronoloji ham sohbet dosyalarının tarih ve mesaj metadata'sına dayanır.
+Bir konuşmada geçen bildirimler güncel canlı sistem durumu olarak kabul edilmemelidir.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `23`, ChatGPT `7`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **4**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

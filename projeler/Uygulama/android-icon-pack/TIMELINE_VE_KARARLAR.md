@@ -1,23 +1,30 @@
 # Android Icon Pack — Birleşik Zaman Çizelgesi ve Karar Takibi
 
-## Zaman çizelgesi
+## 1. Birleşik ilerleme zaman çizelgesi
 
-| Tarih | Kaynak | Sohbet referansı | Kayıttaki konu |
+| Tarih | Kaynak | Sohbet dosyası | Ham kayıttaki konu / talep |
 |---|---|---|---|
-| 2025-01-02 | ChatGPT | `chatgpt_2025-01-02_icon-pack-olusturma.md` | Android telefonda kullanılacak özel ikon paketi oluşturma yönteminin araştırılması. |
+| 2025-01-02 | ChatGPT | `chatgpt_2025-01-02_icon-pack-olusturma.md` | Android telefon için ikon paketi oluşturma yöntemini sorma. |
 
-## Karar durumu
+## 2. Özellik ve karar yaşam döngüsü
 
-- Kullanıcı Android için ikon paketi oluşturma fikrini sordu.
-- İkonların uygulamalarla eşleştirilmesi, launcher desteği, paketleme ve yayınlama gibi ayrıntılar ilk aşamada öneri/araştırma konusudur; kullanıcı tarafından kesinleştirilmiş karar değildir.
-- Kaynak sohbet, uygulanmış tasarım veya çalışan Android paketi kanıtlamaz.
+| Özellik / karar | İlk tarih ve kaynak | Son durum | Etiket | Not |
+|---|---|---|---|---|
+| Proje kapsamı / kanon | Kullanıcı gruplaması | Aşağıda belirtilen açık kararlar dışında belirlenmemiş | KONTROL ET | Arşiv yerleşimi, hikâye/ürün kararlarının onaylandığını göstermez. |
 
-## Açık noktalar
+## 3. Çapraz kaynak notları
 
-- Ürün adı, görsel dil, ikon sayısı ve desteklenecek uygulamalar.
-- Launcher kapsamı, Android sürümleri, paketleme ve dağıtım modeli.
-- Tasarım ve uygulama dosyalarının güncel durumu.
+- Bu arşiv güncellemesinde yalnızca kaynakların yerleşimi ve içerik başlıkları düzenlendi; bilimsel, finansal veya yaratıcı iddialar bağımsız olarak doğrulanmadı.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Kaynak sınırı
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-Sohbet dosya adı yalnızca ZIP içindeki kaynak kaydını bulmak için verilmiştir. Ham sohbet transkripti GitHub'a yüklenmemiştir.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Dış Kaynaklar ve Kanıtlar
+
+- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
+- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
+- Bu proje için doğrulanmış dış kaynak dosyası bulunmadı.

@@ -1,13 +1,25 @@
-# Mevcut Durum — Mobil Testmatik
+# testmatik
 
-## Kullanıcı gereksinimleri
-- Android uygulaması ve seviye profili.
-- Sınav veya ders bazlı soru bankası seçimi.
-- Süresiz/sınırsız deneme modu.
-- Süre ve soru adedi sınırlı sınav modu.
+## Durum
 
-## Ek dosyada bulunan tasarım önerileri
-Sayısal derslerde yaklaşık %40 soru alanı ve %60 çizim/çözüm alanı; sözel derslerde kompakt soru ve kısa not/işaretleme alanı. Kotlin + Compose, domain/data katmanları, Room, opsiyonel API, Canvas çizimi ve JSON soru içeriği önerilmiş.
+- Bu, ham sohbetlerden oluşturulan Uygulama proje kaydıdır.
+- Gemini sohbet sayısı: 0
+- ChatGPT sohbet sayısı: 1
 
-## Bilinmeyenler
-Seviye ölçüm algoritması, içerik kaynağı, repo, çalışan uygulama, APK, build ve test durumu doğrulanmadı. Gelişim Modu asistan önerisidir.
+## Belirtilmemiş / Açık Sorular
+
+- Netleştirilmemiş mimari, kapsam ve sonraki adımlar ham kayıtlara göre doğrulanmalıdır.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `0`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

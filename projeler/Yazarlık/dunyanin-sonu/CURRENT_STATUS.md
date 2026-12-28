@@ -1,30 +1,29 @@
-# Güncel Durum — Roman - Dünyanın Sonu
+# Dinozor-UFO Romanı - Mevcut Durum
 
-**Durum:** Özgün anlatı, üç perdeli senaryo düzenlemesi ve görsel prompt çalışması mevcut; video üretim/kurgu tamamlanmış olarak doğrulanmadı.
+## Kaynaklardan görülen durum
 
-## Kaynakta kullanıcı tarafından bildirilenler
-- Özgün kıyamet anlatısı kaynak arşivde korunmuştur.
-- Kullanıcı 19 görsel oluşturduğunu bildirmiştir.
-- Perde I süresi kullanıcı tarafından 2:38 (158 saniye) olarak belirtilmiştir.
-- Perde I için son bildirilen görsel sırası 10 öğedir.
-- Görsellerin başlangıç, bitiş ve ekranda kalma süreleri seslendirmedeki gerçek cümle/olaylarla eşleştirilmelidir; eşit süre dağıtımı veya varsayımsal perde yüzdeleri kullanılmamalıdır.
+- Sohbet arşivinde bu bağlamda 1 konuşma bulunmuştur.
+- Konuşmaların somut proje kararları ve raporlanan durumları ham sohbetlerde korunmuştur.
 
-## Asistan tarafından hazırlanmış materyal
-- Üç perdeli senaryo düzenlemesi.
-- 16 başlık altında görsel üretim promptları.
-- Önceki zaman çizelgesi ve teknik/stil önerileri.
+## Öne çıkan kullanıcı taleplerinden örnekler
 
-Bunlar kaynak materyaldir; her ayrıntısının kullanıcı tarafından nihai olarak onaylandığı veya gerçek ses analiziyle üretildiği doğrulanmış değildir.
+- Yeni hikaye konusu: dinozorları yok eden göktaşının ufo olduğu ve bu ufo ile insanlar dünyaya gelir. O günün teknolojine neden bugün sahip olamadığımız sırlı bölümlerle anlatılır.
 
-## Açık çelişkiler ve doğrulama durumu
-1. İlk görsel dağılımı Perde I/II/III için 9/6/4 olarak aktarılmıştır; daha sonraki Perde I sıralaması 10 öğe içerir.
-2. Kullanıcının 158 saniyelik Perde I beyanı korunur; gerçek ses dosyası üzerinden bağımsız ölçüm bu arşivde yapılmamıştır.
-3. Önceki asistanın 302.0493 saniye toplam ses süresi bildirimi bağımsız ölçülmemiştir.
-4. Önceki zaman çizelgesinin aritmetik toplamı, gerçek ses cümleleriyle hizalandığını kanıtlamaz.
-5. Perde II ve III'ün kesin süreleri, görsel sıraları ve geçişleri doğrulanmış değildir.
+## Belirtilmemiş / Açık soru
 
-## Üretim durumu
-Kaynaklarda nihai video dosyası, tamamlanmış kurgu, doğrulanmış ses transkripsiyonu veya sesle hizalanmış son zaman çizelgesi kanıtı yoktur. Kullanılan video üretim platformu, kurgu yazılımı, FPS, codec ve export ayarları da belirlenmemiştir.
+- Güncel kod, derleme veya canlı sistem durumu bağımsız olarak doğrulanmamıştır.
+- Sohbetlerde tamamlandı olarak belirtilmeyen işler doğrulanmış tamamlanmış iş sayılmamıştır.
 
-## Çalışma ilkesi
-Ses dosyası erişilebilir olmadan ses tabanlı ölçüm yapılmış gibi davranılmamalıdır. Yeni zamanlama verisi, gerçek transkripsiyon ve zaman damgalarıyla desteklenmeli; kullanıcı beyanı, asistan tahmini ve ölçülmüş veri ayrı etiketlenmelidir.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `1`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

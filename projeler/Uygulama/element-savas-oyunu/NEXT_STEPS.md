@@ -1,15 +1,19 @@
-# Sonraki Adımlar — Element Birleştirme Savaş Oyunu
+# Element Savaş Oyunu — Sonraki Adımlar
 
-1. Platform, kamera/oyun türü ve kimya gerçekçiliğini seç.
-2. Ana döngüyü tek sayfalık GDD'de kilitle.
-3. Güvenli element/bileşik kataloğu ve oyun içi sentez koşullarını tanımla.
-4. Düşman direnç/zayıflık matrisinde bilimsel gerçek ile kurgu kuralını ayır.
-5. Sentez arayüzü, formül doğrulama ve envanteri tasarla.
-6. Silah/mühimmat yükleme ve savaş sistemini veri odaklı kur.
-7. Yanlış kombinasyonların güvenli oyun sonuçlarını tanımla.
-8. Kaynak ekonomisi, ilerleme ve bölüm zorluğunu belirle.
-9. Seçilen motorda prototip yapıp sentez-savaş döngüsünü test et.
+1. Oyun türünü (arena, kule savunması veya 2D aksiyon) ve hedef platformu seç; bu seçenekler `ham_sohbetler/chatgpt_2026-10-29_oyun-fikri-tasar-m.md` sonunda sorulmuş, yanıtlanmamıştır.
+2. Kimya yaklaşımını belirle (gerçek kimyadan esinlenen, karışık/fantastik veya tamamen kurmaca). Gerçekçi/tehlikeli kimyasal işlemler yerine oyunlaştırılmış, soyut etkiler kullan.
+3. Seçimlerden sonra güvenli oyun içi bileşim kurallarını ve basit savaş döngüsünü tanımla; henüz çalışan prototip veya test kanıtı yok.
 
-## Güvenli prototip sınırı
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-İlk prototipte yalnızca güvenli ve eğitimsel açıdan basit bir bileşik örneğiyle (H₂O) sentez–silah–düşman etkileşimi denenmelidir. Gerçek kimyasal üretim prosedürleri, tehlikeli maddelerin oranları veya reaksiyon koşulları oyun tasarımına taşınmamalı; tehlikeli içerikler soyut/fantastik etkilere dönüştürülmelidir. Kimyasal doğruluk ile oyun kuralı her tarifte ayrı etiketlenmelidir.
+- Ham sohbet kaynakları: Gemini `1`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

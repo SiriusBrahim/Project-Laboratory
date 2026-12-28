@@ -1,27 +1,36 @@
 # Antarktika Keşif Karakolu (AKK) — Birleşik Zaman Çizelgesi ve Kararlar
 
-## Zaman çizelgesi
+Bu dosya yalnızca `ham_sohbetler/` kaynaklarıyla doğrulanabilen kullanıcı taleplerini kaydeder.
 
-| Tarih | Kaynak | Sohbet referansı | Somut talep / çalışma |
+## Birleşik ilerleme zaman çizelgesi
+
+| Tarih | Kaynak | Sohbet dosyası | Somut talep / çalışma |
 |---|---|---|---|
-| 2026-01-08 | ChatGPT | `chatgpt_2026-01-08_antarktika-arac-tasar-m.md` | 3–4 kişilik Antarktika Keşif Karakolu konsepti, ölçü ve ön fizibilite/stres senaryoları. |
-| 2026-01-08 | Gemini | `2026-01-08_arac-enerji-antarktika.md` | Aynı tarihte AKK sistemi, mürettebat, ölçek ve enerji yaklaşımının tartışılması. |
+| 2026-01-08 | ChatGPT | `ham_sohbetler/chatgpt_2026-01-08_antarktika-arac-tasar-m.md` | 3–4 kişilik AKK konsepti, ölçü ve ön fizibilite/stres senaryoları. |
+| 2026-01-08 | Gemini | `ham_sohbetler/2026-01-08_arac-enerji-antarktika.md` | Aynı tarihli AKK sistemi, mürettebat ve ölçek tartışması. |
 
-## Kullanıcının belirttiği yön
+## Kullanıcı kararları
 
 - Araç yerine mobil araştırma/yaşam karakolu konsepti benimsenmiştir.
-- İnsanlı kullanım için 3–4 kişi hedeflenmiştir.
+- İnsanlı kullanımda 3–4 kişi hedeflenmiştir.
 - Birleştirilmiş konsept, ölçü planı ve gerçekçi ön fizibilite istenmiştir.
 - İleri özellikler konsept önerisidir; doğrulanmış tasarım kararı değildir.
 
-## Açık mühendislik doğrulamaları
+## Açık sorular / kaynak sınırlamaları
 
-Kütle, zemin basıncı, enerji bütçesi, güvenlik, yaşam desteği ve lojistik hesapları bağımsız doğrulanmamıştır. İleri malzeme, nükleer/RTG/hidrojen ve ekstrem hareket sistemleri öneri düzeyindedir. CAD, uzman incelemesi ve saha testi kanıtı yoktur.
+- Kütle, zemin basıncı, enerji bütçesi, güvenlik ve lojistik hesaplanmamıştır.
+- İleri malzeme, nükleer/RTG/hidrojen ve ekstrem hareket sistemleri doğrulanmamıştır.
+- CAD, uzman incelemesi veya saha testi yoktur.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Proje ayrımı
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-AKK, Vortex Drift motosiklet/oyun aracı fikrinden ayrı fiziksel araştırma karakolu projesidir.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
 
-## Kaynak sınırı
+## Dış Kaynaklar ve Kanıtlar
 
-Sohbet dosya adları ZIP içindeki kaynak kayıtlarına referanstır. Ham sohbet transkriptleri ve mühendislik ekleri GitHub'a yüklenmemiştir.
+- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
+- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
+- Bu proje için doğrulanmış dış kaynak dosyası bulunmadı.

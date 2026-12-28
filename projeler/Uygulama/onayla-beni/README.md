@@ -1,19 +1,20 @@
-# Onayla Beni / ApproveMe
+# Yürüyüş Ödülü ve OnaylaBeni Fikirleri
 
-Kullanıcıların günlük olaylarını, kararlarını veya küçük başarılarını anlatarak kişiselleştirilmiş, mizahi/resmî/övgü dolu bir “onay” ve paylaşılabilir sertifika alabildiği mobil mikro-eğlence ürünü. İlk slogan önerisi: “Her Şeyde Haklısın, Biz de Bunu Tescilliyoruz.” Sohbette ApproveMe markası ve ürün stratejisi genişletildi.
+Klasörde iki ayrı fikir var: Temmuzda yürüdükçe ödül veren sürdürülebilir model; Ekimde ücretli, kişiselleştirilmiş onay uygulaması. Ham kayıtlar bunları tek ürün saymıyor.
 
-## Ürün vaadi
-Kullanıcının anlattığı olayı gerçekten kullanan özgün bir karar/metin üretmek; bunu görsel sertifikaya dönüştürmek; arşivleme ve tek dokunuşla paylaşım sağlamak. Uygulama gerçek mahkeme, psikolojik danışman veya nesnel hakem değildir; eğlence amaçlıdır.
+## Kapsam
+Bu notlar ham konuşmalara dayanır. Öneriler karar sayılmaz; kod, test ve canlı sistem durumu bağımsız olarak doğrulanmamıştır.
 
-## Kaynaklar
-- [Kaynak indeksi](sources/chatgpt-export-source-index.md)
-- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
-- [Proje geçmişi](PROJECT_HISTORY.md) · [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-Kod, backend, ödeme entegrasyonu veya mağaza yayını kaynak sohbetlerde doğrulanmamıştır.
+- Ham sohbet kaynakları: Gemini `2`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Gemini + ChatGPT dışa aktarımı
-- Kaynak sohbet: **3** (Gemini 2, ChatGPT 1); **11 mesaj**.
-- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
-- Yürüyüşe dayalı ödül/gelir modeli ile kişiselleştirilmiş onay uygulaması ayrı fikirlerdir; tek bir ürün gibi birleştirilmemelidir.
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

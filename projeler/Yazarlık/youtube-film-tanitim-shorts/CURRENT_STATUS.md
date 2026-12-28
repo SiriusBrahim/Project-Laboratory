@@ -1,7 +1,18 @@
 # YouTube Film Tanıtım Shorts — Mevcut Durum
 
-- Fikir aşamasında; kaynak tek bir ChatGPT sohbetidir (2 mesaj).
-- Kullanıcı film tanıtımı odaklı YouTube Shorts videoları hazırlamak için AI destekli programları sormuştur.
-- Asistan video düzenleme, seslendirme, görsel üretimi, altyazı, kurgu ve müzik alanlarında araç örnekleri sunmuştur.
-- Kullanıcı tarafından seçilmiş araç, yayın takvimi, kanal adı veya üretim hattı kaynakta yoktur.
-- Telif/lisans, film klibi kullanımı ve platform politikaları için ayrıca doğrulama gerekir.
+## Ham sohbetlerden doğrulananlar
+
+- Film tanıtımı temalı YouTube Shorts üretmek için yapay zekâ araçlarını soran tek sohbet. AI Whispers’ın yapay zekâ hikâye kanalından farklı bir fikir olarak ayrı tutuldu.
+- Kaynak toplamı: Gemini 0, ChatGPT 1; 1 sohbet / 2 mesaj.
+
+## Belirtilmemiş / açık sorular
+
+- Hangi fikirlerin nihai eser/proje kapsamına gireceği yalnızca ham sohbetlerden kesinleşmiyor.
+- Asistan önerileri kullanıcı tarafından açıkça benimsenmedikçe karar değildir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

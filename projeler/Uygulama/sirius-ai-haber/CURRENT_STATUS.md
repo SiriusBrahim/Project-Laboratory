@@ -1,37 +1,38 @@
-# Sirius AI Haber — Mevcut Durum
+# Sirius AI Haber Uygulaması - Mevcut Durum
 
-**Kaynak sohbetin 2026-05-20 tarihli kullanıcı beyanına göre:** Android istemci derlemesi başarılıydı. Bu bilgi o tarihteki kullanıcı raporudur; güncel build sonucu olarak yorumlanmamalıdır.
+## Kaynaklardan görülen durum
 
-## Bildirilen uygulama bileşenleri
-- Kotlin, Jetpack Compose, Material 3, MVVM.
-- Supabase/PostgREST, `mobile_news_feed_v1`, Ktor/Supabase client.
-- Room cache, DataStore ayarları, WorkManager bildirim işleri.
-- Sonsuz akış, kategori/kaynak filtreleri, Supabase araması + yerel semantik fallback, cluster tabanlı benzer haberler.
-- Haber görselleri için doğrudan URL, metadata extraction ve yerel fallback.
-- Bookmark/okundu takibi, paylaşım sayacı, tema, cache temizleme, bilgi/lisans/gizlilik ekranları.
-- Sirius AI Analizi: bağlam, kaynak perspektifi, çelişki, güvenilirlik, tarihsel bağlam, dikkat notları ve tarafsız özet.
-- AdMob reklam alanları ve ödüllü destek akışı.
-- Billing iskeleti var; ürün ID'leri etkin değil olarak bildirildi.
+- Sohbet arşivinde bu bağlamda 10 konuşma bulunmuştur.
+- Konuşmaların somut proje kararları ve raporlanan durumları ham sohbetlerde korunmuştur.
 
-## Bilinen teknik notlar (2026-05-20 beyanı)
-- `android.disallowKotlinSourceSets=false` kaldırılmamalı; mevcut KSP/AGP düzeninde sorun çıkarabileceği bildirildi.
-- Deneysel Gradle uyarısı, KSP/Kotlin sürüm uyumsuzluk uyarısı ve deprecated API uyarıları mevcut; kullanıcı bunların build'i bozmadığını bildirdi.
+## Öne çıkan kullanıcı taleplerinden örnekler
 
-## Doğrulama sınırı
-Güncel kod, Supabase şeması/Edge Functions, reklam politikası uyumu, mağaza yayını, üretim metrikleri ve bugünkü build bu arşivleme sırasında bağımsız doğrulanmadı.
+- Türkiyedeki tüm haber akışını çeken bir uygulama yapmayı düşünüyorum. Sanırım RSS ile bu mümkün olur
+- bir uygulama yapıyorum. benim için TRT Haber, AA, Hürriyet gibi kurumların RSS linklerini bir liste olarak tutacağız. bu türkiyedeki haber kurumlarının rss linklerini paylaşır mısın
+- Proje İş Planı adlı Gemini Canvas oluşturuldu
+- faz 1 planını uygulayarak kod yazmaya başlar mısın
+- uygulamayı çalıştırdığımda resimdeki uyarıyı veriyor? sorun çözebilir misin?
+- -- 1. Index (performans için kritik) CREATE INDEX IF NOT EXISTS idx_story_clusters_last_updated ON story_clusters(last_updated DESC); -- 2. Lock tablosu (eğer yoksa) CREATE TABLE IF NOT EXISTS process_locks ( lock_key TEXT PRIMARY KEY, lock_id UUID NOT NULL, acquired_at TIMESTAMPTZ NOT NULL, expires_at TIMESTAMPTZ NOT NULL ); CREATE INDEX idx_process_locks_expires ON process_locks(expires_at); yukarıdaki kodu sql editörde çalıştırınca aşağıdaki hata verdi çözümü ne? Error running SQL query Faile
+- Database Operations Fix adlı Gemini Canvas oluşturuldu
+- Database Operations adlı Gemini Canvas oluşturuldu
+- mobil uygulamama maddi destek vermek isteyenleri google playde paketler almaya nasıl yönlendirebilirim?
+- Kurguladığım haber uygulaması için şöyle bir fikrim var. Radyo gibi reklamlı müzik çalma özelliği ekleyebilir miyiz? Reklam veya müzikler için sürekli uygulama güncellemesi yapmak zorunda kalmamalıyız.
 
-## Kaynak kapsamı ve güncellik
-Kaynak manifestte 2026-05-03, 2026-05-07, 2026-05-20 ve 2026-05-28 tarihli dört sohbet listelenir. Ayrıntılı sentez bu grupta yalnızca 2026-05-20 teknik durum sohbetini tam olarak işler; diğer üç sohbetin ayrıntıları manifestteki kayıtlarıyla korunur, burada yeniden doğrulanmış sayılmaz. Bu nedenle radyo özelliği ve 2026-05-07 yamasının güncel koda uygulanmış olduğu varsayılmamalıdır.
+## Belirtilmemiş / Açık soru
 
-## 2026-12-24 ek kaynak durumu
+- Güncel kod, derleme veya canlı sistem durumu bağımsız olarak doğrulanmamıştır.
+- Sohbetlerde tamamlandı olarak belirtilmeyen işler doğrulanmış tamamlanmış iş sayılmamıştır.
 
-- Haber toplama/işleme, clustering, kategori, son dakika ve sıfır kesintili DB/API geçişi konuları ayrıntılı plan düzeyinde ele alındı; bu tasarım kararlarının tamamının Supabase'e uygulandığına dair kaynak kanıtı yok.
-- Gemini entegrasyonunda ilk model çağrıları model adı/API sürümü uyumsuzluğu ve free-tier kotası 0 nedeniyle başarısız oldu. Sonraki tekil testte HTTP 200 ve özet metni döndü; bu, üretim seviyesinde sürekli erişim kanıtı değildir.
-- Clustering testlerinde bir örnek batch 10/10 yeni cluster oluşturdu; sonraki debug batch 10/10 işledi, 3 eşleşme ve 7 yeni cluster verdi. Entity extraction ve eşleşme kalitesi hâlâ iyileştirme/ölçüm gerektiriyor.
-- Radyo özelliği yalnızca planlama aşamasındadır. İlk önerilen ürün modeli canlı senkron yayın değil, dinamik playlist tabanlı sesli haber akışıdır.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-Bu durum kaynak sohbetlerdeki test çıktıları ve plan önerilerinin özetidir; güncel Supabase deployment'ı veya Android build'i bu arşiv işleminde doğrulanmadı.
+- Ham sohbet kaynakları: Gemini `10`, ChatGPT `4`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## 2026-12-24 — Marka varlığı kaynak notu
-2026-04-06 tarihli Logo değerlendirmesi sohbetinde SIRIUSAI yazılı bir logo için üç görsel iterasyon değerlendirilmiştir. Bunun Sirius AI Haber uygulamasının markası olma ihtimali vardır, ancak kaynak sohbet doğrudan uygulama bağlantısını ve onaylanmış nihai sürümü kanıtlamaz. Mevcut uygulama logosu veya mağaza varlığıyla aynı olduğu varsayılmamalıdır. Üç görsel kaynak JSON eklerinde bulunur; bu arşiv commitinde GitHub'a aktarılmamıştır.
+- Dış kaynak dosyası sayısı: **40**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

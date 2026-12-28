@@ -1,11 +1,19 @@
-# Sonsuz Merdiven — Sonraki Adımlar
+# 13 Bulut Hikâyesi - Sonraki Adımlar
 
-1. Fikrin kısa hikâye olarak kalacağını doğrula; kısa film veya başka formata dönüşüm kullanıcı kararı gerektirir.
-2. Önce hikâyenin merkezî sorusunu seç: karakterin fiziksel olarak çıkış araması mı, kendi hareket alışkanlığını sorgulaması mı, yoksa sonsuzluk karşısında anlam araması mı? Bunlar seçeneklerdir, mevcut karar değildir.
-3. Karakterin kimliğini, merdivende uyanmadan önceki durumunu, neden çıkmak istediğini ve fiziksel sınırlarını tanımla.
-4. Merdivenin kurallarını belirle: basamaklar döngüsel mi, yönler değişiyor mu, zaman ilerliyor mu, çevre gözlemlenebilir biçimde değişiyor mu? Her kuralın anlatı içi tutarlılığını koru.
-5. Asistanın “durmak”, “kuralları bozmak” ve “kabullenmek” önerilerini alternatif çözüm yolları olarak değerlendir; bunlardan birini kullanıcı onayı olmadan final yapma.
-6. Karakterin en az iki farklı strateji denemesini ve bu denemelerin fiziksel/psikolojik sonuçlarını tasarla.
-7. Kırılma anı ve finali seç; açıklayıcı bir twist zorunlu değildir. Belirsizlik korunacaksa bunun bilinçli anlatı tercihi olduğunu belirle.
-8. Kullanıcı onayıyla kısa bir beat sheet hazırla, ardından ilk taslağı yaz.
-9. Taslakta merdivenin mekânsal kuralları, yorgunluk/beden sürekliliği ve karakterin karar değişimi için tutarlılık denetimi yap.
+## Belge öncelikleri
+
+1. İlgili ham sohbetlerdeki somut görevleri kaynak bazında doğrula.
+2. Proje için yeni kararları ayrı bir kayıtla belgele.
+3. Tamamlanmış üretim, test ve dağıtım kanıtlarını kaynaklarla eşleştir.
+
+## Kabul ölçütü
+
+- Yeni adım yalnızca sohbet geçmişi veya bağımsız doğrulanmış kanıtla desteklenmelidir.
+- Riskler ve bilinmeyenler açıkça bırakılmalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

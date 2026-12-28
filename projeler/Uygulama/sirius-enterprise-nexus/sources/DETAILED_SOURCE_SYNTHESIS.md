@@ -1,21 +1,29 @@
-# Sirius Enterprise Nexus — Ayrıntılı Kaynak Sentezi
+# SiriusAI Marka ve Logo Tasarımı - Ayrıntılı Kaynak Sentezi
 
-## Kaynaklar
-- 2026-04-06 — SiriusAi marka/görsel kimlik konuşmaları (Gemini, 2 sohbet).
-- 2026-04-25 – 2026-04-26 — `2026-04-25_veri-sistem-android.md` (Gemini, 12 mesaj; aynı kaynak Second Brain AI projesinde de kullanılır).
-- 2026-04-26 — “SEN Modüler Sistem Geliştirmesi” (ChatGPT, 12 mesaj; conversation ID `69ee7564-17e0-83eb-8e59-cbe2f246bc55`).
+## Kaynak kapsamı
 
-## Kullanıcının hedefi
-Büyük ve köklü firmalar için e-posta, iletişim, dosya transferi, finansal takip, raporlama, görev/iş akışı ve yönetim işlevlerini tek kurumsal omurgada birleştiren; modüler, güvenli ve dayanıklı bir platform tasarlamak. Özellikle bir modülün çökmesi veya saldırıya uğraması halinde diğer modüllerin çalışmaya devam etmesi ve sistemin kesintiye karşı dayanıklı olması önemli hedeflerdir.
+- Bu sentezin kaynağı: 2 ham sohbet dosyası.
+- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
 
-## 2026-04-25 – 2026-04-26 Gemini kaynağı
-Kullanıcı önce Android telefon için kişisel uygulama önerisi istedi. Gemini “Second Brain AI” adlı kişisel operasyon merkezi fikrini sundu; kullanıcı bunu daha sonra ele almak üzere saklamayı istedi. Ardından kullanıcı kurumsal uygulama tasarımına geçti; e-postaların ve diğer işlerin tek platformdan yürütülmesi ile sistem çökmesi halinde iş sürekliliği sorularını gündeme getirdi. Bu kaynak SEN ve Second Brain AI arasında kapsam ayrımıyla referanslanır.
+## Kaynaklanan kullanıcı taleplerinden örnekler
 
-## 2026-04-26 ChatGPT kaynağı
-İlk kullanıcı şeması Universal UI, Python backend operasyonel modülleri, AI Engine, Security & Resilience ve Data Layer katmanlarını içeriyordu. Kullanıcı V1/V2/V3 aşamalı mimari yaklaşımını paylaştı. V3.1 için Control Plane, data ownership/contracts, event mesh, cognitive architecture, closed-loop digital twin, decision observability, runtime security, time-aware workflow ve multi-tenancy başlıkları kullanıcı mesajında ortaya kondu. Bu başlıklar hedef/öneri olarak belgelenmiştir; üretim mimarisi veya uygulanmış teknoloji seçimi değildir.
+- Görsel Sembol: "SiriusAi" yazısının hemen üzerinde veya solunda yer alan, modern, dört veya sekiz köşeli, temiz hatlara sahip geometrik bir yıldız simgesi. Yıldızın bir köşesi hafifçe yukarı ve sağa (geleceği) işaret etmeli. ​Tipografi (Yazı Tipi): Sans-serif (düz, tırnaksız), modern ve kalın bir yazı tipi. "Sirius" kısmı normal, "Ai" kısmı ise daha kalın (bold) veya farklı bir tonda yazılabilir. ​Renk Paleti: ​Ana Renk: Derin Gece Mavisi (Güven ve teknoloji). ​Vurgu Rengi: Elektrik Mavisi veya 
+- Amatör program geliştiriyorum. Yaptığım bir kaç programı yayınmalamak için marka oluşturdum. "SiriusAi"
 
-## Kullanıcı kararı ile öneri ayrımı
-Kullanıcının açık hedefleri modüler kurumsal platform, hata/saldırı izolasyonu, kurumsal e-posta ve iş akışlarının tek omurgada toplanması ve kademeli V1/V2/V3 yaklaşımıdır. Belirli ürün/teknoloji seçimlerinin çoğu öneri niteliğindedir; Kafka, Kubernetes, FastAPI, Redis, OPA, service mesh vb. nihai stack kararı olarak kaydedilmemelidir.
+## Belirsizlikler
 
-## Açık kararlar
-İlk ürün kapsamı, ilk iş alanı, V1 modül sınırları, V2 geçiş ölçütleri, deployment modeli, veri sahipliği, RTO/RPO, SLO, threat model, uyumluluk ve maliyet sınırları belirlenmemiştir. Kod, canlı sistem, bulut deployment veya güvenlik testi kanıtı yoktur.
+- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
+- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Güncel Harici Kaynak Durumu
+
+- Doğrulanmış harici kaynak sayısı: 0.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

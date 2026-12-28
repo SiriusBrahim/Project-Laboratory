@@ -1,12 +1,23 @@
-# Son Mesaj — Sonraki Adımlar
+# Sonraki Adımlar
 
-1. Hikâyenin uzun formda da korunacak ana gizemini ve gerçek mekanizmasını belirle.
-2. Adamın geçmişindeki unutmak istediği olayı seç; bu olayın kapı, mesaj ve “içeride olma” fikriyle nedensel bağını kur.
-3. Mesajların zaman kurallarını yaz: kim gönderiyor, hangi sırayla, hangi koşulda ve neden?
-4. Kapının dışındaki ses/siluet ile içerideki adam arasındaki ilişkiyi netleştir.
-5. Beş aşamalı taslağı bölüm/sekans planına genişlet; her aşamada yeni bilgi ve geri dönüşsüz karar bulunmasını sağla.
-6. Ters köşeyi önceden adil ipuçlarıyla hazırla; finalde açıklama yükünü tek bir cümleye bırakma.
-7. Kısa öykü metni yazıldıktan sonra 30 saniyelik video için 4 sahnelik yoğunlaştırılmış sürümü çıkar.
-8. Video üretilecekse karakter referansı, mekân sürekliliği, mesaj ekranı metinleri ve ses tasarımını ayrı üretim notlarına dönüştür.
+Kaynakta cevabı olmayan sorular:
+- - Video metni hikâyeye aynen taşınacak mı, değişecek mi?
+- - Kısa öykü mü roman mı; tür ve uzunluk nasıl belirlenecek?
+- - Ana karakter, geçmiş olay ve mesajın mekanizması nedir?
+- - Hangi açıklama/final seçildi; asistan taslakları kabul edildi mi?
 
-**Kabul ölçütü:** Gerçek mekanizma ve karakter geçmişi seçilmeden öykü nihai taslak sayılmamalıdır.
+Bunlar teyit sorularıdır, käyttäjän taahhüdü değildir. Yalnızca ChatGPT kaynağı `chatgpt_2026-10-17_son-mesaj-roman.md` (2026-10-17–2026-12-16) mevcut; Gemini sohbeti yok. Ham transkript değiştirilmemiştir.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `0`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

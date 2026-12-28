@@ -1,8 +1,18 @@
-# İlham Uygulaması — Kararlar ve Açık Noktalar
+# İlham Uygulaması - Kararlar
 
-## Kullanıcı tarafından belirtilenler
-- Kullanıcı mevcut `6yildiz9-maker/ilham` uygulamasını inceletmek ve geliştirme önerileri almak istedi.
-- Yerel dosyanın incelenmesi için paylaşılması, kodun belirli bir teknolojiyle yeniden yazılması veya önerilerin kabul edilmesi anlamına gelmez.
+## Doğrulanmış kararlar
 
-## Asistan önerileri (karar değildir)
-Kalıcı PDF cache, semantic embeddings, sayfa bazlı streaming ve terminal arayüzü iyileştirme önerileridir. Kullanıcı onayı/uygulama kanıtı bulunmuyor.
+- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
+- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
+
+## Belirtilmemiş / Açık soru
+
+- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
+- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

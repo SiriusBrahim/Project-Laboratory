@@ -1,18 +1,30 @@
 # Podcast Projesi
 
-Podcast yayını başlatma fikri. İlk konuşmada sinema/bilimkurgu, yazılım/oyun geliştirme, karanlık hikâyeler, gece psikolojisi, motosiklet/yol hikâyeleri ve finans gibi konu alanları önerilmiştir.
+- Kategori: İş Fikri
+- Depo durumu: Yeni
+- Ham sohbet sayısı: 1
 
-## Kaynakta kullanıcı tarafından belirtilenler
-- Bir podcast yapmak istediğini ve konu başlıkları aradığını belirtmiştir.
-- Sonraki mesajında yalnızca konu başlıkları ve her biri için kısa örnek cümleler istemiştir.
+## Kapsam
 
-## Belgeler
-- [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
-- [Proje geçmişi](PROJECT_HISTORY.md) · [Kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [Kaynak referansı](sources/gemini-chatgpt-export-reference.md)
+Bu klasör, Gemini sohbet geçmişinde Podcast Projesi bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
 
-**Durum:** Konu keşfi; seçilmiş format, isim, hedef kitle veya yayın planı yoktur.
+## Sonuçların kapsam sınırı
 
-## Zaman çizelgesi
+- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
+- Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
+- Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
 
-[Kaynaklara dayalı zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md).
+## Arşiv belgeleri
+
+- Mevcut durum: CURRENT_STATUS.md
+- Kararlar: DECISIONS.md
+- Sonraki adımlar: NEXT_STEPS.md
+- Proje geçmişi: PROJECT_HISTORY.md
+- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

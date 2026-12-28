@@ -1,9 +1,13 @@
-# Katlanabilir Buggy Konsepti — Teyit Gerekenler
+# Katlanabilir Buggy Konsepti — Teyit Gerektirenler
 
-1. Referans görsel/video veya tasarım çizimini yeniden sağla.
-2. Katlanma sırasında hangi şasi ve gövde parçalarının hareket edeceğini belirle.
-3. Yolcu kapasitesi, yük, hız, arazi ve taşıma senaryosunu tanımla.
-4. Kilitleme, devrilme, çarpışma ve yapısal yükler için mühendislik analizi yap.
-5. Konsept çizimini prototip ve uzman incelemesinden ayır.
+Aşağıdakiler arşivdeki belirsizlikleri kapatmak için öneridir; kullanıcı taahhüdü veya tamamlanmış iş değildir.
 
-Bunlar öneridir; tamamlanmış mühendislik çalışması değildir.
+1. Referans videoyu sağlayıp katlanma hareketini tarif et.
+2. Kapasite ve kullanım senaryosunu belirlemeden teknik fizibilite iddiası kurma.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

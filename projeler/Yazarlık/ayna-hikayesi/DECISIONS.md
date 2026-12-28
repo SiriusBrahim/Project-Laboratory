@@ -1,18 +1,17 @@
-# Ayna Hikâyesi — Kararlar ve Yaratıcı İlkeler
+# Ayna Hikâyesi — Kararlar ve kaynak ayrımı
 
-## Kullanıcı tarafından belirlenen çekirdek
-- Mekân: bulutların üzerinde, dev bir ayna.
-- Başlangıç: Adam hafızasız uyanır; öncesini ve gelişini hatırlamaz.
-- Yansıma: adama benzer ancak ondan farklıdır; Tanrı'nın adam suretindeki yansımasıdır.
-- Anlatım: Adam ile Tanrı arasında diyalog ağırlıklı.
-- Referans: *The Man from Earth* benzeri iki kişilik konuşma yapısı.
-- Melekler ve şeytanın katılımı olasılığı açık bırakılmıştır.
+## Kullanıcı tarafından açıkça belirtilenler
 
-## Henüz karar olmayan asistan önerileri
-Ayna'nın ihtimalleri göstermesi, meleklerin düzeni temsil etmesi, şeytanın özgür irade savunucusu olması, kozmik mahkeme, Tanrı'nın yalnızlığı, döngü veya Tanrı'nın ölümü gibi fikirler öneri düzeyindedir.
+- Mevcut ham kaynakta bulutlar üstündeki aynada uyanan adam ve aynadaki Tanrı ile konuşma fikri vardır. Kullanıcı dört sohbeti bu yazarlık fikri altında toplamayı istedi; diğer fikirlerin olay örgüsüne dahil edildiği henüz doğrulanmamıştır.
 
-## Yaratıcı dikkat
-Hikâye, gerçek teolojik iddiaları anlatıcı gerçeği gibi sunmak yerine karakterlerin tartıştığı fikirler olarak ele alabilir. Tanrı'nın motivasyonu ve insanın özgür iradesi konusunda tek taraflı, aceleci cevap yerine dramatik karşı argümanlar kurulmalıdır.
+## Açık kalanlar
 
-## Açık kararlar
-Adamın birey mi insanlığın temsili mi olduğu; Tanrı'nın ontolojik doğası ve sınırları; Şeytan'ın konumu; meleklerin kişiliği; aynanın fiziksel/metafizik kuralları; hikâyenin tür ağırlığı ve final.
+- Dosyaların aynı klasörde arşivlenmesi, her ayrıntının tek bir kanona/ürüne ait olduğunu kanıtlamaz.
+- Asistan yanıtları kullanıcı kararı veya bağımsız doğrulanmış gerçek sayılmaz.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

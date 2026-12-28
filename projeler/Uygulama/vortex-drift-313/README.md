@@ -1,21 +1,18 @@
-# Vortex Drift 313
+# Vortex Drift: 313
 
-Android için 2D neon-arcade / endless runner. Near miss, faz/renk değişimi, combo ve ritmik hızlanma ile oyuncuda flow state üretmeyi hedefler.
+- Kategori: Uygulama
+- Ham sohbet: Gemini 2, ChatGPT 2; toplam 4 sohbet / 24 mesaj
+- Birleştirme: `klasik-el-konsolu-araba-oyunu`, kullanıcının talimatıyla Vortex Drift'in ilk oyun fikri olarak bağlandı.
 
-## Kaynak temelli durum
-Kaynak sohbet ayrıntılı yapım planı ve yazılı ana menü tasarımı içeriyor. Godot 4 önerilmiş; kod veya çalışan Android build doğrulanmıyor.
+Arşivdeki oyun çalışması, eski el konsolu araba oyunlarından esinlenen 2D aksiyon fikrinden Android Vortex Drift: 313 için yapım planı ve menü isteğine uzanır. Eylül 2026 kayıtları oyun için üstten görünümlü futuristik motosiklet görseli istekleridir. Seçilmiş oyun motoru, nihai mekanikler ve çalışan uygulama ham konuşmalardan doğrulanamıyor.
 
-## Belgeler
-- [Proje geçmişi](PROJECT_HISTORY.md)
-- [Güncel durum](CURRENT_STATUS.md)
-- [Kararlar](DECISIONS.md)
-- [Sonraki adımlar](NEXT_STEPS.md)
-- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [Kaynak sohbet indeksi](sources/chatgpt-export-source-index.md)
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
+AKK ile ilgili Gemini ham sohbeti, Antarktika Keşif Karakolu projesinin kanonik `ham_sohbetler/` klasörüne taşınmıştır. `birlesik_kaynaklar/onceki-vortex-drift-313/` altındaki tarihsel snapshot korunmuştur, ancak AKK kaydı bu projenin aktif ham sohbet sayısına dahil değildir.
 
-Vortex Drift için kullanıcı kod değil yapım planı istedi. Menü 3D hisli olabilir; oynanış 2D mobil arcade olarak tarif edilmiştir.
+Önceki kaynak dokümanları `birlesik_kaynaklar/` altında korunur. Fikir/plan konuşmaları kod, build, test veya yayımlanmış oyun kanıtı sayılmaz.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Gemini + ChatGPT dışa aktarımı
-- Kaynak sohbet: **4** (Gemini 2, ChatGPT 2); **24 mesaj**.
-- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **5**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

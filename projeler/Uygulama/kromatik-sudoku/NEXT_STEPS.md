@@ -1,17 +1,26 @@
-# Sonraki Adımlar — Kromatik Sudoku
+# Mermer Ritim Oyunu / Piramit Sudoku Oyunu - Sonraki Adımlar
 
-1. Nihai oyun tahtasının 36 hücreli model mi, 405 yüzey hücreli açınım mı olduğunu kararlaştır.
-2. Hücre ID, koordinat, yön, yüz ve katman alanlarını tanımla.
-3. Dört yüzün kenar eşleşmelerini ve kare taban bağlantılarını listele.
-4. Benzersiz hücre sayısı ile yüz üyelik sayısını ayır; ortak hücre üyeliklerini modelle.
-5. Yüz/hat/katman/bölge/renk constraint setlerini formalize et.
-6. Solver ile tutarlılık, çözülebilirlik ve tekil çözüm testi yap.
-7. Python geometri üreticisini terminal çıktısı ve görsel debug ile doğrula.
-8. Sayı yerleşimi için merkez, yön, font bounds ve z-order testleri yaz.
-9. Matematik kilitlendikten sonra oyun motoru/UI/puzzle generator entegrasyonuna geç.
+## Belge öncelikleri
 
-## Geometri kabul kapısı — ek netleştirme
+1. İlgili ham sohbetlerdeki somut görevleri kaynak bazında doğrula.
+2. Proje için yeni kararları ayrı bir kayıtla belgele.
+3. Tamamlanmış üretim, test ve dağıtım kanıtlarını kaynaklarla eşleştir.
 
-- 405 hücrelik terminal özeti başarılı/istenen çıktı olarak raporlanmamalı; kullanıcı bunu yetersiz buldu.
-- Önce 36 aktif hücreli mega üçgen oyun modeli ile 405 yüzey elemanlı açılmış piramit modelinin farklı veri temsilleri olduğu korunmalı.
-- Sonraki geometri denemesi, yalnızca hücre sayısını yazdırmak yerine kullanıcı tarafından istenen gerçek koordinat/yerleşim görünümünü terminalde doğrulamalı.
+## Kabul ölçütü
+
+- Yeni adım yalnızca sohbet geçmişi veya bağımsız doğrulanmış kanıtla desteklenmelidir.
+- Riskler ve bilinmeyenler açıkça bırakılmalıdır.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `5`, ChatGPT `5`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **7**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

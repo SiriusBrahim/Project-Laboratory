@@ -1,64 +1,50 @@
-# AI Yazar Stüdyosu — Ayrıntılı Kaynak Sohbet Sentezi
+# AI Yazar Uygulaması / AI Yazar ve Anlatı Mimarisi Uygulaması / Dilekçe Stüdyosu AI / Kişisel Sohbet Botu / Kodlama İçin Yapay Zekâ Tarayıcısı / Literary OS - AI Yazar Stüdyosu / Ollama ve Yerel Yapay Zekâ - Ayrıntılı Kaynak Sentezi
 
-## 1. Ürün vizyonu
-Kullanıcı, tek bir metin üreticiden ziyade yazarlık sürecinin tüm aşamalarını yöneten profesyonel bir “atölye” istedi. İlk prototiplerden gelen güçlü özellikler birleştirilmeli; UI sadeleşirken yazı üretim parametreleri, hikâye mimarisi, gerilim/duygu/detay kontrolleri ve editoryal analiz kaybolmamalıdır.
+## Kaynak kapsamı
 
-## 2. İçerik türleri
-Kaynak konuşmada açıkça sayılan türler:
-- Roman üretimi
-- Deneysel edebiyat
-- Senaryo ve dramatik yapı
-- Seri içerik üretimi
-- Akademik metin üretimi
+- Bu sentezin kaynağı: 23 ham sohbet dosyası.
+- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
 
-İlk prototiplerde modern şiir gibi ek seçenekler de görülür; ancak bu seçeneklerin nihai kapsamda sabitlenip sabitlenmediği açık değildir.
+## Kaynaklanan kullanıcı taleplerinden örnekler
 
-## 3. Uçtan uca yazım hattı
-1. Kullanıcı ham fikir, prompt, mevcut metin veya PDF/TXT dosyası girer.
-2. Proje DNA'sı oluşturulur; tür, ton, amaç, çekirdek fikir ve yapı tanımlanır.
-3. Karakterler ve dünya/mekân gibi ayrı fikstürlerde veri geliştirilir.
-4. Her fikstür kendi planını ve alt planlarını tutar.
-5. AI metin üretir; çıktı analiz edilir ve editoryal öneriler sunulur.
-6. Kullanıcı önerileri seçer; seçilen değişiklikler yeni revizyon/çıktı olarak kaydedilir.
-7. Çıktı, bir sonraki fikstüre tekil veya toplu aktarılır.
-8. Nihai metin proje bütünlüğü ve editoryal denetimden geçirilir.
+- burada api key hatası alıyorum bunun sebebi nedir ve düzeltebilir misin?
+- ekteki dosya ai yazar uygulamasının taslak versiyonları. bana kod yazma. sadece uygulamanın tüm versiyonlarını birleştirip bir pipline yapmanı istiyorum. yani bana çıktıyı en profesyonel sağlayan bir uygulama atölyesi istiyorum.
+- ai yazar uygulamasının kod harici alt başlıklarının görselleştirilmesi için aşağıdaki yapıyı düşünüyorum. önerilerinle iyileştirir misin? # 01. Taslak Giriş – Pencere Tasarımı Aşağıda, **Taslak Giriş** fikstürünün her bir alt başlığının kullanıcı arayüzünde nasıl görüneceğini, hangi bileşenlerden oluşacağını görselleştiren metinsel bir tasarım bulacaksınız. Kod veya teknik tanım yok, sadece görsel düzen. --- ## 01.01 Yeni Taslak Oluştur **Pencere öğesi:** Üst araç çubuğunda bir **buton** - Buton
+- aşağıdaki pipeline 'a sahip. ana başlıkların fikstür şeklinde solda göründüğü ve açılış birin fikstürün göründüğü uygulama görseli oluştur. --- # AI Yazar Uygulaması – Tam Pipeline Tasarımı (Başlık Hiyerarşisi) ## 01. Taslak Giriş - 01.01 Yeni Taslak Oluştur - 01.02 Taslak Türü Seçimi - 01.03 Ham Girdi Alanı - 01.04 Yardımcı Girdi Alanları - 01.05 Dosya / Metin İçe Aktarma - 01.06 İlk Temizleme - 01.07 AI Ön Okuma - 01.08 Taslak Sınıflandırma - 01.09 Taslak Çekirdeği Oluşturma - 01.10 Eksik Bilg
+- Büyük Birleşik Uygulama Planı V3.5 adlı Gemini Canvas oluşturuldu
+- planı canvasa ekle. ekran görüntülerinki alanlar içinde iyileştirme tavsiyelerini plana entegre et
+- Kullanıldı: Gemini Uygulamaları
+- _(Boş kullanıcı mesajı)_
+- Benim Bir klonum gibi olan sohbet botu nasıl oluşturabilirim.
+- Bana çok basit bir tarayıcı uygulaması lazım. Gemini ve chatgpt yapay zekalarını api gerektirmeden hesabımla tarayıcı üzerinden buluşturacağız. Mobilden veya bilgisayardan kullanılabilir basit bir uygulama nasıl yapabilirim
+- Kodlama için kendi tarayıcımı yapabilir miyim? Mesela ücretsiz olarak kullandığım api gerektirmeden yapay zekaların kod blokları üzerinde çalışmasını sağlayayım istiyorum
+-  AI Yazar Stüdyosu - Çift Yazar Sistemi * { box-sizing: border-box; margin: 0; padding: 0 } :root { --bg: #07090f; --bg2: #0d1117; --card: rgba(255,255,255,.04); --border: rgba(255,255,255,.08); --p1: #f97316; --p2: #fb923c; --p3: #a855f7; --p4: #c084fc; --p5: #22c55e; --text: #e2e8f0; --muted: #64748b; --success: #10b981; --mistral: #ff6b6b; --grok: #4ecdc4; } body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; overflow-x: hidden; } body::befor
+- Kullanıldı: Gemini Uygulamaları
+- Kullanıldı: Gemini Uygulamaları
+- AI Writer Studio Elite adlı Gemini Canvas oluşturuldu
+- Kullanıldı: Gemini Uygulamaları
+- Kullanıldı: Gemini Uygulamaları
+- Kullanıldı: Gemini Uygulamaları
+- Bu taslakları analiz edip, en iyi özellikleri birleştirerek kapsamlı bir **Literary OS Pro v3 - Unified Architecture** tasarımı oluşturacağım. ## 📋 EXECUTIVE SUMMARY | Versiyon | Temel Katkı | Entegre Edilecek | |----------|-------------|------------------| | v6.x | Deterministic Audit Matrix, Engine Strategies | ✅ Temel kalite sistemi | | v7 | Pre-Production Blueprint, Living Agents, Ghost Text | ✅ Yapısal planlama | | v8.x | Recursive Refinement, Deep Branching, Health-Aware Predictive | ✅ İte
+- Literary OS Sovereign V6 adlı Gemini Canvas oluşturuldu
+- Kullanıldı: Gemini Uygulamaları
+- bilgisayarda yerel olarak çalışacak güçlü bir yapay zeka arıyorum. ücretsiz github da araştırma yapar mısın? ama kapladığı alan çok olmamalı
+- openrouter'da bir ücretsiz yapay zeka aracını kullanmak istiyorum bunu nasıl yapabilirim
 
-## 4. Fikstür mimarisi ve kullanıcı tarafından belirtilen kurallar
-- Sol tarafta thumb-index benzeri sabit bölüm navigasyonu.
-- Fikstürler görsel ve işlevsel olarak birbirinden ayrılır; fakat aynı proje verisine bağlanır.
-- Kaynakta adları açıkça görülen ilk alanlar: 01 Taslak, 02 Proje DNA, 03 Karakterler, 04 Dünya/Mekân. Sonraki fikstürlerin tam adları güncel kaynak ağacından doğrulanmalıdır.
-- Her alt başlık için AI seçenekleri sunmalı; kullanıcı seçim yapabilmelidir.
-- Her fikstürün AI sağlayıcısı bağımsız atanabilir/değiştirilebilir olmalıdır.
-- Fikstürler arası veri akışına güvenilemediğinde manuel Güncelle/Refresh butonu bulunmalıdır.
-- Düzenleme otomatik kaydedilmeli; geçmiş, geri alma ve ileri alma desteklenmelidir.
-- Her fikstür kendi düzenleme/komut kayıtlarını ham taslaktan ayrı tutmalıdır.
-- Bir ana taslak plan ve birden fazla alt taslak planı desteklenmelidir.
-- Her plan için birden fazla revizyon ve birden fazla çıktı saklanmalıdır.
-- Alt plan ile çıktı arasında izlenebilir eşleştirme olmalı; ana plan açıkça seçilmelidir.
-- Çıktılar sonraki fikstüre tek tek veya toplu gönderilebilmelidir.
+## Belirsizlikler
 
-## 5. Uzun metin stratejisi
-Kullanıcı, yapay zekâların roman gibi uzun metinleri tek seferde işlemekte ve tek parça çıktı üretmekte başarısız olabileceğini belirtti. Bu nedenle metin bölüm/sahne/parça düzeyinde ele alınmalı; plan ve çıktı eşleşmeleri kaybolmamalı; tüm parçalar için ortak ana plan seçilebilmelidir.
+- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
+- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## 6. Sağlayıcı yönlendirme
-- Birden fazla AI sağlayıcısı ve ücretsiz API anahtarı kullanımı araştırıldı.
-- Hızlı ve düşük maliyetli işler daha hızlı tüketilebilen modellere; uzun/karmaşık işler daha güçlü modellere yönlendirilebilir.
-- Bu yaklaşım fikstür bazında sağlayıcı/model seçimini gerektirir.
-- Hata durumunda timeout, rate limit, kota takibi, retry ve fallback gerekir.
-- Kullanıcı başlangıçta yalnızca kendisinin kullanacağını, ileride halka açılma ihtimalinin bulunduğunu belirtti.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## 7. Teknik prototip ve güvenlik
-- Şubat 2026'da HTML/JS ve React prototipleri arasında özellik kıyaslamaları yapıldı.
-- Mart 2026'da bir React/Firebase kodunun Kotlin Android dosyalarına dönüştürülmesi istendi.
-- Haziran 2026'da Electron/Node uygulamasındaki server.js, electron/main.js, public/app.js ve package.json dosyaları incelendi. Localhost'a bağlama, açık CORS'u kaldırma, atomik JSON yazma, retry mantığı ve desktop start komutu üzerinde değişiklikler raporlandı.
-- Aynı kaynak kod örneklerinden birinde Mistral anahtarı doğrudan HTML/JS içine yazılmıştı. Bu gizli değer arşive kopyalanmadı; geçerliyse iptal edilmesi gerekir.
-- Haziran 8–10'da kullanıcı kodlama yerine önce iskelet ve pipeline mimarisini aşamalı kurmayı istedi.
+- Dış kaynak dosyası sayısı: **4**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
 
-## 8. Gelecek TTS kararı
-TTS entegrasyonu sonraki aşamaya bırakılmakla birlikte Voice Passport için şu veri alanlarının korunması istendi: voice_provider_id, speaker/voice_id veya seed hash, SSML/prosody ayarları ve notlar.
+## Güncel Harici Kaynak Durumu
 
-## 9. Açık noktalar
-- Güncel PyQt6 ai-yazar-unified çalışma ağacındaki fixture adları ve uygulama durumu repo üzerinden doğrulanmalıdır.
-- Eski HTML/React/Electron/Kotlin örneklerinden hangilerinin yalnızca referans, hangilerinin taşınacak özellik olduğu belirlenmelidir.
-- JSON/JSONL veri şeması, autosave, undo/redo, revision-output bağlantısı ve provider registry test edilmelidir.
-- TTS Voice Passport tasarlanmış bir gereksinimdir; bu kaynaklar uygulanmış TTS entegrasyonunu kanıtlamaz.
+- Doğrulanmış harici kaynak sayısı: 4.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

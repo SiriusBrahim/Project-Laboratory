@@ -1,45 +1,21 @@
 # Gece Yarısı ve Neon Işıkları
 
-- **Kategori:** Yazarlık
-- **Tür:** Kısa edebî hikâye / romantik dram
-- **Dönem:** 1986
-- **Temel mekân ve zaman:** Bir diskotek, tek gece
-- **İlham kaynakları:** Modern Talking – *Cheri Cheri Lady* ve *Brother Louie*
-- **Durum:** İlk tamamlanmış hikâye taslağı mevcut; nihai metin değil.
-- **Kaynak arşiv:** [2026-12-23 kaynak sohbet arşivi](./sources/2026-12-23-kaynak-sohbet-arsivi.md)
+Modern Talking şarkılarından ilham alan aşk hikâyesi; kullanıcı sonradan Elias–Lara–Louie aşk üçgeni, 1986 diskotek gecesi ve tek parça finali olan yaklaşık 1000 kelimelik öykü istedi.
 
-## Proje özeti
+Yalnızca ChatGPT kaynağı `chatgpt_2025-12-26_cheri-cheri-lady-roman.md` (2025-12-26) incelendi; Gemini sohbeti yok. Ham transkript değiştirilmemiştir.
 
-1986 yılında, tek bir gecede ve tek bir diskotekte geçen romantik/psikolojik dram. Elias, Lara ve Louie arasındaki aşk üçgeni; romantik idealizasyon, kıskançlık, arkadaşlık ve sahiplenme temaları etrafında gelişir.
+- [CURRENT_STATUS](CURRENT_STATUS.md) · [DECISIONS](DECISIONS.md) · [NEXT_STEPS](NEXT_STEPS.md) · [PROJECT_HISTORY](PROJECT_HISTORY.md) · [Synthesis](sources/DETAILED_SOURCE_SYNTHESIS.md) · [Source index](sources/chatgpt-export-source-index.md) · [Timeline](TIMELINE_VE_KARARLAR.md)
 
-*Cheri Cheri Lady* romantik yakınlaşmayı ve Elias'ın iç dünyasını, *Brother Louie* ise rekabeti ve kıskançlığı temsil eden müzikal esin kaynaklarıdır.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-## Temel yaratıcı ilke
+- Ham sohbet kaynakları: Gemini `0`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-Lara, iki erkek arasında kazanılacak bir ödül değildir. Kendi iradesi ve kararları olan bağımsız bir karakterdir.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## Mevcut taslak
-
-Kaynak arşivin EK A bölümünde sohbet sırasında oluşturulmuş ilk tamamlanmış hikâye taslağı eksiksiz olarak bulunur. Bu taslak nihai metin olarak onaylanmamıştır.
-
-## Açık konular
-
-- Anlatıcı ve bakış açısı kesinleşmedi.
-- Elias, Lara ve Louie'nin yaşları, geçmişleri ve ilişkilerinin ayrıntıları belirlenmedi.
-- Louie'nin gerçek motivasyonu henüz geliştirilmedi.
-- Taslaktaki kulüp dışına çıkan sahneler tek mekân kuralıyla çelişiyor.
-- 1986 dönem ayrıntıları ve şarkıların kronolojik uygunluğu araştırılmadı.
-- Hikâyenin yaklaşık 1000 kelime hedefi ölçülmedi.
-
-## Belge haritası
-- [Proje geçmişi](./PROJECT_HISTORY.md)
-- [Güncel durum](./CURRENT_STATUS.md)
-- [Kararlar](./DECISIONS.md)
-- [Sonraki adımlar](./NEXT_STEPS.md)
-- [Kaynak sohbet arşivi](./sources/2026-12-23-kaynak-sohbet-arsivi.md)
-- [Birleşik zaman çizelgesi ve karar takibi](./TIMELINE_VE_KARARLAR.md)
-
-## Gemini + ChatGPT dışa aktarımı
-- Kaynak sohbet: **1** (Gemini 0, ChatGPT 1); **10 mesaj**.
-- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
-- ZIP, tek gece/tek diskotek, 1986, Elias–Lara–Louie ve Modern Talking şarkılarından esinlenen romantik dram taslağını doğrular; şarkı sözü düzenleme/Suno içeriği değildir.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

@@ -1,33 +1,26 @@
-# Güncel Proje Durumu
+# Dört İşlem Bulmaca Oyunu — Mevcut Durum
 
-**Aşama:** Fikir ve gereksinim tanımlama.
+## Ham sohbetlerden doğrulananlar
 
-## Tanımlanmış
-- Dört temel matematik işlemi.
-- Üç zorluk seviyesi.
-- Zorluğa göre pozitif/negatif puanlama.
-- Doğru/yanlış kutucuk renkleri.
-- Yanlış cevapta doğru cevabı gösterme.
-- Doğru ve yanlış cevaplanan kutucukları kilitleme.
-- Çok haneli giriş tamamlanmadan kontrol yapmama gereksinimi.
-- Acemi / Usta / Efsane, her kademede 10 alt seviye.
-- Doğru/yanlış animasyonları.
-- Responsive arayüz gereksinimi.
+- Kolay/orta/zor modları ve doğru/yanlış puanları 1/2/3 olarak belirtilmiştir.
+- Doğru hücre yeşil, yanlış hücre kırmızı; tekrar yanıt engeli, yanlış cevabın gösterimi ve cevap animasyonları istenmiştir.
+- Acemi/usta/efsane kademeleri 10 alt seviyeli; kademe geçiş eşikleri sırasıyla 5/10/25 doğru cevaptır.
+- Mobil uyum istenmiştir.
 
-## Henüz yapılmamış
-- Teknoloji ve mimari seçimi.
-- Bulmaca ızgarası tasarımı.
-- İşlem üretim algoritması.
-- Zorlukların sayı aralıkları.
-- Girişin tamamlanma/onay davranışı.
-- Başarı kademeleri arası geçiş kuralı.
-- Arayüz ve görsel kimlik.
-- Kodlama, prototip, test ve yayınlama.
+## Belirtilmemiş / açık sorular
 
-## Kritik kurallar
-1. Bir kutucuğa verilen ilk cevap, doğru veya yanlış olmasına bakılmaksızın onu kilitlemelidir.
-2. Çok haneli cevaplarda ilk rakam girişin tamamlandığı anlamına gelmemelidir.
-3. Puan yalnızca bir kez, tamamlanmış cevabın ilk kontrolünde değişmelidir.
-4. Yanlış cevapta doğru sonuç kullanıcıya gösterilmelidir.
+- Bulmaca üretimi, işlem önceliği, sayı aralığı, oturum akışı ve erişilebilirlik belirtilmemiştir.
+- İki haneli yanıtın ilk hanede yanlış sayılması sorun olarak belirtilmiş, teknik çözüm tasarlanmamıştır.
+- Platform/prototip yoktur.
 
-Hiçbir özellik bu arşiv kaynağında uygulanmış veya test edilmiş olarak doğrulanmamıştır.
+## Uygulanmış olduğu doğrulanmayanlar
+
+- Sohbetlerde fikir ve talepler bulunur; kod, prototip veya yayımlanmış ürün kanıtı yoktur.
+- Asistan önerileri kullanıcı tarafından açıkça benimsenmedikçe karar değildir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

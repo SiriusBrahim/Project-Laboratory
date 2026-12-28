@@ -1,23 +1,27 @@
-# Son Mesaj — Mevcut Durum
+# Mevcut Durum
 
-**Aşama:** Video konsepti ve kısa öykü geliştirme taslağı. Tam öykü/roman yazımı veya video üretimi doğrulanmadı.
+“Son Mesaj”: 30 saniyelik AI video fikrinden gelecekteki kendisinden mesaj alan kişi üzerine psikolojik gerilim/bilimkurgu kısa öykü ya da roman taslağına uzanan ChatGPT konuşması.
 
-## Kullanıcı tarafından başlatılan çekirdek
-- Yapay zekâyla üretilecek 30 saniyelik kısa video.
-- Gece, yağmur, yalnız bir adam ve telefonuna gelen bilinmeyen mesaj.
-- Mesaj gönderen kişinin adamın gelecekteki hâli olduğunu iddia etmesi.
-- “Ben sensin. Sakın kapıyı açma.” uyarısı.
-- Kapının arkasından adamın kendi sesinin duyulması.
-- “Teşekkürler. Artık içerideyim.” mesajı ve arkasında beliren siluetle ters köşe.
+## Kullanıcı kaynağında
+- - 2026-10-17 17:06’da kullanıcı AI ile yapılacak 30 saniyelik video senaryosu istedi.
+- - 2026-12-16 12:08’de kullanıcı bunu geliştirebileceği kitap/hikâye için kısa taslak istedi.
+## ChatGPT taslakları / onay sınırı
+- - Video taslağındaki yağmurlu gece, yalnız adam, bilinmeyen numaradan gelecek-benlik mesajı, kapı ve son mesajla siluet fikri asistan üretimidir.
+- - Kitap taslağındaki 30’lu yaşlarda yalnız adam, saklı geçmiş olayı, farklı zaman çizgisi/deney gibi açıklamalar, aynadaki yansıma ve final seçenekleri asistan önerileridir; kullanıcıca teyit edilmemiştir.
+- - Kaynakta tam hikâye, video üretimi veya taslak sonrası kullanıcı kabulü yok.
+## Tamamlanma
+Tamamlanmış, kullanıcıca onaylanmış öykü veya video **belirtilmemiştir**. Yalnızca ChatGPT kaynağı `chatgpt_2026-10-17_son-mesaj-roman.md` (2026-10-17–2026-12-16) mevcut; Gemini sohbeti yok. Ham transkript değiştirilmemiştir.
 
-## Geliştirme taslağında önerilenler
-- Psikolojik gerilim / bilim kurgu / gizem.
-- 30'lu yaşlarda, yalnız yaşayan, geçmişinde unutmak istediği olay bulunan erkek karakter.
-- Beş aşamalı olay örgüsü: 03.13 mesajı, imkânsız bilgiler, kapıdaki ses, gerçeklik çatlağı, son mesaj.
-- Gelecek benlik, alternatif zaman çizgileri veya travma/algı bozulması açıklamaları.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-## Açık durum
-Karakter adı, geçmiş travması, olayın gerçek mekanizması, anlatıcı perspektifi, mekânın ayrıntıları, uzun form olay örgüsü ve nihai final seçilmemiştir. Ayna finali ve farklı zaman çizgileri asistan önerisidir; kullanıcı onayı kaydedilmemiştir.
+- Ham sohbet kaynakları: Gemini `0`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Doğrulama sınırı
-Kaynak tek sohbet ve metinsel taslaktır. Tam kısa öykü, roman, storyboard, video promptları veya üretilmiş video dosyası bulunmamaktadır.
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

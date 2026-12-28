@@ -1,13 +1,23 @@
 # Ayna Hikâyesi — Proje Geçmişi
 
-## 09.03.2026 — İlk hikâye fikri
-Kullanıcı, bir adamın bulutların üzerindeki dev aynanın karşısında hafızasız biçimde uyanması fikrini sundu. Adam, sanki hayata ilk kez gözlerini o anda açmıştır. Aynadaki silüet kendisine benzer ama bir farklılık taşır; adam, yansımanın Tanrı'nın (Allah/yaratıcı) kendi suretindeki görünümü olduğunu anlar.
+## Kaynak sohbet kronolojisi
 
-## Diyalog biçimi
-Hikâyenin Adam ile Tanrı arasında geçen diyaloglarla gelişmesi istendi. Kullanıcı, *The Man from Earth* filmindeki gibi ikili diyalog yapısını örnek verdi. Hikâyeyi genişletmek için melekler ve şeytanın da konuşmalara katılması olasılığını belirtti.
+- 2024-06-30 [ChatGPT] `chatgpt_2024-06-30_matrix-simulasyonu-ipuclar.md` — 2 mesaj — Matrix benzeri bir simülasyonda bulunma olasılığının nasıl fark edilebileceği soruldu.
+- 2025-06-04 [ChatGPT] `chatgpt_2025-06-04_tanr-ile-diyalog.md` — 8 mesaj — Aynadaki Tanrı/Yaratıcı diyaloğu üzerine hikâye yanıtı taslağı.
+- 2025-06-04 [ChatGPT] `chatgpt_2025-06-04_ozgurluk-ve-sorumluluk.md` — 4 mesaj — İki özgürlük/sorumluluk metnini birleştirme ve kısaltma talebi.
+- 2026-03-09 [ChatGPT] `chatgpt_2026-03-09_ayna-hikayesi.md` — 2 mesaj — Bir hikaye taslağı bu. Adam, kendini bulutların üzerinde bir dev ayna karşısında aynadaki yansıyan silüetine bakarken bulur. (Öncesini hatırlamaz, o ana nasıl geldiğini vs. Sanki hayata İlk kez gözlerini o ayna karşısında açmış gibidir). Ke
+- 2026-03-09 [Gemini] `2026-03-09_adam-tanri-senin.md` — 2 mesaj — Bir hikaye taslağı bu. Adam, kendini bulutların üzerinde bir dev ayna karşısında aynadaki yansıyan silüetine bakarken bulur. (Öncesini hatırlamaz, o ana nasıl geldiğini vs. Sanki hayata İlk kez gözlerini o ayna karşısında açmış gibidir). Ke
+- 2026-11-29 [ChatGPT] `chatgpt_2026-11-29_kuranda-yarat-l-s-evreleri.md` — 5 mesaj — Kullanıcı, Kur’an’daki altı gün/evre anlatısını kozmoloji ve Dünya tarihine eşleyen altı aşamalı taslağın değerlendirilmesini istedi.
 
-## Asistanın geliştirme önerileri
-Ayna; evreni, geçmişi, insanlığı ve ihtimalleri yansıtabilen metafizik bir nesne olarak önerildi. Üç perde, kozmik mahkeme, döngü finali, Tanrı'nın ölümü ve insanın Tanrı olması gibi alternatifler sunuldu. Bunlar kullanıcı tarafından seçilmiş olay örgüsü kararları değildir.
+Toplam: Gemini 1, ChatGPT 5; 6 sohbet / 23 mesaj.
 
-## Kaynak
-conversation_id: 69ae3b41-2f38-832b-b72a-3b69b57fcb75 — “Ayna Hikayesi”, 09.03.2026.
+## Kaynak sınırı
+
+Tarih, kaynak ve mesaj sayıları ham dosya frontmatter’ından alınmıştır; sohbetlerdeki fikir veya asistan yanıtları bağımsız olarak doğrulanmış sayılmaz.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

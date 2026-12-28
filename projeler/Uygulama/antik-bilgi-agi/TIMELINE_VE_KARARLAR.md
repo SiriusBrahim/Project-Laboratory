@@ -1,22 +1,45 @@
-# Antik Bilgi Ağı — Birleşik Zaman Çizelgesi ve Karar Takibi
+---
+kaynaklar: "Gemini ve ChatGPT"
+proje: "antik-bilgi-agi"
+guncelleme_tarihi: "2026-12-24"
+---
 
-## Zaman çizelgesi
+# antik-bilgi-agi - Birleşik Zaman Çizelgesi ve Karar Takibi
 
-| Tarih | Kaynak | Sohbet referansı | Somut talep / çalışma |
+Bu dosya yalnızca `ham_sohbetler/` altındaki Gemini ve ChatGPT ham sohbet metinlerinden ve bağlantılı eşleme kanıtlarından üretilmiştir.
+
+## 1. Birleşik İlerleme Zaman Çizelgesi
+
+| Tarih | Kaynak | Sohbet Dosyası | Somut adım / karar |
 |---|---|---|---|
-| 2026-10-24 | ChatGPT | `chatgpt_2026-10-24_antik-bilgi-ag-fikri.md` | İnternet verileri, antik eserler, yazıtlar ve yazılı kaynaklar üzerinden araştırma yapabilecek bir sistem fikri; ilk insanın kökeni ve kutsal anlatıların kaynakları örnek sorular olarak geçti. |
-| 2026-10-24 | ChatGPT | `chatgpt_2026-10-24_antik-bilgi-ag-tasar-m.md` | Geniş hafızalı AI ve/veya gelişmiş algoritma seçenekleri; antik eserler, insan kökeni, olası başka canlılar ve kutsal metin anlatıları arasındaki ilişkileri araştırma isteği. |
-| 2026-10-24 | Gemini | `2026-10-24_antik-dusunuyorum-baglam.md` | Kullanıcı yalnızca internet kaynaklarına dayanabilecek geniş kapsamlı bir araştırma projesi ve geniş hafızalı AI ihtiyacını anlattı. |
+| 2026-10-24 | ChatGPT | `chatgpt_2026-10-24_antik-bilgi-ag-fikri.md` | 2026-10-24: Kaynaklar internet verileri, antik eserler, yazıtlar ve yazılı kaynaklar olarak seçildi. İlk insanın kökeni ve kutsal anlatıların kaynağı örnek araştırma sorularıydı. |
+| 2026-10-24 | ChatGPT | `chatgpt_2026-10-24_antik-bilgi-ag-tasar-m.md` | 2026-10-24: Kullanıcı geniş hafızalı AI ve/veya gelişmiş algoritma seçeneğini değerlendirdi. Antik eser ilişkileriyle insan kökeni, olası başka canlılar ve kutsal metin anlatıları üzerine sorular araştırılmak istendi. |
+| 2026-10-24 | Gemini | `2026-10-24_antik-dusunuyorum-baglam.md` | Kullanıcı **Tarih:** 2026-10-24T14:59:28.410Z Büyük bir proje düşünüyorum ama kaynaklarım sadece internetteki veriler. Ve geniş hafızaya sahip yapay zeka lazım. Belki gelişmiş algoritma da işimi görebilir bilmiyorum. Sana uygulama fikrini söyleyeyim. Antik eserleri ve varsa üzeri... |
 
-## Karar yaşam döngüsü
+## 2. Özellik ve Karar Yaşam Döngüsü
 
-Ham kaynaklar arasında belirli bir özelliğin sonradan kesinleştirildiğini veya değiştirildiğini gösterecek yeterli devamlılık kanıtı bulunmadığından karar durumu açık bırakılmıştır.
+| Özellik / Karar | İlk Tarih & Kaynak | Son Durum | Durum Etiketi | Not |
+|---|---|---|---|---|
+| Belirli özellik/karar yaşam döngüsü | Belirlenemedi | Ham sohbetlerde devamlılık veya değişim kanıtı yetersiz | Durum belirlenemedi | Bu nedenle karar yaşam döngüsü etiketi atanmadı. |
 
-## Kaynaklar ve dış bağımlılıklar
+## 3. Çapraz Kaynak Çelişkileri
 
-- ChatGPT sohbetlerinde CDLI, ORACC, ETCSL, Scaife, Open Greek and Latin ve Ariadne gibi kaynaklar anılmıştır.
-- Bu dış kaynakların içerikleri ZIP'e dahil değildir; güncel erişim, lisans ve API koşulları ayrıca doğrulanmalıdır.
+- Ham sohbet dosyaları arasında doğrudan, aynı konuya ait açık bir çelişki veya kopukluk bulunamadı.
 
-## Kaynak sınırı
+## Ek: Ham Kaynakta Eksik Dış Kaynaklar
 
-Sohbet dosya adları ZIP içindeki kaynak kayıtlarına referanstır. Ham sohbet transkriptleri GitHub'a yüklenmemiştir.
+- 2026-10-24 - `chatgpt_2026-10-24_antik-bilgi-ag-fikri.md`: CDLI, ORACC, ETCSL kaynakları bağlantılı; içerikleri dışa aktarımda arşivlenmemiş.
+- 2026-10-24 - `chatgpt_2026-10-24_antik-bilgi-ag-tasar-m.md`: CDLI, ORACC, Scaife, Open Greek and Latin ve Ariadne sayfaları bağlantılı; kaynak içerikleri dışa aktarımda yok.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Dış Kaynaklar ve Kanıtlar
+
+- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
+- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
+- Bu proje için doğrulanmış dış kaynak dosyası bulunmadı.

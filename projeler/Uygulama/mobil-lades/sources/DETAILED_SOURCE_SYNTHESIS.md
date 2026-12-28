@@ -1,47 +1,28 @@
-# Ayrıntılı Kaynak Sentezi — Mobil Lades Oyunu
+# Lades Mobil Oyunu - Ayrıntılı Kaynak Sentezi
 
-## Kaynak künyesi
-- Tarih: 2026-03-19
-- conversation_id: 69bc18ce-04e4-8330-8123-02a8b315960a
-- Mesaj sayısı: 4
+## Kaynak kapsamı
 
-## Ürün hedefi ve kronoloji
-Kullanıcı gerçek ladesin temel kuralını anlattı: bir taraf diğerine bir şey aldırmaya çalışır; alan kişi aklımda demezse karşı taraf lades diyerek puan alır; genellikle üç lades kazanır. Asistan gerçek zamanlı, asenkron ve AI rakipli modelleri sundu; ardından bunları LADES: Shadow Trap adlı hibrit öneride birleştirdi.
+- Bu sentezin kaynağı: 1 ham sohbet dosyası.
+- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
 
-## Kaynak sentezi
-## Oyun mekaniği
-Gerçek ladesin dijital karşılığı, bir oyuncunun diğerinin dikkatini/alışkanlıklarını kullanarak etkileşime sokması ve rakibin AKLIMDA demeyi unutmasıdır. Üç model sunuldu: gerçek zamanlı eşzamanlı masa; asenkron/sıralı oyun; AI/bot rakip. Ardından hibrit asenkron model önerildi.
+## Kaynaklanan kullanıcı taleplerinden örnekler
 
-## LADES: Shadow Trap önerisi
-- Arkadaş veya rastgele oyuncuyla eşleşme.
-- Gizli tuzaklar ve boş/fake aksiyonlar.
-- 24–48 saatlik oyun oturumu önerisi.
-- Hediye, mesaj, sistem bildirimi, link ve sanal obje tuzakları.
-- Gerçek tuzak/fake aksiyon belirsizliğiyle blöf.
-- Popup/titreşim/karar anları ve mini oyunlar.
-- 3 LADES kazanma hedefi.
+- bir mobil oyun fikrim var ama nasıl kurgulayacağımı bilmiyorum. lades oyununu biliyor musun? kısaca şöyle söyleyeyim; iki kişi ödüllü iddaya girer, bir taraf diğer tarafın unutkanlığından yararlanarak onun kendi elinden birşey almasını sağlamak, alan kişi eğer alırsa "aklımda" demezse karşı taraf lades diyerek oyunu kazanır. genelde 3 kere lades yapan kazanır. bunu mobile nasıl uygulayacağımı bulamadım
 
-## Tasarım ilkeleri
-Dijital oyun gerçek hayattaki spontanlığı taklit ederken oyuncunun kontrolünü ve adil itiraz hakkını korumalıdır. AKLIMDA aksiyonu erişilebilir olmalı; zaman damgaları güvenilir olmalıdır. Ses/video, QR veya gerçek dünya etkileşimi fikir olarak geçti; MVP için kesinleşmedi.
+## Belirsizlikler
 
-## Açık konular
-Hile önleme, olay doğrulama, tuzakların geçerlilik penceresi, bildirim izinleri, kötüye kullanım raporlama, matchmaking, ödül ekonomisi ve gerçek para kullanımı belirlenmemiştir.
+- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
+- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Kararlar
-- Oyunun özü refleks testinden ziyade dalgınlık + psikolojik pusu + sosyal etkileşimdir.
-- Asenkron ilerleyiş ana omurga; gerçek zamanlı mikro anlar ve mini oyunlar destek katmanı olabilir.
-- Oyuncular gizli tuzaklar ve fake aksiyonlar seçer; hediye, mesaj, link, popup ve sanal obje etkileşimleri tuzak olabilir.
-- AKLIMDA eylemi adil ve erişilebilir olmalı.
-- 3 LADES kazanma eşiği korunur.
-- Gerçek ödül/para yalnızca fikir olarak ve yasal çerçeve uyarısıyla anıldı.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## Açık işler
-1. Gerçek lades kuralını dijital state machine'e dönüştür.
-2. Tuzak, fake aksiyon, AKLIMDA ve LADES olayları için zaman damgalı kanıt modeli tasarla.
-3. Asenkron tur süresi, bildirim ve çevrimdışı durumunu tanımla.
-4. MVP'de arkadaş davetiyle iki oyunculu tek mod seç.
-5. Hile, yanlış lades iddiası, itiraz ve bağlantı kopması kurallarını belirle.
-6. Gerçek para/ödül düşünülürse hukuki ve mağaza politikası incelemesi yap.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
 
-## Kaynak sınırı
-Bu belge, ChatGPT dışa aktarımındaki metin mesajlarının sentezidir; ham transkript veya uygulama kaynak kodu değildir. Ekli dosyaların ikili içeriği JSON metninde tam olarak bulunmayabilir.
+## Güncel Harici Kaynak Durumu
+
+- Doğrulanmış harici kaynak sayısı: 0.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

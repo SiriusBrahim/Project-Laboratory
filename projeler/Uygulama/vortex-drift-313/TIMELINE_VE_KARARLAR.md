@@ -1,28 +1,40 @@
-# Vortex Drift 313 — Birleşik Zaman Çizelgesi ve Karar Takibi
+# Vortex Drift: 313 — Birleşik Zaman Çizelgesi ve Karar Takibi
 
-## Zaman çizelgesi
+## 1. Birleşik İlerleme Zaman Çizelgesi
 
-| Tarih | Kaynak | Sohbet referansı | Somut kayıt |
+| Tarih | Kaynak | Sohbet dosyası | Somut kayıt |
 |---|---|---|---|
-| 2026-05-10 | Gemini | `birlesik_klasik-el-konsolu-araba-oyunu__2026-05-10_oyun-oyunun-oyuncunun.md` | Eski el konsolu araba oyunlarından esinlenen 2D aksiyon fikri; kullanıcı bunu Vortex Drift'in ilk fikri olarak bağladı. |
-| 2026-05-23 | ChatGPT | `chatgpt_2026-05-23_vortex-drift-313-yap-m-plan.md` | Android oyun yapım planı ve ana menü metni talebi; ek taslakların bir bölümü dışa aktarımda yoktur. |
+| 2026-05-10 | Gemini | `birlesik_klasik-el-konsolu-araba-oyunu__2026-05-10_oyun-oyunun-oyuncunun.md` | Eski el konsolu araba oyunlarından esinlenen 2D aksiyon fikri; kullanıcı bunu Vortex Drift'in ilk fikri olarak belirtti. |
+| 2026-05-23 | ChatGPT | `chatgpt_2026-05-23_vortex-drift-313-yap-m-plan.md` | Android oyun yapım planı ve menü metni talebi; ek taslakların bir bölümü yok. |
 | 2026-09-18 | ChatGPT | `chatgpt_2026-09-18_futuristik-motosiklet-tasar-m.md` | Oyun için futuristik motosiklet görseli talebi. |
-| 2026-09-18 | Gemini | `2026-09-18_olsun-motosiklet-oyun.md` | Üstten görünümde futuristik motosiklet konsepti talebi. |
+| 2026-09-18 | Gemini | `2026-09-18_olsun-motosiklet-oyun.md` | Üstten görünüm, futuristik motosiklet görseli talebi. |
 
-## Özellik ve karar yaşam döngüsü
+## 2. Özellik ve Karar Yaşam Döngüsü
 
-- Klasik araba oyunu fikrinin Vortex Drift'e bağlanması kullanıcı tarafından belirtilmiştir; bu arşiv eşleştirmesi teknik entegrasyon kanıtı değildir.
-- Android oyununun motoru, kontrolleri, oyun döngüsü ve build durumu kaynaklardan bağımsız olarak doğrulanmamıştır.
-- Futuristik motosiklet görsel yönü istek kaydıdır; nihai oyun varlığı veya oyunda kullanıldığı kanıtlanmamıştır.
+| Konu | İlk tarih/kaynak | Son durum | Not |
+|---|---|---|---|
+| Klasik araba oyunu fikrinin Vortex Drift'e bağlanması | 2026-05-10 Gemini; arşiv bağlantısı kullanıcı talimatı | Aynı proje altında arşivlendi | Bu, arşiv ilişkisidir; teknik bütünleşme kanıtı değildir. |
+| Android oyununun teknik kapsamı | 2026-05-23 ChatGPT | Açık | Motor, kontrol, oyun döngüsü ve uygulama kanıtı yok. |
+| Futuristik motosiklet görsel yönü | 2026-09-18 Gemini/ChatGPT | İstek kaydı | Nihai varlık ve oyun içi kullanımı doğrulanmadı. |
 
-## Çapraz proje ayrımı
+## 3. Çapraz Kaynak Ayrımları ve Eksik Kaynaklar
 
-Antarktika Keşif Karakolu (AKK) araç konsepti Vortex Drift'in parçası değildir. İlgili Gemini sohbeti AKK projesine aittir; Vortex Drift kronolojisine dahil edilmemiştir. Vortex Drift'in ilk fikir kaydı 2026-05-10 araba oyunu sohbetidir.
+- AKK araç konsepti bu projenin parçası değildir; Gemini ham sohbeti Antarktika Keşif Karakolu projesinin aktif `ham_sohbetler/` klasörüne taşınmıştır. Önceki birleştirilmiş snapshot tarihsel kayıt olarak korunur. Kullanıcının Vortex Drift için ilk fikir olarak belirttiği kayıt 2026-05-10 araba oyunu sohbetidir.
+- 2026-05-23 oyun taslağı ve bazı görsel ekler dışa aktarımda yoktur. Sohbetler çalışan oyun/kod/test kanıtı değildir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Eksik kaynaklar
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-2026-05-23 oyun taslağı ve bazı görsel ekler ZIP dışa aktarımında bulunmamaktadır. Sohbetler çalışan oyun/kod/test kanıtı değildir.
+- Dış kaynak dosyası sayısı: **5**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
 
-## Kaynak sınırı
+## Dış Kaynaklar ve Kanıtlar
 
-Sohbet dosya adları ZIP içindeki kaynak kayıtlarına referanstır. Ham sohbet transkriptleri ve görsel ekler GitHub'a yüklenmemiştir.
+- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
+- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
+- `Vortex Drift 313_260510_223042-73875a0f28a464a8.pdf`
+- `Vortex Drift 313_260510_225636-73875a0f28a464a8.pdf`
+- `Vortex Drift puan harcama_260510_-73875a0f28a464a8.pdf`
+- `Vortex_Drift_313_Detayli_Is_Plani-4f708a1349c5d3d1.pdf`
+- `Vortex_Drift_313_Guncellenmis_Is_-95a03118fcc2c275.pdf`

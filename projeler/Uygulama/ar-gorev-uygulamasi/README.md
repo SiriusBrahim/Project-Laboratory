@@ -1,32 +1,28 @@
-# AR Görev Uygulaması
+# AR Görev ve Yerel Ödül Uygulaması
 
-**Kategori:** Uygulama  
-**Proje adı:** Kesinleştirilmedi  
-**Durum:** İlk fikir geliştirme aşaması  
-**Kaynak arşivi:** [2026-12-23-kaynak-sohbet-arsivi.md](sources/2026-12-23-kaynak-sohbet-arsivi.md)
+- Kategori: Uygulama
+- Arşiv durumu: Yeni proje çekirdeği
+- Ham sohbet: 1 (ChatGPT 1); 2 mesaj
 
-## Amaç
+## Kapsam
 
-Yerel işletmelerle iş birliği kurarak kullanıcıların görev tamamlamaları karşılığında gerçek hayatta kullanabilecekleri indirim ve avantajlar kazandıkları, AR destekli harita ve motivasyon noktaları içeren bir mobil uygulama fikri.
+AR Görev ve Yerel Ödül Uygulaması için yalnızca ham sohbetlerde desteklenen içerik arşivlenmiştir.
 
-## Kullanıcının doğrudan belirttiği temel unsurlar
+## Kaynaklar
 
-- Yerel işletmelerle iş birliği.
-- Görev tamamlama karşılığında indirim.
-- AR destekli harita.
-- Harita üzerinde motivasyon noktaları.
+- ChatGPT: `ham_sohbetler/chatgpt_2025-01-29_ar-destekli-gorev-uygulamas.md` — 2 mesaj — Yerel işletme indirimlerini görev tamamlamaya ve AR haritasındaki motivasyon noktalarına bağlama fikri.
 
-## Proje durumu
+## Kanıt sınırı
 
-Henüz teknoloji, platform, mimari, tasarım dili, görev doğrulama sistemi, ödül ekonomisi veya gelir modeli seçilmedi. Kod, tasarım dosyası, prototip ve test bulunmuyor.
+Asistan/Grok önerileri kullanıcı kararı veya doğrulanmış teknik gerçek sayılmaz. Eksik ekler ve açık sorular aşağıdaki belgelerde belirtilmiştir. Uygulanmış ürün ya da doğrulanmış mühendislik iddiası yoktur.
 
-## Çalışma ilkesi
+## Belgeler
 
-Kaynak sohbet arşivindeki kullanıcı gereksinimleri ile asistan önerileri ayrı tutulmalıdır. Önerilen özellikler kullanıcı tarafından onaylanmadıkça kesin gereksinim sayılmaz.
+`CURRENT_STATUS.md` · `DECISIONS.md` · `NEXT_STEPS.md` · `PROJECT_HISTORY.md` · `TIMELINE_VE_KARARLAR.md` · `sources/DETAILED_SOURCE_SYNTHESIS.md` · `sources/chatgpt-export-source-index.md`<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Belge haritası
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## Gemini + ChatGPT dışa aktarımı
-- Kaynak sohbet: **1** (Gemini 0, ChatGPT 1); **2 mesaj**.
-- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

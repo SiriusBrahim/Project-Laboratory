@@ -1,23 +1,37 @@
 # At Yarışı Analiz Programı
 
-Geçmiş yarışlardan at bazlı kronolojik performans hafızası oluşturarak yaklaşan koşular için olasılık ve sıralama tahmini üretmeyi amaçlayan veri odaklı analiz sistemi.
+- Kategori: Uygulama
+- Ham sohbet sayısı: 1 (ChatGPT)
+- Gemini kaynağı: Bu klasörde yok
 
-## Ürün yaklaşımı
-Önce her atın kendi geçmiş performansı ve form eğilimi; ardından aynı koşudaki rakiplere göre göreli gücü hesaplanır. Tahmin, yalnızca start anında bilinebilen veriyi kullanmalıdır. Kullanıcının açık hedefi bahis/ROI optimizasyonu değil, tahmin sistemidir.
+## Kapsam
 
-## Kaynakta raporlanan teknik altyapı
-Liderform verisi için Playwright/network inspection, JSON endpoint keşfi, token/session yönetimi, scraper, SQLite, günlük artımlı güncelleme, veri temizleme, rolling ve race-relative feature'lar, prediction pipeline ve doğrulama scriptleri konuşulmuştur. Bu kod/DB bu arşivde bağımsız incelenmemiştir.
+Bu klasörde, geçmiş yarış kayıtlarından yararlanarak bugünkü/gelecekteki at yarışlarını tahmin etme fikrinin işlendiği tek uzun ChatGPT sohbeti bulunur. Veri toplama kaynakları, alanlar, veri temizliği, geçmiş performans özellikleri, tahmin modeli ve SQL şeması konuşulmuştur.
 
-## Kritik kalite kapıları
-- Eksik/çift sonuç ve yarış kapsamı doğrulaması.
-- Prediction snapshot ve leakage kontrolü.
-- Tüm hipodrom/koşular için tahmin üretimi; global tekil sonuç döndürme hatasının giderilmesi.
-- Zaman bazlı backtest, kalibrasyon ve yarış bazlı regression testleri.
+## Kanıt sınırı
 
-Ayrıntı: PROJECT_HISTORY.md, CURRENT_STATUS.md, DECISIONS.md, NEXT_STEPS.md ve sources/DETAILED_SOURCE_SYNTHESIS.md.
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md).
+Sohbet 2026-02-12–2026-02-14 tarihli mesajları içerir. Sohbette betikler, veritabanı ve testlere ilişkin komut/çıktılar paylaşılmış olsa da bu klasörde yalnızca ham sohbet vardır; kod, SQLite veritabanı, CSV eki veya çalışır ürün doğrulanamaz. Aktarılan sonuçlar konuşma içi bildirimlerdir.
 
-## Gemini + ChatGPT dışa aktarımı
-- Kaynak sohbet: **1** (Gemini 0, ChatGPT 1); **125 mesaj**.
-- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
-- ZIP bu proje için ek Gemini sohbeti göstermiyor; kaynak yalnızca tek ChatGPT konuşmasıdır.
+## Belgeler
+
+- Mevcut durum: `CURRENT_STATUS.md`
+- Kararlar: `DECISIONS.md`
+- Doğrulama gerektiren konular: `NEXT_STEPS.md`
+- Geçmiş: `PROJECT_HISTORY.md`
+- Ayrıntılı sentez: `sources/DETAILED_SOURCE_SYNTHESIS.md`
+- Kaynak indeksi: `sources/chatgpt-export-source-index.md`
+- Kaynak kronolojisi ve karar yaşam döngüsü: `TIMELINE_VE_KARARLAR.md`
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `0`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

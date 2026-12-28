@@ -1,90 +1,49 @@
-# Cinethos / CineTrack — Ayrıntılı Kaynak Sohbet Sentezi
+# Cinethos (CineTrack) / Film-Dizi Takip Uygulaması - Ayrıntılı Kaynak Sentezi
 
-## 1. Projenin kimliği ve kapsamı
-Sohbetlerde ürün önce CineTrack adıyla ele alınmış, daha sonra teknoloji hissi veren Türkçe/uydurma premium isim arayışı sonucunda Cinethos adına evrilmiştir. Temel ürün alanı film ve dizi keşfi, izleme takibi, kişisel zevk profili, öneri üretimi ve kullanıcının kendi verisini yedekleyebilmesidir. Proje tek kullanıcı için geliştirildiği için mimari kararlar öncelikle kişisel kullanımın güvenilirliği ve performansı üzerinden verilmiştir.
+## Kaynak kapsamı
 
-## 2. Gereksinimlerin gelişimi
+- Bu sentezin kaynağı: 22 ham sohbet dosyası.
+- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
 
-### 2.1. Öneri ve kişisel profil
-- Zevk profili için açık seçimler: derinlik = advanced; kontrol = hybrid; film/dizi kapsamı = hybrid.
-- Profil, mevcut izleme geçmişinden otomatik oluşturulmalı.
-- Her metrik için hangi film/dizi kayıtlarının o metriği etkilediği görülebilmeli. Bu, yalnızca bir skor göstermekten ziyade açıklanabilir profil yaklaşımıdır.
-- Zevk profili, öneri algoritması ve ilişki keşif motoru birbirine bağlı ama ayrı sorumluluklar olarak ele alınmalıdır.
-- Kullanıcı 27 Ekim'de zevk ve ilişki motorunun çalışmadığını ayrıca gündeme getirdi; sonrasında güncel sürümde çözüldüğü bu kaynak kümesinde kanıtlanmıyor.
+## Kaynaklanan kullanıcı taleplerinden örnekler
 
-### 2.2. Veri bütünlüğü ve GitHub yedekleme
-- Kullanıcı yerel veriyi GitHub'dan indirebilmek ve GitHub'a yükleyebilmek; iki yönlü eşitlemenin gerçekten eşit olduğunu doğrulayabilmek istedi.
-- Kaynak kod deposu ile kalıcı kullanıcı verisi deposunun ayrılması gündeme geldi.
-- Kaynak sohbetlerde teşhis edilen sorunlar: boş veri deposunda henüz main dalı olmaması, fine-grained PAT'ın yeni depoyu kapsamaması veya Contents: Read and write yetkisinin eksik olması.
-- Daha sonra verilen uygulama raporunda atomik JSON yazımı, bozuk dosyanın yedeği ezmesini önleme, UTF-8 bayt sınırı, derived profile hash, sync state (pending/syncing/succeeded/failed), kısmi hatada devam, 409 retry ve token maskeleme gibi iyileştirmelerin uygulandığı bildirildi.
-- Aynı rapor, canlı GitHub push işleminin test sırasında yapılmadığını açıkça belirtiyordu. Bu nedenle test başarısı canlı uzak senkronizasyonun kanıtı değildir.
+- Film ve Dizi Takip Uygulaması adlı Gemini Canvas oluşturuldu
+- html kodu yazabilir misin? film/dizi takip uygulaması olacak. şu an sadece görünüş olarak tasarlayalım. gerçek veriyi daha sonra bağlayacağım
+- bu uygulama ile geri bildirimin nolur?
+- uygulamamı detaylı inceler misin?
+- CineTrack Zevk Profili Motoru — Birleşik Gelişmiş Plan adlı Gemini Canvas oluşturuldu
+- aşağıdaki planı canvasa ekler misin? Evet. Dokuzuncu öneriyi de inceledim. Bence bu öneri önceki sekiz öneriden biraz farklı ve çok önemli: Yeni bir özellik eklemekten ziyade, bütün projenin nasıl geliştirileceğini ve hangi noktada başarılı sayılacağını yeniden tanımlıyor. Özellikle üç katkısı çok değerli: 1. İlk sürümün kapsamını 30–40 civarında metrikle sınırlandırıyor. 2. Kullanıcının zevk profilini oluşturmak için uzun süre veri girmesini beklemek yerine, her aşamada somut kazanım sunuyor. 3
+- eğitici olması için cine track uygulamamın html+css+js tasarımını yapmamda yardımcı olur musun? ben amatörüm o yüzden parça parça ilerleyelim. bir yapay zeka yardımıyla bu test dosyasını oluşturdum ancak devamını bana uygun şekilde anlatarak getiremedi (uygulama için doğrudan profesyonel versiyon yükseltme kodları vermeye başladı). dediğim gibi amatörüm. sıfır bilgili biriyim. bu yüzden verdiğin kod bloklarında ne işe yaradıklarını da bilgilendirmek için ver ki öğreneyim
+- kodu değiştirmeden canvasa aktarır mısın
+- CineTrack - Birleşik Derin Sinema Tasarımı adlı Gemini Canvas oluşturuldu
+- cinetrack uygulamasında içeriklerim zevk profili hesaplaması için motorların her içerikte sürekli hesaplama yapmaması için ama buna rağmen daha önce eklenen zevk profilinin içerik eklenmesine rağmen güncel olmasını hangi yöntemlerle sağlayabiliriz
+- https://github.com/SiriusBrahim/cinetrack Sen; üst düzey bir Yazılım Mimarı (Principal Software Architect), Kıdemli Full-Stack Mühendis, Ürün Stratejisti ve UX/UI Denetçisi olarak hareket edeceksin. Amacın, sana sunacağım uygulamayı/proaktif projeyi (kod tabanı, mimari yapı veya modül detayları üzerinden) çoklu alan disipliniyle en ince ayrıntısına kadar masaya yatırmak, kör noktaları bulmak, somut çözümler üretmek ve ürünü bir üst seviyeye taşıyacak yenilikçi vizyonlar sunmaktır. İncelemeyi ve 
+- Uygulamanın kapsamlı geliştirme ve iyileştirme planı bu
+- Cinethos uygulamam için bir fikrim var. Geliştirmeme yardımcı olur musun? Aklıma görsel açıdan kullanıcı ilgisini ve eğlencesi açısından bir fikir geldi. İzlenen film/dizi posterleriyle babil kulesine benzer bir kule yapalım. Babil kulesinin tam hali izlenecek film/dizi içeriklerinden oluşur. 3D gösterim olmalı. Her açısını görmeliyiz. İzlenecek içeriklerin posterleri sönük olur, izlenen içeriklerin posterleri tam renkli olur. Ama babil kulesinin yükselmesi için bir standart belirlemek lazım. Ör
+- 1500'ü ekok'u kaç
+- CINETHOS — Bağımsız Teknik Denetim ve Çapraz Doğrulama Görevi 1. Denetlenecek GitHub kaynakları Ana repository: https://github.com/SiriusBrahim/Cinethos HTML/Web uygulaması — referans dal: https://github.com/SiriusBrahim/Cinethos/tree/master Android Native uygulaması — denetlenecek geliştirme dalı: https://github.com/SiriusBrahim/Cinethos/tree/ANDROID_NATIVE Açık Pull Request: https://github.com/SiriusBrahim/Cinethos/pull/71 Mevcut Android Native geliştirme yol haritası: https://github.com/Siriu
+- AJAN 2 — BAĞIMSIZ ANDROID NATIVE DENETİM VE KALİTE KONTROL SORUMLUSU Proje ve denetim hedefi Depo: SiriusBrahim/Cinethos Denetlenecek dal: ANDROID_NATIVE Ana yol haritası: docs/ANDROID_NATIVE_HTML_FULL_PARITY_ROADMAP.md Senin görevin kod geliştirmek değil; Ajan 1'in yaptığı değişiklikleri bağımsız olarak incelemek, ana plana uygunluğunu doğrulamak, test ve workflow sonuçlarını kontrol etmek ve gerçek ilerlemeyi kanıtlarıyla sınıflandırmaktır. Ajan 1 ile paralel çalışacaksın. Onun yaptığı işleri 
+- Bu 2 dosyadaki fark nedir? Cinethos uygulamasına yükleyemiyorum
+- İşletmemin marka stillerini, renk paletini ve üslubunu belirlememe yardım et. dalı oluşturuldu
+- İşletmemin marka stillerini, renk paletini ve üslubunu belirlememe yardım et.
+- Alt navigation bar için Yeni düzenleme 1. Bar daha yukarıda: Alt boşluğu artırdım. 2. Pasif ikonlar büyütüldü: 25 dp yerine 48 dp. Kapsülün kenarlarına çok yaklaşmadan daha fazla alan kaplıyorlar. 3. Aktif ikon büyütüldü: 68 dp. Pasif ikonların yaklaşık 1,4 katı. 4. Birleşik kavisli form: Aktif ikonun çevresindeki üst ve alt dairesel çıkıntılar artık kapsülün kendi dış çizgisinin parçası. Ayrı bir şekil gibi yüzmüyor. 5. Animasyon: Aktif dairesel bölüm, sayfa değişiminde yatay olarak yeni konumu
+- Bir uygulama fikrim var. Film/dizi izleme takip öneri üzerine olacak. Adım adım istediğim şeyleri yazayım. " 1. Tüm film film/dizi imdb gibi bir siteden içeri çekilecek. Film/dizi yayım yılı, tür, oyuncular, imdb puanı gibi bilgileri de içerecek. Ayrıca film/dizi ve oyuncuların görseli de mevcut olacak. 2. Kullanıcılar, içeri çekilen film/dizileri arama panelinden veya anasayfada önerilenleri izleme listesine ekleyebilecek, izledikleri filmleri işaretleyebilecek 3. Profil sekmesi olacak. Bu sekm
+- telefon için mobil uygulama geliştirmek istiyorum. uygulama film/dizi izleme listesi olacak. izlenen, izlenecek, izliyorum, yarım bıraktım şeklinde olacak. senden kodlama istemiyorum. sadece uygulamanın hatlarını varsa daha gelişmiş özellikleri eklemeni istiyorum
 
-### 2.3. IMDb + TMDB
-- Amaç IMDb puanlarını ve ek içerik verilerini TMDB ile birlikte kullanmaktı.
-- Kullanıcı izinli API veya lisanslı erişimi öncelik olarak belirledi.
-- IMDb'nin ücretsiz API anahtarı sunmadığı fark edildi. Kaynak sohbetlerde bu erişim problemini çözen doğrulanmış bir entegrasyon yöntemi yoktur.
-- İzinsiz scraping veya erişim kısıtlarını aşma kararı alınmamıştır.
+## Belirsizlikler
 
-### 2.4. Excel yedek tasarımı
-- İlk sekme profil özeti olmalı.
-- Ayrı sekmeler: İzlenen, İzlenecek, İzleniyor, İlgilenmiyorum.
-- Posterler solda; kart görünümü yaklaşık 6 satır x 4 sütun poster ızgarası olarak tarif edildi.
-- İçerik satırında Film/Dizi etiketi, başlık ve yıl bulunmalı; başlık alanı uzun isimleri taşırmadan okunabilir kalmalı.
-- Uygulama dosyası yaklaşık 20 MB iken ilk Excel çıktısının yaklaşık 10 KB olması, posterlerin hücreye sığmaması ve birkaç piksel genişliğinde görünmesi sorunları raporlandı. Sonraki mesajda dosyanın istenen şekilde oluştuğu, ancak poster boyutlarının hâlâ hatalı olduğu belirtildi. Tam son çözüm bu kaynak grubunda görünmüyor.
+- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
+- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-### 2.5. Tasarım ve marka
-- Kullanıcı, liste sayısı arttığında profil avatarındaki içeriklerin alt satırlara erişilemez hâle gelmesini istemedi; kaydırılabilir/erişilebilir bir liste akışı talep etti.
-- 4 Kasım'daki talep açıkça görünüm odaklıydı: hafıza ve gerçek işlev değil, yalnızca görsel tasarım.
-- Marka hissi teknoloji, dil Türkçe, isim yapısı invented olarak belirlendi; Cinethos adı sonraki kaynaklarda ana marka olarak kullanıldı.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-### 2.6. Android Native ve TMDB proxy
-- 14 Aralık konuşmalarında TMDB API anahtarının APK içine konması ile proxy altyapısı arasında değerlendirme yapıldı.
-- İlk aşamada proxy altyapısının kurulması, ancak uygulamaya henüz bağlanmaması kabul edildi.
-- Sonraki adımlarda kullanıcı ortam değişkenini eklediğini ve devam ettiğini bildirdi; 21 Aralık'ta derlemenin başarısız olduğunu söyledi.
-- Önceki merkezi depo güncellemesinde tmdb-proxy-service Vercel API-only servis iskeleti ve Preview ortamında TMDB_API_KEY Sensitive değişkeni bulunduğu rapor edilmişti. Son bilinen deployment BUILDING idi; READY veya gerçek TMDB yanıtı kanıtlanmış değildi.
-- 15 Aralık'ta paylaşılan Compose profil ekranı kodu örnek/sample UI'dır. İçindeki persona, skorlar ve aylık izleme istatistikleri örnek veri olarak görülmelidir.
+- Dış kaynak dosyası sayısı: **25**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
 
-## 3. Sabit kullanıcı kararları
-1. Tek kullanıcı kullanımını bozmayan bir sebep yoksa auth/ağ refaktörüne girme.
-2. Modülerlik ve performans için gerekli değişiklikleri küçük, doğrulanabilir adımlarla yap.
-3. Zevk profili advanced/hybrid olmalı ve metriklerin kaynakları açıklanabilmeli.
-4. IMDb verisi yalnızca izinli/lisanslı yoldan alınmalı.
-5. Görsel tasarım talebi açıkça appearance only ise iş mantığı ve veri davranışına dokunma.
-6. Kaynak kod ve kullanıcı verisi yedeklerinin amaçları birbirine karıştırılmamalı.
-7. Kullanıcıya public veri deposunun kişisel verileri herkese açacağı açıkça bildirilmeli.
+## Güncel Harici Kaynak Durumu
 
-## 4. Açık konular
-- Proxy servis iskeletinin canlı dağıtımı ve Android entegrasyonu doğrulanmamıştır.
-- Son derleme hatası çözülmüş görünmemektedir.
-- İlişki keşif motorunun son durumu doğrulanmamıştır.
-- Excel poster ölçüleri için son kabul testi eksiktir.
-- GitHub sync için uygulama içindeki gerçek uzak uçtan uca doğrulama eksiktir.
-- IMDb veri kaynağına erişim çözülmemiştir.
-
-## 5. Kaynak ve güven düzeyi
-Bu sentez, kaynak indeksinde UUID ile listelenen konuşmaların okunabilen metinlerine dayanır. Kod deposu ve ek dosyalar her konuşma için yeniden açılmadığından, uygulandı diye aktarılan bazı işler konuşma raporudur; bağımsız kod doğrulaması değildir.
-
-## 2026-12-24 — Ek kaynak denetimi: Android Native, proxy ve dal konsolidasyonu
-
-### 2026-11-14 — Proje Denetimi
-Kullanıcı, CineTrack deposunun derinlemesine teknik ve UX denetimini istedi; sonraki iki turda güncel GitHub değişiklikleri önceki denetimle karşılaştırılarak tamamlanan, yarım kalan ve yeni önerilen işler ayrıştırıldı. Kaynakta bildirilen bir denetim noktasında 387/387 standart test, 362/362 taste testi ve 11/11 E2E testi başarılıydı; buna rağmen SQLite restore akışında rollback kayıtlarının süreç belleğinde tutulması ve önizleme-onay aralığında revision/hash doğrulamasının eksikliği P0 risk olarak kaldı. Bu sayılar 2026-11-14 tarihli denetim anına aittir; güncel CI sonucu değildir.
-
-### 2026-12-14 — Android_Native (2)
-Kullanıcı, TMDB API anahtarını geçici olarak Android build üzerinden kullanırken uygulamadan bağımsız bir proxy altyapısının da hazırlanmasını istedi. Kaynak konuşmada:
-- Android doğrudan TMDB erişimi geçici çözüm olarak ele alındı; anahtarın APK'ya gömülmesinin çıkarılabilir olduğu açıklandı.
-- Vercel üzerinde `tmdb-proxy-service` API-only altyapısı uygulamaya henüz bağlanmadan hazırlandı.
-- GitHub Actions secret'ının proxy runtime secret'ına otomatik aktarılmadığı ayrıştırıldı.
-- Vercel Preview yapılandırmasında `TMDB_API_KEY` değişkeninin `ANDROID_NATIVE` branch'i için tanımlı olduğu bildirildi.
-- İlk deployment, Vercel Production Branch `master` üzerinden `tmdb-proxy-service` kök dizinini bulamadığı için başarısız oldu; çünkü klasörün yalnızca `ANDROID_NATIVE` dalında bulunduğu belirtildi.
-- Ardından `ANDROID_NATIVE` dalındaki `efaa36d` commit'iyle yeni Preview deployment başlatıldı; son kaynak mesajındaki durum BUILDING idi. Başarılı deployment veya canlı TMDB yanıtı kanıtlanmadı.
-- Kullanıcı, yapılan adımlardan sonra Android derlemesinin başarısız olduğunu bildirdi. Tam Gradle hata çıktısı bu kaynak kesitinde yer almıyor.
-
-### 2026-12-21 — Dalları Birleştirme
-Kullanıcı, Cinethos deposundaki 12 dalın uygun ana dallara aktarılmasını istedi. Asistanın son raporuna göre yalnızca `remediation/full-project-remediation` dalındaki iki dokümantasyon dosyası `master` dalına aktarıldı ve GitHub üzerinden doğrulandı:
-- `docs/audits/BRANCH_CONSOLIDATION_REPORT.md`
-- `docs/DEVELOPMENT_REMEDIATION_PLAN.md`
-
-Kod içeren diğer dallar topluca birleştirilmedi. Bazı dallar test/build hataları veya mimari farklar nedeniyle korumaya alındı; bazıları için silinebilir önerisi verildi. Bu, kullanıcı tarafından dalların silindiği anlamına gelmez. Kullanıcıya bildirilen silme listesi ayrıca kontrol edilmeden dal silme işlemi yapılmış kabul edilmemelidir.
-
-### Güncel yorum
-Bu kaynaklar Cinethos'un web/TypeScript ve Android Native hatlarının birlikte yürüdüğünü, proxy servisinin uygulamaya bağlanmadan hazırlanmasının bilinçli bir ara karar olduğunu ve branch konsolidasyonunun yalnızca güvenli dokümantasyon aktarımıyla sınırlı kaldığını gösterir. Vercel Preview, Android build, TMDB canlı bağlantısı ve kalan branch'ler için güncel doğrulama gerekir.
+- Doğrulanmış harici kaynak sayısı: 25.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

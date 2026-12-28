@@ -1,19 +1,25 @@
-# Sirius AI Haber — Kararlar ve Teknik Kısıtlar
+# Sirius AI Haber Uygulaması - Kararlar
 
-## Kullanıcı tarafından bildirilen mevcut teknik seçimler
-- Android istemci Kotlin + Jetpack Compose + Material 3.
-- Veri erişimi Supabase/PostgREST; Ktor/Supabase client.
-- Yerel kalıcılık Room ve DataStore.
-- Arka plan bildirim işleri WorkManager.
-- Haber feed kaynağı `mobile_news_feed_v1`.
-- Benzer haber ilişkisi `cluster_id` ile kuruluyor.
-- Normal haber cache'i 100 kayıtla sınırlandırılıyor ve 7 günden eski kayıtlar temizleniyor; bookmark kayıtları bu sınırdan muaf.
-- Görsel bulunamazsa yerel Sirius fallback kartı kullanılıyor.
-- Bildirim filtreleri kullanıcı tercihleriyle kontrol ediliyor.
-- `android.disallowKotlinSourceSets=false` mevcut build düzeni için korunmalı.
+## Doğrulanmış kararlar
 
-## Öneri olarak kalmış mimari geliştirmeler
-2026-05-20 sohbetinde asistan; çok kaynaklı olay karşılaştırması, güven skorunun matematiksel tanımı, olay timeline'ı, Paging 3/RemoteMediator, domain/use-case katmanı, realtime/delta sync, premium AI, günlük briefing, TTS, kişiselleştirilmiş bildirim sıralaması ve sunucu tarafı embedding araması önerdi. Bunlar kullanıcı tarafından bu sohbette onaylanmış kararlar veya uygulanmış işler değildir.
+- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
+- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
 
-## Ayrım
-Kullanıcı beyanındaki “mevcut” özelliklerle asistanın gelecek önerileri birbirine karıştırılmamalıdır.
+## Belirtilmemiş / Açık soru
+
+- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
+- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `10`, ChatGPT `4`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **40**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

@@ -1,14 +1,29 @@
-# Spotify Playlist Scraper — Kaynak Sentezi
+# Spotify Playlist Scraper - Ayrıntılı Kaynak Sentezi
 
-## Kaynak
-- 2 Gemini sohbeti / 70 mesaj; 2026-03-08 – 2026-03-11.
-- Dosyalar: `2026-03-08_gemini-kullanildi-uygulamalari.md`, `2026-03-08_spotify-sarki-yeni.md`.
+## Kaynak kapsamı
 
-## Gelişim çizgisi
-- Spotify playlist metadata/bookmark ve JSON/Excel dışa aktarma.
-- API/Premium/Client ID tartışması sonrasında embed/DOM/bookmarklet ve otomatik kaydırma denemeleri.
-- 7.277 şarkılık liste iddiası üzerinde tarama ve kayıt sayısı farkları, boş başlık/sanatçı, duplicate ve JSON kaydetme sorunları.
-- yt-dlp/FFmpeg ile medya indirme; Türkçe karakterler, batch komutları, runtime, dosya yolları ve hata logları.
+- Bu sentezin kaynağı: 2 ham sohbet dosyası.
+- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
 
-## Sınırlar
-Sohbetler birden fazla teknik yaklaşım ve farklı sonuç sayıları içerir. Herhangi bir sayım, başarı veya indirme iddiası bağımsız dosya kontrolü değildir. Spotify API/embed erişim koşulları ve telif/lisans uygunluğu ayrıca incelenmelidir.
+## Kaynaklanan kullanıcı taleplerinden örnekler
+
+- Kullanıldı: Gemini Uygulamaları
+- spotify çalma listesini tarayıp verilerini çıkaracak bir bookmarks uygulaması yapabilir misin?
+
+## Belirsizlikler
+
+- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
+- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Güncel Harici Kaynak Durumu
+
+- Doğrulanmış harici kaynak sayısı: 0.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

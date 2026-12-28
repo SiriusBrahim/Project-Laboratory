@@ -1,9 +1,26 @@
-# Pixelfang: Snake Maze — Sonraki Adımlar
+# PixelFang- Snake Maze / SnakeInfiniteMazeWeb Oyunu / SnakeMaze2026 Android Oyunu - Sonraki Adımlar
 
-P0: Game Over/restart yarışları ve eski timer/callback'leri çöz; bozuk kayıtları güvenli yükle; mod state'ini koru; reklam hatası oyun akışını kilitlemesin. P1: Modern temayı tüm ekranlarda tamamla; Android lifecycle/ses, safe-area, uzun oturum FPS/bellek/pil, BFS/harita testleri; cross-spawn ve glob güvenlik bulguları; imzalı AAB. P2: Yem tablosu-kod eşleşmesi, yön göstergesi, ipucu barı, HUD ve son kullanıcı deneyimi testi. Yeni özellikleri stabilizasyondan sonraya bırak.
+## Belge öncelikleri
 
-## 2026-12-24 ek kabul kapıları
+1. İlgili ham sohbetlerdeki somut görevleri kaynak bazında doğrula.
+2. Proje için yeni kararları ayrı bir kayıtla belgele.
+3. Tamamlanmış üretim, test ve dağıtım kanıtlarını kaynaklarla eşleştir.
 
-- `cross-spawn` ve `glob` güvenlik bulgularını güncel lockfile/CI ile yeniden kontrol et; uyumlu güvenli sürüme yükselt ve testleri yeniden çalıştır.
-- Modern tema ve Game Over donması kullanıcı tarafından çözülmüş olarak doğrulanmadan kapatma.
-- Teknik testlerin geçmesi, son kullanıcı UX testinin yapıldığı anlamına gelmez; gerçek cihazda görev bazlı UX kontrolü ayrı kabul kapısıdır.
+## Kabul ölçütü
+
+- Yeni adım yalnızca sohbet geçmişi veya bağımsız doğrulanmış kanıtla desteklenmelidir.
+- Riskler ve bilinmeyenler açıkça bırakılmalıdır.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `7`, ChatGPT `2`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **6**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

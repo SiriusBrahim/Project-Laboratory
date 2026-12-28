@@ -1,8 +1,34 @@
 # Soma / Pentomino Fiziksel Bulmacası — Kaynak Sentezi
 
-- Kaynak: 1 ChatGPT sohbeti / 6 mesaj; 2025-06-08.
-- Kaynak dosyası: `chatgpt_2025-06-08_fiziksel-tetris-tasar-m.md`.
-- İlk sorun fiziksel Tetris'te tamamlanan satırın kaldırılması ve çoklu hücreden oluşan şekillerin kısmen temizlenmesidir.
-- Kullanıcı Soma Küpü'nü daha pratik alternatif olarak değerlendirmiştir.
-- Son kullanıcı fikri, Pentomino şekilleriyle küp oluşturma ve alternatif şekiller için görev kartları tasarlamaktır.
-- Malzeme, boyut, parça geometrisi ve prototip kanıtı yoktur.
+## Kaynak kapsamı
+
+- Ham kaynak: 1 sohbet, 6 mesaj.
+- Ham metinler `ham_sohbetler/` altında korunur.
+
+## Doğrulanmış içerik
+
+- Fiziksel Tetris’te satır temizleme ve T parçasını kısmen kaldırma zorluğu sorulmuştur.
+- Kullanıcı Soma Küpü’nün daha uygulanabilir olabileceğini söylemiştir.
+- Pentomino ile küp oluşturma ve alternatif şekiller için görev kartları önerilmiştir.
+
+## Kaynaklar
+
+- ChatGPT: `ham_sohbetler/chatgpt_2025-06-08_fiziksel-tetris-tasar-m.md` — 6 mesaj — Fiziksel Tetris’in parça temizleme sorunu ardından Soma/Pentomino fikri.
+
+## Sınırlar
+
+- Parça seti, yaş grubu, kazanma koşulları, malzeme ve üretim yöntemi belirtilmemiştir.
+- Fiziksel prototip veya test yoktur.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Güncel Harici Kaynak Durumu
+
+- Doğrulanmış harici kaynak sayısı: 0.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

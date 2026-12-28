@@ -1,34 +1,23 @@
-# Güncel Proje Durumu
+# AR Görev ve Yerel Ödül Uygulaması — Mevcut Durum
 
-**Aşama:** İlk fikir geliştirme.
+## Ham sohbetlerden doğrulananlar
 
-## Belirlenmiş temel fikir
+- Yerel işletme ortaklığı ve görev tamamlandığında kullanılabilir indirimler istenmiştir.
+- AR haritasında motivasyon noktaları bulunması kullanıcı talebidir.
 
-- Yerel işletmelerle iş birliği.
-- Görev tamamlama karşılığında gerçek hayatta kullanılabilecek indirim ve avantajlar.
-- AR destekli harita.
-- Harita üzerinde motivasyon noktaları.
+## Belirtilmemiş / açık sorular
 
-## Henüz kararlaştırılmamış konular
+- Hedef kullanıcı, şehir, görev tanımları ve ödül doğrulama yöntemi belirtilmemiştir.
+- İşletme katılımı, gizlilik, teknoloji ve gelir modeli belirlenmemiştir.
 
-- Proje adı ve marka.
-- Hedef kullanıcı ve ilk şehir/bölge.
-- Görev kategorileri ve görev sıklığı.
-- Görev doğrulama yöntemi.
-- Puan/indirim/ödül ekonomisi.
-- İşletme katılım ve kampanya modeli.
-- AR kapsamı, harita sağlayıcısı ve konum teknolojisi.
-- Android/iOS platform stratejisi ve teknik mimari.
-- Gelir modeli.
+## Uygulanmış olduğu doğrulanmayanlar
 
-## Gerçekleşmemiş çalışmalar
+- Sohbetlerde fikir ve talepler bulunur; kod, prototip veya yayımlanmış ürün kanıtı yoktur.
+- Asistan önerileri kullanıcı tarafından açıkça benimsenmedikçe karar değildir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-Kaynak kodu, veritabanı, API, UI/UX tasarımı, prototip, test, yayın veya işletme ortaklığı bulunmuyor.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## Öneri statüsündeki fikirler
-
-Puanlar, rozetler, sosyal görevler, ekip görevleri, AR nesne tarama, kampanyalar, kişiselleştirme ve işletme analitiği asistan önerileridir; kullanıcı onayı olarak yorumlanmamalıdır.
-
-## Ürün riskleri
-
-En kritik çözülmemiş ürün riski, görev tamamlamanın güvenilir biçimde doğrulanması ve gerçek indirimlerin ekonomik olarak sürdürülebilmesidir. AR haritası temel fikirde yer alır; fakat AR'nin her zaman açık olması veya belirli bir AR SDK'sı kullanılması kararlaştırılmamıştır.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

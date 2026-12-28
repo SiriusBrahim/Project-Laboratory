@@ -1,21 +1,21 @@
-# Sonraki Adımlar
+# Celebrity Score / Public Pulse — Sonraki Adımlar
 
-1. Skor taksonomisini ve matematiğini kesinleştir; ağırlık toplamı ve polarization rolünü düzelt.
-2. MVP için 100 ünlü ve 3 gösterge kapsamını onayla; kategorileri tanımla.
-3. Veri kaynaklarının API/ToS/lisans, güncelleme sıklığı ve ölçüm tanımını çıkar.
-4. Kullanıcı oylarında hesap güveni, rate limit, brigading ve bot tespitini tasarla.
-5. Bayesian/Wilson düzeltme, time decay ve confidence hesaplarını simüle et.
-6. Puan neden değişti ekranı ve itiraz sürecini tasarla.
-7. KVKK, kişilik hakları ve moderasyon riskini hukuki incelemeye sun.
+1. Önce kapsamı ayır: telefon karşılaştırma, Celebrity Score/PublicPulse ve aynı dosyada görünen CineTrack izleme uygulaması. Bunların aynı proje olduğuna dair ham kanıt yok.
+2. Celebrity Score için tek ve tutarlı skorlama kararı ver: gösterge adları, ağırlıkların toplamı, tartışmalılığın bağımsız gösterge olup olmayacağı, örneklem/güven düzeyi ve hangi özelliklerin ilk sürüme gireceği. 2026-10-11 taslakları ile ChatGPT'nin 17:09Z eleştirisi arasındaki uyuşmazlık çözülmemiştir.
+3. Kaynak erişimi ve veri saklama/itiraz süreçlerini doğrula; arşivlenmiş PublicPulse inceleme metni bu hususlarda riskler bildirir, fakat güncel kaynak kod kanıtı değildir.
+4. 2026-10-17 dosyasındaki CineTrack teknik işlerini yalnızca bu uygulamanın aynı proje olduğu doğrulanırsa kapsam içine taşı.
+5. Kodda değişiklik, test veya dağıtım yapıldığına dair bu arşivde doğrulama yoktur; yeni doğrulama gerekiyorsa doğru repo/kod kopyasında yapılmalıdır.
 
-## MVP karar kapısı ve metodoloji yayınlama
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-Kodlamadan önce skor taksonomisi matematiksel olarak tutarlı hale getirilmeli: mevcut dört ağırlığın toplamı %95'tir ve Polarization'ın gösterge mi ceza mı olduğu belirsizdir. Tek bir toplam skor üretilecekse ağırlıklar ve ceza fonksiyonu açıkça tanımlanmalı; aksi halde ayrı metrikler gösterilmelidir. Her skor bileşeni için veri tanımı, kaynak lisansı/ToS, güncelleme sıklığı, normalizasyon, örneklem yanlılığı ve confidence yöntemi belgelenmeden canlı sıralama yayımlanmamalıdır.
+- Ham sohbet kaynakları: Gemini `3`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## 2026-12-24 kaynak denetimi — metodoloji uygulama sırası
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-1. Önce Love/Popularity/Respect/Buzz ağırlıklarını matematiksel olarak tamamla veya bileşik puan yerine ayrı göstergeler yayımla; Polarization'ın rolünü tek anlamlı hale getir.
-2. Kaynaklardaki 7 gün %40 / 30 gün %35 / tarihsel %25 ağırlığını ve yarı ömürleri yalnızca test edilecek örnek hipotezler olarak simüle et.
-3. Her veri kaynağı için API/ToS/lisans, ölçüm tanımı, güncelleme sıklığı ve veri boşluğu davranışını belgeleyip doğrula.
-4. Kategori normalizasyonu, bot/brigading tespiti, minimum oy eşiği, Bayesian/Wilson düzeltmesi ve confidence hesabını sentetik veriyle sınamadan gerçek sıralama yayımlama.
-5. Puan değişim açıklaması, itiraz/düzeltme, moderasyon ve hukuki incelemeyi ilk kamuya açık sürümün yayın kapısına dahil et.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

@@ -1,11 +1,28 @@
-# İlham Uygulaması — Kaynak Sentezi
+# İlham Uygulaması - Ayrıntılı Kaynak Sentezi
 
-## Kaynak
-- 1 Gemini sohbeti / 2 mesaj; 2026-10-11.
-- Kaynak dosyası: `2026-10-11_github-ilham-buyuk.md`.
+## Kaynak kapsamı
 
-## İçerik
-Kullanıcı önce GitHub reposunun incelenmesini, ardından yerel dosyanın değerlendirilmesini istedi. Gemini yanıtı Tkinter, ThreadPoolExecutor, dahili web sunucusu ve PDF metin işleme bileşenlerini raporladı; cache, semantik embedding, bellek yönetimi ve terminal arayüzü önerileri sundu.
+- Bu sentezin kaynağı: 1 ham sohbet dosyası.
+- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
 
-## Sınırlar
-Repo ilk erişimde açılamadı; yerel kodun bugünkü hali burada tekrar doğrulanmadı. Asistanın teknik övgüleri ve önerileri bağımsız kod incelemesi veya kullanıcı kararı değildir.
+## Kaynaklanan kullanıcı taleplerinden örnekler
+
+- https://github.com/6yildiz9-maker/ilham bu uygulamamı inceler misin? neler tavsiye edersin
+
+## Belirsizlikler
+
+- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
+- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Güncel Harici Kaynak Durumu
+
+- Doğrulanmış harici kaynak sayısı: 0.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

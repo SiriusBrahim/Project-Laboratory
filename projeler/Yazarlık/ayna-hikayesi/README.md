@@ -1,25 +1,29 @@
 # Ayna Hikâyesi
 
-Bulutların üzerinde dev bir aynanın karşısında hafızasız uyanan bir adamın, aynadaki yansımanın Tanrı olduğunu keşfetmesiyle başlayan felsefi/metafizik diyalog hikâyesi.
+- Kategori: Yazarlik / kurgu fikri
+- Durum: Kullanıcı yönlendirmeli arşiv
+- Ham sohbet: Gemini 1, ChatGPT 5; toplam 6 sohbet / 23 mesaj
 
-## Çekirdek kurgu
-Adam, sanki hayata ilk kez gözlerini açmış gibi geçmişini ve oraya nasıl geldiğini hatırlamaz. Aynadaki silüet kendisine benzer ama farklıdır. Diyalog ilerledikçe yansımanın Tanrı'nın adamın suretindeki görünümü olduğu anlaşılır.
+## Kapsam
 
-## Anlatım ve kapsam
-Kullanıcı, *The Man from Earth* benzeri iki karakterli, diyalog ağırlıklı bir anlatım düşündü. Melekler ve şeytan daha geniş tartışma katmanları olarak dahil edilebilir; bunların dramatik işlevleri henüz kesinleşmemiştir.
+Aynadaki Tanrı/Yaratıcı ile diyalog fikrinin yanına kullanıcı isteğiyle Matrix simülasyonu, yaratılış evreleri ve özgürlük/sorumluluk sohbetleri arşivlendi. Bu gruplama yeni unsurların tamamının hikâye kanonu olduğunu göstermez.
 
-## Temel sorular
-Yaratılışın amacı, özgür irade, iyilik/kötülük, insanın Tanrı'yla ilişkisi ve ilahi yalnızlık. Tanrı'nın yalnızlık için insanı yarattığı veya adamın ilk insan olmadığı gibi fikirler asistanın alternatif önerileridir; kanonik gerçek olarak seçilmemiştir.
+## Ham kaynaklar
 
-## Belgeler
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
-- [Proje geçmişi](PROJECT_HISTORY.md)
-- [Mevcut durum](CURRENT_STATUS.md)
-- [Kararlar](DECISIONS.md)
-- [Sonraki adımlar](NEXT_STEPS.md)
-- [Kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+- 2024-06-30 [ChatGPT] `chatgpt_2024-06-30_matrix-simulasyonu-ipuclar.md` — 2 mesaj — Matrix benzeri bir simülasyonda bulunma olasılığının nasıl fark edilebileceği soruldu.
+- 2025-06-04 [ChatGPT] `chatgpt_2025-06-04_tanr-ile-diyalog.md` — 8 mesaj — Aynadaki Tanrı/Yaratıcı diyaloğu üzerine hikâye yanıtı taslağı.
+- 2025-06-04 [ChatGPT] `chatgpt_2025-06-04_ozgurluk-ve-sorumluluk.md` — 4 mesaj — İki özgürlük/sorumluluk metnini birleştirme ve kısaltma talebi.
+- 2026-03-09 [ChatGPT] `chatgpt_2026-03-09_ayna-hikayesi.md` — 2 mesaj — Bir hikaye taslağı bu. Adam, kendini bulutların üzerinde bir dev ayna karşısında aynadaki yansıyan silüetine bakarken bulur. (Öncesini hatırlamaz, o ana nasıl geldiğini vs. Sanki hayata İlk kez gözlerini o ayna karşısında açmış gibidir). Ke
+- 2026-03-09 [Gemini] `2026-03-09_adam-tanri-senin.md` — 2 mesaj — Bir hikaye taslağı bu. Adam, kendini bulutların üzerinde bir dev ayna karşısında aynadaki yansıyan silüetine bakarken bulur. (Öncesini hatırlamaz, o ana nasıl geldiğini vs. Sanki hayata İlk kez gözlerini o ayna karşısında açmış gibidir). Ke
+- 2026-11-29 [ChatGPT] `chatgpt_2026-11-29_kuranda-yarat-l-s-evreleri.md` — 5 mesaj — Kullanıcı, Kur’an’daki altı gün/evre anlatısını kozmoloji ve Dünya tarihine eşleyen altı aşamalı taslağın değerlendirilmesini istedi.
 
-## Gemini + ChatGPT dışa aktarımı
-- Kaynak sohbet: **6** (Gemini 1, ChatGPT 5); **23 mesaj**.
-- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
-- Kaynak gruplaması Matrix simülasyonu, özgürlük/sorumluluk ve yaratılış tartışmalarını da içerir; aynı klasörde bulunmaları bunların tamamının hikâye kanonu olduğunu göstermez.
+## Kanıt sınırı
+
+Arşiv klasörüne kullanıcı yönlendirmesiyle birlikte alınmış olmaları, her sohbet fikrinin nihai proje kararı veya doğrulanmış gerçek olduğu anlamına gelmez. Ham sohbetler ve dış kaynak eksikleri ayrı değerlendirilmelidir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

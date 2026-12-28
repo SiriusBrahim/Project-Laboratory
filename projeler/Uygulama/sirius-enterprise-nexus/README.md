@@ -1,21 +1,20 @@
-# Sirius Enterprise Nexus (SEN)
+# SiriusAi Marka/Logo ve Sirius Enterprise Nexus
 
-Büyük kurumlar için modüler, güvenlik ve dayanıklılık odaklı kurumsal uygulama/platform mimarisi. İlk kullanıcı şeması Universal UI, Python backend operasyonel modülleri, AI çekirdeği, güvenlik/orkestrasyon ve veri/yedeklilik katmanlarından oluşuyordu. Sohbet içinde mimari; API/entegrasyon, IAM, observability, DevSecOps, veri yönetişimi, event-driven iletişim ve kademeli dağıtık mimari önerileriyle genişletildi.
+İki ilişkili ama farklı kapsam: SiriusAi yazılım markası/logo (2026-04-06) ve Sirius Enterprise Nexus kurumsal sistem mimarisi (2026-04-26). Bunlar fikir/tasarım konuşmalarıdır; nihai logo veya gerçek deployment kanıtı yok.
 
-## Temel hedef
-Bir modülün veya servisin çökmesi ya da saldırıya uğraması halinde arızanın diğer modüllere yayılmasını sınırlamak; bağımsız geliştirme, güvenli entegrasyon, izlenebilirlik, yedeklilik ve kontrollü ölçeklenme sağlamak.
+## Kapsam
+Bu notlar ham konuşmalara dayanır. Asistan önerileri kullanıcı kararı sayılmaz; çalışan kod, test veya canlı deployment bağımsız doğrulanmamıştır.
 
-## Kaynaklar
-- [Kaynak indeksi](sources/chatgpt-export-source-index.md)
-- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [Gemini + ChatGPT kaynak referansı](sources/gemini-chatgpt-export-reference.md)
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
-- [Proje geçmişi](PROJECT_HISTORY.md) · [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-Bu kayıt mimari tasarım konuşmalarına dayanır; uygulama kodu, canlı sistem veya üretim dağıtımı doğrulanmamıştır.
+- Ham sohbet kaynakları: Gemini `2`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Gemini + ChatGPT dışa aktarımı
-- Güncellenmiş kaynak kapsamı: **4 sohbet / 38 mesaj** (Gemini 3, ChatGPT 1).
-- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
-- SiriusAi marka/logo tasarımı ile Sirius Enterprise Nexus kurumsal mimari taslağı ilişkili bağlamda gruplanmıştır; aynı teslimat veya canlı sistem olarak doğrulanmamıştır.
-- 2026-04-25/26 tarihli Gemini sohbetinin Second Brain AI kişisel uygulama bölümü ayrı projede belgelenmiştir.
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

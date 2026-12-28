@@ -1,3 +1,50 @@
-# Yankı Odası — Proje Geçmişi
+# Hikâye Editörlüğü / Yankı Odası - Proje Geçmişi
 
-20.12.2025: Kullanıcı 10 bölümlü ters köşe fikri verdi: iyi hayat, yedi bölüm kötüleşme, 9. bölüm uyanış, 10. bölümde depremzede/afetzede gerçeği. 31.12.2025: Kerem, Elif ve Mert'le Yankı Odası taslağı; iş hatası, sosyal izolasyon, duyusal kayıp, fiziksel kısıtlanma, zaman bozulması ve kaos. 30.01.2026: 5. bölüm için acımasız editörlük; kullanıcı metni kısaltma önerisi istemedi. 05.02.2026: Sessiz Mükemmeliyet/Altın Saat metni için genişletme ve editoryal inceleme; aynı esere aitliği kesin değil. 18.03.2026: Altın Saat bölüm editörlüğü çapraz materyal.
+## Sohbet kronolojisi
+
+- 2025-12-14 - [Gemini] `2025-12-14_ornek-yeni-amac.md` - 2 mesaj
+- 2025-12-20 - [Gemini] `2025-12-20_bolum-kerem-baslar.md` - 4 mesaj
+- 2025-12-20 - [ChatGPT] `chatgpt_2025-12-20_mini-hikaye-fikri.md` - 8 mesaj
+- 2025-12-31 - [Gemini] `2025-12-31_kerem-bolum-artik.md` - 177 mesaj
+- 2025-12-31 - [ChatGPT] `chatgpt_2025-12-31_hikaye-gelistirme-tavsiyeleri.md` - 122 mesaj
+- 2025-12-31 - [Gemini] `2025-12-31_kerem-kendi-elif.md` - 2 mesaj
+- 2025-12-31 - [Gemini] `2025-12-31_editoryal-i-nceleme-raporu.md` - 1 mesaj
+- 2026-01-17 - [Gemini] `2026-01-17_yanki-odasi-adli.md` - 3 mesaj
+- 2026-01-17 - [Gemini] `2026-01-17_bolum-kerem-kendi.md` - 3 mesaj
+- 2026-01-27 - [Gemini] `2026-01-27_yanki-odasi-bolum.md` - 1 mesaj
+- 2026-01-30 - [Gemini] `2026-01-30_gemini-kullanildi-uygulamalari.md` - 4 mesaj
+- 2026-01-30 - [ChatGPT] `chatgpt_2026-01-30_metin-duzenleme-tavsiyeleri.md` - 86 mesaj
+- 2026-02-01 - [Gemini] `2026-02-01_gemini-kullanildi-uygulamalari.md` - 25 mesaj
+- 2026-02-01 - [Gemini] `2026-02-01_sahne-karanlik-sure.md` - 1 mesaj
+- 2026-02-03 - [Gemini] `2026-02-03_yanki-odasi-bolum.md` - 1 mesaj
+- 2026-02-05 - [Gemini] `2026-02-05_gemini-kullanildi-uygulamalari.md` - 6 mesaj
+- 2026-02-05 - [Gemini] `2026-02-05_bolum-sadece-artik.md` - 31 mesaj
+- 2026-02-05 - [ChatGPT] `chatgpt_2026-02-05_genisletme.md` - 18 mesaj
+- 2026-02-05 - [ChatGPT] `chatgpt_2026-02-05_inceleme.md` - 14 mesaj
+- 2026-02-21 - [Gemini] `2026-02-21_tercih-edilen-taslak.md` - 1 mesaj
+- 2026-03-18 - [Gemini] `2026-03-18_sanki-sadece-onun.md` - 14 mesaj
+- 2026-03-18 - [Gemini] `2026-03-18_adli-gemini-canvas.md` - 6 mesaj
+- 2026-03-18 - [ChatGPT] `chatgpt_2026-03-18_metin-duzenleme-ve-inceleme.md` - 4 mesaj
+- 2026-08-21 - [Gemini] `2026-08-21_ekteki-hikayeyi-editor.md` - 1 mesaj
+- 2026-08-21 - [Gemini] `2026-08-21_hikaye-i-ncelemesi-editoryal.md` - 1 mesaj
+
+Toplam: Gemini 19, ChatGPT 6; 25 sohbet / 536 mesaj.
+
+## Kaynak sınırı
+
+Bu kronoloji ham sohbet dosyalarının tarih ve mesaj metadata'sına dayanır.
+Bir konuşmada geçen bildirimler güncel canlı sistem durumu olarak kabul edilmemelidir.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `19`, ChatGPT `6` (toplam 25 sohbet / 536 mesaj).
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **2**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

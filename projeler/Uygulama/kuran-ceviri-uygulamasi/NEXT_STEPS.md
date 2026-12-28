@@ -1,9 +1,19 @@
-# Kur’an Çeviri Uygulaması — Teyit Gerektirenler
+# Kur’an Çeviri Uygulaması - Sonraki Adımlar
 
-1. Kullanılacak Arapça metin, sözlük ve meal kaynaklarını; lisans ve atıf şartlarıyla belirle.
-2. Kelime kökü, çekimli biçim, çoklu anlam ve ayet içi kullanım ilişkisini veri modelinde tanımla.
-3. Sure/ayet/cümle/kelime düzeyinde dosya yapısı ve otomatik kaydetme/geri alma davranışını kararlaştır.
-4. AI'nın yalnızca öneri verdiği, kullanıcının onayladığı çevirinin kalıcılaştığı akışı tanımla.
-5. Kaynak metin, sözlük ve uzman kontrolüyle doğruluk testleri tasarla.
+## Belge öncelikleri
 
-Bunlar teyit adımlarıdır; kullanıcı taahhüdü veya tamamlanmış iş değildir.
+1. İlgili ham sohbetlerdeki somut görevleri kaynak bazında doğrula.
+2. Proje için yeni kararları ayrı bir kayıtla belgele.
+3. Tamamlanmış üretim, test ve dağıtım kanıtlarını kaynaklarla eşleştir.
+
+## Kabul ölçütü
+
+- Yeni adım yalnızca sohbet geçmişi veya bağımsız doğrulanmış kanıtla desteklenmelidir.
+- Riskler ve bilinmeyenler açıkça bırakılmalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

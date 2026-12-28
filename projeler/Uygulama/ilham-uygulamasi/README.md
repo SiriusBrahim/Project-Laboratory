@@ -1,15 +1,30 @@
 # İlham Uygulaması
 
-Yazarın kendi metinlerinden hareketle büyük PDF/metin arşivinde tematik ve anlamsal açıdan benzer ilham parçalarını bulmasına yardımcı olan yerel araç.
+- Kategori: Uygulama
+- Depo durumu: Yeni
+- Ham sohbet sayısı: 1
 
-## Kaynakta görülen uygulama bağlamı
-Kullanıcı `6yildiz9-maker/ilham` GitHub deposunu ve daha sonra yerel dosyayı inceletmiştir. Gemini yanıtı yerel uygulamada Tkinter arayüzü, çoklu iş parçacığı, yerel web sunucusu ve PDF metin işleme gibi bileşenler bulunduğunu raporlar. Bu rapor, mevcut kodun bugün çalıştığının bağımsız doğrulaması değildir.
+## Kapsam
 
-## Belgeler
-- [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
-- [Proje geçmişi](PROJECT_HISTORY.md) · [Kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [Gemini + ChatGPT kaynak referansı](sources/gemini-chatgpt-export-reference.md)
+Bu klasör, Gemini sohbet geçmişinde İlham Uygulaması bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
 
-## Zaman çizelgesi
+## Sonuçların kapsam sınırı
 
-[Kaynaklara dayalı zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md).
+- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
+- Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
+- Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
+
+## Arşiv belgeleri
+
+- Mevcut durum: CURRENT_STATUS.md
+- Kararlar: DECISIONS.md
+- Sonraki adımlar: NEXT_STEPS.md
+- Proje geçmişi: PROJECT_HISTORY.md
+- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

@@ -1,7 +1,17 @@
-# Antarktika Keşif Karakolu — Proje Geçmişi
+# Antarktika Keşif Karakolu (AKK) — Proje Geçmişi
 
-- **2026-01-08:** Kullanıcı Antarktika kar kruvazörü referansından hareketle aracı kendi kendine yeten mobil araştırma/yaşam karakolu olarak yeniden tasarlama fikrini sundu.
-- **2026-01-08:** ChatGPT sohbetinde modüler gövde, hareket/tahrik, enerji/yaşam desteği, keşif ve iç mekân/ergonomi kapsamı işlendi (17 mesaj).
-- **2026-01-08:** Gemini sohbetinde görev, sistem ölçeği, mürettebat ve ek konseptler ele alındı (6 mesaj); kullanıcı 3–4 kişi ve daha hafif/düşük stoklu yaklaşımı vurguladı.
+## Sohbet kronolojisi
 
-Toplam: 2 sohbet / 23 mesaj (Gemini 1, ChatGPT 1).
+- 2026-01-08 — `ham_sohbetler/chatgpt_2026-01-08_antarktika-arac-tasar-m.md` — 17 mesaj (ChatGPT): 3–4 kişilik AKK konsepti, ölçü ve ön fizibilite/stres senaryoları.
+- 2026-01-08 — `ham_sohbetler/2026-01-08_arac-enerji-antarktika.md` — 6 mesaj (Gemini): Aynı tarihli AKK sistemi, mürettebat ve ölçek tartışması.
+
+## Kaynak sınırı
+
+Tarih ve mesaj sayıları ham sohbet frontmatter'ından alınmıştır; konuşmadaki tamamlanma iddiaları bağımsız doğrulama değildir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

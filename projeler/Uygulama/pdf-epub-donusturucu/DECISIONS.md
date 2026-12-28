@@ -1,28 +1,24 @@
-# Kararlar ve Tasarım İlkeleri
+# PDF–EPUB Dönüştürücü — Kararlar
 
-## Kullanıcı gereksinimleri / bildirilen tercihler
-- Ana senaryo PDF → EPUB dönüşümüdür.
-- EPUB çıktısı profesyonel tipografi, doğru paragraf akışı ve semantik bölüm yapısı sunmalıdır.
-- Yan yana iki sayfa içeren PDF'lerde sayfa başındaki bozuk karakterler görmezden gelinmemeli; kök neden bulunmalıdır.
-- Çoklu PDF yüklemede her dosyanın başlık, yazar ve kapak bilgisi bağımsız yönetilebilmelidir.
-- Yeni özelliklere geçmeden önce kritik karakter hatası çözülmelidir.
-- Teknik çözüm, değiştirilecek dosya ve entegrasyon noktalarıyla uygulanabilir biçimde sunulmalıdır.
+## Kullanıcının belirttiği noktalar
+- Var olan PDF→EPUB web sayfasını geliştirmek istedi (2026-01-25; iki kayıt).
+- OCR satır başında bozuk karakterler, sayfa numarası/dipnotların ana metne girmesi ve kapak görselinin EPUB’a eklenmemesi sorunlarını bildirdi (2026-01-25–26; `2026-01-25_text-image-sayfa.md`, `chatgpt_2026-01-25_web-uygulamas-tavsiyeleri.md`).
+- Çoklu PDF’de metadata kapsamını, PDF/görsel giriş seçimini ve mobil dağıtım yolunu sordu (2026-01-25–26; aynı dosyalar).
+## Asistan önerileri (uygulanma teyidi yok)
+Arka plan işleri, OCR dili/ön işleme, EPUB CSS/bölümleme, HTML normalizasyonu, kapak algılama, dosya bazlı metadata, PWA/WebView/native seçenekleri öneridir. “Tavsiyelerini ekledim” hangi değişikliğin uygulandığını doğrulamaz.
+## Gözden Geçirilmesi Gereken Eski Kararlar
+Sessizce terk edilmiş seçilmiş karar kanıtı yok. OCR kırpma ve işleme farklılıkları onaylanmış kararlar değil.
 
-## Tasarım önerileri; uygulanmış karar sayılmaz
-- Uzun OCR işlemleri için background job, job_id, polling ve download yaşam döngüsü.
-- PDF analiz, OCR, metin temizleme ve EPUB üretimini ayrı modüllere ayırma.
-- Flow-based semantik HTML, gerçek bölüm başlıkları ve bölüm başına XHTML.
-- Normalize document/HTML ara katmanı üzerinden farklı giriş/çıkış formatları.
-- EPUBCheck ve birden fazla okuyucuda doğrulama.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-## Teknik bulgular
-- Önceki iki genel temizleme yaklaşımı (kısa paragraf birleştirme; görünmez/kontrol karakteri temizliği) sorunu çözmemiştir.
-- Kaynak `app.py` içindeki kapak kaydetme koşulu `cover_path = None` sonrasında `if cover_path and book_cover.filename` kontrolü yaptığı için çalışmaz. Bu bulgu kaynak arşivdeki kod parçasına dayanır; güncel sürümde tekrar kontrol edilmelidir.
-- EPUB builder taslağının kapak dosyasını EPUB paketine kopyalaması ve OPF manifest/kapak metadata kaydı eksiktir.
-- Taslakta XML escaping, XHTML geçerliliği, ilk başlık öncesi içerik ve gerçek bölüm navigasyonu sorunları vardır.
+- Ham sohbet kaynakları: Gemini `1`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Açık kararlar
-- Spread tespiti: PDF tek geniş sayfa mı, yoksa iki ayrı sayfa mı içeriyor? Önce bu belirlenmelidir.
-- Dosya bazlı metadata arayüzü ve isteğe bağlı toplu uygulama davranışı.
-- EPUB 2.0 mı EPUB 3 mü hedeflenecek?
-- DOCX/TXT/HTML/Markdown giriş ve PDF/DOCX/HTML/TXT çıkış kapsamı.
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

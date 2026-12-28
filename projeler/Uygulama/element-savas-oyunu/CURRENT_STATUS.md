@@ -1,17 +1,25 @@
-# Mevcut Durum — Element Birleştirme Savaş Oyunu
+# Element Savaş Oyunu — Mevcut Durum
 
-## Kullanıcı fikri
-Element birleştirme, savaşta kullanılacak madde/silah üretiminin zorunlu parçası. Örnek: H₂O üretip alev düşmanına su silahı kullanmak.
+## Ham sohbetlerde görülenler
 
-## Ek Gemini notu
-Düşman zayıflığını tanıma, doğru formülü sentezleme, mühimmat yükleme ve savaş. Element kartları/deste özelleştirme, yanlış kombinasyon riski, sentez efektleri. Alternatifler: kule savunması, 2D action RPG, hyper-casual/arcade.
+- 2026-10-29 tarihinde kullanıcı, elementleri birleştirerek savaşma fikrini ortaya koydu. Örnekte ateş düşmanına karşı su temalı silah için H₂O bileşimi kullanılması anlatıldı.
+- Gemini ve ChatGPT, düşmanı tanıma → uygun oyun içi bileşimi hazırlama → silaha yükleme → savaş döngüsünü geliştirdi.
+- ChatGPT, küçük bir oynanabilir prototip ile kule savunması, arena veya 2D aksiyon alternatifleri; ayrıca kimya temelli/fantastik ton seçenekleri önerdi. Kullanıcı bu seçeneklerden birini seçmedi.
 
-## Asistan önerisi
-Kimya tabanlı aksiyon-bulmaca; küçük arena; ilk prototipte sınırlı element/madde/düşman. Kullanıcı henüz platform, tür ve kimya gerçekçiliği seçmedi.
+## Bilinmeyenler
 
-## Güvenlik
-Ek notta HCl, KNO3/barut, termit ve Cl2 gibi tehlikeli örnekler geçiyor. Bunlar gerçek üretim tariflerine dönüştürülmemeli; güvenli, soyut oyun etkileri kullanılmalı.
+Platform, final tür, kurallar, gerçek kimyaya bağlılık, kapsam, kod, test ve yayımlanma durumu belirlenmiş/doğrulanmış değildir. Asistanın düşman/madde örnekleri nihai tasarım kararı sayılmaz.
 
-## Prototip ve güvenlik durumu
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-Kaynakta tek somut örnek H₂O üretip alev düşmanına karşı su silahı kullanmaktır. Bu örnek oyun fikridir; gerçek kimyasal sentez prosedürü değildir. Tehlikeli madde isimleri kaynak notunda kavramsal örnek olarak geçse de bunların üretim adımları, oranları veya reaksiyon koşulları oyuna aktarılmamalıdır. Henüz GDD, oyun motoru, prototip veya test bulunmamaktadır.
+- Ham sohbet kaynakları: Gemini `1`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

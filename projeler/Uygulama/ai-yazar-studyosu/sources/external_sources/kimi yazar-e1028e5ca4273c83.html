@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anlatı Mimarisi Platformu | Profesyonel AI Yazar Stüdyosu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0 }
+        :root {
+            --bg: #0a0a0f; --bg-elevated: #12121a; --card: rgba(255,255,255,.03);
+            --border: rgba(255,255,255,.08); --border-strong: rgba(255,255,255,.15);
+            --p1: #6366f1; --p2: #8b5cf6; --p3: #ec4899; --accent: #f59e0b;
+            --success: #10b981; --warning: #f59e0b; --error: #ef4444;
+            --text: #f8fafc; --text-muted: #94a3b8; --text-subtle: #64748b;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text);
+            min-height: 100vh; line-height: 1.6;
+        }
+        
+        /* Layout */
+        .app-container { display: grid; grid-template-columns: 280px 1fr 320px; min-height: 100vh; }
+        
+        /* Sidebar */
+        .sidebar {
+            background: var(--bg-elevated); border-right: 1px solid var(--border);
+            padding: 1.5rem; display: flex; flex-direction: column; gap: 1.5rem;
+        }
+        .logo { font-size: 1.25rem; font-weight: 800; display: flex; align-items: center; gap: 0.5rem; }
+        .logo-icon { width: 32px; height: 32px; background: linear-gradient(135deg, var(--p1), var(--p2)); border-radius: 8px; display: flex; align-items: center; justify-content: center; }
+        
+        .nav-section { display: flex; flex-direction: column; gap: 0.25rem; }
+        .nav-title { font-size: 0.65rem; font-weight: 700; text-transform: uppercase; color: var(--text-subtle); letter-spacing: 0.1em; margin-bottom: 0.5rem; }
+        .nav-item {
+            padding: 0.6rem 0.75rem; border-radius: 8px; cursor: pointer;
+            font-size: 0.85rem; color: var(--text-muted); transition: all 0.2s;
+            display: flex; align-items: center; gap: 0.5rem;
+        }
+        .nav-item:hover { background: var(--card); color: var(--text); }
+        .nav-item.active { background: rgba(99,102,241,0.15); color: var(--p1); border: 1px solid rgba(99,102,241,0.3); }
+        
+        /* Main Content */
+        .main { padding: 1.5rem 2rem; overflow-y: auto; max-height: 100vh; }
+        .main::-webkit-scrollbar { width: 6px; }
+        .main::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+        
+        .header {
+            display: flex; justify-content: space-between; align-items: center;
+            margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border);
+        }
+        .header-title { font-size: 1.5rem; font-weight: 700; }
+        .header-actions { display: flex; gap: 0.5rem; }
+        
+        /* Cards */
+        .card {
+            background: var(--card); border: 1px solid var(--border);
+            border-radius: 12px; padding: 1.25rem; margin-bottom: 1rem;
+        }
+        .card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
+        .card-title { font-weight: 600; font-size: 0.95rem; }
+        
+        /* Input Styles */
+        .input-group { margin-bottom: 1rem; }
+        .input-label {
+            display: block; font-size: 0.7rem; font-weight: 600;
+            text-transform: uppercase; color: var(--text-subtle);
+            margin-bottom: 0.4rem; letter-spacing: 0.05em;
+        }
+        input, textarea, select {
+            width: 100%; background: rgba(255,255,255,0.03);
+            border: 1px solid var(--border); border-radius: 8px;
+            color: var(--text); padding: 0.6rem 0.8rem; font-family: inherit;
+            font-size: 0.9rem; outline: none; transition: 0.2s;
+        }
+        input:focus, textarea:focus, select:focus { border-color: var(--p1); }
+        textarea { min-height: 120px; resize: vertical; font-family: 'Merriweather', serif; line-height: 1.8; }
+        
+        /* Buttons */
+        .btn {
+            display: inline-flex; align-items: center; gap: 0.4rem;
+            padding: 0.6rem 1rem; border-radius: 8px; border: none;
+            font-family: inherit; font-size: 0.85rem; font-weight: 600;
+            cursor: pointer; transition: all 0.2s;
+        }
+        .btn-primary { background: linear-gradient(135deg, var(--p1), var(--p2)); color: white; }
+        .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 4px 20px rgba(99,102,241,0.3); }
+        .btn-secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+        .btn-secondary:hover { background: rgba(255,255,255,0.05); }
+        .btn-accent { background: var(--accent); color: #000; }
+        
+        /* Right Panel */
+        .right-panel {
+            background: var(--bg-elevated); border-left: 1px solid var(--border);
+            padding: 1.5rem; overflow-y: auto;
+        }
+        
+        /* Memory Panel */
+        .memory-item {
+            background: rgba(255,255,255,0.02); border: 1px solid var(--border);
+            border-radius: 8px; padding: 0.75rem; margin-bottom: 0.5rem;
+            font-size: 0.8rem;
+        }
+        .memory-type {
+            display: inline-block; padding: 0.15rem 0.4rem; border-radius: 4px;
+            font-size: 0.65rem; font-weight: 700; text-transform: uppercase;
+            margin-bottom: 0.25rem;
+        }
+        .memory-type.character { background: rgba(236,72,153,0.15); color: var(--p3); }
+        .memory-type.location { background: rgba(99,102,241,0.15); color: var(--p1); }
+        .memory-type.event { background: rgba(245,158,11,0.15); color: var(--accent); }
+        
+        /* Analysis Charts */
+        .chart-container { height: 200px; margin: 1rem 0; }
+        
+        /* Tabs */
+        .tabs { display: flex; gap: 0.25rem; margin-bottom: 1rem; border-bottom: 1px solid var(--border); }
+        .tab {
+            padding: 0.6rem 1rem; cursor: pointer; font-size: 0.85rem;
+            color: var(--text-muted); border-bottom: 2px solid transparent;
+            transition: all 0.2s;
+        }
+        .tab:hover { color: var(--text); }
+        .tab.active { color: var(--p1); border-bottom-color: var(--p1); }
+        
+        /* Grid Layouts */
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+        .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+        
+        /* Architect Mode */
+        .architect-stage {
+            background: linear-gradient(135deg, rgba(99,102,241,0.05), rgba(139,92,246,0.05));
+            border: 1px dashed var(--p1); border-radius: 12px;
+            padding: 1.5rem; margin-bottom: 1rem;
+        }
+        
+        /* Progress Bars */
+        .progress-bar {
+            height: 6px; background: rgba(255,255,255,0.05);
+            border-radius: 3px; overflow: hidden; margin-top: 0.5rem;
+        }
+        .progress-fill {
+            height: 100%; background: linear-gradient(90deg, var(--p1), var(--p2));
+            border-radius: 3px; transition: width 0.3s;
+        }
+        
+        /* Modal */
+        .modal-overlay {
+            position: fixed; inset: 0; background: rgba(0,0,0,0.8);
+            display: none; align-items: center; justify-content: center;
+            z-index: 1000; backdrop-filter: blur(10px);
+        }
+        .modal-overlay.active { display: flex; }
+        .modal {
+            background: var(--bg-elevated); border: 1px solid var(--border);
+            border-radius: 16px; padding: 2rem; width: 90%; max-width: 600px;
+            max-height: 80vh; overflow-y: auto;
+        }
+        
+        /* Animations */
+        @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: 0.5 } }
+        .animate-pulse { animation: pulse 2s infinite; }
+        
+        /* Responsive */
+        @media (max-width: 1200px) {
+            .app-container { grid-template-columns: 1fr; }
+            .sidebar, .right-panel { display: none; }
+        }
+        
+        /* Typing Effect Cursor */
+        .typing-cursor::after {
+            content: '|'; animation: blink 1s infinite;
+        }
+        @keyframes blink { 0%,50% { opacity: 1 } 51%,100% { opacity: 0 } }
+        
+        /* Conflict Matrix */
+        .conflict-matrix {
+            display: grid; grid-template-columns: auto repeat(3, 1fr);
+            gap: 0.5rem; font-size: 0.8rem;
+        }
+        .matrix-cell {
+            padding: 0.5rem; text-align: center; border-radius: 6px;
+            background: rgba(255,255,255,0.02);
+        }
+        .matrix-cell.conflict { background: rgba(239,68,68,0.1); color: var(--error); }
+        .matrix-cell.alliance { background: rgba(16,185,129,0.1); color: var(--success); }
+        
+        /* Scene Cards */
+        .scene-card {
+            background: rgba(255,255,255,0.02); border-left: 3px solid var(--p1);
+            padding: 1rem; margin-bottom: 0.5rem; border-radius: 0 8px 8px 0;
+        }
+        .scene-header { display: flex; justify-content: space-between; margin-bottom: 0.5rem; }
+        .scene-emotion { font-size: 0.75rem; color: var(--text-subtle); }
+        
+        /* Style DNA */
+        .dna-metric {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 0.5rem 0; border-bottom: 1px solid var(--border);
+        }
+        .dna-bar {
+            width: 100px; height: 4px; background: rgba(255,255,255,0.1);
+            border-radius: 2px; overflow: hidden;
+        }
+        .dna-fill { height: 100%; border-radius: 2px; }
+    </style>
+<base target="_blank">
+</head>
+<body>
+
+<div class="app-container">
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">⚡</div>
+            <span>Anlatı Mimarisi</span>
+        </div>
+        
+        <div class="nav-section">
+            <div class="nav-title">Üretim</div>
+            <div class="nav-item active" onclick="switchView('compose')">✍️ Yazım Stüdyosu</div>
+            <div class="nav-item" onclick="switchView('architect')">🏗️ Mimari Tasarım</div>
+            <div class="nav-item" onclick="switchView('characters')">👥 Karakterler</div>
+            <div class="nav-item" onclick="switchView('world')">🌍 Dünya Kurma</div>
+        </div>
+        
+        <div class="nav-section">
+            <div class="nav-title">Analiz</div>
+            <div class="nav-item" onclick="switchView('structure')">📊 Yapı Analizi</div>
+            <div class="nav-item" onclick="switchView('style')">🎨 Stil DNA</div>
+            <div class="nav-item" onclick="switchView('consistency')">✓ Tutarlılık</div>
+        </div>
+        
+        <div class="nav-section">
+            <div class="nav-title">Proje</div>
+            <div class="nav-item" onclick="showSaveModal()">💾 Kaydet</div>
+            <div class="nav-item" onclick="exportProject()">📤 Dışa Aktar</div>
+        </div>
+        
+        <div style="margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--border);">
+            <div style="font-size: 0.75rem; color: var(--text-subtle);">
+                <div id="word-count">0 kelime</div>
+                <div id="session-goal">Hedef: 2,000</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="goal-progress" style="width: 0%"></div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main" id="main-content">
+        <!-- COMPOSE VIEW -->
+        <div id="view-compose">
+            <div class="header">
+                <div>
+                    <h1 class="header-title">Yazım Stüdyosu</h1>
+                    <p style="color: var(--text-muted); font-size: 0.85rem;">Yapay zeka destekli anlatı üretimi ve analiz</p>
+                </div>
+                <div class="header-actions">
+                    <button class="btn btn-secondary" onclick="toggleMemory()">🧠 Bellek</button>
+                    <button class="btn btn-secondary" onclick="analyzeText()">🔍 Analiz Et</button>
+                    <button class="btn btn-primary" onclick="generateWithAI()">✨ AI ile Devam Et</button>
+                </div>
+            </div>
+
+            <!-- Context Panel -->
+            <div class="card" style="display: none;" id="context-panel">
+                <div class="card-header">
+                    <span class="card-title">Anlatı Bağlamı</span>
+                    <button class="btn btn-sm btn-secondary" onclick="updateContext()">Güncelle</button>
+                </div>
+                <div class="grid-3">
+                    <div class="input-group">
+                        <label class="input-label">Ton</label>
+                        <select id="tone-select">
+                            <option value="dramatic">Dramatik</option>
+                            <option value="minimal">Minimal</option>
+                            <option value="lyric">Lirik</option>
+                            <option value="ironic">İronik</option>
+                            <option value="dark">Karanlık</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label class="input-label">Perspektif</label>
+                        <select id="pov-select">
+                            <option value="1st">1. Tekil (Ben)</option>
+                            <option value="3rd-limited">3. Sınırlı</option>
+                            <option value="3rd-omni">3. Tanrısal</option>
+                            <option value="2nd">2. Tekil (Sen)</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label class="input-label">Tempo</label>
+                        <select id="pace-select">
+                            <option value="fast">Hızlı</option>
+                            <option value="moderate">Orta</option>
+                            <option value="slow">Yavaş</option>
+                            <option value="variable">Değişken</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Editor -->
+            <div class="card">
+                <div class="tabs">
+                    <div class="tab active" onclick="switchTab('draft')">Taslak</div>
+                    <div class="tab" onclick="switchTab('outline')">İskelet</div>
+                    <div class="tab" onclick="switchTab('notes')">Notlar</div>
+                </div>
+                
+                <div id="tab-draft">
+                    <textarea id="main-editor" placeholder="Hikayenizi buraya yazmaya başlayın... veya AI'dan başlamasını isteyin."></textarea>
+                    
+                    <div style="display: flex; gap: 0.5rem; margin-top: 1rem; flex-wrap: wrap;">
+                        <button class="btn btn-secondary" onclick="intensify('tension')">⚡ Gerilimi Artır</button>
+                        <button class="btn btn-secondary" onclick="intensify('emotion')">💜 Duyguyu Yoğunlaştır</button>
+                        <button class="btn btn-secondary" onclick="intensify('description')">🎨 Betimlemeyi Güçlendir</button>
+                        <button class="btn btn-secondary" onclick="addSubtext()">🎭 Alt Metin Ekle</button>
+                        <button class="btn btn-secondary" onclick="showDontTell()">👁️ Göster, Anlatma</button>
+                    </div>
+                </div>
+                
+                <div id="tab-outline" style="display: none;">
+                    <div id="outline-content">
+                        <p style="color: var(--text-muted); text-align: center; padding: 2rem;">
+                            Henüz bir iskelet oluşturulmadı. Mimari Tasarım modülünü kullanın.
+                        </p>
+                    </div>
+                </div>
+                
+                <div id="tab-notes" style="display: none;">
+                    <textarea id="notes-editor" placeholder="Araştırma notları, fikirler, karakter notları..."></textarea>
+                </div>
+            </div>
+
+            <!-- Analysis Results -->
+            <div class="card" id="analysis-panel" style="display: none;">
+                <div class="card-header">
+                    <span class="card-title">Metin Analizi</span>
+                    <button class="btn btn-sm btn-secondary" onclick="document.getElementById('analysis-panel').style.display='none'">Kapat</button>
+                </div>
+                <div class="grid-2">
+                    <div>
+                        <h4 style="font-size: 0.85rem; margin-bottom: 0.5rem;">Duygu Eğrisi</h4>
+                        <div class="chart-container">
+                            <canvas id="sentiment-chart"></canvas>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 style="font-size: 0.85rem; margin-bottom: 0.5rem;">Tempo Analizi</h4>
+                        <div class="chart-container">
+                            <canvas id="pace-chart"></canvas>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border);">
+                    <div class="grid-3" id="style-metrics">
+                        <!-- Style DNA metrics injected here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ARCHITECT VIEW -->
+        <div id="view-architect" style="display: none;">
+            <div class="header">
+                <h1 class="header-title">🏗️ Anlatı Mimarisi</h1>
+            </div>
+            
+            <div class="architect-stage">
+                <h3 style="margin-bottom: 1rem;">Fikirden Yapıya</h3>
+                <div class="input-group">
+                    <label class="input-label">Çekirdek Fikir</label>
+                    <input type="text" id="core-concept" placeholder="Örn: Zamanın satıldığı bir şehirde...">
+                </div>
+                <div class="grid-2">
+                    <div class="input-group">
+                        <label class="input-label">Tür</label>
+                        <select id="genre-select">
+                            <option value="literary">Edebi Kurgu</option>
+                            <option value="scifi">Bilim Kurgu</option>
+                            <option value="fantasy">Fantastik</option>
+                            <option value="thriller">Gerilim</option>
+                            <option value="romance">Romantik</option>
+                            <option value="historical">Tarihi</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label class="input-label">Hedef Uzunluk</label>
+                        <select id="length-select">
+                            <option value="short">Öykü (5-10k)</option>
+                            <option value="novella">Romança (20-40k)</option>
+                            <option value="novel">Roman (60-100k)</option>
+                            <option value="epic">Destan (150k+)</option>
+                        </select>
+                    </div>
+                </div>
+                <button class="btn btn-primary" onclick="generateArchitecture()" style="margin-top: 1rem; width: 100%;">
+                    🎯 Anlatı Mimarisi Oluştur
+                </button>
+            </div>
+
+            <div id="architect-output" style="display: none;">
+                <div class="card">
+                    <div class="card-header">
+                        <span class="card-title">Tema ve Motifler</span>
+                    </div>
+                    <div id="theme-output"></div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <span class="card-title">Üç Perde Yapısı</span>
+                    </div>
+                    <div id="structure-output"></div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <span class="card-title">Bölüm İskeleti</span>
+                    </div>
+                    <div id="chapter-output"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CHARACTER VIEW -->
+        <div id="view-characters" style="display: none;">
+            <div class="header">
+                <h1 class="header-title">👥 Karakter Mimarisi</h1>
+                <button class="btn btn-primary" onclick="showCharacterModal()">+ Yeni Karakter</button>
+            </div>
+            
+            <div class="grid-2" id="character-list">
+                <!-- Characters injected here -->
+            </div>
+            
+            <div class="card" id="conflict-matrix-card" style="display: none;">
+                <div class="card-header">
+                    <span class="card-title">Çatışma Matrisi</span>
+                </div>
+                <div id="conflict-matrix"></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- RIGHT PANEL: NARRATIVE MEMORY -->
+    <aside class="right-panel" id="memory-panel">
+        <h3 style="font-size: 0.9rem; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+            🧠 Anlatı Belleği
+            <span style="font-size: 0.7rem; color: var(--text-subtle); font-weight: normal;">(Gerçek Zamanlı)</span>
+        </h3>
+        
+        <div class="input-group">
+            <input type="text" id="memory-search" placeholder="Ara..." onkeyup="searchMemory()">
+        </div>
+        
+        <div class="nav-title" style="margin-top: 1rem;">Karakterler</div>
+        <div id="memory-characters"></div>
+        
+        <div class="nav-title" style="margin-top: 1rem;">Mekanlar</div>
+        <div id="memory-locations"></div>
+        
+        <div class="nav-title" style="margin-top: 1rem;">Olaylar</div>
+        <div id="memory-events"></div>
+        
+        <div class="nav-title" style="margin-top: 1rem;">Çözülmemiş Düğümler</div>
+        <div id="memory-unresolved"></div>
+        
+        <div style="margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border);">
+            <button class="btn btn-secondary btn-full" onclick="extractMemory()">
+                🔍 Metinden Bellek Çıkar
+            </button>
+        </div>
+    </aside>
+</div>
+
+<!-- MODALS -->
+<div class="modal-overlay" id="character-modal">
+    <div class="modal">
+        <h2 style="margin-bottom: 1rem;">Yeni Karakter</h2>
+        <div class="input-group">
+            <label class="input-label">İsim</label>
+            <input type="text" id="char-name">
+        </div>
+        <div class="input-group">
+            <label class="input-label">Rol</label>
+            <select id="char-role">
+                <option value="protagonist">Protagonist</option>
+                <option value="antagonist">Antagonist</option>
+                <option value="supporting">Yan Karakter</option>
+                <option value="mentor">Mentor</option>
+            </select>
+        </div>
+        <div class="input-group">
+            <label class="input-label">Psikolojik Profil</label>
+            <textarea id="char-psych" placeholder="MBTI, büyük beşli, travmalar..."></textarea>
+        </div>
+        <div class="input-group">
+            <label class="input-label">Arzular ve Korkular</label>
+            <textarea id="char-desires" placeholder="İçsel ve dışsal motivasyonlar..."></textarea>
+        </div>
+        <div style="display: flex; gap: 0.5rem; margin-top: 1.5rem;">
+            <button class="btn btn-secondary" onclick="closeModal()" style="flex: 1;">İptal</button>
+            <button class="btn btn-primary" onclick="saveCharacter()" style="flex: 1;">Kaydet</button>
+        </div>
+    </div>
+</div>
+
+<script>
+// ==================== STATE MANAGEMENT ====================
+const narrativeState = {
+    characters: {},
+    locations: {},
+    events: [],
+    themes: [],
+    unresolved: [],
+    scenes: [],
+    styleDNA: null,
+    currentText: '',
+    wordCount: 0
+};
+
+const API_KEY = 'zEKN890DFXWZofOcv0ncePtpFvl8Kfv7';
+const API_URL = 'https://api.mistral.ai/v1/chat/completions';
+
+// ==================== CORE FUNCTIONS ====================
+
+async function callMistral(system, user, temp = 0.7, maxTokens = 2000) {
+    const response = await fetch(API_URL, {
+        method: 'POST',
+        headers: {
+            'Authorization': `Bearer ${API_KEY}`,
+            'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+            model: 'mistral-large-latest',
+            messages: [
+                { role: 'system', content: system },
+                { role: 'user', content: user }
+            ],
+            temperature: temp,
+            max_tokens: maxTokens
+        })
+    });
+    
+    if (!response.ok) throw new Error(`API Hatası: ${response.status}`);
+    const data = await response.json();
+    return data.choices[0].message.content;
+}
+
+// ==================== MEMORY SYSTEM ====================
+
+function updateMemoryDisplay() {
+    // Characters
+    const charContainer = document.getElementById('memory-characters');
+    charContainer.innerHTML = Object.entries(narrativeState.characters)
+        .map(([name, data]) => `
+            <div class="memory-item">
+                <span class="memory-type character">Karakter</span>
+                <div style="font-weight: 600;">${name}</div>
+                <div style="font-size: 0.75rem; color: var(--text-muted);">
+                    ${data.role || 'Yan karakter'} • ${data.mentions || 0} bahis
+                </div>
+            </div>
+        `).join('');
+    
+    // Locations
+    const locContainer = document.getElementById('memory-locations');
+    locContainer.innerHTML = Object.entries(narrativeState.locations)
+        .map(([name, data]) => `
+            <div class="memory-item">
+                <span class="memory-type location">Mekan</span>
+                <div style="font-weight: 600;">${name}</div>
+            </div>
+        `).join('');
+    
+    // Events
+    const eventContainer = document.getElementById('memory-events');
+    eventContainer.innerHTML = narrativeState.events.slice(-5).reverse()
+        .map(e => `
+            <div class="memory-item">
+                <span class="memory-type event">Olay</span>
+                <div style="font-size: 0.8rem;">${e.description}</div>
+            </div>
+        `).join('');
+    
+    // Unresolved
+    const unresContainer = document.getElementById('memory-unresolved');
+    unresContainer.innerHTML = narrativeState.unresolved
+        .map(u => `
+            <div class="memory-item" style="border-left: 2px solid var(--error);">
+                <div style="font-size: 0.8rem;">${u}</div>
+            </div>
+        `).join('');
+}
+
+async function extractMemory() {
+    const text = document.getElementById('main-editor').value;
+    if (!text) return;
+    
+    log('Bellek çıkarımı yapılıyor...');
+    
+    const prompt = `Metinden karakterleri, mekanları, olayları ve çözülmemiş düğümleri JSON olarak çıkar:
+    
+    {
+        "characters": [{"name": "...", "role": "...", "traits": []}],
+        "locations": [{"name": "...", "significance": "..."}],
+        "events": [{"description": "...", "impact": "..."}],
+        "unresolved": ["..."]
+    }
+    
+    Metin: ${text.substring(0, 3000)}`;
+    
+    try {
+        const result = await callMistral('Sen bir anlatı analiz uzmanısın.', prompt, 0.3);
+        const jsonMatch = result.match(/\{[\s\S]*\}/);
+        if (jsonMatch) {
+            const extracted = JSON.parse(jsonMatch[0]);
+            
+            // Merge with existing state
+            extracted.characters?.forEach(c => {
+                if (!narrativeState.characters[c.name]) {
+                    narrativeState.characters[c.name] = c;
+                }
+                narrativeState.characters[c.name].mentions = (narrativeState.characters[c.name].mentions || 0) + 1;
+            });
+            
+            extracted.locations?.forEach(l => {
+                narrativeState.locations[l.name] = l;
+            });
+            
+            narrativeState.events.push(...(extracted.events || []));
+            narrativeState.unresolved = [...new Set([...narrativeState.unresolved, ...(extracted.unresolved || [])])];
+            
+            updateMemoryDisplay();
+            log('Bellek güncellendi');
+        }
+    } catch (e) {
+        log('Bellek çıkarım hatası: ' + e.message);
+    }
+}
+
+// ==================== ARCHITECT MODE ====================
+
+async function generateArchitecture() {
+    const concept = document.getElementById('core-concept').value;
+    const genre = document.getElementById('genre-select').value;
+    const length = document.getElementById('length-select').value;
+    
+    if (!concept) {
+        alert('Lütfen bir çekirdek fikir girin');
+        return;
+    }
+    
+    log('Anlatı mimarisi oluşturuluyor...');
+    
+    // Stage 1: Theme & Philosophy
+    const themePrompt = `"${concept}" fikri için:
+    1. Ana tema ve alt temalar
+    2. Felsefi alt metin
+    3. Merkez motifler
+    4. Sembolik unsurlar
+    
+    JSON formatında döndür.`;
+    
+    const themeResult = await callMistral('Sen bir tema uzmanısın.', themePrompt, 0.8);
+    
+    // Stage 2: Three Act Structure
+    const structurePrompt = `"${concept}" için üç perde yapısı:
+    - Perde 1: Kurulum (25%)
+    - Perde 2: Yüzleşme (50%)
+    - Perde 3: Çözüm (25%)
+    
+    Her perde için:
+    - Ana olaylar
+    - Dönüm noktaları
+    - Duygusal yoğunluk`;
+    
+    const structureResult = await callMistral('Sen bir dramaturgsun.', structurePrompt, 0.7);
+    
+    // Stage 3: Chapter Breakdown
+    const chapterCount = length === 'short' ? 5 : length === 'novella' ? 12 : length === 'novel' ? 25 : 40;
+    const chapterPrompt = `${chapterCount} bölümlük iskelet oluştur. Her bölüm için:
+    - Bölüm başlığı
+    - Ana olay
+    - Duygusal ton
+    - Kelime hedefi`;
+    
+    const chapterResult = await callMistral('Sen bir yapı uzmanısın.', chapterPrompt, 0.7);
+    
+    // Display results
+    document.getElementById('architect-output').style.display = 'block';
+    document.getElementById('theme-output').innerHTML = formatArchitectOutput(themeResult);
+    document.getElementById('structure-output').innerHTML = formatArchitectOutput(structureResult);
+    document.getElementById('chapter-output').innerHTML = formatArchitectOutput(chapterResult);
+    
+    // Save to narrative state
+    narrativeState.themes = extractThemes(themeResult);
+    log('Mimari oluşturuldu');
+}
+
+function formatArchitectOutput(text) {
+    return text.split('\n').map(line => {
+        if (line.startsWith('#') || line.startsWith('**')) {
+            return `<h4 style="color: var(--p1); margin: 1rem 0 0.5rem;">${line.replace(/[#*]/g, '')}</h4>`;
+        }
+        if (line.startsWith('-') || line.startsWith('*')) {
+            return `<div style="padding-left: 1rem; margin-bottom: 0.25rem; font-size: 0.9rem;">${line}</div>`;
+        }
+        return `<p style="margin-bottom: 0.5rem;">${line}</p>`;
+    }).join('');
+}
+
+// ==================== ANALYSIS SYSTEM ====================
+
+async function analyzeText() {
+    const text = document.getElementById('main-editor').value;
+    if (!text || text.length < 100) {
+        alert('Analiz için en az 100 karakter gerekli');
+        return;
+    }
+    
+    log('Metin analizi yapılıyor...');
+    document.getElementById('analysis-panel').style.display = 'block';
+    
+    // Split into chunks for sentiment analysis
+    const chunks = splitIntoChunks(text, 300);
+    const sentimentScores = [];
+    const paceScores = [];
+    
+    // Analyze each chunk
+    for (let i = 0; i < chunks.length; i++) {
+        const chunk = chunks[i];
+        
+        // Sentiment analysis
+        const sentimentPrompt = `Bu metin parçasının duygusal tonunu -100 (çok olumsuz) ile +100 (çok olumlu) arasında puanla. Sadece sayı döndür.\n\n${chunk}`;
+        const sentiment = await callMistral('Duygu analizi uzmanı.', sentimentPrompt, 0.3, 50);
+        sentimentScores.push(parseInt(sentiment) || 0);
+        
+        // Pace analysis (sentence length + verb density)
+        const sentences = chunk.split(/[.!?]+/).filter(s => s.trim());
+        const avgSentenceLength = chunk.length / (sentences.length || 1);
+        const paceScore = Math.min(100, avgSentenceLength * 2); // Longer = slower
+        paceScores.push(paceScore);
+    }
+    
+    // Style DNA Analysis
+    const styleMetrics = calculateStyleDNA(text);
+    displayStyleDNA(styleMetrics);
+    
+    // Render charts
+    renderSentimentChart(sentimentScores);
+    renderPaceChart(paceScores);
+    
+    // Update narrative state
+    narrativeState.styleDNA = styleMetrics;
+    narrativeState.currentText = text;
+    narrativeState.wordCount = text.split(/\s+/).length;
+    updateWordCount();
+    
+    log('Analiz tamamlandı');
+}
+
+function splitIntoChunks(text, chunkSize) {
+    const words = text.split(/\s+/);
+    const chunks = [];
+    for (let i = 0; i < words.length; i += chunkSize) {
+        chunks.push(words.slice(i, i + chunkSize).join(' '));
+    }
+    return chunks;
+}
+
+function calculateStyleDNA(text) {
+    const sentences = text.split(/[.!?]+/).filter(s => s.trim());
+    const words = text.split(/\s+/);
+    
+    // Metrics
+    const avgSentenceLength = words.length / (sentences.length || 1);
+    const dialogueRatio = (text.match(/"[^"]*"/g) || []).length / sentences.length * 100;
+    const adjectiveDensity = (text.match(/\b(güzel|karanlık|parlak|soğuk|sıcak|yumuşak|sert|büyük|küçük|uzun|kısa|eski|yeni|genç|yaşlı)\b/gi) || []).length / words.length * 100;
+    const verbDensity = (text.match(/\b(yap|et|gel|git|bak|al|ver|düşün|hisset|bil|ist|söyle|konuş)\b/gi) || []).length / words.length * 100;
+    const passiveRatio = (text.match(/\b(edil|ilmiş|ınmış|enmiş)\b/gi) || []).length / words.length * 100;
+    
+    return {
+        avgSentenceLength: avgSentenceLength.toFixed(1),
+        dialogueRatio: dialogueRatio.toFixed(1),
+        adjectiveDensity: adjectiveDensity.toFixed(2),
+        verbDensity: verbDensity.toFixed(2),
+        passiveRatio: passiveRatio.toFixed(2),
+        totalWords: words.length
+    };
+}
+
+function displayStyleDNA(metrics) {
+    const container = document.getElementById('style-metrics');
+    container.innerHTML = `
+        <div class="dna-metric">
+            <span>Ort. Cümle Uzunluğu</span>
+            <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <div class="dna-bar"><div class="dna-fill" style="width: ${Math.min(100, metrics.avgSentenceLength * 2)}%; background: var(--p1);"></div></div>
+                <span style="font-family: 'JetBrains Mono'; font-size: 0.8rem;">${metrics.avgSentenceLength}</span>
+            </div>
+        </div>
+        <div class="dna-metric">
+            <span>Diyalog Oranı</span>
+            <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <div class="dna-bar"><div class="dna-fill" style="width: ${metrics.dialogueRatio}%; background: var(--p3);"></div></div>
+                <span style="font-family: 'JetBrains Mono'; font-size: 0.8rem;">%${metrics.dialogueRatio}</span>
+            </div>
+        </div>
+        <div class="dna-metric">
+            <span>Sıfat Yoğunluğu</span>
+            <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <div class="dna-bar"><div class="dna-fill" style="width: ${Math.min(100, metrics.adjectiveDensity * 10)}%; background: var(--accent);"></div></div>
+                <span style="font-family: 'JetBrains Mono'; font-size: 0.8rem;">%${metrics.adjectiveDensity}</span>
+            </div>
+        </div>
+        <div class="dna-metric">
+            <span>Fiil Yoğunluğu</span>
+            <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <div class="dna-bar"><div class="dna-fill" style="width: ${Math.min(100, metrics.verbDensity * 10)}%; background: var(--success);"></div></div>
+                <span style="font-family: 'JetBrains Mono'; font-size: 0.8rem;">%${metrics.verbDensity}</span>
+            </div>
+        </div>
+        <div class="dna-metric">
+            <span>Pasif Yapı</span>
+            <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <div class="dna-bar"><div class="dna-fill" style="width: ${Math.min(100, metrics.passiveRatio * 20)}%; background: var(--warning);"></div></div>
+                <span style="font-family: 'JetBrains Mono'; font-size: 0.8rem;">%${metrics.passiveRatio}</span>
+            </div>
+        </div>
+    `;
+}
+
+function renderSentimentChart(scores) {
+    const ctx = document.getElementById('sentiment-chart').getContext('2d');
+    new Chart(ctx, {
+        type: 'line',
+        data: {
+            labels: scores.map((_, i) => `B${i+1}`),
+            datasets: [{
+                label: 'Duygu Eğrisi',
+                data: scores,
+                borderColor: '#ec4899',
+                backgroundColor: 'rgba(236,72,153,0.1)',
+                tension: 0.4,
+                fill: true
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            scales: {
+                y: { min: -100, max: 100, grid: { color: 'rgba(255,255,255,0.05)' } },
+                x: { grid: { display: false } }
+            },
+            plugins: { legend: { display: false } }
+        }
+    });
+}
+
+function renderPaceChart(scores) {
+    const ctx = document.getElementById('pace-chart').getContext('2d');
+    new Chart(ctx, {
+        type: 'bar',
+        data: {
+            labels: scores.map((_, i) => `B${i+1}`),
+            datasets: [{
+                label: 'Tempo',
+                data: scores,
+                backgroundColor: scores.map(s => s > 60 ? 'rgba(239,68,68,0.6)' : s > 30 ? 'rgba(245,158,11,0.6)' : 'rgba(16,185,129,0.6)'),
+                borderRadius: 4
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            scales: {
+                y: { max: 100, grid: { color: 'rgba(255,255,255,0.05)' } },
+                x: { grid: { display: false } }
+            },
+            plugins: { legend: { display: false } }
+        }
+    });
+}
+
+// ==================== INTENSIFY SYSTEM ====================
+
+async function intensify(type) {
+    const text = document.getElementById('main-editor').value;
+    if (!text) return;
+    
+    const selectedText = window.getSelection().toString() || text;
+    
+    const intensities = {
+        tension: { prompt: 'Gerilimi %40 artır. Çatışmayı derinleştir.', temp: 0.8 },
+        emotion: { prompt: 'Duygusal yoğunluğu yükselt. İç dünyayı genişlet.', temp: 0.9 },
+        description: { prompt: 'Betimlemeyi güçlendir. Duyuları harekete geçir.', temp: 0.85 }
+    };
+    
+    const config = intensities[type];
+    log(`${type} yoğunlaştırılıyor...`);
+    
+    const result = await callMistral(
+        `Sen bir edebiyat uzmanısın. ${config.prompt}`,
+        `Metni yeniden yaz: ${selectedText.substring(0, 1500)}`,
+        config.temp
+    );
+    
+    // Replace selected text or append
+    const editor = document.getElementById('main-editor');
+    if (window.getSelection().toString()) {
+        editor.value = editor.value.replace(selectedText, result);
+    } else {
+        editor.value += '\n\n[YOĞUNLAŞTIRILMIŞ]\n' + result;
+    }
+    
+    log('Yoğunlaştırma tamamlandı');
+}
+
+// ==================== CHARACTER SYSTEM ====================
+
+function showCharacterModal() {
+    document.getElementById('character-modal').classList.add('active');
+}
+
+function closeModal() {
+    document.getElementById('character-modal').classList.remove('active');
+}
+
+function saveCharacter() {
+    const name = document.getElementById('char-name').value;
+    const role = document.getElementById('char-role').value;
+    const psych = document.getElementById('char-psych').value;
+    const desires = document.getElementById('char-desires').value;
+    
+    if (!name) return;
+    
+    narrativeState.characters[name] = {
+        role, psych, desires,
+        arc: [],
+        relationships: {}
+    };
+    
+    updateCharacterList();
+    updateMemoryDisplay();
+    closeModal();
+    log(`Karakter eklendi: ${name}`);
+}
+
+function updateCharacterList() {
+    const container = document.getElementById('character-list');
+    container.innerHTML = Object.entries(narrativeState.characters).map(([name, data]) => `
+        <div class="card">
+            <div class="card-header">
+                <div>
+                    <div style="font-weight: 700;">${name}</div>
+                    <div style="font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase;">${data.role}</div>
+                </div>
+                <button class="btn btn-sm btn-secondary" onclick="analyzeCharacter('${name}')">Analiz</button>
+            </div>
+            <div style="font-size: 0.85rem; color: var(--text-muted);">
+                ${data.psych ? data.psych.substring(0, 100) + '...' : 'Psikolojik profil yok'}
+            </div>
+        </div>
+    `).join('');
+    
+    // Show conflict matrix if 2+ characters
+    if (Object.keys(narrativeState.characters).length >= 2) {
+        document.getElementById('conflict-matrix-card').style.display = 'block';
+        renderConflictMatrix();
+    }
+}
+
+function renderConflictMatrix() {
+    const chars = Object.keys(narrativeState.characters);
+    const matrix = document.getElementById('conflict-matrix');
+    
+    let html = '<div class="conflict-matrix">';
+    html += '<div></div>' + chars.map(c => `<div class="matrix-cell" style="font-weight: 600;">${c}</div>`).join('');
+    
+    chars.forEach(row => {
+        html += `<div class="matrix-cell" style="font-weight: 600;">${row}</div>`;
+        chars.forEach(col => {
+            if (row === col) {
+                html += '<div class="matrix-cell" style="background: rgba(255,255,255,0.05);">-</div>';
+            } else {
+                const rel = narrativeState.characters[row].relationships?.[col] || 'neutral';
+                const cls = rel === 'conflict' ? 'conflict' : rel === 'alliance' ? 'alliance' : '';
+                html += `<div class="matrix-cell ${cls}" onclick="setRelationship('${row}', '${col}')" style="cursor: pointer;">${rel === 'conflict' ? '⚔️' : rel === 'alliance' ? '🤝' : '○'}</div>`;
+            }
+        });
+    });
+    
+    html += '</div>';
+    matrix.innerHTML = html;
+}
+
+// ==================== UTILITY FUNCTIONS ====================
+
+function switchView(view) {
+    ['compose', 'architect', 'characters', 'world', 'structure', 'style', 'consistency'].forEach(v => {
+        document.getElementById(`view-${v}`).style.display = v === view ? 'block' : 'none';
+    });
+    
+    document.querySelectorAll('.nav-item').forEach(el => el.classList.remove('active'));
+    event.target.classList.add('active');
+}
+
+function switchTab(tab) {
+    ['draft', 'outline', 'notes'].forEach(t => {
+        document.getElementById(`tab-${t}`).style.display = t === tab ? 'block' : 'none';
+    });
+    
+    document.querySelectorAll('.tab').forEach(el => el.classList.remove('active'));
+    event.target.classList.add('active');
+}
+
+function toggleMemory() {
+    const panel = document.getElementById('memory-panel');
+    panel.style.display = panel.style.display === 'none' ? 'block' : 'none';
+}
+
+function updateWordCount() {
+    const text = document.getElementById('main-editor').value;
+    const count = text.split(/\s+/).filter(w => w.length > 0).length;
+    document.getElementById('word-count').textContent = `${count} kelime`;
+    
+    const goal = 2000;
+    const progress = Math.min(100, (count / goal) * 100);
+    document.getElementById('goal-progress').style.width = `${progress}%`;
+}
+
+function log(msg) {
+    console.log(`[${new Date().toLocaleTimeString()}] ${msg}`);
+}
+
+// Editor change listener
+document.getElementById('main-editor')?.addEventListener('input', updateWordCount);
+
+// Init
+updateMemoryDisplay();
+</script>
+
+</body>
+</html>

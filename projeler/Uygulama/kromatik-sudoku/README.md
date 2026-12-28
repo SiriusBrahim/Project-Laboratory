@@ -1,17 +1,37 @@
-# Kromatik Sudoku
+# Mermer Ritim Oyunu / Piramit Sudoku Oyunu
 
-Piramit/üçgen geometriyi Sudoku sayıları, renk kuralları, hatlar ve bağlantı kısıtlarıyla birleştiren Android öncelikli geometrik bulmaca.
+- Kategori: Uygulama
+- Depo durumu: Mevcut
+- Ham sohbet sayısı: 5
 
-## Tasarım evrimi
-İlk GDD 45 hücreli/9 katmanlı piramit; sonraki kullanıcı kararı 4 büyük üçgen × 9 küçük hücre = 36 hücreli mega üçgen; daha sonraki 2D açınım ise kare taban + dört üçgen yüz için 405 yüzey hücreli ayrı geometri modeli.
+## Kapsam
 
-Bu üç topoloji birbirinin yerine geçmez. Nihai oyun tahtası seçilmeden solver/puzzle generator tamamlanmış sayılamaz.
+Bu klasör, Gemini sohbet geçmişinde Mermer Ritim Oyunu / Piramit Sudoku Oyunu bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
 
-## Kaynaklar
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
-- [Kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [Kaynak referansı](sources/gemini-chatgpt-export-reference.md)
+## Sonuçların kapsam sınırı
 
-## Birleşik Gemini + ChatGPT dışa aktarımı
-- Kaynak sohbet: **10** (Gemini 5, ChatGPT 5); toplam **187 mesaj**.
-- Dışa aktarım, Kromatik Sudoku'nun piramit/üçgen topoloji tartışmalarının yanında ritimle etkileşimli bilye oyunu fikrini de içeriyor. Bu erken fikir, ana Sudoku topolojisiyle otomatik olarak birleştirilmemiştir.
+- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
+- Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
+- Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
+
+## Arşiv belgeleri
+
+- Mevcut durum: CURRENT_STATUS.md
+- Kararlar: DECISIONS.md
+- Sonraki adımlar: NEXT_STEPS.md
+- Proje geçmişi: PROJECT_HISTORY.md
+- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `5`, ChatGPT `5`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **7**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

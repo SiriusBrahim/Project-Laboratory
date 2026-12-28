@@ -1,57 +1,32 @@
-# Ayrıntılı Kaynak Sentezi — Gece Yarısı ve Neon Işıkları
+# Ayrıntılı Kaynak Sentezi
 
-## Kaynak kapsamı
-- 2025-12-26 — “Cheri cheri Lady - Roman” — `694edf64-2e1c-8329-aa07-f64543389cd9`.
-- Ayrıntılı kaynak raporu: [2026-12-23-kaynak-sohbet-arsivi.md](2026-12-23-kaynak-sohbet-arsivi.md).
-- Kaynak rapor, kullanıcı fikrini, yaratıcı geliştirmeyi ve ilk tamamlanmış hikâye taslağını içerir. Bu sentez ham transkript değildir.
+## Kullanıcı tarafından belirtilenler
+- - 2025-12-26 19:18: “Cheri Cheri Lady”den aşk öyküsü, “Brother Louie”den de esinlenme; gece/kulüp, tek mekân ve tek zaman, zamansız paragraflar olasılığı.
+- - 19:21: Kullanıcının paylaştığı taslakta Elias’ın Lara’ya ilgisi, Louie’nin araya girişi ve Lara’nın kimsenin mülkü olmayı reddetmesi var.
+- - 19:22–19:24: Duyusal katman, donmuş kareler, aynalar/yansımalar, 1986, yağmur/neon, kaset ve “Gece Yarısı ve Neon Işıkları” taslak başlığı.
+- - 19:26: Tek parça, finali olan yaklaşık 1000 kelime ve Elias–Lara–Louie aşk üçgeni talebi.
+## Asistan üretimi / onay sınırı
+- - Asistan Elias’ın anlatıcı olmasını, müzikte gerilim kırılmasını, Lara’nın özne kalmasını ve dış alanın mekân sınırının netleştirilmesini önerdi.
+- - Asistan yüzleşme sahnesi ve yaklaşık 1000 kelimelik tamamlanmış öykü taslağı verdi. Bu taslaklardaki sahne/son ayrıntıları kullanıcı onaylı nihai kanon sayılmaz.
+- - Kullanıcının bir taslağında karakterler kulüpten dışarıya çıkar; asistan bunun tek mekân sınırını gevşettiğini belirtti. Son metin de kulüp kapısı/arka alan ve dışarı geçişleri arasında kesin sınır tanımlamıyor.
+## Kaynaklar arası çelişkiler
+Yalnızca bir ChatGPT sohbeti olduğundan kaynaklar arası çelişki saptanamaz. Aynı sohbet içi açık uygulama gerilimi: kullanıcı bir taslakta kulüpten dışarıya çıkmayı öngörürken tek mekân hedefi sürüyor; mekân sınırı son karara bağlanmıyor. Bu kaynaklar arası/Gemini çelişkisi değildir.
+## Açık sorular
+- - “Gece Yarısı ve Neon Işıkları” nihai başlık mı?
+- - Tek mekân yalnızca diskotek içi mi, kapı önü/arka kapı da dahil mi?
+- - 1986, iki şarkı esini, kaset ve Lara’nın finalde bağımsız seçimi kesin öğeler mi?
+- - Asistanın 1000 kelimelik taslağı kabul edildi mi; bakış açısı ve karakter geçmişleri net mi?
+Yalnızca ChatGPT kaynağı `chatgpt_2025-12-26_cheri-cheri-lady-roman.md` (2025-12-26) incelendi; Gemini sohbeti yok. Ham transkript değiştirilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Çekirdek konsept
-1986 yılında, tek bir gecede ve tek bir diskotekte geçen kısa romantik/psikolojik dram. Modern Talking'in *Cheri Cheri Lady* ve *Brother Louie* şarkıları iki farklı dramatik ekseni besler. Elias, Lara ve Louie arasındaki aşk üçgeni; romantik idealizasyon, kıskançlık, arkadaşlık ve sahiplenme temalarını işler.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## Kullanıcı tarafından belirtilen yaratıcı kısıtlar
-- Kısa hikâye, aşk hikâyesi.
-- Tek mekân ve tek zaman: örnek olarak gece ve kulüp/diskotek.
-- İki şarkıdan da esinlenme.
-- Hikâyeyi tek bir mekânda ve zamanda işleme isteği.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
 
-## Şarkıların anlatısal işlevi
-- *Cheri Cheri Lady*: romantik yakınlaşma, özlem ve idealize edilmiş aşk.
-- *Brother Louie*: rekabet, kıskançlık ve arkadaşlık çatışması.
-Bu işlevler kaynakta geliştirilen anlatı yaklaşımıdır; şarkıların tarihsel yayın kronolojisi ayrıca araştırılmamıştır.
+## Güncel Harici Kaynak Durumu
 
-## Karakterler ve ilk taslak
-- **Elias:** Lara'ya âşık; Louie ile arkadaşlık bağı bulunur.
-- **Lara:** İki erkeğin ilgisinin merkezinde olsa da kendi kararlarını vermek isteyen bağımsız karakter.
-- **Louie:** Elias'ın arkadaşı; Lara'ya ilgi duyar ve rekabet dinamiğini oluşturur.
-
-İlk tamamlanmış taslakta Elias, Lara'yı diskotek girişinde görür; *Cheri Cheri Lady* sırasında yaklaşır. Louie'nin gelişiyle gerilim yükselir; *Brother Louie* ile müzikal atmosfer rekabet eksenine geçer. Elias, Louie'yi Lara'dan uzak durması için uyarır. Lara iki erkeğin de kendisi hakkında konuştuğunu fark edip “Ben kimsenin dünyası değilim” çizgisinde kendi iradesini ortaya koyar. Elias ve Louie dışarıda kalırken Lara kulübe geri döner. Taslak “bazı geceler sadece susar” duygusuyla kapanır.
-
-Tam öykü, kaynak arşivinin EK A bölümünde korunmaktadır. Bu taslak nihai metin olarak onaylanmamıştır.
-
-## Temel yaratıcı ilke
-Lara, iki erkek arasında kazanılacak bir ödül veya paylaşılacak bir nesne değildir. Kendi iradesi, tercihleri ve kararları olan bağımsız bir karakter olmalıdır.
-
-## Önemli yapısal çelişki
-Proje kısıtı tek mekân/diskotek olmasına rağmen ilk taslakta Elias ve Louie arka kapı dışındaki yağmurlu alanda yüzleşir; Lara da dışarı çıkar. Katı tek-mekân kuralı korunacaksa bu eylemler diskotek içine alınmalı veya yağmur/dışarısı yalnızca kapıdan görülen/duyulan atmosfer olmalıdır. Bu çözüm henüz kullanıcı kararı değildir.
-
-## Karar ve öneri ayrımı
-**Kullanıcı kararı / talebi:** 1986 dönemi, tek gece, tek diskotek, aşk hikâyesi, iki Modern Talking şarkısından esinlenme.
-
-**Asistan taslakları / önerileri:** Elias-Lara-Louie karakter detayları, şarkıların sahne işlevi, ilk öykü metni, Lara'nın finalde iki erkeği de reddetmesi, anlatıcı tercihi ve tek mekân çelişkisini çözme önerileri. İlk taslağın unsurları yaratıcı materyaldir ancak nihai kanon sayılmamalıdır.
-
-## Açık kararlar
-- Anlatıcı ve bakış açısı (Elias'ın birinci tekil anlatımı mı, üçüncü tekil sınırlı mı?).
-- Elias, Lara ve Louie'nin yaşları, geçmişleri ve ilişki dinamikleri.
-- Elias ile Louie'nin arkadaşlığının niteliği.
-- Louie'nin motivasyonu ve Lara'nın ona karşı hisleri.
-- Lara'nın bağımsızlığını hikâye boyunca gösteren seçimler.
-- Tek mekân kuralının sınırları.
-- 1986 diskotek kültürü, kıyafetler, ekipman, dekor ve teknoloji doğruluğu.
-- Şarkıların yayın tarihleri ve 1986 sahnesinde kullanılabilirlikleri.
-- Yaklaşık 1000 kelimelik hedefin ölçülmesi.
-
-## Güncel durum
-İlk tamamlanmış hikâye taslağı vardır; nihai metin ve karakter geçmişleri kesinleşmemiştir. Tarihsel araştırma, revizyon ve son edebî düzenleme yapılmamıştır.
-
-## Devralma önceliği
-Önce karakter motivasyonlarını ve anlatıcı kararını kullanıcıyla netleştir; tek mekân kısıtını taslak boyunca tutarlı uygula; 1986 dönemi ve şarkı kronolojisini kaynaklarla doğrula; ancak onaylanan kararlar üzerinden ilk taslağı revize et. Kaynak arşivindeki metin korunmalı, yeni sürüm ayrı tutulmalıdır.
+- Doğrulanmış harici kaynak sayısı: 0.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

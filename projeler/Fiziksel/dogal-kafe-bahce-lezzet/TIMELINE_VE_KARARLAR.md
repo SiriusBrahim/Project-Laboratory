@@ -1,30 +1,51 @@
-# Doğal Kafe / Bahçe & Lezzet — Birleşik Zaman Çizelgesi ve Karar Takibi
+---
+kaynaklar: "Gemini ve ChatGPT"
+proje: "havuzlu-kafe-tasarimi"
+guncelleme_tarihi: "2026-12-24"
+---
 
-## Zaman çizelgesi
+# havuzlu-kafe-tasarimi - Birleşik Zaman Çizelgesi ve Karar Takibi
 
-| Tarih | Kaynak | Sohbet referansı | Somut konu / çalışma |
+Bu dosya yalnızca `ham_sohbetler/` altındaki Gemini ve ChatGPT ham sohbet metinlerinden ve bağlantılı eşleme kanıtlarından üretilmiştir.
+
+## 1. Birleşik İlerleme Zaman Çizelgesi
+
+| Tarih | Kaynak | Sohbet Dosyası | Somut adım / karar |
 |---|---|---|---|
-| 2026-05-03 | ChatGPT | `chatgpt_2026-05-03_kafe-havuz-projesi-gorsellestirmesi.md` | Konteyner/geleneksel mimari, saz/hasır pergola, aile alanları ve açık havuz içeren kafe konseptinin 1 dönümlük parsele yerleştirilmesi; 15×6 m havuz ve mahremiyet/ayrı kullanım zamanları. |
-| 2026-05-03 | Gemini | `2026-05-03_havuz-alani-alan.md` | 1000 m² arsada havuzlu kafe için görselli proje talebi. |
-| 2026-05-04 | ChatGPT | `chatgpt_2026-05-04_kafe-proje-cizimi-talebi.md` | 80–100 kişilik kapasite; pergola, açık oturma ve üst kat VIP alanı; iki katlı konteyner, süs havuzları ve çocuk alanı. |
-| 2026-05-04 | ChatGPT | `chatgpt_2026-05-04_konteyner-kafe-tasar-m.md` | Asimetrik parsele konteyner yapılar, bahçe, oturma, havuz, yollar ve aile alanları yerleştirme; 2D ölçekli plan, teknik çizim, 3D ve CAD talepleri. |
-| 2026-09-23 | ChatGPT | `chatgpt_2026-09-23_kafe-tasar-m.md` | Kat planı geometrisini koruyan üstten ortografik render; ölçü etiketlerini kaldırırken sabit geometriyi değiştirmeme. |
-| 2026-09-23 | Gemini | `2026-09-23_kaynak-koruyun-duvar.md` | Kat planı ölçülerini ve duvar geometrisini koruyarak gerçekçi görselleştirme talebi. |
 
-## Kullanıcı tarafından belirtilen tasarım yönü
+| 2026-05-03 | ChatGPT | `chatgpt_2026-05-03_kafe-havuz-projesi-gorsellestirmesi.md` | The supplied concept combines container/traditional architecture, a thatched pergola, private family areas, and an outdoor pool. The pool is specified as 15 × 6 m with privacy screens and gender-separated use periods and facilities. 2026-05-03: the user asks to fit the design to a one-dönüm (1,000 m²) marked parcel and then requests architectural drawings. |
+| 2026-05-03 | Gemini | `2026-05-03_havuz-alani-alan.md` | Kullanıcı **Tarih:** 2026-05-03T20:35:47.316Z 1000 m2 lik arsaya havuzlu kafe yapmayı düşünüyorum. görselli proje oluşturabilir misin? Gemini |
+| 2026-05-04 | ChatGPT | `chatgpt_2026-05-04_kafe-proje-cizimi-talebi.md` | The proposed capacity is 80–100 people, including pergola, open seating, and upper-floor VIP seating. The plan specifies a two-storey container, three ornamental pools, an L-shaped pergola, and a children’s play area. 2026-05-13: the user clarifies green-hatched landscaping and a brown-hatched road around the red project boundary. |
+| 2026-05-04 | ChatGPT | `chatgpt_2026-05-04_konteyner-kafe-tasar-m.md` | The source concept places container buildings, outdoor seating, and a garden on the specified asymmetric parcel. The proposed layout includes a two-level container cafe, pergola, pools, paths, and family seating. The user requests a scale 2D placement, then detailed technical drawing and 3D, and finally CAD. |
+| 2026-09-23 | ChatGPT | `chatgpt_2026-09-23_kafe-tasar-m.md` | The requested render uses a strict top-down orthographic view and preserves the source floor/site-plan geometry. The plan includes a central white container with timber terrace, two upper-corner pergolas, fountain, ornamental pools, parking, and a children’s area. The user asks to remove measurement labels while keeping all fixed geometry unchanged. |
+| 2026-09-23 | Gemini | `2026-09-23_kaynak-koruyun-duvar.md` | Kafe yerleşimindeki kat planının ölçülerini ve duvar geometrisini koruyarak gerçekçi görselleştirme istendi. |
 
-- Yaklaşık 1 dönüm/1000 m² parsel üzerinde bahçe kafesi.
-- Hedef kapasite kaynakta 80–100 kişi olarak belirtilmiştir.
-- Konteyner tabanlı iki katlı servis yapısı, pergola, açık oturma, süs havuzları, çocuk alanı ve peyzaj.
-- 2026-09-23 aşamasında kullanıcı mevcut kat planının geometrisinin korunmasını, yalnızca malzeme/peyzaj/sunumun geliştirilmesini istemiştir.
+## 2. Özellik ve Karar Yaşam Döngüsü
 
-## Çelişki ve eksik kanıtlar
+| Özellik / Karar | İlk Tarih & Kaynak | Son Durum | Durum Etiketi | Not |
+|---|---|---|---|---|
+| Belirli özellik/karar yaşam döngüsü | Belirlenemedi | Ham sohbetlerde devamlılık veya değişim kanıtı yetersiz | Durum belirlenemedi | Bu nedenle karar yaşam döngüsü etiketi atanmadı. |
 
-- Parsel önce 40×26×11×19 m asimetrik kenarlarla, daha sonra 40×26 m dikdörtgen olarak tarif edilmiştir. Açı/koordinat ve ölçülü kroki olmadan geometri kesinleşmiş sayılamaz.
-- Kaynaklarda farklı yerleşim/ölçü taslakları vardır; asistan önerileri kesin kullanıcı kararı veya mühendislik onayı değildir.
-- DXF oluşturulduğu söylenmiş olsa da dosya baytları dışa aktarımda bulunmadığından DXF doğrulanmış/arsivlenmiş değildir.
-- Parsel işaretlemeleri, fotoğraflar, referans planlar ve render girdilerinin çoğu dışa aktarımda yoktur.
+## 3. Çapraz Kaynak Çelişkileri
 
-## Kaynak sınırı
+- Ham sohbet dosyaları arasında doğrudan, aynı konuya ait açık bir çelişki veya kopukluk bulunamadı.
 
-Sohbet dosya adları ZIP içindeki kaynak kayıtlarına referanstır. Ham sohbet transkriptleri, parsel görselleri, CAD ve diğer ikili ekler GitHub'a yüklenmemiştir.
+## Ek: Ham Kaynakta Eksik Dış Kaynaklar
+
+- 2026-05-03 - `chatgpt_2026-05-03_kafe-havuz-projesi-gorsellestirmesi.md`: The marked parcel/site image used to place the design is referenced but not present in the transcript export.
+- 2026-05-04 - `chatgpt_2026-05-04_kafe-proje-cizimi-talebi.md`: The marked parcel photographs/plans referred to on May 4 and May 13 are not included in the export.
+- 2026-05-04 - `chatgpt_2026-05-04_konteyner-kafe-tasar-m.md`: The reference images/site plan used to position the container cafe are referenced but unavailable in the export.
+- 2026-09-23 - `chatgpt_2026-09-23_kafe-tasar-m.md`: The marked site/floor plan used as the immutable geometry reference is not included in the extracted conversation.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Dış Kaynaklar ve Kanıtlar
+
+- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
+- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
+- Bu proje için doğrulanmış dış kaynak dosyası bulunmadı.

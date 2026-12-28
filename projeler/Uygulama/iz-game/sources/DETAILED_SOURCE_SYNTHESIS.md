@@ -1,44 +1,31 @@
-# İZ GAME — Ayrıntılı Kaynak Sentezi
+# İz Game Labirent Oyunu - Ayrıntılı Kaynak Sentezi
 
-## Kaynak ve sınırlar
-- Kaynak: 2026-05-23 “İZ GAME”, conversation ID `6a11d089-5f2c-83eb-b00a-032cd5a6eec8`.
-- Dışa aktarımda 51 metin içeren mesaj düğümü bulundu. Sohbetin ilk mesajında mevcut konsept dosyasına referans var; dışa aktarımda dosya içeriği bu metin dökümünde görünmediğinden o ekin ayrıntıları doğrulanmış kaynak olarak kullanılmadı.
-- Kullanıcı önce planlama istedi, sonra MVP istemediğini ve tam oyunun tasarlanmasını istedi.
-- En son kullanıcı düzeltmesi, önceki konsept sapmalarını açıkça düzeltti ve nihai temel gereksinimdir.
+## Kaynak kapsamı
 
-## 1. Tasarımın evrimi
-İlk konuşma, oyuncunun kendi izlerini navigasyon olarak kullandığı görünmez labirent fikri etrafında başladı. Asistan bunu psikolojik keşif, hafıza navigasyonu ve minimal bilimkurgu olarak genişletti; bilinç simülasyonu, silinen izler ve unutulmama mücadelesi gibi lore önerdi.
+- Bu sentezin kaynağı: 4 ham sohbet dosyası.
+- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
 
-Kullanıcı MVP istemediğini belirterek tam ölçekli oyun tasarımını talep etti. Bunun ardından asistan beş ana akt + final; iz türleri, hafıza enerjisi, görsel bozulma, ses navigasyonu, isteğe bağlı düşmanlar, mobil kontroller ve premium model önerdi. Daha sonra gerçekçi 3D yerine 3D hissi tercih edildi; 2.5D raycast sunum ve retro teknikle modern psikolojik deneyim yaklaşımı konuşuldu.
+## Kaynaklanan kullanıcı taleplerinden örnekler
 
-## 2. IZ: Sıfır Noktası tasarım paketi (asistan önerisi)
-Asistan yeni anlatı kimliği olarak “IZ: Sıfır Noktası” adını önerdi. Bu tasarımda:
-- oyuncu bir hafıza/kimlik katmanında uyanır;
-- izler yalnızca rota değil, düğüm, kesik, başkasına ait veya kalıcı veri türleridir;
-- “Hatırla” ve “Unut” eylemleri izleri korur/siler;
-- yankı kopyaları geçmiş hareketleri tekrarlar ve bulmacalara katılır;
-- Düzelticiler izleri silen, kopyalayan, kilitleyen veya tanıklık eden tehditler olarak önerilir;
-- altı hafıza katmanı/bölüm ve üç final (Silinme, Devam, Birleşme) önerilir.
-Bunlar asistanın kapsamlı tasarım önerileridir; son kullanıcı düzeltmesiyle uyumları ayrıca seçilmelidir.
+- yeni bir mobil android oyun tasarlıyorum. ekte projenin konsept tasarımı planı var. bu planı geliştirir misin? tüm güncellenmiş tüm planı detaylandırır mısın?
+- yeni tavsiyelerle şekillenmiş oyun yapısı. ancak hala istediğim gibi değil. duvarların sınırları net değil. oyuncu sürekli aynı alana kısılmış gibi hissediyor. duvarlarda belirgin desenler ile oyuncuya yardımcı olabilir miyiz
+- köklü değişiklikler istemiyorum. sadece analiz et dosyaları. hatalı yerleri düzeltme önerisinde bulun. ana menü tasarımı çok sıkışık duruyor. herşey üst üste binmiş gibi görünüyor. burayı düzeltelim. ana menü tuşlarını sola reklam alanıyla çakışmayacak şekilde yerleştirelim. ana menüdeki ücretsiz çapa butonunu sağa destek ol butonu üzerine yerleştirelim. ayrıca ayarlar bölümünde de iyileştirme yapmak lazım. ses ayar değişikleri + ve - butonlarıyla ve ses barının üzerindeki seviye noktasının kayd
+- iz game labirent oyunun ekran görüntüsünden sorunu tespit edebilir ve çözüm önerisi sunabilir misin?
 
-## 3. Kullanıcının belirleyici düzeltmesi
-Kullanıcı, oyunun istediği gibi ilerlemediğini belirterek şu net modeli tarif etti:
-- Duvarlar/engeller oyun ekranında görünür olmalı; gerçekçi duvar dokusu zorunlu değil, tek renk engel olabilir.
-- Sağ üst mini map'te duvarlar görünmemeli.
-- Mini map, oyuncunun gittiği yönleri kısa kuyruk iziyle göstermeli.
-Asistan önceki yanlış yönü kabul etti ve bunu “görerek ilerlediğin, fakat haritasını ancak hareket ettikçe kısmen oluşturabildiğin 2.5D labirent” olarak yeniden ifade etti.
+## Belirsizlikler
 
-## 4. Son gereksinimin işlevsel yorumu
-Ana sahne oyuncunun önündeki duvarları, koridorları ve engelleri gösterecek. Mini map ise topolojik labirent haritası değildir: duvar/kapı/çıkış geometrisi sunmaz; oyuncu yön oku ve sınırlı geçmiş hareket kuyruğunu gösterir. Kuyruğun uzunluğu ve ömrü henüz sayısallaştırılmamıştır.
+- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
+- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## 5. Teknik/görsel tartışmalar
-- 2D üstten planlı dünya + raycast/2.5D perspektif önerildi.
-- Düşük FOV, ağır kamera dönüşü, fog, gradient sky, vignette ve hafif ghosting/chromatic aberration önerileri tartışıldı.
-- Grid tabanlı ve serbest hareket seçenekleri karşılaştırıldı; serbest hareket + ağır momentum asistanın tercihi olarak sunuldu, kullanıcı kararı değildir.
-- Mobilde sol hareket alanı, sağ kamera alanı ve alt orta aksiyon butonu tasarlandı; strafe olmaması önerildi.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## 6. Karar ve açık noktalar
-Kesin kullanıcı gereksinimi görünür engeller + duvarsız mini map + kısa kuyruk izidir. Tam hikâye/aktlar, düşmanlar, hafıza mekaniği, final sistemi, oyun motoru, platform kapsamı, bölüm sayısı, hareket modeli ve gelir modeli henüz kesinleşmiş değildir. Kodlama veya build yapılmamıştır.
+- Dış kaynak dosyası sayısı: **54**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
 
-## 7. Devralacak geliştirici için kritik not
-İlk prototipte yalnızca görsel/mini-map davranışını doğrula: görünür 2.5D duvarlar, mini map'te duvar çizilmemesi, yön oku ve zaman/uzunluk sınırlı kuyruk. Bu davranış doğrulanmadan lore veya karmaşık iz sistemini genişletme.
+## Güncel Harici Kaynak Durumu
+
+- Doğrulanmış harici kaynak sayısı: 54.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

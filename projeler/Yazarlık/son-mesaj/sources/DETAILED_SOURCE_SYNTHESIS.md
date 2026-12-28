@@ -1,33 +1,29 @@
-# Son Mesaj — Ayrıntılı Kaynak Sentezi
+# Ayrıntılı Kaynak Sentezi
 
-## Kaynak
-- Sohbet: “Son Mesaj - Roman”
-- Tarih: 17.10.2026
-- conversation_id: 6ad3ab20-38c0-83ed-9d28-39461b763061
-- Kaynak dışa aktarım dosyası: conversations-000.json
+## Kullanıcı tarafından belirtilenler
+- - 2026-10-17 17:06’da kullanıcı AI ile yapılacak 30 saniyelik video senaryosu istedi.
+- - 2026-12-16 12:08’de kullanıcı bunu geliştirebileceği kitap/hikâye için kısa taslak istedi.
+## ChatGPT üretimi ve onay sınırı
+- - Video taslağındaki yağmurlu gece, yalnız adam, bilinmeyen numaradan gelecek-benlik mesajı, kapı ve son mesajla siluet fikri asistan üretimidir.
+- - Kitap taslağındaki 30’lu yaşlarda yalnız adam, saklı geçmiş olayı, farklı zaman çizgisi/deney gibi açıklamalar, aynadaki yansıma ve final seçenekleri asistan önerileridir; kullanıcıca teyit edilmemiştir.
+- - Kaynakta tam hikâye, video üretimi veya taslak sonrası kullanıcı kabulü yok.
+## Kaynaklar arası değerlendirme
+Tek ChatGPT sohbeti bulunduğundan kaynaklar arası çelişki saptanamaz. Tarihleri farklı iki kullanıcı talebi video fikrinden öykü taslağına genişletme isteğidir; bu bir çelişki değildir. Gemini kaynağı yoktur.
+## Açık sorular
+- - Video metni hikâyeye aynen taşınacak mı, değişecek mi?
+- - Kısa öykü mü roman mı; tür ve uzunluk nasıl belirlenecek?
+- - Ana karakter, geçmiş olay ve mesajın mekanizması nedir?
+- - Hangi açıklama/final seçildi; asistan taslakları kabul edildi mi?<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Kullanıcı talebi ve ilk konsept
-Kullanıcı, yapay zekâyla üretilecek 30 saniyelik video senaryosu istedi. Asistanın “Son Mesaj” taslağı; saat 03.13'te yağmurlu gecede yalnız oturan adamın telefonuna bilinmeyen numaradan mesaj gelmesiyle başlar. İlk mesaj “Ben sensin. Sakın kapıyı açma.” der. İkinci mesaj “Sana sadece 10 saniye kaldı.” uyarısı verir. Kapı kolu iner ve kapının arkasından adamın kendi sesi “Lütfen… beni içeri al.” diye seslenir. Adam kapıyı açmaz. Son mesaj “Teşekkürler. Artık içerideyim.” olur; kamera arkasındaki karanlıkta siluet belirir. Son ses “Neden kapıyı açmadın?” sorusudur.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## Video üretim önerileri
-Asistan; her sahne için ayrı görsel, 5–8 saniyelik video klipleri, derin ve giderek gerilen erkek anlatıcı, düşük frekanslı ambiyans/yağmur ve 9:16 dikey format önerdi. Bunlar üretim önerisidir; video üretildiğine dair kanıt yoktur.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
 
-## Kısa öyküye geçiş
-Kullanıcı, fikri geliştirebileceği kitap/hikâye taslağı olarak nasıl hazırlanabileceğini sordu. Asistan, psikolojik gerilim/bilim kurgu/gizem türünde kısa öykü veya geliştirilebilir roman taslağı önerdi. Temel fikirde bilinmeyen numaradan mesaj gönderen kişi gelecekteki benlik olduğunu iddia eder; mesajların yalnızca karakterin bilebileceği ayrıntılar içermesi ve “Ne olursa olsun kapıyı açma” uyarısı gerilimi taşır.
+## Güncel Harici Kaynak Durumu
 
-## Karakter ve beş aşamalı yapı
-Asistanın taslağında isim henüz belirlenmemiş, 30'lu yaşlarında, yalnız yaşayan, geçmişinde unutmak istediği olay bulunan, teknolojiye aşina fakat doğaüstüne inanmayan, mantıklı bir erkek karakter vardır. Önerilen aşamalar:
-1. Saat 03.13 — ilk mesaj.
-2. İmkânsız Bilgiler — henüz yaşanmamış olayların önceden bildirilmesi.
-3. Kapının Ardındaki Ses — kendi sesini duyma.
-4. Gerçeklik Çatlağı — mesajların gönderim saatlerinde gelecek tarih izleri.
-5. Son Mesaj — “Artık içerideyim” mesajı ve arkadaki siluet.
-
-## Alternatif açıklamalar
-Gelecek benlik, farklı zaman çizgileri veya travma kaynaklı algı bozulması seçenekleri sunuldu. Aynadaki gecikmeli yansıma ve “Bu kez ben kapıyı açmayacağım” finali de asistan tarafından önerildi. Kullanıcı bunlardan birini seçmedi; açık fikirler olarak kalmalıdır.
-
-## Açık geliştirme soruları
-Karakterin geçmişindeki olay, mesajın kaynağı, kapının dışındaki varlık, zaman çizgisi kuralları ve gerçeklik mekanizması belirlenmemiştir. Uzun form taslak, tam kısa öykü ve video üretimi kaynakta tamamlanmış değildir.
-
-## Kanıt sınırı
-Bu sentez dışa aktarım metnini özetler; ham transkript değildir. Kaynak sohbetin tam metni orijinal dışa aktarım JSON dosyasındadır.
+- Doğrulanmış harici kaynak sayısı: 0.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

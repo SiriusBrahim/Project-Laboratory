@@ -1,8 +1,16 @@
-# Sirius Atlantis / Sirius Antika — Sonraki Adımlar
+# Sirius Atlantis / Sirius Antika — Teyit gerekenler
 
-1. Kullanıcının onayladığı çekirdeği koru: iki isim bağlantılı fakat farklı versiyonları çağrıştırıyor ve yazım isimlerden hareketle ilerleyecek.
-2. “Antika = arşiv/geçmiş” ve “Atlantis = dönüştürücü ileri sistem” ayrımının kullanıcı tarafından benimsenip benimsenmediğini doğrula; şimdilik asistan önerisi olarak tut.
-3. Tür, dönem, gerçeklik düzeyi (bilim kurgu, fantastik veya melez), hedef okur ve serinin kapsamını belirle.
-4. İki yapının ilişkisini, kaynak/teknoloji/zeka kurallarını ve birbirlerine neden ihtiyaç duyduklarını tanımla.
-5. Ana karakterleri, bakış açısını ve ilk kitabın somut çatışmasını oluştur; üçleme planını kesin karar sayma.
-6. Kullanıcı onayıyla bir dünya dosyası ve ilk kitap taslağı hazırla; her yeni kararı DECISIONS.md ve PROJECT_HISTORY.md içinde kaynak türüyle kaydet.
+Aşağıdakiler öneridir; tamamlanmış iş veya kullanıcı taahhüdü değildir.
+
+1. Hangi astronomi/gelecek fikirlerinin kurguya gireceğini belirle.
+2. Bilimsel gerçekleri yaratıcı varsayımlardan ayırıp kaynaklarla doğrula.
+3. Enok Kitabı bilgisinin kurguya dahil edilip edilmeyeceğini ayrıca kararlaştır.
+
+- Yeni kararlar alınırsa tarih ve ham kaynakla kaydedilmelidir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

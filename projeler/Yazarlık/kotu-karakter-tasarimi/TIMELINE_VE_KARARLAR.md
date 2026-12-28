@@ -1,15 +1,30 @@
 # Kötü Karakter Tasarımı — Birleşik Zaman Çizelgesi ve Karar Takibi
 
-## Zaman çizelgesi
+## 1. Birleşik ilerleme zaman çizelgesi
 
-| Tarih | Kaynak | Sohbet referansı | Somut talep / çalışma |
+| Tarih | Kaynak | Sohbet dosyası | Ham kayıttaki konu / talep |
 |---|---|---|---|
-| 2025-02-28 | ChatGPT | `chatgpt_2025-02-28_kotu-karakter-tasar-m.md` | Kendine özgü bir kötü karakter yaratma fikri ve karakter tasarımı için başlangıç önerileri istemi. |
+| 2025-02-28 | ChatGPT | `chatgpt_2025-02-28_kotu-karakter-tasar-m.md` | Kendine özgü bir kötü karakter yaratma fikri soruldu; tür, evren ve arka plan belirtilmedi. |
 
-## Açık kapsam
+## 2. Özellik ve karar yaşam döngüsü
 
-Kaynakta karakterin yer alacağı tür, evren, eser, motivasyon, geçmiş veya görünüş belirtilmemiştir. Bu nedenle belirli bir roman/oyun projesine bağlanmamış, bağımsız yaratıcı yazı tohumu olarak tutulmuştur.
+| Özellik / karar | İlk tarih ve kaynak | Son durum | Etiket | Not |
+|---|---|---|---|---|
+| Proje kapsamı / kanon | Kullanıcı gruplaması | Aşağıda belirtilen açık kararlar dışında belirlenmemiş | KONTROL ET | Arşiv yerleşimi, hikâye/ürün kararlarının onaylandığını göstermez. |
 
-## Kaynak sınırı
+## 3. Çapraz kaynak notları
 
-Sohbet dosya adı ZIP içindeki kaynak kaydına referanstır. Ham sohbet transkripti GitHub'a yüklenmemiştir.
+- Bu arşiv güncellemesinde yalnızca kaynakların yerleşimi ve içerik başlıkları düzenlendi; bilimsel, finansal veya yaratıcı iddialar bağımsız olarak doğrulanmadı.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Dış Kaynaklar ve Kanıtlar
+
+- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
+- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
+- Bu proje için doğrulanmış dış kaynak dosyası bulunmadı.

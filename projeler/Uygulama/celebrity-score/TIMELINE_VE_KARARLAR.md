@@ -1,21 +1,41 @@
-# Celebrity Score / Public Pulse — Birleşik Zaman Çizelgesi ve Karar Takibi
+---
+kaynaklar: "Gemini ve ChatGPT"
+proje: "celebrity-score"
+guncelleme_tarihi: "2026-12-24"
+---
 
-## Zaman çizelgesi
+# celebrity-score - Birleşik Zaman Çizelgesi ve Karar Takibi
 
-| Tarih | Kaynak | Sohbet referansı | Somut konu / çalışma |
+Bu dosya yalnızca `ham_sohbetler/` altındaki Gemini ve ChatGPT ham sohbet metinlerinden ve bağlantılı eşleme kanıtlarından üretilmiştir.
+
+## 1. Birleşik İlerleme Zaman Çizelgesi
+
+| Tarih | Kaynak | Sohbet Dosyası | Somut adım / karar |
 |---|---|---|---|
-| 2026-08-10 | Gemini | `2026-08-10_telefon-benzerlik-veri.md` | Telefonların teknik özelliklerini kıyaslayan bir uygulama fikri; benzer cihazlar ve veri tabanlı karşılaştırma yaklaşımı. |
-| 2026-10-11 | ChatGPT | `chatgpt_2026-10-11_skorlama-tavsiyeleri.md` | Black Mirror Nosedive esinli ünlü puanlama fikri; tek bir insan-değeri skoru yerine popülerlik, sevilirlik ve itibar boyutlarını ayırma isteği. |
-| 2026-10-11 | Gemini | `2026-10-11_skor-kullanici-sosyal.md` | Ünlülerin sevilirlik ve popülerliğini puanlayan uygulama fikri ve ölçüt arayışı. |
-| 2026-10-17 | Gemini | `2026-10-17_main-public-pulse.md` | Public Pulse adıyla ilişkili kodlama talimatı/uygulama çalışması. |
+| 2026-08-10 | Gemini | `2026-08-10_telefon-benzerlik-veri.md` | Kullanıcı **Tarih:** 2026-08-10T18:58:28.252Z Bir uygulama fikrim var. Daha doğrusu web uggulaması da olabilir. Telefon özellikleri bakımından kıyaslandığı uygulama olacak. Ama benimkini benzerlerinden ayıran özellik şu olacak. Diyelimki bir telefon seçtiğinde benzer özellikte te... |
+| 2026-10-11 | ChatGPT | `chatgpt_2026-10-11_skorlama-tavsiyeleri.md` | 2026-10-11: Ünlüleri puanlama fikri Black Mirror Nosedive'dan esinlendi. Kullanıcı tek insan-değeri skoru yerine popülerlik, sevilirlik ve itibarın ayrıştırılmasını; Türkiye'den küresele büyümeyi tarif etti. |
+| 2026-10-11 | Gemini | `2026-10-11_skor-kullanici-sosyal.md` | Kullanıcı **Tarih:** 2026-10-11T16:38:09.416Z blackmirror dan etkilenerek şöyle bir uygulama fikri geldi: ünlüleri puanlayan sevilirliğini popülerliğini puanlayan bir uygulama düşünüyorum. ama tam olarak neye göre skorlama yapacağımı bulamadım. bana skorlama için tavsiyelerde bul... |
+| 2026-10-17 | Gemini | `2026-10-17_main-public-pulse.md` | Kullanıcı **Tarih:** 2026-10-17T16:48:30.978Z bu sohbette sana; başka bir yapay zekadan aldığım kodlama tavsiyesini mümkün olduğunca kısaltıp kodlayıcı yapay zekanın anlayabileceği şekilde bana geri verir misin? yapay zeka doğrudan verilen komutu uygulamaya geçsin analiz etme ve... |
 
-## Eşleştirme ve karar sınırları
+## 2. Özellik ve Karar Yaşam Döngüsü
 
-- Ünlü puanlama fikri, sevilirlik, popülerlik ve itibarın ayrı boyutlar olarak ele alınmasını hedefler.
-- Telefon benzerliği/karşılaştırması sohbeti aynı dışa aktarım klasöründe bulunsa da Celebrity Score ile tek ürün oldukları kanıtlanmamıştır. Bu ilişki açık kalmalıdır.
-- CineTrack ile ilgili olabilecek pasajlar da bu projenin kesin gereksinimi olarak kabul edilmemelidir.
-- Nihai skor formülü, veri kaynağı ve manipülasyon önleme yöntemi kesinleşmiş değildir.
+| Özellik / Karar | İlk Tarih & Kaynak | Son Durum | Durum Etiketi | Not |
+|---|---|---|---|---|
+| Belirli özellik/karar yaşam döngüsü | Belirlenemedi | Ham sohbetlerde devamlılık veya değişim kanıtı yetersiz | Durum belirlenemedi | Bu nedenle karar yaşam döngüsü etiketi atanmadı. |
 
-## Kaynak sınırı
+## 3. Çapraz Kaynak Çelişkileri
 
-Sohbet dosya adları ZIP içindeki kaynak kayıtlarına referanstır. Ham sohbet transkriptleri GitHub'a yüklenmemiştir.
+- Ham sohbet dosyaları arasında doğrudan, aynı konuya ait açık bir çelişki veya kopukluk bulunamadı.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Dış Kaynaklar ve Kanıtlar
+
+- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
+- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
+- Bu proje için doğrulanmış dış kaynak dosyası bulunmadı.

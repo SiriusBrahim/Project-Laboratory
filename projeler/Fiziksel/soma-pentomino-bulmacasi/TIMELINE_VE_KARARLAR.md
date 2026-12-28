@@ -1,22 +1,32 @@
 # Soma / Pentomino Fiziksel Bulmacası — Birleşik Zaman Çizelgesi ve Kararlar
 
-## Zaman çizelgesi
+Bu dosya yalnızca `ham_sohbetler/` kaynaklarıyla doğrulanabilen kullanıcı taleplerini kaydeder.
 
-| Tarih | Kaynak | Sohbet referansı | Somut talep / çalışma |
+## Birleşik ilerleme zaman çizelgesi
+
+| Tarih | Kaynak | Sohbet dosyası | Somut talep / çalışma |
 |---|---|---|---|
-| 2025-06-08 | ChatGPT | `chatgpt_2025-06-08_fiziksel-tetris-tasar-m.md` | Fiziksel Tetris tasarımındaki satır temizleme/parça kesme sorunlarından hareketle Soma Küpü ve Pentomino tabanlı fiziksel bulmaca fikrine yönelme. |
+| 2025-06-08 | ChatGPT | `ham_sohbetler/chatgpt_2025-06-08_fiziksel-tetris-tasar-m.md` | Fiziksel Tetris’in parça temizleme sorunu ardından Soma/Pentomino fikri. |
 
-## Kullanıcının belirttiği yön
+## Kullanıcı kararları
 
-- Fiziksel Tetris'te tamamlanan satırların yok edilmesi ve T parçasının yalnızca bir bölümünün temizlenmesi gibi mekanik sorunlar görülmüştür.
-- Kullanıcı Soma Küpü'nün daha uygulanabilir olabileceğini belirtmiştir.
-- Pentomino şekilleriyle küp oluşturma ve alternatif görev şekilleri için görev kartları fikri konuşulmuştur.
-- Küp ve görev kartları olası oyun biçimleridir; nihai kurallar olarak sabitlenmemiştir.
+- Fiziksel Tetris yerine Soma/Pentomino birleşimini araştırmak kullanıcı önerisidir.
+- Küp ve görev kartları olası oyun biçimleridir; nihai kurallar değildir.
 
-## Açık sorular
+## Açık sorular / kaynak sınırlamaları
 
-Parça seti, yaş grubu, kazanma koşulları, malzeme, üretim toleransları ve fiziksel prototip/test durumu belirtilmemiştir.
+- Parça seti, yaş grubu, kazanma koşulları, malzeme ve üretim yöntemi belirtilmemiştir.
+- Fiziksel prototip veya test yoktur.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Kaynak sınırı
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-Sohbet dosya adı ZIP içindeki kaynak kaydına referanstır. Ham sohbet transkripti GitHub'a yüklenmemiştir.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Dış Kaynaklar ve Kanıtlar
+
+- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
+- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
+- Bu proje için doğrulanmış dış kaynak dosyası bulunmadı.

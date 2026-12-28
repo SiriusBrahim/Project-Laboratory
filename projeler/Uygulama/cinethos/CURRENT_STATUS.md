@@ -1,36 +1,38 @@
-# Cinethos — Mevcut Durum
+# Cinethos (CineTrack) / Film-Dizi Takip Uygulaması - Mevcut Durum
 
-## Kaynaklardan görülen ürün durumu
-- Ürün CineTrack adından Cinethos adına taşınmıştır.
-- Ürün kapsamı kişisel film/dizi keşfi, zevk profili, öneri/ilişki motoru ve kullanıcı verisi yedeklemesini içerir.
-- Web/TypeScript ve Android Native/Compose hatları konuşulmuştur.
-- Ana kaynak deposu artık SiriusBrahim/Cinethos olarak belgelenmiştir.
-- ANDROID_NATIVE dalında tmdb-proxy-service adlı API-only servis iskeleti konuşulmuştur. Bu, uygulamanın proxy'ye bağlandığını veya proxy'nin canlı çalıştığını kanıtlamaz.
+## Kaynaklardan görülen durum
 
-## Son bilinen geliştirme noktaları
-- Zevk profili hedefi: advanced + hybrid; mevcut izleme geçmişinden otomatik çıkarım ve metriklerin kaynağını açıklama.
-- IMDb entegrasyonu: izinli/lisanslı erişim yaklaşımı seçildi; kullanılabilir ücretsiz IMDb API anahtarı bulunmadığı belirtildi. Veri erişim yöntemi kesinleşmiş değildir.
-- Excel dışa aktarımı: istenen çok sekmeli tasarım tanımlandı; poster boyutlandırma ve dosya boyutu sorunları yaşandı. Sonraki kaynak mesajı posterlerin hücreye uymadığını bildirdi; nihai çözüm bu kaynak kümesinde doğrulanmıyor.
-- GitHub yedekleme: kaynak kod ve kullanıcı verisi depoları ayrıştırıldı; boş depo/branch ve PAT izin sorunları teşhis edildi. Gerçek canlı senkronizasyonun tüm dosyalar için başarılı olduğuna dair son bir doğrulama burada yok.
-- Proxy: altyapı kurulumuna başlanmış, uygulama bağlantısı ertelenmişti.
-- Son yakalanan kullanıcı bildirimi: proxy adımları sonrasında derleme başarısız oldu. Hata çıktısı ve çözüm bu arşivde tamamlanmış değil.
+- Sohbet arşivinde bu bağlamda 22 konuşma bulunmuştur.
+- Konuşmaların somut proje kararları ve raporlanan durumları ham sohbetlerde korunmuştur.
 
-## Doğrulama gerektirenler
-1. ANDROID_NATIVE dalının güncel head'i ve son Gradle hata çıktısı.
-2. Vercel proxy dağıtımının READY durumu ve gerçek TMDB yanıtı.
-3. Android uygulamasının proxy'yi kullanıp kullanmadığı.
-4. GitHub veri deposunda tüm dosyaların succeeded olduğu gerçek bir çift yönlü sync.
-5. Zevk/ilişki keşif motorunun güncel çalışma durumu.
-6. IMDb için yasal ve teknik olarak kullanılabilir veri erişim yöntemi.
+## Öne çıkan kullanıcı taleplerinden örnekler
 
-> Bu durum belgesi sohbet kayıtlarına dayanır; bağımsız canlı kod/dağıtım doğrulaması olarak okunmamalıdır.
+- Film ve Dizi Takip Uygulaması adlı Gemini Canvas oluşturuldu
+- html kodu yazabilir misin? film/dizi takip uygulaması olacak. şu an sadece görünüş olarak tasarlayalım. gerçek veriyi daha sonra bağlayacağım
+- bu uygulama ile geri bildirimin nolur?
+- uygulamamı detaylı inceler misin?
+- CineTrack Zevk Profili Motoru — Birleşik Gelişmiş Plan adlı Gemini Canvas oluşturuldu
+- aşağıdaki planı canvasa ekler misin? Evet. Dokuzuncu öneriyi de inceledim. Bence bu öneri önceki sekiz öneriden biraz farklı ve çok önemli: Yeni bir özellik eklemekten ziyade, bütün projenin nasıl geliştirileceğini ve hangi noktada başarılı sayılacağını yeniden tanımlıyor. Özellikle üç katkısı çok değerli: 1. İlk sürümün kapsamını 30–40 civarında metrikle sınırlandırıyor. 2. Kullanıcının zevk profilini oluşturmak için uzun süre veri girmesini beklemek yerine, her aşamada somut kazanım sunuyor. 3
+- eğitici olması için cine track uygulamamın html+css+js tasarımını yapmamda yardımcı olur musun? ben amatörüm o yüzden parça parça ilerleyelim. bir yapay zeka yardımıyla bu test dosyasını oluşturdum ancak devamını bana uygun şekilde anlatarak getiremedi (uygulama için doğrudan profesyonel versiyon yükseltme kodları vermeye başladı). dediğim gibi amatörüm. sıfır bilgili biriyim. bu yüzden verdiğin kod bloklarında ne işe yaradıklarını da bilgilendirmek için ver ki öğreneyim
+- kodu değiştirmeden canvasa aktarır mısın
+- CineTrack - Birleşik Derin Sinema Tasarımı adlı Gemini Canvas oluşturuldu
+- cinetrack uygulamasında içeriklerim zevk profili hesaplaması için motorların her içerikte sürekli hesaplama yapmaması için ama buna rağmen daha önce eklenen zevk profilinin içerik eklenmesine rağmen güncel olmasını hangi yöntemlerle sağlayabiliriz
 
-## 2026-12-24 kaynak denetimi — ek durum
+## Belirtilmemiş / Açık soru
 
-- Android Native çalışmasında `tmdb-proxy-service` için Vercel Preview deployment başlatıldığı, son kaynak durumunun BUILDING olduğu bildirildi. READY/başarılı deployment veya gerçek TMDB yanıtı doğrulanmış değildir.
-- Preview ortamındaki `TMDB_API_KEY` değişkeni `ANDROID_NATIVE` branch'i için tanımlı olarak raporlandı. GitHub Actions secret'ı ile Vercel runtime secret'ı ayrı yapılandırmalardır.
-- Vercel'in ilk başarısız denemesinde Production Branch `master` üzerinde bulunmayan `tmdb-proxy-service` root directory'si aranmıştı. Sonraki Preview build'in sonucu bu kaynakta yoktur.
-- Kullanıcı, Android Native değişikliklerinden sonra Gradle build'in başarısız olduğunu bildirdi; tam hata çıktısı ve çözüm doğrulanmamıştır.
-- Dal konsolidasyonunda yalnızca iki dokümantasyon dosyasının `master` dalına taşındığı raporlandı. Diğer kod dalları topluca birleştirilmedi; önerilen dal silme işlemleri tamamlanmış sayılmaz.
+- Güncel kod, derleme veya canlı sistem durumu bağımsız olarak doğrulanmamıştır.
+- Sohbetlerde tamamlandı olarak belirtilmeyen işler doğrulanmış tamamlanmış iş sayılmamıştır.
 
-Bu ek bilgiler 2026-12-14 ve 2026-12-21 sohbet raporlarına dayanır; güncel repo/CI/Vercel durumu değildir.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `22`, ChatGPT `10`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **25**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

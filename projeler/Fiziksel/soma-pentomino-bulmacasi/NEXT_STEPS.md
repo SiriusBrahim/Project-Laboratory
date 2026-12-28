@@ -1,9 +1,13 @@
-# Soma / Pentomino Fiziksel Bulmacası — Teyit Gerekenler
+# Soma / Pentomino Fiziksel Bulmacası — Teyit Gerektirenler
 
-1. Soma ve Pentomino parça setlerinin hangi kombinasyonunun kullanılacağını belirle.
-2. Hedef küp ve alternatif görev şekillerini geometrik olarak doğrula.
-3. Parça ölçüsü, malzeme, tolerans ve saklama kutusunu tasarla.
-4. Görev kartlarının zorluk sırasını ve çözüm doğrulama yöntemini belirle.
-5. Basit prototip ve kullanıcı testi yap.
+Aşağıdakiler arşivdeki belirsizlikleri kapatmak için öneridir; kullanıcı taahhüdü veya tamamlanmış iş değildir.
 
-Bunlar öneridir; tamamlanmış iş veya kullanıcı taahhüdü değildir.
+1. Parça ve görev setini prototiple.
+2. Oyun süresi, zorluk ve çözüm doğrulamasını belirle.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

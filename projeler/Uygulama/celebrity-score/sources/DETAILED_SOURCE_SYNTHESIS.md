@@ -1,60 +1,30 @@
-# Ayrıntılı Kaynak Sentezi — Celebrity Score / Public Pulse
+# PublicPulse / Telefon Karşılaştırma Uygulaması / Ünlü Popülerlik Puanlama Uygulaması - Ayrıntılı Kaynak Sentezi
 
-## Kaynak künyesi
-- Tarih: 2026-10-11
-- conversation_id: 6acbbb95-9b38-83eb-96d1-5cc33cb14d2e
-- Mesaj sayısı: 8
+## Kaynak kapsamı
 
-## Ürün hedefi ve kronoloji
-Kullanıcı Black Mirror/Nosedive esinli ünlü sevilirliği ve popülerliği puanlayan uygulama fikri sundu. Ayrıntılı ürün tarifinde skor boyutları, veri kaynakları, zaman ağırlığı, Nosedive mekanikleri, manipülasyon önlemleri, etik/hukuk ve üç fazlı yol haritası tanımlandı. Asistan, ağırlık toplamı ve tartışmalılık cezasındaki tutarsızlığı işaretleyip MVP'de tek genel puan yerine ayrı göstergeler önerdi.
+- Bu sentezin kaynağı: 3 ham sohbet dosyası.
+- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
 
-## Kaynak sentezi
-## Ürün vizyonu
-Black Mirror Nosedive esinli, ancak tek bir insan değeri puanı üretmeyi reddeden; ünlülerin kamuoyu algısını çok boyutlu ve şeffaf ölçen platform. İlk aşama ünlüler; sonraki aşama Public Pulse ile gündem/topluluk analizine genişleme. Türkiye'den başlayıp küresel büyüme hedefi tarif edildi.
+## Kaynaklanan kullanıcı taleplerinden örnekler
 
-## Kullanıcı tarafından önerilen skor sistemi
-Love / Sevilirlik %30; Popularity / Popülerlik %25; Respect / Saygınlık %20; Buzz / Gündem Etkisi %20; Polarization / Tartışmalılık gösterge/ceza; Momentum son 7/30 günlük değişim göstergesi. Dört ana ağırlığın toplamı %95; matematiksel tutarsızlık düzeltilmeden bileşik skor uygulanmamalı. Kategori normalizasyonu zorunlu.
+- bu sohbette sana; başka bir yapay zekadan aldığım kodlama tavsiyesini mümkün olduğunca kısaltıp kodlayıcı yapay zekanın anlayabileceği şekilde bana geri verir misin? yapay zeka doğrudan verilen komutu uygulamaya geçsin analiz etme ve tarama ile uğraşmasına gerek kalmadan doğrudan verilen görevleri yerine getirsin
+- Bir uygulama fikrim var. Daha doğrusu web uggulaması da olabilir. Telefon özellikleri bakımından kıyaslandığı uygulama olacak. Ama benimkini benzerlerinden ayıran özellik şu olacak. Diyelimki bir telefon seçtiğinde benzer özellikte telefonlar da sıralanabilecek. Ayrıca fiyat gösterimi de yapacağım için insanlar benzer özelliklere sahip telefonları daha ucuza bulabilecek.
+- blackmirror dan etkilenerek şöyle bir uygulama fikri geldi: ünlüleri puanlayan sevilirliğini popülerliğini puanlayan bir uygulama düşünüyorum. ama tam olarak neye göre skorlama yapacağımı bulamadım. bana skorlama için tavsiyelerde bulunur musun?
 
-## Veri kaynakları
-Sosyal medya takipçi büyüme hızı ve etkileşim oranı; Google Trends; Wikipedia görüntülenmeleri; haber görünürlüğü ve NLP sentiment; Spotify/YouTube/box office; ödül/başarı kayıtları; topluluk 1–5 yıldız oyu ve “kişiyi ne kadar tanıyorsun?” sorusu. API, kullanım koşulları ve lisans ayrıca doğrulanmalı.
+## Belirsizlikler
 
-## İstatistiksel tasarım
-Bileşenleri 0–100 normalize etme; sevilirlik için L=25(r̄−1); az oy sayısında Bayesian average/Wilson; zaman decay; confidence. Örnek zaman ağırlığı 7 gün %40, 30 gün %35, tarihsel %25; popülerlik için 30 gün, sevilirlik için 90 gün yarı ömür.
+- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
+- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Nosedive özellikleri
-Canlı skor değişimi, volatilite, kullanıcı ağırlığı, rebound rozeti, haftalık yükselen/düşen listeleri, zaman makinesi ve topluluk içi yorum puanları.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## Şeffaflık ve kötüye kullanım
-Her değişim için açıklama; genel formülün yayımlanması; bot/rate limit, hesap yaşı, brigading spike filtreleme, asgari oy eşiği ve yeni isimler için yükselen listesi. Negatif gündem popülerlikle karıştırılmamalı.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
 
-## Asistanın kritik revizyonu
-Mevcut tarifte toplam ağırlık %95 ve Polarization'ın hem gösterge hem ceza olarak ele alınması çelişkili. Asistan MVP'de tek genel skor yerine Popülerlik, Sevilirlik, Tartışmalılık, momentum ve confidence ayrı gösterilsin; Saygınlık ve Buzz sonraki faza kalsın önerisini yaptı. Bu, kullanıcının nihai onayı değildir.
+## Güncel Harici Kaynak Durumu
 
-## Etik ve hukuki sınırlar
-Skor kamuoyu algısı olarak etiketlenmeli; doğrulanmamış iddialar kaynak olmamalı. KVKK, kişilik hakları, hakaret/iftira, moderasyon, itiraz/düzeltme ve sponsorluk açıklaması tasarlanmalı. Kullanıcı tarifi 18 yaş altı ünlüleri skorlamama ve siyasetçileri ayrı tutma yaklaşımını içerir.
-
-## MVP
-Faz 1: 100 ünlü, Popülerlik/Sevilirlik/Tartışmalılık, confidence ve trend, haftalık güncelleme, metodoloji ekranı. Faz 2: sentiment, momentum, canlı bildirim, zaman makinesi, karşılaştırma. Faz 3: Public Pulse, gündem analizi, topluluk ve küresel genişleme.
-
-## Kararlar
-- Temel ilke: skor insanın değerini değil, belirli veri ve kullanıcı kitlesinin kamuoyu algısını ölçer.
-- İlk ürün Celebrity Score; sonra Public Pulse ile gündem/topluluk genişlemesi. Türkiye başlangıç pazarı.
-- Kullanıcı tarifindeki boyutlar: Love %30, Popularity %25, Respect %20, Buzz %20; Polarization gösterge/ceza, Momentum trend. Ağırlık toplamı %95 ve eksiktir.
-- Kategori normalizasyonu: sporcu, oyuncu, şarkıcı kendi kategorisinde karşılaştırılmalı.
-- Kaynaklar: sosyal medya etkileşim/büyüme, Trends, Wikipedia, haber sentiment, Spotify/YouTube/box office ve topluluk oyları.
-- Sevilirlik 1–5 yıldız; düşük oy sayısına Bayesian/Wilson düzeltmesi; confidence gösterimi.
-- Bot, brigading, az oy, eski olay etkisi ve popülerlik-negatif gündem karışması önlenmeli.
-- Asistan önerisi: MVP'de tek genel puan üretme; Popülerlik, Sevilirlik, Tartışmalılık, momentum ve güveni ayrı göster. Saygınlık ve Buzz sonraki faza kalabilir.
-- Etik: doğrulanmamış iddialardan skor türetme; itiraz/düzeltme, moderasyon, KVKK ve kişilik hakları; 18 yaş altı ve siyasetçiler için ayrı yaklaşım.
-
-## Açık işler
-1. Skor taksonomisini ve matematiğini kesinleştir; ağırlık toplamı ve polarization rolünü düzelt.
-2. MVP için 100 ünlü ve 3 gösterge kapsamını onayla; kategorileri tanımla.
-3. Veri kaynaklarının API/ToS/lisans, güncelleme sıklığı ve ölçüm tanımını çıkar.
-4. Kullanıcı oylarında hesap güveni, rate limit, brigading ve bot tespitini tasarla.
-5. Bayesian/Wilson düzeltme, time decay ve confidence hesaplarını simüle et.
-6. Puan neden değişti ekranı ve itiraz sürecini tasarla.
-7. KVKK, kişilik hakları ve moderasyon riskini hukuki incelemeye sun.
-
-## Kaynak sınırı
-Bu belge, ChatGPT dışa aktarımındaki metin mesajlarının sentezidir; ham transkript veya uygulama kaynak kodu değildir. Ekli dosyaların ikili içeriği JSON metninde tam olarak bulunmayabilir.
+- Doğrulanmış harici kaynak sayısı: 0.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

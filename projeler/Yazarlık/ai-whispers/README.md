@@ -1,16 +1,29 @@
 # AI Whispers / Yapay Zeka Fısıltıları
 
-AI araçlarıyla oluşturulan yaklaşık üç dakikalık hikâyelerden oluşan video kanalı fikri. Bu klasör yalnızca 2025-06-17 tarihli AI hikâye kanalı sohbetini içerir.
+- Kategori: Yazarlik / YouTube içerik kanalı
+- Arşiv durumu: Yeni proje çekirdeği
+- Ham sohbet: 2 (ChatGPT 2); 19 mesaj
 
-## Kullanıcı tarafından belirtilen çekirdek konsept
-- Yaklaşık üç dakikalık hikâyeler.
-- Hikâye, ses ve görüntünün AI araçlarıyla üretilmesi.
-- Kanal adı: Yapay Zeka Fısıltıları / AI Whispers.
+## Kapsam
+
+AI Whispers / Yapay Zeka Fısıltıları için yalnızca ham sohbetlerde desteklenen içerik arşivlenmiştir.
+
+## Kaynaklar
+
+- ChatGPT: `ham_sohbetler/chatgpt_2025-06-17_youtube-kanal-rehberi.md` — 12 mesaj — Üç dakikalık AI hikâyeleri için kanal konsepti, ad ve marka.
+- ChatGPT: `ham_sohbetler/chatgpt_2026-10-06_youtube-nisleri-s-ralamas.md` — 7 mesaj — Kullanıcının talimatıyla projeye bağlanan faceless YouTube nişleri araştırması.
+
+## Kanıt sınırı
+
+Asistan/Grok önerileri kullanıcı kararı veya doğrulanmış teknik gerçek sayılmaz. Eksik ekler ve açık sorular aşağıdaki belgelerde belirtilmiştir. Uygulanmış ürün ya da doğrulanmış mühendislik iddiası yoktur.
 
 ## Belgeler
-- [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
-- [Proje geçmişi](PROJECT_HISTORY.md) · [Kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
-- [Kaynak referansı](sources/gemini-chatgpt-export-reference.md)
 
-**Kapsam filtresi:** 2026-10-06 tarihli genel YouTube nişleri sıralama sohbeti kullanıcı talimatına uygun olarak bu projeye aktarılmamıştır.
+`CURRENT_STATUS.md` · `DECISIONS.md` · `NEXT_STEPS.md` · `PROJECT_HISTORY.md` · `TIMELINE_VE_KARARLAR.md` · `sources/DETAILED_SOURCE_SYNTHESIS.md` · `sources/chatgpt-export-source-index.md`<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

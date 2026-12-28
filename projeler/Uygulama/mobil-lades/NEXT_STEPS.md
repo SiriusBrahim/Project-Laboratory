@@ -1,18 +1,20 @@
-# Sonraki Adımlar
+# Mobil Lades / Kelime Oyunu Fikirleri — Kaynakta açık kalanlar
 
-1. Gerçek lades kuralını olay bazlı state machine olarak tanımla.
-2. Tuzak oluşturma, tuzağın gösterilmesi, geçerli etkileşim, AKLIMDA ve LADES iddiası olaylarını modelle.
-3. Her olay için sunucu otoritesinde timestamp, bütünlük ve denetlenebilir kanıt kaydı tasarla.
-4. Geçerli tuzak, yanlış iddia, itiraz ve karar çözümleme kurallarını yaz.
-5. İlk MVP için arkadaş davetiyle iki oyunculu tek asenkron mod seç; gerçek zamanlı ve AI rakibi sonraya bırakmayı değerlendir.
-6. Bildirim izni, rahatsız etme sınırları, sessize alma ve kötüye kullanım raporlamasını tasarla.
-7. Bağlantı kopması, saat farkı, gecikmiş bildirim ve çevrimdışı kullanım testlerini yaz.
-8. Gerçek para/ödül düşünülürse yasal ve mağaza politikası incelemesi yap; bu inceleme olmadan ödül özelliği ekleme.
+## Kaynakta açık kalanlar
+- Asenkron, senkron veya hibrit Lades modeli seçilmedi (2026-03-19; `2026-03-19_oyuncu-lades-oyun.md`, `chatgpt_2026-03-19_mobil-lades-oyunu-tasar-m.md`).
+- “Aklımda” savunması netleşmedi (2026-03-19; aynı dosyalar).
+- Kelime yolunda klavye mi karışık harf mi kullanılacağı yanıtsız (2026-04-09; `2026-03-19_oyuncu-lades-oyun.md`). Bunlar kabul edilmiş geliştirme işleri değil.
 
-**Kabul ölçütü:** Oyun adaleti ve itiraz akışı yazılı olarak tanımlanmadan çok oyunculu geliştirmeye geçilmemelidir.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-## MVP kabul testleri
+- Ham sohbet kaynakları: Gemini `1`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-9. Sunucu otoritesindeki olay sıralamasıyla geçerli tuzak, AKLIMDA ve LADES durumlarını deterministik olarak yeniden oynat.
-10. Gecikmiş/çift bildirim, saat farkı, çevrimdışı istemci, tekrar gönderim ve yanlış LADES iddiası senaryolarını test et.
-11. Oyuncu güvenliği için sessize alma, engelleme, raporlama ve itiraz çözümünü MVP kabul kriterine ekle.
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

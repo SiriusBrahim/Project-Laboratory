@@ -1,13 +1,16 @@
-# Proje Geçmişi
+# AR Görev ve Yerel Ödül Uygulaması — Proje Geçmişi
 
-## 23 Aralık 2026 — İlk fikir
+## Sohbet kronolojisi
 
-Kullanıcı; yerel işletmelerle iş birliği yapan, görevleri tamamlayan kullanıcılara indirim ve avantaj sunan, AR haritasında motivasyon noktaları bulunan bir mobil uygulama geliştirme fikrini paylaştı.
+- 2025-01-29 — `ham_sohbetler/chatgpt_2025-01-29_ar-destekli-gorev-uygulamas.md` — 2 mesaj (ChatGPT): Yerel işletme indirimlerini görev tamamlamaya ve AR haritasındaki motivasyon noktalarına bağlama fikri.
 
-## 23 Aralık 2026 — İlk fikir geliştirme
+## Kaynak sınırı
 
-Asistan; görev/puan/rozet sistemi, fiziksel ve sosyal görevler, AR nesne keşfi, dinamik kampanyalar, ekip görevleri, arkadaş daveti, yarışmalar, kişiselleştirme ve işletme analitiği gibi fikirler önerdi. Bunlar kullanıcı tarafından onaylanmış kararlar değil, öneri olarak kaydedilmiştir.
+Tarih ve mesaj sayıları ham sohbet frontmatter'ından alınmıştır; konuşmadaki tamamlanma iddiaları bağımsız doğrulama değildir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Arşivleme
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-23 Aralık 2026 tarihli kaynak sohbet arşivi bu proje klasörüne eklendi. Bu ilk görüşmede kodlama, tasarım, teknik mimari seçimi veya prototip geliştirme yapılmadı.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

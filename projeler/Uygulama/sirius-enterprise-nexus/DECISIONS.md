@@ -1,22 +1,25 @@
-# Sirius Enterprise Nexus — Kararlar ve Mimari İlkeler
+# SiriusAi Marka/Logo ve Sirius Enterprise Nexus — Kararlar
 
-## Kullanıcının açık hedefleri
-1. Hedef kurum ölçeğinde büyük şirketlere yönelik bir platform tasarlamak.
-2. Uygulamayı modüler kurmak.
-3. Siber saldırı veya modül çökmesinde diğer modüllerin çalışmaya devam etmesini sağlamak.
-4. Kullanıcı arayüzü, operasyonel servisler, AI, güvenlik/dayanıklılık ve veri/yedeklilik katmanlarını ayırmak.
-5. V1 modüler monolit → V2 mikroservis/dağıtık yapı → V3 Enterprise Nexus şeklinde aşamalı gelişim yaklaşımını değerlendirmek; kullanıcı bu versiyon şemasını konuşmaya ekledi.
+## Kullanıcının belirttiği noktalar
+- SiriusAi adı, yapay zekâ destekli programları yayımlamak için oluşturulan marka olarak sunuldu (2026-04-06; `2026-04-06_yapay-siriusai-modern.md`).
+- Kullanıcı logo tasarımı istedi ve ardışık olarak yıldız, tipografi, glow, konum/denge ve constellation ayrıntılarını revize etti (2026-04-06; `2026-04-06_biraz-yildiz-isik.md`). Nihai görsel onayı görünmüyor.
+- Kullanıcı büyük kurumsal/modüler SEN tasarımı sundu; V1 modüler monolit, V2 mikroservisler, V3 enterprise vizyonunu geliştirme istedi (2026-04-26; `chatgpt_2026-04-26_sen-moduler-sistem-gelistirmesi.md`).
+- Kullanıcı AWS/Azure deployment diyagramı istedi (2026-04-26; aynı dosya).
+## Asistan önerileri (uygulanma kararı değil)
+BFF, event sourcing/CQRS, control plane, OPA, governance, MLOps, FinOps, multi-tenancy, Kubernetes ve cloud bileşenleri ChatGPT önerileridir. Kaynaklarda gerçek kurulum yok.
+## Gözden Geçirilmesi Gereken Eski Kararlar
+Önceki seçilmiş kararı sonraki ilgili tasarımda sessizce terk ettiğine dair kanıt yok; logo revizyonları açık geri bildirimlerdir.
 
-## İlk şemada belirtilen modül kapsamı
-Universal UI; e-posta/mesajlaşma/dosya transferi; finans/analiz; workflow; lokal LLM/RAG; ML; Kubernetes; siber savunma; SQL/NoSQL/vector/file storage; live mirroring ve air-gapped backup.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-## Asistan önerileri — onaylanmış karar sayılmayanlar
-- API Gateway, GraphQL/REST, service mesh, Kafka/RabbitMQ.
-- DDD bounded contexts, database-per-service, CQRS/event sourcing, event mesh.
-- IAM/RBAC/ABAC/SSO/MFA, Zero Trust, SIEM, OPA.
-- MLOps, observability, business/decision observability, chaos engineering.
-- Multi-cloud/hybrid, edge, feature flags, digital twin, Control Plane, multi-tenancy.
-Bu teknoloji ve desenler değerlendirme önerileridir; kullanıcı tarafından seçilmiş kesin stack değildir.
+- Ham sohbet kaynakları: Gemini `2`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Mimari kural
-Hata izolasyonu hedefi her tasarım kararında test edilebilir olmalıdır. Servis sınırları, veri sahipliği, kimlik sınırları, bağımlılık zincirleri ve kurtarma süreçleri tanımlanmadan yalnızca mikroservislere bölmek yeterli değildir.
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

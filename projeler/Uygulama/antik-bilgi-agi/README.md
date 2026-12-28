@@ -1,18 +1,32 @@
 # Antik Bilgi Ağı
 
-Antik eserleri, yazıtları ve tarihî metinleri kaynaklarıyla birlikte toplayıp anlamlandıran; farklı uygarlıklar, anlatılar, kişiler, yerler, olaylar ve dönemler arasındaki ilişkileri semantik bağlam ağına dönüştüren araştırma sistemi.
+- Kategori: Uygulama fikri
+- Ham sohbet: 3 dosya (1 Gemini, 2 ChatGPT)
+- Kapsam: Antik eserleri, yazıtları ve eski metinleri kaynaklarıyla ilişkilendiren araştırma/keşif fikri.
 
-## Temel ilke
-Sistem yalnızca benzerlik bulmamalı; her bağlantının hangi birincil/ikincil kaynağa, çeviriye, tarihlendirmeye ve kanıta dayandığını göstermeli. İlişki, doğrudan kanıt, olası aktarım, benzer motif ve spekülasyon birbirinden ayrılmalı. Çelişkili yorumlar ve alternatif açıklamalar görünür olmalı.
+## Kaynak sınırı
 
-## Kaynaklar
-- [Kaynak indeksi](sources/chatgpt-export-source-index.md)
-- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
-- [Proje geçmişi](PROJECT_HISTORY.md) · [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
+Bu arşivdeki notlar yalnızca `ham_sohbetler/` altındaki üç ham Markdown kaydına dayanır. Fikir ve asistan önerileri, uygulanmış ürün veya doğrulanmış bilimsel bulgu sayılmaz. Ek dosyanın içeriği dışa aktarımlarda görünmediği için içeriği varsayılmamıştır. Kod, veri kümesi, derleme veya canlı hizmet durumu doğrulanmamıştır.
 
-Konsept aşamasıdır; çalışan veri tabanı, crawler, bilgi grafiği veya araştırma motoru doğrulanmamıştır.
+## Belgeler
 
-## Gemini + ChatGPT dışa aktarımı
-- Kaynak sohbet: **3** (Gemini 1, ChatGPT 2); **10 mesaj**.
-- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
+- Mevcut durum: `CURRENT_STATUS.md`
+- Kararlar ve açık eski kararlar: `DECISIONS.md`
+- Kanıta dayalı sonraki adımlar: `NEXT_STEPS.md`
+- Kısa proje geçmişi: `PROJECT_HISTORY.md`
+- Ayrıntılı tarihçe, karar yaşam döngüsü ve kaynaklar arası tutarlılık: `TIMELINE_VE_KARARLAR.md`
+- Kaynak sentezi: `sources/DETAILED_SOURCE_SYNTHESIS.md` (bu güncellemede değiştirilmedi)
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `1`, ChatGPT `2`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

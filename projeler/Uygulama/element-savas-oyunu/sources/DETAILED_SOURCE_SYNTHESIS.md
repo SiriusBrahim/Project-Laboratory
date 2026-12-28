@@ -1,21 +1,28 @@
-# Ayrıntılı Kaynak Sentezi — Element Birleştirme Savaş Oyunu
+# Element Savaş Oyunu - Ayrıntılı Kaynak Sentezi
 
-## Kaynaklar
-2026-10-29 Oyun fikri tasarımı, 6ae3904a-1448-83eb-9d35-68e1e26aeb4d, 2 mesaj; Notes_261029_212803.txt, 2,775 byte.
+## Kaynak kapsamı
 
-## Kullanıcı fikri
-Oyuncu elementleri birleştirerek savaşta kullanacağı madde/silahı üretir. Örnek: alev düşmanlarına karşı su silahı için 2 hidrojen + 1 oksijen ile H₂O. Böylece sentez/bulmaca, savaşın ön koşuludur.
+- Bu sentezin kaynağı: 1 ham sohbet dosyası.
+- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
 
-## Gemini tavsiyesi
-Düşmanı tanı → formülü oluştur → mühimmatı/silahı yükle → savaş. Örnek düşmanlar alev, metal/zırh, golem, buz ve elektronik/robot. Oyun türü alternatifleri mobil kule savunması, 2D action RPG ve hyper-casual/arcade. Element kartları/deste, yanlış kombinasyon sonucu ve güçlü sentez efektleri önerildi.
+## Kaynaklanan kullanıcı taleplerinden örnekler
 
-Ek notta HCl, KNO3/barut, termit ve Cl2 gibi tehlikeli kimyasal örnekler var. Bunlar kaynakta geçen kavramsal oyun örnekleridir; gerçek üretim tariflerine genişletilmemeli.
+- Bir oyun/uygulama fikrim var; Elementleri birleştirerek basit bir savaş oyunu oluşturacağız. Kısaca şöyle tanımlayayım. Örneğin alev düşmanlarla savaşmak için karakterimize su silahı yapmak için h2o element birleşimi yapılması gerekecek.
 
-## Asistan önerileri
-Kimya tabanlı aksiyon-bulmaca; küçük arena; sınırlı element/madde/düşmanla prototip. Platform, oyun türü ve kimya gerçekçiliği için seçenekler soruldu. Kullanıcı bu seçenekleri henüz seçmedi.
+## Belirsizlikler
 
-## Karar durumu
-Kesin kullanıcı kararı yalnızca element birleştirme fikri ve H₂O-su silahı örneğidir. Platform, tür, kamera, kimya gerçekçiliği, sentez UI ve ilerleme sistemi açık kalır.
+- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
+- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Kaynak sınırı
-Bu belge sohbet ve ilişkilendirilmiş eklerin sentezidir; ham transkript değildir. Önerilen mimari/kod, bağımsız repo veya test kanıtı olmadan uygulanmış sayılmaz.
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Güncel Harici Kaynak Durumu
+
+- Doğrulanmış harici kaynak sayısı: 0.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

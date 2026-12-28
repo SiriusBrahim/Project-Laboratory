@@ -1,27 +1,33 @@
-# Matematik İşlem Bulmacası — Birleşik Zaman Çizelgesi ve Kararlar
+# Dört İşlem Bulmaca Oyunu — Birleşik Zaman Çizelgesi ve Kararlar
 
-## Zaman çizelgesi
+Bu dosya yalnızca `ham_sohbetler/` kaynaklarıyla doğrulanabilen kullanıcı taleplerini kaydeder.
 
-| Tarih | Kaynak | Sohbet referansı | Somut talep / çalışma |
+## Birleşik ilerleme zaman çizelgesi
+
+| Tarih | Kaynak | Sohbet dosyası | Somut talep / çalışma |
 |---|---|---|---|
-| 2025-03-13 | ChatGPT | `chatgpt_2025-03-13_matematik-bulmaca-tasar-m.md` | Puanlama, hata yönetimi ve ilerleme kuralları olan mobil dört işlem bulmacası için oyun istemi/gereksinimleri oluşturulması. |
+| 2025-03-13 | ChatGPT | `ham_sohbetler/chatgpt_2025-03-13_matematik-bulmaca-tasar-m.md` | Puan, hata yönetimi ve ilerleme kuralları olan mobil dört işlem bulmacası istemi. |
 
-## Kullanıcı gereksinimi ve durum
+## Kullanıcı kararları
 
-- Puan, zorluk, kilitleme, renk ve ilerleme kuralları kaynak sohbette tarif edilmiştir.
-- Çok haneli yanıtın ilk hanede yanlış sayılması kullanıcı tarafından sorun olarak belirtilmiştir.
-- Kaynak sohbet oyun fikrini/istemini tanımlar; uygulamanın kodlandığını veya test edildiğini kanıtlamaz.
+- Kullanıcının belirttiği puan, zorluk, kilitleme, renk ve ilerleme kuralları fikrin gereksinimleridir.
+- Sohbet oyun istemi hazırlama isteğidir; uygulama yapılmış değildir.
 
-## Açık sorular
+## Açık sorular / kaynak sınırlamaları
 
-- Bulmaca üretim algoritması, işlem önceliği ve sayı aralıkları.
-- Oturum akışı, erişilebilirlik ve çok haneli girişin doğrulama davranışı.
-- Platform ve prototip durumu.
+- Bulmaca üretimi, işlem önceliği, sayı aralığı, oturum akışı ve erişilebilirlik belirtilmemiştir.
+- İki haneli yanıtın ilk hanede yanlış sayılması sorun olarak belirtilmiş, teknik çözüm tasarlanmamıştır.
+- Platform/prototip yoktur.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Eşleştirme notu
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-ZIP'teki `dort-islem-bulmaca-oyunu` klasörü, mevcut `Matematik İşlem Bulmacası` projesiyle aynı kaynak fikrine karşılık geldiği için ikinci proje klasörü açılmamıştır.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
 
-## Kaynak sınırı
+## Dış Kaynaklar ve Kanıtlar
 
-Sohbet dosya adı ZIP içindeki kaynak kaydına referanstır. Ham sohbet transkripti GitHub'a yüklenmemiştir.
+- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
+- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
+- Bu proje için doğrulanmış dış kaynak dosyası bulunmadı.

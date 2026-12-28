@@ -1,13 +1,24 @@
-# Proje Geçmişi
+# Mobil Lades / Kelime Oyunu Fikirleri — Proje geçmişi
 
-## 19.03.2026 — Geleneksel ladesin mobil oyun fikrine dönüşmesi
-Kullanıcı gerçek ladesin temel kuralını anlattı: bir taraf diğerine bir şey aldırmaya çalışır; alan kişi “aklımda” demezse karşı taraf “lades” diyerek puan alır; genellikle üç lades kazandırır.
+## Ham sohbet kayıtları
+- 2026-03-19 — Gemini, 15:44–15:53Z: Lades fikri ve dijital seçenekler; `2026-03-19_oyuncu-lades-oyun.md`.
+- 2026-03-19 — ChatGPT, 15:41–15:54Z: asenkron, gerçek dünya, bluff ve hibrit öneri; `chatgpt_2026-03-19_mobil-lades-oyunu-tasar-m.md`.
+- 2026-04-09 — Gemini, 10:19–10:36Z: kelime-kare ve dallanan yol; `2026-03-19_oyuncu-lades-oyun.md`.
+Fikir kayıtlarıdır; ürün/test/yayın kanıtı değildir.
 
-## Model alternatifleri
-Asistan gerçek zamanlı eşzamanlı masa, asenkron/sıralı oyun ve AI/bot rakip seçeneklerini sundu; ardından asenkron ağırlıklı hibrit bir model önerdi.
+## Kaynak sınırı
+Asistan önerileri kullanıcı tarafından kabul edilmiş veya uygulanmış sayılmaz.
 
-## LADES: Shadow Trap konsepti
-Gizli tuzaklar, boş/fake aksiyonlar, hediye/mesaj/bildirim/link/sanal obje etkileşimleri, blöf ve mini oyunlar önerildi. 24–48 saatlik oturum önerisi de asistan tasarımıdır; kullanıcı tarafından kesinleştirilmiş kural değildir.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-## Kaynak
-conversation_id: 69bc18ce-04e4-8330-8123-02a8b315960a (19.03.2026).
+- Ham sohbet kaynakları: Gemini `1`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

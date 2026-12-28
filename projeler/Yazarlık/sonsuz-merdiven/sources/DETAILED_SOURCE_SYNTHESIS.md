@@ -1,39 +1,29 @@
-# Ayrıntılı Kaynak Sentezi — Sonsuz Merdiven
+# 13 Bulut Hikâyesi - Ayrıntılı Kaynak Sentezi
 
-## Kaynak ve kapsam
-- 2026-03-20 — “Sonsuz Merdiven” — `69bd9a47-7934-8331-9c91-4eae0c853071`.
-- Kaynak metni: [2026-03-20-kaynak-sohbet.md](2026-03-20-kaynak-sohbet.md).
-- Tek sohbetlik kısa fikir tartışmasıdır. Bu sentez ham transkript değildir; kaynak metinde bulunmayan hikâye ayrıntıları eklenmemiştir.
+## Kaynak kapsamı
 
-## Kullanıcının sunduğu senaryo
-Karakter, başı ve sonu görünmeyen çok yüksek bir merdivende uyanır. İçgüdüsel olarak aşağı inmeyi dener; merdivenin başlangıcını göremez. Ardından yukarı tırmanmayı dener; bu kez de son görünmez. Süreç uzadıkça yorulur ve elleri acımaya başlar. Kullanıcının sorusu, karakterin bu durumdan kurtulmak için ne yapacağıdır.
+- Bu sentezin kaynağı: 2 ham sohbet dosyası.
+- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
 
-## Asistanın yorum ve önerileri
-Asistan merdiveni fiziksel bir engelden çok zihinsel/algısal bir tuzak olarak yorumlamıştır. Hareketin kendisinin döngünün parçası olabileceğini öne sürmüş; durmak, merdivende oturmak, geri geri yürümek, gözleri kapatmak, yön kavramını sorgulamak veya çıkış arayışını bırakmak gibi seçenekler sunmuştur.
+## Kaynaklanan kullanıcı taleplerinden örnekler
 
-Bunlar asistanın felsefi yorum ve olası çözüm önerileridir. Kullanıcı tarafından seçilmiş bir olay örgüsü, karakter davranışı veya final olarak kabul edilmemelidir. Özellikle boşluğa atlama önerisi de yalnızca asistanın fikir listesindedir; kullanıcı kararı değildir.
+- 13 Bulut 2. Bölüm adlı Gemini Canvas oluşturuldu
+- Hikayeyi düzenleyip devam eder misin?
 
-## Tematik potansiyel
-Kaynak fikrin doğrudan taşıdığı temalar:
-- Sonsuzluk ve yönsüzlük.
-- Fiziksel çaba ile sonuç alamama.
-- Yorgunluk ve bedensel sınır.
-- Alışılmış çözüm yöntemlerinin işe yaramaması.
-- Çıkış arayışı ve kuralları sorgulama.
+## Belirsizlikler
 
-“Algı döngüsü”, “kabullenme paradoksu” ve “kuralları bozarak çıkış” ise asistanın yorumlayıcı çerçevesidir.
+- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
+- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Kullanıcı kararı ve belirsizlik
-**Doğrudan kullanıcı girdisi:** sonsuz görünen merdiven, yukarı/aşağı hareketin sonuç vermemesi, yorulma ve ellerin acıması; karakterin nasıl kurtulacağına ilişkin açık uçlu yaratıcı soru.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-**Henüz belirlenmeyenler:** bunun kısa hikâye mi kısa film mi olacağı, karakterin kimliği/geçmişi, mekânın fiziksel mi metafizik mi olduğu, merdivenin kuralları, anlatıcı, kırılma anı ve final.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
 
-## Güncel durum
-Proje erken fikir aşamasındadır. Tamamlanmış öykü, sahne planı, karakter dosyası veya onaylanmış final yoktur. Kaynak sohbet tek mesajlık kullanıcı senaryosu ve asistanın düşünsel yanıtını içerir.
+## Güncel Harici Kaynak Durumu
 
-## Devralma önceliği
-1. Önce kullanıcının istediği biçimi (kısa hikâye/kısa film vb.) netleştir.
-2. Merdivenin gerçekliği ve kuralları hakkında seçenekler geliştir; kullanıcı seçmeden kanonlaştırma.
-3. Karakterin amacı, geçmişi ve uyanma anının bağlamını oluştur.
-4. Yukarı/aşağı dışında denenecek eylemleri ve sonuçlarını tutarlı biçimde tasarla.
-5. Kırılma anı ve finali kullanıcıyla birlikte belirle.
+- Doğrulanmış harici kaynak sayısı: 0.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

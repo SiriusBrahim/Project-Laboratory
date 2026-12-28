@@ -1,27 +1,25 @@
-# At Yarışı Analiz Programı — Sonraki Adımlar
+# At Yarışı Analiz Programı - Sonraki Adımlar
 
-## P0 — Canlı tahmin kapsamı hatası
-1. Günün meeting/race listesini veri kaynağından çek; 7 hipodrom ve tüm koşuların race_id envanterini kaydet.
-2. Her race_id için prediction row count ve at entry count ölç.
-3. Global LIMIT/ORDER BY veya yanlış DISTINCT kullanımını kaldır; `ROW_NUMBER() OVER (PARTITION BY race_id ORDER BY model_prob DESC)` benzeri yarış bazlı seçim uygula.
-4. Sürpriz seçimini de her race_id içinde value/surprise score'a göre yap.
-5. API response cardinality test et: tahmin sayısı = kapsanan koşu sayısı; her koşuda seçilen at gerçekten o koşunun entry'si olmalı.
-6. 7 hipodrom × 8+ koşu senaryosu için regression test ekle.
+## Arşivden çıkan teyit ihtiyaçları
 
-## P1 — Veri kalitesi
-- Dead heat ile duplicate kayıtları ayır.
-- Eksik finish_position kayıtlarını FINISHED/DNF/SCRATCHED/DNS/CANCELLED gibi statülere ayır.
-- Hipodrom, yarış, at ve entry kimliklerinin tekilleştirilmesini doğrula.
-- CSV rapor biçimini gerçek dosyayla incele; parser test fixture'ları oluştur ve normalize SQL şemasını gerçek alanlara göre kesinleştir.
+1. Son CSV örneğini ve varsa veritabanı/kodun güncel sürümünü sağlayıp, sohbet sonunda önerilen şemanın gerçek kolonlarla eşleşip eşleşmediğini denetle.
+2. Nihai veri kaynağını ve veri toplama yöntemini belirle; konuşmada birden fazla kaynak ve yaklaşım denenmiş, tek bir çalışan çözüm kanıtlanmamıştır.
+3. Kapsamı netleştir: tarih aralığı, hipodrom/koşu kapsaması ve tahmin başına çıktı biçimi. Kullanıcının son raporu, beklenen çoklu koşu çıktısının eksik olduğunu gösterir.
+4. Veri güncelleme, geçmiş performans özellikleri ve yarış-içi kıyasın gerçekten uygulandığını mevcut kod/veriyle doğrula.
+5. Tahmin değerlendirmesini ve veri sızıntısı denetimini gerçek, tekrar üretilebilir testlerle teyit et; sohbet içindeki metrikler bağımsız kanıt değildir.
 
-## P2 — Model güvenilirliği
-- Feature snapshot zamanını yarış start zamanından önceye sabitle.
-- Sonuç alanlarının feature'a sızmasını engelleyen leakage testleri yaz.
-- Rolling/relative/tempo coverage raporlarını yarış ve at bazında üret.
-- Zaman bazlı backtest, calibration, ranking metrics ve çoklu gün testleri yap.
+Bunlar arşivdeki belirsizlikleri kapatmak için kontrol noktalarıdır; tamamlanmış görev veya taahhüt değildir.
 
-## Kabul ölçütleri
-- Her günün her koşusu için ayrı tahmin ve sürpriz çıktısı.
-- Kaynakta bulunan tüm yarışların ve atların kapsam raporu.
-- Leakage-free snapshot ve zaman bazlı out-of-sample performans.
-- CSV tabanlı SQL şemasının gerçek dosya üzerinde parser ve integrity testlerinden geçmesi.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `0`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

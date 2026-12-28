@@ -1,6 +1,17 @@
-# İlham Uygulaması — Proje Geçmişi
+# İlham Uygulaması - Proje Geçmişi
 
-- **2026-10-11 17:48Z:** Kullanıcı GitHub'daki `6yildiz9-maker/ilham` uygulamasının incelenmesini istedi. İlk erişim denemesi başarılı olmadı.
-- **2026-10-11 20:23Z:** Kullanıcı yerel uygulama dosyasını sağladı ve değerlendirme istedi. Gemini yanıtı uygulama yapısı ve olası performans/UX iyileştirmeleri hakkında rapor verdi.
+## Sohbet kronolojisi
 
-Tek kaynak Gemini sohbetidir; mevcut kodun güncel hali doğrulanmış değildir.
+- 2026-10-11 - 2026-10-11_github-ilham-buyuk.md - 2 mesaj
+
+## Kaynak sınırı
+
+Bu kronoloji ham sohbet dosyalarının tarih ve mesaj metadata'sına dayanır.
+Bir konuşmada geçen bildirimler güncel canlı sistem durumu olarak kabul edilmemelidir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

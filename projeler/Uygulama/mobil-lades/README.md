@@ -1,21 +1,20 @@
-# Mobil Lades Oyunu
+# Mobil Lades / Kelime Oyunu Fikirleri
 
-Geleneksel ladesin dalgınlık, psikolojik pusu, blöf ve sosyal etkileşim mekaniklerini iki oyunculu mobil oyuna dönüştürme konsepti.
+Bu arşiv 2026-03-19 tarihli Lades mobil oyunu tasarımı ile 2026-04-09 tarihli Dekalog-esinli kelime-kare fikrini içerir. Nisan fikri yeni oyun fikri olarak sunulmuş; ham kayıtlar ikisinin aynı ürün olduğunu doğrulamıyor.
 
-## Temel oyun döngüsü
-Bir oyuncu diğerini bir etkileşime yönlendirir. Rakip, geçerli etkileşimde “AKLIMDA” demeyi unutursa karşı taraf “LADES” iddiası kazanır. Kaynakta geleneksel oyunun kazanma eşiği genellikle üç lades olarak belirtilmiştir.
+## Kapsam
+Bu notlar ham konuşmalara dayanır. Öneriler karar sayılmaz; kod, test ve canlı sistem durumu bağımsız olarak doğrulanmamıştır.
 
-## Önerilen model
-Asenkron oyun ana omurga; gerçek zamanlı mikro anlar ve mini oyunlar destekleyici olabilir. “LADES: Shadow Trap” asistanın önerdiği geçici addır; kesin ürün adı değildir.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-## Belgeler
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
-- [Proje geçmişi](PROJECT_HISTORY.md) · [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
+- Ham sohbet kaynakları: Gemini `1`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Durum
-19.03.2026 tarihli konsept sohbeti. Backend, mobil uygulama, hile önleme veya test kanıtı yoktur.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## Gemini + ChatGPT dışa aktarımı
-- Kaynak sohbet: **2** (Gemini 1, ChatGPT 1); **9 mesaj**.
-- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
-- Lades mobil oyunu ile Nisan 2026'da konuşulan Dekalog-esinli kelime-kare fikri aynı ürün olarak doğrulanmamıştır.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

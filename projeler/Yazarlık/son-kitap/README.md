@@ -1,16 +1,37 @@
-# Son Kitap
+# Kitap Metinleri İçin Anlamsal Kataloglama / Kitap Yayıncılığı / Kitap Yayınlama / Sarı romanı
 
-2087 yılında kitapların yasaklandığı ve bilginin zihinlere doğrudan aktarıldığı distopik kısa hikâye taslağı. Mira, Merkezi Bilgi Dağıtım Sistemi'nde gizli dijital kitap arşivini keşfeder; yakalanır ve zihni temizlenir, fakat sakladığı veri diski geleceğe umut bırakır. Tek kaynak sohbet; son metin doğrulanmadı.
+- Kategori: Yazarlik
+- Depo durumu: Mevcut
+- Ham sohbet sayısı: 4
 
-## Belgeler
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
-- [Proje geçmişi](PROJECT_HISTORY.md)
-- [Güncel durum](CURRENT_STATUS.md)
-- [Kararlar](DECISIONS.md)
-- [Sonraki adımlar](NEXT_STEPS.md)
-- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+## Kapsam
 
-## Gemini + ChatGPT dışa aktarımı
-- Kaynak sohbet: **6** (Gemini 4, ChatGPT 2); **95 mesaj**.
-- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
-- Kaynak gruplaması Sarı romanı, Google Books yayınlama ve kitap parçaları arşivleme sohbetlerini de içerir; bunların 2087/Mira hikâyesiyle aynı eser olduğu doğrulanmamıştır.
+Bu klasör, Gemini sohbet geçmişinde Kitap Metinleri İçin Anlamsal Kataloglama / Kitap Yayıncılığı / Kitap Yayınlama / Sarı romanı bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
+
+## Sonuçların kapsam sınırı
+
+- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
+- Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
+- Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
+
+## Arşiv belgeleri
+
+- Mevcut durum: CURRENT_STATUS.md
+- Kararlar: DECISIONS.md
+- Sonraki adımlar: NEXT_STEPS.md
+- Proje geçmişi: PROJECT_HISTORY.md
+- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `4`, ChatGPT `2`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

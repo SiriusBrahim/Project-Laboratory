@@ -1,22 +1,16 @@
-# Proje Geçmişi
+# Dört İşlem Bulmaca Oyunu — Proje Geçmişi
 
-## 23.12.2026 — İlk gereksinim tanımı
-Kullanıcı, dört temel işlemi kullanan kutucuk doldurma matematik bulmacası fikrini ve temel oyun gereksinimlerini belirtti.
+## Sohbet kronolojisi
 
-Kullanıcı gereksinimleri:
-- Toplama, çıkarma, çarpma, bölme.
-- Kolay, orta ve zor zorlukları.
-- Doğru/yanlış puanları sırasıyla ±1, ±2 ve ±3.
-- Doğru kutucuk yeşil, yanlış kutucuk kırmızı.
-- Yanlış cevapta doğru sonucun gösterilmesi.
-- Her cevaplanan kutucuğun, doğru veya yanlış olmasına bakılmaksızın kilitlenmesi.
-- Çok haneli cevap girilirken ilk rakamın otomatik yanlış sayılmaması; giriş tamamlanınca kontrol edilmesi.
-- Acemi, Usta ve Efsane adlı üç kademe; her birinde 10 alt seviye.
-- Acemi'de 5, Usta'da 10, Efsane'de 25 doğru cevapta alt seviye ilerlemesi.
-- Doğru/yanlış animasyonları ve responsive tasarım.
+- 2025-03-13 — `ham_sohbetler/chatgpt_2025-03-13_matematik-bulmaca-tasar-m.md` — 2 mesaj (ChatGPT): Puan, hata yönetimi ve ilerleme kuralları olan mobil dört işlem bulmacası istemi.
 
-## Aynı görüşmede — Tasarım promptu
-Asistan, gereksinimleri tek bir oyun tasarım promptunda birleştirdi. Kaynak rapor, promptun bazı teknik ayrıntıları açık bırakmış olabileceğini belirtiyor. Çalışan uygulama veya kod üretilmiş değil.
+## Kaynak sınırı
 
-## Geliştirme durumu
-Bu kaynak görüşmede kodlama, prototip, test, yayınlama veya harici depo bağlantısı bulunmuyor. Ayrıntılı kaynak kayıt sources/2026-12-23-kaynak-sohbet-arsivi.md dosyasındadır.
+Tarih ve mesaj sayıları ham sohbet frontmatter'ından alınmıştır; konuşmadaki tamamlanma iddiaları bağımsız doğrulama değildir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

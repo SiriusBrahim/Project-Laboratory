@@ -1,37 +1,26 @@
-# AI Yazar Stüdyosu — Sonraki Adımlar
+# AI Yazar Uygulaması / AI Yazar ve Anlatı Mimarisi Uygulaması / Dilekçe Stüdyosu AI / Kişisel Sohbet Botu / Kodlama İçin Yapay Zekâ Tarayıcısı / Literary OS - AI Yazar Stüdyosu / Ollama ve Yerel Yapay Zekâ - Sonraki Adımlar
 
-## 1. Güncel kaynak ağacını sabitle
-- ai-yazar-unified deposunun güncel ana dalını, teknoloji yığınını ve giriş noktalarını doğrula.
-- Eski HTML/React/Electron/Kotlin prototiplerini güncel PyQt6 çalışma ağacından ayır; yalnızca seçilen özellikleri taşı.
-- Kodda gömülü API anahtarlarını tara; geçerli olabilecek anahtarları iptal/yenile.
+## Belge öncelikleri
 
-## 2. Veri modelini ve iskeleti doğrula
-- Proje, fixture, plan, subplan, revision, output, provider config ve history varlıklarının şemasını netleştir.
-- JSON/JSONL autosave, atomik yazma, undo/redo ve crash recovery testlerini tanımla.
-- 01 Taslak, 02 Proje DNA, 03 Karakterler, 04 Dünya/Mekân için mevcut iskeleti doğrula; 05–09 fixture adlarını tahmin etmeden kaynak dosyadan tamamla.
-
-## 3. Pipeline
-- Her fixture için input → plan → generation → revision(s) → output(s) akışını kur.
-- Alt plan-output eşleştirmesi ve ana plan seçimini kalıcılaştır.
-- Sonraki fixture'a tekil/toplu aktarım ve manuel refresh davranışını test et.
-- Kullanıcının seçmediği AI önerilerini otomatik olarak kanonik proje verisine yazma.
-
-## 4. AI yönlendirme
-- Sağlayıcı/model ayarlarını fixture bazında tanımla.
-- Hızlı görevler ve uzun metin görevleri için farklı yönlendirme politikaları kur.
-- Timeout, rate-limit, kota, retry, fallback ve sağlayıcı hata raporlamasını test et.
-
-## 5. TTS ve yayınlanabilir çıktı
-- Voice Passport veri sözleşmesini tasarla; TTS entegrasyonunu kullanıcı istediği son aşamaya bırak.
-- Dışa aktarma, belge sürümü ve yayın öncesi doğrulama akışını ayrıca tanımla.
+1. İlgili ham sohbetlerdeki somut görevleri kaynak bazında doğrula.
+2. Proje için yeni kararları ayrı bir kayıtla belgele.
+3. Tamamlanmış üretim, test ve dağıtım kanıtlarını kaynaklarla eşleştir.
 
 ## Kabul ölçütü
-Her fixture için veri kaybı olmadan autosave/undo, tekrarlanabilir AI üretimi, plan-output eşleştirmesi ve kontrollü aktarım kanıtlanmadan fixture tamamlandı sayılmamalıdır.
 
-## Voice Passport — ek gereksinim
+- Yeni adım yalnızca sohbet geçmişi veya bağımsız doğrulanmış kanıtla desteklenmelidir.
+- Riskler ve bilinmeyenler açıkça bırakılmalıdır.
 
-- Karakter/ses fikstürü ve üretilen ses çıktısı arasında kalıcı Voice Passport bağlantısı kur.
-- En az `voice_provider_id`, `voice_id` veya seed hash'i ve SSML/prosody ayarlarını sürümlü metadata olarak sakla.
-- Aynı karakter yeniden seslendirildiğinde aynı ses kimliği ve prosody konfigürasyonunun kullanılmasını test et.
-- Sağlayıcı veya model değiştiğinde eski ses pasaportunu sessizce ezme; yeni sürüm oluştur ve değişikliği görünür kıl.
-- Bu alanların UI, JSON/JSONL şeması ve export/import akışındaki uygulanma durumu henüz doğrulanmadı.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `23`, ChatGPT `7`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **4**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

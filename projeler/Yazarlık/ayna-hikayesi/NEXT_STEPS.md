@@ -1,12 +1,16 @@
-# Ayna Hikâyesi — Sonraki Adımlar
+# Ayna Hikâyesi — Teyit gerekenler
 
-1. Adamın kim olduğunu belirle: belirli bir insan mı, temsili insan mı, yoksa okurun yerine geçen adsız bir bilinç mi?
-2. Tanrı'nın aynada görünme biçimini ve “yansıma” metaforunun sınırlarını tanımla.
-3. Hikâyenin ana dramatik sorusunu seç: özgür irade, kötülük problemi, yaratılış amacı, ilahi bilgi veya insanın sorumluluğu.
-4. Adam ile Tanrı arasında 8–12 ana soru/karşı soru belirle; her diyalog sahnesi önceki cevabı zorlamalı ve yeni bir çatışma doğurmalı.
-5. Melekleri ve şeytanı dahil etme kararını, ana diyalogda yeni bir perspektif/çatışma yaratıp yaratmadıklarına göre ver.
-6. Ayna'nın neyi gösterebildiği ve neyi gösteremediği için tutarlı kurallar yaz.
-7. Üç perde veya bölüm planını çıkar; fikir tartışmasını sahne hedefleri, gerilim ve karakter dönüşümüyle dramatize et.
-8. Finali seçmeden önce en az iki alternatifin tematik sonuçlarını karşılaştır.
+Aşağıdakiler öneridir; tamamlanmış iş veya kullanıcı taahhüdü değildir.
 
-**Kabul ölçütü:** Önce karakterlerin iddiaları ve karşı iddiaları tutarlı bir tartışma mimarisine oturmalı; final bundan sonra seçilmelidir.
+1. Hangi kaynak fikirlerinin Ayna Hikâyesi’nin kanonuna gireceğini seç.
+2. Yaratılış ve simülasyon tartışmalarını kurgu kararıyla gerçek iddialardan ayır.
+3. Özgürlük/sorumluluk metinlerinin diyalog ya da anlatı biçimine dönüşüp dönüşmeyeceğini belirle.
+
+- Yeni kararlar alınırsa tarih ve ham kaynakla kaydedilmelidir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

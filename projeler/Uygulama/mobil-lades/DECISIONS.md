@@ -1,17 +1,24 @@
-# Kararlar ve Tasarım İlkeleri
+# Mobil Lades / Kelime Oyunu Fikirleri — Kararlar
 
-## Kullanıcı tarafından belirtilen çekirdek kural
-- Bir oyuncu diğerine bir şey aldırmaya çalışır.
-- Alan kişi “AKLIMDA” demezse karşı taraf “LADES” diyerek puan kazanır.
-- Geleneksel oyunda çoğunlukla üç lades kazanma eşiği vardır.
+## Kullanıcının belirttiği noktalar
+- Lades’in ödüllü, iki kişilik ve genellikle üç ladesle kazanılan fiziksel kuralını mobilde ele almak istedi (2026-03-19; `2026-03-19_oyuncu-lades-oyun.md`). Bu dijital kural olarak teyit edilmedi.
+- İki öneriyi birleştiren yeni öneri istedi (2026-03-19; `chatgpt_2026-03-19_mobil-lades-oyunu-tasar-m.md`), belirli modeli seçmedi.
+- 2D gridde ipuçlarıyla çözülen, önceki kelimeden dallanan kelime yolu tarif etti (2026-04-09; `2026-03-19_oyuncu-lades-oyun.md`).
+## Asistan önerileri
+Asenkron tuzak/MVP, sosyal bluff, QR, rütbe ve zaman aşımı önerileri kabul edilmiş karar değil. Klavye/karışık harf sorusu açık kaldı.
+## Gözden Geçirilmesi Gereken Eski Kararlar
+Önceki seçilmiş kararın sonraki ilgili tasarımda sessizce terk edildiğini gösteren kanıt yok.
 
-## Asistanın oyun tasarımı önerileri
-- Asenkron ilerleyiş ana model olabilir; gerçek zamanlı mikro anlar destekleyici kalabilir.
-- Gizli tuzak ve fake aksiyonlar; hediye, mesaj, link, popup ve sanal nesnelerle kurulabilir.
-- AKLIMDA eylemi kolay erişilebilir olmalı.
-- Olaylar zaman damgalı kanıtla kaydedilmeli; itiraz mekanizması olmalı.
-- “LADES: Shadow Trap” geçici konsept adıdır; onaylı marka değildir.
-- 24–48 saat tur süresi ve gerçek ödül/para yalnızca öneri/fikir düzeyindedir.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-## Açık kararlar
-MVP modu, tur süresi, tuzak geçerlilik penceresi, kanıt/itiraz standardı, arkadaş/rastgele eşleşme, AI rakip, ödül ekonomisi ve çevrimdışı davranış.
+- Ham sohbet kaynakları: Gemini `1`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

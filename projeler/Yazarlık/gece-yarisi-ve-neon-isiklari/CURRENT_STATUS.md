@@ -1,36 +1,29 @@
-# Güncel Durum — Gece Yarısı ve Neon Işıkları
+# Mevcut Durum
 
-**Durum:** Yaklaşık 1000 kelime hedefiyle hazırlanmış ilk tamamlanmış kısa hikâye taslağı mevcut; nihai eser onayı ve edebî revizyon bekliyor.
+Modern Talking şarkılarından ilham alan aşk hikâyesi; kullanıcı sonradan Elias–Lara–Louie aşk üçgeni, 1986 diskotek gecesi ve tek parça finali olan yaklaşık 1000 kelimelik öykü istedi.
 
-## Kullanıcının belirlediği çerçeve
-- Kısa hikâye / romantik dram.
-- 1986 yılında, tek bir gece içinde geçiş.
-- Ana mekân 1980'ler atmosferinde bir diskotek; tek mekân ilkesi.
-- Elias, Lara ve Louie karakterleri.
-- Cheri Cheri Lady romantik özlem ve idealize edilmiş aşkı; Brother Louie rekabet ve kıskançlık çatışmasını besler.
-- Aşk üçgeni, arkadaşlık gerilimi ve sahiplenme/özgürlük teması.
-- Lara'nın bağımsız iradesi korunmalıdır.
+## Kullanıcı kaynağında
+- - 2025-12-26 19:18: “Cheri Cheri Lady”den aşk öyküsü, “Brother Louie”den de esinlenme; gece/kulüp, tek mekân ve tek zaman, zamansız paragraflar olasılığı.
+- - 19:21: Kullanıcının paylaştığı taslakta Elias’ın Lara’ya ilgisi, Louie’nin araya girişi ve Lara’nın kimsenin mülkü olmayı reddetmesi var.
+- - 19:22–19:24: Duyusal katman, donmuş kareler, aynalar/yansımalar, 1986, yağmur/neon, kaset ve “Gece Yarısı ve Neon Işıkları” taslak başlığı.
+- - 19:26: Tek parça, finali olan yaklaşık 1000 kelime ve Elias–Lara–Louie aşk üçgeni talebi.
+## Asistan taslağı/onay sınırı
+- - Asistan Elias’ın anlatıcı olmasını, müzikte gerilim kırılmasını, Lara’nın özne kalmasını ve dış alanın mekân sınırının netleştirilmesini önerdi.
+- - Asistan yüzleşme sahnesi ve yaklaşık 1000 kelimelik tamamlanmış öykü taslağı verdi. Bu taslaklardaki sahne/son ayrıntıları kullanıcı onaylı nihai kanon sayılmaz.
+- - Kullanıcının bir taslağında karakterler kulüpten dışarıya çıkar; asistan bunun tek mekân sınırını gevşettiğini belirtti. Son metin de kulüp kapısı/arka alan ve dışarı geçişleri arasında kesin sınır tanımlamıyor.
+## Sonuç
+Bir öykü taslağı var; son kullanıcı kabulü veya nihai eser durumu **belirtilmemiştir**. Yalnızca ChatGPT kaynağı `chatgpt_2025-12-26_cheri-cheri-lady-roman.md` (2025-12-26) incelendi; Gemini sohbeti yok. Ham transkript değiştirilmemiştir.
 
-## Mevcut yaratıcı materyal
-Kaynak sohbet arşivinde ilk fikir, karakter rolleri, sahne taslakları, atmosfer önerileri, yüzleşme sahnesi ve ilk tamamlanmış öykü metni bulunur. İlk taslak kaynak arşivin EK A bölümünde korunmuştur.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-## Yapısal çelişki
-İlk sahne taslağı ve tamamlanmış öyküde karakterler diskotekten dışarı çıkarak yağmurlu alanda karşılaşır. Bu, kullanıcının belirlediği tek mekân ilkesiyle çelişir. En katı mekân kuralı uygulanacaksa yüzleşme diskoteğin içinde, örneğin arka kapının iç tarafında gerçekleşmelidir; dışarıdaki yağmur kapıdan görülen veya duyulan atmosfer olarak kalabilir.
+- Ham sohbet kaynakları: Gemini `0`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Açık yaratıcı kararlar
-- Anlatıcı ve bakış açısı.
-- Elias, Lara ve Louie'nin yaşları, geçmişleri ve ilişki dinamikleri.
-- Louie'nin motivasyonu ve Lara'nın ona karşı hisleri.
-- Lara'nın bağımsızlığını finalden önce gösteren eylemleri.
-- Finalin mevcut taslaktaki biçiminin korunup korunmayacağı.
-- 1986 diskotek kültürü ve kullanılan şarkıların dönemsel uygunluğu.
-- İlk taslağın gerçek kelime sayısı.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## Asistan önerileri ve taslak ayrımı
-Elias'ın birinci tekil anlatıcı olması, güvenilmez anlatıcı, ayna motifleri ve bazı diyalog/aforizmalar öneri veya ilk taslak materyalidir; nihai kullanıcı kararı sayılmaz. Lara'nın kendi iradesiyle hareket etmesi ise kaynakta güçlü bir kullanıcı tercihi olarak belirtilmiştir.
-
-## Kanıt sınırı
-Kaynak sohbet arşivi ve ilk öykü taslağı mevcuttur. Bağımsız 1986 tarihsel araştırması, şarkı yayın kronolojisi doğrulaması veya nihai edebî metin onayı bu arşiv çalışmasında yapılmamıştır.
-
-## Arşiv güncelleme notu
-2026-12-24 tarihinde mevcut kaynak arşiviyle karşılaştırılarak durum özeti yenilenmiştir. Kaynak öykü metni değiştirilmemiştir.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

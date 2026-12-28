@@ -1,20 +1,25 @@
-# Mobil Testmatik
+# testmatik
 
-Android odaklı, seviye profiline göre sınav veya ders bazlı soru bankaları sunan; deneme ve sınav modları bulunan kişisel sınav hazırlık uygulaması.
+## Durum
 
-- İlk girişte seviye profili.
-- KPSS/LGS gibi sınav veya Matematik/Türkçe/Edebiyat gibi ders bazlı banka seçimi.
-- Deneme: süre ve soru sayısı sınırı yok.
-- Sınav: tanımlı süre ve soru sayısı.
-- Ek taslakta sayısal/sözel soru çözüm ekranı, çizim alanı ve Kotlin/Compose + Room önerileri bulunur.
+- Bu, ham sohbetlerden oluşturulan Uygulama proje kaydıdır.
+- Gemini sohbet sayısı: 0
+- ChatGPT sohbet sayısı: 1
 
-## Belgeler
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
-- [Geçmiş](PROJECT_HISTORY.md) · [Durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md) · [Kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+## Belirtilmemiş / Açık Sorular
 
-Durum: konsept/tasarım. Repo, APK, build veya test doğrulanmadı.
+- Netleştirilmemiş mimari, kapsam ve sonraki adımlar ham kayıtlara göre doğrulanmalıdır.
 
-## Gemini + ChatGPT dışa aktarımı
-- Kaynak sohbet: **1** (Gemini 0, ChatGPT 1); **6 mesaj**.
-- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
-- Tek kaynak sohbet, seviye profili, sınav/ders bazlı soru bankası ve deneme/sınav modlarını tanımlar; asistanın önerdiği ek modlar kesin kullanıcı kararı değildir.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `0`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

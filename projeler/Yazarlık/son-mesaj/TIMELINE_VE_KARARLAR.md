@@ -1,19 +1,38 @@
-# Son Mesaj — Birleşik Zaman Çizelgesi ve Karar Takibi
+---
+kaynaklar: "Gemini ve ChatGPT"
+proje: "son-mesaj"
+guncelleme_tarihi: "2026-12-24"
+---
 
-## Zaman çizelgesi
+# son-mesaj - Birleşik Zaman Çizelgesi ve Karar Takibi
 
-| Tarih | Kaynak | Sohbet referansı | Somut konu / çalışma |
+Bu dosya yalnızca `ham_sohbetler/` altındaki Gemini ve ChatGPT ham sohbet metinlerinden ve bağlantılı eşleme kanıtlarından üretilmiştir.
+
+## 1. Birleşik İlerleme Zaman Çizelgesi
+
+| Tarih | Kaynak | Sohbet Dosyası | Somut adım / karar |
 |---|---|---|---|
-| 2026-10-17 | ChatGPT | `chatgpt_2026-10-17_son-mesaj-roman.md` | 30 saniyelik kısa video senaryosu: 03.13'te gelen “Ben sensin. Sakın kapıyı açma.” mesajı, gelecekten gelen uyarılar ve kapının arkasından kendi sesini duyma. |
-| 2026-12-16 | ChatGPT | Aynı sohbetin devamındaki kaynak mesajlar | Fikrin kısa öykü/kitap taslağı olarak geliştirilmesi istendi. |
+| 2026-10-17 | ChatGPT | `chatgpt_2026-10-17_son-mesaj-roman.md` | 2026-10-17: Kullanıcı 30 saniyelik video senaryosu istedi. 2026-12-16: Fikrin kitap/hikâye taslağı olarak geliştirilmesi istendi. |
 
-## Çekirdek gerilim ve açık kararlar
+## 2. Özellik ve Karar Yaşam Döngüsü
 
-- Bilinmeyen numaradan gelen mesaj ve karakterin kendi kimliğiyle karşılaşması temel gerilim unsurudur.
-- “Teşekkürler. Artık içerideyim.” mesajı ve kapı arkasındaki siluet kaynakta yer alan final yönelimidir.
-- Ana karakterin adı/geçmişi ve olayın gerçek mekanizması (gelecek benlik, zaman çizgisi, travma/algı bozulması veya başka açıklama) kesinleşmemiştir.
-- Asistanın genişletme önerileri kullanıcı tarafından nihai kanon olarak onaylanmış sayılmaz.
+| Özellik / Karar | İlk Tarih & Kaynak | Son Durum | Durum Etiketi | Not |
+|---|---|---|---|---|
+| Belirli özellik/karar yaşam döngüsü | Belirlenemedi | Ham sohbetlerde devamlılık veya değişim kanıtı yetersiz | Durum belirlenemedi | Bu nedenle karar yaşam döngüsü etiketi atanmadı. |
 
-## Kaynak sınırı
+## 3. Çapraz Kaynak Çelişkileri
 
-Sohbet dosya adı ZIP içindeki kaynak kaydına referanstır. Ham sohbet transkripti GitHub'a yüklenmemiştir.
+- Ham sohbet dosyaları arasında doğrudan, aynı konuya ait açık bir çelişki veya kopukluk bulunamadı.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Dış Kaynaklar ve Kanıtlar
+
+- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
+- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
+- Bu proje için doğrulanmış dış kaynak dosyası bulunmadı.

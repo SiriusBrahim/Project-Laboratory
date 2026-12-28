@@ -1,8 +1,22 @@
-# İlham Uygulaması — Mevcut Durum
+# İlham Uygulaması - Mevcut Durum
 
-- **2026-10-11:** Kullanıcı GitHub deposunun incelenmesini istedi; erişim sağlanamayınca yerel dosyayı paylaştı.
-- Gemini yanıtında uygulama; Tkinter masaüstü entegrasyonu, ThreadPoolExecutor/çoklu iş parçacığı, dahili web arayüzü, PDF metin işleme ve yazarlara ilham eşleşmesi amacıyla tanımlandı.
-- Öneriler arasında kalıcı cache, dosya mtime takibi, semantik embedding, büyük PDF'lerde akışlı işleme ve headless ortam için terminal arayüzü vardı.
+## Kaynaklardan görülen durum
 
-## Doğrulama sınırı
-Bu bilgiler sohbet içindeki dosya inceleme raporudur. Bu arşiv güncellemesinde GitHub deposu veya yerel kod tekrar incelenmedi; önerilerin uygulanıp uygulanmadığı, güncel build ve test durumu bilinmiyor.
+- Sohbet arşivinde bu bağlamda 1 konuşma bulunmuştur.
+- Konuşmaların somut proje kararları ve raporlanan durumları ham sohbetlerde korunmuştur.
+
+## Öne çıkan kullanıcı taleplerinden örnekler
+
+- https://github.com/6yildiz9-maker/ilham bu uygulamamı inceler misin? neler tavsiye edersin
+
+## Belirtilmemiş / Açık soru
+
+- Güncel kod, derleme veya canlı sistem durumu bağımsız olarak doğrulanmamıştır.
+- Sohbetlerde tamamlandı olarak belirtilmeyen işler doğrulanmış tamamlanmış iş sayılmamıştır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

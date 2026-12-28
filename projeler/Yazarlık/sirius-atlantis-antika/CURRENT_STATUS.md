@@ -1,17 +1,18 @@
 # Sirius Atlantis / Sirius Antika — Mevcut Durum
 
-## Proje aşaması
-İsimlerden ve kavramsal çağrışımlardan hareketle geliştirilmiş erken roman serisi fikri. Kaynakta tamamlanmış bölüm, karakter kadrosu veya kesinleşmiş dünya dosyası yok.
+## Ham sohbetlerden doğrulananlar
 
-## Kullanıcı tarafından belirlenen çekirdek
-- 2026-07-01 tarihli **Sirius Atlantis Antika Roman** sohbetinde kullanıcı, “Sirius Atlantis” ve “Sirius Antika”yı aynı modelin/ürün ailesinin bağlantılı fakat farklı iki versiyonu gibi düşünmeyi istedi.
-- Kullanıcı bu isimlerden hareketle roman serisi oluşturma fikrini olumlu karşıladı ve konu fikrinden ziyade isimlerden yola çıkarak yazma yaklaşımını benimsedi.
+- Kullanıcının birbirine bağlı fakat ayrı Sirius Atlantis / Sirius Antika roman adları etrafındaki fikri ile kullanıcı tarafından bu kurguya bağlanan astronomy/space-themed source chats. The chats are idea/reference material, not established science or story canon.
+- Kaynak toplamı: Gemini 1, ChatGPT 8; 9 sohbet / 47 mesaj.
 
-## Asistanın kavramsal önerileri
-Antika'nın arşiv/geçmiş/köken; Atlantis'in bilgiyi dönüştüren ileri sistem/aktif zekâ olması, iki yapı arasındaki koruma-yeniden yazma çatışması ve üç kitaplık seri planı asistanın geliştirme önerileridir. Bunlar kullanıcı tarafından kesin dünya kanunu veya onaylanmış kitap planı olarak kaydedilmemelidir.
+## Belirtilmemiş / açık sorular
 
-## Açık kararlar
-Tür ve hedef okur; iki yapının gerçek doğası ve ilişkisi; karakterler; ana çatışma; dünya kuralları; kitap sayısı ve seri finali henüz kararlaştırılmadı.
+- Hangi fikirlerin nihai eser/proje kapsamına gireceği yalnızca ham sohbetlerden kesinleşmiyor.
+- Asistan önerileri kullanıcı tarafından açıkça benimsenmedikçe karar değildir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Doğrulama sınırı
-Bu güncelleme tek kaynak sohbetin mevcut sentezine dayanır. Roman metni, bölüm taslağı veya dışarıdaki proje dosyaları doğrulanmadı.
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

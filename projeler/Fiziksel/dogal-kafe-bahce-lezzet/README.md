@@ -1,37 +1,27 @@
-# Doğal Kafe / Bahçe & Lezzet
+# Havuzlu Kafe Tasarımı
 
-**Kategori:** Fiziksel Proje  
-**Durum:** Konsept ve ön yerleşim geliştirme; uygulama projesi doğrulanmış değil.  
-**Kaynak dönemi:** 3 Mayıs–23 Eylül 2026  
-**Kaynak sohbet:** 6 sohbet / 31 mesaj (Gemini 2, ChatGPT 4); ayrıca 6 sohbet görsel eki ve Library'de ilişkili 1 ayrı render dosyası.
+- Kategori: İş Fikri
+- Ham sohbet: 5 dosya (1 Gemini, 4 ChatGPT)
+- Kapsam: 1000 m² sınıfında havuz/kafe alanı için yerleşim ve görselleştirme talepleri.
 
-## Amaç
-Kırsal/yeşil çevrede, aile dostu ve rustik karakterli; standart ve premium oturma deneyimini birleştiren bir bahçe kafesi tasarlamak. Kaynak brief'te hedef kapasite 80–100 kişi olarak belirtilmiştir.
+## Kaynak sınırı
 
-## Konsept kapsamı
-- İki katlı, ahşap kaplamalı konteyner tabanlı servis/operasyon yapısı.
-- Alt katta mutfak, bar/servis, depo ve erişilebilir WC çözümü.
-- Üst katta VIP oturma ve açık teras.
-- Hasır/ahşap pergola, açık oturma alanları, süs havuzları ve yürüyüş aksı.
-- Çocuk alanı, peyzaj, aydınlatma ve altyapı.
-- Maliyet, ruhsat ve uygulama fazlarının araştırılması.
-
-## Kritik doğrulama sınırları
-- Parsel, kullanıcı tarafından 1 dönüm/1000 m² olarak tarif edilmiş; ayrıca çevre kenarları 40 m × 26 m × 11 m × 19 m olarak verilmiştir. Bu dört kenar tek başına parsel alanını ve geometrisini belirlemeye yetmez; açı/koordinat ve ölçülü kroki gerekir.
-- Kaynaklarda farklı yerleşim ve ölçü taslakları vardır. Asistan önerileri kesin kullanıcı kararı veya mühendislik onayı değildir.
-- Sohbette bir DXF dosyasının oluşturulduğu iddia edilip sandbox bağlantısı verilmiştir; dışa aktarım kaydında dosya baytları bulunmadığından DXF doğrulanmış/arsivlenmiş değildir.
-- Görsel eklerinin 2 tanesi bu çalışma ortamında erişilebilir kılındı; diğer 4 ekin ikili dosyası çözümlenemedi. Hiçbir görsel GitHub'a yüklenmiş olarak gösterilmemektedir.
+Bu klasörde konsept notları ve çizim istekleri bulunur; mimari uygulama projesi, ölçülmüş parsel, maliyet, ruhsat, mühendislik hesabı veya inşa edilmiş durum doğrulanmamıştır. Özellikle ekli görseller dışa aktarımda yalnızca referans olarak göründüğünden, plan geometrisi ve içerikleri bağımsız doğrulanamaz. Farklı tarihlerde havuzun işlevi/ölçüsü ve parsel şekli değişen taslaklar vardır; bunlar tek bir kesin projeymiş gibi birleştirilmemiştir.
 
 ## Belgeler
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
-- [Proje geçmişi](PROJECT_HISTORY.md)
-- [Mevcut durum](CURRENT_STATUS.md)
-- [Kararlar ve belirsizlikler](DECISIONS.md)
-- [Sonraki adımlar](NEXT_STEPS.md)
-- [Kaynak indeksi](sources/chatgpt-export-source-index.md)
-- [Gemini + ChatGPT birleşik kaynak referansı](sources/gemini-chatgpt-export-reference.md)
-- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [Görsel ek envanteri](sources/images/IMAGE_ASSETS_PENDING.md)
 
-## 2026-09-23 kaynak genişlemesi
-“Kafe Tasarımı” sohbeti mevcut projeye eklendi. Kullanıcı, mevcut kat planının mimari geometrisinin mutlak biçimde korunmasını; yalnızca malzeme, peyzaj ve görsel sunumun geliştirilmesini istedi. Kaynak isteminde 40 m × 26 m dikdörtgen parsel ifadesi yer alır; bu, önceki 40×26×11×19 m asimetrik parsel tanımıyla çeliştiğinden yeni ve kesin parsel kararı sayılmamıştır.
+`CURRENT_STATUS.md`, `DECISIONS.md`, `NEXT_STEPS.md`, `PROJECT_HISTORY.md` ve `TIMELINE_VE_KARARLAR.md` ham sohbetlerle temellendirilmiştir. Kaynak sentezi bu güncellemede değiştirilmedi.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `1`, ChatGPT `4`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

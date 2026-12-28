@@ -1,38 +1,27 @@
-# Ayrıntılı Kaynak Sentezi — Android Icon Pack
+# Android Icon Pack — Kaynak Sentezi
 
-## Kaynak ve kapsam
-- 2025-01-02 — Icon Pack Oluşturma — `677681b8-fc74-8011-8f6b-c66860a863f6` — conversations-000.json.
-- Ayrıntılı kaynak: [2026-12-23-kaynak-sohbet-arsivi.md](2026-12-23-kaynak-sohbet-arsivi.md).
-- Bu sentez, kaynak arşivindeki tek sohbeti yapılandırır; ham transkript değildir.
+## Kaynak kapsamı
 
-## Kullanıcının talebi
-Kullanıcı Android telefonlar için kendi icon pack paketini oluşturmak istedi ve nasıl yapılabileceğini sordu. Kaynakta belirginleşen doğrudan hedef, mevcut ikonları değiştirebilen özel ikon koleksiyonu hazırlamaktır.
+- Ham kaynaklar: 1 sohbet / 2 mesaj (Gemini 0, ChatGPT 1).
+- Her ham sohbet dosyası olduğu gibi `ham_sohbetler/` altında saklanır.
 
-## İlk teknik çerçeve
-Asistan; ikonların tasarlanması, Android uygulamasının hazırlanması, launcher uyumluluğunun test edilmesi ve APK/dağıtım aşamalarını önerdi. PNG ikonlar, `appfilter.xml`, Android manifesti ve Android Studio olası araç/yapı taşları olarak sunuldu. Figma, Illustrator, Inkscape ve Canva tasarım alternatifi olarak anıldı.
+## Kaynak listesi ve kapsam
 
-Kaynak arşivinde LDPI–XXXHDPI için geleneksel yoğunluk boyutları da listelenmiştir. Bunlar ilk yanıtın önerileridir; modern uygulama için zorunlu çıktı matrisi veya güncel teknik gereklilik olarak kabul edilmemelidir.
+- 2025-01-02 [ChatGPT] `chatgpt_2025-01-02_icon-pack-olusturma.md` — 2 mesaj — Android telefon için ikon paketi oluşturma yöntemini sorma.
 
-## Karar ayrımı
-**Kullanıcı kararı / talebi**
-- Android için kendi ikon paketini geliştirmek.
+## Sınırlar
 
-**Asistan önerileri**
-- Android Studio kullanımı.
-- PNG ikonlar ve `appfilter.xml` eşleştirmesi.
-- Figma/Illustrator/Inkscape/Canva seçenekleri.
-- Nova, Apex ve Smart Launcher gibi üçüncü taraf launcher'larda test.
-- APK veya Google Play üzerinden dağıtım.
+Bu sentez sohbet başlıkları ve ilk kullanıcı taleplerinden çıkarılmıştır. Sohbetlerdeki ekler dışa aktarımda yoksa ek içeriği hakkında çıkarım yapılmamıştır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-Bu önerilerden herhangi birinin kullanıcı tarafından seçildiğine veya uygulandığına dair kaynakta kanıt yoktur.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## Mevcut durum ve kanıt
-Kaynak sohbet kapsamında tasarım, kod, Android Studio projesi, launcher testi, APK/AAB veya mağaza yayını bulunmamaktadır. Marka, ikon stili, renk paleti, hedef uygulama listesi, Android sürüm aralığı ve ticari model açık konulardır.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
 
-## Teknik doğrulama notları
-- Icon pack entegrasyonu, hedef launcher'ın desteklediği protokol ve metadata biçimine göre tasarlanmalıdır; genel manifest kategorileri tek başına uyumluluk garantisi değildir.
-- Varsayılan üretici launcher'ları ile üçüncü taraf launcher'lar ayrı uyumluluk hedefleri olarak değerlendirilmelidir.
-- Prototip kabulü için gerçek cihaz/launcher üzerinde kurulum, ikon eşleştirme ve eşleşmeyen uygulama davranışı test edilmelidir.
+## Güncel Harici Kaynak Durumu
 
-## Devralma önceliği
-Önce tasarım dili ve destek kapsamı kararlaştırılmalı; ardından sınırlı sayıda ikonla tek launcher üzerinde çalışan prototip hazırlanmalıdır. Bu adımlar önerilen sıradır, alınmış kullanıcı kararı değildir.
+- Doğrulanmış harici kaynak sayısı: 0.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

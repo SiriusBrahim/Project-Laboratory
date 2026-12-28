@@ -1,30 +1,37 @@
-# AI Yazar Stüdyosu — Literary Engine / ai-yazar-unified
+# AI Yazar Uygulaması / AI Yazar ve Anlatı Mimarisi Uygulaması / Dilekçe Stüdyosu AI / Kişisel Sohbet Botu / Kodlama İçin Yapay Zekâ Tarayıcısı / Literary OS - AI Yazar Stüdyosu / Ollama ve Yerel Yapay Zekâ
 
-Tek kullanıcılı, modüler bir yazarlık atölyesi. Amaç yalnızca metin üretmek değil; ilk fikir ve dosya girişinden proje DNA'sına, karakter/dünya tasarımına, bölüm bölüm üretime, editoryal analize, seçilebilir revizyonlara ve nihai çıktılara kadar tüm yazım sürecini tek proje altında yönetmektir.
+- Kategori: Uygulama
+- Depo durumu: Mevcut
+- Ham sohbet sayısı: 23
 
-## Ürün hedefi
-- Roman, deneysel edebiyat, senaryo/dramatik yapı, seri içerik ve akademik metin üretimini desteklemek.
-- Sade ama yüzeysel olmayan; solda ayrılmış thumb-index fikstürleri ve her aşamada ayrıntılı parametreler sunan arayüz.
-- Aynı proje/taslak üzerinde çalışan, fakat kendi planı, revizyonu, çıktısı ve geçmişi ayrılmış fikstürler.
-- Uzun metinleri parçalara bölerek üretmek ve sonraki fikstürlere kontrollü taşımak.
-- Birden fazla AI sağlayıcısını görev türüne göre yönlendirmek; sağlayıcıyı fikstür bazında değiştirebilmek.
+## Kapsam
 
-## Mimari bağlam
-Dışa aktarımda HTML/JS ve React prototipleri, Electron/Node yerel uygulama kodu ve Kotlin Android portu talebi görülür. Güncel çalışma bağlamında ai-yazar-unified yerel PyQt6 uygulaması olarak ele alınmaktadır; bu güncel teknoloji durumu kaynak export içindeki eski prototiplerle karıştırılmamalı, repo incelenerek teyit edilmelidir.
+Bu klasör, Gemini sohbet geçmişinde AI Yazar Uygulaması / AI Yazar ve Anlatı Mimarisi Uygulaması / Dilekçe Stüdyosu AI / Kişisel Sohbet Botu / Kodlama İçin Yapay Zekâ Tarayıcısı / Literary OS - AI Yazar Stüdyosu / Ollama ve Yerel Yapay Zekâ bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
+
+## Sonuçların kapsam sınırı
+
+- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
+- Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
+- Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
 
 ## Arşiv belgeleri
-- [Proje geçmişi](PROJECT_HISTORY.md)
-- [Mevcut durum](CURRENT_STATUS.md)
-- [Kararlar](DECISIONS.md)
-- [Sonraki adımlar](NEXT_STEPS.md)
-- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [Sohbet kaynak indeksi](sources/chatgpt-export-source-index.md)
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
 
-> Kaynak sohbetlerde paylaşılan kod örnekleri farklı prototip sürümlerine aittir; tek bir güncel uygulama kod tabanı gibi kabul edilmemelidir.
+- Mevcut durum: CURRENT_STATUS.md
+- Kararlar: DECISIONS.md
+- Sonraki adımlar: NEXT_STEPS.md
+- Proje geçmişi: PROJECT_HISTORY.md
+- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md
 
-## Birleşik Gemini + ChatGPT dışa aktarımı
-- Kaynak sohbet: **30** (Gemini 23, ChatGPT 7); toplam **548 mesaj**.
-- Birleşik kaynak listesi ve kapsam notu: [Gemini + ChatGPT kaynak referansı](sources/gemini-chatgpt-export-reference.md).
-- Bu dışa aktarımda kişisel sohbet botu, API gerektirmeyen tarayıcı üzerinden Gemini/ChatGPT kullanımı, kodlama tarayıcısı, Literary OS sürümleri, fikstür/pipeline tasarımı ve yerel/ücretsiz model seçenekleri de yer alıyor.
-- Bu referans, mevcut PyQt6 çalışma bağlamını veya Voice Passport gereksinimini geriye dönük olarak değiştirmez; eski prototip ve fikirler ayrı tarihsel aşamalardır.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `23`, ChatGPT `7`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **4**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

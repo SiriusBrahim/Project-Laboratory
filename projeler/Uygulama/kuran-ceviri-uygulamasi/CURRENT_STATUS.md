@@ -1,13 +1,22 @@
-# Kur’an Çeviri Uygulaması — Mevcut Durum
+# Kur’an Çeviri Uygulaması - Mevcut Durum
 
-## Kaynakta doğrulanabilen kullanıcı talepleri
-- Kullanıcı Arapça bilmediğini ve kişisel kullanım için konforlu bir çeviri uygulaması istediğini belirtti.
-- Arapça kelimelerin olası Türkçe anlamları kelime bazında saklanmalı; çok anlamlı kelimelerde alternatifler kullanıcı tarafından seçilebilmeli.
-- AI, cümlenin yapısını ve surenin bağlamını dikkate alarak uygun anlamı önermeli.
-- Onaylanan cümle çevirileri ilgili sure dosyasına otomatik yazılmalı; revizyonda aynı sure dosyası güncellenmeli.
+## Kaynaklardan görülen durum
 
-## Açık / doğrulanmamış noktalar
-- Arapça morfoloji/kök ve kelime biçimlerinin nasıl modellenmesi gerektiği kullanıcı tarafından kesinleştirilmedi.
-- Sözlük/veri kaynağı, telif/lisans, ayet metni kaynağı, AI sağlayıcısı ve yerel dosya formatı kararlaştırılmadı.
-- Asistanın önerdiği NLP, RAG, veritabanı ve teknoloji yığını kullanıcı kararı değildir.
-- Kod, test ve çeviri doğruluğu kanıtı yoktur. AI önerileri tefsir/meal otoritesi olarak görülmemelidir.
+- Sohbet arşivinde bu bağlamda 1 konuşma bulunmuştur.
+- Konuşmaların somut proje kararları ve raporlanan durumları ham sohbetlerde korunmuştur.
+
+## Öne çıkan kullanıcı taleplerinden örnekler
+
+- Kuranı Kerim çevirisi yapmayı düşünüyorum. Ama arapça bilmiyorum. Bunun için basit bir uygulama düşünüyorum. Önce arapça kelimelerin anlamlarını stoklayacak. Bir kelimenin ne kadar anlamı varsa arapça kelime ile türkçe kelimeler eşleştirerek stoklayacak. Arapça cümle geldiğinde birden fazla anlamı olan arapça kelimenin karşılığını seçilebilir olarak göstermeli uygulama. Cümlenin yapısına ve surenin yapısına en uygun kelimenin anlamını yapay zeka destekli bulmayı hedefliyorum
+
+## Belirtilmemiş / Açık soru
+
+- Güncel kod, derleme veya canlı sistem durumu bağımsız olarak doğrulanmamıştır.
+- Sohbetlerde tamamlandı olarak belirtilmeyen işler doğrulanmış tamamlanmış iş sayılmamıştır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

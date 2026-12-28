@@ -1,23 +1,43 @@
-# PDF → EPUB Dönüştürücü — Birleşik Zaman Çizelgesi ve Karar Takibi
+---
+kaynaklar: "Gemini ve ChatGPT"
+proje: "pdf-epub-donusturucu"
+guncelleme_tarihi: "2026-12-24"
+---
 
-## Zaman çizelgesi
+# pdf-epub-donusturucu - Birleşik Zaman Çizelgesi ve Karar Takibi
 
-| Tarih | Kaynak | Sohbet referansı | Somut konu / çalışma |
+Bu dosya yalnızca `ham_sohbetler/` altındaki Gemini ve ChatGPT ham sohbet metinlerinden ve bağlantılı eşleme kanıtlarından üretilmiştir.
+
+## 1. Birleşik İlerleme Zaman Çizelgesi
+
+| Tarih | Kaynak | Sohbet Dosyası | Somut adım / karar |
 |---|---|---|---|
-| 2026-01-25 | ChatGPT | `chatgpt_2026-01-25_web-uygulamas-tavsiyeleri.md` | Mevcut PDF→EPUB web uygulaması kodu üzerinden sayfa yapısı, kullanıcı akışı ve geliştirme önerileri talebi. |
-| 2026-01-25 | Gemini | `2026-01-25_text-image-sayfa.md` | PDF dosyasını EPUB'a dönüştüren basit web sayfasının geliştirilmesi için öneri talebi. |
+| 2026-01-25 | ChatGPT | `chatgpt_2026-01-25_web-uygulamas-tavsiyeleri.md` | 2026-01-25: Uygulama PDF dosyasını EPUB’a dönüştürmek üzere tasarlanıyordu. Kullanıcı mevcut uygulama kodunu ekledi ve sayfa yapısı/geliştirme önerileri istedi. Sohbet 16 mesajda kapsam ve sayfa akışını ele aldı. |
+| 2026-01-25 | Gemini | `2026-01-25_text-image-sayfa.md` | Kullanıcı **Tarih:** 2026-01-25T12:09:08.265Z basit bir pdf to epub web sayfası yaptım. bu web sayfasını geliştirmek için neler tavsiye edebilirsin? Gemini |
 
-## Kaynakta görülen kapsam
+## 2. Özellik ve Karar Yaşam Döngüsü
 
-- Mevcut bir PDF→EPUB web sayfası/kodu olduğu kullanıcı tarafından belirtilmiştir.
-- Geliştirme konuşması sayfa yapısı ve kullanıcı deneyimine odaklanmıştır.
-- Mevcut teknik arşivde Flask/Python, OCR fallback ve metin işleme yaklaşımı ayrıca kayıtlıdır; bu zaman çizelgesi o teknik bileşenlerin güncel çalıştığını doğrulamaz.
+| Özellik / Karar | İlk Tarih & Kaynak | Son Durum | Durum Etiketi | Not |
+|---|---|---|---|---|
+| Belirli özellik/karar yaşam döngüsü | Belirlenemedi | Ham sohbetlerde devamlılık veya değişim kanıtı yetersiz | Durum belirlenemedi | Bu nedenle karar yaşam döngüsü etiketi atanmadı. |
 
-## Eksik kanıtlar
+## 3. Çapraz Kaynak Çelişkileri
 
-- 2026-01-25 sohbetinde atıf yapılan uygulama ek dosyası ZIP dışa aktarımında bulunmamaktadır.
-- EPUB üretim katmanının entegrasyonu, test sonuçları ve dağıtım durumu bağımsız doğrulanmalıdır.
+- Ham sohbet dosyaları arasında doğrudan, aynı konuya ait açık bir çelişki veya kopukluk bulunamadı.
 
-## Kaynak sınırı
+## Ek: Ham Kaynakta Eksik Dış Kaynaklar
 
-Sohbet dosya adları ZIP içindeki kaynak kayıtlarına referanstır. Ham sohbet transkriptleri ve eksik uygulama eki GitHub'a yüklenmemiştir.
+- 2026-01-25 - `chatgpt_2026-01-25_web-uygulamas-tavsiyeleri.md`: Mesajda belirtilen uygulama ek dosyası dışa aktarımda yok.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Dış Kaynaklar ve Kanıtlar
+
+- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
+- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
+- Bu proje için doğrulanmış dış kaynak dosyası bulunmadı.

@@ -1,27 +1,23 @@
-# Sonsuz Merdiven — Güncel Durum
+# 13 Bulut Hikâyesi - Mevcut Durum
 
-**Aşama:** Tek sohbetlik kısa hikâye fikri / konsept. Tamamlanmış öykü metni yok.
+## Kaynaklardan görülen durum
 
-## Kullanıcının kurduğu temel durum
-Karakter, başı ve sonu görünmeyen kadar yüksek bir merdivende uyanır. İçgüdüsel olarak aşağı inmeye çalışır ancak başlangıcı bulamaz; yukarı tırmandığında da sonu görünmez. Yorulma ve ellerin acıması fiziksel deneyimin parçasıdır. Kullanıcı, bu durumdan kurtulmak için ne yapılacağını sorar.
+- Sohbet arşivinde bu bağlamda 2 konuşma bulunmuştur.
+- Konuşmaların somut proje kararları ve raporlanan durumları ham sohbetlerde korunmuştur.
 
-## Asistanın yanıtındaki düşünce ekseni
-Asistan, sorunu yalnızca fiziksel bir merdiven problemi değil, yön ve hareketin sonuç vermediği zihinsel bir döngü olarak yorumladı. Durmak, merdivenin kurallarını sorgulamak, farklı hareketler denemek ve çıkış arayışını bırakmanın olası etkisini değerlendirmek gibi seçenekler sundu.
+## Öne çıkan kullanıcı taleplerinden örnekler
 
-Bu yorumlar asistanın felsefi/yaratıcı önerileridir; kullanıcı tarafından hikâyenin kesin anlamı veya finali olarak onaylanmış değildir.
+- 13 Bulut 2. Bölüm adlı Gemini Canvas oluşturuldu
+- Hikayeyi düzenleyip devam eder misin?
 
-## Henüz belirlenmeyenler
-- Karakterin kimliği, amacı ve geçmişi.
-- Merdivenin fiziksel, rüyasal, simülasyon veya metaforik niteliği.
-- Mekânın kuralları ve kuralların ihlal edilip edilemeyeceği.
-- Anlatıcı, zaman, atmosfer ve tür tonu.
-- Karakterin kırılma anı, kurtuluş yöntemi ve final.
-- Hikâyenin hedef uzunluğu ve anlatım formatı.
+## Belirtilmemiş / Açık soru
 
-## Mevcut varlıklar
-- Kaynak sohbet dökümü: sources/2026-03-20-kaynak-sohbet.md.
-- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md.
-- Kaynak indeksi ve temel proje yönetim belgeleri.
+- Güncel kod, derleme veya canlı sistem durumu bağımsız olarak doğrulanmamıştır.
+- Sohbetlerde tamamlandı olarak belirtilmeyen işler doğrulanmış tamamlanmış iş sayılmamıştır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Kanıt sınırı
-Kaynak tek bir kısa fikir sohbetidir. Asistanın önerdiği “durmak/kabullenmek” çözümü kullanıcı kararı değildir; tamamlanmış hikâye, karakter dosyası veya yayınlanmış eser doğrulanmamıştır.
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

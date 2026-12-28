@@ -1,23 +1,32 @@
 # Katlanabilir Buggy Konsepti — Birleşik Zaman Çizelgesi ve Kararlar
 
-## Zaman çizelgesi
+Bu dosya yalnızca `ham_sohbetler/` kaynaklarıyla doğrulanabilen kullanıcı taleplerini kaydeder.
 
-| Tarih | Kaynak | Sohbet referansı | Somut talep / çalışma |
+## Birleşik ilerleme zaman çizelgesi
+
+| Tarih | Kaynak | Sohbet dosyası | Somut talep / çalışma |
 |---|---|---|---|
-| 2026-09-09 | ChatGPT | `chatgpt_2026-09-09_katlanabilir-arac-tasar-m.md` | Videoda görülen katlanabilir araç fikrinin fizibilitesi soruldu; kullanıcı aracın buggy olduğunu netleştirdi. |
+| 2026-09-09 | ChatGPT | `ham_sohbetler/chatgpt_2026-09-09_katlanabilir-arac-tasar-m.md` | Videodaki katlanabilir araç fikrinin fizibilitesi; kullanıcı aracın buggy olduğunu açıkladı. |
 
-## Kullanıcının belirttiği yön
+## Kullanıcı kararları
 
-Kullanıcı, gerçek fizik kurallarına uygun katlanabilir buggy tasarımının mümkün olup olmadığını değerlendirmek istemiştir. Kaynak, konsept/fizibilite sorusudur; uygulanmış mekanizma veya tasarım kararı kanıtı değildir.
+- Kullanıcı fizik kurallarına uygun katlanabilir buggy tasarımının mümkün olup olmadığını sormuştur.
 
-## Açık sorular
+## Açık sorular / kaynak sınırlamaları
 
-Referans video, geometri, katlanma mekanizması, kullanım amacı, kapasite, ölçüler ve güvenlik gereksinimleri kaynak dışa aktarımında mevcut değildir. Fizibilite hesabı, CAD ve prototip/test kanıtı yoktur.
+- Referans video, geometri, mekanizma, kullanım amacı, kapasite ve ölçüler bilinmiyor.
+- Fizibilite hesabı yoktur.
+- AKK ile aynı çalışma olduğuna kanıt yoktur.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Proje ayrımı
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-Katlanabilir Buggy, Antarktika Keşif Karakolu ile aynı proje değildir; AKK'ye ait mühendislik gereksinimleri buraya aktarılmamalıdır.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
 
-## Kaynak sınırı
+## Dış Kaynaklar ve Kanıtlar
 
-Sohbet dosya adı ZIP içindeki kaynak kaydına referanstır. Ham sohbet transkripti ve referans video GitHub'a yüklenmemiştir.
+- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
+- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
+- Bu proje için doğrulanmış dış kaynak dosyası bulunmadı.

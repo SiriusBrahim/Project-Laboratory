@@ -1,20 +1,26 @@
-# İZ GAME — Sonraki Adımlar
+# İz Game Labirent Oyunu - Sonraki Adımlar
 
-1. Ana oyun döngüsünü, görünür duvar + duvarsız mini map + kısa yön kuyruğu ilkelerine göre yeniden tanımla.
-2. Mini map davranışını kesinleştir: iz uzunluğu, silinme süresi, dönüşlerde kuyruk şekli, oyuncu oku ve ekran konumu.
-3. IZ: Sıfır Noktası anlatı/mekanik önerilerinden hangilerinin bu çekirdeğe hizmet ettiğini seç; uyumsuz olanları çıkar.
-4. 2.5D/raycast sunumun teknik prototipini planla; motor kararı verilmeden teknoloji seçimini kesinleştirme.
-5. Tam oyun tasarım belgesinde bölüm yapısı, bulmaca çeşitleri, düşman/tehdit, ilerleme, erişilebilirlik, mobil kontroller, ses ve gelir modelini tutarlılaştır.
-6. Kodlamaya ancak kullanıcı tasarım kapsamını onayladıktan sonra geç.
+## Belge öncelikleri
 
-## Tasarım doğrulama kapısı
+1. İlgili ham sohbetlerdeki somut görevleri kaynak bazında doğrula.
+2. Proje için yeni kararları ayrı bir kayıtla belgele.
+3. Tamamlanmış üretim, test ve dağıtım kanıtlarını kaynaklarla eşleştir.
 
-7. Tek ekranlık gri-kutu prototipte görünür duvar, duvarsız mini map, oyuncu yön oku ve sınırlı iz kuyruğunu birlikte doğrula.
-8. İz uzunluğu/silinme süresini kullanıcı testiyle belirle; mini map'in oyuncuya çıkış veya duvar konumu sızdırmadığını test et.
-9. Kullanıcı onayı olmadan asistanın önerdiği Düzelticiler, yankı kopyaları, hafıza enerjisi ve finalleri kesin tasarım kararı olarak uygulama.
+## Kabul ölçütü
 
-## 2026-12-24 kaynak denetimi — tasarım kilidi
+- Yeni adım yalnızca sohbet geçmişi veya bağımsız doğrulanmış kanıtla desteklenmelidir.
+- Riskler ve bilinmeyenler açıkça bırakılmalıdır.
 
-1. İlk tasarım prototipinin kabul ölçütlerini yalnızca kullanıcının son düzeltmesine göre yaz: ana sahnede duvarlar görünür; mini map'te duvarlar ve labirent şekli görünmez; oyuncu oku ve kısa, geçici iz kuyruğu görünür.
-2. Dışa aktarımda içeriği bulunmayan ilk konsept ekini erişilmiş gibi kullanma; dosya ayrıca temin edilirse ayrı kaynak olarak indeksle.
-3. Anlatı ve mekanik önerilerini (Düzelticiler, yankı kopyaları, hafıza enerjisi, finaller) çekirdek labirent prototipinden ayrı tut; kullanıcı onayı olmadan tasarım kararı yapma.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `4`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **54**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

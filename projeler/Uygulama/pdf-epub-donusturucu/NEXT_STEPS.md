@@ -1,26 +1,21 @@
-# Sonraki Adımlar
+# PDF–EPUB Dönüştürücü — Kaynakta açık kalanlar
 
-## P0 — Satır başı karakter hatasının kök neden analizi
-1. Güncel `app.py`, servis modülleri, örnek PDF ve hatalı EPUB'ı aynı sürümden edin.
-2. Hatanın görüldüğü sayfa/sayfaları belirle; PDF'nin tek geniş spread mi yoksa iki ayrı sayfa mı olduğunu sapt.
-3. Aynı sayfa için PyMuPDF `get_text("text")`, `get_text("blocks")`, `get_text("dict")` çıktıları ile OCR ham çıktısını ayrı ayrı kaydet.
-4. Bozuk karakterlerin ilk kez hangi aşamada belirdiğini bul: PDF çıkarımı, OCR, normalizasyon veya EPUB/XHTML.
-5. Yalnızca kanıtlanan kök nedene yönelik düzeltme yap; önceki iki başarısız genel temizleme yöntemini tekrarlama.
-6. Aynı örnek PDF'yi yeniden dönüştürerek regresyon testi yap.
+## Kaynakta açık kalanlar
+- OCR satır başı hatasının kök nedeni/çözümü testle teyit edilmedi (2026-01-25; `2026-01-25_text-image-sayfa.md`, `chatgpt_2026-01-25_web-uygulamas-tavsiyeleri.md`).
+- Dosya bazlı metadata/toplu uygulama tercihi seçilmedi (2026-01-25; `chatgpt_2026-01-25_web-uygulamas-tavsiyeleri.md`).
+- Kapak ayırma ve PDF/image modu uygulanmadı mı belirtilmedi (2026-01-26; `2026-01-25_text-image-sayfa.md`).
+- PWA, WebView veya native mobil dağıtım seçilmedi (2026-01-26; aynı dosya).
 
-## P1 — EPUB üretim motoru
-- Kapak dosyasını gerçekten kopyala; OPF manifest ve cover metadata kaydını ekle.
-- XHTML/XML uyumluluğu ve metadata escaping uygula.
-- Bölüm ayrıştırmada ilk başlık öncesindeki metni kaybetme.
-- Gerçek bölüm adlarını navigasyona aktar.
-- EPUBCheck ve en az iki farklı okuyucuda doğrula.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-## P2 — Dosya ve metadata yönetimi
-- Her PDF için bağımsız başlık, yazar, kapak ve diğer metadata alanları sağla.
-- İsteğe bağlı toplu metadata uygulamasını ayrı kullanıcı eylemi yap.
-- Güvenli dosya adı, benzersiz çıktı adı, uzantı/içerik doğrulaması ve hata raporlamasını test et.
+- Ham sohbet kaynakları: Gemini `1`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## P3 — Genişleme
-- Önce ortak normalize belge modelini tasarla.
-- DOCX, TXT, HTML ve Markdown girişlerini; EPUB, DOCX, PDF, HTML ve TXT çıkışlarını ayrı kapsam maddeleri olarak planla.
-- Bu yeni formatlara P0 ve P1 doğrulanmadan başlanmamalıdır.
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

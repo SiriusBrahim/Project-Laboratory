@@ -1,16 +1,27 @@
-# İZ GAME — Proje Geçmişi
+# İz Game Labirent Oyunu - Proje Geçmişi
 
-## 2026-05-23 — Konsept ve kapsam
-Kullanıcı yeni oyun konsepti için ilk aşamada yalnızca planlama istedi; ardından MVP tasarımı istemediğini, oyunun tamamının tasarlanmasını istediğini belirtti. İlk konsept, izlerin navigasyon ve hafıza işlevi gördüğü psikolojik labirent deneyimi olarak genişletildi.
+## Sohbet kronolojisi
 
-## Aynı gün — Tam oyun vizyonu
-Asistan; beş ana akt ve final, hafıza/iz türleri, hafıza enerjisi, görsel bozulma, ses navigasyonu, isteğe bağlı düşmanlar ve mobil kontrol fikirleri önerdi. Bunlar tasarım önerileridir; tümü kullanıcı tarafından onaylanmış nihai özellikler sayılmaz.
+- 2026-05-23 - 2026-05-23_case-string-maplayout.md - 13 mesaj
+- 2026-05-25 - 2026-05-25_string-register-zone.md - 15 mesaj
+- 2026-05-28 - 2026-05-28_menu-sadece-geri.md - 2 mesaj
+- 2026-06-01 - 2026-06-01_ekran-bonusanchors-sorunu.md - 2 mesaj
 
-## Aynı gün — Görsel/teknik yön
-Kullanıcı gerçekçi 3D grafik değil, 3D hissi istedi. 2.5D raycast sunum, minimal/liminal estetik, serbest hareket ve ağır momentum seçenekleri tartışıldı.
+## Kaynak sınırı
 
-## Aynı gün — IZ: Sıfır Noktası
-Asistan oyunu daha geniş bir anlatı ve mekanik sistemiyle yeniden tasarladı: iz düğümleri, kesik izler, başkasının izi, hatırla/unut eylemleri, yankı kopyaları, Düzelticiler ve üç final önerildi.
+Bu kronoloji ham sohbet dosyalarının tarih ve mesaj metadata'sına dayanır.
+Bir konuşmada geçen bildirimler güncel canlı sistem durumu olarak kabul edilmemelidir.
 
-## 2026-05-23 — Kullanıcı düzeltmesi (belirleyici)
-Kullanıcı, tasarımın istediği modelden saptığını açıkça belirtti: ana görünümde duvarlar/engeller görünür olmalı; bunların gerçekçi dokulu olması gerekmiyor. Sağ üst mini map'te duvarlar görünmemeli; yalnızca oyuncunun gittiği yönler kısa kuyruk iziyle gösterilmeli. Bu açıklama önceki görünmez labirent yaklaşımını geçersiz kılar ve temel tasarımın önceliğidir.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `4`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **54**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

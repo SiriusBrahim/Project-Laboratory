@@ -1,29 +1,18 @@
-# Kararlar ve Gereksinim Kaydı
+# AR Görev ve Yerel Ödül Uygulaması — Kararlar
 
-## Kullanıcının doğrudan belirttiği temel unsurlar
+## Kullanıcının açıkça belirttiği karar ve tercihler
 
-| Konu | Kayıt |
-|---|---|
-| Yerel işletmelerle iş birliği | Temel proje fikri |
-| Görev tamamlama karşılığında indirim | Temel proje fikri |
-| AR destekli harita | Temel proje fikri |
-| Haritada motivasyon noktaları | Temel proje fikri |
-| Fikrin geliştirilmesi | Kullanıcı tarafından talep edildi |
+- Fikir, görev tamamlamayı yerel işletme indirimlerine bağlar.
+- AR haritasında motivasyon noktaları bulunur.
 
-## Asistan önerileri — onay bekliyor
+## Açık sorular
 
-- Puan ve rozet sistemi.
-- Fiziksel aktivite, keşif, sosyal etkileşim ve toplumsal fayda görevleri.
-- AR nesne tarama ve ekstra ödüller.
-- Günlük/haftalık etkinlik ve dinamik kampanyalar.
-- Ekip görevleri, arkadaş daveti, meydan okumalar ve yarışmalar.
-- Kişiselleştirilmiş görev önerileri.
-- İşletme analitiği.
+- Hedef kullanıcı, şehir, görev tanımları ve ödül doğrulama yöntemi belirtilmemiştir.
+- İşletme katılımı, gizlilik, teknoloji ve gelir modeli belirlenmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Açık kararlar
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-Proje adı, hedef kitle, ilk şehir, görev türleri, ödül ekonomisi, indirim finansmanı, işletme katılım modeli, görev doğrulama, AR teknolojisi, harita sağlayıcısı, mobil platform, backend, veri tabanı ve gelir modeli belirlenmedi.
-
-## Karar disiplini
-
-Asistan önerileri kullanıcı tarafından açıkça kabul edilene kadar öneri olarak kalır. Kavramsal kullanıcı akışı teknik olarak doğrulanmış uygulama davranışı değildir.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

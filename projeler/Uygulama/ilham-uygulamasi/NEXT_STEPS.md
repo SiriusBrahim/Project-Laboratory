@@ -1,7 +1,19 @@
-# İlham Uygulaması — Teyit Gerektirenler
+# İlham Uygulaması - Sonraki Adımlar
 
-1. Güncel kaynak kodu ve depo durumunu incele; sohbet içindeki eski teknik raporla karşılaştır.
-2. PDF cache ve dosya değişikliği tespitinin mevcut olup olmadığını doğrula.
-3. Semantik eşleştirme için kullanılan model/embedding ve çevrimdışı çalışma gereksinimini belirle.
-4. Büyük dosyalarda bellek ve ilerleme göstergesi davranışını test et.
-5. Önerilen iyileştirmelerin hangilerinin kullanıcı tarafından istendiğini teyit et.
+## Belge öncelikleri
+
+1. İlgili ham sohbetlerdeki somut görevleri kaynak bazında doğrula.
+2. Proje için yeni kararları ayrı bir kayıtla belgele.
+3. Tamamlanmış üretim, test ve dağıtım kanıtlarını kaynaklarla eşleştir.
+
+## Kabul ölçütü
+
+- Yeni adım yalnızca sohbet geçmişi veya bağımsız doğrulanmış kanıtla desteklenmelidir.
+- Riskler ve bilinmeyenler açıkça bırakılmalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

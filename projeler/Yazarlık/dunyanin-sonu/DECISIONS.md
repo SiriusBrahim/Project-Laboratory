@@ -1,41 +1,25 @@
-# Kararlar ve Kaynak Ayrımı — Roman - Dünyanın Sonu
+# Dinozor-UFO Romanı - Kararlar
 
-## Kullanıcı tarafından açıkça belirtilenler
+## Doğrulanmış kararlar
 
-- Özgün kıyamet anlatısı sinematik bir videoya dönüştürülecek.
-- Video üretiminde yapay zekâ kullanılacak; sahneler için ayrı görsel promptları hazırlanacak.
-- Kullanıcı 19 görsel oluşturduğunu bildirdi.
-- Kullanıcı Perde I süresini kendi ölçümüne göre 2:38 (158 saniye) olarak belirtti.
-- Perde I için son bildirilen sıra 10 öğedir:
-  1. Gökyüzündeki ışık sarmalı
-  2. Pencere önü
-  3. Gökyüzünün değişimi
-  4. Gökyüzünün değişimi
-  5. Elektriklerin kesilmesi
-  6. Elektriklerin kesilmesi
-  7. Gökyüzünde dönen kara boşluk
-  8. Diz çökmüş adam
-  9. Camların patlaması
-  10. Diz çökmüş adam (tekrar)
-- Görsel süreleri sesin gerçek sahne/cümle başlangıç ve bitişlerine göre bireysel hesaplanmalı; eşit dağıtım veya perde yüzdeleri kullanılmamalı.
+- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
+- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
 
-## Asistan tarafından üretilen, nihai kullanıcı kararı olduğu doğrulanmayan materyal
+## Belirtilmemiş / Açık soru
 
-- Üç perdeli yapı ve perde başlıkları.
-- 16 başlık altındaki görsel promptları.
-- 8K, HDR, anamorphic lens ve 2.39:1 gibi stil/teknik önerileri.
-- Varsayımsal %25/%50/%25 perde oranı.
-- Önceki görsel süre tabloları ve geçiş önerileri.
+- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
+- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.
 
-Bu öğeler kaynak raporda korunur; ancak kullanıcı onayı doğrulanmadıkça kesin proje kararı olarak kabul edilmez.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-## Açık çelişkiler ve doğrulanmamış veriler
+- Ham sohbet kaynakları: Gemini `1`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-- Görsel dağılımı önce 9/6/4 olarak bildirilmiş, sonra Perde I için 10 öğelik liste verilmiştir. Güncel toplam ve perde sayıları teyit edilmelidir.
-- Toplam ses süresi 302.0493 saniye olarak önceki asistan tarafından bildirilmiş; bağımsız doğrulama yoktur.
-- Perde I için önerilen zaman çizelgesi 158 saniyeye aritmetik olarak ulaşır, ancak sesle gerçek hizalaması kanıtlanmamıştır.
-- Üç perdeli senaryo düzenlemesinin tüm ayrıntılarının kullanıcı onayı yoktur.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## Koruma ilkesi
-
-Kaynak rapordaki özgün anlatı ve sohbet kaydı değiştirilmeden `sources/` altında tutulur. Kaynakta belirtilen kullanıcı beyanları, asistan önerileri ve doğrulanmamış iddialar birbirinden ayrı gösterilir.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

@@ -1,21 +1,38 @@
-# Gece Yarısı ve Neon Işıkları — Birleşik Zaman Çizelgesi ve Karar Takibi
+---
+kaynaklar: "Gemini ve ChatGPT"
+proje: "gece-yarisi-neon"
+guncelleme_tarihi: "2026-12-24"
+---
 
-## Zaman çizelgesi
+# gece-yarisi-neon - Birleşik Zaman Çizelgesi ve Karar Takibi
 
-| Tarih | Kaynak | Sohbet referansı | Somut konu / çalışma |
+Bu dosya yalnızca `ham_sohbetler/` altındaki Gemini ve ChatGPT ham sohbet metinlerinden ve bağlantılı eşleme kanıtlarından üretilmiştir.
+
+## 1. Birleşik İlerleme Zaman Çizelgesi
+
+| Tarih | Kaynak | Sohbet Dosyası | Somut adım / karar |
 |---|---|---|---|
-| 2025-12-26 | ChatGPT | `chatgpt_2025-12-26_cheri-cheri-lady-roman.md` | Elias, Lara ve Louie karakterleri; 1986'da tek gecede ve diskotekte geçen romantik dram; Modern Talking'in “Cheri Cheri Lady” ve “Brother Louie” parçalarından esinlenen ilişki dinamikleri. |
+| 2025-12-26 | ChatGPT | `chatgpt_2025-12-26_cheri-cheri-lady-roman.md` | 2025-12-26: Roman için karakter ve ilişki dinamikleri geliştirildi. Elias, Lara ve Louie; gece kulübü ve müzikli ortam anlatının merkezinde. Kullanıcı hikâyenin devamı ve sahne kurgusu için yinelemeli yardım aldı. |
 
-## Kullanıcının belirttiği yaratıcı ilkeler
+## 2. Özellik ve Karar Yaşam Döngüsü
 
-- Hikâye 1986 döneminde, tek bir gecede ve tek diskotekte geçecek şekilde tasarlanmıştır.
-- Lara bağımsız iradesi olan bir karakterdir; iki erkek arasında kazanılacak ödül değildir.
-- İlk taslak oluşturulmuştur ancak kullanıcı tarafından nihai metin olarak onaylanmış değildir.
+| Özellik / Karar | İlk Tarih & Kaynak | Son Durum | Durum Etiketi | Not |
+|---|---|---|---|---|
+| {'date': '2025-12-26', 'detail': 'Tekil fikir, karakterleri ve devam eden dramatik çatışması olan ayrı bir roman projesi olarak şekillendi.'} | 2025-12-26 & ChatGPT | Karar/özellik, kaynaktaki ilerleyen metinde doğrulanıyor. | AKTİF | `chatgpt_2025-12-26_cheri-cheri-lady-roman.md` |
 
-## Açık konular
+## 3. Çapraz Kaynak Çelişkileri
 
-Anlatıcı/bakış açısı, karakterlerin geçmişleri ve yaşları, Louie'nin motivasyonu, tek mekân kuralına uymayan sahneler, 1986 dönem ayrıntıları ve hedef uzunluk ayrıca gözden geçirilmelidir.
+- Ham sohbet dosyaları arasında doğrudan, aynı konuya ait açık bir çelişki veya kopukluk bulunamadı.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Kaynak sınırı
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-Sohbet dosya adı ZIP içindeki kaynak kaydına referanstır. Ham sohbet transkripti GitHub'a yüklenmemiştir.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Dış Kaynaklar ve Kanıtlar
+
+- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
+- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
+- Bu proje için doğrulanmış dış kaynak dosyası bulunmadı.

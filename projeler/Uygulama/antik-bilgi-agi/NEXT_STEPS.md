@@ -1,13 +1,24 @@
 # Antik Bilgi Ağı — Sonraki Adımlar
 
-1. İlk araştırma alanını sınırla (ör. Mezopotamya yaratılış/tufan anlatıları) ve kapsama alınacak metin/katalogları seç.
-2. Her kayıt için eser kimliği, provenans, tarihlendirme aralığı, dil, yazı sistemi, edisyon, çeviri ve kaynak URL/kimliği içeren veri şeması oluştur.
-3. Kaynak/kanıt/iddia/yorum/hipotez/ilişki varlıklarını ayrı modelle.
-4. İlişki tiplerini belirle: doğrudan atıf, olası aktarım, ortak motif, kronolojik temas, yalnızca benzerlik, çelişki.
-5. İlk veri kümesinde uzman kaynaklarla doğrulama ve provenance testleri yap.
-6. LLM'yi kaynak bulma/özetleme/aday ilişki çıkarma için kullan; iddia onayı ve kanıt değerlendirmesini izlenebilir kaynaklara bağla.
-7. İlk arayüzde hipotez kartı + kanıt grafiği + alternatif açıklama paneli tasarla.
+Yalnızca ham sohbetlerde açık kalan konular:
 
-## İlk dikey dilim ve doğrulama kapısı
+1. Uygulamanın ilk odağını seç: araştırma asistanı, bağlantı keşfi veya birleşik yaklaşım. Bu seçenekler `ham_sohbetler/chatgpt_2026-10-24_antik-bilgi-ag-fikri.md` ve `...-tasar-m.md` içinde sorulmuş, yanıtlanmamıştır.
+2. İlk kaynak/kültür kapsamını ve kaynak kullanım-lisans sınırlarını belirle; bu kararlar sohbetlerde açık kalmıştır.
+3. Seçimlerden sonra kaynak kimliği, metin/çeviri, tarih, ilişki ve kanıt türünü ayıran veri modelini tanımla. Bu, ChatGPT önerilerinin uygulanacak iş değil, önce kullanıcı kararı bekleyen öneriler olduğu gözetilerek yapılmalı.
+4. Oluşturulduğu belirtilen ek dosyayı ve içeriğini erişilebilir kaynakla doğrula; mevcut dışa aktarım içeriği göstermiyor.
 
-İlk prototip, tek bir sınırlı araştırma sorusu ve az sayıda birincil/akademik kaynakla uçtan uca denenmelidir. Her iddia; kaynak kimliği, sayfa/satır konumu, edisyon/çeviri, tarihlendirme, yorumcu ve kanıt türüne bağlanmalıdır. Sistem, doğrudan aktarım iddiası için kronolojik temas ve alternatif açıklama göstermeden ilişkiyi kesinleştirmemelidir.
+Kod, prototip, test veya dağıtım tamamlandı iddiası ham sohbetlerle desteklenmiyor.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `1`, ChatGPT `2`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

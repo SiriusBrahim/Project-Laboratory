@@ -1,13 +1,17 @@
-# Son Mesaj — Proje Geçmişi
+# Proje Geçmişi
 
-## 17.10.2026 — 30 saniyelik video fikri
-Kullanıcı, yapay zekâyla üretilecek 30 saniyelik video senaryosu istedi. “Son Mesaj” başlıklı taslakta yağmurlu gece, yalnız adam, 03.13 saati, bilinmeyen numaradan gelen mesaj, kapı kolunun hareket etmesi ve adamın kendi sesini duyması kullanıldı. Final mesajı “Teşekkürler. Artık içerideyim.” ile biter; arkasında siluet belirir.
+2026-10-17’de 30 saniyelik AI-video senaryosu istendi. 2026-12-16’da kısa hikâye/kitap taslağı talep edildi. ChatGPT iki geliştirme önerisi verdi; kullanıcı son onayı veya üretim kaydı görünmüyor. Kaynak: `chatgpt_2026-10-17_son-mesaj-roman.md`. Yalnızca ChatGPT kaynağı `chatgpt_2026-10-17_son-mesaj-roman.md` (2026-10-17–2026-12-16) mevcut; Gemini sohbeti yok. Ham transkript değiştirilmemiştir.
 
-## 17.10.2026 — Kısa öyküye genişletme
-Kullanıcı, video fikrini kitap/hikâye olarak geliştirebilmek için kısa taslak istedi. Asistan; psikolojik gerilim/bilim kurgu/gizem türlerini, yalnız yaşayan 30'lu yaşlarında bir erkek karakteri ve geçmişte unutmak istediği bir olay olasılığını önerdi. Beş bölümlü taslakta Saat 03.13, imkânsız bilgiler, kapının ardındaki ses, gerçeklik çatlağı ve son mesaj aşamaları yer aldı.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-## Açık geliştirme yönleri
-Gelecek benlik, alternatif zaman çizgileri ve travma kaynaklı gerçeklik bozulması olasılıkları önerildi; hiçbiri kullanıcı tarafından kesin mekanizma olarak seçilmedi. Ayna/yansıma finali de asistan önerisidir.
+- Ham sohbet kaynakları: Gemini `0`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Kaynak
-conversation_id: 6ad3ab20-38c0-83ed-9d28-39461b763061 — “Son Mesaj - Roman”, 17.10.2026.
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

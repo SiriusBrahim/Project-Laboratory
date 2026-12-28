@@ -1,20 +1,26 @@
-# Güncel Durum
+# Celebrity Score / Public Pulse — Mevcut Durum
 
-Kapsamlı ürün tarifi ve puanlama önerileri mevcut. MVP tasarımı var; uygulama, veri sağlayıcı entegrasyonu ve canlı skor doğrulanmadı.
+## Ham sohbetlerden görülen durum
 
-## Doğruluk sınırı
-Bu durum dışa aktarım sohbetlerinde görülen bilgilerle sınırlıdır. Repo, uygulama, veritabanı, dosya eki veya test sonucu ayrıca doğrulanmadıkça tamamlanmış kabul edilmez.
+- **2026-08-10:** Kullanıcı bir telefon seçilince benzer özellikli telefonları sıralayıp daha ucuz alternatif göstermeyi amaçlayan ayrı bir web/uygulama fikri sundu. Sonraki ünlü skor fikriyle bağlantı belirtilmedi.
+- **2026-10-11:** Kullanıcı ünlülerin sevilirliği/popülerliğini puanlama fikrini sundu. Sonraki kullanıcı taslağı çok boyutlu skorlar, oylar, veri kaynakları, etik/hukuk ve aşamalı kapsam içeriyor. ChatGPT; %95 ağırlık toplamını ve tartışmalılığı cezaya dönüştürme yaklaşımını tutarsız bulup MVP'de genel bileşik puan yerine ayrı göstergeler önerdi. Bu öneri için kullanıcı onayı görünmüyor.
+- **2026-10-17–19:** Aynı ham dosyada PublicPulse kod inceleme/iyileştirme notlarıyla birlikte CineTrack film-dizi katalog, kişisel izleme, proxy, öneri ve profil senkronizasyonu üzerine ayrı bir iş akışı da var. Projeler arası bağ belirsiz.
+- 2026-10-18 arşivli kod inceleme metni, o tarihte bakılan bir PublicPulse kopyasında örnek profil/kullanıcı oylarının yerelde tutulduğunu ve Wikipedia ölçümlerinin sınırlı/periodik olduğunu rapor eder; bu güncel kod doğrulaması değildir.
 
-## Kaynakta görülen ürün parametreleri ve açık matematik sorunu
+## Bilinmeyenler
 
-Kullanıcı taslağındaki göstergeler Love %30, Popularity %25, Respect %20 ve Buzz %20'dir; toplam %95 eder. Polarization'ın ayrı gösterge mi yoksa bileşik skora ceza mı olacağı kesinleşmemiştir. Momentum 7/30 günlük değişim göstergesi olarak ele alınmıştır. Bu parametreler nihai formül veya çalışan hesaplama değildir.
+Ünlü puanlama için nihai formül, veri erişim koşulları, hukuk incelemesi ve lansman durumu karara bağlanmış görünmüyor. İncelenen kod deposunun mevcut hali, arşivdeki patch önerilerinin uygulanıp uygulanmadığı ve test/build sonucu doğrulanmamıştır. CineTrack'in aynı proje olup olmadığı da açık değildir.
 
-## Uygulama ve veri durumu
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-Kaynak sentezi bir ürün konsepti ve tasarım tarifini kaydeder; veri sağlayıcı entegrasyonu, API lisansı, canlı puanlama, moderasyon sistemi, itiraz akışı veya hukuki inceleme tamamlanmış değildir.
+- Ham sohbet kaynakları: Gemini `3`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## 2026-12-24 kaynak denetimi — ölçüm metodolojisi
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-Kaynak sohbet `6acbbb95-9b38-83eb-96d1-5cc33cb14d2e` (2026-10-11, 8 mesaj) çok boyutlu kamuoyu algısı ölçümünü tarif eder; insanın öz değerini ölçen bir sistem değildir. Kaynaktaki örnek zaman ağırlıkları (7 gün %40, 30 gün %35, tarihsel %25) ve yarı ömür önerileri tasarım örneğidir, kesinleşmiş kullanıcı formülü değildir.
-
-İlk faz için 100 ünlü ve Popülerlik/Sevilirlik/Tartışmalılık göstergeleri de sentezdeki MVP önerisidir; kullanıcı onayı veya çalışan ürün kanıtı değildir. Ağırlık toplamı %95 sorunu ve Polarization'ın gösterge/ceza rolü çözülmeden bileşik puan yayımlanmamalıdır.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

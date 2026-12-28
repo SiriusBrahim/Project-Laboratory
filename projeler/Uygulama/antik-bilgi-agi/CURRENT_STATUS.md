@@ -1,20 +1,30 @@
 # Antik Bilgi Ağı — Mevcut Durum
 
-**Durum: Araştırma sistemi konsepti.** Kaynak sohbetlerde çalışan yazılım, veri koleksiyonu, indeksleme hattı, doğrulanmış bilimsel sonuç veya kullanıcı arayüzü kanıtı yok.
+## Ham sohbetlerden doğrulanabilenler
 
-## Tanımlanmış işlevsel alanlar
-- Antik kil tabletler, yazıtlar, papirüsler, el yazmaları, mühürler, heykeller, mezar ve arkeolojik alan kayıtlarını toplama.
-- Metinleri okuma/transkripsiyon, çeviri karşılaştırma, kişi/yer/tarih varlıklarını belirleme.
-- Uygarlıklar arası anlatı, sembol, kişi, olay, gök olayı ve tarihsel temas bağlantıları kurma.
-- Araştırma sorularını hipotezlere ayırma; her hipotezin kanıtlarını ve alternatif açıklamalarını izleme.
-- Bağlantı grafiğinde kaynak, tarih, yorum, güven/kanıt derecesi ve çelişkiyi görünür tutma.
+- 2026-10-24 tarihli üç konuşmada kullanıcı; antik eserleri, üzerlerindeki yazıları ve antik yazılı kaynakları anlamlandıran, semantik bağlantıları görünür kılan bir uygulama fikri ortaya koydu.
+- Kullanıcının örnek araştırma soruları insanlığın kökeni, kutsal anlatıların oluşumu ve insan dışı bir türün müdahalesi olasılığıdır. Bunlar araştırma soruları/hipotezlerdir; kanıtlanmış sonuçlar değildir.
+- Gemini ve ChatGPT yanıtları kaynak arşivi, RAG/semantik arama, bilgi grafiği ve iddia ile kanıtı ayırma yaklaşımlarını önerdi. Bunlar kullanıcı tarafından seçilmiş veya kodlanmış mimari kararlar olarak kaydedilmemiştir.
+- ChatGPT konuşmalarında keşif motoru, araştırma asistanı veya birleşik model; ayrıca bölgesel kapsam ve bütçe seçenekleri soruldu. Kullanıcının seçim yanıtı arşivde yoktur.
+- Gemini kaydındaki “ekteki dosyayı oluşturdum” ifadesine karşın ekin içeriği dışa aktarımda bulunmuyor; tasarımına ilişkin ayrıntı çıkarılamaz.
 
-## Araştırma kapsamı örneği
-İnsanlığın kökeni, yaratılış anlatıları, tufan anlatıları, Mezopotamya metinleri ve kutsal metinler arasındaki benzerlik/aktarımı inceleme örneği verildi. İlahi yaratılış gibi metafizik iddiaların, fosil/genetik gibi ampirik olarak test edilebilir iddialarla aynı epistemik sınıfta sunulmaması gerektiği vurgulandı.
+## Bilinmeyenler
 
-## Teknik yön
-Kaynaklarda CDLI ve ORACC gibi dijital çivi yazısı korpusları başlangıç veri kaynakları olarak önerildi. OCR, dil işleme, RAG/LLM, knowledge graph ve vektör arama gibi bileşenler tartışıldı; nihai teknoloji stack'i seçilmedi.
+- Ürünün önceliği, başlangıç uygarlık/kaynak kümesi, teknik yığın, veri lisansı yaklaşımı ve ilk sürüm kapsamı kararlaştırılmış görünmüyor.
+- Kaynak kod, prototip, veri tabanı, test, dağıtım veya güncel çalışma durumu bu ham sohbetlerden doğrulanamıyor.
 
-## Kanıt modelinde zorunlu ayrım
+Ayrıntılı kayıt: `TIMELINE_VE_KARARLAR.md`.
 
-Henüz veri şeması uygulanmamıştır. Tasarımda eser kaydı, metin/edisyon, çeviri, iddia, kanıt, akademik yorum ve model tarafından üretilen aday ilişki ayrı nesneler olmalıdır. CDLI ve ORACC kaynak önerileridir; entegrasyon veya veri lisansı doğrulaması yapılmış değildir.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `1`, ChatGPT `2`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

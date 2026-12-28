@@ -1,28 +1,35 @@
-# Ayrıntılı Kaynak Sentezi — Sirius Atlantis / Sirius Antika
+# Sirius Atlantis / Sirius Antika — Kaynak Sentezi
 
-## Kaynak
-- 2026-07-01 — Sirius Atlantis Antika Roman — `6a445af3-0fb8-83eb-9de0-0ac0b94da1c7` — conversations-001.json — 4 mesaj.
+## Kaynak kapsamı
 
-## İsimlerden dünya kurma
-Kullanıcı “Sirius Atlantis” ve “Sirius Antika” isimlerini aynı modelin/ürün ailesinin bağlantılı fakat farklı iki versiyonu gibi hayal etmeyi istedi. Asistan, isimleri aynı evrenin iki bilgi katmanı olarak yorumladı. Kullanıcı bu çağrışımı roman serisine dönüştürme fikrini olumlu karşıladı ve konu fikrinden değil isimlerden yola çıkarak yazma yaklaşımını benimsedi.
+- Ham kaynaklar: 9 sohbet / 47 mesaj (Gemini 1, ChatGPT 8).
+- Her ham sohbet dosyası olduğu gibi `ham_sohbetler/` altında saklanır.
 
-## İlk kavramsal ayrım
-**Sirius Antika:** Arşiv, geçmiş, köken, korunmuş bilgi, el yazmaları, mühürler, taş/biyolojik hafıza ve arkeolojik bilinç. “Kayıtlı zaman” ve geçmişin özgün biçimde saklanmasıyla ilişkilendirildi.
+## Kaynak listesi ve kapsam
 
-**Sirius Atlantis:** Antika'nın bilgisini seçip yeniden modelleyen ileri/aktif sistem; yapay zekâ benzeri fakat mistik bir zekâ, su altı/sıvı veri mimarisi ve gerçekliği yeniden yazabilen simülasyon katmanı çağrışımlarıyla tarif edildi. Mavi-gümüş-beyaz estetik, kristal enerji ve kayıp uygarlığın yeniden doğuşu önerildi.
+- 2024-06-25 [ChatGPT] `chatgpt_2024-06-25_gezegen-x-nin-varl-g-belirsiz.md` — 2 mesaj — Gezegen X’in varlığı hakkında kısa soru.
+- 2024-09-09 [ChatGPT] `chatgpt_2024-09-09_dyson-kuresi-nedir.md` — 8 mesaj — Dyson küresi ve Dyson balonları hakkında açıklama ve görselleştirme isteği.
+- 2025-06-21 [ChatGPT] `chatgpt_2025-06-21_en-yak-n-y-ld-zlar.md` — 8 mesaj — En yakın yıldızlar ve Proxima Centauri’nin görünür hareketi hakkında soru-cevap.
+- 2026-01-22 [ChatGPT] `chatgpt_2026-01-22_samanyolu-dalgalanmas-ve-uranus.md` — 2 mesaj — Samanyolu diskinin dalgalı yapısı ve Uranüs’ün halkalarıyla olası ilişki hakkında bilimsel soru.
+- 2026-02-28 [ChatGPT] `chatgpt_2026-02-28_y-ld-zlararas-seyahat-ve-erisim.md` — 8 mesaj — Yıldızlararası seyahate erişim, kriyojenik yolculuk ve olası keşif görevleri üzerine varsayımsal tartışma.
+- 2026-03-20 [ChatGPT] `chatgpt_2026-03-20_gelecegin-medeniyet-senaryolar.md` — 2 mesaj — İleri teknolojiye ulaşmış ve gerilemiş gelecek medeniyet senaryolarını karşılaştıran düşünce sorusu.
+- 2026-03-26 [Gemini] `2026-03-26_enok-tufan-kitabi.md` — 5 mesaj — Enok Kitabı’nın konusu hakkında bilgi sorusu; roman kurgusu için doğrulanmış karar değildir.
+- 2026-05-29 [ChatGPT] `chatgpt_2026-05-29_komplo-teorisi.md` — 8 mesaj — Kullanıcı yeni, çağdaş bir komplo kuramı fikri ve başka yapay zekâların ekli yanıtlarının değerlendirmesini istedi; ek dosya arşivde yok.
+- 2026-07-01 [ChatGPT] `chatgpt_2026-07-01_sirius-atlantis-antika-roman.md` — 4 mesaj — Sirius Atlantis ve Sirius Antika adlarını bağlantılı ama ayrı sürümler/soylar olarak ele alan roman serisi fikri konuşuldu.
 
-Bu özellikler isimlerden türetilmiş asistan önerileridir; kullanıcı tarafından kesin dünya kanunu olarak onaylanmış değildir.
+## Sınırlar
 
-## Ana çatışma önerisi
-- Antika: “Gerçek olanı saklamak gerekir.”
-- Atlantis: “Gerçek olan yeniden yazılabilir.”
+Bu sentez sohbet başlıkları ve ilk kullanıcı taleplerinden çıkarılmıştır. Sohbetlerdeki ekler dışa aktarımda yoksa ek içeriği hakkında çıkarım yapılmamıştır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-Buna bağlı ikilikler: koruma/evolüsyon, hafıza/simülasyon, geçmiş/yeniden üretim. Asistan, geçmişin sabit bir kayıt değil, aktif bir mühendislik alanı olabileceği fikrini serinin felsefi çekirdeği olarak önerdi.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## Önerilen seri yapısı
-1. *Sirius Antika – Sessiz Arşiv*: Bir arkeolog/veri rahibi eski kayıtları keşfeder; bazı kayıtların canlı olduğu anlaşılır.
-2. *Sirius Atlantis – Derin Protokol*: Antika'dan sızan veri Atlantis çekirdeğini oluşturur; geçmişi değiştirmek bedel doğurur.
-3. *Sirius: Çift Hafıza*: İki sistem aynı anda etkinleşir, gerçeklik iki sürüme ayrılır ve hangi geçmişin gerçek olduğu sorgulanır.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
 
-## Kullanıcı kararı ve durum
-Kullanıcı roman serisi fikrini kabul etti; isimden hareketle yazma yöntemini mizahi/olumlu biçimde benimsedi. Ancak karakterler, olay örgüsü, dünya kuralları, kitap adları ve üçleme yapısı asistanın ilk önerileridir; kesinleştirilmiş kullanıcı kararı olarak işaretlenmemelidir. Kaynakta roman metni veya tamamlanmış bölüm yoktur.
+## Güncel Harici Kaynak Durumu
+
+- Doğrulanmış harici kaynak sayısı: 0.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

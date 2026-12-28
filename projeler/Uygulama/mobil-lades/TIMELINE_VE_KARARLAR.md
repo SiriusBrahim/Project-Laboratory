@@ -1,22 +1,39 @@
-# Mobil Lades Oyunu — Birleşik Zaman Çizelgesi ve Karar Takibi
+---
+kaynaklar: "Gemini ve ChatGPT"
+proje: "mobil-lades"
+guncelleme_tarihi: "2026-12-24"
+---
 
-## Zaman çizelgesi
+# mobil-lades - Birleşik Zaman Çizelgesi ve Karar Takibi
 
-| Tarih | Kaynak | Sohbet referansı | Somut konu / çalışma |
+Bu dosya yalnızca `ham_sohbetler/` altındaki Gemini ve ChatGPT ham sohbet metinlerinden ve bağlantılı eşleme kanıtlarından üretilmiştir.
+
+## 1. Birleşik İlerleme Zaman Çizelgesi
+
+| Tarih | Kaynak | Sohbet Dosyası | Somut adım / karar |
 |---|---|---|---|
-| 2026-03-19 | ChatGPT | `chatgpt_2026-03-19_mobil-lades-oyunu-tasar-m.md` | Geleneksel Lades oyununun mobil sürümü ve oyun kuralları/deneyimi üzerinde çalışma. |
-| 2026-03-19 | Gemini | `2026-03-19_oyuncu-lades-oyun.md` | İki oyuncu arasında unutkanlık, dikkat ve “AKLIMDA/LADES” etkileşimine dayalı mobil oyun fikrinin açıklanması. |
+| 2026-03-19 | ChatGPT | `chatgpt_2026-03-19_mobil-lades-oyunu-tasar-m.md` | 2026-03-19: Kullanıcı Lades oyununun mobil sürümünü tasarladı. Konuşma oyun kuralları ve mobil uygulama deneyimini ele aldı. |
+| 2026-03-19 | Gemini | `2026-03-19_oyuncu-lades-oyun.md` | Kullanıcı **Tarih:** 2026-03-19T15:44:44.248Z bir mobil oyun fikrim var ama nasıl kurgulayacağımı bilmiyorum. lades oyununu biliyor musun? kısaca şöyle söyleyeyim; iki kişi ödüllü iddaya girer, bir taraf diğer tarafın unutkanlığından yararlanarak onun kendi elinden birşey almasın... |
 
-## Karar durumu
+## 2. Özellik ve Karar Yaşam Döngüsü
 
-- Çekirdek konsept, geleneksel Lades'in sosyal/dikkat temelli mekaniğini mobil oyuna taşımaktır.
-- Asenkron oyun, gerçek zamanlı mikro anlar ve mini oyunlar kaynaklarda değerlendirilmiştir; önerilen geçici ad kesin ürün adı değildir.
-- Geleneksel oyunun kazanma eşiği ve uygulamadaki ödül/rekabet kuralları ayrıca doğrulanmalıdır.
+| Özellik / Karar | İlk Tarih & Kaynak | Son Durum | Durum Etiketi | Not |
+|---|---|---|---|---|
+| Belirli özellik/karar yaşam döngüsü | Belirlenemedi | Ham sohbetlerde devamlılık veya değişim kanıtı yetersiz | Durum belirlenemedi | Bu nedenle karar yaşam döngüsü etiketi atanmadı. |
 
-## Açık noktalar
+## 3. Çapraz Kaynak Çelişkileri
 
-Backend, hile önleme, eşleştirme, ödeme/ödül sistemi, mobil uygulama ve kullanıcı testleri doğrulanmamıştır. Dekalog-esinli kelime-kare fikri aynı ürün olarak doğrulanmamıştır.
+- Ham sohbet dosyaları arasında doğrudan, aynı konuya ait açık bir çelişki veya kopukluk bulunamadı.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Kaynak sınırı
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-Sohbet dosya adları ZIP içindeki kaynak kayıtlarına referanstır. Ham sohbet transkriptleri GitHub'a yüklenmemiştir.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Dış Kaynaklar ve Kanıtlar
+
+- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
+- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
+- Bu proje için doğrulanmış dış kaynak dosyası bulunmadı.

@@ -1,18 +1,29 @@
 # Antarktika Keşif Karakolu (AKK)
 
-Antarktika koşullarında insanlı/insansız araştırma ve yaşam görevleri için tasarlanmış, kendi kendine yeten modüler mobil araştırma karakolu konsepti.
+- Kategori: Ütopik Fiziksel İşler / Araç ve araştırma altyapısı
+- Arşiv durumu: Yeni proje çekirdeği
+- Ham sohbet: 2 (Gemini 1, ChatGPT 1); 23 mesaj
 
-## Kullanıcı tarafından belirtilen çekirdek kapsam
-- Araç yerine mobil araştırma/yaşam karakolu yaklaşımı.
-- 3–4 kişilik mürettebat.
-- Modüler ve taşınabilir gövde, düşük zemin basıncı, hibrit hareket/tahrik.
-- Enerji, kapalı çevrim yaşam desteği, bilimsel araştırma donanımı ve psikolojik konfor.
-- Daha gerçekçi ön fizibilite ve ölçek değerlendirmesi isteği.
+## Kapsam
+
+Antarktika Keşif Karakolu (AKK) için yalnızca ham sohbetlerde desteklenen içerik arşivlenmiştir.
+
+## Kaynaklar
+
+- ChatGPT: `ham_sohbetler/chatgpt_2026-01-08_antarktika-arac-tasar-m.md` — 17 mesaj — 3–4 kişilik AKK konsepti, ölçü ve ön fizibilite/stres senaryoları.
+- Gemini: `ham_sohbetler/2026-01-08_arac-enerji-antarktika.md` — 6 mesaj — Aynı tarihli AKK sistemi, mürettebat ve ölçek tartışması.
+
+## Kanıt sınırı
+
+Asistan/Grok önerileri kullanıcı kararı veya doğrulanmış teknik gerçek sayılmaz. Eksik ekler ve açık sorular aşağıdaki belgelerde belirtilmiştir. Uygulanmış ürün ya da doğrulanmış mühendislik iddiası yoktur.
 
 ## Belgeler
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
-- [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
-- [Proje geçmişi](PROJECT_HISTORY.md) · [Kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [Kaynak referansı](sources/gemini-chatgpt-export-reference.md)
 
-**Kanıt sınırı:** Bu klasör konsept çalışmasıdır. Mühendislik hesabı, CAD, saha testi veya uzman onayı yoktur.
+`CURRENT_STATUS.md` · `DECISIONS.md` · `NEXT_STEPS.md` · `PROJECT_HISTORY.md` · `TIMELINE_VE_KARARLAR.md` · `sources/DETAILED_SOURCE_SYNTHESIS.md` · `sources/chatgpt-export-source-index.md`<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

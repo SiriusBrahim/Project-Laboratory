@@ -1,3 +1,25 @@
-# Pixelfang: Snake Maze — Kararlar
+# PixelFang- Snake Maze / SnakeInfiniteMazeWeb Oyunu / SnakeMaze2026 Android Oyunu - Kararlar
 
-Kullanıcı kararları: Android sürümü; Pixelfang: Snake Maze adı; isim/ikon tasarımı iş planında; özel yem yaklaşma yönü gösterilecek; arka plana geçince ses duracak; ipucu grid'i kapatmayıp 5 sn sonra kaybolan ince bar olacak; skor safe-area içinde. Yem tablosu: Normal +1/+1 süresiz; Altın +5/+2 8sn %18; Buz +1/+1 hız -%25/5sn, 9sn %15; Zehir -1/-3 (min 3), hız +%20/4sn, 12sn %15; Hayalet +2/+1, engel/kuyruk geçişi 5sn, 7sn %12; Gizem seçilen Altın/Buz/Zehir/Hayalet etkisini 2 katlar, 7sn %10; Bonus +10/+1, 50 puandan sonra her 10 yem, 5sn, çok düşük. Kodda uygulama ayrıca doğrulanmalı. Denetim PDF'inde paket kimliği com.aiwhishpers.snakemaze2026 korunacak.
+## Doğrulanmış kararlar
+
+- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
+- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
+
+## Belirtilmemiş / Açık soru
+
+- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
+- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `7`, ChatGPT `2`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **6**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

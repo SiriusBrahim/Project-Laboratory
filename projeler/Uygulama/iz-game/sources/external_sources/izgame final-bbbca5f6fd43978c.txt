@@ -1,0 +1,195 @@
+🎯 TEMEL FELSEFE: "Bitince Biter, Ama Labirent Yaşar"
+Oyuncu ana hikayeyi bitirir. Ama labirent onun için yaşamaya devam eder. Her gün yeni bir iz, her hafta yeni bir gizem.
+1. ANA OYUN SONRASI: "Sıfır Noktası Açıldı"
+Final Sahnesi (Mevcut Plan + Yeni)
+plain
+Copy
+Oyuncu merkez çekirdeğe ulaşır.
+Tüm yapı 3 saniye görünür.
+Çıkış kapısı açılır.
+Ekran kararır.
+
+[YENİ]
+Ekranda tek cümle:
+"Kayıt 0 tamamlandı. Sistem bekleme modunda."
+Ardından:
+"Diğer kayıtlar bulundu."
+Ana menü değişir: Artık "Yeni Oyun" değil, "Kayıtlar" seçeneği var.
+2. "KAYITLAR" SİSTEMİ: Sonsuz Tekrar Oynanabilirlik
+Konsept
+Ana oyun "Kayıt 0"dır. Bitirince "Kayıt 1, 2, 3..." açılır. Her kayıt aynı labirent yapısı ama farklı kurallarla.
+Table
+Kayıt	Adı	Fark	Açılış
+0	Orijinal	Standart	Başlangıç
+1	Ters Renk	Duvarlar siyah, zemin beyaz	Kayıt 0 bitince
+2	Kör Başlangıç	Bölge 1'den duvarlar %50 soluk	Kayıt 1 bitince
+3	Tek İz	Mini map kuyruğu sadece 10 nokta	Kayıt 2 bitince
+4	Ses Modu	Ekran sadece mini map, gerisi siyah	Kayıt 3 bitince
+5	Zaman Çatlak	Tüm bölümler 30 saniye limit	Kayıt 4 bitince
+6	Kayıt Sıfır	Tüm mekanikler karışık, random	Kayıt 5 bitince
+7+	Sonsuz	Her kayıt = öncekilerin kombinasyonu	Otomatik
+Her Kayıt = Aynı 48 Bölüm, Ama Farklı Deneyim
+Örnek: Bölge 1-3 (İlk Döngü)
+Table
+Kayıt	Deneyim
+0	Normal, duvarlar net, kuyruk uzun
+1	Duvarlar siyah, kuyruk beyaz, "negatif fotoğraf" hissi
+2	Duvarlar soluk, döngüyü fark etmek zor
+3	Kuyruk çok kısa, döngüye girince kaybolursun
+4	Sadece ses ve mini map, duvarları göremezsin
+5	30 saniye içinde döngüyü çöz, yoksa başa atılır
+Motivasyon: "Kayıt 0'ı mükemmel bitirdim. Kayıt 1'de ne olacak?"
+3. GÜNLÜK SİSTEM: "Günün Labirenti"
+Konsept
+Her gün (gerçek zaman) yeni bir 5 bölümlük mini labirent açılır. Ana oyunun mekaniklerinden rastgele seçim.
+plain
+Copy
+Pazartesi: "Mavi Pazartesi" — Sadece renk devreleri
+Salı: "Sessiz Salı" — Sadece ses navigasyonu
+Çarşamba: "Kırık Çarşamba" — Mini map parazitli
+Perşembe: "Hızlı Perşembe" — Tüm bölümler 60 saniye
+Cuma: "Kör Cuma" — Sadece görünmez duvarlar
+Cumartesi: "Karma Cumartesi" — Haftanın tüm mekanikleri
+Pazar: "Açık Pazar" — Oyuncu kuralları seçer
+Skor Tablosu
+Table
+Metrik	Açıklama
+Günün En İyisi	Global en hızlı tamamlayan
+Haftanın Ustası	7 günlük toplam skor
+Kayıt Sıfır	Hiç tarama kullanmadan
+Kör Usta	Hiç mini map bakmadan
+Motivasyon: "Bugünkü labirenti çözdüm. Yarınki ne olacak? Arkadaşımdan daha hızlı mıyım?"
+4. HAFTALIK SİSTEM: "Labirent Efemeri"
+Konsept
+Her hafta özel bir tema ile 7 günlük mini labirent serisi. Tamamlayınca ödül (görsel, ses, veya mini map teması).
+Table
+Hafta	Tema	Ödül
+1	"İlk Kayıt"	Klasik mini map teması
+2	"Parazit"	Titreyen mini map kenarı
+3	"Kör"	Sadece ses modu açılır
+4	"Renk"	Mini map kuyruğu renkli
+5	"Yankı"	Eski kayıtların izleri görünür
+6	"Sıfır"	Tüm ödüller bir arada
+Motivasyon: "Bu haftanın temasını kaçırmamalıyım. Ödülü istiyorum."
+5. "IZ ARŞİVİ": Kişisel Hikaye
+Konsept
+Oyuncunun tüm oyun geçmişi görsel bir arşiv olarak saklanır.
+plain
+Copy
+IZ ARŞİVİ
+├── Kayıt 0 (Orijinal)
+│   ├── Bölge 1: Net İz (12 bölüm)
+│   ├── Bölge 2: Kararlı Rota (3 bölüm)
+│   └── ...
+│   └── Final: 6:42 süre, 23 yanlış dönüş
+│
+├── Kayıt 1 (Ters Renk)
+│   ├── ...
+│
+└── Günün Labirentleri
+    ├── 2026-05-23: Sessiz Salı — 4:12
+    ├── 2026-05-24: Kırık Çarşamba — 3:55
+    └── ...
+Arşiv Özellikleri
+Table
+Özellik	Açıklama
+İz Haritası	Tüm bölümlerdeki kuyruk izlerinizin birleşimi
+Hata Analizi	En çok nerede yanlış dönüş yaptınız
+Favori Bölüm	En çok tekrar oynadığınız bölüm
+Kör Anlar	Görünmez duvarlara çarpma sayısı
+Ses Ustalığı	Ses modunda ne kadar ilerlediniz
+Motivasyon: "Kendi labirent geçmişimi görüyorum. Gelişmiş miyim?"
+6. "SENİN LABİRENTİN": Oyuncu Üretimi
+Konsept
+Oyuncu kendi mini labirentini tasarlayabilir. Sadece duvar yerleşimi değil, kural koyma.
+Table
+Özellik	Açıklama
+Grid Boyutu	8×8, 12×12, 16×16
+Duvar Türleri	Sabit, kayar, yanıp sönen, görünmez
+Kapı Türleri	Renk, zamanlı, tek yönlü
+Mini Map Kuralı	Kuyruk uzunluğu, solma hızı
+Görünürlük	Başlangıç duvar görünürlüğü
+Özel Kural	"Ses yok", "Tarama yok", "Sadece 60 saniye"
+Paylaşım
+Table
+Paylaşım	Açıklama
+Kod	Labirentinizin 6 haneli kodu (örn: A7B2C9)
+Skor Tablosu	Başkalarının sizin labirentinizdeki skoru
+Haftanın Labirenti	En çok oynanan oyuncu labirenti
+Motivasyon: "Arkadaşıma labirentimi gönderdim. Çözebilecek mi?"
+7. "IZ TOPLULUĞU": Sosyal Katman (Minimal)
+Konsept
+Ağır sosyal medya değil, gizli rekabet ve iş birliği.
+Table
+Özellik	Açıklama
+Hayalet İz	Başkasının günün labirentindeki izini gör
+Yankı Mücadelesi	Aynı bölümde, kim daha az hata?
+Kör Rehberlik	Ses modunda birbirine yön tarif etme
+Labirent Kodu	Sadece kod paylaş, isim görünmez
+Motivasyon: "Kimse beni görmüyor ama ben daha iyisini yapabilirim."
+8. SEZONLUK SİSTEM: "Labirent Mevsimleri"
+Konsept
+Her 3 ayda bir yeni tema ile tüm sistem yenilenir.
+Table
+Sezon	Tema	Yeni İçerik
+1	Orijinal	Ana oyun
+2	"Buzul"	Zeminde kayma, duvarlar buzlu
+3	"Yankı"	Her adım 2 saniye yankı sesi
+4	"Karanlık"	Sadece tarama darbesiyle görünür
+5	"Çift"	İki mini map, iki kuyruk, hangisi gerçek?
+Motivasyon: "Yeni sezon geldi. Eski kayıtları unut, yeni kurallar öğren."
+9. "IZ UYUMU": Günlük Ritüel
+Konsept
+Oyun, oyuncunun günlük ritmine uyum sağlar.
+Table
+Zaman	Deneyim
+Sabah (6-9)	"Sessiz Labirent" — Ses modu ağırlıklı
+Öğle (12-14)	"Hızlı Labirent" — 2 dakikalık mini bölümler
+Akşam (18-22)	"Derin Labirent" — Normal zorluk
+Gece (22-02)	"Kör Labirent" — Görünürlük minimum
+Motivasyon: "Her gün aynı saatte açıyorum. Ritüelim oldu."
+10. TAM DÖNGÜ: Oyuncu Neden Silmez?
+plain
+Copy
+HAFTA 1-2: Ana oyun (Kayıt 0)
+    ↓ Bitirince
+HAFTA 3: Kayıt 1 (Ters Renk)
+    ↓ Bitirince
+HAFTA 4: Kayıt 2 (Kör Başlangıç)
+    ↓ Sıkılınca
+GÜNLÜK: Günün labirenti (5 dk)
+    ↓ Hafta sonu
+HAFTALIK: Tema labirenti (30 dk)
+    ↓ Arkadaşla
+SENİN LABİRENTİN: Kod paylaş (10 dk)
+    ↓ Yeni sezon
+SEZON 2: "Buzul" — Tüm kayıtlar sıfırlanır, yeni kurallar
+    ↓ Tekrar
+KAYIT 0'dan başla, ama bu kez "Buzul" kurallarıyla
+Sonsuz döngü. Her tur farklı. Her tur "bir kez daha".
+11. GELİR MODELİ: Sürdürülebilir Ekonomi
+Table
+Model	Açıklama
+Ana Oyun	Tek satın alma (veya ilk bölge ücretsiz)
+Kayıtlar 1-3	Ücretsiz (bitirince açılır)
+Kayıtlar 4+	Küçük ücret veya sezon bileti
+Günün Labirenti	Ücretsiz (her gün)
+Haftalık Tema	Ücretsiz (ama ödül için sezon bileti)
+Sezon Bileti	3 aylık, tüm yeni içerik
+Kozmetik	Mini map teması, iz rengi (opsiyonel)
+Kural: Hiçbir zaman "güç" satılmaz. Sadece "görünüm" ve "erken erişim".
+12. SONUÇ: Oyuncu Neden Kalır?
+Table
+Neden	Sistem
+"Bitirmedim"	7 kayıt, her biri 48 bölüm
+"Her gün yeni"	Günün labirenti
+"Arkadaşımla yarışıyorum"	Skor tablosu, hayalet iz
+"Kendi labirentimi yaptım"	Senin labirentin
+"Yeni sezon geldi"	3 aylık temalar
+"Ritüelim oldu"	Zaman uyumlu labirentler
+"Gelişimimi görüyorum"	IZ Arşivi
+"Daha iyisini yapabilirim"	Net İz avcılığı
+48 bölüm bitince oyun bitmez. Labirent yaşıyor. Senin izin kalıyor.
+Hangi sistemi daha detaylı tasarlamamı istersin? Örneğin "Kayıtlar"ın teknik implementasyonu veya "Günün Labirenti"nin üretim algoritması?
+
+

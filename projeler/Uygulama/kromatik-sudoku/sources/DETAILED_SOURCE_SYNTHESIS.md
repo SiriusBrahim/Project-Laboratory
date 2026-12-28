@@ -1,24 +1,32 @@
-# Ayrıntılı Kaynak Sentezi — Kromatik Sudoku
+# Mermer Ritim Oyunu / Piramit Sudoku Oyunu - Ayrıntılı Kaynak Sentezi
 
-## Kaynak künyesi
-Dört sohbet: 2026-06-05 (6a22fc35-c550-83eb-b019-4e829e33a26f), 2026-08-15 (6a7faced-88b0-83eb-9ae4-ab6a92103553), 2026-09-25 (6ab6d05d-4458-83eb-9ed9-83fb2e8c11b7), 2026-11-06 (6aee3f23-a4e8-83eb-852f-e5f6d37cdd72). Ekler: GDD TXT, final PDF, piramit rehberi PNG ve geometri/kod görselleri.
+## Kaynak kapsamı
 
-## Haziran — full sürüm GDD ve geometri
-Kullanıcı MVP/faz planı değil, full sürüm tasarım istedi. GDD; renk fazları, hayalet hücreler, zincir, çift tahta, tersine dünya, zaman çarkı, ipuçları, tek/çok oyunculu modlar, profil, başarımlar, leaderboard, ekonomi, görsel/işitsel stil ve üretim organizasyonunu içerir. İlk tahta 45 hücreli, 9 katmanlı piramit ve beş mantık bölgesiydi. Kullanıcı 1–9 sayı havuzunu koruyup tekrar kısıtlarını tanımlı bölgelerde uygulamayı değerlendirdi.
+- Bu sentezin kaynağı: 5 ham sohbet dosyası.
+- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
 
-Kullanıcı üçgenleri dokuz küçük hücreye bölmek istedi. Üç büyük üçgenin tabanda yerleşimi, açık üst kenarlar ve pasif hücre sorunları nedeniyle reddedildi. Son kullanıcı tarifi dört büyük üçgenin tek mega üçgen oluşturmasıdır: altta üç, üstte bir; her büyük üçgen dokuz küçük hücre; toplam 36 aktif hücre. A üst, B alt-sol, C alt-sağ, D alt-orta ters yönlü; pasif hücre yok.
+## Kaynaklanan kullanıcı taleplerinden örnekler
 
-## Ağustos — Geliştirilmiş B
-Kullanıcı A: 9×9'u piramit yüzeyine sarmak; B: üçgen yüzleri gerçek üçgensel hücrelerle kurmak; C: taban + modifikatör alternatiflerini sundu. Önceki 4 üçgenli tasarımla en uyumlu Geliştirilmiş B üzerinde adım adım ilerlemeyi seçti. Geometri matematiği kesinleşmeden puzzle generator'a geçilmemesi önerildi.
+- Bilyenin aşağı düşerken ritim çalması nasıl sağlanıyor. Bir uygulama veya site mi var? Bunu her şarkıya uyarlayan bir uygulama/oyun yapabilir miyiz?
+- Yeni bir oyun tasarımı yapalım. Ekteki dosyalar oyun görseli ve plan aşaması var. Full sürüm tasarım yapalım. Mvp veya fazlara ayrılmış plan istemiyorum. Kromatik sudoku olacak. Klasik sudokolardan farkı piramit sudoku olacak. Tasarımını bu bilgilere göre yap
+- Concept art for a mobile puzzle game: a 3D square pyramid sudoku board. The pyramid surface is wrapped with a glowing grid: 9 horizontal ring bands from apex to base, each band divided into 9 trapezoid cells, forming a 9x9 grid curved onto the pyramid. Thin luminous gold grid lines on dark obsidian stone. Several cells contain softly glowing numbers. Nine vertical ray lines run from the apex down across the faces to the base. A single radiant white apex cell glows at the tip where all rays conve
+- Bunu ben çizdim. İsmi ne olsun 😂
+- bu görüntüdeki üçgeni referans alarak 4 kenar üçgene sahip bir kare tabana sahip piramit oluşturur musun? istediğim piramiti 2D düzlemde kenarları açılmış halde gösterir misin? ve referans görseldeki gibi her bir üçgen kenarı 9 küçük üçgen hücreye böl. kare tabanı da 9*9 küçük kareye böl. daha sonra herbir küçük hücreye kısa isimlendirme yap
 
-## Eylül — 2D açılmış kare tabanlı piramit
-Kullanıcı kare taban ve dört üçgen yüzü 2D açınım halinde çizdirmek istedi; her üçgen yüz 9×9 üçgen hücre, taban 9×9 kare ve kısa hücre kodları. Kenarların eşit olması ve her üçgen yüzün 9 büyük üçgen × 9 küçük hücre hiyerarşisi istendi.
+## Belirsizlikler
 
-## Kasım — programatik geometri
-Kullanıcı hücre merkezlerine otomatik sayı basan kodda hata bildirdi. PNG export değil, oyun altyapısı için Python terminalinde geometri görmek istedi. Deneme çıktısı 81 taban karesi ve dört yüz × 81 üçgen olmak üzere 405 hücre özetledi; kullanıcı sonucu yetersiz buldu. Hücre alanları id, type, face, layer, position, orientation, center, vertices ve color_rgb olarak raporlandı.
+- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
+- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Kritik ayrım ve risk
-36 hücreli oyun tahtası ile 405 yüzey hücreli açınım aynı topoloji değildir. Yüz üyeliği ve fiziksel benzersiz hücre sayısı ayrılmalı; ortak kenar hücrelerinin çoklu yüz üyeliği modellenmeli. Koordinat/adjacency/constraint grafiği doğrulanmadan solver veya tekil çözüm iddiası yapılamaz.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## Kaynak sınırı
-Bu belge sohbet ve ilişkilendirilmiş eklerin sentezidir; ham transkript değildir. Önerilen mimari/kod, bağımsız repo veya test kanıtı olmadan uygulanmış sayılmaz.
+- Dış kaynak dosyası sayısı: **7**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Güncel Harici Kaynak Durumu
+
+- Doğrulanmış harici kaynak sayısı: 7.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

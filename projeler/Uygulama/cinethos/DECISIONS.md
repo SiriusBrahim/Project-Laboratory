@@ -1,27 +1,25 @@
-# Cinethos — Kararlar ve Sabit İlkeler
+# Cinethos (CineTrack) / Film-Dizi Takip Uygulaması - Kararlar
 
-## Ürün ve mimari
-- Ürün adı CineTrack'ten Cinethos'a evrilmiştir.
-- Ana kaynak deposu SiriusBrahim/Cinethos olarak kullanılmalıdır; eski 6yildiz9-maker/cinetrack deposu tarihsel bağlamdır.
-- Uygulama tek kullanıcı tarafından kullanılmaktadır. Kullanıcı deneyimini etkilemeyen bir gereklilik yoksa auth/ağ refaktörü öncelik değildir.
-- Modülerlik, performans ve mevcut veri davranışını korumak önceliklidir.
-- Web/TypeScript ile Android Native/Compose işleri ayrı geliştirme hatları olarak belgelenmelidir.
+## Doğrulanmış kararlar
 
-## Veri ve yedekleme
-- Kaynak kod deposu ile kalıcı kullanıcı verisi deposu ayrı tutulabilir.
-- Yerel ve uzak veri miktarı yalnızca dosya sayısı ile değil, manifest/hash ve içerik bazlı doğrulama ile karşılaştırılmalıdır.
-- Kısmi başarısızlıkta senkronizasyon kaldığı yerden devam edebilmelidir.
-- Bozuk JSON, sağlıklı yedek dosyanın üzerine yazılmasına yol açmamalıdır; atomik yazım ve kurtarma akışı gerekir.
-- Public veri deposu seçilirse kişisel izleme listesi/profil verilerinin herkese açık olacağı açıkça gösterilmelidir.
-- Excel yedeği ayrı bir sunum/taşınabilirlik çıktısıdır; ana veri kaynağının yerini almaz.
+- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
+- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
 
-## Öneri ve zevk profili
-- Zevk profili derinliği advanced, kontrol yaklaşımı hybrid olarak seçildi.
-- Film ve dizi kapsamı birlikte ele alınabilir; ancak içerik türü filtreleri veri havuzlarını yanlışlıkla birbirine karıştırmamalıdır.
-- Otomatik profil mevcut izleme geçmişinden türetilmeli ve her metriğin hangi içeriklerden etkilendiği izlenebilir olmalıdır.
-- IMDb verisi için izinli API veya lisanslı erişim önceliklidir. Ücretsiz anahtar bulunmaması izinsiz veri çekme yetkisi vermez.
+## Belirtilmemiş / Açık soru
 
-## Görsel tasarım
-- Kullanıcı açıkça yalnızca görsel tasarım dediğinde veri/hafıza/iş mantığı değiştirilmemelidir.
-- Profilde liste büyümesi, kaydırma ve erişilebilirlik düşünülmelidir.
-- Paylaşılan Compose ekranındaki persona/puan/istatistikler örnek veridir; gerçek profil sonucu olarak kaydedilmemelidir.
+- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
+- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `22`, ChatGPT `10`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **25**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

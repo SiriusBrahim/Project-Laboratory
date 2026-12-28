@@ -1,24 +1,44 @@
-# Onayla Beni / ApproveMe — Birleşik Zaman Çizelgesi ve Karar Takibi
+---
+kaynaklar: "Gemini ve ChatGPT"
+proje: "onayla-beni"
+guncelleme_tarihi: "2026-12-24"
+---
 
-## Zaman çizelgesi
+# onayla-beni - Birleşik Zaman Çizelgesi ve Karar Takibi
 
-| Tarih | Kaynak | Sohbet referansı | Somut konu / çalışma |
+Bu dosya yalnızca `ham_sohbetler/` altındaki Gemini ve ChatGPT ham sohbet metinlerinden ve bağlantılı eşleme kanıtlarından üretilmiştir.
+
+## 1. Birleşik İlerleme Zaman Çizelgesi
+
+| Tarih | Kaynak | Sohbet Dosyası | Somut adım / karar |
 |---|---|---|---|
-| 2026-07-15 | Gemini | `2026-07-15_puan-sistemin-sadece.md` | Kullanıcı yürüdükçe ödül veren, kendi kendini finanse edebilecek bir uygulama fikrini anlattı. |
-| 2026-10-12 | ChatGPT | `chatgpt_2026-10-12_onayla-beni-uygulama.md` | Kullanıcının anlattığı olay/karar için mizahi, resmî veya övgülü yanıt üreten; mikro ödeme temelli eğlence uygulaması tasarlandı. |
-| 2026-10-12 | Gemini | `2026-10-12_onay-kullanici-kullanicinin.md` | İnsanların yaptıkları veya söyledikleri şeyler için onay aramasından esinlenen uygulama fikri. |
+| 2026-07-15 | Gemini | `2026-07-15_puan-sistemin-sadece.md` | Kullanıcı **Tarih:** 2026-07-15T02:37:22.412Z Kullanıcılarına gerçekten yürüdükçe ödül veren bir uygulama yapabilir miyiz? Ama sistem kendi kendini beslemeli. Yani hem bana kazandırmalı hem kullanıcılara Gemini |
+| 2026-10-12 | ChatGPT | `chatgpt_2026-10-12_onayla-beni-uygulama.md` | 2026-10-12: Mizahi, resmi veya övgülü yanıt veren mobil hizmet tasarlandı. Model küçük ödemeli mikro işlemlere dayanıyordu. |
+| 2026-10-12 | Gemini | `2026-10-12_onay-kullanici-kullanicinin.md` | Kullanıcı **Tarih:** 2026-10-12T10:44:36.688Z akşam izlediğim skeçten bir uygulama fikri geldi aklıma. onaylanma üzerine bir skeçti. atıyorum yaptığın birşey onaylansın ister ya insan. işte uygulamada hesap açan insanlar; yaptığı,söylediği, veya herhangi bir şeyi uygulama tarafın... |
 
-## Ürün kararları ve ayrıştırma
+## 2. Özellik ve Karar Yaşam Döngüsü
 
-- ApproveMe'nin çekirdek fikri, kullanıcının anlattığı olaya özgü eğlenceli bir onay metni/sertifika üretmektir.
-- Yürüyüşe dayalı ödül ve kendi kendini finanse etme fikri 2026-07-15 tarihli ayrı bir konu olarak görünür; ApproveMe ile aynı ürün olduğuna dair yeterli kanıt yoktur.
-- Onay metni gerçek mahkeme kararı, uzman görüşü veya nesnel doğruluk hükmü değildir; eğlence ürünü çerçevesi korunmalıdır.
-- Mağaza kuralları, KVKK ve mikro ödeme koşulları kaynakta bağlantı olarak anılmıştır; güncel sayfa içerikleri ZIP'te bulunmamaktadır.
+| Özellik / Karar | İlk Tarih & Kaynak | Son Durum | Durum Etiketi | Not |
+|---|---|---|---|---|
+| Belirli özellik/karar yaşam döngüsü | Belirlenemedi | Ham sohbetlerde devamlılık veya değişim kanıtı yetersiz | Durum belirlenemedi | Bu nedenle karar yaşam döngüsü etiketi atanmadı. |
 
-## Açık noktalar
+## 3. Çapraz Kaynak Çelişkileri
 
-Ürün kapsamı, ödeme sağlayıcısı, içerik moderasyonu, veri saklama, sertifika tasarımı ve mağaza yayını doğrulanmamıştır.
+- Ham sohbet dosyaları arasında doğrudan, aynı konuya ait açık bir çelişki veya kopukluk bulunamadı.
 
-## Kaynak sınırı
+## Ek: Ham Kaynakta Eksik Dış Kaynaklar
 
-Sohbet dosya adları ZIP içindeki kaynak kayıtlarına referanstır. Ham sohbet transkriptleri GitHub'a yüklenmemiştir.
+- 2026-10-12 - `chatgpt_2026-10-12_onayla-beni-uygulama.md`: Google Play, Apple App Store ve KVKK yönergeleri bağlantılı; sayfa içerikleri dışa aktarımda arşivli değil.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Dış Kaynaklar ve Kanıtlar
+
+- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
+- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
+- Bu proje için doğrulanmış dış kaynak dosyası bulunmadı.

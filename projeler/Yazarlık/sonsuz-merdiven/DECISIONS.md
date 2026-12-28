@@ -1,13 +1,18 @@
-# Sonsuz Merdiven — Kararlar
+# 13 Bulut Hikâyesi - Kararlar
 
-## Kullanıcı tarafından belirlenenler
-- Çalışma, kısa hikâye fikri olarak Yazarlık kategorisinde arşivlenecek.
-- Başlangıç durumu: Karakter, başı ve sonu görünmeyen bir merdivende uyanır.
-- Yukarı ve aşağı hareket ederek çıkış araması sonuç vermez.
+## Doğrulanmış kararlar
 
-## Henüz karar verilmemiş
-- Hikâyenin türsel tonu ve nihai yorumu.
-- Merdivenin gerçek, rüya, simülasyon veya metafor olup olmadığı.
-- Final ve karakterin çıkış yöntemi.
+- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
+- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
 
-Asistanın ilk fikir önerileri (durmak, kuralları bozmak, algıyı sorgulamak, kabullenmek) kullanıcı kararı değildir.
+## Belirtilmemiş / Açık soru
+
+- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
+- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

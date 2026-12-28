@@ -1,14 +1,18 @@
-# Spotify Playlist Scraper — Kararlar ve Açık Noktalar
+# Spotify Playlist Scraper - Kararlar
 
-## Kullanıcı tarafından belirtilenler
-- Playlist içeriğini tarayıp parça sırası, şarkı adı ve sanatçı adı çıkarmak.
-- Verileri JSON ve daha sonra Excel olarak dışa aktarmak.
-- Sanal kaydırma/listenin tamamını tarama, kayıt kaybını ve duplicate sorunlarını kontrol etme.
-- Sonraki aşamada mevcut dosyayı atlama, Türkçe karakterleri düzgün işleme ve indirilemeyen parçaların nedenini loglama talepleri.
+## Doğrulanmış kararlar
 
-## Ayrı iş akışı olarak tutulacaklar
-- Playlist verisi çıkarma/bookmark aracı.
-- yt-dlp/FFmpeg ile medya dosyası indirme denemeleri.
+- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
+- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
 
-## Açık noktalar
-Spotify erişim yöntemi, API koşulları, veri/medya kullanım hakları, son çalışan sürüm ve gerçek dosya bütünlüğü doğrulanmamıştır. Asistanın scraper/proxy önerileri kullanıcı kararı veya hizmet koşullarına uygunluk kanıtı değildir.
+## Belirtilmemiş / Açık soru
+
+- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
+- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

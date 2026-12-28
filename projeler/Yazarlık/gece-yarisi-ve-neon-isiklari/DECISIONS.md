@@ -1,51 +1,31 @@
-# Kararlar ve Kaynak Ayrımı — Gece Yarısı ve Neon Işıkları
+# Kararlar ve Açık Sorular
 
-## Kullanıcı tarafından belirlenmiş proje unsurları
+## Kullanıcı ifadeleri
+- - 2025-12-26 19:18: “Cheri Cheri Lady”den aşk öyküsü, “Brother Louie”den de esinlenme; gece/kulüp, tek mekân ve tek zaman, zamansız paragraflar olasılığı.
+- - 19:21: Kullanıcının paylaştığı taslakta Elias’ın Lara’ya ilgisi, Louie’nin araya girişi ve Lara’nın kimsenin mülkü olmayı reddetmesi var.
+- - 19:22–19:24: Duyusal katman, donmuş kareler, aynalar/yansımalar, 1986, yağmur/neon, kaset ve “Gece Yarısı ve Neon Işıkları” taslak başlığı.
+- - 19:26: Tek parça, finali olan yaklaşık 1000 kelime ve Elias–Lara–Louie aşk üçgeni talebi.
+## ChatGPT önerileri
+- - Asistan Elias’ın anlatıcı olmasını, müzikte gerilim kırılmasını, Lara’nın özne kalmasını ve dış alanın mekân sınırının netleştirilmesini önerdi.
+- - Asistan yüzleşme sahnesi ve yaklaşık 1000 kelimelik tamamlanmış öykü taslağı verdi. Bu taslaklardaki sahne/son ayrıntıları kullanıcı onaylı nihai kanon sayılmaz.
+- - Kullanıcının bir taslağında karakterler kulüpten dışarıya çıkar; asistan bunun tek mekân sınırını gevşettiğini belirtti. Son metin de kulüp kapısı/arka alan ve dışarı geçişleri arasında kesin sınır tanımlamıyor.
+## Açık sorular
+- - “Gece Yarısı ve Neon Işıkları” nihai başlık mı?
+- - Tek mekân yalnızca diskotek içi mi, kapı önü/arka kapı da dahil mi?
+- - 1986, iki şarkı esini, kaset ve Lara’nın finalde bağımsız seçimi kesin öğeler mi?
+- - Asistanın 1000 kelimelik taslağı kabul edildi mi; bakış açısı ve karakter geçmişleri net mi?
+ChatGPT taslağı kullanıcı kararı değildir.
 
-- Eser kısa hikâye formatındadır; uzun roman veya çok bölümlü eser değildir.
-- İlham kaynakları Modern Talking'in *Cheri Cheri Lady* ve *Brother Louie* şarkılarıdır.
-- Hikâyenin dönemi 1986'dır.
-- Temel mekân 1980'ler atmosferindeki bir diskotektir.
-- Olaylar tek bir gece içinde geçmelidir.
-- Tek mekân ilkesi temel anlatı kısıtlamasıdır.
-- Ana karakterler Elias, Lara ve Louie'dir.
-- Elias, Lara'ya âşık olan erkek karakterdir.
-- Louie, Elias'ın arkadaşı ve Lara'ya ilgi duyan rakibidir.
-- Ana dramatik yapı aşk üçgeni, kıskançlık ve yüzleşmedir.
-- Lara'nın kendi iradesi ve bağımsızlığı korunmalıdır.
-- Tamamlanmış ve anlamlı bir final hedeflenmektedir.
-- İlk hikâye taslağı yaklaşık 1000 kelime civarında istenmiştir; kesin kelime sayısı ölçülmemiştir.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-## Asistan önerileri — kesin kullanıcı kararı sayılmaz
+- Ham sohbet kaynakları: Gemini `0`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-- Elias'ın birinci tekil şahıs anlatıcı olması.
-- Kısıtlı çoklu bakış açısı veya güvenilmez anlatıcı kullanımı.
-- Ayna/yansıma motiflerinin belirginleştirilmesi.
-- Müzik değişimlerine göre cümle ritminin değiştirilmesi.
-- Arka kapının yüzleşme alanı olarak kullanılması.
-- Lara'nın finalde iki erkeği de reddetmesi ve belirli aforizmalarla bitiş.
-- Duyusal ayrıntıların beş duyu üzerinden sistematik kullanılması.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## Kaynak taslağında yer alan ama nihai karar olmayan öğeler
-
-- Lara'nın gümüş renkli ceketi ve taslaktaki fiziksel/atmosferik betimlemeleri.
-- Elias'ın elinde *Modern Talking* kaseti taşıması.
-- Louie'nin gömleğinin ilk düğmesinin açık olması.
-- Yüzleşme sırasında kullanılan diyaloglar.
-- Lara'nın "Ben kimsenin dünyası değilim" ifadesi.
-- Hikâyenin sonundaki kaset ve suskunluk imgesi.
-
-Bu öğeler mevcut ilk taslağın parçalarıdır; nihai sürümde korunmaları zorunlu değildir.
-
-## Açık kararlar ve çelişkiler
-
-1. Anlatıcı: Elias'ın birinci tekil şahıs mı, üçüncü tekil sınırlı bakış mı kullanılacağı kararlaştırılmadı.
-2. Tek mekân: Kulüp dışındaki yağmurlu alanın mekân sınırına dâhil edilip edilmeyeceği netleştirilmedi. Kullanıcının temel ilkesi tek mekândır; taslaktaki dışarı çıkma sahneleri bu ilkeyle çelişir.
-3. Louie'nin motivasyonu: Lara'ya gerçek duyguları mı var, Elias'ı mı kıskandırmak istiyor, yoksa rekabetten mi hoşlanıyor bilinmiyor.
-4. Lara'nın Louie'ye karşı hisleri ve üç karakterin geçmiş ilişkileri bilinmiyor.
-5. Finalin mevcut taslaktaki biçimi nihai kullanıcı onayı almamıştır.
-6. 1986 dönem ayrıntıları ve şarkıların kronolojik uygunluğu doğrulanmamıştır.
-
-## Koruma ilkesi
-
-Kaynak sohbet raporu ve EK A'daki ilk öykü metni `sources/` altında değiştirilmeden saklanır. Merkezi belgeler kaynak raporun yerine geçmez. Kullanıcı kararı, asistan önerisi, taslakta geçen yaratıcı ayrıntı ve açık belirsizlik birbirine karıştırılmaz.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

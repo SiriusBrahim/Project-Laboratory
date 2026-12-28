@@ -1,29 +1,37 @@
-# Sirius AI Haber
+# Sirius AI Haber Uygulaması
 
-Kotlin + Jetpack Compose tabanlı Android haber uygulaması. Kaynak sohbetlerde bildirilen mimari; Supabase/PostgREST, Ktor/Supabase client, Room offline cache, DataStore, WorkManager, semantik arama, cluster tabanlı benzer haberler, Sirius AI Analizi, AdMob ve marka varlıklarını kapsar.
+- Kategori: Uygulama
+- Depo durumu: Mevcut
+- Ham sohbet sayısı: 10
 
-## 2026-05-20 bildirilen Android istemci durumu
-- Material 3, MVVM ağırlıklı yapı.
-- Supabase `mobile_news_feed_v1` akışı; sonsuz kaydırma; kategori/kaynak filtreleri; ID ile detay yükleme; `cluster_id` ile benzer haberler.
-- Room `cached_articles`: normal haberlerde en fazla 100 kayıt ve 7 günden eski kayıtların temizliği; bookmark kayıtları bu sınırdan muaf.
-- Görsel URL'si yoksa Open Graph/Twitter metadata'sından görsel bulma; bulunamazsa yerel Sirius fallback kartı.
-- WorkManager bildirimleri; kullanıcı ayarlarına göre zaman, kaynak ve kategori filtresi; Room bildirim geçmişi ve okunmamış sayaç.
-- AdMob alt banner, ana sayfada her 5 haberde bir native slot ve detayda dört native slot; slot cache davranışı bildirildi.
-- Google Play Billing altyapı iskeleti var; ürün ID'leri etkin değil.
-- Yerel Sirius AI Analizi ve aramada semantik genişletme; bu sohbette ücretli harici AI çağrısı yapılmadığı bildirildi.
+## Kapsam
 
-## Daha önceki kaynaklar
-2026-05-03 plan/öneriler, 2026-05-07 yama kodu, 2026-05-28 radyo özelliği planı ve 2026-05-20 teknik durum sohbetleri kaynak indeksinde listelenir.
+Bu klasör, Gemini sohbet geçmişinde Sirius AI Haber Uygulaması bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
 
-## Kaynaklar
-- [Kaynak indeksi](sources/chatgpt-export-source-index.md)
-- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
-- [Proje geçmişi](PROJECT_HISTORY.md) · [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
+## Sonuçların kapsam sınırı
 
-Bu özellik ve durumlar kullanıcı tarafından sohbet içinde bildirilen bilgilerdir; burada güncel repository/build doğrulaması yapılmamıştır.
+- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
+- Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
+- Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
 
-## Birleşik Gemini + ChatGPT dışa aktarımı
-- Kaynak sohbet: **15** (Gemini 10, ChatGPT 5); toplam **506 mesaj**.
-- Kaynak kronolojisi ve ek kapsam: [Gemini + ChatGPT kaynak referansı](sources/gemini-chatgpt-export-reference.md).
-- Gemini kayıtları RSS, Supabase veri/işleme akışı, clustering ve veritabanı operasyonlarını; ChatGPT kayıtları plan, yama, logo, Android durum ve radyo fikrini kapsar.
+## Arşiv belgeleri
+
+- Mevcut durum: CURRENT_STATUS.md
+- Kararlar: DECISIONS.md
+- Sonraki adımlar: NEXT_STEPS.md
+- Proje geçmişi: PROJECT_HISTORY.md
+- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `10`, ChatGPT `4`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **40**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

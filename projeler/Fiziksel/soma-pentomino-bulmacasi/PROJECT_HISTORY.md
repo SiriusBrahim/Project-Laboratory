@@ -1,7 +1,16 @@
 # Soma / Pentomino Fiziksel Bulmacası — Proje Geçmişi
 
-- **2025-06-08:** Kullanıcı fiziksel Tetris'te tamamlanan satırları temizleme ve T parçasının bir kısmını ayırma problemlerini gündeme getirdi.
-- **2025-06-08:** Kullanıcı fiziksel Tetris yerine Soma Küpü'nün daha uygulanabilir olabileceğini belirtti.
-- **2025-06-08:** Kullanıcı Pentomino ile Soma Küpü'nü birleştirerek küp ve alternatif şekiller için görev kartları oluşturma fikrini ekledi.
+## Sohbet kronolojisi
 
-Kaynak tek ChatGPT sohbetidir; fiziksel tasarım henüz prototiplenmemiştir.
+- 2025-06-08 — `ham_sohbetler/chatgpt_2025-06-08_fiziksel-tetris-tasar-m.md` — 6 mesaj (ChatGPT): Fiziksel Tetris’in parça temizleme sorunu ardından Soma/Pentomino fikri.
+
+## Kaynak sınırı
+
+Tarih ve mesaj sayıları ham sohbet frontmatter'ından alınmıştır; konuşmadaki tamamlanma iddiaları bağımsız doğrulama değildir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

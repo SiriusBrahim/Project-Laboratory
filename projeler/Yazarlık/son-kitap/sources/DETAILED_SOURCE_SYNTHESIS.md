@@ -1,5 +1,31 @@
-# Son Kitap — Ayrıntılı Kaynak Sentezi
+# Kitap Metinleri İçin Anlamsal Kataloglama / Kitap Yayıncılığı / Kitap Yayınlama / Sarı romanı - Ayrıntılı Kaynak Sentezi
 
-- Ana kaynak sohbeti: 2026-02-12 — Distopik Kitap Arşivi — `698db6ea-fd74-8332-84a9-98a7498a36a7`.
+## Kaynak kapsamı
 
-Dünya: 2087'de kitaplar müzelerdeki antikalardır. Merkezi Bilgi Dağıtım Sistemi bilgiyi doğrudan zihinlere aktarır. 2070 Bilgi Standardizasyonu Yasası kitapları verimsiz bilgi aracı saymış; yalnızca sistemin onayladığı standart bilgi paketleri kalmıştır. Mira teknisyendir; Kitap_Arşivi_Gizli dosyasında yüzlerce yasak roman/şiir/felsefe kitabı bulur. 1984 ve Fahrenheit 451 okudukça sistemi sorgular. Güvenlik polisi erişimini tespit eder. Mira kitapları veri diskine kopyalayıp duvar çatlağına saklar; ardından zihni zararlı bilgilerden temizlenir ve itaatkâr vatandaşa dönüşür. Disk geleceğe kalmış umut/direniş izidir. Temalar: sansür, bilgi tekeli, düşünce standardizasyonu, hafıza/kimlik kontrolü. Asistan önerileri: üç perde, 1200–1500 kelime, kişisel kayıp, sistem mimarisi, yakalanmayı genişletme, steril polis dili, özgün final; bunlar kullanıcı kararı değil. Açık: arşivi kimin kurduğu, diski kimin bulacağı, zihin temizliğinin tam başarıp başarmadığı, kısa öykü/roman formatı.
+- Bu sentezin kaynağı: 4 ham sohbet dosyası.
+- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
+
+## Kaynaklanan kullanıcı taleplerinden örnekler
+
+- seninle daha önce konuşmuş muyduk hatırlamıyorum. mailimle yaklaşık 1000 tane kadar farklı kitaplardan kısa parçalar var. bunları pdf olarak indirdim. şu an benim ihtiyacım olan bunların teknik detayını otomatik belirleyecek bir basit program. ama ondan önce bu yazıların kimliğini oluşturacak bu teknik detaylar ne olabilir onları belirlemek
+- kitabı google kitaplarda yayınlamayı düşünüyorum kısa bir açıklama yazısı hazırlayabilir misin? ve bir de kitap türü kodlarını verir misin
+- bu adımda tıkandım. Bu adımdan sonra ne yapmalıyım?
+- bir metin editörü gibi davranarak bu metinde yapılmasını tavsiye edebileceğin şeyler neler? maddeler halinde yazabilir misin?
+
+## Belirsizlikler
+
+- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
+- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Güncel Harici Kaynak Durumu
+
+- Doğrulanmış harici kaynak sayısı: 0.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

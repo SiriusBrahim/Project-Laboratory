@@ -1,14 +1,28 @@
 # Soma / Pentomino Fiziksel Bulmacası
 
-Fiziksel Tetris fikrindeki satır temizleme ve şekil parçalama sorunlarından hareketle Soma Küpü ve Pentomino parçalarını birleştiren, küp ve alternatif görev şekilleri oluşturulan fiziksel bulmaca konsepti.
+- Kategori: Fiziksel İşler
+- Arşiv durumu: Yeni proje çekirdeği
+- Ham sohbet: 1 (ChatGPT 1); 6 mesaj
 
-## Kullanıcı tarafından belirtilen yön
-- Fiziksel Tetris'te tamamlanan satırların yok edilmesi ve T parçasının yalnızca bir bölümünün temizlenmesi mekanik sorunları ortaya çıkarılmıştır.
-- Kullanıcı Soma Küpü'nün daha uygulanabilir olabileceğini belirtmiştir.
-- Kullanıcı Pentomino şekilleriyle küp oluşturma ve alternatif şekiller için görev kartları fikrini eklemiştir.
+## Kapsam
+
+Soma / Pentomino Fiziksel Bulmacası için yalnızca ham sohbetlerde desteklenen içerik arşivlenmiştir.
+
+## Kaynaklar
+
+- ChatGPT: `ham_sohbetler/chatgpt_2025-06-08_fiziksel-tetris-tasar-m.md` — 6 mesaj — Fiziksel Tetris’in parça temizleme sorunu ardından Soma/Pentomino fikri.
+
+## Kanıt sınırı
+
+Asistan/Grok önerileri kullanıcı kararı veya doğrulanmış teknik gerçek sayılmaz. Eksik ekler ve açık sorular aşağıdaki belgelerde belirtilmiştir. Uygulanmış ürün ya da doğrulanmış mühendislik iddiası yoktur.
 
 ## Belgeler
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
-- [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
-- [Proje geçmişi](PROJECT_HISTORY.md) · [Kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [Kaynak referansı](sources/gemini-chatgpt-export-reference.md)
+
+`CURRENT_STATUS.md` · `DECISIONS.md` · `NEXT_STEPS.md` · `PROJECT_HISTORY.md` · `TIMELINE_VE_KARARLAR.md` · `sources/DETAILED_SOURCE_SYNTHESIS.md` · `sources/chatgpt-export-source-index.md`<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

@@ -1,16 +1,37 @@
-# Pixelfang: Snake Maze
+# PixelFang- Snake Maze / SnakeInfiniteMazeWeb Oyunu / SnakeMaze2026 Android Oyunu
 
-Android odaklı Snake/labirent oyunu. Kullanıcı marka adını Pixelfang: Snake Maze seçti. Modlar Maze, Classic, Time Attack, Survival; özel yemler, kariyer/rütbe, başarımlar ve Klasik/Modern temalar. Kaynak repo bağlantıları [SnakeMaze2026Android](https://github.com/6yildiz9-maker/SnakeMaze2026Android) ve sonraki denetimde [PixelFang-Snake-Maze](https://github.com/SiriusBrahim/PixelFang-Snake-Maze). Denetim belgesindeki paket kimliği: com.aiwhishpers.snakemaze2026. Modern tema ve Game Over donması açık; gerçek cihaz/UX testleri yapılmadı.
+- Kategori: Uygulama
+- Depo durumu: Mevcut
+- Ham sohbet sayısı: 7
 
-## Belgeler
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
-- [Proje geçmişi](PROJECT_HISTORY.md)
-- [Güncel durum](CURRENT_STATUS.md)
-- [Kararlar](DECISIONS.md)
-- [Sonraki adımlar](NEXT_STEPS.md)
-- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+## Kapsam
 
-## Birleşik Gemini + ChatGPT dışa aktarımı
-- Kaynak sohbet: **9** (Gemini 7, ChatGPT 2); toplam **195 mesaj**.
-- Kaynak dosya listesi ve ürün/teknik evrim: [Gemini + ChatGPT kaynak referansı](sources/gemini-chatgpt-export-reference.md).
-- ZIP, erken Android özel proje kaydını, web oyunu bağlantısını, PixelFang marka/tema çalışmalarını ve son teknik hata denetimlerini birlikte kapsar. Oyun önerisi gibi genel talepler, ürün gereksinimi olarak yorumlanmamalıdır.
+Bu klasör, Gemini sohbet geçmişinde PixelFang- Snake Maze / SnakeInfiniteMazeWeb Oyunu / SnakeMaze2026 Android Oyunu bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
+
+## Sonuçların kapsam sınırı
+
+- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
+- Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
+- Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
+
+## Arşiv belgeleri
+
+- Mevcut durum: CURRENT_STATUS.md
+- Kararlar: DECISIONS.md
+- Sonraki adımlar: NEXT_STEPS.md
+- Proje geçmişi: PROJECT_HISTORY.md
+- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `7`, ChatGPT `2`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **6**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

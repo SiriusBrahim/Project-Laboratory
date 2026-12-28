@@ -1,0 +1,207 @@
+package com.example.siriusaihaber.data.repository
+
+import android.util.Log
+import com.example.siriusaihaber.data.local.dao.ArticleDao
+import com.example.siriusaihaber.data.local.entities.ArticleEntity
+import com.example.siriusaihaber.data.models.Article
+import com.example.siriusaihaber.data.remote.api.NewsApiService
+import com.example.siriusaihaber.domain.clustering.CosineSimilarity
+import com.prof18.rssparser.RssParser
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.withContext
+import okhttp3.OkHttpClient
+import retrofit2.Retrofit
+import retrofit2.converter.gson.GsonConverterFactory
+import java.util.concurrent.TimeUnit
+
+class HaberRepository(private val articleDao: ArticleDao) {
+
+    private val rssParser = RssParser()
+    private val ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFqbnp5a2pta2t3ZmFmYmRxZG13Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzY2NzE3ODQsImV4cCI6MjA5MjI0Nzc4NH0.3O97bxpnuOsoiULFwhKs04eKG1lU8B4sg_S2aWIQLUs"
+
+    // Supabase API Servisi (Gelişmiş Header Yapılandırması ile)
+    private val apiService: NewsApiService by lazy {
+        val okHttpClient = OkHttpClient.Builder()
+            .connectTimeout(30, TimeUnit.SECONDS)
+            .readTimeout(30, TimeUnit.SECONDS)
+            .addInterceptor { chain ->
+                val original = chain.request()
+                val request = original.newBuilder()
+                    .header("apikey", ANON_KEY)
+                    .header("Authorization", "Bearer $ANON_KEY")
+                    .header("Content-Type", "application/json")
+                    // Upsert (varsa güncelle yoksa ekle) için kritik başlık:
+                    .header("Prefer", "resolution=merge-duplicates")
+                    .build()
+                chain.proceed(request)
+            }
+            .build()
+
+        Retrofit.Builder()
+            .baseUrl("https://ajnzykjmkkwfafbdqdmw.supabase.co/rest/v1/")
+            .client(okHttpClient)
+            .addConverterFactory(GsonConverterFactory.create())
+            .build()
+            .create(NewsApiService::class.java)
+    }
+
+    private val feeds = listOf(
+        Triple("https://news.google.com/rss?hl=tr&gl=TR&ceid=TR:tr", "Genel", "Google Haberler"),
+        Triple("https://news.google.com/rss/sections/topic/BUSINESS?hl=tr&gl=TR&ceid=TR:tr", "Ekonomi", "Google Haberler"),
+        Triple("https://news.google.com/rss/sections/topic/TECHNOLOGY?hl=tr&gl=TR&ceid=TR:tr", "Teknoloji", "Google Haberler"),
+        Triple("https://news.google.com/rss/sections/topic/SCIENCE?hl=tr&gl=TR&ceid=TR:tr", "Bilim", "Google Haberler"),
+        Triple("https://news.google.com/rss/sections/topic/HEALTH?hl=tr&gl=TR&ceid=TR:tr", "Sağlık", "Google Haberler"),
+        Triple("https://www.trthaber.com/manset_articles.rss", "Genel", "TRT Haber"),
+        Triple("https://www.cumhuriyet.com.tr/rss", "Genel", "Cumhuriyet"),
+        Triple("https://www.donanimhaber.com/rss/tum/", "Teknoloji", "DonanımHaber"),
+        Triple("https://www.webtekno.com/rss.xml", "Teknoloji", "Webtekno"),
+        Triple("https://www.bloomberght.com/rss", "Ekonomi", "Bloomberg HT"),
+        Triple("https://www.ntv.com.tr/son-dakika.rss", "Son Dakika", "NTV")
+    )
+
+    fun getArticlesFlow(): Flow<List<Article>> {
+        return articleDao.getAllArticles().map { entities ->
+            val allArticles = entities.map { it.toDomain() }
+                .sortedByDescending { it.published } // Önce en günceller
+
+            val result = mutableListOf<Article>()
+            val processedClusters = mutableSetOf<Int>()
+
+            // Kümeleme ve Dağıtma Mantığı
+            for (article in allArticles) {
+                if (article.clusterId == null) {
+                    result.add(article)
+                } else if (!processedClusters.contains(article.clusterId)) {
+                    val related = allArticles.filter { 
+                        it.clusterId == article.clusterId && it.link != article.link 
+                    }
+                    // Ana habere ilişkili olanları bağla
+                    result.add(article.copy(relatedArticles = related))
+                    processedClusters.add(article.clusterId!!)
+                }
+            }
+            
+            // KRİTİK DOKUNUŞ: Kaynak Çeşitliliği Sağlama (Interleave)
+            interleaveArticles(result)
+        }
+    }
+
+    private fun interleaveArticles(articles: List<Article>): List<Article> {
+        val groups = articles.groupBy { it.source }.values.map { it.toMutableList() }.toMutableList()
+        val interleaved = mutableListOf<Article>()
+        while (groups.isNotEmpty()) {
+            val iterator = groups.iterator()
+            while (iterator.hasNext()) {
+                val group = iterator.next()
+                if (group.isNotEmpty()) {
+                    interleaved.add(group.removeAt(0))
+                }
+                if (group.isEmpty()) {
+                    iterator.remove()
+                }
+            }
+        }
+        return interleaved
+    }
+
+    suspend fun refreshArticles() = withContext(Dispatchers.IO) {
+        val allFetchedItems = mutableListOf<ArticleEntity>()
+        
+        feeds.forEach { (url, category, defaultSource) ->
+            try {
+                val channel = rssParser.getRssChannel(url)
+                channel.items.forEach { item ->
+                    val description = item.description ?: item.content ?: ""
+                    
+                    // Google News Akıllı Kaynak Ayıklama
+                    val cleanSource = if (defaultSource == "Google Haberler" && item.title?.contains("-") == true) {
+                        item.title?.substringAfterLast("-")?.trim() ?: "Google Haberler"
+                    } else {
+                        defaultSource
+                    }
+
+                    allFetchedItems.add(
+                        ArticleEntity(
+                            title = item.title ?: "",
+                            summary = cleanHtml(description),
+                            link = item.link ?: "",
+                            source = cleanSource,
+                            published = item.pubDate,
+                            category = category,
+                            imageUrl = item.image ?: extractImageUrl(description)
+                        )
+                    )
+                }
+            } catch (e: Exception) {
+                Log.e("HaberRepository", "RSS Hatası ($url): ${e.message}")
+            }
+        }
+
+        if (allFetchedItems.isNotEmpty()) {
+            // Yerel veritabanı işlemleri
+            val recentArticles = articleDao.getRecentArticles()
+            val combinedList = (recentArticles + allFetchedItems).distinctBy { it.link }
+            val clusteredItems = clusterArticles(combinedList)
+            articleDao.insertArticles(clusteredItems)
+            
+            // BULUT YÜKLEME (SUPABASE)
+            try {
+                val domainList = clusteredItems.map { it.toDomain() }
+                apiService.uploadNews(domainList)
+                Log.d("HaberRepository", "✅ Buluta yüklendi: ${domainList.size} haber")
+            } catch (e: retrofit2.HttpException) {
+                // Supabase'den dönen detaylı hata mesajını okumak için:
+                val errorBody = e.response()?.errorBody()?.string()
+                Log.e("HaberRepository", "❌ HTTP Hatası Kodu: ${e.code()}")
+                Log.e("HaberRepository", "❌ Supabase Detaylı Hata: $errorBody")
+            } catch (e: Exception) {
+                Log.e("HaberRepository", "❌ Beklenmedik Hata: ${e.localizedMessage}")
+            }
+        }
+    }
+
+    private fun extractImageUrl(description: String?): String? {
+        if (description == null) return null
+        val regex = Regex("<img[^>]+src=\"([^\"]+)\"")
+        return regex.find(description)?.groupValues?.get(1)
+    }
+
+    private fun cleanHtml(html: String): String {
+        return html.replace(Regex("<[^>]*>"), "").trim()
+    }
+
+    private suspend fun clusterArticles(newArticles: List<ArticleEntity>): List<ArticleEntity> {
+        val result = newArticles.toMutableList()
+        var nextClusterId = (System.currentTimeMillis() / 1000).toInt()
+
+        for (i in result.indices) {
+            if (result[i].clusterId != null) continue
+            
+            for (j in i + 1 until result.size) {
+                if (result[j].clusterId != null) continue
+                val similarity = CosineSimilarity.calculate(result[i].title, result[j].title)
+                if (similarity > 0.35) {
+                    if (result[i].clusterId == null) {
+                        result[i] = result[i].copy(clusterId = nextClusterId++)
+                    }
+                    result[j] = result[j].copy(clusterId = result[i].clusterId)
+                }
+            }
+        }
+        return result
+    }
+
+    private fun ArticleEntity.toDomain() = Article(
+        id = this.id,
+        title = this.title,
+        summary = this.summary ?: "",
+        link = this.link,
+        source = this.source ?: "Bilinmiyor",
+        published = this.published ?: "",
+        category = this.category ?: "Genel",
+        imageUrl = this.imageUrl,
+        clusterId = this.clusterId
+    )
+}

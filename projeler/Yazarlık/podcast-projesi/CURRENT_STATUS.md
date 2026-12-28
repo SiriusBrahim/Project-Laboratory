@@ -1,7 +1,22 @@
-# Podcast Projesi — Mevcut Durum
+# Podcast Projesi - Mevcut Durum
 
-- Kaynak: 2026-07-31 tarihli tek Gemini sohbeti / 2 mesaj.
-- Kullanıcı podcast yapmak istediğini belirterek konu önerileri istedi.
-- İlk yanıt; sinema/bilimkurgu, yaratıcı yazarlık/karanlık hikâyeler, teknoloji/yazılım, gece psikolojisi, motosiklet/yol hikâyeleri ve finans gibi konu kümeleri önerdi.
-- Kullanıcı daha sonra yalnızca konu başlıkları ve her biri için kısa örnek cümleler istedi.
-- Kullanıcının belirli bir konu, format veya yayın takvimi seçtiği kaynakta görünmüyor.
+## Kaynaklardan görülen durum
+
+- Sohbet arşivinde bu bağlamda 1 konuşma bulunmuştur.
+- Konuşmaların somut proje kararları ve raporlanan durumları ham sohbetlerde korunmuştur.
+
+## Öne çıkan kullanıcı taleplerinden örnekler
+
+- Podcast için konular söyler misin? Neler yapılabilir? Bir podcast yapalım
+
+## Belirtilmemiş / Açık soru
+
+- Güncel kod, derleme veya canlı sistem durumu bağımsız olarak doğrulanmamıştır.
+- Sohbetlerde tamamlandı olarak belirtilmeyen işler doğrulanmış tamamlanmış iş sayılmamıştır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

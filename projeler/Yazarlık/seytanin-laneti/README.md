@@ -1,36 +1,21 @@
 # Şeytanın Laneti
 
-- **Tür:** Korku / gerilim
-- **Durum:** Hikâye fikri ve senaryo uyarlaması aşaması
-- **Kaynak:** ChatGPT ile yapılan yaratıcı yazım konuşmaları
+Klasör başlığı “Şeytanın Laneti” altında iki ChatGPT fikri bulunuyor: (1) korku kitabı, deniz, balık, yavru kedi ve ölüm ilanı olaylı korku öyküsü/senaryosu (2025); (2) Şeytanın ağlayarak insana fısıldadığı cümleden hareketle “Şeytanın Gözyaşları” adlı psikolojik/felsefi taslak (2026). İki fikrin aynı eser olup olmadığı belirtilmemiştir.
 
-## Çekirdek Fikir
-Hikâyenin merkezinde **“Şeytan”** adlı korku kitabı vardır. Bir karakter, kayınvalidesinin bu kitabı okumaya başladıktan sonra onu şimdiye kadar okuduğu en korkunç kitap olarak tanımladığını ve korktuğu için kitabı bitiremediğini anlatır. Kayınvalide kitabı plaja götürür ve bir iskeleden denize atar. Anlatıcı ise gidip kitabın başka bir kopyasını alır.
+ChatGPT kaynakları: `chatgpt_2025-02-10_seytan-n-laneti-roman.md` (2025-02-10) ve `chatgpt_2026-10-17_seytan-n-gozyaslar-roman.md` (2026-10-17–2026-12-16). Gemini sohbeti yok. Ham transkriptler değiştirilmemiştir.
 
-## Bilinen Olay Öğeleri
-- Kitabın adı: **Şeytan**.
-- Kayınvalide kitabı çok korkunç bulur ve tamamlayamaz.
-- Kitabı plaja götürüp bir iskeleden denize atar.
-- Anlatıcı yeni bir kopya satın alır.
-- Önceki konuşmada bu çekirdek fikirden hareketle bir **senaryo uyarlaması** istenmiştir.
+- [CURRENT_STATUS](CURRENT_STATUS.md) · [DECISIONS](DECISIONS.md) · [NEXT_STEPS](NEXT_STEPS.md) · [PROJECT_HISTORY](PROJECT_HISTORY.md) · [Synthesis](sources/DETAILED_SOURCE_SYNTHESIS.md) · [Source index](sources/chatgpt-export-source-index.md) · [Timeline](TIMELINE_VE_KARARLAR.md)
 
-## Uyarlama İlkeleri
-- Kitabın korkutucu etkisi yalnızca karakterlerin söylediği sözlerle değil, sahnelenebilir olaylar ve gerilim üzerinden kurulmalı.
-- Kaynak fikrin temel olay sırası korunmalı.
-- Henüz belirlenmemiş karakter adları, lanet kuralları ve final açıklaması kesin bilgi gibi yazılmamalı.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-## Açık Geliştirme Alanları
-- Kitabın içeriği ile gerçek dünyadaki olaylar arasındaki ilişkinin nasıl kurulacağı.
-- Lanetin somut kuralları ve sınırları.
-- Anlatıcının kitabı yeniden satın almasının sonuçları.
-- Senaryo yapısı, karakter kadrosu ve final.
+- Ham sohbet kaynakları: Gemini `0`, ChatGPT `2`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Belgeler
-- [Birleşik zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md)
-- [Proje geçmişi](PROJECT_HISTORY.md) · [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
-- [Kaynak sohbet arşivi](./sources/2026-12-22-kaynak-sohbet-arsivi.md)
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## Gemini + ChatGPT dışa aktarımı
-- Bu klasöre eşleşen kaynak: **1 ChatGPT sohbeti / 4 mesaj**.
-- [Birleşik dışa aktarım kaynak referansı](sources/gemini-chatgpt-export-reference.md).
-- ZIP'teki 2026 “Şeytanın Gözyaşları” sohbeti ayrı proje klasörüne ayrılmıştır.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

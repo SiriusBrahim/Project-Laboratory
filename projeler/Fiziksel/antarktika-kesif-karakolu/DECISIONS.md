@@ -1,10 +1,21 @@
-# Antarktika Keşif Karakolu — Kararlar
+# Antarktika Keşif Karakolu (AKK) — Kararlar
 
-## Kullanıcının açıkça belirttiği tercihler
-- Konseptin yalnızca araç değil, mobil araştırma/yaşam karakolu olması.
-- İnsanlı kullanımda 3–4 kişilik mürettebat hedefi.
-- Modüler yapı, düşük zemin basıncı, enerji/yaşam desteği ve araştırma kapasitesinin bir arada düşünülmesi.
-- Gerçekçi ön fizibilite ve ölçek değerlendirmesi istenmesi.
+## Kullanıcının açıkça belirttiği karar ve tercihler
 
-## Karar olmayan öneriler
-VAWT, crab steering, Arşimet vidası, moonpool, nükleer/RTG enerji ve ileri yaşam destek önerileri kaynaklarda tartışılmıştır; nihai tasarım onayı veya mühendislik doğrulaması değildir.
+- Araç yerine mobil araştırma/yaşam karakolu konsepti benimsenmiştir.
+- İnsanlı kullanımda 3–4 kişi hedeflenmiştir.
+- Birleştirilmiş konsept, ölçü planı ve gerçekçi ön fizibilite istenmiştir.
+- İleri özellikler konsept önerisidir; doğrulanmış tasarım kararı değildir.
+
+## Açık sorular
+
+- Kütle, zemin basıncı, enerji bütçesi, güvenlik ve lojistik hesaplanmamıştır.
+- İleri malzeme, nükleer/RTG/hidrojen ve ekstrem hareket sistemleri doğrulanmamıştır.
+- CAD, uzman incelemesi veya saha testi yoktur.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

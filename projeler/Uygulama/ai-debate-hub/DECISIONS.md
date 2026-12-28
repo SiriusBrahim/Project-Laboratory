@@ -1,11 +1,18 @@
-# Kararlar ve Açık Noktalar
+# AI Debate Hub - Kararlar
 
-## Kaynakta doğrulanan
-- 2026-10-21: “AI Debate Hub” adı kullanılmış ve Gemini Canvas oluşturulduğu bildirilmiştir.
+## Doğrulanmış kararlar
 
-## Belirlenmemiş
-- Ürünün amacı, tartışma biçimi, model/ajan sayısı, moderasyon ve değerlendirme kuralları.
-- Kullanıcı arayüzü, veri saklama, dışa aktarma ve erişim modeli.
-- Canvas'ın güncel durumu ve kullanıcı tarafından kabul edilen özellikleri.
+- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
+- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
 
-Kaynakta bulunmayan gereksinimler tahmin edilmemiştir.
+## Belirtilmemiş / Açık soru
+
+- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
+- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

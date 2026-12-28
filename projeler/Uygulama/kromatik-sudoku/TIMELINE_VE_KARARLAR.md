@@ -1,33 +1,60 @@
-# Kromatik Sudoku — Birleşik Zaman Çizelgesi ve Karar Takibi
+---
+kaynaklar: "Gemini ve ChatGPT"
+proje: "kromatik-sudoku"
+guncelleme_tarihi: "2026-12-24"
+---
 
-## Kromatik Sudoku kaynak kronolojisi
+# kromatik-sudoku - Birleşik Zaman Çizelgesi ve Karar Takibi
 
-| Tarih | Kaynak | Sohbet referansı | Somut konu / karar |
+Bu dosya yalnızca `ham_sohbetler/` altındaki Gemini ve ChatGPT ham sohbet metinlerinden ve bağlantılı eşleme kanıtlarından üretilmiştir.
+
+## 1. Birleşik İlerleme Zaman Çizelgesi
+
+| Tarih | Kaynak | Sohbet Dosyası | Somut adım / karar |
 |---|---|---|---|
-| 2026-06-05 | ChatGPT | `chatgpt_2026-06-05_kromatik-sudoku-tasar-m.md` | Tam oyun tasarımı talebi; piramit/üçgen bölgeler, sayı sınırı ve büyük üçgenleri küçük hücrelere bölme geometrisi. |
-| 2026-06-05 | Gemini | `2026-06-05_piramit-sudoku-full.md` | Klasik Sudoku'dan farklı, piramit biçimli Kromatik Sudoku için tam sürüm tasarımı. |
-| 2026-08-14 | Gemini | `2026-08-14_pyramid-with-game.md` | 3D kare tabanlı piramit yüzeyine 9 bant ve hücrelerden oluşan ızgara sarma konsepti. |
-| 2026-08-15 | ChatGPT | `chatgpt_2026-08-15_kromatik-sudoku-projesi.md` | Dört büyük üçgen yüzün her birinde dokuz küçük üçgen hücre ve toplam 36 aktif hücre yönelimi; yüz başına 1–9 değerleri ve geometri tabanlı kısıtlar. |
-| 2026-08-31 | Gemini | `2026-08-31_ucgen-piramit-hayir.md` | Kullanıcının kendi çizdiği piramit/üçgen tasarımına isim araması. |
-| 2026-09-25 | ChatGPT | `chatgpt_2026-09-25_piramit-sablonu-olusturma.md` | Dört üçgen yan yüz ve kare tabanlı piramit açınımı; hücre etiketleri ve eşkenar üçgen geometrisi üzerinde çalışma. |
-| 2026-09-25 | Gemini | `2026-09-25_ucgen-kare-kucuk.md` | Dört üçgen yüzlü kare tabanlı piramidin 2D açınımı ve üçgen yüzlerin hücrelere bölünmesi. |
-| 2026-11-06 | ChatGPT | `chatgpt_2026-11-06_kod-hatas-duzeltme.md` | Hücre merkezlerine sayı yerleştirme çıktısının düzeltilmesi; 9×9 merkez kare ve dört 81 hücreli üçgen yüzlü 405 hücrelik model talebi. |
+| 2026-06-05 | ChatGPT | `chatgpt_2026-06-05_kromatik-sudoku-tasar-m.md` | The user asks for a full game plan rather than a visual-only design or phased MVP. The board concept uses triangular/pyramid regions and the user considers whether a 1–9 number limit should apply. The user requests analysis of dividing each large triangle into nine smaller parts and clarifies that a third large triangle should fit without open or overlapping tips. |
+| 2026-06-05 | Gemini | `2026-06-05_piramit-sudoku-full.md` | Kullanıcı **Tarih:** 2026-06-05T16:45:59.069Z Yeni bir oyun tasarımı yapalım. Ekteki dosyalar oyun görseli ve plan aşaması var. Full sürüm tasarım yapalım. Mvp veya fazlara ayrılmış plan istemiyorum. Kromatik sudoku olacak. Klasik sudokolardan farkı piramit sudoku olacak. Tasarım... |
+| 2026-08-14 | Gemini | `2026-08-14_pyramid-with-game.md` | Kullanıcı **Tarih:** 2026-08-14T23:56:48.299Z Concept art for a mobile puzzle game: a 3D square pyramid sudoku board. The pyramid surface is wrapped with a glowing grid: 9 horizontal ring bands from apex to base, each band divided into 9 trapezoid cells, forming a 9x9 grid curved... |
+| 2026-08-15 | ChatGPT | `chatgpt_2026-08-15_kromatik-sudoku-projesi.md` | The selected direction is four large triangles, each containing nine small triangular cells, for 36 active cells. The user wants 1–9 values per large face and geometry-derived constraints rather than a conventional 9×9 grid wrapped around a pyramid. Color and vein layers are kept for later; code and final visuals follow geometry and cell topology. |
+| 2026-08-31 | Gemini | `2026-08-31_ucgen-piramit-hayir.md` | Kullanıcı **Tarih:** 2026-08-31T17:29:33.998Z Bunu ben çizdim. İsmi ne olsun 😂 Gemini |
+| 2026-09-25 | ChatGPT | `chatgpt_2026-09-25_piramit-sablonu-olusturma.md` | The requested net has four triangular sides and a 9×9 square base, with short cell labels. The user corrects the geometry to equal-sided triangular faces with 9×9 cells per face and asks for short cell codes. On 2026-10-22, the user asks for a simple web-based drawing app to create the pyramid; GeoGebra and vector tools are recommended. |
+| 2026-09-25 | Gemini | `2026-09-25_ucgen-kare-kucuk.md` | Kullanıcı **Tarih:** 2026-09-25T19:45:01.571Z bu görüntüdeki üçgeni referans alarak 4 kenar üçgene sahip bir kare tabana sahip piramit oluşturur musun? istediğim piramiti 2D düzlemde kenarları açılmış halde gösterir misin? ve referans görseldeki gibi her bir üçgen kenarı 9 küçük... |
+| 2026-11-06 | ChatGPT | `chatgpt_2026-11-06_kod-hatas-duzeltme.md` | 2026-11-06: Hücre merkezlerine otomatik sayı yerleştiren kodun hatalı çıktısı düzeltilecekti. Beklenen model 9×9 merkez kare ile dört 81 hücreli üçgen yüzden oluşan 405 hücre içeriyordu. Kullanıcı PNG değil, oyun altyapısında kullanacağı terminal çıktısını istedi. |
+| 2026-11-08 | ChatGPT | `chatgpt_2026-11-08_triangle-ucgen-oyunu-taslak.md` | 2026-11-08: Kenar uçları (0,0) ve (144.5,250.3) px olarak verildi. İç paralel çizginin eşkenar geometri nedeniyle 60° daralması ve 32 birim aralığı soruldu. |
+| 2026-11-10 | Gemini | `2026-11-10_oyun-midi-bilyenin.md` | Kullanıcı **Tarih:** 2026-11-10T21:08:18.765Z Bilyenin aşağı düşerken ritim çalması nasıl sağlanıyor. Bir uygulama veya site mi var? Bunu her şarkıya uyarlayan bir uygulama/oyun yapabilir miyiz? Gemini |
 
-## Geometri ve kapsam değişimi
+## 2. Özellik ve Karar Yaşam Döngüsü
 
-Kaynaklarda birden fazla topoloji görülür: erken piramit/üçgen tasarımı, dört üçgen yüz × dokuz küçük hücre = 36 aktif hücre yönelimi ve daha sonraki kare merkez + dört 81 hücreli yüz = 405 hücre modeli. Bunlar birbirinin yerine geçmez. Nihai oyun tahtası ve kısıt sistemi açıkça seçilmeden solver/puzzle generator tamamlanmış sayılamaz.
+| Özellik / Karar | İlk Tarih & Kaynak | Son Durum | Durum Etiketi | Not |
+|---|---|---|---|---|
+| Belirli özellik/karar yaşam döngüsü | Belirlenemedi | Ham sohbetlerde devamlılık veya değişim kanıtı yetersiz | Durum belirlenemedi | Bu nedenle karar yaşam döngüsü etiketi atanmadı. |
 
-## Ayrı tutulması gereken çapraz bağlamlar
+## 3. Çapraz Kaynak Çelişkileri
 
-- 2026-11-08 tarihli `chatgpt_2026-11-08_triangle-ucgen-oyunu-taslak.md` Triangle / Üçgen Oyunu geometrisiyle ilgilidir; Kromatik Sudoku karar kronolojisine dahil edilmemiştir.
-- 2026-11-10 tarihli `2026-11-10_oyun-midi-bilyenin.md` ritimle etkileşimli bilye oyunu fikridir; Kromatik Sudoku'nun kanonik kapsamı sayılmamıştır.
+- Ham sohbet dosyaları arasında doğrudan, aynı konuya ait açık bir çelişki veya kopukluk bulunamadı.
 
-## Eksik kaynaklar ve doğrulama
+## Ek: Ham Kaynakta Eksik Dış Kaynaklar
 
-- İlk oyun görseli/plan dosyaları ve 2026-09-25 referans görseli ZIP dışa aktarımında bulunmamaktadır.
-- 2026-11-06 tarihli görsel ek okunabilir kaynak olarak mevcut değildir.
-- Bu zaman çizelgesi tasarım evrimini kaydeder; tek bir nihai geometriyi onaylamaz ve çalışan uygulama/solver kanıtı değildir.
+- 2026-06-05 - `chatgpt_2026-06-05_kromatik-sudoku-tasar-m.md`: The game image and initial design-plan files referenced by the user are not included in the export.
+- 2026-09-25 - `chatgpt_2026-09-25_piramit-sablonu-olusturma.md`: The reference image used to define the triangle subdivision is not included in the extracted conversation.
+- 2026-09-25 - `chatgpt_2026-09-25_piramit-sablonu-olusturma.md`: The assistant cites GeoGebra Geometry, Scissor Studio, and SVG.design; their websites are linked, but source-page contents are not embedded.
+- 2026-11-06 - `chatgpt_2026-11-06_kod-hatas-duzeltme.md`: İlk üçgen-kare görsel eki dışa aktarımda okunabilir değil.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Kaynak sınırı
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-Sohbet dosya adları ZIP içindeki kaynak kayıtlarına referanstır. Ham sohbet transkriptleri ve eksik görsel ekler GitHub'a yüklenmemiştir.
+- Dış kaynak dosyası sayısı: **7**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Dış Kaynaklar ve Kanıtlar
+
+- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
+- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
+- `Kromatik Sudoku_260605_193059-62c76e214876aab9.txt`
+- `numarali_piramit_TAM_OTURAN-b406d75bfa332fcd.png`
+- `numarali_piramit_acinimi-bf41cdc9221acc87.png`
+- `numarali_piramit_duzeltilmis-53ed0ab003d8b449.png`
+- `numarali_piramit_kusursuz-7e9843307a7e4498.png`
+- `numarali_piramit_tam-e78d1b4243ace487.png`
+- `piramit_png-0946025d3c5132d2.py`

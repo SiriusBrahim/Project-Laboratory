@@ -1,23 +1,18 @@
-# Proje Geçmişi — Android Icon Pack
+# Android Icon Pack — Proje Geçmişi
 
-> Kapsam: 23 Aralık 2026 tarihli kaynak sohbet arşivi. Başka sohbetler, haricî dosyalar veya proje depoları incelenmiş değildir.
+## Kaynak sohbet kronolojisi
 
-## 23 Aralık 2026 — Fikir ve ilk teknik değerlendirme
+- 2025-01-02 [ChatGPT] `chatgpt_2025-01-02_icon-pack-olusturma.md` — 2 mesaj — Android telefon için ikon paketi oluşturma yöntemini sorma.
 
-1. **Proje fikri:** Kullanıcı Android telefonlar için kendi icon pack paketini oluşturmak istediğini belirtti.
-2. **İlk yol haritası:** Asistan ikon tasarımı, Android uygulama altyapısı, launcher uyumluluk testleri ve APK/dağıtım aşamalarından oluşan bir süreç önerdi.
-3. **Tasarım araçları:** Figma, Adobe Illustrator, Inkscape ve Canva alternatifleri sunuldu. Hiçbiri seçilmedi.
-4. **Teknik öneriler:** Android Studio, PNG ikon kaynakları, `appfilter.xml`, manifest yapılandırması ve launcher entegrasyonu ele alındı. Bunlar uygulanmış kararlar değildir.
-5. **Uyumluluk notları:** Geleneksel Android yoğunluk boyutları örneklendi; modern kaynak/adaptive icon gereksinimleri ve launcher'a özgü entegrasyonun ayrıca doğrulanması gerektiği belirtildi.
-6. **Dağıtım seçenekleri:** APK, Google Play ve doğrudan dosya paylaşımı olasılıkları konuşuldu. Dağıtım modeli seçilmedi.
+Toplam: Gemini 0, ChatGPT 1; 1 sohbet / 2 mesaj.
 
-## Kaynakta belirtilen teknik düzeltmeler
+## Kaynak sınırı
 
-- Android Studio'da hazır bir "Icon Pack" şablonunun bulunduğu ifadesi doğrulanmış değildir; uygun Android uygulama şablonu yapılandırılmalıdır.
-- `CATEGORY_HOME` ve `CATEGORY_DEFAULT` tek başına icon pack uyumluluğu sağlamaz.
-- Launcher entegrasyonu, hedef launcher'ın desteklediği intent ve icon pack standartlarına göre yapılmalıdır.
-- Geleneksel LDPI–XXXHDPI boyutlarının tamamını ayrı ayrı üretmek modern bir uygulama için zorunlu kabul edilmemelidir.
+Tarih, kaynak ve mesaj sayıları ham dosya frontmatter’ından alınmıştır; sohbetlerdeki fikir veya asistan yanıtları bağımsız olarak doğrulanmış sayılmaz.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Arşivleme kaydı
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-23 Aralık 2026 tarihli kaynak sohbet arşivi bu proje klasörünün `sources/` dizinine eklenmiştir. Kaynak rapor, devir kaydı olarak korunur; bu özet kaynak raporun yerine geçmez.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

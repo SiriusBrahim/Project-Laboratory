@@ -1,14 +1,28 @@
-# Kur’an Çeviri Uygulaması — Kaynak Sentezi
+# Kur’an Çeviri Uygulaması - Ayrıntılı Kaynak Sentezi
 
 ## Kaynak kapsamı
-- 1 Gemini sohbeti / 2 mesaj; tarih: 2026-07-21.
 
-## Kullanıcı gereksinimi
-- Arapça kelimelerin birden fazla Türkçe karşılığını saklayan kelime-anlam havuzu.
-- Ayetteki kelimelerin olası karşılıklarını seçilebilir gösterme.
-- Cümle ve sure bağlamına göre AI destekli anlam önerisi.
-- Kullanıcı onayı sonrası sure bazlı dosyaya otomatik kayıt ve revizyonda güncelleme.
-- İlk sürüm kişisel kullanım için; kamusal/ileri sürüm daha sonraki ihtimal.
+- Bu sentezin kaynağı: 1 ham sohbet dosyası.
+- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
 
-## Sınırlar
-Kök/vezin analizi, veri kaynakları, teknik yığın, meal kıyaslama ve MVP sure seçimi asistan önerileridir. Dış kaynak doğrulaması, kod, test ve teolojik/filolojik doğruluk kanıtı bulunmaz.
+## Kaynaklanan kullanıcı taleplerinden örnekler
+
+- Kuranı Kerim çevirisi yapmayı düşünüyorum. Ama arapça bilmiyorum. Bunun için basit bir uygulama düşünüyorum. Önce arapça kelimelerin anlamlarını stoklayacak. Bir kelimenin ne kadar anlamı varsa arapça kelime ile türkçe kelimeler eşleştirerek stoklayacak. Arapça cümle geldiğinde birden fazla anlamı olan arapça kelimenin karşılığını seçilebilir olarak göstermeli uygulama. Cümlenin yapısına ve surenin yapısına en uygun kelimenin anlamını yapay zeka destekli bulmayı hedefliyorum
+
+## Belirsizlikler
+
+- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
+- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Güncel Harici Kaynak Durumu
+
+- Doğrulanmış harici kaynak sayısı: 0.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

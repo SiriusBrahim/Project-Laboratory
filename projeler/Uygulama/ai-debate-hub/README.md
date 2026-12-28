@@ -1,14 +1,30 @@
 # AI Debate Hub
 
-Gemini Canvas olarak oluşturulduğu dışa aktarım kaydında belirtilen uygulama/çalışma alanı.
+- Kategori: Diger
+- Depo durumu: Yeni
+- Ham sohbet sayısı: 1
 
-## Durum
-**Oluşturulduğu bildirilmiş; içerik ve işlevleri doğrulanmamış.** Kaynakta yalnızca Canvas oluşturulduğuna dair tek kullanıcı mesajı bulunuyor. Canvas içeriği, özellikleri, kodu veya canlı çalışma durumu dışa aktarımda yer almıyor.
+## Kapsam
 
-## Temel belgeler
-- [Proje geçmişi](PROJECT_HISTORY.md)
-- [Mevcut durum](CURRENT_STATUS.md)
-- [Kararlar](DECISIONS.md)
-- [Sonraki adımlar](NEXT_STEPS.md)
-- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [Zaman çizelgesi](TIMELINE_VE_KARARLAR.md)
+Bu klasör, Gemini sohbet geçmişinde AI Debate Hub bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
+
+## Sonuçların kapsam sınırı
+
+- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
+- Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
+- Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
+
+## Arşiv belgeleri
+
+- Mevcut durum: CURRENT_STATUS.md
+- Kararlar: DECISIONS.md
+- Sonraki adımlar: NEXT_STEPS.md
+- Proje geçmişi: PROJECT_HISTORY.md
+- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

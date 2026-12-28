@@ -1,20 +1,30 @@
 # Kur’an Çeviri Uygulaması
 
-Kişisel kullanım odaklı, kelime-anlam eşleştirmesi ve sure bağlamına dayalı AI destekli çeviri karar aracı.
+- Kategori: Uygulama
+- Depo durumu: Yeni
+- Ham sohbet sayısı: 1
 
-## Kullanıcı tarafından belirtilen çekirdek akış
-- Arapça kelimelerin birden fazla Türkçe anlamını sözlük/veri tabanında saklama.
-- Arapça cümle/ayet geldiğinde her kelimenin olası Türkçe karşılıklarını seçilebilir gösterme.
-- Cümle ve sure bağlamına en uygun anlamı AI yardımıyla önermek.
-- Onaylanan cümle çevirilerini ilgili sure dosyasına otomatik kaydetme; güncellemede aynı dosyayı güncelleme.
+## Kapsam
 
-**Durum:** Fikir ve iş akışı tanımı. Kod, veri kümesi, kaynak izinleri ve çeviri doğruluğu bağımsız olarak doğrulanmadı.
+Bu klasör, Gemini sohbet geçmişinde Kur’an Çeviri Uygulaması bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
 
-## Belgeler
-- [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Sonraki adımlar](NEXT_STEPS.md)
-- [Proje geçmişi](PROJECT_HISTORY.md) · [Kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [Gemini + ChatGPT kaynak referansı](sources/gemini-chatgpt-export-reference.md)
+## Sonuçların kapsam sınırı
 
-## Zaman çizelgesi
+- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
+- Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
+- Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
 
-[Kaynaklara dayalı zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md).
+## Arşiv belgeleri
+
+- Mevcut durum: CURRENT_STATUS.md
+- Kararlar: DECISIONS.md
+- Sonraki adımlar: NEXT_STEPS.md
+- Proje geçmişi: PROJECT_HISTORY.md
+- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

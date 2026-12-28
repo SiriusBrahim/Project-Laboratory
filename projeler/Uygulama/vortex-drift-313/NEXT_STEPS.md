@@ -1,32 +1,15 @@
-# Vortex Drift 313 — Sonraki Adımlar
+# Vortex Drift: 313 — Açık Noktalar
 
-## 1. Kaynak ve proje dosyalarını birleştir
-- 2026-05-23 oyun tasarımı/menü sohbetini ana oyun planı olarak tut.
-- 2026-09-18 üstten görünüşlü motosiklet talebini ayrı araç-konsept girdisi olarak koru.
-- Diğer Vortex belgelerindeki skor/ekonomi ve araç sistemlerini tarih ve kaynaklarına göre eşleştir; farklı sürümleri tek tasarım gibi birleştirme.
+1. 2026-05-23'te anılan oyun taslakları/görseller yeniden sağlanabiliyorsa planla karşılaştır.
+2. Oyun döngüsü, hedef teknoloji, kontroller ve ilk prototip kapsamını netleştir.
+3. Motosiklet tasarımının oyun içi varlık mı yoksa konsept görsel mi olacağını doğrula.
+4. AKK notlarını oyun kararlarından ayrı tut.
 
-## 2. Motosiklet konseptini doğrula
-- 147764.jpg ekine erişildiğinde görseli gerçekten incele; yalnızca dosya adı ve çözünürlükten görünüş çıkarma.
-- Üstten görünüşte aracın ileri yönünü, siluetini, gövde genişliğini ve ekran ölçeğini tanımla.
-- Oyun kamerası ve engel boyutlarıyla uyumlu görsel ölçüler belirle.
-- Görsel tasarım, animasyon kareleri ve çarpışma hitbox'ını ayrı varlıklar olarak tanımla.
-- Neon renk paletiyle uyum önerisini kullanıcı onayına sun; renk ve malzeme kararlarını varsayma.
+Kod, test, build veya dağıtım tamamlandı şeklinde arşiv kanıtı yok.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## 3. Oynanabilir çekirdek prototipi doğrula
-- Run → risk → near miss → combo → hız/müzik/VFX artışı → run sonu döngüsünü prototiple.
-- Tek parmak/swipe/tap kontrol seçeneklerini cihazda karşılaştır.
-- Near-miss mesafesi, combo penceresi, faz/renk geçişi, enerji ve zorluk eğrisini sayısallaştır.
-- 60 FPS hedefini gerçek Android cihazlarda ölç; Godot 4 önerisini mevcut repo/build ile doğrula.
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-## 4. Menü ve meta sistemler
-RUN BAŞLAT, GARAJ, LEADERBOARD, GÖREVLER, MAĞAZA ve AYARLAR ekranlarının bilgi mimarisini ve navigasyonunu kesinleştir. Local save, leaderboard sağlayıcısı, görev yenileme ve mağaza ekonomisini kullanıcı kararıyla tanımla.
-
-## 5. Kabul ve test ölçütleri
-- Motosiklet farklı ekran oranlarında üstten görünüşte okunabilir.
-- Görsel gövde ile hitbox arasında adil ve tutarlı ilişki var.
-- Araç animasyonu, kamera ve hız efektleri oynanışı belirsizleştirmiyor.
-- Near-miss ve combo tetiklemeleri tekrarlanabilir testlerle doğrulanıyor.
-- Performans, kayıt ve leaderboard davranışları gerçek cihaz/build üzerinde test ediliyor.
-
-## Çalışma sınırı
-Kaynaklarda kod, build veya oynanabilir prototip kanıtı yoktur. Tasarım dokümanındaki öneriler uygulanmış özellik olarak sunulmamalıdır.
+- Dış kaynak dosyası sayısı: **5**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

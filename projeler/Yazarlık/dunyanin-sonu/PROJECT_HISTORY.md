@@ -1,31 +1,24 @@
-# Proje Geçmişi — Roman - Dünyanın Sonu
+# Dinozor-UFO Romanı - Proje Geçmişi
 
-> Bu belge yalnızca erişilebilen kaynak sohbet raporundaki gelişmeleri kaydeder. Projenin diğer sohbetleri veya önceki sürümleri incelenmiş gibi yorumlanmamalıdır.
+## Sohbet kronolojisi
 
-## 22 Aralık 2026 — Kaynak sohbet kaydı
+- 2026-02-23 - 2026-02-23_geminin-aslinda-dunya.md - 4 mesaj
 
-### Kullanıcı girdisi
-- Kullanıcı, kozmik/gerçeküstü bir dünyanın sonu anlatısı sundu.
-- İlk bölümde pencere önünde kahve içen isimsiz anlatıcı gökyüzündeki değişimi, elektrik kesintisini, kara boşluğu, korkunç sesi ve camların patlamasını gözlemler.
-- Anlatı daha sonra Can ve Elif'in çatıda şehir yıkımına tanıklığına geçer; gökdelen yangını, enkaz, köprünün çökmesi ve Elif'in sorusu yer alır.
-- Kullanıcı, metnin yapay zekâ destekli sinematik videoya dönüştürülmesini ve sahneler için ayrı görsel promptlar hazırlanmasını istedi.
+## Kaynak sınırı
 
-### Asistan çalışmaları
-- Anlatı üç perdeye ayrıldı: Perde I – Fark ediş, Perde II – Şehrin çöküşü, Perde III – Kabulleniş.
-- Görsel üretimi için 16 başlık altında İngilizce promptlar hazırlandı.
-- Bu senaryo yapısının ve teknik görsel stil önerilerinin kullanıcı tarafından tüm ayrıntılarıyla onaylandığı kaynakta doğrulanmıyor.
+Bu kronoloji ham sohbet dosyalarının tarih ve mesaj metadata'sına dayanır.
+Bir konuşmada geçen bildirimler güncel canlı sistem durumu olarak kabul edilmemelidir.
 
-### Görsel ve ses planlaması
-- Kullanıcı toplam 19 görsel oluşturduğunu bildirdi.
-- İlk bildirilen perde dağılımı Perde I/II/III için 9/6/4'tür.
-- Daha sonra Perde I için kullanıcı 10 öğelik son sıralı liste verdi. Bu nedenle sayı tutarsızlığı açık konu olarak kaldı.
-- `V6_Sentezlenen_Metin.wav` adlı ses dosyası konuşmada anıldı. Önceki asistan 302.0493 saniye toplam süre bildirdi; kaynak rapor bu değerin bağımsız ölçülmediğini belirtir.
-- Kullanıcı Perde I süresini kendi ölçümüne göre 2:38 (158 saniye) olarak verdi.
-- Kullanıcı, görsel sürelerinin ses içeriğindeki gerçek cümle/olay zamanlarına göre ayrı ayrı hesaplanmasını istedi. Eşit dağıtım ve varsayımsal perde oranlaması yeterli bulunmadı.
-- Önceki asistanın verdiği Perde I zaman çizelgesinin aritmetik toplamı 158 saniyedir; ancak ses dosyasıyla gerçek hizalaması kanıtlanmadığından doğrulanmış kurgu verisi değildir.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-## Arşivleme
+- Ham sohbet kaynakları: Gemini `1`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-- 22 Aralık 2026 tarihli kaynak sohbet arşivi bu proje klasörüne eklendi.
-- Kaynak raporun içeriği, kaynak belge olarak değiştirilmeden korunmuştur.
-- Bu merkezi geçmiş belgesi, kaynak rapordaki olayları özetler; kaynak raporun yerini almaz.
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
