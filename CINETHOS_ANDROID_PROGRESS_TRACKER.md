@@ -171,3 +171,351 @@ Yeni kararlar buraya eklenir; çözülen riskler silinmez, çözüm kanıtı ve 
 5. Faz durumunu yalnızca kanıt oluştuğunda güncelle.
 
 **Çalışma kuralı:** Yalnızca `ANDROID_NATIVE` dalında değişiklik yap; `master` dalına müdahale etme. PR #71'in durumu ve uzak HEAD, her yeni oturumda yeniden doğrulanmalıdır.
+
+---
+
+## 8. Hedef uygulama dosya ağacı
+
+Bu bölüm, `uygulama ağacı.txt` dosyasının 2026-12-29 tarihinde `archive_v2` dalından okunan içeriğini takip dosyasına gömer. Böylece ilerleme panosu, hedef mimariyi görmek için ayrı bir dosyaya bağımlı kalmaz.
+
+**Kaynak dosya:** [uygulama ağacı.txt](https://github.com/SiriusBrahim/Project-Laboratory/blob/archive_v2/uygulama%20a%C4%9Fac%C4%B1.txt)  
+**Kaynak blob SHA:** `f7c8da7c87801a328fa4956713a5a70e19268af7`  
+**Önemli:** Aşağıdaki ağaç hedeflenen organizasyondur; mevcut Android deposunun fiilî dosya ağacı veya uygulanmış işlerin kanıtı değildir. Her dosyanın gerçek durumu kaynak `SiriusBrahim/Cinethos` deposu ve ilgili commit üzerinden doğrulanmalıdır.
+
+```text
+Cinethos/
+│
+├── app/
+│   ├── build.gradle.kts
+│   ├── proguard-rules.pro
+│   │
+│   └── src/
+│       ├── main/
+│       │   ├── AndroidManifest.xml
+│       │   │
+│       │   ├── java/app/cinethos/mobile/
+│       │   │   │
+│       │   │   ├── MainActivity.kt                      // Sadece setContent + tema girişi
+│       │   │   ├── CinethosApp.kt                       // Application (Coil, DI, log)
+│       │   │   │
+│       │   │   ├── core/
+│       │   │   │   │
+│       │   │   │   ├── navigation/
+│       │   │   │   │   ├── Routes.kt                    // Tip güvenli rotalar (sealed class)
+│       │   │   │   │   ├── AppNavHost.kt                // NavHost + BackStack
+│       │   │   │   │   ├── NavigationActions.kt         // Ortak navigasyon aksiyonları
+│       │   │   │   │   └── NavigationExtensions.kt      // NavBackStackEntry uzantıları
+│       │   │   │   │
+│       │   │   │   ├── designsystem/
+│       │   │   │   │   ├── theme/
+│       │   │   │   │   │   ├── CinethosTheme.kt         // Ana tema + Light/Dark/OLED
+│       │   │   │   │   │   ├── Color.kt                 // Tek renk doğruluk kaynağı
+│       │   │   │   │   │   ├── Typography.kt            // Min 11sp kuralı
+│       │   │   │   │   │   ├── Shapes.kt                // Köşe yuvarlatma standartları
+│       │   │   │   │   │   ├── Dimensions.kt            // 48dp touch, padding, alpha
+│       │   │   │   │   │   └── ThemePreferences.kt      // Tema tercihi (DataStore)
+│       │   │   │   │   │
+│       │   │   │   │   └── components/
+│       │   │   │   │       ├── AppBars.kt               // TopBar, BottomBar, PageTopBar
+│       │   │   │   │       ├── SidebarDrawer.kt         // Yan menü + profil kartı
+│       │   │   │   │       ├── MediaCards.kt            // PosterCard, CastCard
+│       │   │   │   │       ├── MediaPoster.kt           // Poster görsel + placeholder
+│       │   │   │   │       ├── RatingComponents.kt      // RatingBadge, MatchBadge
+│       │   │   │   │       ├── CinethosControls.kt      // Button, Chip, Card
+│       │   │   │   │       ├── StatePanels.kt           // Loading, Empty, Error
+│       │   │   │   │       ├── LoadingComponents.kt     // Skeleton, shimmer
+│       │   │   │   │       └── DialogComponents.kt      // Ortak diyaloglar
+│       │   │   │   │
+│       │   │   ├── domain/
+│       │   │   │   │
+│       │   │   │   ├── model/
+│       │   │   │   │   ├── Media.kt                     // Ortak medya özellikleri
+│       │   │   │   │   ├── Movie.kt                     // Filme özgü alanlar
+│       │   │   │   │   ├── TvSeries.kt                  // Diziye özgü alanlar
+│       │   │   │   │   ├── Season.kt                    // Sezon modeli
+│       │   │   │   │   ├── Episode.kt                   // Bölüm modeli
+│       │   │   │   │   ├── Person.kt                    // Oyuncu/yönetmen
+│       │   │   │   │   ├── Genre.kt                     // Tür
+│       │   │   │   │   ├── UserProfile.kt               // Kullanıcı profili
+│       │   │   │   │   ├── WatchState.kt                // İzleme durumu enum
+│       │   │   │   │   ├── WatchHistory.kt              // İzleme geçmişi
+│       │   │   │   │   └── LibraryEntry.kt              // Kütüphane kaydı
+│       │   │   │   │
+│       │   │   │   ├── repository/                      // ARAYÜZLER (sözleşmeler)
+│       │   │   │   │   ├── MediaRepository.kt
+│       │   │   │   │   ├── LibraryRepository.kt
+│       │   │   │   │   ├── ProfileRepository.kt
+│       │   │   │   │   ├── PreferencesRepository.kt
+│       │   │   │   │   └── BackupRepository.kt
+│       │   │   │   │
+│       │   │   │   └── usecase/                         // SADECE gerekli olanlar
+│       │   │   │       ├── media/
+│       │   │   │       │   ├── GetMediaDetailsUseCase.kt
+│       │   │   │       │   ├── SearchMediaUseCase.kt
+│       │   │   │       │   └── GetSimilarMediaUseCase.kt
+│       │   │   │       │
+│       │   │   │       ├── library/
+│       │   │   │       │   ├── UpdateWatchStateUseCase.kt
+│       │   │   │       │   ├── GetLibraryUseCase.kt
+│       │   │   │       │   └── CalculateStatisticsUseCase.kt
+│       │   │   │       │
+│       │   │   │       └── taste/
+│       │   │   │           ├── CalculateTasteProfileUseCase.kt
+│       │   │   │           └── GetRecommendationsUseCase.kt
+│       │   │   │
+│       │   │   ├── data/
+│       │   │   │   │
+│       │   │   │   ├── repository/                      // ARAYÜZ UYGULAMALARI
+│       │   │   │   │   ├── MediaRepositoryImpl.kt
+│       │   │   │   │   ├── LibraryRepositoryImpl.kt
+│       │   │   │   │   ├── ProfileRepositoryImpl.kt
+│       │   │   │   │   ├── PreferencesRepositoryImpl.kt
+│       │   │   │   │   └── BackupRepositoryImpl.kt
+│       │   │   │   │
+│       │   │   │   ├── local/
+│       │   │   │   │   ├── database/
+│       │   │   │   │   │   ├── CinethosDatabase.kt      // Room veritabanı
+│       │   │   │   │   │   ├── dao/
+│       │   │   │   │   │   │   ├── MediaDao.kt
+│       │   │   │   │   │   │   ├── LibraryDao.kt
+│       │   │   │   │   │   │   ├── PersonDao.kt
+│       │   │   │   │   │   │   └── ProfileDao.kt
+│       │   │   │   │   │   ├── entity/
+│       │   │   │   │   │   │   ├── MediaEntity.kt
+│       │   │   │   │   │   │   ├── LibraryEntity.kt
+│       │   │   │   │   │   │   ├── PersonEntity.kt
+│       │   │   │   │   │   │   └── ProfileEntity.kt
+│       │   │   │   │   │   ├── converter/               // TypeConverter'lar
+│       │   │   │   │   │   ├── migration/               // Room migration'ları
+│       │   │   │   │   │   └── DatabaseModule.kt        // DI modülü
+│       │   │   │   │   │
+│       │   │   │   │   └── preferences/
+│       │   │   │   │       ├── DataStoreManager.kt
+│       │   │   │   │       ├── UserPreferences.kt
+│       │   │   │   │       └── ThemePreferencesDataSource.kt
+│       │   │   │   │
+│       │   │   │   ├── remote/
+│       │   │   │   │   └── tmdb/
+│       │   │   │   │       ├── TmdbApi.kt
+│       │   │   │   │       ├── TmdbService.kt
+│       │   │   │   │       ├── dto/
+│       │   │   │   │       │   ├── MovieDto.kt
+│       │   │   │   │       │   ├── TvDto.kt
+│       │   │   │   │       │   ├── PersonDto.kt
+│       │   │   │   │       │   └── CreditsDto.kt
+│       │   │   │   │       ├── mapper/                  // DTO → Domain
+│       │   │   │   │       └── TmdbModule.kt            // DI modülü
+│       │   │   │   │
+│       │   │   │   └── mapper/                          // Genel mapper'lar
+│       │   │   │       ├── MediaMapper.kt
+│       │   │   │       ├── LibraryMapper.kt
+│       │   │   │       └── ProfileMapper.kt
+│       │   │   │
+│       │   │   ├── feature/
+│       │   │   │   │
+│       │   │   │   ├── home/
+│       │   │   │   │   ├── HomeScreen.kt
+│       │   │   │   │   ├── HomeViewModel.kt
+│       │   │   │   │   ├── HomeUiState.kt
+│       │   │   │   │   └── components/
+│       │   │   │   │
+│       │   │   │   ├── explore/
+│       │   │   │   │   ├── ExploreScreen.kt
+│       │   │   │   │   ├── ExploreViewModel.kt
+│       │   │   │   │   ├── ExploreUiState.kt
+│       │   │   │   │   └── components/
+│       │   │   │   │
+│       │   │   │   ├── taste/
+│       │   │   │   │   ├── TasteScreen.kt
+│       │   │   │   │   ├── TasteViewModel.kt
+│       │   │   │   │   ├── TasteUiState.kt
+│       │   │   │   │   └── components/
+│       │   │   │   │
+│       │   │   │   ├── library/
+│       │   │   │   │   ├── LibraryScreen.kt
+│       │   │   │   │   ├── LibraryViewModel.kt
+│       │   │   │   │   ├── LibraryUiState.kt
+│       │   │   │   │   └── components/
+│       │   │   │   │
+│       │   │   │   ├── search/
+│       │   │   │   │   ├── SearchScreen.kt
+│       │   │   │   │   ├── SearchViewModel.kt
+│       │   │   │   │   ├── SearchUiState.kt
+│       │   │   │   │   └── components/
+│       │   │   │   │
+│       │   │   │   ├── detail/
+│       │   │   │   │   ├── DetailScreen.kt
+│       │   │   │   │   ├── DetailViewModel.kt
+│       │   │   │   │   ├── DetailUiState.kt
+│       │   │   │   │   └── components/
+│       │   │   │   │
+│       │   │   │   ├── series/
+│       │   │   │   │   ├── SeriesDetailScreen.kt
+│       │   │   │   │   ├── SeasonScreen.kt
+│       │   │   │   │   ├── EpisodeScreen.kt
+│       │   │   │   │   └── SeriesUiState.kt
+│       │   │   │   │
+│       │   │   │   ├── universes/
+│       │   │   │   │   ├── UniversesScreen.kt
+│       │   │   │   │   ├── UniverseDetailScreen.kt
+│       │   │   │   │   └── UniverseViewModel.kt
+│       │   │   │   │
+│       │   │   │   ├── profile/
+│       │   │   │   │   ├── ProfileScreen.kt
+│       │   │   │   │   ├── ProfileViewModel.kt
+│       │   │   │   │   ├── ProfileUiState.kt
+│       │   │   │   │   └── components/
+│       │   │   │   │
+│       │   │   │   ├── settings/
+│       │   │   │   │   ├── SettingsScreen.kt
+│       │   │   │   │   ├── SettingsViewModel.kt
+│       │   │   │   │   └── components/
+│       │   │   │   │
+│       │   │   │   ├── operations/
+│       │   │   │   │   ├── OperationsCenterScreen.kt
+│       │   │   │   │   ├── OperationsViewModel.kt
+│       │   │   │   │   ├── OperationsUiState.kt
+│       │   │   │   │   └── components/
+│       │   │   │   │
+│       │   │   │   └── about/
+│       │   │   │       ├── AboutScreen.kt
+│       │   │   │       ├── AboutViewModel.kt
+│       │   │   │       ├── OpenSourceLicensesScreen.kt
+│       │   │   │       ├── LegalDocumentsScreen.kt
+│       │   │   │       └── FeedbackScreen.kt
+│       │   │   │
+│       │   │   ├── service/
+│       │   │   │   │
+│       │   │   │   ├── backup/
+│       │   │   │   │   ├── BackupManager.kt
+│       │   │   │   │   ├── ExportManager.kt
+│       │   │   │   │   ├── ImportManager.kt
+│       │   │   │   │   └── BackupValidator.kt
+│       │   │   │   │
+│       │   │   │   ├── cache/
+│       │   │   │   │   ├── CacheManager.kt
+│       │   │   │   │   └── ImageCacheManager.kt
+│       │   │   │   │
+│       │   │   │   ├── worker/
+│       │   │   │   │   ├── BackupWorker.kt
+│       │   │   │   │   ├── SyncWorker.kt
+│       │   │   │   │   └── CacheCleanupWorker.kt
+│       │   │   │   │
+│       │   │   │   └── task/
+│       │   │   │       ├── TaskManager.kt
+│       │   │   │       ├── TaskState.kt
+│       │   │   │       └── TaskType.kt
+│       │   │   │
+│       │   │   ├── di/
+│       │   │   │   ├── AppModule.kt
+│       │   │   │   ├── RepositoryModule.kt
+│       │   │   │   ├── NetworkModule.kt
+│       │   │   │   ├── DatabaseModule.kt
+│       │   │   │   └── UseCaseModule.kt
+│       │   │   │
+│       │   │   └── common/
+│       │   │       ├── result/
+│       │   │       │   ├── AppResult.kt                   // Success/Error/Loading
+│       │   │       │   └── AppError.kt                    // Hata kategorileri
+│       │   │       ├── formatting/
+│       │   │       │   ├── DateFormatter.kt
+│       │   │       │   └── NumberFormatter.kt
+│       │   │       └── extensions/
+│       │   │
+│       │   ├── res/
+│       │   │   ├── drawable/
+│       │   │   │   ├── cinethos_mark.png                  // TEK marka kaynağı
+│       │   │   │   ├── ic_home.xml
+│       │   │   │   ├── ic_explore.xml
+│       │   │   │   ├── ic_search.xml
+│       │   │   │   ├── ic_library.xml
+│       │   │   │   └── ic_profile.xml
+│       │   │   ├── mipmap/
+│       │   │   ├── values/
+│       │   │   │   ├── strings.xml
+│       │   │   │   ├── colors.xml                         // Sadece sistem penceresi için
+│       │   │   │   ├── themes.xml                         // Koyu parent (flaş önleme)
+│       │   │   │   └── dimens.xml
+│       │   │   ├── values-tr/
+│       │   │   │   └── strings.xml
+│       │   │   └── raw/
+│       │   │
+│       │   ├── test/                                      // Unit testler
+│       │   │   └── java/app/cinethos/mobile/
+│       │   │       ├── domain/
+│       │   │       ├── data/
+│       │   │       ├── feature/
+│       │   │       └── testutil/
+│       │   │
+│       │   ├── androidTest/                               // Enstrümantasyon testleri
+│       │   │   └── java/app/cinethos/mobile/
+│       │   │       ├── database/
+│       │   │       ├── navigation/
+│       │   │       ├── backup/
+│       │   │       └── ui/
+│       │   │
+│       │   └── debug/                                     // Mock veriler (sadece debug)
+│       │       ├── java/app/cinethos/mobile/
+│       │       │   └── mock/
+│       │       │       └── MockCatalog.kt                 // TEK örnek katalog
+│       │       └── res/
+│       │
+│       ├── docs/
+│       │   ├── architecture/
+│       │   │   ├── ARCHITECTURE.md
+│       │   │   ├── DATA_FLOW.md
+│       │   │   ├── NAVIGATION.md
+│       │   │   ├── DATABASE_SCHEMA.md
+│       │   │   └── ERROR_HANDLING.md
+│       │   │
+│       │   ├── development/
+│       │   │   ├── BUILD_GUIDE.md
+│       │   │   ├── TESTING_GUIDE.md
+│       │   │   └── RELEASE_GUIDE.md
+│       │   │
+│       │   ├── security/
+│       │   │   └── SECURITY_POLICY.md
+│       │   │
+│       │   └── roadmap/
+│       │       └── ANDROID_NATIVE_HTML_FULL_PARITY_ROADMAP.md
+│       │
+│       ├── gradle/
+│       ├── build.gradle.kts
+│       ├── settings.gradle.kts
+│       ├── gradle.properties
+│       ├── gradle/libs.versions.toml
+│       ├── .gitignore
+│       └── README.md
+```
+
+### 8.1 Dosya ağacıyla ilerleme takibi
+
+- Hedef ağaçta olup Android deposunda bulunmayan dosya/klasör: **henüz uygulanmadı** veya **tasarımda opsiyonel** olarak sınıflandırılır; doğrudan eksik hata sayılmaz.
+- Android deposunda bulunup hedef ağaçta yer almayan dosya/klasör: **mevcut ama hedefte tanımlı değil** olarak işaretlenir; silinmesi veya taşınması otomatik önerilmez.
+- Aynı sorumluluğu üstlenen farklı konumlardaki dosyalar: **olası mimari çakışma** olarak incelenir.
+- Hedef ağaçta tanımlı bir dosya mevcutsa bile, içeriği ve test kanıtı incelenmeden tamamlandı kabul edilmez.
+- Her tree audit kaydında kaynak branch, commit SHA, denetim tarihi ve eklenen/değişen/silinen/taşınan dosya listesi bulunur.
+
+### 8.2 Hedef ağaç denetim matrisi
+
+| Alan | Hedef sorumluluk | Denetimde aranacak kanıt |
+|---|---|---|
+| Uygulama girişi | `MainActivity.kt`, `CinethosApp.kt` | Activity yalnızca Compose girişini yapar; Application başlangıç/DI sorumluluğu nettir |
+| Core navigation | Rotalar, NavHost, aksiyonlar | Tip güvenli rotalar, tek navigasyon sahibi, geri yığın testi |
+| Design system | Tema, tokenlar, ortak bileşenler | Tek renk/tipografi/ölçü kaynağı, erişilebilirlik ve screenshot kanıtı |
+| Domain | Model, repository sözleşmeleri, use case | Android/Compose bağımlılığı olmayan iş kuralları ve birim testleri |
+| Data | Repository implementasyonları, Room, DataStore, TMDB, mapper | Local-first davranış, migration, DTO/domain ayrımı, hata ve cache politikası |
+| Feature | Ekran, ViewModel, UiState, feature bileşenleri | Ekran başına durum sahipliği, loading/empty/error, UI testleri |
+| Service | Backup, cache, worker, task | Kalıcılık, retry/cancel, idempotency, veri güvenliği |
+| DI | App, repository, network, database, use case modülleri | Tekrarsız binding, scope/lifecycle doğruluğu |
+| Common | Result/error, formatting, extensions | Genel amaçlı sınıfların gerçekten ortak olması; feature kodunun buraya yığılmaması |
+| Resources | Marka, ikon, strings, tema kaynakları | Tek marka kaynağı, TR/EN kapsamı, sistem pencere teması |
+| Tests | Unit ve instrumentation testleri | Domain/data/feature, DB, navigation, backup ve UI senaryoları |
+| Docs | Architecture, development, security, roadmap | Dokümanların gerçek kod ve komutlarla tutarlı olması |
+
+### 8.3 Dosya ağacı denetim kaydı
+
+| Tarih | Kaynak branch / commit | Eklenen | Değişen | Silinen/taşınan | Sonuç |
+|---|---|---|---|---|---|
+| 2026-12-29 | Hedef taslak / `f7c8da7c87801a328fa4956713a5a70e19268af7` | Henüz fiilî karşılaştırma yapılmadı | — | — | Hedef ağaç takip dosyasına gömüldü; kaynak Android ağacıyla fark analizi bekliyor |
+
