@@ -2,9 +2,13 @@
 
 Roman, kısa hikâye, senaryo, podcast ve diğer yazılı/içerik projeleri bu klasörde tutulur. Her proje kendi alt klasöründedir.
 
+**Kanonik proje sayısı: 21**
+
 ## Projeler
+
 - [ai-whispers](./ai-whispers/)
 - [ayna-hikayesi](./ayna-hikayesi/)
+- [bilimkurgu-evreni-gelistirme](./bilimkurgu-evreni-gelistirme/)
 - [bir-gunlugune-insan-olsaydin](./bir-gunlugune-insan-olsaydin/)
 - [cocuklarla-baris-mumkun-mu](./cocuklarla-baris-mumkun-mu/)
 - [dunyanin-sonu](./dunyanin-sonu/)
@@ -24,7 +28,8 @@ Roman, kısa hikâye, senaryo, podcast ve diğer yazılı/içerik projeleri bu k
 - [yanki-odasi](./yanki-odasi/)
 - [youtube-film-tanitim-shorts](./youtube-film-tanitim-shorts/)
 
-## Genel envanter
+## Proje sınırları ve arşiv
+- [Proje sınırları ve tekrar denetimi](../PROJECT_BOUNDARY_AND_DUPLICATE_AUDIT_2026-12-29.md)
 - [Gemini + ChatGPT birleşik dışa aktarım eşleştirme raporu](../GEMINI_CHATGPT_EXPORT_RECONCILIATION.md)
 - [ChatGPT dışa aktarım proje eşleştirme envanteri](../CHATGPT_EXPORT_PROJECT_INVENTORY.md)
 - [ChatGPT dışa aktarım kaynak sohbet kimlikleri](../CHATGPT_EXPORT_SOURCE_MANIFEST.md)

@@ -1,0 +1,57 @@
+# Proje Sınırları ve Kaynak Tekrarı Denetimi
+
+**Tarih:** 29.12.2026  
+**Dal:** `archive_v2`  
+**Kapsam:** ZIP içe aktarma sonrasındaki kanonik proje klasörleri, kaynak referansları, proje sınırları ve kategori indeksleri.
+
+## 1. Sonuç
+
+ZIP içe aktarma sonrasında oluşan üç klasörün ayrı projeler olmadığı kaynak kayıtlarıyla doğrulandı. İçerikleri mevcut kanonik klasörlere eşlendi; kaynak kaybı olmadan üç tekrar klasörü kaldırıldı.
+
+| İçe aktarılan klasör | Kanonik hedef | Kanıt | İşlem |
+|---|---|---|---|
+| `Uygulama/balikgozu-galeri` | `Uygulama/web-uygulama-gelistirme` | Aynı 03.07.2026 tarihli Gemini kaydı: `2026-07-03_uygulama-veri-mobil.md`, 3 mesaj. İçerik “Etkileşimli Film Afişi Duvarı” projesidir; yeni klasörün README başlığı da yalnızca genel “Web Uygulama Geliştirme”dir. | Yinelenen klasör kaldırıldı; mevcut ayrıntılı film afişi duvarı klasörü korundu. |
+| `Yazarlık/dunyanin-sonu-kisa-filmi` | `Yazarlık/men-rabbuke` | Aynı ChatGPT kaynağı: `chatgpt_2026-03-14_men-rabbuke-k-sa-film.md`, 14.03.2026, 4 mesaj. Konu kabir sorgusu ve “Men Rabbüke?” sorusuyla açılan kısa filmdir. | ZIP klasör adı takma ad olarak ele alındı; yinelenen klasör kaldırıldı, kanonik Men Rabbüke kaydı korundu. |
+| `Uygulama/fiziksel-tetris` | `Fiziksel/soma-pentomino-bulmacasi` | Aynı proje geçmişi: 08.06.2025 fiziksel Tetris tasarımından Soma/Pentomino yönüne geçiş; 23.12.2026 ayrıntılı sohbet arşivi aynı fikri genişletiyor. İki klasör aynı ürün fikrini farklı evre ve kategorilerde temsil ediyordu. | 23.12.2026 ayrıntılı kaynak arşivi Fiziksel kanonik klasöre taşındı; eski Uygulama klasörü kaldırıldı. |
+
+## 2. Kanonik proje sayıları
+
+| Kategori | Proje sayısı |
+|---|---:|
+| Uygulama | 31 |
+| Yazarlık | 21 |
+| Fiziksel | 4 |
+| **Toplam** | **56** |
+
+Bu sayım proje alt klasörlerini esas alır; kategori `README.md` dosyaları proje sayısına dahil değildir.
+
+## 3. Ayrı tutulması gereken benzer projeler
+
+Aşağıdaki çiftler/ kümeler konu bakımından yakın olsa da farklı kullanıcı hedefi, kaynak kümesi veya ürün kimliği nedeniyle birleştirilmedi:
+
+- **Dinozor-UFO romanı** (`Yazarlık/dunyanin-sonu`) ile **Men Rabbüke kısa filmi** (`Yazarlık/men-rabbuke`): biri dinozorların yok oluşu ve UFO temalı roman fikri, diğeri kabir sorgusu temalı kısa film.
+- **AI Yazar Stüdyosu** (`Uygulama/ai-yazar-studyosu`) ile **AI Whispers** (`Yazarlık/ai-whispers`): biri kişisel yazarlık/narrative uygulaması, diğeri yapay zekâ hikâyeleri için YouTube içerik kanalı.
+- **AI Whispers**, **YouTube Film Tanıtım Shorts** ve **Podcast Projesi**: farklı format ve içerik konseptleri; ortak üretim araçları proje kimliğini birleştirmez.
+- **Yatırım Araştırma Asistanı**, **TradingView Bot / Sirius AI Market Scanner** ve **Algoritmik Ticaret Araştırma Sistemi**: kaynaklar farklı amaç ve mimari kolları gösterir. Yatırım projesindeki `birlesik_kaynaklar/` alt klasörleri tarihsel snapshot olarak korunur; bağımsız kök proje klasörlerinin yerine geçmez.
+- **Sirius Enterprise Nexus** ile **Second Brain AI**: kurumsal platform omurgası ve kişisel operasyon merkezi farklı ürünlerdir.
+- **Matematik İşlem Bulmacası**, **Triangle / Üçgen Oyunu** ve **Kromatik Sudoku**: aritmetik bulmaca, üçgen koordinat geometrisi ve piramit/sudoku bulmacası olarak farklı problem alanlarıdır.
+- **Vortex Drift: 313** ile eski el konsolu araba oyunu fikri: eski fikir, Vortex Drift klasöründe tarihsel başlangıç kolu olarak tutulur; ayrı bir proje klasörü açılmaz.
+- **Etkileşimli Film Afişi Duvarı** (`Uygulama/web-uygulama-gelistirme`) ile **Cinethos**: afiş keşif deneyimi CineTrack/TMDB konusuna yakın olsa da kaynak sohbet bunun Cinethos'un parçası olduğunu kanıtlamaz; ayrı tutulur.
+- **Gölge Han**, **Yankı Odası**, **Şeytanın Laneti** ve **Şeytanın Gözyaşları**: ayrı yaratıcı eser/kurgu çekirdekleri olarak korunur.
+
+## 4. Kaynak tekrar denetimi
+
+- Git tree blob SHA değerleri üzerinden farklı kanonik proje klasörleri arasında birebir aynı içeriğe sahip dosya taraması yapıldı; taramada ortak blob SHA'sına sahip çapraz proje dosyası bulunmadı.
+- Bu, anlamsal tekrar olmadığı anlamına gelmez. Yukarıdaki üç tekrar, aynı kaynak sohbet kimliği/tarihi ve aynı proje bağlamı karşılaştırılarak saptandı.
+- `physical-tetris` altındaki 23.12.2026 ayrıntılı sohbet arşivi silinmedi; `Fiziksel/soma-pentomino-bulmacasi/sources/` altına taşındı.
+- Ham sohbet transkriptleri ve tam dışa aktarım JSON'ları GitHub'a yüklenmedi.
+
+## 5. Kategori ve kapsam kararları
+
+- Yeni kategori oluşturulmadı. Kişisel marka klasörü `Ust_Marka/sirius-brahim-kisisel-marka` mevcut kategori onayı olmadığı için içe aktarılmadı.
+- Tek seferlik konu kümeleri proje olarak dönüştürülmedi.
+- Bir projeye ait olduğu doğrulanmayan dış bağlantı, kod veya ek materyal başka bir klasöre taşınmadı.
+
+## 6. Denetim sınırı
+
+Bu çalışma Git klasör ağacı, proje dokümanları, kaynak kimlikleri ve arşiv kapsamı denetimidir. Kod, uygulama build'i, canlı servis, lisans veya fiziksel prototip doğrulaması değildir.

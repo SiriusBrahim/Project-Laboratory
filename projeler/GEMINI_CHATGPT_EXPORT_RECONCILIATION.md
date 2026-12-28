@@ -14,10 +14,10 @@ ZIP ana indeksi:
 ## archive_v2 güncel proje yapısı
 | Kategori | Proje klasörü |
 |---|---:|
-| Uygulama | 32 |
+| Uygulama | 31 |
 | Yazarlık | 21 |
 | Fiziksel | 4 |
-| **Toplam** | **57** |
+| **Toplam** | **56** |
 
 ## Son eklenen projeler ve eşleştirmeler
 - `Diger/ai-debate-hub` → `Uygulama/ai-debate-hub`. Yalnızca 2026-10-21 Gemini Canvas oluşturma beyanı vardır; Canvas içeriği ve işlevleri dışa aktarımda yoktur.
@@ -47,3 +47,12 @@ ZIP ana indeksi:
 
 ## Ham sohbet ve ek aktarım sınırı
 Ham sohbet Markdown, ZIP, `conversations-000.json`, `conversations-001.json` ve ikili ekler bu dala yüklenmedi. Depo public olduğu için kişisel yazışma ve olası gizli bilgi riski gözetildi.
+
+
+## 29.12.2026 ZIP içe aktarma sonrası kanonik eşleştirmeler
+
+- `Uygulama/balikgozu-galeri` klasörü, 2026-07-03 tarihli aynı Gemini sohbetini (3 mesaj; `2026-07-03_uygulama-veri-mobil.md`) temsil eden mevcut `Uygulama/web-uygulama-gelistirme` / “Etkileşimli Film Afişi Duvarı” kaydıyla eşleşir. Ayrı proje olarak tutulmadı.
+- `Yazarlık/dunyanin-sonu-kisa-filmi` klasörü, aynı 2026-03-14 ChatGPT kaynağına (4 mesaj; `chatgpt_2026-03-14_men-rabbuke-k-sa-film.md`) dayalı mevcut `Yazarlık/men-rabbuke` projesinin ZIP klasör adıdır.
+- `Uygulama/fiziksel-tetris` ayrı uygulama değildir; fiziksel Tetris'ten Soma/Pentomino bulmacasına evrilen aynı projenin önceki klasörüdür. Ayrıntılı 23.12.2026 kaynak arşivi `Fiziksel/soma-pentomino-bulmacasi/sources/` altına taşınmıştır.
+
+Üç takma/tekrar klasörü kaldırıldı. Kanonik envanter 31 Uygulama, 21 Yazarlık ve 4 Fiziksel proje olmak üzere 56 klasördür.

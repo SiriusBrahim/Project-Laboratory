@@ -560,3 +560,14 @@ Mevcut depoda ZIP'te bulunmayan ek dosyalar silinmedi. Var olan projelerde yaln�
 ## Yeniden çalıştırma notu
 
 İlk başarılı içe aktarma `3a6c108a4296ff6a0313e3f8b25223fbdd4e16e7` commit'inde tamamlandı. Workflow'un tekrar çalıştırılması mevcut dosyaları yeniden eklemedi veya üzerine yazmadı; ikinci çalıştırma rapor üretimini idempotent biçimde sıfır değişiklikle tamamladı. Bu nedenle yukarıdaki sayaçlar ilk içe aktarma çalışmasının sonuçlarını gösterir.
+
+
+## 29.12.2026 — Sonraki proje sınırı normalizasyonu
+
+İlk içe aktarma sayacı yukarıda olduğu gibi tarihsel kayıt olarak korunmuştur. Ardından yapılan kaynak/proje sınırı denetiminde yeni açılan iki klasörün mevcut projelerin takma klasörü olduğu ve eski `fiziksel-tetris` klasörünün de Fiziksel kategorisindeki Soma/Pentomino projesiyle aynı projeyi temsil ettiği belirlendi.
+
+- `Uygulama/balikgozu-galeri` → `Uygulama/web-uygulama-gelistirme` (aynı 03.07.2026 Gemini sohbeti).
+- `Yazarlık/dunyanin-sonu-kisa-filmi` → `Yazarlık/men-rabbuke` (aynı 14.03.2026 ChatGPT sohbeti).
+- `Uygulama/fiziksel-tetris` → `Fiziksel/soma-pentomino-bulmacasi`; 23.12.2026 tarihli ayrıntılı kaynak arşivi kanonik `sources/` klasörüne taşındı.
+
+Üç yinelenen klasör kaldırıldı. Son kategori envanteri: Uygulama 31, Yazarlık 21, Fiziksel 4; toplam 56.
