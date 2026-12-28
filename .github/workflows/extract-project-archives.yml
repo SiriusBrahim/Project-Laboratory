@@ -12,38 +12,179 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
-  extract:
+  extract-and-import:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout archive_v2
         uses: actions/checkout@v4
         with:
           ref: archive_v2
+          fetch-depth: 0
 
-      - name: Extract project files (exclude raw chat exports)
+      - name: Extract archives
         shell: bash
         run: |
           set -euo pipefail
           mkdir -p extracted
-          for archive in "25 uygulama.zip" "Yazarlik.zip" "diğer projeler.zip"; do
-            test -f "$archive"
-            name="${archive%.zip}"
-            mkdir -p "extracted/$name"
-            unzip -q "$archive" -d "extracted/$name"
-          done
-          # Raw conversation exports are not included in the artifact.
+          unzip -q "25 uygulama.zip" -d "extracted/25 uygulama"
+          unzip -q "Yazarlik.zip" -d "extracted/Yazarlik"
+          unzip -q "diğer projeler.zip" -d "extracted/diğer projeler"
           find extracted -type d \( -iname 'ham_sohbetler' -o -iname 'raw_chats' -o -iname 'raw-chats' -o -iname 'conversations' -o -iname 'chat_exports' \) -prune -exec rm -rf {} +
           find extracted -type f \( -iname 'conversations-*.json' -o -iname '*raw_chat*.json' -o -iname '*raw-chat*.json' \) -delete
-          echo "Extracted files (raw chat exports excluded):"
-          find extracted -type f | sort
 
-      - name: Upload extracted project files
-        uses: actions/upload-artifact@v4
-        with:
-          name: archive-v2-extracted-project-files
-          path: extracted/
-          if-no-files-found: error
-          retention-days: 7
+      - name: Import project files without deleting repo-only material
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 <<'PY'
+          from pathlib import Path
+          import shutil, json, hashlib
+
+          root = Path("extracted")
+          repo = Path("projeler")
+          core = {
+              "README.md", "PROJECT_HISTORY.md", "CURRENT_STATUS.md",
+              "DECISIONS.md", "NEXT_STEPS.md", "TIMELINE_VE_KARARLAR.md",
+              "DETAILED_SOURCE_SYNTHESIS.md"
+          }
+          aliases = {
+              ("25 uygulama", "dort-islem-bulmaca-oyunu"): ("Uygulama", "matematik-islem-bulmacasi"),
+              ("25 uygulama", "ar-gorev-ve-yerel-odul-uygulamasi"): ("Uygulama", "ar-gorev-uygulamasi"),
+              ("25 uygulama", "at-yarisi-analiz-programi"): ("Uygulama", "at-yarisi-analiz"),
+              ("Yazarlik", "gece-yarisi-neon"): ("Yazarlık", "gece-yarisi-ve-neon-isiklari"),
+              ("diğer projeler", "havuzlu-kafe-tasarimi"): ("Fiziksel", "dogal-kafe-bahce-lezzet"),
+              ("diğer projeler", "katlanabilir-buggy"): ("Fiziksel", "katlanabilir-buggy"),
+              ("diğer projeler", "antarktika-kesif-karakolu"): ("Fiziksel", "antarktika-kesif-karakolu"),
+              ("diğer projeler", "soma-pentomino-bulmacasi"): ("Fiziksel", "soma-pentomino-bulmacasi"),
+              ("diğer projeler", "ai-whispers"): ("Yazarlık", "ai-whispers"),
+              ("diğer projeler", "podcast-projesi"): ("Yazarlık", "podcast-projesi"),
+              ("diğer projeler", "youtube-film-tanitim-shorts"): ("Yazarlık", "youtube-film-tanitim-shorts"),
+          }
+          new_projects = []
+          added, updated, preserved = [], [], []
+          skipped = []
+
+          def safe_source(p):
+              parts = {x.lower() for x in p.parts}
+              if parts & {"ham_sohbetler", "raw_chats", "raw-chats", "conversations", "chat_exports"}:
+                  return False
+              n = p.name.lower()
+              if n.startswith("conversations-") and n.endswith(".json"):
+                  return False
+              if "raw_chat" in n or "raw-chat" in n:
+                  return False
+              return True
+
+          def import_project(source, dest):
+              existed = dest.exists()
+              if not existed:
+                  new_projects.append(str(dest))
+              for src in source.rglob("*"):
+                  if not src.is_file() or not safe_source(src.relative_to(source)):
+                      continue
+                  rel = src.relative_to(source)
+                  target = dest / rel
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  is_core = src.name in core
+                  if target.exists() and not is_core:
+                      preserved.append(str(target))
+                      continue
+                  if target.exists():
+                      try:
+                          same = hashlib.sha256(src.read_bytes()).digest() == hashlib.sha256(target.read_bytes()).digest()
+                      except Exception:
+                          same = False
+                      if same:
+                          continue
+                      updated.append(str(target))
+                  else:
+                      added.append(str(target))
+                  shutil.copy2(src, target)
+
+          # Applications
+          app_root = root / "25 uygulama"
+          for src in sorted(p for p in app_root.iterdir() if p.is_dir()):
+              key = ("25 uygulama", src.name)
+              category, slug = aliases.get(key, ("Uygulama", src.name))
+              import_project(src, repo / category / slug)
+
+          # Writing archive is nested under Yazarlik/Yazarlik.
+          writing_root = root / "Yazarlik" / "Yazarlik"
+          if writing_root.exists():
+              for src in sorted(p for p in writing_root.iterdir() if p.is_dir()):
+                  category, slug = aliases.get(("Yazarlik", src.name), ("Yazarlık", src.name))
+                  import_project(src, repo / category / slug)
+
+          # Physical projects and separate content concepts. Brand is intentionally held
+          # back: the repository has no approved "Üst Marka" category yet.
+          other_root = root / "diğer projeler"
+          for group in ["Fiziksel_Isler", "Is_Fikirleri"]:
+              folder = other_root / group
+              if not folder.exists():
+                  continue
+              for src in sorted(p for p in folder.iterdir() if p.is_dir()):
+                  category, slug = aliases.get(("diğer projeler", src.name),
+                      ("Fiziksel", src.name) if group == "Fiziksel_Isler" else ("Yazarlık", src.name))
+                  import_project(src, repo / category / slug)
+          brand = other_root / "Ust_Marka" / "sirius-brahim-kisisel-marka"
+          if brand.exists():
+              skipped.append("Sirius Brahim Kişisel Marka: mevcut kategori yapısında Üst Marka yok; yeni kategori izinsiz oluşturulmadı.")
+
+          report = [
+              "# 2026-12-29 ZIP Arşiv İçe Aktarma Raporu",
+              "",
+              "Bu işlem yalnızca archive_v2 dalında yürütüldü. Ham sohbet dışa aktarımları içe aktarılmadı.",
+              "",
+              f"- Yeni proje klasörü: {len(new_projects)}",
+              f"- Eklenen dosya: {len(added)}",
+              f"- Güncellenen çekirdek belge: {len(updated)}",
+              f"- Mevcut ek dosyası korunarak atlanan: {len(preserved)}",
+              "",
+              "## Yeni proje klasörleri",
+              *([f"- `{x}`" for x in new_projects] or ["- Yeni klasör yok."]),
+              "",
+              "## Güncellenen dosyalar",
+              *([f"- `{x}`" for x in updated] or ["- Güncelleme yok."]),
+              "",
+              "## Eklenen dosyalar",
+              *([f"- `{x}`" for x in added] or ["- Yeni dosya yok."]),
+              "",
+              "## Bilinçli olarak içe aktarılmayanlar",
+              *([f"- {x}" for x in skipped] or ["- Yok."]),
+              "",
+              "## Eşleştirmeler",
+              "- dort-islem-bulmaca-oyunu → Uygulama/matematik-islem-bulmacasi",
+              "- ar-gorev-ve-yerel-odul-uygulamasi → Uygulama/ar-gorev-uygulamasi",
+              "- at-yarisi-analiz-programi → Uygulama/at-yarisi-analiz",
+              "- gece-yarisi-neon → Yazarlık/gece-yarisi-ve-neon-isiklari",
+              "- havuzlu-kafe-tasarimi → Fiziksel/dogal-kafe-bahce-lezzet",
+              "- AI Whispers, Podcast ve YouTube Film Tanıtım Shorts mevcut Yazarlık projeleriyle eşleştirildi.",
+              "",
+              "Mevcut depoda ZIP'te bulunmayan ek dosyalar silinmedi. Var olan projelerde yalnızca yedi temel arşiv belgesi güncellendi; diğer dosyalar korundu."
+          ]
+          (repo / "ARCHIVE_V2_IMPORT_2026-12-29.md").write_text("\n".join(report) + "\n", encoding="utf-8")
+          print(json.dumps({
+              "new_projects": new_projects,
+              "added_count": len(added),
+              "updated_count": len(updated),
+              "preserved_count": len(preserved),
+              "skipped": skipped
+          }, ensure_ascii=False, indent=2))
+          PY
+
+      - name: Commit imported project archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add projeler/
+          if git diff --cached --quiet; then
+            echo "No project archive changes to commit."
+            exit 0
+          fi
+          git commit -m "Import and reconcile December 2026 project archives"
+          git push origin HEAD:archive_v2
