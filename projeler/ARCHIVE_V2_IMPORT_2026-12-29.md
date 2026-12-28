@@ -2,19 +2,546 @@
 
 Bu işlem yalnızca archive_v2 dalında yürütüldü. Ham sohbet dışa aktarımları içe aktarılmadı.
 
-- Yeni proje klasörü: 0
-- Eklenen dosya: 0
-- Güncellenen çekirdek belge: 0
-- Mevcut ek dosyası korunarak atlanan: 212
+- Yeni proje klasörü: 2
+- Eklenen dosya: 227
+- Güncellenen çekirdek belge: 301
+- Mevcut ek dosyası korunarak atlanan: 32
 
 ## Yeni proje klasörleri
-- Yeni klasör yok.
+- `projeler/Uygulama/balikgozu-galeri`
+- `projeler/Yazarlık/dunyanin-sonu-kisa-filmi`
 
 ## Güncellenen dosyalar
-- Güncelleme yok.
+- `projeler/Uygulama/ai-debate-hub/README.md`
+- `projeler/Uygulama/ai-debate-hub/DECISIONS.md`
+- `projeler/Uygulama/ai-debate-hub/CURRENT_STATUS.md`
+- `projeler/Uygulama/ai-debate-hub/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/ai-debate-hub/NEXT_STEPS.md`
+- `projeler/Uygulama/ai-debate-hub/PROJECT_HISTORY.md`
+- `projeler/Uygulama/ai-debate-hub/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/ai-yazar-studyosu/README.md`
+- `projeler/Uygulama/ai-yazar-studyosu/DECISIONS.md`
+- `projeler/Uygulama/ai-yazar-studyosu/CURRENT_STATUS.md`
+- `projeler/Uygulama/ai-yazar-studyosu/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/ai-yazar-studyosu/NEXT_STEPS.md`
+- `projeler/Uygulama/ai-yazar-studyosu/PROJECT_HISTORY.md`
+- `projeler/Uygulama/ai-yazar-studyosu/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/android-icon-pack/README.md`
+- `projeler/Uygulama/android-icon-pack/DECISIONS.md`
+- `projeler/Uygulama/android-icon-pack/CURRENT_STATUS.md`
+- `projeler/Uygulama/android-icon-pack/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/android-icon-pack/NEXT_STEPS.md`
+- `projeler/Uygulama/android-icon-pack/PROJECT_HISTORY.md`
+- `projeler/Uygulama/android-icon-pack/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/antik-bilgi-agi/README.md`
+- `projeler/Uygulama/antik-bilgi-agi/DECISIONS.md`
+- `projeler/Uygulama/antik-bilgi-agi/CURRENT_STATUS.md`
+- `projeler/Uygulama/antik-bilgi-agi/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/antik-bilgi-agi/NEXT_STEPS.md`
+- `projeler/Uygulama/antik-bilgi-agi/PROJECT_HISTORY.md`
+- `projeler/Uygulama/antik-bilgi-agi/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/ar-gorev-uygulamasi/README.md`
+- `projeler/Uygulama/ar-gorev-uygulamasi/DECISIONS.md`
+- `projeler/Uygulama/ar-gorev-uygulamasi/CURRENT_STATUS.md`
+- `projeler/Uygulama/ar-gorev-uygulamasi/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/ar-gorev-uygulamasi/NEXT_STEPS.md`
+- `projeler/Uygulama/ar-gorev-uygulamasi/PROJECT_HISTORY.md`
+- `projeler/Uygulama/ar-gorev-uygulamasi/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/at-yarisi-analiz/README.md`
+- `projeler/Uygulama/at-yarisi-analiz/DECISIONS.md`
+- `projeler/Uygulama/at-yarisi-analiz/CURRENT_STATUS.md`
+- `projeler/Uygulama/at-yarisi-analiz/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/at-yarisi-analiz/NEXT_STEPS.md`
+- `projeler/Uygulama/at-yarisi-analiz/PROJECT_HISTORY.md`
+- `projeler/Uygulama/at-yarisi-analiz/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/celebrity-score/README.md`
+- `projeler/Uygulama/celebrity-score/DECISIONS.md`
+- `projeler/Uygulama/celebrity-score/CURRENT_STATUS.md`
+- `projeler/Uygulama/celebrity-score/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/celebrity-score/NEXT_STEPS.md`
+- `projeler/Uygulama/celebrity-score/PROJECT_HISTORY.md`
+- `projeler/Uygulama/celebrity-score/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/cinethos/README.md`
+- `projeler/Uygulama/cinethos/DECISIONS.md`
+- `projeler/Uygulama/cinethos/CURRENT_STATUS.md`
+- `projeler/Uygulama/cinethos/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/cinethos/NEXT_STEPS.md`
+- `projeler/Uygulama/cinethos/PROJECT_HISTORY.md`
+- `projeler/Uygulama/cinethos/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/matematik-islem-bulmacasi/README.md`
+- `projeler/Uygulama/matematik-islem-bulmacasi/DECISIONS.md`
+- `projeler/Uygulama/matematik-islem-bulmacasi/CURRENT_STATUS.md`
+- `projeler/Uygulama/matematik-islem-bulmacasi/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/matematik-islem-bulmacasi/NEXT_STEPS.md`
+- `projeler/Uygulama/matematik-islem-bulmacasi/PROJECT_HISTORY.md`
+- `projeler/Uygulama/matematik-islem-bulmacasi/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/element-savas-oyunu/README.md`
+- `projeler/Uygulama/element-savas-oyunu/DECISIONS.md`
+- `projeler/Uygulama/element-savas-oyunu/CURRENT_STATUS.md`
+- `projeler/Uygulama/element-savas-oyunu/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/element-savas-oyunu/NEXT_STEPS.md`
+- `projeler/Uygulama/element-savas-oyunu/PROJECT_HISTORY.md`
+- `projeler/Uygulama/element-savas-oyunu/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/ilham-uygulamasi/README.md`
+- `projeler/Uygulama/ilham-uygulamasi/DECISIONS.md`
+- `projeler/Uygulama/ilham-uygulamasi/CURRENT_STATUS.md`
+- `projeler/Uygulama/ilham-uygulamasi/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/ilham-uygulamasi/NEXT_STEPS.md`
+- `projeler/Uygulama/ilham-uygulamasi/PROJECT_HISTORY.md`
+- `projeler/Uygulama/ilham-uygulamasi/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/iz-game/README.md`
+- `projeler/Uygulama/iz-game/DECISIONS.md`
+- `projeler/Uygulama/iz-game/CURRENT_STATUS.md`
+- `projeler/Uygulama/iz-game/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/iz-game/NEXT_STEPS.md`
+- `projeler/Uygulama/iz-game/PROJECT_HISTORY.md`
+- `projeler/Uygulama/iz-game/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/kromatik-sudoku/README.md`
+- `projeler/Uygulama/kromatik-sudoku/DECISIONS.md`
+- `projeler/Uygulama/kromatik-sudoku/CURRENT_STATUS.md`
+- `projeler/Uygulama/kromatik-sudoku/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/kromatik-sudoku/NEXT_STEPS.md`
+- `projeler/Uygulama/kromatik-sudoku/PROJECT_HISTORY.md`
+- `projeler/Uygulama/kromatik-sudoku/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/kuran-ceviri-uygulamasi/README.md`
+- `projeler/Uygulama/kuran-ceviri-uygulamasi/DECISIONS.md`
+- `projeler/Uygulama/kuran-ceviri-uygulamasi/CURRENT_STATUS.md`
+- `projeler/Uygulama/kuran-ceviri-uygulamasi/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/kuran-ceviri-uygulamasi/NEXT_STEPS.md`
+- `projeler/Uygulama/kuran-ceviri-uygulamasi/PROJECT_HISTORY.md`
+- `projeler/Uygulama/kuran-ceviri-uygulamasi/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/mobil-lades/README.md`
+- `projeler/Uygulama/mobil-lades/DECISIONS.md`
+- `projeler/Uygulama/mobil-lades/CURRENT_STATUS.md`
+- `projeler/Uygulama/mobil-lades/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/mobil-lades/NEXT_STEPS.md`
+- `projeler/Uygulama/mobil-lades/PROJECT_HISTORY.md`
+- `projeler/Uygulama/mobil-lades/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/onayla-beni/README.md`
+- `projeler/Uygulama/onayla-beni/DECISIONS.md`
+- `projeler/Uygulama/onayla-beni/CURRENT_STATUS.md`
+- `projeler/Uygulama/onayla-beni/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/onayla-beni/NEXT_STEPS.md`
+- `projeler/Uygulama/onayla-beni/PROJECT_HISTORY.md`
+- `projeler/Uygulama/onayla-beni/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/pdf-epub-donusturucu/README.md`
+- `projeler/Uygulama/pdf-epub-donusturucu/DECISIONS.md`
+- `projeler/Uygulama/pdf-epub-donusturucu/CURRENT_STATUS.md`
+- `projeler/Uygulama/pdf-epub-donusturucu/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/pdf-epub-donusturucu/NEXT_STEPS.md`
+- `projeler/Uygulama/pdf-epub-donusturucu/PROJECT_HISTORY.md`
+- `projeler/Uygulama/pdf-epub-donusturucu/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/pixelfang-snake-maze/README.md`
+- `projeler/Uygulama/pixelfang-snake-maze/DECISIONS.md`
+- `projeler/Uygulama/pixelfang-snake-maze/CURRENT_STATUS.md`
+- `projeler/Uygulama/pixelfang-snake-maze/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/pixelfang-snake-maze/NEXT_STEPS.md`
+- `projeler/Uygulama/pixelfang-snake-maze/PROJECT_HISTORY.md`
+- `projeler/Uygulama/pixelfang-snake-maze/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/sirius-ai-haber/README.md`
+- `projeler/Uygulama/sirius-ai-haber/DECISIONS.md`
+- `projeler/Uygulama/sirius-ai-haber/CURRENT_STATUS.md`
+- `projeler/Uygulama/sirius-ai-haber/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/sirius-ai-haber/NEXT_STEPS.md`
+- `projeler/Uygulama/sirius-ai-haber/PROJECT_HISTORY.md`
+- `projeler/Uygulama/sirius-ai-haber/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/sirius-enterprise-nexus/README.md`
+- `projeler/Uygulama/sirius-enterprise-nexus/DECISIONS.md`
+- `projeler/Uygulama/sirius-enterprise-nexus/CURRENT_STATUS.md`
+- `projeler/Uygulama/sirius-enterprise-nexus/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/sirius-enterprise-nexus/NEXT_STEPS.md`
+- `projeler/Uygulama/sirius-enterprise-nexus/PROJECT_HISTORY.md`
+- `projeler/Uygulama/sirius-enterprise-nexus/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/spotify-playlist-scraper/README.md`
+- `projeler/Uygulama/spotify-playlist-scraper/DECISIONS.md`
+- `projeler/Uygulama/spotify-playlist-scraper/CURRENT_STATUS.md`
+- `projeler/Uygulama/spotify-playlist-scraper/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/spotify-playlist-scraper/NEXT_STEPS.md`
+- `projeler/Uygulama/spotify-playlist-scraper/PROJECT_HISTORY.md`
+- `projeler/Uygulama/spotify-playlist-scraper/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/testmatik/README.md`
+- `projeler/Uygulama/testmatik/DECISIONS.md`
+- `projeler/Uygulama/testmatik/CURRENT_STATUS.md`
+- `projeler/Uygulama/testmatik/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/testmatik/NEXT_STEPS.md`
+- `projeler/Uygulama/testmatik/PROJECT_HISTORY.md`
+- `projeler/Uygulama/testmatik/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/vortex-drift-313/README.md`
+- `projeler/Uygulama/vortex-drift-313/DECISIONS.md`
+- `projeler/Uygulama/vortex-drift-313/CURRENT_STATUS.md`
+- `projeler/Uygulama/vortex-drift-313/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/vortex-drift-313/NEXT_STEPS.md`
+- `projeler/Uygulama/vortex-drift-313/PROJECT_HISTORY.md`
+- `projeler/Uygulama/vortex-drift-313/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/README.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/DECISIONS.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/CURRENT_STATUS.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/NEXT_STEPS.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/PROJECT_HISTORY.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Yazarlık/ayna-hikayesi/README.md`
+- `projeler/Yazarlık/ayna-hikayesi/DECISIONS.md`
+- `projeler/Yazarlık/ayna-hikayesi/CURRENT_STATUS.md`
+- `projeler/Yazarlık/ayna-hikayesi/TIMELINE_VE_KARARLAR.md`
+- `projeler/Yazarlık/ayna-hikayesi/NEXT_STEPS.md`
+- `projeler/Yazarlık/ayna-hikayesi/PROJECT_HISTORY.md`
+- `projeler/Yazarlık/ayna-hikayesi/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Yazarlık/bir-gunlugune-insan-olsaydin/README.md`
+- `projeler/Yazarlık/bir-gunlugune-insan-olsaydin/DECISIONS.md`
+- `projeler/Yazarlık/bir-gunlugune-insan-olsaydin/CURRENT_STATUS.md`
+- `projeler/Yazarlık/bir-gunlugune-insan-olsaydin/TIMELINE_VE_KARARLAR.md`
+- `projeler/Yazarlık/bir-gunlugune-insan-olsaydin/NEXT_STEPS.md`
+- `projeler/Yazarlık/bir-gunlugune-insan-olsaydin/PROJECT_HISTORY.md`
+- `projeler/Yazarlık/bir-gunlugune-insan-olsaydin/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Yazarlık/dunyanin-sonu/README.md`
+- `projeler/Yazarlık/dunyanin-sonu/DECISIONS.md`
+- `projeler/Yazarlık/dunyanin-sonu/CURRENT_STATUS.md`
+- `projeler/Yazarlık/dunyanin-sonu/TIMELINE_VE_KARARLAR.md`
+- `projeler/Yazarlık/dunyanin-sonu/NEXT_STEPS.md`
+- `projeler/Yazarlık/dunyanin-sonu/PROJECT_HISTORY.md`
+- `projeler/Yazarlık/dunyanin-sonu/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Yazarlık/gece-yarisi-ve-neon-isiklari/README.md`
+- `projeler/Yazarlık/gece-yarisi-ve-neon-isiklari/DECISIONS.md`
+- `projeler/Yazarlık/gece-yarisi-ve-neon-isiklari/CURRENT_STATUS.md`
+- `projeler/Yazarlık/gece-yarisi-ve-neon-isiklari/TIMELINE_VE_KARARLAR.md`
+- `projeler/Yazarlık/gece-yarisi-ve-neon-isiklari/NEXT_STEPS.md`
+- `projeler/Yazarlık/gece-yarisi-ve-neon-isiklari/PROJECT_HISTORY.md`
+- `projeler/Yazarlık/gece-yarisi-ve-neon-isiklari/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Yazarlık/golge-han/README.md`
+- `projeler/Yazarlık/golge-han/DECISIONS.md`
+- `projeler/Yazarlık/golge-han/CURRENT_STATUS.md`
+- `projeler/Yazarlık/golge-han/TIMELINE_VE_KARARLAR.md`
+- `projeler/Yazarlık/golge-han/NEXT_STEPS.md`
+- `projeler/Yazarlık/golge-han/PROJECT_HISTORY.md`
+- `projeler/Yazarlık/golge-han/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Yazarlık/kotu-karakter-tasarimi/README.md`
+- `projeler/Yazarlık/kotu-karakter-tasarimi/DECISIONS.md`
+- `projeler/Yazarlık/kotu-karakter-tasarimi/CURRENT_STATUS.md`
+- `projeler/Yazarlık/kotu-karakter-tasarimi/TIMELINE_VE_KARARLAR.md`
+- `projeler/Yazarlık/kotu-karakter-tasarimi/NEXT_STEPS.md`
+- `projeler/Yazarlık/kotu-karakter-tasarimi/PROJECT_HISTORY.md`
+- `projeler/Yazarlık/kotu-karakter-tasarimi/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Yazarlık/seytanin-laneti/README.md`
+- `projeler/Yazarlık/seytanin-laneti/DECISIONS.md`
+- `projeler/Yazarlık/seytanin-laneti/CURRENT_STATUS.md`
+- `projeler/Yazarlık/seytanin-laneti/TIMELINE_VE_KARARLAR.md`
+- `projeler/Yazarlık/seytanin-laneti/NEXT_STEPS.md`
+- `projeler/Yazarlık/seytanin-laneti/PROJECT_HISTORY.md`
+- `projeler/Yazarlık/seytanin-laneti/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Yazarlık/sirius-atlantis-antika/README.md`
+- `projeler/Yazarlık/sirius-atlantis-antika/DECISIONS.md`
+- `projeler/Yazarlık/sirius-atlantis-antika/CURRENT_STATUS.md`
+- `projeler/Yazarlık/sirius-atlantis-antika/TIMELINE_VE_KARARLAR.md`
+- `projeler/Yazarlık/sirius-atlantis-antika/NEXT_STEPS.md`
+- `projeler/Yazarlık/sirius-atlantis-antika/PROJECT_HISTORY.md`
+- `projeler/Yazarlık/sirius-atlantis-antika/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Yazarlık/son-kitap/README.md`
+- `projeler/Yazarlık/son-kitap/DECISIONS.md`
+- `projeler/Yazarlık/son-kitap/CURRENT_STATUS.md`
+- `projeler/Yazarlık/son-kitap/TIMELINE_VE_KARARLAR.md`
+- `projeler/Yazarlık/son-kitap/NEXT_STEPS.md`
+- `projeler/Yazarlık/son-kitap/PROJECT_HISTORY.md`
+- `projeler/Yazarlık/son-kitap/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Yazarlık/son-mesaj/README.md`
+- `projeler/Yazarlık/son-mesaj/DECISIONS.md`
+- `projeler/Yazarlık/son-mesaj/CURRENT_STATUS.md`
+- `projeler/Yazarlık/son-mesaj/TIMELINE_VE_KARARLAR.md`
+- `projeler/Yazarlık/son-mesaj/NEXT_STEPS.md`
+- `projeler/Yazarlık/son-mesaj/PROJECT_HISTORY.md`
+- `projeler/Yazarlık/son-mesaj/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Yazarlık/sonsuz-merdiven/README.md`
+- `projeler/Yazarlık/sonsuz-merdiven/DECISIONS.md`
+- `projeler/Yazarlık/sonsuz-merdiven/CURRENT_STATUS.md`
+- `projeler/Yazarlık/sonsuz-merdiven/TIMELINE_VE_KARARLAR.md`
+- `projeler/Yazarlık/sonsuz-merdiven/NEXT_STEPS.md`
+- `projeler/Yazarlık/sonsuz-merdiven/PROJECT_HISTORY.md`
+- `projeler/Yazarlık/sonsuz-merdiven/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Yazarlık/yanki-odasi/README.md`
+- `projeler/Yazarlık/yanki-odasi/DECISIONS.md`
+- `projeler/Yazarlık/yanki-odasi/CURRENT_STATUS.md`
+- `projeler/Yazarlık/yanki-odasi/TIMELINE_VE_KARARLAR.md`
+- `projeler/Yazarlık/yanki-odasi/NEXT_STEPS.md`
+- `projeler/Yazarlık/yanki-odasi/PROJECT_HISTORY.md`
+- `projeler/Yazarlık/yanki-odasi/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Fiziksel/antarktika-kesif-karakolu/README.md`
+- `projeler/Fiziksel/antarktika-kesif-karakolu/DECISIONS.md`
+- `projeler/Fiziksel/antarktika-kesif-karakolu/CURRENT_STATUS.md`
+- `projeler/Fiziksel/antarktika-kesif-karakolu/TIMELINE_VE_KARARLAR.md`
+- `projeler/Fiziksel/antarktika-kesif-karakolu/NEXT_STEPS.md`
+- `projeler/Fiziksel/antarktika-kesif-karakolu/PROJECT_HISTORY.md`
+- `projeler/Fiziksel/antarktika-kesif-karakolu/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Fiziksel/dogal-kafe-bahce-lezzet/README.md`
+- `projeler/Fiziksel/dogal-kafe-bahce-lezzet/DECISIONS.md`
+- `projeler/Fiziksel/dogal-kafe-bahce-lezzet/CURRENT_STATUS.md`
+- `projeler/Fiziksel/dogal-kafe-bahce-lezzet/TIMELINE_VE_KARARLAR.md`
+- `projeler/Fiziksel/dogal-kafe-bahce-lezzet/NEXT_STEPS.md`
+- `projeler/Fiziksel/dogal-kafe-bahce-lezzet/PROJECT_HISTORY.md`
+- `projeler/Fiziksel/dogal-kafe-bahce-lezzet/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Fiziksel/katlanabilir-buggy/README.md`
+- `projeler/Fiziksel/katlanabilir-buggy/DECISIONS.md`
+- `projeler/Fiziksel/katlanabilir-buggy/CURRENT_STATUS.md`
+- `projeler/Fiziksel/katlanabilir-buggy/TIMELINE_VE_KARARLAR.md`
+- `projeler/Fiziksel/katlanabilir-buggy/NEXT_STEPS.md`
+- `projeler/Fiziksel/katlanabilir-buggy/PROJECT_HISTORY.md`
+- `projeler/Fiziksel/katlanabilir-buggy/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Fiziksel/soma-pentomino-bulmacasi/README.md`
+- `projeler/Fiziksel/soma-pentomino-bulmacasi/DECISIONS.md`
+- `projeler/Fiziksel/soma-pentomino-bulmacasi/CURRENT_STATUS.md`
+- `projeler/Fiziksel/soma-pentomino-bulmacasi/TIMELINE_VE_KARARLAR.md`
+- `projeler/Fiziksel/soma-pentomino-bulmacasi/NEXT_STEPS.md`
+- `projeler/Fiziksel/soma-pentomino-bulmacasi/PROJECT_HISTORY.md`
+- `projeler/Fiziksel/soma-pentomino-bulmacasi/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Yazarlık/ai-whispers/README.md`
+- `projeler/Yazarlık/ai-whispers/DECISIONS.md`
+- `projeler/Yazarlık/ai-whispers/CURRENT_STATUS.md`
+- `projeler/Yazarlık/ai-whispers/TIMELINE_VE_KARARLAR.md`
+- `projeler/Yazarlık/ai-whispers/NEXT_STEPS.md`
+- `projeler/Yazarlık/ai-whispers/PROJECT_HISTORY.md`
+- `projeler/Yazarlık/ai-whispers/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Yazarlık/podcast-projesi/README.md`
+- `projeler/Yazarlık/podcast-projesi/DECISIONS.md`
+- `projeler/Yazarlık/podcast-projesi/CURRENT_STATUS.md`
+- `projeler/Yazarlık/podcast-projesi/TIMELINE_VE_KARARLAR.md`
+- `projeler/Yazarlık/podcast-projesi/NEXT_STEPS.md`
+- `projeler/Yazarlık/podcast-projesi/PROJECT_HISTORY.md`
+- `projeler/Yazarlık/podcast-projesi/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Yazarlık/youtube-film-tanitim-shorts/README.md`
+- `projeler/Yazarlık/youtube-film-tanitim-shorts/DECISIONS.md`
+- `projeler/Yazarlık/youtube-film-tanitim-shorts/CURRENT_STATUS.md`
+- `projeler/Yazarlık/youtube-film-tanitim-shorts/TIMELINE_VE_KARARLAR.md`
+- `projeler/Yazarlık/youtube-film-tanitim-shorts/NEXT_STEPS.md`
+- `projeler/Yazarlık/youtube-film-tanitim-shorts/PROJECT_HISTORY.md`
+- `projeler/Yazarlık/youtube-film-tanitim-shorts/sources/DETAILED_SOURCE_SYNTHESIS.md`
 
 ## Eklenen dosyalar
-- Yeni dosya yok.
+- `projeler/Uygulama/ai-debate-hub/sources/chatgpt-export-source-index.md`
+- `projeler/Uygulama/ai-yazar-studyosu/sources/EXTERNAL_SOURCES.md`
+- `projeler/Uygulama/ai-yazar-studyosu/sources/external_sources/Literary_OS_Singularity_Master_v1-8a4226b2868aa718.pdf`
+- `projeler/Uygulama/ai-yazar-studyosu/sources/external_sources/kimi yazar-e1028e5ca4273c83.html`
+- `projeler/Uygulama/ai-yazar-studyosu/sources/external_sources/literary os-d352fb6c847ec884.pdf`
+- `projeler/Uygulama/ai-yazar-studyosu/sources/external_sources/literary os-3ee0f83c4234e3da.txt`
+- `projeler/Uygulama/balikgozu-galeri/README.md`
+- `projeler/Uygulama/balikgozu-galeri/DECISIONS.md`
+- `projeler/Uygulama/balikgozu-galeri/CURRENT_STATUS.md`
+- `projeler/Uygulama/balikgozu-galeri/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/balikgozu-galeri/NEXT_STEPS.md`
+- `projeler/Uygulama/balikgozu-galeri/PROJECT_HISTORY.md`
+- `projeler/Uygulama/balikgozu-galeri/sources/chatgpt-export-source-index.md`
+- `projeler/Uygulama/balikgozu-galeri/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/cinethos/sources/EXTERNAL_SOURCES.md`
+- `projeler/Uygulama/cinethos/sources/external_sources/PosterWall.tsx-fe726b53d0bdabc5.txt`
+- `projeler/Uygulama/cinethos/sources/external_sources/CineTrack-f6bfee698fbbfbdd.html`
+- `projeler/Uygulama/cinethos/sources/external_sources/cinethos-local-backup-2026-12-09-c73a73f26d692424.json`
+- `projeler/Uygulama/cinethos/sources/external_sources/BabelTowerArchitecture.tsx-1005b13b1f09721d.txt`
+- `projeler/Uygulama/cinethos/sources/external_sources/cinetrack-07c93d05f4d2816d.zip`
+- `projeler/Uygulama/cinethos/sources/external_sources/CineTrack-0db7ea14fdb60473.html`
+- `projeler/Uygulama/cinethos/sources/external_sources/cinetrack-core-0db7ea14fdb60473.js`
+- `projeler/Uygulama/cinethos/sources/external_sources/cinetrack qwen-5802d2ae95e261b0.html`
+- `projeler/Uygulama/cinethos/sources/external_sources/cinetrack-core-57e45476fa7775a9.js`
+- `projeler/Uygulama/cinethos/sources/external_sources/CineTrack-f8f8bd29b342883c.html`
+- `projeler/Uygulama/cinethos/sources/external_sources/Cinethos_261121_040034-1c8c10525b437beb.pdf`
+- `projeler/Uygulama/cinethos/sources/external_sources/# CineTrack — İlişki Keşif M-50d1493df09ec8cb.txt`
+- `projeler/Uygulama/cinethos/sources/external_sources/cinetrack-core-f8f8bd29b342883c.js`
+- `projeler/Uygulama/cinethos/sources/external_sources/cinetrack-core-1e24a7d85c42c659.js`
+- `projeler/Uygulama/cinethos/sources/external_sources/cinetrack-core-f6bfee698fbbfbdd.js`
+- `projeler/Uygulama/cinethos/sources/external_sources/cinetrack-tam-uygulama-ux-ui-yeni-ca34c1d0192af66d.pdf`
+- `projeler/Uygulama/cinethos/sources/external_sources/CineTrack-1e24a7d85c42c659.html`
+- `projeler/Uygulama/cinethos/sources/external_sources/cinetrack-derinlemesine-i̇ncelem-57b696f744873b13.pdf`
+- `projeler/Uygulama/cinethos/sources/external_sources/cinetrack-tam-uygulama-ux-ui-yeni-f5081f90a1524c79.pdf`
+- `projeler/Uygulama/cinethos/sources/external_sources/CineTrack-57e45476fa7775a9.html`
+- `projeler/Uygulama/cinethos/sources/external_sources/cinetrack-tam-uygulama-ux-ui-yeni-af6f91e726e47162.pdf`
+- `projeler/Uygulama/cinethos/sources/external_sources/cinethos-yedek-2026-12-06-c73a73f26d692424.json`
+- `projeler/Uygulama/cinethos/sources/external_sources/cinetrack-core-cadb2c607d199002.js`
+- `projeler/Uygulama/cinethos/sources/external_sources/CineTrack-cadb2c607d199002.html`
+- `projeler/Uygulama/cinethos/sources/external_sources/CineTrack_Yapay_Zeka_Kodlama_Uygu-fd36781258d7aaa9`
+- `projeler/Uygulama/ilham-uygulamasi/sources/chatgpt-export-source-index.md`
+- `projeler/Uygulama/iz-game/sources/EXTERNAL_SOURCES.md`
+- `projeler/Uygulama/iz-game/sources/external_sources/SoundManager-3571606b9af84107.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/MiniMapOverlay-dbe84f5b7c8b1862.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/SoundManager-ff7d17e2f4699b93.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/ZoneConfig-98be7fc426792a71.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/SoundManager-2f4ffd43199852f8.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/izgame final-bbbca5f6fd43978c.txt`
+- `projeler/Uygulama/iz-game/sources/external_sources/ZoneData-a161ed100cc86ba5.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/ZoneData-dbe84f5b7c8b1862.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/LevelFactory-ff7d17e2f4699b93.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/MiniMapOverlay-cf6085ac25b28100.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/ZoneData-cf6085ac25b28100.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/LevelFactory-e5163080362feaa1.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/IzGameView-dbe84f5b7c8b1862.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/IzGameView-cf6085ac25b28100.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/SoundManager-a161ed100cc86ba5.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/izgame4-7b198297210f0ab2.txt`
+- `projeler/Uygulama/iz-game/sources/external_sources/IzGameView-a161ed100cc86ba5.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/izgame5-7b198297210f0ab2.txt`
+- `projeler/Uygulama/iz-game/sources/external_sources/IzGameView-ff7d17e2f4699b93.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/IzGameView-e5163080362feaa1.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/IzGameView-98be7fc426792a71.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/IzGameView-e008084129c75e5b.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/SoundManager-98be7fc426792a71.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/MusicManager-3571606b9af84107.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/MiniMapOverlay-3571606b9af84107.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/SoundManager-e5163080362feaa1.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/LevelFactory-a161ed100cc86ba5.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/IzGameView-3571606b9af84107.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/ZoneData-e5163080362feaa1.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/SoundManager-dbe84f5b7c8b1862.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/MusicManager-a161ed100cc86ba5.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/ZoneData-ff7d17e2f4699b93.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/izgame final-e4a9c04237c54d52.txt`
+- `projeler/Uygulama/iz-game/sources/external_sources/ZoneData-2f4ffd43199852f8.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/MiniMapOverlay-e5163080362feaa1.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/Shadow Chase-24a2c6bc9102b3b2.mp3`
+- `projeler/Uygulama/iz-game/sources/external_sources/LevelFactory-dbe84f5b7c8b1862.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/LevelFactory-e008084129c75e5b.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/MiniMapOverlay-98be7fc426792a71.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/ZoneData-98be7fc426792a71.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/MiniMapOverlay-ff7d17e2f4699b93.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/IzGameView-2f4ffd43199852f8.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/Screenshot_20260601_153747_Z Labi-8b313334fee33548.jpg`
+- `projeler/Uygulama/iz-game/sources/external_sources/IzGameView-8b313334fee33548.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/LevelFactory-2f4ffd43199852f8.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/LevelFactory-cf6085ac25b28100.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/MusicManager-dbe84f5b7c8b1862.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/LevelFactory-3571606b9af84107.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/ZoneData-3571606b9af84107.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/MiniMapOverlay-a161ed100cc86ba5.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/SoundManager-cf6085ac25b28100.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/LevelFactory-98be7fc426792a71.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/MiniMapOverlay-2f4ffd43199852f8.java`
+- `projeler/Uygulama/iz-game/sources/external_sources/Screenshot_20260601_153747_Z Labi-59e0ad70901e5703.jpg`
+- `projeler/Uygulama/kromatik-sudoku/sources/EXTERNAL_SOURCES.md`
+- `projeler/Uygulama/kromatik-sudoku/sources/external_sources/numarali_piramit_tam-e78d1b4243ace487.png`
+- `projeler/Uygulama/kromatik-sudoku/sources/external_sources/numarali_piramit_acinimi-bf41cdc9221acc87.png`
+- `projeler/Uygulama/kromatik-sudoku/sources/external_sources/numarali_piramit_kusursuz-7e9843307a7e4498.png`
+- `projeler/Uygulama/kromatik-sudoku/sources/external_sources/numarali_piramit_duzeltilmis-53ed0ab003d8b449.png`
+- `projeler/Uygulama/kromatik-sudoku/sources/external_sources/piramit_png-0946025d3c5132d2.py`
+- `projeler/Uygulama/kromatik-sudoku/sources/external_sources/Kromatik Sudoku_260605_193059-62c76e214876aab9.txt`
+- `projeler/Uygulama/kromatik-sudoku/sources/external_sources/numarali_piramit_TAM_OTURAN-b406d75bfa332fcd.png`
+- `projeler/Uygulama/kuran-ceviri-uygulamasi/sources/chatgpt-export-source-index.md`
+- `projeler/Uygulama/pixelfang-snake-maze/sources/EXTERNAL_SOURCES.md`
+- `projeler/Uygulama/pixelfang-snake-maze/sources/external_sources/GameScreen.tsx-73bcd048c44ad594.txt`
+- `projeler/Uygulama/pixelfang-snake-maze/sources/external_sources/themeColors-eba283393e076a87`
+- `projeler/Uygulama/pixelfang-snake-maze/sources/external_sources/SettingsModal.tsx-eba283393e076a87.txt`
+- `projeler/Uygulama/pixelfang-snake-maze/sources/external_sources/gameConstants-8ea22eea8b6e17c5`
+- `projeler/Uygulama/pixelfang-snake-maze/sources/external_sources/SnakeCanvas.tsx-8ea22eea8b6e17c5.txt`
+- `projeler/Uygulama/pixelfang-snake-maze/sources/external_sources/MenuScreen.tsx-73bcd048c44ad594.txt`
+- `projeler/Uygulama/sirius-ai-haber/sources/EXTERNAL_SOURCES.md`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/raw_news_queue_rows (1)-f0ef5c23d9ec857f.csv`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/mistral supabase-56b642f3e40948fe.txt`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/gemini_tester-72ed724c9c0204a6.txt`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/raw_news_queue_rows-48008581d0a967a8.csv`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/HaberRepository-7ec933e6bf25f628`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/raw_news_queue_rows (2)-e072944baba65147.csv`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/summarized_news_rows (2)-f4b3bac2ed78a1f7.csv`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/mistral supabase-6a5e123d20e6939a.txt`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/news-collector-f63f8e488dd51732.txt`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/NewsApiService-e963e2fbba392abd`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/HaberRepository-30e76279cb010884`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/summarized_news_rows (1)-d6e381a110d267a0.csv`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/summarized_news_rows (3)-ddc782ec709857e7.csv`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/summarized_news_rows (2)-e877906f34479098.csv`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/news-processor-4ec92921f2ac0b47.txt`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/NewsApiService-e9bdf51935fd06fa`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/summarized_news_rows-dc98b799bd565f7f.csv`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/news-processor-f0ef5c23d9ec857f.txt`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/news-processor-f63f8e488dd51732.txt`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/NewsApiService-e1d10841c9ef7b46`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/summarized_news_rows (1)-3addd01b8b8b7f60.csv`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/HaberRepository-e1d10841c9ef7b46`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/news-collector-ededadb679db8f2a.txt`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/summarized_news_rows (4)-f0ef5c23d9ec857f.csv`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/summarized_news_rows-48008581d0a967a8.csv`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/news-collector-7c6444b81cca24b9.txt`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/HaberRepository-e963e2fbba392abd`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/HaberRepository-e9bdf51935fd06fa`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/raw_news_queue_rows-23c9bfac3cc09e45.csv`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/semantikyeni-a3c3c270c8a67445.txt`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/raw_news_queue_rows (1)-a39192f6e7e4f8da.csv`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/raw_news_queue_rows-72ed724c9c0204a6.csv`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/raw_news_queue_rows (3)-ef787bcdcdcde4b6.csv`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/summarized_news_rows-6a5e123d20e6939a.csv`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/summarized_news_rows (1)-5a386575b6f3318c.csv`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/summarized_news_rows (1)-dcfdaa78bc7e95ae.csv`
+- `projeler/Uygulama/sirius-ai-haber/sources/external_sources/news-processor-7c6444b81cca24b9.txt`
+- `projeler/Uygulama/spotify-playlist-scraper/sources/chatgpt-export-source-index.md`
+- `projeler/Uygulama/vortex-drift-313/sources/EXTERNAL_SOURCES.md`
+- `projeler/Uygulama/vortex-drift-313/birlesik_kaynaklar/onceki-vortex-drift-313/README.md`
+- `projeler/Uygulama/vortex-drift-313/birlesik_kaynaklar/onceki-vortex-drift-313/DECISIONS.md`
+- `projeler/Uygulama/vortex-drift-313/birlesik_kaynaklar/onceki-vortex-drift-313/CURRENT_STATUS.md`
+- `projeler/Uygulama/vortex-drift-313/birlesik_kaynaklar/onceki-vortex-drift-313/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/vortex-drift-313/birlesik_kaynaklar/onceki-vortex-drift-313/NEXT_STEPS.md`
+- `projeler/Uygulama/vortex-drift-313/birlesik_kaynaklar/onceki-vortex-drift-313/PROJECT_HISTORY.md`
+- `projeler/Uygulama/vortex-drift-313/birlesik_kaynaklar/klasik-el-konsolu-araba-oyunu/README.md`
+- `projeler/Uygulama/vortex-drift-313/birlesik_kaynaklar/klasik-el-konsolu-araba-oyunu/DECISIONS.md`
+- `projeler/Uygulama/vortex-drift-313/birlesik_kaynaklar/klasik-el-konsolu-araba-oyunu/CURRENT_STATUS.md`
+- `projeler/Uygulama/vortex-drift-313/birlesik_kaynaklar/klasik-el-konsolu-araba-oyunu/NEXT_STEPS.md`
+- `projeler/Uygulama/vortex-drift-313/birlesik_kaynaklar/klasik-el-konsolu-araba-oyunu/PROJECT_HISTORY.md`
+- `projeler/Uygulama/vortex-drift-313/birlesik_kaynaklar/klasik-el-konsolu-araba-oyunu/sources/chatgpt-export-source-index.md`
+- `projeler/Uygulama/vortex-drift-313/birlesik_kaynaklar/klasik-el-konsolu-araba-oyunu/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/vortex-drift-313/birlesik_kaynaklar/onceki-vortex-drift-313/sources/chatgpt-export-source-index.md`
+- `projeler/Uygulama/vortex-drift-313/birlesik_kaynaklar/onceki-vortex-drift-313/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/vortex-drift-313/sources/external_sources/Vortex Drift 313_260510_225636-73875a0f28a464a8.pdf`
+- `projeler/Uygulama/vortex-drift-313/sources/external_sources/Vortex_Drift_313_Guncellenmis_Is_-95a03118fcc2c275.pdf`
+- `projeler/Uygulama/vortex-drift-313/sources/external_sources/Vortex_Drift_313_Detayli_Is_Plani-4f708a1349c5d3d1.pdf`
+- `projeler/Uygulama/vortex-drift-313/sources/external_sources/Vortex Drift 313_260510_223042-73875a0f28a464a8.pdf`
+- `projeler/Uygulama/vortex-drift-313/sources/external_sources/Vortex Drift puan harcama_260510_-73875a0f28a464a8.pdf`
+- `projeler/Uygulama/yatirim-arastirma-asistani/sources/EXTERNAL_SOURCES.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/tradingview-bot/README.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/tradingview-bot/DECISIONS.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/tradingview-bot/CURRENT_STATUS.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/tradingview-bot/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/tradingview-bot/NEXT_STEPS.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/tradingview-bot/PROJECT_HISTORY.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/onceki-yatirim-arastirma-asistani/README.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/onceki-yatirim-arastirma-asistani/DECISIONS.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/onceki-yatirim-arastirma-asistani/CURRENT_STATUS.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/onceki-yatirim-arastirma-asistani/TIMELINE_VE_KARARLAR.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/onceki-yatirim-arastirma-asistani/NEXT_STEPS.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/onceki-yatirim-arastirma-asistani/PROJECT_HISTORY.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/yapay-zeka-botu/README.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/yapay-zeka-botu/DECISIONS.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/yapay-zeka-botu/CURRENT_STATUS.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/yapay-zeka-botu/NEXT_STEPS.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/yapay-zeka-botu/PROJECT_HISTORY.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/yapay-zeka-botu/sources/chatgpt-export-source-index.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/yapay-zeka-botu/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/onceki-yatirim-arastirma-asistani/sources/chatgpt-export-source-index.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/onceki-yatirim-arastirma-asistani/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/tradingview-bot/sources/chatgpt-export-source-index.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/birlesik_kaynaklar/tradingview-bot/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Uygulama/yatirim-arastirma-asistani/sources/external_sources/sp500_gorsel_rapor-7b8df183215ab4f4.html`
+- `projeler/Uygulama/yatirim-arastirma-asistani/sources/external_sources/bist_detayli_analiz_raporu-5c2f93d0ab402e7e.xlsx`
+- `projeler/Uygulama/yatirim-arastirma-asistani/sources/external_sources/bist_gorsel_rapor-935ce234849d7b3a.html`
+- `projeler/Uygulama/yatirim-arastirma-asistani/sources/external_sources/bist_detayli_analiz_raporu-f5245f8029c2fd78.xlsx`
+- `projeler/Uygulama/yatirim-arastirma-asistani/sources/external_sources/bist_fundamentals-5c2f93d0ab402e7e.csv`
+- `projeler/Uygulama/yatirim-arastirma-asistani/sources/external_sources/sp500_detayli_analiz_raporu-b90651fd562f80f3.xlsx`
+- `projeler/Uygulama/yatirim-arastirma-asistani/sources/external_sources/portfolio_manager-9448f727ac86f66e.py`
+- `projeler/Yazarlık/dunyanin-sonu-kisa-filmi/README.md`
+- `projeler/Yazarlık/dunyanin-sonu-kisa-filmi/DECISIONS.md`
+- `projeler/Yazarlık/dunyanin-sonu-kisa-filmi/CURRENT_STATUS.md`
+- `projeler/Yazarlık/dunyanin-sonu-kisa-filmi/TIMELINE_VE_KARARLAR.md`
+- `projeler/Yazarlık/dunyanin-sonu-kisa-filmi/NEXT_STEPS.md`
+- `projeler/Yazarlık/dunyanin-sonu-kisa-filmi/PROJECT_HISTORY.md`
+- `projeler/Yazarlık/dunyanin-sonu-kisa-filmi/sources/chatgpt-export-source-index.md`
+- `projeler/Yazarlık/dunyanin-sonu-kisa-filmi/sources/DETAILED_SOURCE_SYNTHESIS.md`
+- `projeler/Yazarlık/golge-han/sources/EXTERNAL_SOURCES.md`
+- `projeler/Yazarlık/golge-han/sources/external_sources/test gölge han-43963c482d2ddf11.epub`
+- `projeler/Yazarlık/golge-han/sources/external_sources/GÖLGE HAN- 313 (son edit)-3aed82971ca1c695.pdf`
+- `projeler/Yazarlık/golge-han/sources/external_sources/GÖLGE HAN- 313-95ec1762908089bd.pdf`
+- `projeler/Yazarlık/golge-han/sources/external_sources/GÖLGE HAN_ 313-43963c482d2ddf11.pdf`
+- `projeler/Yazarlık/golge-han/sources/external_sources/GÖLGE HAN_ 313-76e72f3aa8e1a55e.epub`
+- `projeler/Yazarlık/kotu-karakter-tasarimi/sources/chatgpt-export-source-index.md`
+- `projeler/Yazarlık/yanki-odasi/sources/EXTERNAL_SOURCES.md`
+- `projeler/Yazarlık/yanki-odasi/sources/external_sources/1. Bölüm — Altın Saat-847825815d4bab41.txt`
+- `projeler/Yazarlık/yanki-odasi/sources/external_sources/yankı odası R-657c64d1539f09f8.docx`
+- `projeler/Fiziksel/antarktika-kesif-karakolu/sources/chatgpt-export-source-index.md`
+- `projeler/Fiziksel/katlanabilir-buggy/sources/chatgpt-export-source-index.md`
+- `projeler/Fiziksel/soma-pentomino-bulmacasi/sources/chatgpt-export-source-index.md`
+- `projeler/Yazarlık/ai-whispers/sources/chatgpt-export-source-index.md`
+- `projeler/Yazarlık/podcast-projesi/sources/chatgpt-export-source-index.md`
+- `projeler/Yazarlık/youtube-film-tanitim-shorts/sources/chatgpt-export-source-index.md`
 
 ## Bilinçli olarak içe aktarılmayanlar
 - Sirius Brahim Kişisel Marka: mevcut kategori yapısında Üst Marka yok; yeni kategori izinsiz oluşturulmadı.
@@ -28,3 +555,8 @@ Bu işlem yalnızca archive_v2 dalında yürütüldü. Ham sohbet dışa aktarı
 - AI Whispers, Podcast ve YouTube Film Tanıtım Shorts mevcut Yazarlık projeleriyle eşleştirildi.
 
 Mevcut depoda ZIP'te bulunmayan ek dosyalar silinmedi. Var olan projelerde yalnızca yedi temel arşiv belgesi güncellendi; diğer dosyalar korundu.
+
+
+## Yeniden çalıştırma notu
+
+İlk başarılı içe aktarma `3a6c108a4296ff6a0313e3f8b25223fbdd4e16e7` commit'inde tamamlandı. Workflow'un tekrar çalıştırılması mevcut dosyaları yeniden eklemedi veya üzerine yazmadı; ikinci çalıştırma rapor üretimini idempotent biçimde sıfır değişiklikle tamamladı. Bu nedenle yukarıdaki sayaçlar ilk içe aktarma çalışmasının sonuçlarını gösterir.
