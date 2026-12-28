@@ -55,3 +55,7 @@ Aşağıdaki çiftler/ kümeler konu bakımından yakın olsa da farklı kullan�
 ## 6. Denetim sınırı
 
 Bu çalışma Git klasör ağacı, proje dokümanları, kaynak kimlikleri ve arşiv kapsamı denetimidir. Kod, uygulama build'i, canlı servis, lisans veya fiziksel prototip doğrulaması değildir.
+
+## 7. Semantik denetimin kapsamı
+
+Git blob SHA karşılaştırması mevcut proje ağacındaki tüm dosyaları kapsar ve farklı proje klasörleri arasında birebir aynı içerik bulunmadığını gösterir. Anlamsal proje sınırı incelemesi ise özellikle aynı kaynak sohbet kimliği/tarihi, benzer klasör adı, önceki birleştirme kararı veya güçlü konu yakınlığı görülen yüksek riskli eşleşmelere odaklanmıştır. Bu çalışma 56 projenin her kaynak belgesini satır satır birbirine karşı kıyaslayan tam kapsamlı bir semantik benzerlik taraması değildir. Ham transkriptler dalda bulunmadığından, kaynak kimlikleri ve mevcut proje sentezleri dışındaki gizli/atlanmış mesaj bağlamı hakkında kesin hüküm verilmemiştir.
