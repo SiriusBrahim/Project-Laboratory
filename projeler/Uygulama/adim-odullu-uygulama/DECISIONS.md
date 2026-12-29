@@ -1,8 +1,12 @@
-# Yürüyüş Ödülü — Kararlar ve Açık Konular
+# Adım Ödüllü Uygulama — Kararlar ve Açık Konular
 
 ## Kullanıcının belirttiği hedef
-- Gerçek yürüyüşe bağlı ödül fikri.
-- Sistem hem kullanıcıya hem uygulama sahibine fayda sağlamalı; sürdürülebilir model araştırılmalı.
+- Gerçek yürüyüş/adım aktivitesine bağlı ödül fikri.
+- Sistem hem kullanıcıya hem uygulama sahibine/işletmeciye fayda sağlamalı; sürdürülebilir model araştırılmalı.
+
+## Proje sınırı
+- “Yürüyüş Ödülü” ayrı proje değil, bu projenin alternatif adıdır.
+- ApproveMe / Onayla Beni ayrı bir uygulamadır; ürün kapsamları karıştırılmamalıdır.
 
 ## Kesinleşmemiş noktalar
 - Ödülün biçimi ve kullanım alanı.
