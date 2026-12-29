@@ -244,3 +244,31 @@ Bu turda, mevcut proje kaynak indeksleriyle karıştırılmaması gereken beş e
 
 - Bu düzeltme proje sayısını değiştirmez; yeni proje kökü oluşturulmadı.
 - Ham JSON/ZIP/transkript GitHub'a yüklenmedi.
+
+
+### 2026-12-30 — Artık sohbetler, 2. grup (10 sohbet)
+
+Bu grup, güncel `archive_v2` dalındaki 50 kaynak indeksinin başlık/ID kayıtları ve önceki ilerleme kaydıyla karşılaştırıldı. Aşağıdaki 10 sohbetin ID'si mevcut kaynak indekslerinde veya önceki sınıflandırmalarda bulunmadı. İçerikleri incelenerek proje bağlantısı ve tekil kullanım ayrımı yapıldı.
+
+| Sohbet | Conversation ID | Mesaj | Sınıflandırma / gerekçe |
+|---|---|---:|---|
+| Kupa Tasarımı Yorumları | `6833c437-8e38-8011-86d8-4f865db6f137` | 18 (12 kullanıcı, 6 asistan) | Amerikan ve Türkiye temalı kupa baskı görselleri üzerine çok turlu görsel tasarım/eleştiri. Son kullanıcı mesajı farklı bir kamp/çadır çizimi tarifine yöneliyor. Kalıcı ürün/marka projesi veya başka bir mevcut projeyle açık bağ yok; bağımsız görsel tasarım sohbeti. |
+| Dengeli Portföy Oluşturma | `68366416-05e4-8011-a4b0-69723e4100ce` | 7 (3 kullanıcı, 4 asistan) | Uzun vadeli büyüme ve nakit akışı için çekirdek/uydu model portföyü; grafik ve PDF sunumu talebi. 2026 tarihli Yatırım Araştırma Asistanı yazılım projesinden önceki kişisel yatırım/portföy çalışmasıdır; yazılım geliştirme gereksinimi veya açık proje bağı yok. |
+| Neon tarzı görsel | `6839de72-87dc-8011-989b-ff85f49f2e40` | 4 (3 kullanıcı, 1 asistan) | Yeşil neon/parasal tema görseli üretme ve iki görseli estetik açıdan karşılaştırma. Tekil görsel talebi; mevcut proje bağı yok. |
+| Profesyonel Tasarım İsteği | `683b3f02-4e80-8011-9da1-4b1a55c56a1f` | 6 (4 kullanıcı, 2 asistan) | “Ölüm bizi ayırana kadar” temalı görseli profesyonelleştirme, İngilizce çeviri ve tasarım eleştirisi. Tekil görsel revizyonu; Gölge Han veya başka bir yazarlık projesiyle ilişki kurmaya yetecek kanıt yok. |
+| Duvar Kağıdı Tasarımı | `68410e2a-9668-8011-8d0d-caaabd0a6b3f` | 1 (1 kullanıcı, 0 asistan) | Bardak üzerindeki görselin duvar kâğıdı olarak yeniden oluşturulması. Kupa Tasarımı Yorumları ile benzer nesne/tema içeriyor; ancak bu sohbetin kendi bağlamında belirli bir kaynak görsele referans veriliyor. İkisi aynı kalıcı proje değil, ilişkili tekil tasarım talepleri olarak not edildi. |
+| Kurbanın Anlamı ve Değişimi | `68430aac-4230-8011-a80d-2be826ff7e87` | 2 (1 kullanıcı, 1 asistan) | Kurban ibadetinin tarihsel ve manevi anlamındaki değişim üzerine kullanıcının metnini düzenleme/genişletme talebi. Bağımsız düşünce/metin çalışması; Ayna Hikâyesi veya başka bir yazarlık projesine açık bağlantı yok. |
+| Görsel Tasarım Talebi | `6843e8d3-4830-8011-9ec3-9ffd8411346d` | 1 (1 kullanıcı, 0 asistan) | Boston Red Sox temalı, yazı tipi/renk/yerleşim ölçüleri açıkça belirtilmiş tek görsel tasarım talebi. Spor kulübü temalı bağımsız görsel; proje değil. |
+| Altın Şerit Ekleme | `6843fdc6-2edc-8011-820b-5dc9200c15bd` | 1 (1 kullanıcı, 0 asistan) | Mevcut bir görselin üst ve alt kenarına altın şerit ekleme şeklinde tek adımlı görsel düzenleme. Bağımsız işlem; kalıcı tasarım projesi kanıtı yok. |
+| Öbür Gün Tercihi | `684e25c1-349c-8011-b907-0c72ab89b021` | 2 (1 kullanıcı, 1 asistan) | Nazım Hikmet'e atfedilen şiirde “yarın” yerine “öbür gün” kullanımının anlamını yorumlama. Tekil edebiyat/şiir yorumu; kullanıcının mevcut roman projelerinden biriyle açık bağ yok. |
+| Uzay Fotoğrafı İsteği | `684f5307-d66c-8011-88e9-9f818921e4fc` | 4 (3 kullanıcı, 1 asistan) | “Houston, we have a problem” sözü için retro 1970'ler NASA estetiğinde, 21:9 görsel istemi. Tekil görsel üretim talebi; Sirius Atlantis Antika veya başka bir bilimkurgu projesine bağlandığına dair kanıt yok. |
+
+#### Grup değerlendirmesi
+
+- Bu 10 sohbetin hiçbiri için yeni proje kökü oluşturulmadı.
+- `Kupa Tasarımı Yorumları` ile `Duvar Kağıdı Tasarımı` arasında nesne/tema düzeyinde olası ilişki kaydedildi; ancak kalıcı proje veya aynı görselin kesin devamı olduğu varsayılmadı.
+- `Dengeli Portföy Oluşturma`, Yatırım Araştırma Asistanı yazılım projesine zorla eklenmedi.
+- Benzer şekilde şiir yorumu, dini düşünce metni ve uzay temalı görsel talepleri yalnızca konu benzerliği nedeniyle mevcut yazarlık projelerine bağlanmadı.
+- Proje envanteri değişmedi: 32 uygulama + 21 yazarlık + 4 fiziksel proje = 57.
+- Ham sohbet JSON/ZIP/transkript GitHub'a yüklenmedi.
+
