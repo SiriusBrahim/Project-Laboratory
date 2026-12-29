@@ -1,29 +1,39 @@
-# Adım Ödüllü Uygulama / Onaylama Uygulaması - Ayrıntılı Kaynak Sentezi
+# Onayla Beni / ApproveMe — Ayrıntılı Kaynak Sentezi
 
 ## Kaynak kapsamı
 
-- Bu sentezin kaynağı: 2 ham sohbet dosyası.
-- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
+- Doğrudan kaynak: 2 sohbet — Gemini 1, ChatGPT 1.
+- Gemini: `2026-10-12_onay-kullanici-kullanicinin.md`.
+- ChatGPT: `chatgpt_2026-10-12_onayla-beni-uygulama.md`, Conversation ID `6accbd9c-05f8-83eb-871e-32f30a16454d`.
+- ChatGPT dışa aktarımı: 12 mesaj kaydı (1 kullanıcı, 11 asistan), 13 mapping düğümü.
 
-## Kaynaklanan kullanıcı taleplerinden örnekler
+## Kullanıcının ürün fikri
 
-- Kullanıcılarına gerçekten yürüdükçe ödül veren bir uygulama yapabilir miyiz? Ama sistem kendi kendini beslemeli. Yani hem bana kazandırmalı hem kullanıcılara
-- akşam izlediğim skeçten bir uygulama fikri geldi aklıma. onaylanma üzerine bir skeçti. atıyorum yaptığın birşey onaylansın ister ya insan. işte uygulamada hesap açan insanlar; yaptığı,söylediği, veya herhangi bir şeyi uygulama tarafından kullanıcının hoşuna gidecek ve anlattığı şeye göre özel onaylama yapcak
+Kullanıcı, günlük hayatta yaşanan olayları, alınan kararları veya kişisel başarıları anlatan kişinin, anlattığı duruma uygun biçimde kişiselleştirilmiş bir onay alacağı uygulama fikrini sundu. Çıktı, metinsel bir yanıtın yanı sıra sertifika/tescil hissi taşıyan bir belge olabilir.
 
-## Belirsizlikler
+Kullanıcının tarif ettiği girdi ve modlar:
+- Metin veya sesli anlatım.
+- Resmî Mahkeme modu: resmî karar/mahkeme dili estetiği.
+- Övgü modu.
+- Mizahi/Sarkastik mod.
+- Sesli ve alkışlı VIP modu.
 
-- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
-- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+Kullanıcı her onay için küçük ücretli işlem/mikro-ödeme yaklaşımını da belirtti ve kodlamadan önce ürün yapısının detaylandırılmasını istedi.
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+## Asistan önerileri ve karar sınırı
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Kredi ekonomisi, ücretsiz haklar, sertifika şablonları, AI üretim mimarisi, ödeme sağlayıcısı, viral paylaşım ve büyüme fikirleri asistan tarafından önerilmiştir. Kullanıcı tarafından ayrıca seçilmedikçe bunlar onaylanmış karar sayılmaz.
 
-## Güncel Harici Kaynak Durumu
+## Açık kalan konular
 
-- Doğrulanmış harici kaynak sayısı: 0.
-- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
-- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.
+- Kesin fiyat ve kredi paketleri.
+- Ücretsiz kullanım/deneme kotası.
+- Ödeme sağlayıcısı ve mağaza politikaları.
+- Moderasyon, kötüye kullanım ve hassas içerik yönetimi.
+- Gerçek mahkeme kararı olmadığına ilişkin açık ürün dili ve hukuki sınırlar.
+- Ses üretim sağlayıcısı, VIP kapsamı ve birim maliyet.
+- MVP platformu, mimari, veri saklama ve kullanıcı testi.
+
+## Proje sınırı
+
+15.07.2026 tarihli yürüyüş ödülü sohbeti bu sentezin kaynağı değildir. O kayıt `Uygulama/adim-odullu-uygulama/` projesine aittir. ApproveMe, yürüyüş ödülü uygulamasından bağımsız tutulur.
