@@ -55,7 +55,7 @@ Ham sohbet Markdown, ZIP, `conversations-000.json`, `conversations-001.json` ve 
 - `Yazarlık/dunyanin-sonu-kisa-filmi` klasörü, aynı 2026-03-14 ChatGPT kaynağına (4 mesaj; `chatgpt_2026-03-14_men-rabbuke-k-sa-film.md`) dayalı mevcut `Yazarlık/men-rabbuke` projesinin ZIP klasör adıdır.
 - `Uygulama/fiziksel-tetris` ayrı uygulama değildir; fiziksel Tetris'ten Soma/Pentomino bulmacasına evrilen aynı projenin önceki klasörüdür. Ayrıntılı 23.12.2026 kaynak arşivi `Fiziksel/soma-pentomino-bulmacasi/sources/` altına taşınmıştır.
 
-Üç takma/tekrar klasörü kaldırıldı. Kanonik envanter 31 Uygulama, 21 Yazarlık ve 4 Fiziksel proje olmak üzere 56 klasördür.
+Üç takma/tekrar klasörü kaldırıldı. Bu ilk normalizasyon aşamasında envanter 31 Uygulama, 21 Yazarlık ve 4 Fiziksel proje olmak üzere 56 klasördü; sonraki semantik ayrıştırmaların ardından güncel sayı 34 Uygulama, 21 Yazarlık ve 4 Fiziksel proje olmak üzere 59 klasördür.
 
 ## 29.12.2026 — İkinci semantik kaynak sınırı denetimi
 

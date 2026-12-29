@@ -18,10 +18,10 @@ ZIP içe aktarma sonrasında oluşan üç klasörün ayrı projeler olmadığı 
 
 | Kategori | Proje sayısı |
 |---|---:|
-| Uygulama | 31 |
+| Uygulama | 34 |
 | Yazarlık | 21 |
 | Fiziksel | 4 |
-| **Toplam** | **56** |
+| **Toplam** | **59** |
 
 Bu sayım proje alt klasörlerini esas alır; kategori `README.md` dosyaları proje sayısına dahil değildir.
 
@@ -58,7 +58,7 @@ Bu çalışma Git klasör ağacı, proje dokümanları, kaynak kimlikleri ve ar�
 
 ## 7. Semantik denetimin kapsamı
 
-Git blob SHA karşılaştırması mevcut proje ağacındaki tüm dosyaları kapsar ve farklı proje klasörleri arasında birebir aynı içerik bulunmadığını gösterir. Anlamsal proje sınırı incelemesi ise özellikle aynı kaynak sohbet kimliği/tarihi, benzer klasör adı, önceki birleştirme kararı veya güçlü konu yakınlığı görülen yüksek riskli eşleşmelere odaklanmıştır. Bu çalışma 56 projenin her kaynak belgesini satır satır birbirine karşı kıyaslayan tam kapsamlı bir semantik benzerlik taraması değildir. Ham transkriptler dalda bulunmadığından, kaynak kimlikleri ve mevcut proje sentezleri dışındaki gizli/atlanmış mesaj bağlamı hakkında kesin hüküm verilmemiştir.
+Git blob SHA karşılaştırması mevcut proje ağacındaki tüm dosyaları kapsar ve farklı proje klasörleri arasında birebir aynı içerik bulunmadığını gösterir. Anlamsal proje sınırı incelemesi ise özellikle aynı kaynak sohbet kimliği/tarihi, benzer klasör adı, önceki birleştirme kararı veya güçlü konu yakınlığı görülen yüksek riskli eşleşmelere odaklanmıştır. Bu çalışma 59 projenin her kaynak belgesini satır satır birbirine karşı kıyaslayan tam kapsamlı bir semantik benzerlik taraması değildir. Ham transkriptler dalda bulunmadığından, kaynak kimlikleri ve mevcut proje sentezleri dışındaki gizli/atlanmış mesaj bağlamı hakkında kesin hüküm verilmemiştir.
 
 
 ## 9. İkinci semantik denetim — yüksek güvenli ayrıştırmalar
