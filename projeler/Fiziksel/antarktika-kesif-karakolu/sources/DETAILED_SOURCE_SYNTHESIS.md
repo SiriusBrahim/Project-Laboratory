@@ -2,8 +2,10 @@
 
 ## Kaynak kapsamı
 
-- Ham kaynak: 2 sohbet, 23 mesaj.
-- Ham metinler `ham_sohbetler/` altında korunur.
+- Ham kaynak: 2 sohbet, 23 mesaj (Gemini 6; ChatGPT 17).
+- ChatGPT dışa aktarımında doğrulanan kayıt: `Antarktika Araç Tasarımı`, 2026-01-08, ID `695fc116-6ea0-8326-a4d6-e2f3accbf545`; 17 mesaj (9 kullanıcı, 8 asistan).
+- Gemini kaynağı: `2026-01-08_arac-enerji-antarktika.md` — 6 mesaj.
+- Ham metinler arşivde `ham_sohbetler/` altında korunur.
 
 ## Doğrulanmış içerik
 
@@ -13,26 +15,12 @@
 - Gemini sohbetinde 22–24 m / 120–150 t geçici ölçeği kullanıcı daha uygun bulmuştur; mühendislik onayı değildir.
 - Teknik başarı oranları ve fizibilite iddiaları bağımsız doğrulanmamıştır.
 
-## Kaynaklar
-
-- ChatGPT: `ham_sohbetler/chatgpt_2026-01-08_antarktika-arac-tasar-m.md` — 17 mesaj — 3–4 kişilik AKK konsepti, ölçü ve ön fizibilite/stres senaryoları.
-- Gemini: `ham_sohbetler/2026-01-08_arac-enerji-antarktika.md` — 6 mesaj — Aynı tarihli AKK sistemi, mürettebat ve ölçek tartışması.
-
 ## Sınırlar
 
 - Kütle, zemin basıncı, enerji bütçesi, güvenlik ve lojistik hesaplanmamıştır.
 - İleri malzeme, nükleer/RTG/hidrojen ve ekstrem hareket sistemleri doğrulanmamıştır.
-- CAD, uzman incelemesi veya saha testi yoktur.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+- CAD, uzman incelemesi veya saha testi yoktur.
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+## Dış kaynak durumu
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
-
-## Güncel Harici Kaynak Durumu
-
-- Doğrulanmış harici kaynak sayısı: 0.
-- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
-- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.
+- Doğrulanmış harici kaynak dosyası: 0. Dosya listesi ve hash kaydı `EXTERNAL_SOURCES.md` içindedir.
