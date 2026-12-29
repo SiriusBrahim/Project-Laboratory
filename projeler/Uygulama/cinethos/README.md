@@ -2,7 +2,7 @@
 
 - Kategori: Uygulama
 - Depo durumu: Mevcut
-- Ham sohbet sayısı: 22
+- Doğrudan kaynak: **32 sohbet / 741 mesaj** (Gemini 22, ChatGPT 10). ChatGPT tarafındaki 10 doğrudan sohbetin 361 mesaj kaydı dışa aktarım JSON'unda kimlik bazında doğrulandı.
 
 ## Kapsam
 
