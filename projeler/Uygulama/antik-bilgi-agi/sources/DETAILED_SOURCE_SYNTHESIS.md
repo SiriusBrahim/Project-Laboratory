@@ -1,28 +1,23 @@
-# Antik Eser Araştırma Uygulaması - Ayrıntılı Kaynak Sentezi
+# Antik Bilgi Ağı — Ayrıntılı Kaynak Sentezi
 
-## Kaynak kapsamı
+## Doğrulanan kaynak kapsamı
+- Toplam: **3 sohbet / 10 mesaj**.
+- Gemini: 1 sohbet (24.10.2026; 2026-10-24_antik-dusunuyorum-baglam.md).
+- ChatGPT: 2 sohbet / 8 mesaj düğümü:
+  - **Antik Bilgi Ağı Tasarımı** — 6adcc7e8-b298-83eb-a842-a2fd49b1621a.
+  - **Antik Bilgi Ağı Fikri** — 6adcc834-c720-83ed-b687-7249fe74b501.
+- Her ChatGPT kaydında 1 kullanıcı ve 3 asistan mesaj düğümü bulunur. Kullanıcı metinleri aynı çekirdek fikri tekrarlar; ayrı proje değildir.
 
-- Bu sentezin kaynağı: 1 ham sohbet dosyası.
-- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
+## Kullanıcının çekirdek amacı
+Antik eserleri, üzerlerindeki yazıtları ve eski yazılı kaynakları anlamlandırmak; farklı kaynaklar arasında semantik ilişkiler kurarak insanlığın geçmişine ilişkin araştırılabilir bir bağlam ağı oluşturmak. Örnek sorular insanlığın kökeni, kutsal anlatıların oluşumu ve insan dışı bir türün geçmişe müdahalesi olasılığıdır. Bunlar araştırma sorusu/hipotezdir; doğrulanmış tarihsel bulgu değildir.
 
-## Kaynaklanan kullanıcı taleplerinden örnekler
+## Kaynaklardan ayrıştırılan içerik
+- Kullanıcı tarafından belirtilen: İnternet üzerindeki kaynaklardan yararlanma, antik eser/yazıt/metinleri ilişkilendirme ve bu ilişkiler üzerinden büyük tarihsel soruları araştırma.
+- Asistan önerileri: Kaynak arşivi, metin/kavram çıkarımı, semantik arama, bilgi grafiği, farklı disiplinleri birleştiren araştırma katmanı ve iddia/kanıt ayrımı.
+- Kullanıcı tarafından kesinleştirilmemiş: RAG/vektör veri tabanı, belirli grafik teknolojisi, başlangıç uygarlığı, araştırma/keşif/hibrit ürün modu, bütçe ve teknik yığın.
 
-- Büyük bir proje düşünüyorum ama kaynaklarım sadece internetteki veriler. Ve geniş hafızaya sahip yapay zeka lazım. Belki gelişmiş algoritma da işimi görebilir bilmiyorum. Sana uygulama fikrini söyleyeyim. Antik eserleri ve varsa üzerindeki yazıları, antik yazılı kaynakları anlamlandıracak, semantik bağlar kuracak bir uygulama düşünüyorum. Bu sayede sırlı gizemli bilgileri açığa çıkaracak bir bağlam ağı kurabiliriz. Mesela ilk insanın hikayesini merak ediyorum. İlk insanı yani bizleri Allah mı ya
+## Kaynaklar arası tutarlılık ve proje sınırı
+İki ChatGPT konuşması aynı gün ve aynı proje fikri etrafındadır; birleştirilmiş tek proje kökünde tutulmaları doğrudur. Gemini konuşması aynı amacı destekler. Asistanların önerdiği mimari seçenekler kullanıcı tarafından seçilmiş karar gibi sunulmamalıdır.
 
-## Belirsizlikler
-
-- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
-- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
-
-## Güncel Harici Kaynak Durumu
-
-- Doğrulanmış harici kaynak sayısı: 0.
-- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
-- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.
+## Kanıt ve erişim sınırı
+ChatGPT kayıtları conversations-001.json içinde kimlikleriyle doğrulandı. Gemini kaydı mevcut Gemini kaynak referansında tanımlıdır. Ham JSON/Markdown transkriptleri GitHub dalına kopyalanmamıştır; bu belge kaynakların sentezidir, ham sohbet arşivi değildir. Ek dosyaya ilişkin kullanıcı ifadesi vardır ancak ekin içeriği mevcut dışa aktarım metninden doğrulanamadığı için içerik varsayılmamıştır.
