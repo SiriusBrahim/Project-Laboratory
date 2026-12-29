@@ -26,3 +26,10 @@ Bu belge ham sohbet tarihlerini ve açık mesaj içeriklerini özetler. Asistan 
 - Kaynaklar: `sources/external_sources/` altında tutulur.
 - Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
 - Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## 2026-12-29 — Ham ChatGPT dışa aktarımıyla yeniden doğrulama
+
+- conversations-001.json içinde iki ChatGPT kaydı doğrudan bulundu: 6adcc7e8-b298-83eb-a842-a2fd49b1621a (Antik Bilgi Ağı Tasarımı) ve 6adcc834-c720-83ed-b687-7249fe74b501 (Antik Bilgi Ağı Fikri).
+- Her iki konuşmada bir kullanıcı ve üç asistan mesaj düğümü vardır; toplam ChatGPT kapsamı 2 sohbet / 8 mesaj düğümüdür. Gemini kaydıyla birleşik toplam 3 sohbet / 10 mesajdır.
+- İki ChatGPT konuşması aynı proje fikrinin yineleme/derinleştirme kayıtlarıdır; ayrı ürün değildir. Asistan önerileri kullanıcı kararı sayılmamıştır.
+- Ham JSON ve Gemini transkripti bu depoya kopyalanmamıştır.
