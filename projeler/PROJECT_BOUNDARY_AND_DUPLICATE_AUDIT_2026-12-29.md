@@ -168,3 +168,29 @@ Yazarlık kök proje sayısı 21 olarak kalır: eski Tanrı ile Diyalog kökü b
 ### İlişkili projeler ayrı kalır
 
 AI Debate Hub, AI Kodlama Tarayıcısı ve AI Yazar Stüdyosu aynı kullanıcı oturumlarını/API'siz web AI erişimini kullanma yönünden benzer olabilir; ancak birincisi AI'lar arası tartışma, ikincisi yerel kod ve çoklu ajan yazılım geliştirme, üçüncüsü yazarlık pipeline'ıdır. Birbirlerine birleştirilmemiştir.
+
+
+## 19. Sirius AI Haber, Cinethos ve ilgili web uygulaması kaynak sınırı — 29.12.2026
+
+### Sirius AI Haber kaynak sayımı
+
+- Ham Gemini sohbetleri: 10 sohbet / 334 mesaj.
+- Doğrudan ChatGPT proje sohbetleri: 4 sohbet / 166 mesaj.
+- Doğrudan ürün toplamı: **14 sohbet / 500 mesaj**.
+- 06.04.2026 tarihli SIRIUSAI logo değerlendirmesi (ChatGPT, 6 mesaj) yalnızca olası marka bağlamı olarak tutulur. Sohbet, haber uygulamasının adını/ürününü açıkça belirtmediğinden doğrudan ürün sayımına eklenmez. Tüm kayıtlar birlikte listelenince 15 sohbet / 506 mesaj görünür.
+- 21.04.2026 tarihli kullanıcı kararı: uygulamayı sade haber akışına indirgemek, dedektif/ikincil modülleri kaldırmak, clustering mantığını korumak. Aynı tarihte ortak bulut havuzu fikri onaylanmış; geçmiş haberleri bulutta saklama yönelimi belirtilmiştir.
+- 13.05.2026 tarihinde kullanıcı, kota tüketmemek için o aşamadaki clustering kodunda harici AI kullanılmamasını istedi.
+- 28.05.2026 radyo/müzik fikri planlama/gelecek özellik statüsündedir; ürün içinde tamamlandığı varsayılmamalıdır.
+
+### Cinethos / CineTrack ChatGPT kaynak indeksi düzeltmesi
+
+- Doğrudan ChatGPT kaynak kümesi: **10 sohbet / 361 mesaj**. 30.10.2025 tarihli “Uygulama geliştirme sıralaması” (2 mesaj) ilk film/dizi takip uygulaması gereksinimlerini tanımlar; eksik indeks satırı olarak eklendi.
+- 23.10.2026 tarihli “Uygulama Planı” (conversation ID `6adbcbee-3564-83ed-b981-e7223a50cb79`) Kitap Parçaları Arşivi uygulamasının ana kaynağıdır. Kullanıcı yalnızca “İlişki keşfi” bölümünün CineTrack'e uyarlanmasını istemiştir; bu nedenle tüm sohbet Cinethos doğrudan kaynağı sayılmaz. Seçili pasaj çapraz bağlam olarak korunur.
+- Cinethos toplamı değişmez: Gemini 22 sohbet / 380 mesaj; ChatGPT 10 sohbet / 361 mesaj; **32 sohbet / 741 mesaj**.
+- ChatGPT kaynak manifestinde 30.10.2025 CineTrack kaydı ve 23.10.2026 Kitap Parçaları Arşivi kaydı zaten ayrı proje atamalarındadır; düzeltme proje klasörü indeksinin merkezi atamayla eşleşmesini sağlar.
+
+### Etkileşimli Film Afişi Duvarı ve Cinethos
+
+- 03.07.2026 tarihli üç mesajlık Gemini sohbeti, lens/balık gözü efektli etkileşimli poster duvarı ve bunun mobil sürüme uyarlanması fikrini anlatır.
+- Poster katalogu ve TMDB tematik yakınlığı olsa da sohbet bunu CineTrack'in bir ekranı/özelliği olarak tanımlamaz. Bu yüzden `Uygulama/web-uygulama-gelistirme` altında bağımsız konsept olarak kalır; Cinethos'a birleştirilmez.
+- Benzer şekilde PDF→EPUB dönüştürücü ile Cinethos ortak “web app” kategorisinde olsa da birbirinden farklı ürün amaçlarıdır.
