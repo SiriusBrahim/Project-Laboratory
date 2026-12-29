@@ -161,6 +161,8 @@ Bu denetim proje sayısını değiştirmez: Uygulama 34, Yazarlık 21, Fiziksel 
 - Eski TradingView Bot ve Algoritmik Ticaret Araştırma Sistemi kökleri kaldırıldı; dokümanları ana proje altında sırasıyla `modules/tradingview-screener/` ve `modules/algorithmic-trading/` konumlarına taşındı. Kaynak ekleri ve kod/plan belgeleri korundu.
 - Birleşik kaynak: **9 sohbet / 52 mesaj** (Gemini 7/32; ChatGPT 2/20). Kaynak ID'leri tek ana proje kaynak indeksinde yer alır; modül indeksleri detaylı tarihsel iz olarak korunur.
 - Uygulama kökü sayısı **32**, Yazarlık 21, Fiziksel 4; toplam **57**.
-- Recursive tree: beklenen 900 kayıt (903 önceki ağaçtan iki kök dizininin çıkarılması ve 21 dosyanın alt dizinlere taşınması nedeniyle tree kaydı net -3).
+- Son recursive Git tree: **904 kayıt**; kesilme yok.
+- Kategori indeksleri gerçek köklerle birebir eşleşir; standart yedi belge setinde eksik: **0/57**.
+- Recursive tree: **904 kayıt** (903 önceki ağaçtan iki kök dizininin çıkarılması ve 21 dosyanın alt dizinlere taşınması nedeniyle tree kaydı net -3).
 - Ham transkript, ZIP veya dışa aktarım JSON'u GitHub'a eklenmedi.
 - Bu işlem dokümantasyon/ürün taksonomisi birleştirmesidir; kod modüllerinin gerçekten entegre edildiği anlamına gelmez.
