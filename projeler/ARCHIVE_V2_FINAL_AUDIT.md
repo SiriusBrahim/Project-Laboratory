@@ -1,6 +1,6 @@
 # archive_v2 — Güncel Yapısal ve Kaynak Denetimi
 
-**Denetim tarihi:** 29.12.2026
+**Denetim tarihi:** 30.12.2026
 **Hedef dal:** `archive_v2`
 
 ## 1. Kanonik proje envanteri
