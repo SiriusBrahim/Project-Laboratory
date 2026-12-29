@@ -1,20 +1,18 @@
 # Kitap Parçaları Arşivleme Uygulaması
 
-Yaklaşık 1000 PDF kitap parçasına teknik ve anlamsal kimlik kazandıran; doğal dilde arama, ortak kavram, benzer metin ve karşıt fikir keşfi sağlayan kişisel metin arşivi.
+Yaklaşık 1.000 PDF kitap parçasına teknik ve anlamsal kimlik kazandırmayı; doğal dilde arama, ortak kavram, benzer metin ve karşıt fikir keşfini sağlamayı hedefleyen yerel-first metin arşivi.
 
-## Kaynak temelli durum
-Ayrıntılı ürün/mimari planı ve metadata katmanları tasarlandı. Python + PyQt6 masaüstü uygulaması önerildi; kod veya PDF koleksiyonu işlenmiş olarak doğrulanmadı.
+- Kaynak: 3 sohbet (Gemini 1, ChatGPT 2), 18 mesaj; tümü 2026-10-23.
+- Aşama: Ürün gereksinimi ve mimari taslak.
+
+## Kaynak temelli kapsam
+Teknik metadata, anlamsal kimlik, analiz motoru, ilişki keşfi ve CineTrack'e uyarlanabilecek ayrı bir film ilişkileri fikri konuşulmuştur. Python + PyQt6 önerisi tasarım düzeyindedir; PDF koleksiyonunun işlendiği veya uygulamanın çalıştığı doğrulanmamıştır.
+
+## İlişkili fakat ayrı iş akışları
+- Outlook E-posta Arşivleme e-posta verisini toplama/ön işleme hattıdır; bu uygulamaya veri sağlayabilir ancak aynı ürün olduğu doğrulanmamıştır.
+- Son Kitap / Sarı Romanı içindeki yazarlık/yayınlama çalışmaları ayrı tutulur.
 
 ## Belgeler
-- [Proje geçmişi](PROJECT_HISTORY.md)
-- [Güncel durum](CURRENT_STATUS.md)
-- [Kararlar](DECISIONS.md)
-- [Sonraki adımlar](NEXT_STEPS.md)
-- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [Kaynak sohbet indeksi](sources/chatgpt-export-source-index.md)
-
-İlişki keşfi haritasının CineTrack'e uyarlanması aynı kaynak sohbette ayrıca istenmiştir. Bu cross-project bağlantı, kitap arşivi uygulamasının kendi kapsamıyla karıştırılmamalıdır.
-
-## Zaman çizelgesi
-
-[Kaynaklara dayalı zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md).
+- PROJECT_HISTORY.md · CURRENT_STATUS.md · DECISIONS.md · NEXT_STEPS.md
+- TIMELINE_VE_KARARLAR.md · sources/DETAILED_SOURCE_SYNTHESIS.md
+- sources/chatgpt-export-source-index.md · sources/gemini-chatgpt-export-reference.md

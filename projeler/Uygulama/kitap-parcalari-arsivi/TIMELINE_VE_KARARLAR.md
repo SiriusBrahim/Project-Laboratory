@@ -1,16 +1,10 @@
 # Kitap Parçaları Arşivleme Uygulaması — Zaman Çizelgesi ve Kararlar
 
-## 2026-10-23 — PDF kitap parçaları koleksiyonu
-- Kaynak: conversation ID `6adbcbee-3564-83ed-b981-e7223a50cb79` (8 mesaj).
-- Kullanıcı, e-posta arşivinden indirilen yaklaşık 1.000 PDF kitap parçasını tanımlamak ve aramak için uygulama istedi.
-- Kapsam teknik PDF metadata'sından metnin anlamsal kimliğine genişletildi: tür, anlatım biçimi, bakış açısı, kişiler, yerler, olaylar, kavramlar ve temalar.
-- Kullanıcı benzer parçalar, ortak kavramlar ve karşıt fikirleri keşfetme yaklaşımının CineTrack'e uyarlanmasını istedi. Film ilişkileri CineTrack'in ayrı özelliğidir; PDF arşivinin CineTrack'e taşınması değildir.
+| Tarih | Kaynak | Sohbet | İçerik |
+|---|---|---|---|
+| 2026-10-23 | Gemini | 2026-10-23_metin-metnin-teknik.md | PDF kitap parçalarının teknik kimlik ve metadata gereksinimi. |
+| 2026-10-23 | ChatGPT | 6adbcbee-3564-83ed-b981-e7223a50cb79 | Teknik/anlamsal kataloglama ve ilişki keşfi tasarımı. |
+| 2026-10-23 | ChatGPT | chatgpt_2026-10-23_uygulama-plan.md | Aynı uygulama için ürün ve uygulama planı. |
 
-## Tasarım yönü
-Python + PyQt6 yerel masaüstü, PDF ingestion/OCR, JSON kimlik kartları, vektör indeks, anlamsal arama ve ilişki grafiği önerildi. Bunlar mimari önerilerdir; kesin teknoloji kararı veya uygulanmış özellik kanıtı değildir.
-
-## Açık işler
-Metadata şemasını tanımla; PDF'leri read-only tarayıp checksum/duplicate/OCR ihtiyacını belirle; örnek dosyalarla extraction prototipi kur; LLM çıktısını şema ile doğrula; anlamsal arama ve ilişki grafiğini kanıtlarla test et.
-
-## Sınırlar
-PDF koleksiyonu sohbet içinde indekslenmedi; dosyalar ve çalışan prototip doğrulanmadı.
+## Karar / öneri ayrımı
+PDF arşivini değiştirmeyen read-only ingestion, checksum, OCR, anlamsal etiket ve ilişki grafiği önerileri tasarım girdileridir; uygulanmış sistem kanıtı değildir.

@@ -1,37 +1,20 @@
-# Kitap Metinleri İçin Anlamsal Kataloglama / Kitap Yayıncılığı / Kitap Yayınlama / Sarı romanı
+# Son Kitap / Sarı Romanı — Yazım ve Yayınlama Arşivi
 
-- Kategori: Yazarlik
-- Depo durumu: Mevcut
-- Ham sohbet sayısı: 4
+- Kategori: Yazarlık
+- Kaynak: 4 sohbet (Gemini 3, ChatGPT 1), 85 mesaj
+- Aşama: Yazım, editoryal çalışma ve yayınlama araştırması
 
 ## Kapsam
+Sarı romanına ilişkin bölüm/metin çalışmaları, Google Books yayınlama açıklaması ve kitap tür kodları, ayrıca distopik kitap arşivi başlıklı bir kaynak sohbeti. Distopik kitap arşivi konuşmasının Sarı romanıyla ilişkisi kesin değildir.
 
-Bu klasör, Gemini sohbet geçmişinde Kitap Metinleri İçin Anlamsal Kataloglama / Kitap Yayıncılığı / Kitap Yayınlama / Sarı romanı bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
+## Sınır düzeltmesi
+2026-10-23 tarihli yaklaşık 1.000 PDF kitap parçasını teknik/anlamsal kataloglama ve uygulama planı sohbetleri bu klasörden çıkarılarak Uygulama/kitap-parcalari-arsivi klasörüne taşınmıştır.
 
-## Sonuçların kapsam sınırı
+## Belgeler
+- CURRENT_STATUS.md · DECISIONS.md · NEXT_STEPS.md
+- PROJECT_HISTORY.md · TIMELINE_VE_KARARLAR.md
+- sources/DETAILED_SOURCE_SYNTHESIS.md
+- sources/gemini-chatgpt-export-reference.md
 
-- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
-- Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
-- Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
-
-## Arşiv belgeleri
-
-- Mevcut durum: CURRENT_STATUS.md
-- Kararlar: DECISIONS.md
-- Sonraki adımlar: NEXT_STEPS.md
-- Proje geçmişi: PROJECT_HISTORY.md
-- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md
-
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
-
-- Ham sohbet kaynakları: Gemini `4`, ChatGPT `2`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Kanıt sınırı
+Kitap yayımlama konuşmaları yayın işleminin tamamlandığını kanıtlamaz. Tam roman metni, son editoryal durum veya yayın kaydı burada bağımsız doğrulanmamıştır.

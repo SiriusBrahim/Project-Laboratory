@@ -1,25 +1,14 @@
-# Kitap Metinleri İçin Anlamsal Kataloglama / Kitap Yayıncılığı / Kitap Yayınlama / Sarı romanı - Kararlar
+# Son Kitap / Sarı Romanı — Kararlar ve Açık Konular
 
-## Doğrulanmış kararlar
+## Kaynakta görülen kullanıcı talepleri
+- Sarı romanı/bölüm metni üzerinde yazım ve editoryal çalışma.
+- Google Books yayınlama açıklaması ve kitap tür kodları hakkında yardım.
+- Distopik kitap arşivi başlıklı bir fikir sohbeti.
 
-- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
-- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
+## Kesinleşmemiş konular
+- Eserin nihai adı, tam metni, türü ve yayın sürümü.
+- Google Books yayın başvurusu ve gerçek yayın durumu.
+- Distopik kitap arşivi sohbetinin bu romanla yaratıcı ilişkisi.
 
-## Belirtilmemiş / Açık soru
-
-- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
-- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.
-
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
-
-- Ham sohbet kaynakları: Gemini `4`, ChatGPT `2`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Ayrı proje
+2026-10-23 PDF kitap parçalarının kataloglanması ve uygulama planı kitap-parcalari-arsivi uygulamasına aittir; bu yazarlık projesinin özelliği değildir.
