@@ -1,20 +1,18 @@
-# Yürüyüş Ödülü ve OnaylaBeni Fikirleri — Kaynakta açık kalanlar
+# Onayla Beni / ApproveMe — Sonraki Adımlar
 
 ## Kaynakta açık kalanlar
-- Yürüyüş uygulamasında kitle, gelir ve ödül modeli seçilmedi (2026-07-15; `2026-07-15_puan-sistemin-sadece.md`).
-- Onay uygulamasında kesin fiyat, ödeme yöntemi, ücretsiz deneme, modlar ve paylaşım tercihleri seçilmedi (2026-10-12; `2026-10-12_onay-kullanici-kullanicinin.md`, `chatgpt_2026-10-12_onayla-beni-uygulama.md`).
-- Konsept açıklamasından sonra kullanıcı seçimi/uygulama kararı görünmüyor. Geliştirme yapılmış olduğu anlamına gelmez.
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+- Kesin fiyat, mikro-ödeme tutarı, kredi paketi ve ücretsiz deneme modeli seçilmedi.
+- Ödeme yöntemi ve uygulama mağazası politikalarına uyum netleştirilmedi.
+- Resmî Mahkeme, Övgü, Mizahi/Sarkastik ve Sesli & Alkışlı VIP modlarının çıktı sınırları belirlenmedi.
+- Ses üretim sağlayıcısı, ses kalitesi ve VIP işleminin birim maliyeti kararlaştırılmadı.
+- Moderasyon, kötüye kullanım, mahremiyet ve saklama politikaları tasarlanmadı.
+- Ürünün platformu, mimarisi, kullanıcı testi ve canlıya çıkış ölçütleri belirlenmedi.
 
-- Ham sohbet kaynakları: Gemini `2`, ChatGPT `1`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+## Proje sınırı
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+Yürüyüş/adım ödülü fikri bu projenin açık kalan işi değildir. 15.07.2026 Gemini kaydı `Uygulama/adim-odullu-uygulama/` altında ayrı tutulur.
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Kanıt sınırı
+
+Konsept açıklamasından sonra kullanıcı tarafından onaylanmış teknik mimari veya tamamlanmış uygulama kanıtı görünmüyor. Asistan önerileri karar olarak işaretlenmemelidir.
