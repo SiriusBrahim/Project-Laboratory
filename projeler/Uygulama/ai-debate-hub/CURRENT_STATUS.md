@@ -1,22 +1,17 @@
-# AI Debate Hub - Mevcut Durum
+# AI Debate Hub — Mevcut Durum
 
-## Kaynaklardan görülen durum
+**Aşama:** Erken konsept / Gemini Canvas oluşturma kaydı mevcut.
 
-- Sohbet arşivinde bu bağlamda 1 konuşma bulunmuştur.
-- Konuşmaların somut proje kararları ve raporlanan durumları ham sohbetlerde korunmuştur.
+## Doğrulanan kaynak kapsamı
+- 2 Gemini sohbeti / 5 mesaj (21.10.2026).
+- Bir sohbet AI Debate Hub Canvas oluşturma kaydıdır (1 mesaj).
+- Diğer sohbet AI ve Chrome tabanlı karşılıklı yanıt aktarımı bağlamını açıklar (4 mesaj).
 
-## Öne çıkan kullanıcı taleplerinden örnekler
+## Bilinen ürün yönü
+Farklı AI sistemlerinin yanıtlarını karşılıklı olarak aktararak tartışma, karşılaştırma veya çapraz değerlendirme akışı oluşturma.
 
-- AI Debate Hub adlı Gemini Canvas oluşturuldu
-
-## Belirtilmemiş / Açık soru
-
-- Güncel kod, derleme veya canlı sistem durumu bağımsız olarak doğrulanmamıştır.
-- Sohbetlerde tamamlandı olarak belirtilmeyen işler doğrulanmış tamamlanmış iş sayılmamıştır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Doğrulanmamış
+- Canvas'ın güncel içeriği ve erişilebilirliği.
+- Gerçek uygulama kodu, otomasyon kararlılığı ve platform uyumluluğu.
+- Otomatik aktarımın sınırları, kullanıcı onayı, kayıt ve hata yönetimi.
+- Build, test, dağıtım veya canlı kullanım durumu.
