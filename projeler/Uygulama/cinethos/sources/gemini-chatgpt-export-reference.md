@@ -53,3 +53,13 @@
 
 ## Güncellik ve kanıt sınırı
 Bu kaynak referansı, GitHub arşivindeki mevcut ürün kararlarının yerine geçmez. 2026-12-24 tarihli proxy/build/dal notları daha sonraki arşiv güncellemesidir. Hiçbir sohbet bildirimi güncel CI, Vercel veya canlı senkronizasyon kanıtı sayılmamalıdır.
+
+
+## 2026-12-30 — ChatGPT kaynak kimliği doğrulaması
+
+ChatGPT kaynak indeksinde listelenen 10 doğrudan sohbetin conversation_id alanları `conversations-000.json` ve `conversations-001-temizlenmis.json` dışa aktarım kayıtlarında tek tek bulundu. Bu sohbetlerin toplamı 361 mesaj kaydıdır. Kaynak sayımı:
+- Gemini: 22 sohbet.
+- ChatGPT: 10 doğrudan sohbet / 361 mesaj.
+- Birleşik ZIP envanteri: 32 sohbet / 741 mesaj.
+
+Ham JSON dosyaları bu doğrulama için okundu ancak GitHub'a yüklenmedi. `Otomasyonları Hatırlama` sohbeti genel arşiv iş akışıdır; Cinethos ürün sohbeti sayılmaz.
