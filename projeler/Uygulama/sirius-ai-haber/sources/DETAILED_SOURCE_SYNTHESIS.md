@@ -1,37 +1,52 @@
-# Sirius AI Haber Uygulaması - Ayrıntılı Kaynak Sentezi
+# Sirius AI Haber Uygulaması — Ayrıntılı Kaynak Sentezi
 
 ## Kaynak kapsamı
 
-- Bu sentezin kaynağı: 10 ham sohbet dosyası.
-- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
+- Gemini: 10 doğrudan sohbet / 334 mesaj.
+- ChatGPT: 4 doğrudan ürün sohbeti / 166 mesaj.
+- Toplam: **14 doğrudan ürün sohbeti / 500 mesaj**.
+- 06.04.2026 SIRIUSAI logo değerlendirmesi: 1 ChatGPT sohbeti / 6 mesaj; yalnızca marka bağlamı adayıdır, doğrudan ürün toplamına dahil değildir.
 
 ## Kaynaklanan kullanıcı taleplerinden örnekler
 
-- Türkiyedeki tüm haber akışını çeken bir uygulama yapmayı düşünüyorum. Sanırım RSS ile bu mümkün olur
-- bir uygulama yapıyorum. benim için TRT Haber, AA, Hürriyet gibi kurumların RSS linklerini bir liste olarak tutacağız. bu türkiyedeki haber kurumlarının rss linklerini paylaşır mısın
-- Proje İş Planı adlı Gemini Canvas oluşturuldu
-- faz 1 planını uygulayarak kod yazmaya başlar mısın
-- uygulamayı çalıştırdığımda resimdeki uyarıyı veriyor? sorun çözebilir misin?
-- -- 1. Index (performans için kritik) CREATE INDEX IF NOT EXISTS idx_story_clusters_last_updated ON story_clusters(last_updated DESC); -- 2. Lock tablosu (eğer yoksa) CREATE TABLE IF NOT EXISTS process_locks ( lock_key TEXT PRIMARY KEY, lock_id UUID NOT NULL, acquired_at TIMESTAMPTZ NOT NULL, expires_at TIMESTAMPTZ NOT NULL ); CREATE INDEX idx_process_locks_expires ON process_locks(expires_at); yukarıdaki kodu sql editörde çalıştırınca aşağıdaki hata verdi çözümü ne? Error running SQL query Faile
-- Database Operations Fix adlı Gemini Canvas oluşturuldu
-- Database Operations adlı Gemini Canvas oluşturuldu
-- mobil uygulamama maddi destek vermek isteyenleri google playde paketler almaya nasıl yönlendirebilirim?
-- Kurguladığım haber uygulaması için şöyle bir fikrim var. Radyo gibi reklamlı müzik çalma özelliği ekleyebilir miyiz? Reklam veya müzikler için sürekli uygulama güncellemesi yapmak zorunda kalmamalıyız.
+- Türkiye haber akışını RSS ile toplama ve haber kaynaklarını listeleme.
+- Supabase veri katmanı, migration ve haber işleme süreçlerini geliştirme.
+- Benzer haberleri cluster mantığıyla gruplama ve veritabanı operasyonlarını düzeltme.
+- Android haber detayında AI analiz kartı tasarımını iyileştirme.
+- Google Play üzerinden uygulamaya maddi destek/ödeme seçeneği araştırma.
+- Dinamik reklamlı müzik ve AI sesli haber akışı fikri.
 
-## Belirsizlikler
+## 28.05.2026 — Radyo özelliği / dinamik ses akışı planı
 
-- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
-- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+**Kaynak:** ChatGPT, `Radyo Özelliği Planı`, Conversation ID `6a18d43b-f050-83eb-aaf4-e8920bdd7357`; 9 mesaj kaydı (1 kullanıcı, 8 asistan), 10 mapping düğümü.
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+Kullanıcı açıkça yalnızca iş planı hazırladığını belirtti ve uygulamaya radyo özelliği eklemek için dört aşamalı başlangıç planını geliştirmemi istedi.
 
-- Dış kaynak dosyası sayısı: **40**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+### Kullanıcının başlangıç planı
 
-## Güncel Harici Kaynak Durumu
+1. **Altyapı ve veri modeli:** Müzik/reklam/AI haber varlıkları için ID, URL, tür, başlık, süre ve aktiflik alanları; Firebase Storage veya AWS S3 üzerinde ses dosyaları; playlist döndüren Python endpoint'i.
+2. **UI ve ses motoru:** Uygulama içinde oynat/durdur, içerik adı ve ses seviyesi kontrolleri; URL tabanlı sıralı veya karışık oynatma; arka planda çalma.
+3. **Reklam ve dinamik akış:** Müzik/reklam sıralama kuralı; reklamın tamamlanma/impression analitiği; uygulama güncellemesi gerektirmeden içerik yükleyip pasifleştiren web CMS.
+4. **AI haber bülteni ve test:** Günün haberlerini TTS ile MP3'e dönüştürüp playlist'e ekleme; çok kullanıcılı streaming performans/stres testleri; deployment.
 
-- Doğrulanmış harici kaynak sayısı: 40.
-- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
-- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.
+### Asistanın geliştirme önerileri — kullanıcı kararı değildir
+
+- İlk sürüm için cihaz tarafında playlist oynatan dinamik sesli akış; gerçek zamanlı eşzamanlı internet radyosu ayrı bir model olarak ele alınmalı.
+- Mevcut mimariye uyum için Supabase Storage/PostgreSQL/Edge Function veya mevcut backend değerlendirilebilir; Firebase/AWS eklenmesi zorunlu değildir.
+- Android tarafında Media3 ExoPlayer ve MediaSessionService önerilmiştir.
+- İçerik lisansı, müzik telifi, yayın mevzuatı, KVKK, reklam ölçümü ve operasyon maliyeti kod öncesinde değerlendirilmelidir.
+- İlk dört haftalık taslak daha ayrıntılı sekiz fazlı/8–10 haftalık plan olarak genişletilmiştir.
+
+Bu tavsiyeler konuşmada üretilmiş plan önerileridir; kullanıcının seçtiği nihai mimari, uygulanmış özellik veya onaylanmış yol haritası değildir.
+
+## Diğer kaynak kümeleri
+
+Sohbetlerde ayrıca RSS kaynakları, Supabase şeması ve migration'lar, haber işleme ve clustering, AI analiz kartı, Google Play destek/ödeme modeli gibi konular bulunur. Bunların tarihsel kaynak referansları `TIMELINE_VE_KARARLAR.md` ve ChatGPT/Gemini kaynak indekslerinde tutulur.
+
+## Belirsizlikler ve kanıt sınırı
+
+- Radyo özelliğinin kodlandığı, test edildiği veya canlıya alındığı doğrulanmamıştır.
+- Canlı/senkron yayın ile cihaz tarafı playlist oynatma arasında kullanıcı kararı bulunmamaktadır.
+- Depolama sağlayıcısı, player teknolojisi, reklam sıklığı, CMS ve TTS sağlayıcısı seçilmiş değildir.
+- Sohbetlerde raporlanan önceki uygulama geliştirme adımları güncel build veya production kanıtı değildir.
+- Belirtilmemiş teknik gereksinimler ve kararlar açık soru olarak bırakılmalıdır.
