@@ -2,7 +2,7 @@
 
 ## Kaynaklardan görülen durum
 
-- Sohbet arşivinde bu bağlamda 22 konuşma bulunmuştur.
+- Sohbet arşivinde 32 doğrudan proje sohbeti bulunur: Gemini 22, ChatGPT 10. Kaynak ZIP envanterindeki toplam 741 mesaj kaydı korunmuştur.
 - Konuşmaların somut proje kararları ve raporlanan durumları ham sohbetlerde korunmuştur.
 
 ## Öne çıkan kullanıcı taleplerinden örnekler
@@ -36,3 +36,12 @@
 - Kaynaklar: `sources/external_sources/` altında tutulur.
 - Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
 - Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+
+## 30.12.2026 — ChatGPT kaynak kimliği denetimi
+
+ChatGPT kaynak indeksindeki 10 doğrudan proje sohbetinin tamamı dışa aktarım JSON'unda conversation_id ile bulundu. Bu 10 sohbet toplam 361 mesaj kaydı içerir (2025-10-30 ile 2026-12-21). Sohbetlerin konu/kapsamı Cinethos (eski CineTrack) ürün evrimiyle uyumludur. 2026-12-21 tarihli merkezi arşiv/otomasyon sohbeti ise ürün gereksinimi sayılmayıp çapraz bağlam olarak kalır.
+
+## Proje sınırı
+
+03.07.2026 tarihli Etkileşimli Film Afişi Duvarı, balıkgözü/lens görsel deneyimi odaklı ayrı bir uygulama fikridir. TMDB/poster ortaklığı tek başına Cinethos ile aynı proje olduğunu kanıtlamaz; mevcut klasör ayrımı korunur.
