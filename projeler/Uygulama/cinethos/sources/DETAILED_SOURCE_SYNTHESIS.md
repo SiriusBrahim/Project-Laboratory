@@ -2,7 +2,9 @@
 
 ## Kaynak kapsamı
 
-- Bu sentezin kaynağı: 22 ham sohbet dosyası.
+- Gemini kaynakları: 22 sohbet.
+- ChatGPT kaynakları: 10 doğrudan sohbet / 361 mesaj kaydı; conversation_id değerleri dışa aktarım JSON'unda doğrulandı.
+- Birleşik kaynak envanteri: 32 sohbet / 741 mesaj (ZIP kaynak referansına göre).
 - Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
 
 ## Kaynaklanan kullanıcı taleplerinden örnekler
@@ -47,3 +49,19 @@
 - Doğrulanmış harici kaynak sayısı: 25.
 - Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
 - Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.
+
+
+## 2026-12-30 — ChatGPT kaynak çapraz doğrulaması
+
+ChatGPT indeksinde listelenen 10 doğrudan sohbetin tamamı mevcut dışa aktarım JSON'unda bulundu. Mesaj kaydı toplamı 361'dir. Konu kümeleri:
+- İlk ürün gereksinimleri (2025-10-30).
+- Öneri motoru, GitHub veri senkronizasyonu, IMDb/TMDB erişim yaklaşımı ve Excel yedek tasarımı (2026-10-25–27).
+- Gelişmiş zevk profili, metriklerin izlenebilirliği ve dosya/modül planı (2026-11-01).
+- Görsel tasarım, kod tabanı incelemesi ve teknik denetim (2026-11-04–14).
+- Android Native geçişi, tasarım düzenlemeleri ve dal birleştirme (2026-12-14–21).
+
+Bu sohbetler eski CineTrack ürününün Cinethos adıyla devam eden aynı film/dizi takip ürünü kapsamındadır; ayrı proje kökü oluşturulmaz.
+
+## Ayrı proje sınırı — Etkileşimli Film Afişi Duvarı
+
+03.07.2026 tarihli Gemini kaydı, lens/balık gözü görsel deformasyonu ve etkileşimli afiş kataloğu deneyimi üzerine ayrı bir uygulama fikridir. CineTrack/Cinethos ile TMDB/poster alanı bakımından tematik yakınlık bulunsa da kaynak, bunun izleme listesi uygulamasının modülü olduğunu söylemez. Bu nedenle `Uygulama/web-uygulama-gelistirme` kanonik klasöründe ayrı proje olarak tutulur. ZIP içe aktarımındaki `balikgozu-galeri` aynı kaynak sohbetin tekrar klasörlenmiş kopyası olduğundan yeni proje değildir; mevcut klasöre eşlenir.
