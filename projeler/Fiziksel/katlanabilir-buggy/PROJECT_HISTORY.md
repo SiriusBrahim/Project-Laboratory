@@ -2,15 +2,8 @@
 
 ## Sohbet kronolojisi
 
-- 2026-09-09 — `ham_sohbetler/chatgpt_2026-09-09_katlanabilir-arac-tasar-m.md` — 7 mesaj (ChatGPT): Videodaki katlanabilir araç fikrinin fizibilitesi; kullanıcı aracın buggy olduğunu açıkladı.
+- 2026-09-09 — `Katlanabilir Araç Tasarımı` — ID `6aa1c49a-c5f4-83eb-8c3a-915b4812646e` — `ham_sohbetler/chatgpt_2026-09-09_katlanabilir-arac-tasar-m.md` — 8 mesaj kaydı (2 kullanıcı, 6 asistan): Videodaki katlanabilir araç fikrinin fizibilitesi; kullanıcı aracın buggy olduğunu açıkladı.
 
 ## Kaynak sınırı
 
-Tarih ve mesaj sayıları ham sohbet frontmatter'ından alınmıştır; konuşmadaki tamamlanma iddiaları bağımsız doğrulama değildir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Mesaj sayısı dışa aktarım mapping'indeki gerçek mesaj kayıtlarından sayılmıştır. Referans görsel/video bu dışa aktarımda bulunmadığından tasarım ayrıntıları doğrulanamaz. Konuşmadaki tamamlanma iddiaları bağımsız doğrulama değildir.
