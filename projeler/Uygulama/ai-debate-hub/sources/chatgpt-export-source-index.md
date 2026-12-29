@@ -1,16 +1,9 @@
-# Sohbet Kaynak İndeksi
+# Kaynak Sohbet İndeksi — AI Debate Hub
 
-- 2026-10-21 - 2026-10-21_debate-adli-gemini.md - 1 mesaj<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+Bu proje için ChatGPT sohbeti değil, iki Gemini sohbeti eşlenmiştir. Bu nedenle dosya adı tarihsel uyumluluk amacıyla korunmuştur; içeriği Gemini kaynak indeksidir.
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+- 2026-10-21 — `2026-10-21_chatgpt-gemini-chrome.md` — Gemini — 4 mesaj.
+- 2026-10-21 — `2026-10-21_debate-adli-gemini.md` — Gemini — 1 mesaj.
+- Toplam: **2 Gemini sohbeti / 5 mesaj**.
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
-
-## Harici Kaynak Özeti
-
-- Harici kaynak klasörü: `external_sources/`
-- Harici kaynak sayısı: 0
-- Ayrıntılı dosya yolu ve hash listesi: `EXTERNAL_SOURCES.md`
+Ayrıntı: [DETAILED_SOURCE_SYNTHESIS.md](DETAILED_SOURCE_SYNTHESIS.md).
