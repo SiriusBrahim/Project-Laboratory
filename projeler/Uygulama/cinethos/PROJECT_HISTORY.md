@@ -43,3 +43,24 @@ Bir konuşmada geçen bildirimler güncel canlı sistem durumu olarak kabul edil
 - Kaynaklar: `sources/external_sources/` altında tutulur.
 - Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
 - Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+
+## 2026-12-30 — ChatGPT kaynak kimliği ve mesaj sayımı denetimi
+
+ChatGPT kaynak indeksindeki 10 doğrudan proje sohbetinin conversation_id alanları dışa aktarım JSON'unda tek tek doğrulandı:
+
+| Tarih | Sohbet | Mesaj kaydı |
+|---|---|---:|
+| 2025-10-30 | Uygulama geliştirme sıralaması | 2 |
+| 2026-10-25 | Kişisel öneri algoritması (1) | 40 |
+| 2026-10-27 | Kişisel öneri algoritması (2) | 68 |
+| 2026-11-01 | Zevk Profili Tasarımı | 45 |
+| 2026-11-04 | Görsel Tasarım İyileştirme | 12 |
+| 2026-11-08 | Uygulama İnceleme Raporu | 30 |
+| 2026-11-14 | Proje Denetimi | 51 |
+| 2026-12-14 | Android_Native (2) | 97 |
+| 2026-12-15 | Tasarım Önerileri (2) | 7 |
+| 2026-12-21 | Dalları Birleştirme | 9 |
+| **Toplam** | **10 doğrudan sohbet** | **361** |
+
+Dışa aktarım dosyasında mapping düğümü sayısı mesaj kaydı sayısından bir fazladır (conversation root). Bu iki ölçü birbirine karıştırılmamalıdır. 2026-12-21 “Otomasyonları Hatırlama” konuşması genel arşiv/otomasyon bağlamıdır; Cinethos ürün kaynağı olarak sayılmaz.
