@@ -14,13 +14,13 @@ ZIP ana indeksi:
 ## archive_v2 güncel proje yapısı
 | Kategori | Proje klasörü |
 |---|---:|
-| Uygulama | 34 |
+| Uygulama | 36 |
 | Yazarlık | 21 |
 | Fiziksel | 4 |
-| **Toplam** | **59** |
+| **Toplam** | **61** |
 
 ## Son eklenen projeler ve eşleştirmeler
-- `Diger/ai-debate-hub` → `Uygulama/ai-debate-hub`. Yalnızca 2026-10-21 Gemini Canvas oluşturma beyanı vardır; Canvas içeriği ve işlevleri dışa aktarımda yoktur.
+- `Diger/ai-debate-hub` → `Uygulama/ai-debate-hub`. 2026-10-21 tarihli Canvas oluşturma kaydı, aynı gün AI Debate Hub gereksinim konuşmasıyla (4 mesaj) eşleşti; toplam 2 Gemini sohbeti / 5 mesaj olarak güncellendi. Canvas içeriği dışa aktarımda yoktur.
 - `Diger/bilimkurgu-evreni-gelistirme` → `Yazarlık/bilimkurgu-evreni-gelistirme`. 2026-03-20 tarihli iki Gemini sohbeti, teknolojik olarak ayrışmış iki topluluk fikrini ve AI kaynaklı çöküş temasını içerir.
 - `Diger/kurumsal-uygulama-mimarisi` içindeki `Second Brain AI` kişisel operasyon merkezi fikri ayrı `Uygulama/second-brain-ai` projesine ayrıldı. Kullanıcı 2026-04-26 tarihinde fikrin daha sonra ele alınmak üzere korunmasını istedi.
 - Aynı 2026-04-25/26 Gemini sohbetinin kurumsal platform bölümü mevcut `Uygulama/sirius-enterprise-nexus` projesine eklendi. İki uygulama aynı ürün olarak birleştirilmedi. SEN kaynak referansı 4 sohbet / 38 mesaj olarak güncellendi.
@@ -78,3 +78,17 @@ Güncel kanonik envanter: 34 Uygulama, 21 Yazarlık, 4 Fiziksel; toplam 59 proje
 - Son Kitap taslağındaki sürdürülebilir enerji paragrafı kullanıcı tarafından öykü kanonu olarak onaylanmamıştır; açık kaynak anomalisi olarak kaydedilir.
 
 Kanonik sayım: 34 Uygulama, 21 Yazarlık, 4 Fiziksel; toplam 59 kök proje.
+
+## 29.12.2026 — AI Writer kaynak grubunun ayrıştırılması
+
+Ham kaynak grubundaki AI Writer Studio klasörünün 23 Gemini sohbeti / 288 mesaj içeriği, konu ve kullanıcı hedefi bakımından yeniden incelendi. Altı sohbet Literary OS'un doğrudan gereksinim kaynağı olmadığı için ayrıldı:
+
+- `2026-03-10_dilekce-yapay-olay.md` (1 sohbet / 5 mesaj) → yeni `Uygulama/dilekce-studyosu-ai` kökü.
+- `2026-10-21_chatgpt-gemini-chrome.md` (1 sohbet / 4 mesaj) → mevcut `Uygulama/ai-debate-hub` köküne taşındı; aynı tarihli Canvas kayıt sohbetiyle eşleşir.
+- `2026-11-16_yapay-plan-tarayici.md` (1 sohbet / 4 mesaj) → yeni `Uygulama/ai-kodlama-tarayicisi` kökü.
+- `2026-02-01_whatsapp-google-eger.md` (1 sohbet / 4 mesaj) kişisel dijital klon chatbot keşfi olarak kapsam dışı bırakıldı; ayrı ürün gereksinimi oluşmadı.
+- `2026-10-03_ollama-github-alan.md` (1 sohbet / 1 mesaj) ve `2026-10-17_ucretsiz-ollama-openrouter.md` (1 sohbet / 2 mesaj) genel yerel model/kodlama AI araştırması olarak işaretlendi; AI Kodlama Tarayıcısı için doğrudan gereksinim kaynağı sayılmadı.
+
+Böylece AI Yazar Stüdyosu doğrudan kaynak toplamı 24 sohbet / 528 mesaj olarak düzeltildi: Gemini 17 sohbet / 268 mesaj, ChatGPT 7 sohbet / 260 mesaj. AI Debate Hub 2 sohbet / 5 mesaja ulaştı. Dilekçe Stüdyosu AI ve AI Kodlama Tarayıcısı ayrı erken aşama proje kökleri olarak açıldı.
+
+Güncel kanonik envanter: **36 Uygulama, 21 Yazarlık, 4 Fiziksel; toplam 61 proje**.
