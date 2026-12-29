@@ -138,3 +138,28 @@ Bu tur, mevcut proje kaynak indekslerinde zaten işlenmiş projeleri yeniden inc
 - 173 sohbetlik dışa aktarımın kalan ve henüz sınıflandırma kaydı bulunmayan kimliklerini tekilleştirilmiş bir artık-küme olarak belirle.
 - Yalnızca bu artık-kümedeki sohbetleri incele; proje indeksinde/ilerleme kaydında bulunan conversation_id değerlerini yeniden açma.
 - Artık-küme tamamen sınıflandırıldığında genel kaynak denetimini kapat ve son envanter mutabakatını yap.
+
+
+### 2026-12-30 — Kaynak kimliği kapsama kontrolü: teknik ve editoryal sohbetler
+
+Bu turda önceki ayrıntılı proje denetimlerini tekrarlamak yerine, dışa aktarımdaki sekiz sohbet kimliği mevcut kanonik ChatGPT kaynak indekslerinde aranarak kapsama kontrolü yapıldı.
+
+| Sohbet | Conversation ID | Kanonik indeks | Sonuç |
+|---|---|---|---|
+| Yama Kodu Eklemek | `69fc8086-b528-83eb-ab83-617855816d24` | `Uygulama/sirius-ai-haber/sources/chatgpt-export-source-index.md` | Zaten indeksli. |
+| İyileştirme Önerileri AI yazar | `6a21ddfa-ca74-8389-839c-3b9b7cdd85cb` | `Uygulama/ai-yazar-studyosu/sources/chatgpt-export-source-index.md` | Zaten indeksli. |
+| Pipeline Taslağı Çıkarma | `6a29cc5c-84d0-83ed-81a3-5cb3f5127ba8` | `Uygulama/ai-yazar-studyosu/sources/chatgpt-export-source-index.md` | Zaten indeksli. |
+| Ücretsiz AI API Seçenekleri | `6a29ed52-ba7c-83eb-a512-2768bc48602f` | `Uygulama/ai-yazar-studyosu/sources/chatgpt-export-source-index.md` | Zaten indeksli. |
+| Oyun İnceleme Raporu | `6af200d2-d448-83eb-9af5-37d2f0db9ae1` | Pixelfang kaynak indeksindeki mevcut sohbet dizisi | Önceki Pixelfang denetiminde kapsanmış; bu turda yeniden içerik denetimi yapılmadı. |
+| Editoryal Değerlendirme | `6af62b72-6c6c-83eb-b0b5-6ad7f596c081` | `Yazarlık/golge-han/sources/chatgpt-export-source-index.md` | Zaten indeksli. |
+| Metni Birleştir y | `6af8c0a8-41a0-83ed-be00-4d74c2d47d32` | `Yazarlık/bir-gunlugune-insan-olsaydin/sources/chatgpt-export-source-index.md` | Zaten indeksli. |
+| Ücretsiz görev limitleri (10) | `6b21d6a8-1844-83ed-b183-77b7fd1e8cd5` | `Uygulama/ai-yazar-studyosu/sources/chatgpt-export-source-index.md` | Zaten indeksli; önceki merkezi kayıttaki çapraz-bağlam notu korunuyor. |
+
+- Bu sekiz kaydın hiçbiri yeni proje kaynağı olarak eklenmedi; ilgili kaynak indekslerinde zaten yer alıyor.
+- Mevcut proje sohbetleri yeniden okunup özetlenmedi; yalnızca ID-kapsama doğrulaması yapıldı.
+- Bu turda proje belgeleri veya proje sayıları değiştirilmedi.
+
+## Açık kontroller — sonraki tur
+- Ham dışa aktarımda henüz ilerleme kaydında sınıflandırılmamış conversation_id değerlerinden devam et.
+- İlk aşamada yalnızca ID-kapsama karşılaştırması yap; mevcut indekslerde bulunan ID'leri tekrar içerik incelemesine alma.
+- Kalan yeni kimlikleri proje kaynağı, çapraz bağlam veya tekil/proje dışı olarak sınıflandır; yalnızca kanıtlanan eksikleri güncelle.
