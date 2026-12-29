@@ -2,7 +2,7 @@
 
 Uygulama ve oyun projeleri bu klasörde tutulur. Her proje kendi alt klasöründedir.
 
-**Kanonik proje sayısı: 34**
+**Kanonik proje sayısı: 36**
 
 ## Projeler
 - [adim-odullu-uygulama](./adim-odullu-uygulama/)
@@ -20,12 +20,14 @@ Uygulama ve oyun projeleri bu klasörde tutulur. Her proje kendi alt klasöründ
 - [element-savas-oyunu](./element-savas-oyunu/)
 - [ilham-uygulamasi](./ilham-uygulamasi/)
 - [iz-game](./iz-game/)
+- [kitap-parcalari-arsivi](./kitap-parcalari-arsivi/)
 - [kromatik-sudoku](./kromatik-sudoku/)
 - [kuran-ceviri-uygulamasi](./kuran-ceviri-uygulamasi/)
 - [matematik-islem-bulmacasi](./matematik-islem-bulmacasi/)
 - [mermer-ritim-oyunu](./mermer-ritim-oyunu/)
 - [mobil-lades](./mobil-lades/)
 - [onayla-beni](./onayla-beni/)
+- [outlook-eposta-arsivleme](./outlook-eposta-arsivleme/)
 - [pdf-epub-donusturucu](./pdf-epub-donusturucu/)
 - [pixelfang-snake-maze](./pixelfang-snake-maze/)
 - [second-brain-ai](./second-brain-ai/)

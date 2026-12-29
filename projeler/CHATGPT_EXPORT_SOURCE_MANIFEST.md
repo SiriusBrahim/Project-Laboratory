@@ -569,3 +569,9 @@ PDF ve görsel biçimindeki kaynak eklerin Library'de bulunması GitHub'a yükle
 
 - `69bd0c84-f270-8330-aaa2-976bbb4fa471` (“Geleceğin Medeniyet Senaryoları”) aynı gün Gemini'de açılan `2026-03-20_teknoloji-gelismis-medeniyet.md` sorusunun paralel ChatGPT kaydıdır. Kaynak bu nedenle `Yazarlık/bilimkurgu-evreni-gelistirme` altına eşlendi.
 - Sirius Atlantis / Sirius Antika için kalan yedi ChatGPT UUID'si yukarıda eksiksiz listelenmiştir.
+
+
+## 2026-12-29 — Finans projeleri kaynak ataması notu
+
+- ChatGPT conversation ID `6a21c418-71e0-8387-9fdd-3600a1b90cab` yalnızca **TradingView Bot / Sirius AI Market Scanner** projesine atanmıştır. Manifest içinde genel conversation-ID listesinde ve daha sonraki ek dosya denetimi bölümünde tekrar görünmesi aynı kaydın iki farklı indeks görünümüdür; ikinci bir sohbet veya ikinci proje ataması değildir.
+- Yatırım Araştırma Asistanı'nın doğrudan ChatGPT kaydı `69d4fdb5-d36c-832e-bca0-c026078e4ac9` kimliğidir. TradingView Bot conversation ID'si yatırım asistanı kaynak indeksinden çıkarılmıştır.

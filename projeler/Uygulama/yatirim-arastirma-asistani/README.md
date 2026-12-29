@@ -1,16 +1,19 @@
 # Yatırım Araştırma Asistanı
 
 - Kategori: Uygulama
-- Ham sohbet: Gemini 7, ChatGPT 2; toplam 9 sohbet / 52 mesaj
-- Arşivde ilişkilendirilen kollar: yatırım araştırma asistanı, TradingView screener ve videodaki botu inceleyen keşif sohbeti.
+- Doğrudan ham sohbet kapsamı: **6 sohbet / 31 mesaj**
+- Kaynak dağılımı: Gemini 5 sohbet / 29 mesaj; ChatGPT 1 sohbet / 2 mesaj
 
-Mart-Nisan 2026 yatırım analiz/modül sohbetleri, Haziran 2026 TradingView screener planı ve Mart 2026 video botu keşfi, kullanıcının talimatıyla tek arşiv proje ağacında birleştirildi. Bu, kod tabanında teknik bütünleşme kanıtı değildir. Videodaki Polymarket/LLM fikri ile TradingView screener konuşmaları kaynaklarda ayrı amaçlardır.
+## Ürün kapsamı
 
-Önceki bileşen belgeleri `birlesik_kaynaklar/` altında korunur. Eksik kod/ekler, Canvas içerikleri ve canlı/test durumu ham arşivden doğrulanamıyor.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+Mart–Nisan 2026 kaynakları; BIST odaklı yatırım araştırma ajanı, modüler veri toplama, temel/teknik analiz, puanlama ve farklı yatırım vadeleri için raporlama üzerine odaklanır. Canvas prototipleri ve kod güncellemeleri konuşulmuştur; mevcut kodun/Canvas içeriğinin tamamı ham dışa aktarımda bulunmadığından çalışan uygulama durumu doğrulanmış değildir.
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+## Kaynak sınırları
 
-- Dış kaynak dosyası sayısı: **7**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+- 04.06.2026 tarihli TradingView screener/tarayıcı botu bu uygulamanın doğrudan kaynağı değildir. Artık ayrı kanonik kök olan [TradingView Bot / Sirius AI Market Scanner](../tradingview-bot/README.md) altında sayılır: 2 sohbet / 20 mesaj.
+- 17.03.2026 tarihli Claude/Polymarket video-botu sorusu ayrı bir keşif koludur. `birlesik_kaynaklar/yapay-zeka-botu/` altında tarihsel bağlam olarak korunur; bu uygulamanın 6/31 doğrudan kaynak sayısına dahil değildir.
+- `birlesik_kaynaklar/onceki-yatirim-arastirma-asistani/` önceki belge setinin tarihsel snapshot'ıdır; yeni sohbet veya ayrı proje değildir.
+
+## Arşiv kanıtı
+
+Eksik Canvas/ek içeriği, Orchestrator, güncel veri sağlayıcısı/lisansı, çalıştırma, test ve dağıtım durumu ayrıca doğrulanmalıdır. Harici analiz raporları `sources/external_sources/` altında tutulur.

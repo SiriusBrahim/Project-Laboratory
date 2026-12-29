@@ -130,3 +130,15 @@ Bu denetim proje sayısını değiştirmez: Uygulama 34, Yazarlık 21, Fiziksel 
 - Güncel kanonik kökler: **Uygulama 34, Yazarlık 21, Fiziksel 4; toplam 59**.
 - Güncel recursive tree: **912 kayıt**; kesilme yok.
 - Kategori README indeksleri: Uygulama 34/34, Yazarlık 21/21, Fiziksel 4/4. Standart yedi belge setinde eksik: **0/59**.
+
+
+## 16. Finans araştırma projeleri ham sohbet sahipliği denetimi — 29.12.2026
+
+- Yatırım Araştırma Asistanı: **6 sohbet / 31 mesaj** (Gemini 5/29; ChatGPT 1/2).
+- TradingView Bot / Sirius AI Market Scanner: **2 sohbet / 20 mesaj** (Gemini 1/2; ChatGPT 1/18).
+- Algoritmik Ticaret Araştırma Sistemi: **1 Gemini sohbeti / 1 mesaj**.
+- 04.06.2026 tarihli TradingView Bot sohbetlerinin eski Yatırım Araştırma Asistanı ham sohbet dizinindeki yeri yanlış çift atamaya neden olmuştu; iki konuşma yalnızca TradingView Bot'a atandı.
+- 17.03.2026 Polymarket/Claude video-bot sohbeti Yatırım Araştırma Asistanı için doğrudan gereksinim değildir; ayrı tarihsel çapraz bağlam olarak tutuldu.
+- TradingView Bot ChatGPT transkriptinin `eslesmemis_7_sohbet` altındaki kopyası kanonik dosyanın birebir aynısıdır; ikinci konuşma değildir.
+- Algoritmik Ticaret kaynağı `https://gemini.google.com/app/1761deb12bb6beaf`, diğer projelerin kaynak kimlikleriyle eşleşmez. Atıf yapılan altı sayfalık teknik makale ZIP'te yoktur.
+- Üç projenin doğrudan kaynakları toplam **9 sohbet / 52 mesaj**; ortak kaynak ID veya aynı doğrudan ham sohbet kalmamıştır.

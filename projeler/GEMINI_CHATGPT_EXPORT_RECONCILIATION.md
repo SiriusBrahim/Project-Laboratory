@@ -14,10 +14,10 @@ ZIP ana indeksi:
 ## archive_v2 güncel proje yapısı
 | Kategori | Proje klasörü |
 |---|---:|
-| Uygulama | 36 |
+| Uygulama | 34 |
 | Yazarlık | 21 |
 | Fiziksel | 4 |
-| **Toplam** | **61** |
+| **Toplam** | **59** |
 
 ## Son eklenen projeler ve eşleştirmeler
 - `Diger/ai-debate-hub` → `Uygulama/ai-debate-hub`. 2026-10-21 tarihli Canvas oluşturma kaydı, aynı gün AI Debate Hub gereksinim konuşmasıyla (4 mesaj) eşleşti; toplam 2 Gemini sohbeti / 5 mesaj olarak güncellendi. Canvas içeriği dışa aktarımda yoktur.
@@ -100,7 +100,7 @@ Güncel kanonik envanter: **34 Uygulama, 21 Yazarlık, 4 Fiziksel; toplam 59 pro
 - **Etkileşimli Film Afişi Duvarı:** 03.07.2026 tarihli 3 mesajlık Gemini kaydı ayrı bir web/mobil poster duvarı konseptidir. Cinethos'un bir modülü olduğuna dair doğrudan kanıt olmadığından ayrı kök proje olarak korunur.
 - **PDF → EPUB:** 25.01.2026 tarihli Gemini ve ChatGPT kaynakları PDF'den EPUB'a dönüştürme uygulamasını tanımlar; CineTrack veya poster duvarıyla aynı ürün değildir.
 
-Bu denetim proje kök sayılarını değiştirmez: 36 Uygulama, 21 Yazarlık, 4 Fiziksel; toplam 61.
+Bu denetim proje kök sayılarını değiştirmez: 34 Uygulama, 21 Yazarlık, 4 Fiziksel; toplam 59.
 
 
 ## 29.12.2026 — PDF → EPUB Dönüştürücü kaynak kapsamı
@@ -108,3 +108,12 @@ Bu denetim proje kök sayılarını değiştirmez: 36 Uygulama, 21 Yazarlık, 4 
 - Kaynaklar: 25–26.01.2026 tarihli iki sohbet / 23 mesaj (Gemini 1/7; ChatGPT 1/16).
 - Ürün odağı, PDF veya görsel girdilerinden OCR, kapak ve metadata işlemleriyle EPUB çıktısı üretmektir.
 - Konuşmalarda OCR hataları, satır başı bozuk karakterler, sayfa numarası/dipnot ayrıştırma, kapak tespiti, dosya türü seçimi, çoklu PDF metadata kapsamı ve mobil dağıtım ele alınmıştır.
+
+
+## 29.12.2026 — Finans araştırma projeleri ham sohbet sahipliği denetimi
+
+- **Yatırım Araştırma Asistanı:** Doğrudan 6 sohbet / 31 mesaj (Gemini 5/29; ChatGPT 1/2). 04.06.2026 TradingView Bot Gemini/ChatGPT sohbetleri doğrudan kaynak setinden çıkarıldı. 17.03.2026 Polymarket/Claude video-bot keşfi ayrı çapraz bağlamdır ve doğrudan sayılmaz.
+- **TradingView Bot / Sirius AI Market Scanner:** Doğrudan 2 sohbet / 20 mesaj (Gemini 1/2; ChatGPT 1/18). İki 04.06.2026 sohbeti yalnızca bu projeye atanır.
+- **Algoritmik Ticaret Araştırma Sistemi:** 15.11.2026 tarihli 1 Gemini sohbeti / 1 mesaj. Kaynak kimliği diğer iki projeyle eşleşmez. Kullanıcının atıf yaptığı altı sayfalık teknik makale ham ZIP'te bulunmadığından ek kaynak içeriği doğrulanamamıştır.
+- Ham ZIP'te TradingView ChatGPT transkriptinin `eslesmemis_7_sohbet` altındaki kopyası kanonik proje klasöründeki dosyayla byte-for-byte aynı SHA-256'ya sahiptir; ikinci sohbet olarak sayılmadı.
+- Sonuç: Üç projenin doğrudan kaynakları 9 sohbet / 52 mesajdır. Ortak conversation ID veya iki farklı projeye atanmış aynı doğrudan sohbet kalmamıştır. TradingView Bot'un iki sohbetinin Yatırım Araştırma Asistanı kaynak toplamında bulunması eski atama hatasıydı; düzeltildi.

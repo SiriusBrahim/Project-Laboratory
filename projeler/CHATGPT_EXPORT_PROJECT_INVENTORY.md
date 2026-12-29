@@ -98,8 +98,8 @@ Cheri cheri Lady - Roman (694edf64-2e1c-8329-aa07-f64543389cd9) müzikten esinle
 
 Yedi standart belge her proje için güncellendi/tamamlandı:
 - Mobil Testmatik — Uygulama/testmatik (1 sohbet + Soru-sınav.txt)
-- TradingView Bot / Sirius AI Market Scanner — Uygulama/tradingview-bot (1 sohbet + 2 plan belgesi)
-- Yatırım Araştırma Asistanı — Uygulama/yatirim-arastirma-asistani (1 sohbet)
+- TradingView Bot / Sirius AI Market Scanner — Uygulama/tradingview-bot (1 ChatGPT sohbeti / 18 mesaj; ayrıca 1 Gemini sohbeti / 2 mesaj ve 2 plan/kod eki)
+- Yatırım Araştırma Asistanı — Uygulama/yatirim-arastirma-asistani (1 ChatGPT sohbeti / 2 mesaj; Gemini kaynakları proje referansında ayrıca listelenir)
 - Kromatik Sudoku — Uygulama/kromatik-sudoku (4 sohbet + GDD TXT, final PDF, rehber PNG ve geometri görselleri)
 - Element Birleştirme Savaş Oyunu — Uygulama/element-savas-oyunu (1 sohbet + Gemini tavsiye notu)
 

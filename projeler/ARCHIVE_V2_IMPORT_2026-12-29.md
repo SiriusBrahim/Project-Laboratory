@@ -579,6 +579,7 @@ Mevcut depoda ZIP'te bulunmayan ek dosyalar silinmedi. Var olan projelerde yaln�
 - Telefon karşılaştırma sohbeti → Uygulama/telefon-karsilastirma-uygulamasi.
 - Yürüyüş ödülü sohbeti → Uygulama/adim-odullu-uygulama.
 - Mermer ritim/bilye sohbeti → Uygulama/mermer-ritim-oyunu.
+- 1.000 PDF kitap parçası kataloglama ve uygulama planı sohbetleri → Uygulama/kitap-parcalari-arsivi.
 - Triangle sohbeti triangle-oyunu altında kanonik bırakıldı; Kromatik kaynak kümesinden çıkarıldı.
 - Sonsuz Merdiven düşünce deneyi 13 Bulut zaman çizelgesinden çıkarıldı ve kendi projesinde tutuldu.
 

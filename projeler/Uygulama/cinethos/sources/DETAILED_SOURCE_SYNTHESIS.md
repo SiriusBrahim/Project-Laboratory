@@ -18,6 +18,7 @@ Sohbetler gereksinim ve tarihsel kod inceleme bağlamıdır. Güncel build, TMDB
 ## 2026-12-29 kaynak indeksi düzeltmesi
 
 - Doğrudan ChatGPT kaynak kümesi 10 sohbet / 361 mesajdır; 2025-10-30 tarihli “Uygulama geliştirme sıralaması” (2 mesaj), CineTrack'in ilk temel ürün gereksinimlerini tanımladığı için doğrudan kaynağa eklendi.
+- 2026-10-23 tarihli “Uygulama Planı” sohbeti doğrudan Cinethos kaynağı değildir. Ana konusu PDF kitap parçalarının metadata/arşivlenmesidir; kullanıcı yalnızca seçili “İlişki keşfi” bölümünü CineTrack'e uyarlamayı istedi. Tam sohbet Kitap Parçaları Arşivi kapsamında, seçili pasaj çapraz bağlam olarak işaretlendi.
 - Genel toplam değişmez: Gemini 22 sohbet / 380 mesaj, ChatGPT 10 sohbet / 361 mesaj; **32 sohbet / 741 mesaj**.
 
 

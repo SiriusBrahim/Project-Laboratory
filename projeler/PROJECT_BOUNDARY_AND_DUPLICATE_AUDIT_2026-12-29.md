@@ -32,7 +32,7 @@ Aşağıdaki çiftler/ kümeler konu bakımından yakın olsa da farklı kullan�
 - **Dinozor-UFO romanı** (`Yazarlık/dunyanin-sonu`) ile **Men Rabbüke kısa filmi** (`Yazarlık/men-rabbuke`): biri dinozorların yok oluşu ve UFO temalı roman fikri, diğeri kabir sorgusu temalı kısa film.
 - **AI Yazar Stüdyosu** (`Uygulama/ai-yazar-studyosu`) ile **AI Whispers** (`Yazarlık/ai-whispers`): biri kişisel yazarlık/narrative uygulaması, diğeri yapay zekâ hikâyeleri için YouTube içerik kanalı.
 - **AI Whispers**, **YouTube Film Tanıtım Shorts** ve **Podcast Projesi**: farklı format ve içerik konseptleri; ortak üretim araçları proje kimliğini birleştirmez.
-- **Yatırım Araştırma Asistanı**, **TradingView Bot / Sirius AI Market Scanner** ve **Algoritmik Ticaret Araştırma Sistemi**: kaynaklar farklı amaç ve mimari kolları gösterir. Yatırım projesindeki `birlesik_kaynaklar/` alt klasörleri tarihsel snapshot olarak korunur; bağımsız kök proje klasörlerinin yerine geçmez.
+- **Yatırım Araştırma Asistanı**, **TradingView Bot / Sirius AI Market Scanner** ve **Algoritmik Ticaret Araştırma Sistemi** ayrı ürün ve kaynak kümeleridir. `Yatırım Araştırma Asistanı/birlesik_kaynaklar/onceki-yatirim-arastirma-asistani` ve `yapay-zeka-botu` tarihsel snapshotları korunur; yinelenen `birlesik_kaynaklar/tradingview-bot` snapshotı kaldırılmış, kanonik TradingView kaynakları yalnızca `Uygulama/tradingview-bot/` altında bırakılmıştır.
 - **Sirius Enterprise Nexus** ile **Second Brain AI**: kurumsal platform omurgası ve kişisel operasyon merkezi farklı ürünlerdir.
 - **Matematik İşlem Bulmacası**, **Triangle / Üçgen Oyunu** ve **Kromatik Sudoku**: aritmetik bulmaca, üçgen koordinat geometrisi ve piramit/sudoku bulmacası olarak farklı problem alanlarıdır.
 - **Vortex Drift: 313** ile eski el konsolu araba oyunu fikri: eski fikir, Vortex Drift klasöründe tarihsel başlangıç kolu olarak tutulur; ayrı bir proje klasörü açılmaz.
@@ -204,3 +204,40 @@ AI Debate Hub, AI Kodlama Tarayıcısı ve AI Yazar Stüdyosu aynı kullanıcı 
 - Kaynaklar: 25–26.01.2026, iki sohbet / 23 mesaj (Gemini 1/7; ChatGPT 1/16).
 - PDF veya görsel girdisinin OCR, kapak tespiti, metadata ve EPUB çıktı düzeniyle dönüştürülmesi üzerine ayrı bir üründür.
 - Ürün odağı format dönüşümüdür.
+
+
+## 21. Yatırım Araştırma Asistanı, TradingView Bot ve Algoritmik Ticaret kaynak sahipliği — 29.12.2026
+
+### Kanonik doğrudan kaynak kapsamı
+
+| Proje | Gemini | ChatGPT | Toplam | Kaynak sahibi |
+|---|---:|---:|---:|---|
+| Yatırım Araştırma Asistanı | 5 sohbet / 29 mesaj | 1 sohbet / 2 mesaj | **6 / 31** | `Uygulama/yatirim-arastirma-asistani` |
+| TradingView Bot / Sirius AI Market Scanner | 1 sohbet / 2 mesaj | 1 sohbet / 18 mesaj | **2 / 20** | `Uygulama/tradingview-bot` |
+| Algoritmik Ticaret Araştırma Sistemi | 1 sohbet / 1 mesaj | 0 | **1 / 1** | `Uygulama/algoritmik-ticaret-arastirma` |
+
+### Bulunan yanlış atama ve düzeltme
+
+- 04.06.2026 tarihli TradingView Bot Gemini sohbeti (`https://gemini.google.com/app/56b76e5cc533947b`, 2 mesaj) ile ChatGPT sohbeti (`6a21c418-71e0-8387-9fdd-3600a1b90cab`, 18 mesaj) ham ZIP'te Yatırım Araştırma Asistanı'nın `ham_sohbetler/` dizini içinde `birlesik_tradingview-bot__` önekiyle tutulmuştu.
+- Bu klasör yerleşimi nedeniyle iki sohbet Yatırım Araştırma Asistanı'nın önceki 9 sohbet / 52 mesajlık toplamına katılmıştı. Ancak iki konuşmanın kullanıcı amacı TradingView screener'ını doğal dil ve tarayıcı üzerinden kontrol etmektir; kendi ayrı TradingView Bot projesi ve kaynak indeksleri vardır.
+- Düzeltme: iki sohbet Yatırım Araştırma Asistanı'nın doğrudan kaynak toplamından çıkarıldı ve yalnızca TradingView Bot'a atandı. Yatırım Asistanı'nın doğrudan sayımı **6 sohbet / 31 mesaj** (Gemini 5/29; ChatGPT 1/2) oldu. TradingView Bot'un sayımı **2 sohbet / 20 mesaj** (Gemini 1/2; ChatGPT 1/18) olarak kesinleştirildi.
+- TradingView ChatGPT ham Markdown dosyasının `eslesmemis_7_sohbet/2026-06-04_tradingview-bot-gelistirme.md` konumundaki ikinci kopyası, kanonik Yatırım klasöründeki dosyayla byte-for-byte aynıdır: 80,098 byte; SHA-256 `68d1527c96a4681e01cf9a632b74ff197144e541d4ae23b7e23f25816c737cc0`. Bu, ikinci sohbet değil, yinelenen dosya kopyasıdır.
+- GitHub dalındaki eski iç içe `yatirim-arastirma-asistani/birlesik_kaynaklar/tradingview-bot/` belge snapshotı da ayrı bir proje/kaynak kümesi değildir. Kanonik TradingView Bot köküne yönlendirme notu bırakılarak yinelenen alt snapshot kaldırılmıştır.
+
+### Çapraz bağlam olarak tutulan sohbet
+
+- 17.03.2026 Gemini `https://gemini.google.com/app/2199a7ff3ec5fe17`, 1 mesaj: videodaki Claude/Polymarket botu hakkındaki keşif sorusu. BIST odaklı Yatırım Araştırma Asistanı gereksinimi değildir; `birlesik_kaynaklar/yapay-zeka-botu` tarihsel bağlamı olarak korunur ve 6/31 doğrudan toplamına dahil edilmez.
+
+### Algoritmik Ticaret Araştırma Sistemi
+
+- Kaynak: 15.11.2026 Gemini `https://gemini.google.com/app/1761deb12bb6beaf`, 1 mesaj.
+- Bu kaynak ID'si Yatırım Araştırma Asistanı'nın beş doğrudan Gemini kaydıyla veya TradingView Bot'un 04.06.2026 Gemini/ChatGPT kayıtlarıyla eşleşmez.
+- Kullanıcının atıf yaptığı altı sayfalık teknik makale ham ZIP'te bulunmadığından, Gemini yanıtının bu makaleye ne ölçüde dayandığı doğrulanamaz. Yalnızca konuşma kaynağı doğrulanmıştır.
+- Strateji keşfi, backtest, risk kapıları ve paper-trading odağı diğer iki projeden işlevsel olarak farklıdır. Kavramsal benzerlik kaynak tekrarına kanıt değildir.
+
+### Denetim sonucu
+
+- Üç projenin kanonik doğrudan kaynakları toplam **9 sohbet / 52 mesajdır**; ortak conversation ID veya aynı doğrudan kaynak sohbeti yoktur.
+- Bulunan yanlış atama, TradingView Bot'un 04.06.2026 tarihli iki sohbetinin Yatırım Araştırma Asistanı altında da doğrudan kaynak sayılmasıydı. Bu atama düzeltildi.
+- Aynı ChatGPT TradingView transkriptinin `eslesmemis_7_sohbet` içindeki ikinci dosyası bir dosya çoğaltmasıdır; sohbet sayısına eklenmez.
+- Ürünlerin ortak finansal analiz, AI veya piyasa verisi kavramları kaynak/ürün birleştirmesi için yeterli kanıt değildir.
