@@ -53,3 +53,14 @@ Bu sayım gerçek proje köklerini esas alır; kategori README dosyaları sayıl
 ## 6. Denetim sınırı
 
 Bu turda kaynak kimliği, transkript metni, JSON mesaj/ek metadata'sı, mevcut proje belgeleri ve proje sınırları karşılaştırıldı. At Yarışı eklerinin gerçek içeriği, kod, canlı servis, lisans, build, model performansı ve fiziksel prototip doğrulanmadı.
+
+
+## 7. 29.12.2026 — Beş uygulama projesi kaynak sınırı denetimi
+
+- **İlham Uygulaması:** 1 Gemini sohbeti / 2 mesaj. Kullanıcının talebi mevcut uygulamanın incelenmesidir. Yerel kod eki ZIP'te yoktur; Gemini'nin teknik gözlemleri yeniden doğrulanamamıştır.
+- **İZ Game:** 4 Gemini / 32 mesaj + 1 ChatGPT / 100 mesaj. 2D + raycast 3D algısı, dört yönlü hareket, duvarsız mini map izi, merkezden dışarı kaçış, elle çizilecek 48 harita ve tarama/etkileşim işlevlerini kaldırma talepleri belgelendi.
+- **Kromatik Sudoku:** 4 Gemini / 74 mesaj + 4 ChatGPT / 104 mesaj. 10.11.2026 bilye-ritim ve 08.11.2026 Triangle koordinat sohbetleri ayrı proje köklerine aittir; Kromatik sayımına dahil edilmez.
+- **Kur’an Çeviri Uygulaması:** 1 Gemini sohbeti / 2 mesaj. Kişisel kullanım, çok anlamlı kelime eşlemesi, AI bağlam yardımı ve sure dosyasına otomatik kayıt talepleri doğrulandı.
+- **Mermer Ritim Oyunu:** 1 Gemini sohbeti / 1 mesaj. Kromatik Sudoku'dan ayrı ürün sınırı ve Gemini sohbet kimliği eklendi.
+
+Kromatik Sudoku'da 36 hücreli erken model ile daha sonra istenen 81 hücre/yüz modeli arasındaki geçiş ve 405 hücre terminal çıktısının doğruluğu açık konu olarak bırakıldı. Ham sohbet kopyaları çoğaltılmadı.

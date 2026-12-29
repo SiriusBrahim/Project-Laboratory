@@ -1,16 +1,5 @@
-# Sohbet Kaynak İndeksi
+# Kaynak İndeksi — Tarihsel Dosya Adı Uyumluluğu
 
-- 2026-07-21 - 2026-07-21_kelime-arapca-yapay.md - 2 mesaj<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+Bu dosya eski arşiv sürümünde yanlışlıkla ChatGPT kaynak indeksi adıyla oluşturulmuştur. Projenin doğrudan kaynağı ChatGPT değil, Gemini'dir.
 
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
-
-## Harici Kaynak Özeti
-
-- Harici kaynak klasörü: `external_sources/`
-- Harici kaynak sayısı: 0
-- Ayrıntılı dosya yolu ve hash listesi: `EXTERNAL_SOURCES.md`
+Güncel indeks: [gemini-source-index.md](gemini-source-index.md).

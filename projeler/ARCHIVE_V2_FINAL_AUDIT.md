@@ -51,3 +51,18 @@ Kelime Labirenti için yedi standart belge oluşturuldu. Kaynak segmenti, orijin
 - Farklı proje kökleri arasında birebir aynı blob içeriği: **0**.
 - Kelime Labirenti projesinde ham sohbet kopyası bulunmuyor; tam Gemini transkripti Mobil Lades klasöründe tek kopya olarak korunuyor.
 - Hedef dal: `archive_v2`.
+
+
+## 6. 29.12.2026 — Beş uygulama projesinin kaynak karşılaştırması
+
+| Proje | Doğrudan kaynak | Sonuç |
+|---|---|---|
+| İlham Uygulaması | 1 Gemini / 2 mesaj | Yerel kod eki ZIP'te yok; asistanın kod gözlemleri bağımsız doğrulanmış sayılmadı. |
+| İZ Game | 4 Gemini / 32 + 1 ChatGPT / 100 | Tasarım kararları, hareket kuralları, mini map kuyruğu, manuel 48 harita ve menü/ayar talepleri güncellendi. |
+| Kromatik Sudoku | 4 Gemini / 74 + 4 ChatGPT / 104 | Toplam 8 sohbet / 178 mesaj; Mermer ve Triangle kaynakları ayrıştırıldı; geometri belirsizliği kaydedildi. |
+| Kur’an Çeviri Uygulaması | 1 Gemini / 2 mesaj | Kişisel kullanım, kelime anlam havuzu, AI bağlam desteği ve sure dosyasına otomatik kayıt doğrulandı. |
+| Mermer Ritim Oyunu | 1 Gemini / 1 mesaj | Kromatik'ten bağımsız kaynak kimliği eklendi. |
+
+- Beş projenin kaynak indeksleri ve ilgili README/CURRENT_STATUS/DECISIONS/sentez belgeleri güncellendi.
+- Eski dosya adlarından kaynaklanan iki yanlış ChatGPT indeks başlığı Gemini kaynaklarına yönlendiren uyumluluk notuna çevrildi.
+- Ham sohbet/JSON/ZIP GitHub'a yüklenmedi.

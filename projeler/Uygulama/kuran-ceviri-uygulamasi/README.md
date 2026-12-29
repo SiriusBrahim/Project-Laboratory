@@ -1,30 +1,16 @@
 # Kur’an Çeviri Uygulaması
 
-- Kategori: Uygulama
-- Depo durumu: Yeni
-- Ham sohbet sayısı: 1
+- Kaynak: 1 Gemini sohbeti / 2 mesaj — 21.07.2026
+- Durum: Kişisel kullanım öncelikli çeviri/karar destek aracı fikri
 
-## Kapsam
+## Kullanıcı tarafından tarif edilen kapsam
+Arapça bilmeyen kullanıcının Kur’an ayetlerini kelime düzeyinde inceleyebilmesi için Arapça kelimeler ile birden fazla olası Türkçe anlamın eşleştirildiği sözlük havuzu; ayet/cümle geldiğinde her kelimenin olası anlamlarının seçilebilir gösterilmesi; bağlam ve sure bütünlüğüne göre uygun anlamı önerecek AI desteği.
 
-Bu klasör, Gemini sohbet geçmişinde Kur’an Çeviri Uygulaması bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
+İlk hedef kişisel kullanım ve konforlu çeviri akışıdır. Onaylanan ayet çevirileri ilgili surenin dosyasına otomatik kaydedilmeli; düzenleme yapıldığında aynı sure dosyası güncellenmelidir. Gelişmiş sürümü yayımlamak sonraki olasılık olarak ifade edilmiştir.
 
-## Sonuçların kapsam sınırı
+## Belgeler
+- [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Zaman çizelgesi](TIMELINE_VE_KARARLAR.md)
+- [Ayrıntılı sentez](sources/DETAILED_SOURCE_SYNTHESIS.md) · [Gemini kaynak indeksi](sources/gemini-source-index.md)
 
-- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
-- Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
-- Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
-
-## Arşiv belgeleri
-
-- Mevcut durum: CURRENT_STATUS.md
-- Kararlar: DECISIONS.md
-- Sonraki adımlar: NEXT_STEPS.md
-- Proje geçmişi: PROJECT_HISTORY.md
-- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Açık sınırlar
+Sözlük veri kaynağı, Arapça morfoloji çözümleme yöntemi, AI modeli, sure dosya biçimi, çeviri doğrulama/uzman incelemesi ve teknik yığın kararlaştırılmamıştır. Gemini'nin önerdiği JSON, SQLite/PostgreSQL, Streamlit, FastAPI veya belirli sözlükler kullanıcı kararı değildir.

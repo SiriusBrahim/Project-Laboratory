@@ -1,32 +1,32 @@
-# Mermer Ritim Oyunu / Piramit Sudoku Oyunu - Ayrıntılı Kaynak Sentezi
+# Kromatik Sudoku — Ayrıntılı Ham Kaynak Sentezi
 
-## Kaynak kapsamı
+## Doğrudan kaynak envanteri
 
-- Bu sentezin kaynağı: 5 ham sohbet dosyası.
-- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
+### Gemini — 4 sohbet / 74 mesaj
+- 05–06.06.2026 — `2026-06-05_piramit-sudoku-full.md` — 7 mesaj — `https://gemini.google.com/app/723a6995419af0b7`.
+- 14.08.2026 — `2026-08-14_pyramid-with-game.md` — 3 mesaj — `https://gemini.google.com/app/2985fd30d9a70214`.
+- 31.08.2026 — `2026-08-31_ucgen-piramit-hayir.md` — 55 mesaj — `https://gemini.google.com/app/b7bd9e543677cb12`.
+- 25.09.2026 — `2026-09-25_ucgen-kare-kucuk.md` — 9 mesaj — `https://gemini.google.com/app/a120f40537a5aa7a`.
 
-## Kaynaklanan kullanıcı taleplerinden örnekler
+### ChatGPT — 4 sohbet / 104 mesaj
+- 05–06.06.2026 — Kromatik Sudoku Tasarımı — 37 mesaj — `6a22fc35-c550-83eb-b019-4e829e33a26f`.
+- 15.08.2026 — Kromatik Sudoku Projesi — 15 mesaj — `6a7faced-88b0-83eb-9ae4-ab6a92103553`.
+- 25.09–22.10.2026 — Piramit Şablonu Oluşturma — 14 mesaj — `6ab6d05d-4458-83eb-9ed9-83fb2e8c11b7`.
+- 06–07.11.2026 — Kod Hatası Düzeltme — 38 mesaj — `6aee3f23-a4e8-83eb-852f-e5f6d37cdd72`.
 
-- Bilyenin aşağı düşerken ritim çalması nasıl sağlanıyor. Bir uygulama veya site mi var? Bunu her şarkıya uyarlayan bir uygulama/oyun yapabilir miyiz?
-- Yeni bir oyun tasarımı yapalım. Ekteki dosyalar oyun görseli ve plan aşaması var. Full sürüm tasarım yapalım. Mvp veya fazlara ayrılmış plan istemiyorum. Kromatik sudoku olacak. Klasik sudokolardan farkı piramit sudoku olacak. Tasarımını bu bilgilere göre yap
-- Concept art for a mobile puzzle game: a 3D square pyramid sudoku board. The pyramid surface is wrapped with a glowing grid: 9 horizontal ring bands from apex to base, each band divided into 9 trapezoid cells, forming a 9x9 grid curved onto the pyramid. Thin luminous gold grid lines on dark obsidian stone. Several cells contain softly glowing numbers. Nine vertical ray lines run from the apex down across the faces to the base. A single radiant white apex cell glows at the tip where all rays conve
-- Bunu ben çizdim. İsmi ne olsun 😂
-- bu görüntüdeki üçgeni referans alarak 4 kenar üçgene sahip bir kare tabana sahip piramit oluşturur musun? istediğim piramiti 2D düzlemde kenarları açılmış halde gösterir misin? ve referans görseldeki gibi her bir üçgen kenarı 9 küçük üçgen hücreye böl. kare tabanı da 9*9 küçük kareye böl. daha sonra herbir küçük hücreye kısa isimlendirme yap
+## Kullanıcının doğrudan ifade ettiği tasarım kararları
+- Klasik Sudoku'dan farklı piramit Kromatik Sudoku.
+- Tam sürüm tasarımı; MVP/faz planı olmadan.
+- Kare taban ve dört eşit üçgen yan yüz.
+- 1–9 sayı aralığı ve büyük üçgen içindeki sayıların farklı olması.
+- Hücrelerin üçgen yüzlerde sistematik bölünmesi ve kısa kodlarla adlandırılması.
+- Sonraki geometri talebi: her yüz 9 büyük üçgene, her büyük üçgen 9 küçük hücreye ayrılmalı; taban 9×9 olmalı.
 
-## Belirsizlikler
+## Geometri evrimi ve çözülmemiş nokta
+15.08.2026'da kullanıcı üç alternatiften geliştirilmiş B çözümünü seçti; bu erken açıklamada yüz başına 9 küçük üçgen hücre (36 yan hücre) vardı. 25.09.2026'da daha ince bölünme istendi: yüz başına 9 büyük üçgen ve her büyük üçgende 9 küçük hücre; taban 9×9. 06.11.2026 terminal denemesinde merkez kare 81, dört yüzün her biri 81, toplam 405 hücre özeti üretildi. Kullanıcı bu çıktının istediği sonucu vermediğini söyledi; dolayısıyla başarılı geometri/veri üretimi kanıtı değildir.
 
-- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
-- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+## Aynı ZIP klasöründe bulunup ayrı projelere ayrılan sohbetler
+- 10.11.2026 Gemini `2026-11-10_oyun-midi-bilyenin.md` — 1 mesaj — bilye düşüşü ve ritim/müzik eşleştirme; ayrı `mermer-ritim-oyunu`.
+- 08.11.2026 ChatGPT Triangle / Üçgen Oyunu — 8 mesaj — eşkenar üçgende paralel çizgi/koordinat hesabı; ayrı `triangle-oyunu`.
 
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **7**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
-
-## Güncel Harici Kaynak Durumu
-
-- Doğrulanmış harici kaynak sayısı: 7.
-- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
-- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.
+Bu iki kaynak Kromatik Sudoku'nun doğrudan kaynak sayısına dahil değildir. Aynı eski klasörde bulunmaları aynı ürün olduklarını kanıtlamaz. Ham sohbetlerde PDF, TXT, görsel ve Python eklerine referans vardır; tüm ekler GitHub'a kopyalanmamıştır.

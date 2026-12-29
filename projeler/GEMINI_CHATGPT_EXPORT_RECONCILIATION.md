@@ -88,3 +88,33 @@ Ham sohbet Markdown, ZIP, `conversations-000.json`, `conversations-001.json` ve 
 - **Kelime Labirenti** adıyla `Uygulama/kelime-labirenti` kökü açıldı. Orijinal tam Gemini transkripti Mobil Lades'te tek kopya olarak korunur; Kelime Labirenti klasöründe ham transkript kopyası oluşturulmadı.
 
 Güncel kanonik sayım: **Uygulama 33, Yazarlık 21, Fiziksel 4; toplam 58 proje**.
+
+
+## 29.12.2026 — Sonraki beş uygulama projesinin ham sohbet karşılaştırması
+
+### İlham Uygulaması
+- 11.10.2026 tarihli 1 Gemini sohbeti / 2 mesaj doğrulandı.
+- Kullanıcı mevcut `6yildiz9-maker/ilham` deposunun ve yerel uygulama dosyasının incelenmesini istedi.
+- Gemini yanıtındaki Tkinter, ThreadPoolExecutor, dahili web sunucusu, PDF/JSON ve semantik arama ayrıntıları asistan değerlendirmesidir. Yerel dosyanın baytları kaynak ZIP'te bulunmadığından bu ayrıntılar bağımsız doğrulanmış kod gerçekleri olarak kaydedilmedi.
+- Kaynak indeksi platformu düzeltildi: doğrudan kaynak ChatGPT değil Gemini'dir.
+
+### İZ Game
+- 4 Gemini sohbeti / 32 mesaj ve 1 ChatGPT sohbeti / 100 mesaj doğrulandı; toplam 5 sohbet / 132 mesaj.
+- Kullanıcının ana kararları: tam oyun (MVP/faz planı değil), 2D dünyada raycast 3D algısı, içeriden görünüm, ileri/geri ve sağ/sol hareket, yana/çapraz hareketin kaldırılması, duvarsız mini map üzerinde 3–4 koridorluk ve zamanla kaybolmayan kuyruk izi, merkezden dışarı kaçış, 48 elle çizilmiş harita, prosedürel üretim olmaması.
+- Daha sonraki sadeleştirme isteği tarama/etkileşim mekaniklerinin kaldırılmasıdır. Menü/ayar ve ölçülü reklam talepleri karar belgesine işlendi.
+- Günlük geri dönüş döngüsü ve altı AI/anonim şarkı istek olarak kaldı; tamamlanmış ürün kararı veya entegrasyon kanıtı yoktur.
+
+### Kromatik Sudoku
+- Doğrudan kaynak 8 sohbet / 178 mesajdır: Gemini 4/74, ChatGPT 4/104.
+- Eski ZIP'te aynı klasörde duran 10.11.2026 bilye-ritim sohbeti Mermer Ritim Oyunu'na; 08.11.2026 üçgen koordinat sohbeti Triangle Oyunu'na aittir. İkisi Kromatik Sudoku sayımından çıkarıldı.
+- 15.08.2026'da geliştirilen B çözümü (yüz başına 9 hücre) ile 25.09.2026'daki daha ince 9×9 hücre/yüz talebi farklı çözünürlüklerdir. 06.11.2026 terminal özetindeki 405 hücre çıktısı kullanıcı tarafından yetersiz bulunmuştur; uygulama doğrulaması değildir.
+
+### Kur’an Çeviri Uygulaması
+- 21.07.2026 tarihli 1 Gemini sohbeti / 2 mesaj doğrulandı; eşlenmiş ChatGPT sohbeti yoktur.
+- Kullanıcı çok anlamlı Arapça kelimelerin Türkçe karşılıklarını seçilebilir gösteren, AI ile ayet/sure bağlamını değerlendiren kişisel kullanım aracı istedi. Onaylanan ayet çevirilerinin aktif sure dosyasına otomatik kaydı ve düzenlemelerin aynı dosyayı güncellemesi açık taleptir.
+- Teknoloji yığını, sözlük kaynağı/lisansı, AI modeli ve çeviri kalite kontrolü kararlaştırılmamıştır. Gemini'nin teknik önerileri kullanıcı kararı olarak yazılmadı.
+
+### Mermer Ritim Oyunu
+- 10.11.2026 tarihli 1 Gemini mesajı ve sohbet kimliği kaynak referansına eklendi. Bilye düşüşünü ritimle eşleştirme fikri Kromatik Sudoku'dan bağımsızdır.
+
+Bu beş projenin kaynak indeksleri ve temel belge setleri güncellendi. Ham ZIP/JSON ve özel sohbet transkriptleri GitHub'a yüklenmedi.

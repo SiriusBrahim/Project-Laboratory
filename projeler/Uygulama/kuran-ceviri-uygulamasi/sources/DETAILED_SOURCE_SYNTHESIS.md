@@ -1,28 +1,23 @@
-# Kur’an Çeviri Uygulaması - Ayrıntılı Kaynak Sentezi
+# Kur’an Çeviri Uygulaması — Ayrıntılı Kaynak Sentezi
 
 ## Kaynak kapsamı
+- Platform: Gemini
+- Tarih: 21.07.2026
+- Kimlik: `https://gemini.google.com/app/cc8c4081f251930b`
+- Ham dosya: `2026-07-21_kelime-arapca-yapay.md`
+- ZIP metadata: 2 mesaj
 
-- Bu sentezin kaynağı: 1 ham sohbet dosyası.
-- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
+## Kullanıcının tarif ettiği sistem
+1. Kullanıcı Kur’an çevirisi yapmak istiyor ancak Arapça bilmediğini belirtiyor.
+2. Arapça kelimelerin olası Türkçe anlamları önceden saklanmalı; bir kelime birden çok Türkçe anlamla eşleşebilmelidir.
+3. Ayet/cümle geldiğinde kelimeler çözümlenmeli ve çok anlamlı kelimelerin karşılıkları seçilebilir gösterilmelidir.
+4. AI, cümlenin gramer yapısı ve surenin bağlamını dikkate alarak uygun anlamı seçmeye yardımcı olmalıdır.
+5. İlk ürün kişisel kullanım için konforlu bir çalışma aracı olmalıdır.
+6. Onaylanan ayet çevirisi aktif sure dosyasına otomatik yazılmalı; değişiklikte aynı dosya güncellenmelidir.
+7. Daha gelişmiş sürümü yayımlamak sonraki olasılık olarak kalır.
 
-## Kaynaklanan kullanıcı taleplerinden örnekler
+## Asistan önerileri — karar değildir
+Gemini; kök/kalıp verisi, tokenization, Corpus Coranicum ve sözlük veri kümeleri, ayet karşılaştırması, Python backend, SQLite/PostgreSQL, React, Streamlit ve JSON dosya modeli önerir. Kullanıcı bunlardan birini kesinleştirmemiştir.
 
-- Kuranı Kerim çevirisi yapmayı düşünüyorum. Ama arapça bilmiyorum. Bunun için basit bir uygulama düşünüyorum. Önce arapça kelimelerin anlamlarını stoklayacak. Bir kelimenin ne kadar anlamı varsa arapça kelime ile türkçe kelimeler eşleştirerek stoklayacak. Arapça cümle geldiğinde birden fazla anlamı olan arapça kelimenin karşılığını seçilebilir olarak göstermeli uygulama. Cümlenin yapısına ve surenin yapısına en uygun kelimenin anlamını yapay zeka destekli bulmayı hedefliyorum
-
-## Belirsizlikler
-
-- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
-- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
-
-## Güncel Harici Kaynak Durumu
-
-- Doğrulanmış harici kaynak sayısı: 0.
-- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
-- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.
+## Kanıt ve doğruluk sınırı
+Bu tek fikir sohbetidir; uygulama kodu, veri seti, model, meal çıktısı veya doğrulanmış çeviri süreci içermez. Arapça morfoloji ve bağlam yorumunun doğruluğu, çeviri kalite ölçütleri ve uzman kontrolü tanımlanmamıştır.

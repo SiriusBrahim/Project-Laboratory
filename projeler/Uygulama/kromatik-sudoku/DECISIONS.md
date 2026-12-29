@@ -1,25 +1,21 @@
-# Mermer Ritim Oyunu / Piramit Sudoku Oyunu - Kararlar
+# Kromatik Sudoku — Kullanıcı Kararları ve Açık Konular
 
-## Doğrulanmış kararlar
+## Açık kullanıcı tercihleri
+- Klasik Sudoku'dan farklı, piramit biçimli Kromatik Sudoku tasarlanacaktır.
+- Tam sürüm tasarım dokümanı istenir; MVP veya geliştirme fazlarına bölünmüş yol haritası istenmez.
+- Dört üçgen yan yüzlü kare tabanlı piramit hedeflenir; dört yüz eşit boyutlarda olmalıdır.
+- Her üçgen yüz 9 büyük üçgene, her büyük üçgen 9 küçük hücreye ayrılmalıdır; son geometri talebi yüz başına 81 hücreye karşılık gelir.
+- Kare taban 9×9 hücre olmalı; hücrelere kısa kodlar verilmelidir.
+- Sayı aralığı 1–9 olarak ele alınmıştır; tekrar ve kısıtların nasıl işleyeceği çözülmelidir.
 
-- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
-- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
+## Geometri evrimi / teyit
+- 15.08.2026'da kullanıcı geliştirilmiş B çözümünü seçerek ayrıntılandırılmasını istedi; erken modelde yüz başına 9 hücre vardı.
+- 25.09.2026'da her yüzün 9 büyük üçgene ve her büyük üçgenin 9 küçük hücreye bölünmesini istedi.
+- 06.11.2026'da 405 hücrelik terminal özeti gösterildi; kullanıcı çıktıyı yetersiz buldu. Veri üretimi tamamlanmış sayılmaz.
 
-## Belirtilmemiş / Açık soru
+## Ayrı proje kaynakları
+- 10.11.2026 Gemini bilye-ritim → `mermer-ritim-oyunu`.
+- 08.11.2026 ChatGPT eşkenar üçgende paralel çizgi hesabı → `triangle-oyunu`.
 
-- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
-- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.
-
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
-
-- Ham sohbet kaynakları: Gemini `5`, ChatGPT `5`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **7**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Açık konular
+Nihai hücre topolojisi; 36 hücreli erken modelden 81 hücre/yüz modeline geçişin kesin geometrisi; 1–9 sayıların yüz/katman/komşuluk kısıtları; geçerli bulmaca üretimi ve oyun veri modelinin doğrulanması.

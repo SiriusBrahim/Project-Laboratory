@@ -1,37 +1,20 @@
-# İz Game Labirent Oyunu
+# İZ Game — Labirent Oyunu
 
-- Kategori: Uygulama
-- Depo durumu: Mevcut
-- Ham sohbet sayısı: 4
+- Kaynak: 5 sohbet / 132 mesaj — Gemini 4/32, ChatGPT 1/100
+- Dönem: 23.05.2026 – 01.06.2026
+- Kategori: Uygulama / Android oyunu
 
-## Kapsam
+## Kullanıcı tarafından tarif edilen çekirdek
+- Tam oyun tasarımı istenir; MVP/faz/hafta planı istenmez.
+- Oyun dünyası teknik olarak 2D olmalı, raycasting/perspektifle 3D koridor hissi vermelidir; gerçek 3D hedef değildir.
+- Oyuncu labirenti içeriden görür; duvarların sınırları ve yönü okunur.
+- İleri/geri hareket ve sağa/sola dönüş vardır; yana kayma ve çapraz ilerleme yoktur. Kavşakta en fazla dört yön seçeneği bulunur.
+- Mini map duvarları göstermez; yakın geçmiş rotası 3–4 koridor uzunluğunda, süreyle silinmeyen ve yılan kuyruğu gibi kayan bir iz olarak gösterilir. Geri hareket de kuyruğa eklenir.
+- Başlangıç merkezde, hedef dışarı kaçıştır. 48 bölüm elle tasarlanmalıdır; prosedürel üretim istenmez.
+- Tarama/etkileşim işlevleri ve kalıntılarının kaldırılması, oyunun saf labirentten kaçışa odaklanması istenir.
 
-Bu klasör, Gemini sohbet geçmişinde İz Game Labirent Oyunu bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
+## Belgeler
+- [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Zaman çizelgesi](TIMELINE_VE_KARARLAR.md)
+- [Ayrıntılı sentez](sources/DETAILED_SOURCE_SYNTHESIS.md) · [Gemini kaynak indeksi](sources/gemini-source-index.md) · [ChatGPT kaynak indeksi](sources/chatgpt-export-source-index.md)
 
-## Sonuçların kapsam sınırı
-
-- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
-- Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
-- Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
-
-## Arşiv belgeleri
-
-- Mevcut durum: CURRENT_STATUS.md
-- Kararlar: DECISIONS.md
-- Sonraki adımlar: NEXT_STEPS.md
-- Proje geçmişi: PROJECT_HISTORY.md
-- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md
-
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
-
-- Ham sohbet kaynakları: Gemini `4`, ChatGPT `1`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **54**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Ham sohbet ve ek metadata'sı karşılaştırılmıştır; transkript ve ek dosyalar GitHub'a kopyalanmamıştır. Güncel APK/build/test durumu ayrıca doğrulanmalıdır.

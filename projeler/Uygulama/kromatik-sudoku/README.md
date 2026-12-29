@@ -1,37 +1,20 @@
-# Mermer Ritim Oyunu / Piramit Sudoku Oyunu
+# Kromatik Sudoku — Piramit Sudoku Oyunu
 
-- Kategori: Uygulama
-- Depo durumu: Mevcut
-- Ham sohbet sayısı: 5
+- Doğrudan kaynak: 8 sohbet / 178 mesaj
+  - Gemini: 4 sohbet / 74 mesaj
+  - ChatGPT: 4 sohbet / 104 mesaj
+- Dönem: 05.06.2026 – 07.11.2026
+- Durum: Piramit geometrisi ve hücre topolojisi üzerinde iteratif tasarım; nihai matematiksel Sudoku kısıtları ve oynanabilir uygulama doğrulanmış değildir.
 
-## Kapsam
+## Kullanıcı tarafından tarif edilen kapsam
+Klasik Sudoku'dan farklı, dört üçgen yan yüzlü kare tabanlı piramit üzerinde Kromatik Sudoku tasarlanması istenir. MVP/faz planı yerine tam sürüm tasarımı talep edilir. Konuşmalar boyunca dört eşit üçgen yüz, 9×9 kare taban, üçgen hücreleri 9 büyük üçgen × 9 küçük hücre şeklinde bölme, 1–9 sayı aralığı ve kısa hücre kodları üzerinde çalışılır.
 
-Bu klasör, Gemini sohbet geçmişinde Mermer Ritim Oyunu / Piramit Sudoku Oyunu bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
+06.11.2026'da terminal çıktısında merkez kare 81 + dört yüz 4×81 = 405 hücre özeti görünür; kullanıcı bu çıktının istediği sonucu vermediğini belirtir. Bu nedenle 405 sayısı başarılı uygulama veya doğrulanmış geometri kanıtı değildir.
 
-## Sonuçların kapsam sınırı
+## Proje sınırı
+- 10.11.2026 bilye/ritim sohbeti ayrı `mermer-ritim-oyunu` projesidir.
+- 08.11.2026 eşkenar üçgende paralel çizgi/koordinat hesabı ayrı `triangle-oyunu` projesidir.
+- Bu iki sohbet doğrudan kaynak sayısına dahil değildir.
 
-- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
-- Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
-- Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
-
-## Arşiv belgeleri
-
-- Mevcut durum: CURRENT_STATUS.md
-- Kararlar: DECISIONS.md
-- Sonraki adımlar: NEXT_STEPS.md
-- Proje geçmişi: PROJECT_HISTORY.md
-- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md
-
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
-
-- Ham sohbet kaynakları: Gemini `5`, ChatGPT `5`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **7**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Belgeler
+[Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Zaman çizelgesi](TIMELINE_VE_KARARLAR.md) · [Ayrıntılı sentez](sources/DETAILED_SOURCE_SYNTHESIS.md) · [Gemini indeksi](sources/gemini-source-index.md) · [ChatGPT indeksi](sources/chatgpt-export-source-index.md) · [Birleşik referans](sources/gemini-chatgpt-export-reference.md)

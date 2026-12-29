@@ -1,32 +1,24 @@
-# İz Game Labirent Oyunu - Mevcut Durum
+# İZ Game — Mevcut Durum
 
-## Kaynaklardan görülen durum
+## Kaynak kapsamı
+- Gemini: 4 sohbet / 32 mesaj.
+- ChatGPT: 1 sohbet / 100 mesaj (17 kullanıcı, 83 asistan mesajı; JSON'da 51 metin taşıyan mesaj düğümü).
+- Toplam: 5 sohbet / 132 mesaj.
 
-- Sohbet arşivinde bu bağlamda 4 konuşma bulunmuştur.
-- Konuşmaların somut proje kararları ve raporlanan durumları ham sohbetlerde korunmuştur.
+## Ham sohbetlerden doğrulanan kullanıcı kararları/talepleri
+- 23.05.2026: Önce planlama; ardından MVP yerine tam oyun tasarımı. Gerçek 3D değil, 2D dünyada 3D algısı.
+- Oyuncu labirenti içeriden görmeli; perspektifli duvarların yüksekliği/genişliği ve sınırları okunmalı.
+- İleri/geri hareket ve sağa/sola dönme; yana kayma ve çapraz hareket olmamalı.
+- Mini map duvarları göstermemeli; rota izi belirgin, maksimum 3–4 koridorluk canlı kuyruk olmalı. Zamanla kaybolmamalı; geri hareket de rotaya eklenmeli.
+- Merkezde başlayan oyuncu dışarı çıkmalı. 48 bölümün elle tasarlanması istenir; prosedürel üretim istenmez.
+- Kavşakta en fazla ileri/geri/sağ/sol seçenekleri olmalı; tarama/etkileşim işlevleri ve kalıntıları kaldırılmalıdır.
+- 28.05.2026: Köklü değişiklik yerine dosya analizi ve düzeltme önerileri istenir. Menü butonları reklam alanıyla çakışmamalı; ücretsiz çapa ve geliştiriciye destek seçenekleri olmalı. Reklamlar ölçülü olmalı. Ses +/− ve slider, sabit geri butonu ve sol üst dokunma davranışının kapatılması istenir.
 
-## Öne çıkan kullanıcı taleplerinden örnekler
+## İstek olarak kalmış alanlar
+- Ana oyun sonrası günlük geri dönüş döngüsü için fikir istenmiştir; belirli çözüm seçildiği kanıtlanmıyor.
+- Altı anonim/AI üretimi şarkı istenmiştir; nihai parça seti, lisans ve entegrasyon doğrulanmamıştır.
+- Görünmez duvarlar, düşman/iz varlıkları ve diğer atmosferik fikirler daha sonraki saf kaçış/sadeleştirme talebinin önüne geçirilmemelidir.
+- 48 haritanın elle oluşturulup test edildiği bu karşılaştırmayla doğrulanmıyor.
 
-- yeni bir mobil android oyun tasarlıyorum. ekte projenin konsept tasarımı planı var. bu planı geliştirir misin? tüm güncellenmiş tüm planı detaylandırır mısın?
-- yeni tavsiyelerle şekillenmiş oyun yapısı. ancak hala istediğim gibi değil. duvarların sınırları net değil. oyuncu sürekli aynı alana kısılmış gibi hissediyor. duvarlarda belirgin desenler ile oyuncuya yardımcı olabilir miyiz
-- köklü değişiklikler istemiyorum. sadece analiz et dosyaları. hatalı yerleri düzeltme önerisinde bulun. ana menü tasarımı çok sıkışık duruyor. herşey üst üste binmiş gibi görünüyor. burayı düzeltelim. ana menü tuşlarını sola reklam alanıyla çakışmayacak şekilde yerleştirelim. ana menüdeki ücretsiz çapa butonunu sağa destek ol butonu üzerine yerleştirelim. ayrıca ayarlar bölümünde de iyileştirme yapmak lazım. ses ayar değişikleri + ve - butonlarıyla ve ses barının üzerindeki seviye noktasının kayd
-- iz game labirent oyunun ekran görüntüsünden sorunu tespit edebilir ve çözüm önerisi sunabilir misin?
-
-## Belirtilmemiş / Açık soru
-
-- Güncel kod, derleme veya canlı sistem durumu bağımsız olarak doğrulanmamıştır.
-- Sohbetlerde tamamlandı olarak belirtilmeyen işler doğrulanmış tamamlanmış iş sayılmamıştır.
-
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
-
-- Ham sohbet kaynakları: Gemini `4`, ChatGPT `1`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **54**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Kanıt sınırı
+Java dosyaları ve görsel/plan ekleri ChatGPT dışa aktarımında metadata olarak listelenir. Bu, güncel sürümün derlendiğini veya tüm seviyelerin erişilebilirlik testini geçtiğini kanıtlamaz.

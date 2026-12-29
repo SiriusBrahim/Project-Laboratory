@@ -1,25 +1,20 @@
-# İz Game Labirent Oyunu - Kararlar
+# İZ Game — Kullanıcı Kararları ve Açık Konular
 
-## Doğrulanmış kararlar
+## Açık kullanıcı kararları
+1. Tam oyun tasarımı; MVP veya faz/hafta bazlı plan değil.
+2. 2D dünya + raycasting/perspektif ile 3D algısı; gerçek 3D değil.
+3. Oyuncu labirenti içeriden görür; duvar sınırları belirgin olmalıdır.
+4. İleri/geri hareket, sağa/sola dönüş; yana kayma ve çapraz hareket yoktur. Kavşakta en fazla dört yön.
+5. Mini map duvarları göstermez. 3–4 koridor uzunluğunda, zamanla kaybolmayan, maksimuma ulaştığında arkadan kayan canlı rota kuyruğu; geri hareket de kuyruğa eklenir.
+6. Başlangıç merkezde, çıkış dışarıdadır. 48 harita elle tasarlanmalı; otomatik üretim istenmez.
+7. Tarama/etkileşim işlevleri ve kalıntıları kaldırılarak oyun saf labirentten kaçışa odaklanmalıdır.
+8. Menü reklam alanlarıyla çakışmamalı; ücretsiz çapa ve geliştiriciye destek butonları olmalı; reklamlar ölçülü kullanılmalıdır.
+9. Ses +/− ve slider ile ayarlanmalı; geri butonu sabit konumda olmalı; sol üst dokunma geri işlevi görmemelidir.
 
-- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
-- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
+## Teyit gerektiren istekler
+- Ana oyun sonrası günlük döngü ve altı anonim/AI üretimi şarkı.
+- Sonraki seviyelerde duvar görünürlüğünü azaltma fikrinin son tasarımdaki yeri.
+- Reklamların nihai sıklığı ve yerleşimi.
 
-## Belirtilmemiş / Açık soru
-
-- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
-- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.
-
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
-
-- Ham sohbet kaynakları: Gemini `4`, ChatGPT `1`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **54**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Asistan önerileri karar değildir
+Lore, Siliciler, sahte izler, yükseltmeler, FOV, momentum, ses navigasyonu ve monetizasyon alternatifleri kullanıcı tarafından açıkça kabul edilmedikçe ürün kararı sayılmaz.

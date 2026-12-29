@@ -1,30 +1,16 @@
 # İlham Uygulaması
 
-- Kategori: Uygulama
-- Depo durumu: Yeni
-- Ham sohbet sayısı: 1
+- Kaynak: 1 Gemini sohbeti / 2 mesaj — 11.10.2026
+- Kaynak kimliği: `https://gemini.google.com/app/7f550b4cd3a73870`
+- Durum: Mevcut uygulamanın inceleme talebi; yerel kaynak kod bu dışa aktarımda bulunmuyor.
 
-## Kapsam
+Kullanıcı önce `https://github.com/6yildiz9-maker/ilham` deposunun incelenmesini, ardından yereldeki uygulama dosyasının değerlendirilmesini istedi. Bu, yeni bir uygulama tasarımından ziyade mevcut uygulama için kod/mimari inceleme talebidir.
 
-Bu klasör, Gemini sohbet geçmişinde İlham Uygulaması bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
+Gemini yanıtı uygulamayı PDF/metin arşivinden ilham bulmaya yarayan bir araç olarak yorumlayıp Tkinter, threading/ThreadPoolExecutor, dahili web sunucusu, JSON kalıcılığı ve anlamsal arama gibi özelliklerden söz eder. Yerel dosyanın baytları ham ZIP'te veya bu proje klasöründe bulunmadığından bu teknik özellikler bağımsız doğrulanmış proje gerçeği sayılmaz.
 
-## Sonuçların kapsam sınırı
+## Belgeler
+- [Mevcut durum](CURRENT_STATUS.md) · [Kararlar](DECISIONS.md) · [Proje geçmişi](PROJECT_HISTORY.md)
+- [Ayrıntılı sentez](sources/DETAILED_SOURCE_SYNTHESIS.md) · [Gemini kaynak indeksi](sources/gemini-source-index.md)
 
-- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
-- Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
-- Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
-
-## Arşiv belgeleri
-
-- Mevcut durum: CURRENT_STATUS.md
-- Kararlar: DECISIONS.md
-- Sonraki adımlar: NEXT_STEPS.md
-- Proje geçmişi: PROJECT_HISTORY.md
-- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Kanıt sınırı
+Sohbet metni dışa aktarımda yer alır; yerel kod eki bu arşiv kopyasında yoktur. Kodun dili, mimarisi, güvenliği, performansı ve çalışırlığı doğrulanmamıştır.

@@ -1,18 +1,15 @@
-# Kur’an Çeviri Uygulaması - Kararlar
+# Kur’an Çeviri Uygulaması — Kararlar
 
-## Doğrulanmış kararlar
+## Kullanıcının açık tercihleri
+- İlk hedef genel kullanıma açık ürün değil, kullanıcının kendisi için rahat bir çeviri uygulamasıdır.
+- Arapça kelimeler ile olası Türkçe anlamları eşleştiren, çoklu anlam saklayabilen sözlük havuzu istenir.
+- Ayet/cümle içindeki kelimeler için alternatif anlamlar seçilebilir olmalıdır.
+- AI, cümle ve sure bağlamına göre uygun anlamı seçmeye yardımcı olmalıdır.
+- Onaylanan ayet çevirileri o an çalışılan sure dosyasına otomatik kaydedilmeli; değişiklik ilgili dosyayı güncellemelidir.
+- Daha gelişmiş sürümü yayımlamak sonraki olasılıktır.
 
-- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
-- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
+## Kullanıcı kararı olmayan asistan önerileri
+Corpus Coranicum, belirli sözlük veri kümeleri, PostgreSQL/SQLite, Python/FastAPI/Flask, React, Streamlit ve JSON örnek şeması Gemini önerileridir; kullanıcı tarafından seçilmiş teknoloji veya veri kaynağı değildir.
 
-## Belirtilmemiş / Açık soru
-
-- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
-- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Açık kararlar
+Kelime/kök/kalıp veri modeli, veri kaynağı ve lisans, sure dosya biçimi, AI modeli, bağlam analizi ve çeviri kalite kontrolü.

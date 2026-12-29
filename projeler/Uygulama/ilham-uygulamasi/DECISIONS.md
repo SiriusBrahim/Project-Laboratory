@@ -1,18 +1,10 @@
-# İlham Uygulaması - Kararlar
+# İlham Uygulaması — Kararlar
 
-## Doğrulanmış kararlar
+## Kullanıcının açık talebi
+Var olan `6yildiz9-maker/ilham` uygulamasının önce GitHub deposu, ardından yerel dosyası üzerinden incelenmesini istedi.
 
-- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
-- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
+## Karar olmayanlar
+Tkinter, ThreadPoolExecutor, dahili web sunucusu, PDF indeksleme ve JSON depolama ayrıntıları Gemini yanıtında geçer; kullanıcı tarafından bağımsız teyit edilmediği ve kaynak eki arşivde bulunmadığı için kesin mimari kararı değildir. Cache, embedding, streaming ve CLI önerileri de uygulanmış/onaylanmış sayılmaz.
 
-## Belirtilmemiş / Açık soru
-
-- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
-- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Açık konular
+Ürün kapsamı, mimari, teknoloji yığını ve geliştirme öncelikleri kullanıcı mesajlarında tanımlanmamıştır.
