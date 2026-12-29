@@ -3,7 +3,7 @@
 Bu indeks doğrudan ilgili sohbetleri ve yalnızca bağlam sağlayan ortak sohbetleri ayırır. UUID'ler, yüklenen ChatGPT dışa aktarımındaki conversation_id alanlarıdır.
 
 ## Doğrudan proje sohbetleri
-- 2026-10-23 — Uygulama Planı — 6adbcbee-3564-83ed-b981-e7223a50cb79 (metin arşivi fikrinden CineTrack ilişki keşfi fikrine geçiş; çapraz bağlam)
+- 2025-10-30 — Uygulama geliştirme sıralaması — 69039e07-5184-8328-9df0-1e1bd50c9e7b (CineTrack'in ilk temel gereksinimlerini tanımlar).
 - 2026-10-25 — Kişisel öneri algoritması (1) — 6ade57be-da4c-83eb-99f5-dd10e90b2b9c
 - 2026-10-27 — Kişisel öneri algoritması (2) — 6ae0b333-0528-83ed-b2b5-6947389f60d4
 - 2026-11-01 — Zevk Profili Tasarımı — 6ae74246-51e0-83eb-8152-7011ee5ad3b7
@@ -16,11 +16,12 @@ Bu indeks doğrudan ilgili sohbetleri ve yalnızca bağlam sağlayan ortak sohbe
 - 2026-12-21 — Otomasyonları Hatırlama — 6b298c02-3c00-83eb-a975-b456cc00063a
 
 ## Ortak/çapraz bağlam
+- 2026-10-23 — Uygulama Planı — 6adbcbee-3564-83ed-b981-e7223a50cb79 (ana konusu PDF kitap parçalarının metadata/arşivlenmesi uygulamasıdır; kullanıcı yalnızca seçili “İlişki keşfi” bölümünün CineTrack'e uyarlanmasını istedi. Tam sohbet Cinethos kaynağı değildir; yalnızca seçili pasaj çapraz bağlamdır.)
 - 2026-12-14 — İki Eseri Yazımda Geliştir — 6b203f99-c358-83eb-9c1a-1e13cd7ee68e
 - 2026-12-16 — Ücretsiz görev limitleri (10) — 6b21d6a8-1844-83ed-b183-77b7fd1e8cd5
 
 ## Kaynak notu
-İlk Uygulama Planı sohbetinin ana konusu PDF metin parçalarının anlamsal arşivlenmesidir; yalnızca ilişki keşfi haritasının CineTrack'e uyarlanması talebi Cinethos/CineTrack bağlamına alınmıştır. Bu nedenle o sohbetin tamamı Cinethos gereksinimi sayılmamalıdır.
+2026-10-23 tarihli Uygulama Planı sohbetinin ana konusu PDF metin parçalarının anlamsal arşivlenmesidir. Kullanıcı yalnızca ilişki keşfi haritasının CineTrack'e uyarlanmasını istemiştir. Bu nedenle sohbet Kitap Parçaları Arşivi projesinin kaynağıdır; yalnızca seçili pasaj Cinethos ile çapraz bağlamdır. CineTrack'in ilk doğrudan ChatGPT gereksinim kaynağı 2025-10-30 tarihli Uygulama geliştirme sıralaması sohbetidir.
 
 Tam mesaj gövdeleri orijinal conversations-000.json ve conversations-001.json dosyalarındadır. Bu indeks transkriptin kendisi değildir.
 
