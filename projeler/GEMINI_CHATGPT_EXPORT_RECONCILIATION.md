@@ -102,3 +102,13 @@ Güncel kanonik envanter: **36 Uygulama, 21 Yazarlık, 4 Fiziksel; toplam 61 pro
 - **PDF → EPUB:** 25.01.2026 tarihli Gemini ve ChatGPT kaynakları PDF'den EPUB'a dönüştürme uygulamasını tanımlar; CineTrack veya poster duvarıyla aynı ürün değildir.
 
 Bu denetim proje kök sayılarını değiştirmez: 36 Uygulama, 21 Yazarlık, 4 Fiziksel; toplam 61.
+
+
+## 29.12.2026 — E-posta/PDF/kitap parçası uygulama zinciri kaynak denetimi
+
+- **Outlook E-posta Arşivleme:** 10–11.10.2026 Gemini sohbeti (1 sohbet / 31 mesaj). Seçili e-postaları TXT olarak indirme, IMAP'e geçiş, kullanıcının 1.015 e-postanın dönüştüğünü bildirmesi, e-posta kitap parçalarının PDF olarak gruplandırılması ve hikâye-PDF ilham eşleştirme dashboard'u. 1.015 sayısı kullanıcı beyanıdır.
+- **Kitap Parçaları Arşivleme:** 23.10.2026 tarihinde 3 sohbet / 18 mesaj (Gemini 1/2, ChatGPT 2/16). Kullanıcı, e-postasından PDF olarak indirdiği yaklaşık 1.000 kitap parçasına teknik metadata, anlamsal kimlik, doğal dilde arama ve ilişki keşfi ekleyen ayrı masaüstü uygulaması istemiştir.
+- **PDF–EPUB Dönüştürücü:** 25–26.01.2026 tarihinde 2 sohbet / 23 mesaj (Gemini 1/7, ChatGPT 1/16). PDF veya görsel girdilerini OCR/kapak/metadata işleme üzerinden EPUB'a dönüştüren ayrı web ürünü.
+- Sınır kararı: Outlook veri edinme/ön işleme hattıdır; Kitap Parçaları Arşivi PDF'lerin katalog ve semantik keşif ürünüdür. Outlook arşivi ikincisine kaynak sağlayabilir ancak otomatik entegrasyon kanıtlanmamıştır. PDF–EPUB ise dönüştürme çıktısı farklı olduğu için ayrı kalır.
+
+Kanonik proje sayısı değişmez: **36 Uygulama, 21 Yazarlık, 4 Fiziksel; toplam 61**.
