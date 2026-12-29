@@ -217,7 +217,7 @@ Ham sohbetler üç farklı uygulama hedefini gösterir. Aynı PDF/metin dosyalar
 
 ### Kitap Parçaları Arşivleme — katalog ve semantik keşif
 
-- Kaynaklar: 23.10.2026 tarihli 3 sohbet / 18 mesaj (Gemini 1/2; ChatGPT 2/16).
+- Kaynaklar: 23.10.2026 tarihli **2 benzersiz sohbet / 10 mesaj** (Gemini 1/2; ChatGPT 1/8).
 - Kullanıcı, yaklaşık 1.000 farklı kitaptan gelen kısa parçaları daha önce e-postasından PDF olarak indirdiğini belirtmiş; ihtiyacını bu parçaların teknik detaylarını ve anlamsal kimliğini çıkaran basit bir program olarak tanımlamıştır.
 - Ayrı ürün hedefi: PDF başına teknik metadata, tür/alt tür, anlatım, varlıklar, kavramlar, temalar, doğal dilde arama ve benzer/ortak/karşıt fikir ilişkilerini açıklanabilir kanıtlarla göstermek.
 - Outlook E-posta Arşivleme'den gelen dosyalar olası giriş verisidir; fakat otomatik entegrasyon, ortak kod tabanı veya tek uygulama oldukları kaynaklarda belirtilmemiştir.
@@ -234,3 +234,11 @@ Ham sohbetler üç farklı uygulama hedefini gösterir. Aynı PDF/metin dosyalar
 - Outlook → Kitap Parçaları Arşivi ilişkisi **olası kaynak/veri yaşam döngüsü bağlantısı** olarak gösterilir; doğrulanmış entegrasyon iddiası yapılmaz.
 - PDF–EPUB Dönüştürücü, aynı dosya formatıyla çalışmasına rağmen farklı giriş/çıktı amacı nedeniyle ayrı kalır.
 - Bu üç proje birleştirilmez; birbirlerine yalnızca açık çapraz bağlantılar verilir.
+
+
+## 21. Kitap Parçaları Arşivi kaynak çift sayım düzeltmesi — 29.12.2026
+
+- Ham Gemini kaydı: `2026-10-23_metin-metnin-teknik.md`, 2 mesaj.
+- Ham ChatGPT dışa aktarımında tek benzersiz konuşma: `6adbcbee-3564-83ed-b981-e7223a50cb79`, başlık “Uygulama Planı”, 8 mesaj.
+- Proje klasöründeki `chatgpt_2026-10-23_uygulama-plan.md` aynı conversation ID'nin kaynak metin dosyasıdır; yeni bir sohbet değildir. Önceki envanterde UUID ve dosya adı ayrı ChatGPT kaynakları olarak iki kez sayılmıştı.
+- Doğru kaynak toplamı **2 sohbet / 10 mesaj** (Gemini 1/2; ChatGPT 1/8). Proje klasörü ve merkezi kaynak eşleştirmesi aynı tek ChatGPT conversation ID ile tutarlıdır.
