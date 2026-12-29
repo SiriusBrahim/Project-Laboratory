@@ -1,50 +1,60 @@
-# At Yarışı Analiz Programı - Ayrıntılı Kaynak Sentezi
+# At Yarışı Analiz Programı — Ayrıntılı Kaynak Sentezi
 
 ## Kaynak kapsamı
 
-- Tek kaynak: `ham_sohbetler/chatgpt_2026-02-12_at-yar-s-analiz-program.md` (125 mesaj; 2026-02-12–2026-02-14).
-- Ham transcript korunmuştur. Bu klasörde başka proje girdisi, çalıştırılabilir kod, CSV veya veritabanı yoktur.
-- Gemini kaynağı bulunmamaktadır. Asistan mesajlarında Gemini önerilerinden söz edilmesi, Gemini sohbet kaynağı değildir.
+- Tek doğrudan kaynak: `ham_sohbetler/chatgpt_2026-02-12_at-yar-s-analiz-program.md`.
+- Kaynak: ChatGPT, conversation ID `698dc8e8-feb4-832f-ae94-5cf4ac78425c`.
+- Tarih: 12.02.2026–14.02.2026.
+- Transkript metadata'sı: 125 mesaj; kaynak indeksi 122 metin mesajı sayar.
+- Gemini sohbeti yoktur. Sohbet içinde Gemini önerilerinden bahsedilmesi, ayrı Gemini kaynak kaydı değildir.
 
-## Sohbetten çıkan proje akışı
+## Proje akışı
 
-### Amaç ve veri kaynağı
+### 1. Amaç ve veri kapsamı
 
-Kullanıcı geçmiş yarışlardan öğrenerek gelecek yarış için kazanma olasılığı tahmini istemiştir. Önce Liderform sonuçları ve `bilaleren/tjk-api` GitHub projesi sorulmuş, sonra TJK resmi günlük yarış sonuçları sayfası değerlendirilmiştir. Sohbet boyunca Playwright, ağ/JSON endpoint'i, API çağrısı ve HTML tablo ayrıştırma yolları tartışılmıştır. Bunlar deneme ve öneri aşamalarını yansıtır; kalıcı nihai yöntem olarak doğrulanmamıştır.
+Kullanıcı geçmiş yarış verilerini çekip inceleyen ve bugünkü/gelecek yarışlarda en yüksek kazanma olasılıklı atı belirleyen bir analiz programı istedi. İlk hedef son 20 gündü; daha sonra 200 günlük veri, 2024–2026 tarih aralığı ve tarihsel veri erişimi denemeleri konuşuldu. Nihai tarih kapsamı karara bağlanmadı.
 
-### Veri modeli için istenen kapsam
+### 2. Veri kaynağı ve toplama
 
-Kullanıcı sonuç ekranındaki ADI, DERECE, FARK, GANYAN, GP, HP, TAKI, ST, JOKEY, KG, yaş/renk/cinsiyet, antrenör/sahip, G.Ç ve AGF gibi alanları istemiş; at detaylarını da eklemeyi sormuştur. Aynı tarihte birden fazla yarış yeri olabileceği için tarih → hipodrom → koşu → at yapısının hesaba katılmasını özellikle vurgulamıştır.
+Önce Liderform sonuç sayfası, ardından GitHub'daki `bilaleren/tjk-api` projesi, sonra TJK resmi günlük yarış sonuç sayfası değerlendirildi. Playwright, sayfa DOM'u, ağ istekleri, JSON endpoint'leri, token/auth ve daha sonra JSON tabanlı scraper yaklaşımları konuşuldu. Veri kaynağı ve erişim yöntemi sohbet içinde değişti; güncel, izinli ve kalıcı çalışan bir kaynak doğrulanmadı.
 
-### Veri toplama ve kalite
+### 3. Yarış ve at veri modeli
 
-Kullanıcı ilk tarama kodu ve beş paralel tarayıcıdan, ardından eksik kayıt ve alanlardan söz etmiş; JSON/API ve resmi TJK sayfası yaklaşımları değerlendirilmiştir. 2026-02-13'te kullanıcı verilerin indirildiğini söylemiş; daha sonra scraper, veri bütünlüğü ve temizlik konuları sürmüştür. Bu bildirimler, bugün klasörde var olan/verifiye edilmiş veritabanını kanıtlamaz.
+Kullanıcı yarış ekranındaki at adı, derece, fark, ganyan, GP, HP, takı, start, jokey, kilo, yaş/renk/cinsiyet, antrenör/sahip, çıkış ve AGF alanlarını istedi; at detaylarının da eklenmesini belirtti. Aynı tarihte çoklu hipodrom/koşu bulunabileceği için tarih → hipodrom → koşu → at hiyerarşisi önemlidir.
 
-### Tahmin yaklaşımı
+### 4. Atın performans hafızası
 
-Kullanıcı atın önceki yarışlardaki özellik ve performansının sonraki yarış analizinde korunmasını, yeni yarışlar geldikçe geçmişin genişlemesini istemiştir. Daha sonra yarıştaki diğer atlara göre performans kıyasını eklemek istemiştir. 2026-02-13 10:02'de ROI ve bahis yerine tahmin odağını açıkça tercih etmiştir. Sohbet içinde feature engineering, baseline model, leakage kontrolü ve doğrulama konuşulmuştur; ölçütler ve performans bu arşivden bağımsız doğrulanamaz.
+Kullanıcı aynı atın önceki yarışlardaki bilgilerini sonraki yarışlarda tekrar kullanmayı; değişen yaş, kilo, jokey, derece, oran/AGF, start, fark ve HP gibi alanları karşılaştırmayı; iki yarış arasındaki dinlenme/çalışma süresini hesaba katmayı istedi. Daha sonra aynı yarıştaki diğer atlarla göreli performans kıyasının eklenmesini talep etti.
 
-### Son SQL yanıtı
+### 5. Veri kalitesi ve modelleme denemeleri
 
-2026-02-14 19:05 tarihli isteğe ChatGPT, yarış günü, koşu, ikramiye, at, sonuç ve bahis sonucu tablolarından oluşan ilişkisel taslak vermiş; doğrudan CSV'yi SQL'e aktarmak yerine blokları ayrıştırma önermiştir. Görüşmede CSV'nin kendisi bu arşiv klasöründe yoktur; şemanın CSV ile eşleşmesi ve uygulanması açık kalır.
+Sohbette 6.773 yarış, 774 tarih ve 9 hipodrom gibi veritabanı çıktıları; scraper, veri temizliği, rolling features, race-relative features, QA ve feature materialization aşamaları raporlandı. Bu rakamlar ve komut çıktıları yalnızca konuşma içinde aktarılan kanıtlardır; mevcut DB veya kaynak kodla bağımsız doğrulanmadı.
 
-## Belirsizlikler
+### 6. Kullanıcının tahmin odağı kararı
 
-- Nihai veri sağlayıcısı, kapsam ve kullanım koşulları.
-- Gerçek veri tabanı ve kodun durumu; sohbet içi dosya adları veya araç çıktıları burada mevcut proje artefaktı değildir.
-- Tahmin çıktısının her hipodrom/koşu için üretilmesi ve son bildirilen eksik tahmin probleminin çözümü.
-- SQL taslağının CSV kolonlarıyla doğrulanması.
-- Tek ChatGPT kaydı dışında Gemini veya sonraki bağımsız teyit bulunmadığından **AKTİF** / **SESSİZ KAYIP** durumu belirlenemez.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+13.02.2026 10:02'de kullanıcı, ROI/bahis değil yalnızca tahmin odaklı sistem istediğini açıkça belirtti. Bu nedenle önceki asistan mesajlarında geçen ROI, Kelly, value betting ve bahis optimizasyonu önerileri kullanıcı gereksinimi veya ürün hedefi sayılmaz. Tahmin kalitesi için zaman bazlı doğrulama ve veri sızıntısı denetimi konuşulmuş olsa da testler bağımsız doğrulanmadı.
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+### 7. Artımlı güncelleme ve canlı tahmin sunumu
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Kullanıcı yeni kayıt geldiğinde tüm veri setini baştan kurmak yerine son iki günden başlayarak güncelleme istedi. 14.02.2026 00:21'de canlı testte uygulamanın yalnızca bir tahmin ve bir sürpriz at verdiğini, oysa birden fazla hipodrom ve her hipodromda çok sayıda koşu için ayrı sonuç beklediğini bildirdi. Asistan olası global sıralama/partition sorunlarını açıkladı; kullanıcı kodu paylaşmadığından çözüm doğrulanmadı.
 
-## Güncel Harici Kaynak Durumu
+### 8. Son CSV ve SQL isteği
 
-- Doğrulanmış harici kaynak sayısı: 0.
-- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
-- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.
+14.02.2026 19:05'te kullanıcı bir CSV'yi inceleyip yeni SQL yapısı çıkarmayı istedi. ChatGPT yarış günü, koşu, at, sonuç ve bahis sonucu gibi tablolar içeren bir ilişkisel taslak önerdi. Bu şema asistan önerisidir; gerçek CSV kolonlarıyla eşleşmesi doğrulanmadı.
+
+## Dışa aktarımda görünen ekler
+
+ChatGPT JSON metadata'sı üç ek olayını gösterir:
+- `tjk_turkish_only.db` — 77,615,104 byte; iki ayrı mesajda aynı isim ve boyutla eklenmiş iki kayıt.
+- `14.02.2026-TampaBayDownsABD-GunlukYarisSonuclari-TR.csv` — 7,766 byte; son SQL isteğine eklenmiş CSV.
+
+Eklerin gerçek baytları sağlanan ham ZIP içinde veya GitHub proje klasöründe bulunmadığından bu dosyalar okunamadı. Aynı ad ve boyut, iki DB sürümünün birebir aynı olduğunu kanıtlamaz.
+
+## Açık doğrulama alanları
+
+- Nihai ve izinli veri sağlayıcısı, erişim koşulları, tarih/hipodrom kapsamı.
+- DB'nin gerçek şeması, veri bütünlüğü, kaynak kod ve günlük/artımlı scraper durumu.
+- Her yarış için favori ve sürpriz döndüren tahmin serving akışı.
+- Kullanıcının tahmin odaklı hedefiyle uyumlu model ölçütleri; ROI/bahis optimizasyonu değil.
+- CSV kolonları ve önerilen SQL şeması eşleşmesi.
+- 14.02.2026 sonrasındaki proje durumu.

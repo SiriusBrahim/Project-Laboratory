@@ -1,24 +1,21 @@
-# Mobil Lades / Kelime Oyunu Fikirleri — Kararlar
+# Mobil Lades — Kararlar ve Kaynak Ayrımı
 
-## Kullanıcının belirttiği noktalar
-- Lades’in ödüllü, iki kişilik ve genellikle üç ladesle kazanılan fiziksel kuralını mobilde ele almak istedi (2026-03-19; `2026-03-19_oyuncu-lades-oyun.md`). Bu dijital kural olarak teyit edilmedi.
-- İki öneriyi birleştiren yeni öneri istedi (2026-03-19; `chatgpt_2026-03-19_mobil-lades-oyunu-tasar-m.md`), belirli modeli seçmedi.
-- 2D gridde ipuçlarıyla çözülen, önceki kelimeden dallanan kelime yolu tarif etti (2026-04-09; `2026-03-19_oyuncu-lades-oyun.md`).
-## Asistan önerileri
-Asenkron tuzak/MVP, sosyal bluff, QR, rütbe ve zaman aşımı önerileri kabul edilmiş karar değil. Klavye/karışık harf sorusu açık kaldı.
-## Gözden Geçirilmesi Gereken Eski Kararlar
-Önceki seçilmiş kararın sonraki ilgili tasarımda sessizce terk edildiğini gösteren kanıt yok.
+## Kullanıcının açıkça belirttiği noktalar
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+- İki kişilik, ödüllü/iddialı geleneksel Lades oyununun mobil uyarlamasını araştırmak istedi.
+- Fiziksel oyunda karşı tarafın dalgınlığından yararlanma, "aklımda" demeyi unutma ve genellikle üç ladesle kazanma kuralını anlattı.
+- Gemini ve ChatGPT önerilerini birleştiren yeni bir tasarım istedi; belirli bir dijital oynanış modelini onaylamadı.
 
-- Ham sohbet kaynakları: Gemini `1`, ChatGPT `1`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+## Karar sayılmayan öneriler
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+Asenkron tuzaklar, bildirimle pusu, sosyal blöf, QR, mini oyun, rütbe/lig, coin ve 24–48 saatlik süre sınırı asistan önerileridir. Kullanıcı tarafından seçilmiş nihai gereksinimler değildir.
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Proje sınırı düzeltmesi
+
+09.04.2026 tarihli aynı Gemini konuşmasında başlayan Dekalog afişinden esinli kelime-kare/grid bulmacası, Lades'in yeni modu değildir. Farklı çekirdek oyun döngüsüne sahip ayrı bir fikir olarak `Uygulama/kelime-labirenti` altında ayrıştırılmıştır. Orijinal Gemini transkripti tek kopya olarak bu klasörde korunur; ayrı proje yalnızca ilgili mesaj segmentine atıf yapar.
+
+## Açık kararlar
+
+- Asenkron, senkron veya hibrit ana mod.
+- "Aklımda" hamlesinin tetiklenme ve zamanlama kuralı.
+- İddia/ödül, eşleşme, iletişim ve hile önleme kuralları.

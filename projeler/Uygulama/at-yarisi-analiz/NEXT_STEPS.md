@@ -1,25 +1,10 @@
-# At Yarışı Analiz Programı - Sonraki Adımlar
+# At Yarışı Analiz Programı — Sonraki Doğrulama Adımları
 
-## Arşivden çıkan teyit ihtiyaçları
+1. **Ekleri geri edin:** `tjk_turkish_only.db` dosyasının iki sürümünü ve `14.02.2026-TampaBayDownsABD-GunlukYarisSonuclari-TR.csv` dosyasını gerçek baytlarıyla sağlayıp sürüm/hash ve kolon karşılaştırması yap.
+2. **SQL şemasını doğrula:** Son CSV'nin gerçek kolonlarıyla önerilen tablo/ilişki taslağını eşleştir; taslağı uygulanmış şema sayma.
+3. **Veri sağlayıcısını kesinleştir:** Resmi/izinli veri kaynağı, kullanım koşulları, tarih kapsamı ve veri alanlarının sürekliliğini doğrula.
+4. **Serving katmanını incele:** Her hipodrom ve her koşu için ayrı favori ve sürpriz üretilmesini sağlayan yarış-bazlı gruplama/yanıt yapısını mevcut kodla test et.
+5. **Artımlı güncellemeyi doğrula:** Son iki günlük güncellemenin eski kayıtları bozmadan yeni/yenilenmiş yarışları eklediğini DB üzerinde kontrol et.
+6. **Veri kalitesi ve tahmin performansı:** Zaman bazlı ayrım, leakage kontrolleri, çoklu kazanan/eksik at/hipodrom normalizasyonu ve yarış başına tahmin kapsamı için tekrar üretilebilir testler yap.
 
-1. Son CSV örneğini ve varsa veritabanı/kodun güncel sürümünü sağlayıp, sohbet sonunda önerilen şemanın gerçek kolonlarla eşleşip eşleşmediğini denetle.
-2. Nihai veri kaynağını ve veri toplama yöntemini belirle; konuşmada birden fazla kaynak ve yaklaşım denenmiş, tek bir çalışan çözüm kanıtlanmamıştır.
-3. Kapsamı netleştir: tarih aralığı, hipodrom/koşu kapsaması ve tahmin başına çıktı biçimi. Kullanıcının son raporu, beklenen çoklu koşu çıktısının eksik olduğunu gösterir.
-4. Veri güncelleme, geçmiş performans özellikleri ve yarış-içi kıyasın gerçekten uygulandığını mevcut kod/veriyle doğrula.
-5. Tahmin değerlendirmesini ve veri sızıntısı denetimini gerçek, tekrar üretilebilir testlerle teyit et; sohbet içindeki metrikler bağımsız kanıt değildir.
-
-Bunlar arşivdeki belirsizlikleri kapatmak için kontrol noktalarıdır; tamamlanmış görev veya taahhüt değildir.
-
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
-
-- Ham sohbet kaynakları: Gemini `0`, ChatGPT `1`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Bu proje için kullanıcı hedefi tahmin kalitesidir; ROI veya bahis optimizasyonu arşivdeki kullanıcı talebi değildir. Maddeler doğrulama kontrol noktalarıdır, tamamlanmış görev veya taahhüt değildir.

@@ -1,17 +1,18 @@
-# Mobil Lades / Kelime Oyunu Fikirleri — Mevcut Durum
+# Mobil Lades — Mevcut Durum
 
-2026-03-19 tarihinde kullanıcı iki kişilik, ödüllü Lades’i ve genellikle üç ladesle biten kuralı anlattı. Gemini ve ChatGPT asenkron, senkron ve hibrit seçenekler sundu; kullanıcı sentez istedi ancak nihai oynanış seçmedi. 2026-04-09’da dallanan kareli kelime yolu konuşuldu. Kodlama/test/yayın kanıtı yoktur. Kaynak: `2026-03-19_oyuncu-lades-oyun.md` (2026-03-19, 2026-04-09); `chatgpt_2026-03-19_mobil-lades-oyunu-tasar-m.md` (2026-03-19).
+## Ham kaynaklarla doğrulananlar
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+- 19.03.2026'da kullanıcı iki kişilik, ödüllü/iddialı ve genellikle üç ladesle kazanılan fiziksel oyunun mobil uyarlamasını istedi.
+- Kullanıcı, iki ayrı öneriyi birleştirerek yeni bir tasarım önerisi oluşturulmasını istedi; ancak asenkron, senkron veya hibrit modellerden birini seçmedi.
+- Doğrudan kaynaklar: 1 Gemini konuşma segmenti (Lades'e ait 2 tur) ve 1 ChatGPT sohbeti (4 mesaj). Gemini'nin aynı konuşmasındaki 09.04.2026 tarihli sonraki 3 tur, ayrı Kelime Labirenti fikridir.
 
-- Ham sohbet kaynakları: Gemini `1`, ChatGPT `1`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+## Açık kalanlar
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+- Ana oynanış modu ve tur akışı.
+- "Aklımda" savunmasının kullanıcı arayüzü ve geçerlilik penceresi.
+- Hile/istismar önleme, zaman sınırı ve oyuncunun etkileşimi reddetmesi halinde uygulanacak kural.
+- Ödülün yalnızca oyun içi mi olacağı; gerçek para/ödül konusu ve hukuki çerçeve.
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Doğrulanmamışlar
+
+Kod, oynanabilir prototip, eşleştirme sistemi, mesajlaşma, bildirim altyapısı, test ve yayın kanıtı yoktur. Asistan önerileri uygulanmış özellik olarak gösterilmemelidir.

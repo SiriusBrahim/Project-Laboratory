@@ -1,4 +1,15 @@
 # Kaynak İndeksi — Element Birleştirme Savaş Oyunu
 
-- 2026-10-29 — Oyun fikri tasarımı — 6ae3904a-1448-83eb-9d35-68e1e26aeb4d — conversations-001.json — 2 mesaj.
-- Ek: `Notes_261029_212803.txt` — 2,775 byte; Gemini'nin Simya/Kimya Savaşçısı tavsiyesi, döngü, örnek kombinasyonlar, düşman türleri ve oyun türleri. Kaynak Library dosyasından doğrulanarak `sources/Notes_261029_212803.txt` konumuna eklendi.
+- Tarih: 2026-10-29
+- Kaynak dosyası: `conversations-001.json`
+- Sohbet başlığı: Oyun fikri tasarımı
+- conversation_id: `6ae3904a-1448-83eb-9d35-68e1e26aeb4d`
+- JSON message node sayısı: 3
+- Ayrıntılı sentez: [DETAILED_SOURCE_SYNTHESIS.md](DETAILED_SOURCE_SYNTHESIS.md)
+
+## Ek
+
+- `Notes_261029_212803.txt` — 2,775 byte; ChatGPT dışa aktarım JSON'unda aynı kullanıcı mesajına bağlı ek. Gemini'nin Simya/Kimya Savaşçısı öneri metnini içerir ve `sources/Notes_261029_212803.txt` altında korunur.
+- Bu ek bağımsız bir Gemini sohbeti değildir; Gemini sohbet kaydı ayrıca `ham_sohbetler/2026-10-29_element-oyun-text.md` dosyasındadır.
+
+Bu indeks ham transkript veya bilimsel doğrulama değildir.

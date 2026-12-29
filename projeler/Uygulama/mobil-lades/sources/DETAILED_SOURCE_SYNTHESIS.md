@@ -1,28 +1,30 @@
-# Lades Mobil Oyunu - Ayrıntılı Kaynak Sentezi
+# Mobil Lades — Ayrıntılı Kaynak Sentezi
 
 ## Kaynak kapsamı
 
-- Bu sentezin kaynağı: 1 ham sohbet dosyası.
-- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
+- ChatGPT: `chatgpt_2026-03-19_mobil-lades-oyunu-tasar-m.md` — 19.03.2026, 4 mesaj.
+- Gemini: `2026-03-19_oyuncu-lades-oyun.md` — tek Gemini konuşmasının 19.03.2026 tarihli ilk 2 turu (2 kullanıcı turu ve 2 Gemini yanıtı).
+- Toplam: 2 kaynak konuşma; Gemini transkriptinin tamamı Lades klasöründe korunur, fakat yalnızca ilk iki tur Lades projesine aittir.
 
-## Kaynaklanan kullanıcı taleplerinden örnekler
+## Kullanıcı hedefi
 
-- bir mobil oyun fikrim var ama nasıl kurgulayacağımı bilmiyorum. lades oyununu biliyor musun? kısaca şöyle söyleyeyim; iki kişi ödüllü iddaya girer, bir taraf diğer tarafın unutkanlığından yararlanarak onun kendi elinden birşey almasını sağlamak, alan kişi eğer alırsa "aklımda" demezse karşı taraf lades diyerek oyunu kazanır. genelde 3 kere lades yapan kazanır. bunu mobile nasıl uygulayacağımı bulamadım
+Kullanıcı, fiziksel Lades'in temel gerilimini mobil ortamda kurmak istedi: iki oyuncu iddiaya girer; biri diğerinin dalgınlığından yararlanarak nesneyi kabul ettirmeye çalışır; oyuncu "aklımda" demeyi unutursa karşı taraf "lades" diyerek puan alır. Geleneksel oyunda genellikle üç ladesle kazanıldığını belirtti.
+
+Kullanıcı, Gemini'deki ilk öneri ile başka bir öneriyi ve ChatGPT'nin önerisini bütünleştiren yeni bir tasarım istedi. Bu istek, önerilerin tümünü onayladığı anlamına gelmez.
+
+## Asistan önerileri — karar değildir
+
+- Gün içine yayılan asenkron tuzaklar ve bildirimler.
+- Senkron masa/nesne etkileşimi veya hibrit oyun.
+- Sosyal blöf, sahte aksiyonlar, mini oyunlar, QR etkileşimi.
+- Coin/ödül, rütbe, lig ve zaman sınırı.
+
+Bunların hiçbiri kullanıcı tarafından nihai oynanış veya teknik gereksinim olarak seçilmedi.
+
+## Kaynak sınırı: ayrı Kelime Labirenti fikri
+
+Aynı Gemini konuşmasının 09.04.2026 tarihli son 3 turu farklı bir oyunu anlatır: Dekalog afişiyle tetiklenen kelime-kare fikri, harf düşürme yaklaşımının sorgulanması ve dallanan 2D grid yolu. Bu bölüm Mobil Lades'e ait değildir; `../kelime-labirenti/` altında ayrı proje segmenti olarak belgelenmiştir. Orijinal tam transkript burada tek kopya olarak kalır.
 
 ## Belirsizlikler
 
-- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
-- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
-
-## Güncel Harici Kaynak Durumu
-
-- Doğrulanmış harici kaynak sayısı: 0.
-- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
-- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.
+Ana oynanış modu, "aklımda" kuralının arayüzü, eşleşme/iletişim, hile önleme, ödül türü, teknik platform ve uygulama durumu belirlenmemiştir.

@@ -1,35 +1,32 @@
-# At Yarışı Analiz Programı - Mevcut Durum
+# At Yarışı Analiz Programı — Mevcut Durum
 
-## Sohbetteki son durum
+## Ham sohbetten doğrulanan hedef ve kapsam
 
-- Kullanıcının temel hedefi geçmiş yaklaşık 20 günlük (sonra daha geniş tarih aralığı da konuşulan) yarış verisini inceleyip bugünkü/gelecek yarış için kazanma olasılığı en yüksek atı tahmin etmektir.
-- Veri kaynağı arayışı Liderform, GitHub'da bulunan bir TJK API projesi ve daha sonra TJK'nin resmi günlük sonuç sayfası arasında ilerlemiştir. Kaynak ve çıkarma yöntemi konuşma içinde değişmiştir; nihai çalışan kaynak doğrulanmış değildir.
-- Kullanıcı yarış/at alanlarını genişletmek, aynı tarihte birden fazla hipodrom/koşu hiyerarşisini saklamak, veri eksikliği ve bütünlüğünü düzeltmek, yeni verileri yeniden baştan indirmeden güncellemek ve atın geçmiş yarışları üzerinden artımlı performans hafızası oluşturmak istemiştir.
-- Kullanıcı bahis/ROI hedefi yerine tahmin odaklı sistemi açıkça tercih etmiş; daha sonra tahmin çıktısının çok sayıda hipodrom/koşu yerine yalnızca bir tahmin ve bir sürpriz at verdiğini bildirmiştir.
-- Son mesajda CSV'yi inceleyip SQL yapısı çıkarılması istenmiş; ChatGPT ilişkisel şema taslağı vermiştir. Şemanın CSV'ye göre doğrulanması veya uygulanması teyit edilmemiştir.
+- Kullanıcı geçmiş yarış kayıtlarından öğrenerek bugünkü/gelecekteki yarışlarda kazanma olasılığı en yüksek atı tahmin etmek istedi.
+- İlk 20 günlük veri hedefi daha sonra 200 güne, ardından 2024–2026 tarih aralığına uzanan veri denemelerine dönüştü; nihai tarih kapsamı belirlenmedi.
+- Liderform, üçüncü taraf TJK API deposu ve TJK resmi yarış sonuçları sayfası konuşuldu. Nihai veri sağlayıcısı ve erişim yöntemi doğrulanmadı.
+- Kullanıcı at ve yarış alanlarını genişletmek, atların yarış geçmişini kalıcı performans hafızası olarak kullanmak, son iki günden başlayarak artımlı güncelleme yapmak ve her yarış için ayrı tahmin sunmak istedi.
+- Kullanıcı 13.02.2026 10:02'de bahis/ROI değil, yalnızca tahmin odaklı sistem istediğini açıkça belirtti.
+- 14.02.2026 00:21'de canlı testte yalnızca bir tahmin ve bir sürpriz at döndüğünü; oysa birden fazla hipodrom ve çok sayıda koşu için ayrı sonuç beklediğini bildirdi. Bu hata çözülmüş olarak doğrulanmadı.
+- 14.02.2026 19:05'te CSV'yi inceleyip SQL veri yapısı oluşturulmasını istedi.
 
-## Uygulanmış olduğu doğrulanmayanlar
+## Dışa aktarım ek metadata'sı
 
-- Sohbette script adları ve terminal çıktıları görünür; kaynak dosyalar, veri tabanı ve çalıştırma ortamı bu proje klasöründe yoktur.
-- 6.773 yarış, 420 at gibi rakamlar sohbet içinde bildirilen/çıktı olarak aktarılan değerlerdir; burada bağımsız olarak denetlenmemiştir.
-- Model başarısı, günlük çalıştırma, veri bütünlüğü ve çoklu hipodrom tahmin kapsamı güncel doğrulanmış durum değildir.
+ChatGPT JSON kaydında şu ekler bulunuyor:
+- `tjk_turkish_only.db` — 77,615,104 byte; iki ayrı mesajda aynı dosya adı ve boyutla eklenmiş iki sürüm kaydı.
+- `14.02.2026-TampaBayDownsABD-GunlukYarisSonuclari-TR.csv` — 7,766 byte; son CSV/SQL talebine eklenmiş.
 
-## Belirtilmemiş / Açık soru
+Bu eklerin gerçek baytları erişilebilir ZIP içeriğinde veya GitHub proje klasöründe yoktur. Aynı dosya adı/boyutu, iki DB sürümünün byte-byte aynı olduğunu kanıtlamaz.
 
-- Kullanılacak nihai ve izinli veri kaynağı; gerçek kapsama, güncelleme sıklığı ve alan kalitesi.
-- CSV eki içeriği, son SQL taslağının gerçek veriyle uyumu ve uygulanıp uygulanmadığı.
-- Projenin 2026-02-14 sonrasındaki durumu. Gemini kaynağı bulunmamaktadır.
+## Doğrulanmamış durum
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+- Sohbette 6.773 yarış, 774 tarih ve 9 hipodrom gibi veri tabanı çıktıları aktarılmıştır; mevcut veritabanı üzerinden bağımsız doğrulama yapılmadı.
+- Script adları ve çalıştırma çıktıları sohbet içinde görünür; kaynak kodlar bu proje klasöründe bulunmuyor.
+- Tahmin modeli, veri kalitesi, günlük scraper, artımlı güncelleme ve her koşu için sonuç üretme güncel/çalışır durumda kabul edilemez.
+- CSV'ye göre SQL şemasının doğrulanması, gerçek CSV içeriği erişilebilir olmadığından yapılamadı.
 
-- Ham sohbet kaynakları: Gemini `0`, ChatGPT `1`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+## Kaynak sayımı
 
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+- 1 ChatGPT sohbeti; transcript metadata'sında 125 mesaj.
+- Kaynak indeksi 122 metin mesajını sayar. JSON'da ayrıca boş ek taşıyıcı kaydı bulunduğundan JSON mapping düğüm sayısı farklıdır.
+- Gemini doğrudan kaynak sohbeti yoktur.

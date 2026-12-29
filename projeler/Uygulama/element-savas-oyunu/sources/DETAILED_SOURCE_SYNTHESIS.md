@@ -1,28 +1,28 @@
-# Element Savaş Oyunu - Ayrıntılı Kaynak Sentezi
+# Element Savaş Oyunu — Ayrıntılı Kaynak Sentezi
 
 ## Kaynak kapsamı
 
-- Bu sentezin kaynağı: 1 ham sohbet dosyası.
-- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
+- Gemini: `ham_sohbetler/2026-10-29_element-oyun-text.md` — 29.10.2026 tarihli 1 kullanıcı turu ve Gemini yanıtı.
+- ChatGPT: `ham_sohbetler/chatgpt_2026-10-29_oyun-fikri-tasar-m.md` — conversation ID `6ae3904a-1448-83eb-9d35-68e1e26aeb4d`; JSON'da 3 mesaj kaydı.
+- Ek dosya: `sources/Notes_261029_212803.txt` — 2,775 byte; ChatGPT JSON'unda kullanıcı mesajına eklenmiş Gemini tavsiye metni.
 
-## Kaynaklanan kullanıcı taleplerinden örnekler
+Bu nedenle proje iki kaynak konuşma ve bir destekleyici ek içerir. Ek dosya bağımsız sohbet veya doğrulanmış bilimsel kaynak değildir.
 
-- Bir oyun/uygulama fikrim var; Elementleri birleştirerek basit bir savaş oyunu oluşturacağız. Kısaca şöyle tanımlayayım. Örneğin alev düşmanlarla savaşmak için karakterimize su silahı yapmak için h2o element birleşimi yapılması gerekecek.
+## Kullanıcının çekirdek fikri
 
-## Belirsizlikler
+29.10.2026'da kullanıcı, elementleri birleştirerek savaşta kullanılacak oyun içi madde/araç üretme fikrini tarif etti. Verdiği örnek, alev düşmanına karşı su temalı silah üretmek için H₂O bileşimini kullanmaktı.
 
-- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
-- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+## Gemini ve ek tavsiye metni
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+Gemini, düşmanı tanıma → uygun oyun içi bileşimi hazırlama → silaha/mühimmata yükleme → savaş döngüsünü önerdi. Kule savunması, 2D aksiyon/RPG ve arcade gibi tür seçenekleri sundu. Ek not dosyası da bu öneri kümesini genişletir.
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## ChatGPT yanıtı
 
-## Güncel Harici Kaynak Durumu
+ChatGPT, element birleştirme mekaniğini savaşın merkezine koyan bir oyun döngüsü önerdi; ilk prototip ve farklı oyun türleri/tonları hakkında öneriler sundu. Kullanıcı bu seçeneklerden birini seçmedi.
 
-- Doğrulanmış harici kaynak sayısı: 0.
-- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
-- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.
+## Karar ve güvenlik sınırı
+
+- Kullanıcının onayladığı çekirdek yalnızca elementleri birleştirerek savaş aracı üretme fikridir.
+- Platform, oyun türü, kimyasal gerçekçilik seviyesi, formül kuralları, düşman listesi ve ilerleme sistemi seçilmemiştir.
+- Gemini/ChatGPT'nin bileşik ve reaksiyon örnekleri oyun fikri önerileridir; kimyasal doğrulukları veya güvenlikleri doğrulanmış değildir. Gerçek kimyasal üretim talimatı olarak kullanılmamalıdır.
+- Kod, prototip, test veya yayın kanıtı yoktur.

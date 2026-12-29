@@ -1,20 +1,23 @@
-# Mobil Lades / Kelime Oyunu Fikirleri
+# Mobil Lades
 
-Bu arşiv 2026-03-19 tarihli Lades mobil oyunu tasarımı ile 2026-04-09 tarihli Dekalog-esinli kelime-kare fikrini içerir. Nisan fikri yeni oyun fikri olarak sunulmuş; ham kayıtlar ikisinin aynı ürün olduğunu doğrulamıyor.
+- Kategori: Uygulama
+- Durum: Erken konsept / oynanış kararı bekliyor
+- Doğrudan kaynak: 1 Gemini sohbetinin Lades'e ait ilk 2 turu + 1 ChatGPT sohbeti
+- Kaynak sınırı: Gemini'nin aynı konuşmasındaki 09.04.2026 tarihli sonraki 3 tur, ayrı **Kelime Labirenti** fikridir ve bu projenin kapsamına dahil değildir.
 
 ## Kapsam
-Bu notlar ham konuşmalara dayanır. Öneriler karar sayılmaz; kod, test ve canlı sistem durumu bağımsız olarak doğrulanmamıştır.
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+İki kişinin ödül/iddia üzerinden oynadığı, oyunculardan birinin diğerini dalgınlıkla bir nesneyi kabul etmeye veya almaya yönelttiği ve karşı tarafın "aklımda" demeyi unutması halinde "lades" olduğu geleneksel oyunun mobil uyarlaması.
 
-- Ham sohbet kaynakları: Gemini `1`, ChatGPT `1`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+Kullanıcı fiziksel oyunun genellikle üç ladesle sonuçlandığını anlattı. Asenkron, senkron ve hibrit mobil modeller tartışıldı; nihai model seçilmedi.
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+## Kanıt sınırı
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Asistanların bildirim, gizli tuzak, blöf, QR, rütbe, ödül ve mini oyun önerileri kullanıcı tarafından kesinleştirilmiş özellikler değildir. Kod, prototip, backend, test veya yayın kanıtı bulunmuyor.
+
+## Kaynaklar
+
+- Gemini: `ham_sohbetler/2026-03-19_oyuncu-lades-oyun.md` — aynı Gemini konuşmasının yalnızca 19.03.2026 tarihli ilk iki turu bu projeye aittir.
+- ChatGPT: `ham_sohbetler/chatgpt_2026-03-19_mobil-lades-oyunu-tasar-m.md` — 4 mesaj.
+
+Gemini konuşmasının 09.04.2026 tarihli kelime-kare bulmacası bölümü ayrı proje kaydı olarak `../kelime-labirenti/` altında tutulur. Tam Gemini transkripti tek kopya olarak bu klasörde korunur; diğer proje klasöründeki kaynak segmenti yalnızca ilgili mesajların kapsamlı alıntısıdır.
