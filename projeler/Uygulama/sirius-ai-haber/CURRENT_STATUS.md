@@ -2,7 +2,8 @@
 
 ## Kaynaklardan görülen durum
 
-- Sohbet arşivinde bu bağlamda 10 konuşma bulunmuştur.
+- Doğrudan ürün kaynakları: **14 sohbet / 500 mesaj** (Gemini 10/334; ChatGPT 4/166).
+- 06.04.2026 tarihli SIRIUSAI logo değerlendirmesi 1 sohbet / 6 mesaj olarak marka bağlamı adayıdır; haber uygulamasına ait olduğu kesinleşmediği için doğrudan kaynak sayımına dahil değildir.
 - Konuşmaların somut proje kararları ve raporlanan durumları ham sohbetlerde korunmuştur.
 
 ## Öne çıkan kullanıcı taleplerinden örnekler
@@ -25,7 +26,8 @@
 
 ## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-- Ham sohbet kaynakları: Gemini `10`, ChatGPT `4`.
+- Doğrudan proje kaynakları: Gemini `10`, ChatGPT `4`.
+- SIRIUSAI logo sohbeti ayrı marka bağlamıdır; ana ürün kapsamına dahil edilmez.
 - Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
 - Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
 - Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
