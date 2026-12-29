@@ -1,25 +1,16 @@
-# Mermer Ritim Oyunu / Piramit Sudoku Oyunu - Kararlar
+# Kromatik Sudoku — Kararlar ve Açık Konular
 
-## Doğrulanmış kararlar
+## Kullanıcı tarafından belirtilen yön
+- Klasik Sudoku'dan farklı, piramit geometrisi üzerinde çalışan tam sürüm mobil bulmaca oyunu.
+- Dört üçgen yüzlü kare tabanlı piramit.
+- Hücrelerin tanımlanması/adlandırılması ve geometriye göre sayı yerleştirme.
 
-- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
-- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
+## Tasarım denemeleri ve çelişki
+- 36 etkin hücreli dört büyük üçgen yaklaşımı.
+- 9×9 merkez kare + dört 81 hücreli üçgen yüzden oluşan 405 hücreli açınım.
+Bu iki yaklaşım aynı nihai topoloji değildir. 2026-12-24 tarihli kabul notu son 405 hücre denemesinin istenen sonucu vermediğini belirtir.
 
-## Belirtilmemiş / Açık soru
-
-- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
-- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.
-
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
-
-- Ham sohbet kaynakları: Gemini `5`, ChatGPT `5`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **7**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Bu projeye ait olmayan fikirler
+- Bilye/ritim oyunu → mermer-ritim-oyunu.
+- 2026-11-08 üçgen koordinat deneyi → triangle-oyunu.
+Nihai topoloji, solver, renk/katman sistemi ve tamamlanmış uygulama durumu açık kalır.
