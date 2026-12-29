@@ -33,3 +33,11 @@ Bu sentez sohbet başlıkları ve ilk kullanıcı taleplerinden çıkarılmışt
 - Doğrulanmış harici kaynak sayısı: 0.
 - Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
 - Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.
+
+## Teknik Araştırma Kaynaklarının Kullanım Notu (2026-12-30)
+
+- “Dyson Küresi Nedir” (2024-09-09; ChatGPT ID `66df74c0-349c-8011-a8eb-1481bf0cde1f`) ve “Samanyolu Dalgalanması ve Uranüs” (2026-01-22; ChatGPT ID `6971f752-5e80-8331-ad7b-7312fa152b61`) bu projenin teknik araştırma kaynakları olarak değerlendirilir.
+- Bu iki sohbetin kaynak indeksinde zaten bulunması korunmuştur; yeni sohbet veya proje kaynağı sayımı yaratılmamıştır.
+- Dyson yapıları; kabuk, sürü ve statit/balon gibi farklı varsayımsal mimariler olarak ayrıştırılmıştır. Samanyolu warp'ı, Uranüs'ün yerel halka düzlemi ve uzayın seyrek ortamı birbirinden farklı fiziksel ölçekler olarak ele alınmıştır.
+- Düzenlenmiş teknik notlar proje kökündeki `TECHNICAL_KNOWLEDGE_BASE.md` dosyasındadır.
+- Bu içerikler araştırma/referans katmanıdır; kullanıcının açık yaratıcı kararı olmadan roman kanonuna veya olay örgüsüne dönüştürülmez.
