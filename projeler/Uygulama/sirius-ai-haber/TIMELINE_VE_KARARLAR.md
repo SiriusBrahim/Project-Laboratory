@@ -1,7 +1,7 @@
 ---
 kaynaklar: "Gemini ve ChatGPT"
 proje: "sirius-ai-haber"
-guncelleme_tarihi: "2026-12-24"
+guncelleme_tarihi: "2026-12-30"
 ---
 
 # sirius-ai-haber - Birleşik Zaman Çizelgesi ve Karar Takibi
@@ -26,7 +26,7 @@ Bu dosya yalnızca `ham_sohbetler/` altındaki Gemini ve ChatGPT ham sohbet meti
 | 2026-05-13 | Gemini | `2026-05-13_database-operations-adli.md` | Kullanıcı **Tarih:** 2026-05-13T10:49:08.556Z Database Operations adlı Gemini Canvas oluşturuldu Gemini |
 | 2026-05-15 | Gemini | `2026-05-15_haber-sirius-google.md` | Kullanıcı **Tarih:** 2026-05-15T08:39:11.995Z mobil uygulamama maddi destek vermek isteyenleri google playde paketler almaya nasıl yönlendirebilirim? Gemini |
 | 2026-05-20 | ChatGPT | `chatgpt_2026-05-20_sirius-ai-haber-yap-s.md` | The app is described as a native Android application built with Kotlin and Jetpack Compose. The user identifies a news-detail AI-analysis panel as visually amateur and requests recommendations. The user then asks for Kotlin code implementing the recommended UI. |
-| 2026-05-28 | ChatGPT | `chatgpt_2026-05-28_radyo-ozelligi-plan.md` | 2026-05-28: the requested feature is a radio/streaming addition to an existing application. The user supplies an initial four-stage implementation plan and asks for it to be expanded. The discussion focuses on product and delivery planning rather than a general radio question. |
+| 2026-05-28 | ChatGPT | `chatgpt_2026-05-28_radyo-ozelligi-plan.md` | 1 kullanıcı mesajı ve 8 asistan yanıtı (9 mesaj kaydı / 10 mapping düğümü). Kullanıcı yalnızca plan geliştirme istedi; dört başlık: veri/depolama/playlist API, player ve arka plan oynatma, reklam/analitik/CMS, AI TTS bülteni/performance/deployment. Asistanın dinamik sesli akış, Supabase/Media3 ve sekiz faz önerileri kesin kullanıcı kararı değildir. |
 | 2026-05-28 | Gemini | `2026-05-28_reklam-haber-muzik.md` | Kullanıcı **Tarih:** 2026-05-28T23:39:02.125Z Kurguladığım haber uygulaması için şöyle bir fikrim var. Radyo gibi reklamlı müzik çalma özelliği ekleyebilir miyiz? Reklam veya müzikler için sürekli uygulama güncellemesi yapmak zorunda kalmamalıyız. Gemini |
 
 ## 2. Özellik ve Karar Yaşam Döngüsü
@@ -81,3 +81,11 @@ Bu dosya yalnızca `ham_sohbetler/` altındaki Gemini ve ChatGPT ham sohbet meti
 - `raw_news_queue_rows (2)-e072944baba65147.csv`
 - `raw_news_queue_rows (3)-ef787bcdcdcde4b6.csv`
 - Toplamda listelenen dış kaynak sayısı: 40
+
+
+## 4. 30.12.2026 — Radyo planı kaynak mutabakatı
+
+- ChatGPT `Radyo Özelliği Planı` sohbeti kaynak JSON'da Conversation ID `6a18d43b-f050-83eb-aaf4-e8920bdd7357` ile doğrulandı.
+- Dışa aktarımda 9 mesaj kaydı (1 kullanıcı, 8 asistan) ve 10 mapping düğümü bulunur.
+- Kullanıcı, o aşamada yalnızca iş planı hazırladığını açıkça söyledi. Bu nedenle radyo özelliği uygulanmış veya kodlama kararı verilmiş gibi gösterilmemelidir.
+- Kullanıcının dört aşamalı taslağı ile asistanın teknik/ürün önerileri `DECISIONS.md` ve `sources/DETAILED_SOURCE_SYNTHESIS.md` içinde ayrı sınıflandırıldı.
