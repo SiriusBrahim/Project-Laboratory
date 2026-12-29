@@ -5,7 +5,6 @@ Roman, kısa hikâye, senaryo, podcast ve diğer yazılı/içerik projeleri bu k
 **Kanonik proje sayısı: 21**
 
 ## Projeler
-
 - [ai-whispers](./ai-whispers/)
 - [ayna-hikayesi](./ayna-hikayesi/)
 - [bilimkurgu-evreni-gelistirme](./bilimkurgu-evreni-gelistirme/)
@@ -17,6 +16,7 @@ Roman, kısa hikâye, senaryo, podcast ve diğer yazılı/içerik projeleri bu k
 - [kotu-karakter-tasarimi](./kotu-karakter-tasarimi/)
 - [men-rabbuke](./men-rabbuke/)
 - [podcast-projesi](./podcast-projesi/)
+- [sari-romani-yayinlama](./sari-romani-yayinlama/)
 - [seytanin-gozyaslari](./seytanin-gozyaslari/)
 - [seytanin-laneti](./seytanin-laneti/)
 - [sirius-atlantis-antika](./sirius-atlantis-antika/)
@@ -24,7 +24,6 @@ Roman, kısa hikâye, senaryo, podcast ve diğer yazılı/içerik projeleri bu k
 - [son-mesaj](./son-mesaj/)
 - [sonsuz-merdiven](./sonsuz-merdiven/)
 - [sonsuz-merdiven-dusunce-deneyi](./sonsuz-merdiven-dusunce-deneyi/)
-- [tanri-ile-diyalog](./tanri-ile-diyalog/)
 - [yanki-odasi](./yanki-odasi/)
 - [youtube-film-tanitim-shorts](./youtube-film-tanitim-shorts/)
 
