@@ -1,26 +1,10 @@
-# AI Yazar Uygulaması / AI Yazar ve Anlatı Mimarisi Uygulaması / Dilekçe Stüdyosu AI / Kişisel Sohbet Botu / Kodlama İçin Yapay Zekâ Tarayıcısı / Literary OS - AI Yazar Stüdyosu / Ollama ve Yerel Yapay Zekâ - Sonraki Adımlar
+# AI Yazar Stüdyosu / Literary OS — Sonraki Adımlar
 
-## Belge öncelikleri
-
-1. İlgili ham sohbetlerdeki somut görevleri kaynak bazında doğrula.
-2. Proje için yeni kararları ayrı bir kayıtla belgele.
-3. Tamamlanmış üretim, test ve dağıtım kanıtlarını kaynaklarla eşleştir.
-
-## Kabul ölçütü
-
-- Yeni adım yalnızca sohbet geçmişi veya bağımsız doğrulanmış kanıtla desteklenmelidir.
-- Riskler ve bilinmeyenler açıkça bırakılmalıdır.
-
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
-
-- Ham sohbet kaynakları: Gemini `23`, ChatGPT `7`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **4**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+1. Güncel kod deposu/build durumunu ve son teknoloji yığınını ayrı kanıtla eşleştir.
+2. PipelineRegistry, HistoryEvent/EngineResponse ve fikstürler arası veri sözleşmesini gerçek uygulama kaynakları üzerinden doğrula.
+3. Proje hafızası, otomatik kaydetme, sürüm/undo-redo, atomik kayıt ve yedekleme kabul testlerini tamamla.
+4. Taslak → Proje DNA → Karakter → Dünya/Mekân → Olay Örgüsü → Sahne → Prose → Revizyon → Çıktı hattının her fikstüründeki giriş/çıkış şemasını sabitle.
+5. Ses Pasaportu/Ses Passport için voice_provider_id, speaker/voice_id veya seed hash ve SSML/prosody ayarlarıyla bölümden bölüme ses tutarlılığını tasarla.
+6. Ücretsiz/çok sağlayıcılı AI kullanımında kota, hata fallback'i, model seçimi ve veri mahremiyeti kurallarını güncel sağlayıcı dokümanlarıyla doğrula.
+7. PDF/DOCX kaynak eklerini Library'den gerektiğinde tekrar incele; GitHub'a binary aktarımını yalnızca ihtiyaç varsa yap.
+8. Eski prototip/port kayıtlarını tek çalışan sürüm gibi sunma; aktif uygulamanın güncel dosya ağacı ve test kanıtını ekle.

@@ -1,25 +1,27 @@
-# AI Yazar Uygulaması / AI Yazar ve Anlatı Mimarisi Uygulaması / Dilekçe Stüdyosu AI / Kişisel Sohbet Botu / Kodlama İçin Yapay Zekâ Tarayıcısı / Literary OS - AI Yazar Stüdyosu / Ollama ve Yerel Yapay Zekâ - Kararlar
+# AI Yazar Stüdyosu / Literary OS — Kararlar ve Karar Sınırları
 
-## Doğrulanmış kararlar
+## Kullanıcı kaynaklarında doğrulanan ürün yönelimi
 
-- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
-- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
+- Farklı AI yazar prototiplerini tek bir profesyonel yazarlık atölyesi ve aşamalı pipeline altında birleştirmek.
+- Ana bölümleri fikstürler/çalışma alanları olarak ayırmak; sol tarafta sabit thumb-index navigasyonuna yer vermek.
+- Taslak, proje DNA, karakter, dünya/mekân, olay örgüsü, sahne, prose, revizyon ve çıktı aşamalarını yönetmek.
+- Alt modüllerin aynı proje/draft bağlamıyla çalışmasını ve veri aktarımının kontrollü olmasını sağlamak.
+- PipelineRegistry/tek kaynak, sabit şema, geçmiş ve geri alma gibi veri bütünlüğü konularını ele almak.
+- Çoklu AI sağlayıcısı ve model kullanımı için aşama bazlı esneklik araştırmak.
+- Voice Passport/Ses Pasaportu uzun vadeli ses üretim tutarlılığı gereksinimi olarak korunur.
 
-## Belirtilmemiş / Açık soru
+## Teknoloji ve sürüm sınırı
 
-- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
-- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.
+HTML/React, Electron/Node ve Kotlin Android kayıtları farklı deneme/port aşamalarıdır. Hiçbirini mevcut tek ve doğrulanmış sürüm olarak tanımlama. Haziran kaynakları PyQt6/JSON gibi daha modüler yerel yaklaşımın şekillendiği bir tasarım safhasına işaret etse de güncel build/test kanıtı ayrıca gereklidir.
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+## Yeniden sınıflandırılan kaynaklar
 
-- Ham sohbet kaynakları: Gemini `23`, ChatGPT `7`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+- Dilekçe Stüdyosu AI ayrı üründür; kaynak klasörünün AI Yazar Stüdyosu altında bulunması proje bağı oluşturmaz.
+- AI Debate Hub, API'siz ChatGPT/Gemini tartışma konsoludur; Literary OS'un modülü değildir.
+- AI Kodlama Tarayıcısı yerel kod dosyası ve çoklu ajan planlama iş akışıdır; Literary OS yazarlık pipeline'ı değildir.
+- Kişisel dijital klon sohbet botu fikri yalnızca ilk keşif düzeyinde kalmıştır.
+- Ollama/OpenRouter sohbetleri genel araç/model araştırmasıdır; Literary OS'un ücretsiz sağlayıcı entegrasyonunu tek başına kanıtlamaz.
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+## Dış kaynaklar
 
-- Dış kaynak dosyası sayısı: **4**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Dış kaynak PDF/DOCX ve diğer dosya ekleri kaynak indekslerinde tanımlıdır; binary'ler Library'de korunur ve bu dalda gereksiz kopya oluşturulmaz.
