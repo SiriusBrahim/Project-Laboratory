@@ -66,3 +66,10 @@ Kelime Labirenti için yedi standart belge oluşturuldu. Kaynak segmenti, orijin
 - Beş projenin kaynak indeksleri ve ilgili README/CURRENT_STATUS/DECISIONS/sentez belgeleri güncellendi.
 - Eski dosya adlarından kaynaklanan iki yanlış ChatGPT indeks başlığı Gemini kaynaklarına yönlendiren uyumluluk notuna çevrildi.
 - Ham sohbet/JSON/ZIP GitHub'a yüklenmedi.
+
+## 7. 29.12.2026 — Antik Bilgi Ağı ve Celebrity Score kaynak mutabakatı
+
+- Antik Bilgi Ağı: 2 ChatGPT kaydı özgün conversations-001.json içinde kimlikleriyle doğrulandı; 1 Gemini kaydıyla toplam 3 sohbet / 10 mesaj. İki ChatGPT kaydı aynı projenin yinelenen/derinleşen fikir kayıtlarıdır.
+- Celebrity Score: ChatGPT kaydı 6acbbb95-9b38-83eb-96d1-5cc33cb14d2e özgün conversations-001.json içinde bulundu; 8 mesaj düğümü. Kaynak indeksindeki conversations-000.json atfı düzeltildi.
+- Telefon karşılaştırma fikri Celebrity Score'dan ayrı tutuldu. 17.10 Gemini kaydındaki CineTrack pasajları ayrı ürün bağlamı olarak korundu.
+- Her iki projenin sentez ve temel durum/karar/geçmiş belgelerine kaynak düzeltmesi işlendi. Ham JSON/transkriptler depoya eklenmedi.
