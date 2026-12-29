@@ -45,4 +45,10 @@ Kelime Labirenti için yedi standart belge oluşturuldu. Kaynak segmenti, orijin
 
 ## 5. Son doğrulama
 
-Commit ve recursive tree doğrulaması bu denetim dosyasının yazıldığı commit sonrasında yapılacaktır. Dal: `archive_v2`.
+- Doğrulanan commit: `5fb34b9dda117f3541438fe0cb3fa404408c9922`.
+- Recursive Git tree: **914 kayıt**, kesilme yok.
+- Kategori indeksi: Uygulama **33/33** gerçek proje köküyle birebir eşleşiyor.
+- Standart yedi belge seti: **0/58 eksik**.
+- Farklı proje kökleri arasında birebir aynı blob içeriği: **0**.
+- Kelime Labirenti projesinde ham sohbet kopyası bulunmuyor; tam Gemini transkripti Mobil Lades klasöründe tek kopya olarak korunuyor.
+- Hedef dal: `archive_v2`.
