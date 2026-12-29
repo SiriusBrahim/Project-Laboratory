@@ -105,3 +105,36 @@ Bu grupta yeni proje kökü açılmadı ve mevcut kaynak sayımları değiştiri
 ## Açık kontroller — sonraki tur
 - Uygulama kaynak manifestinde henüz doğrudan proje senteziyle karşılaştırılmamış kalan ChatGPT sohbetlerini ve çapraz bağlam kayıtlarını taramaya devam et.
 - Özellikle uygulama adı taşımayan kısa teknik/iyileştirme sohbetlerini, yalnızca mesaj içeriği mevcut bir projeyle açık bağ kuruyorsa eşleştir; aksi durumda belirsiz olarak bırak.
+
+
+### 2026-12-30 — Kalan uygulama dışı / çapraz bağlam sohbetlerinin ön sınıflandırması
+
+Bu tur, mevcut proje kaynak indekslerinde zaten işlenmiş projeleri yeniden incelemek yerine, 173 sohbetlik ham ChatGPT dışa aktarımında proje kaynağı olduğu açık olmayan 15 kaydı ayırmak için yapıldı. Her kayıt ham JSON'daki conversation_id ve mesaj düğümleriyle kontrol edildi.
+
+| Sohbet | Conversation ID | Mesaj kaydı | Sınıflandırma |
+|---|---|---:|---|
+| Film Türü Önerileri | `10b83bfb-80f4-4a9e-b8d1-63efa06c9901` | 8 (4 kullanıcı, 4 asistan) | Kişisel bilim kurgu film önerisi ve izleme geçmişi konuşması. CineTrack için ürün gereksinimi veya açık proje bağlantısı içermiyor; bağımsız ürün kaynağı sayılmadı. |
+| Ahşap kutu tasarımı | `678bceef-5b54-8011-8149-c1774276ff96` | 10 (5 kullanıcı, 5 asistan) | İsme özel sedir kutusu için görsel varyasyon talepleri. Tekil tasarım/görsel üretim işi; fiziksel ürün geliştirme projesi olarak açılmadı. |
+| Uzaydan Kinetik Silah | `67abb626-ed90-8011-b0f4-0edb593dd2a5` | 2 (1 kullanıcı, 1 asistan) | Tek soruluk kavram açıklaması; proje değil. |
+| Ünlü Karakterler Karikatürü | `67b06b8c-3ac4-8011-a342-3aa91aeb7a03` | 2 (1 kullanıcı, 1 asistan) | Görseldeki kişileri tanıma talebi; proje değil. |
+| Kötü Karakter Tasarımı | `67c2286c-7fac-8011-b06f-06f5f6a26e51` | 2 (1 kullanıcı, 1 asistan) | Bağımsız karakter fikri istemi; mevcut bir roman/oyun projesine açık bağ yok. |
+| V'Ger devam filmi önerisi | `690651ee-de90-8330-b4cf-2abf87f33084` | 6 (3 kullanıcı, 3 asistan) | Star Trek/V'Ger üzerine varsayımsal devam filmi ve bilgi felsefesi sohbeti; özgün proje/uyarlama kararı yok. |
+| Zaman Paradoksu ve Terminator | `6971d5e2-96f4-8326-a01d-6ae7c2a9be76` | 4 (2 kullanıcı, 2 asistan) | Film zaman döngüsü üzerine soru-cevap; yazarlık projesi olarak atanmadı. |
+| Nomak vs Twilight Vampirleri | `698365fa-2c7c-8331-97b5-3d4923612f62` | 6 (3 kullanıcı, 3 asistan) | Mevcut film karakterlerini karşılaştırma/özetleme; bağımsız kurgu projesi değil. |
+| Logo değerlendirmesi | `69d384e7-b2d0-8327-87cf-d0dc216e59a4` | 6 (3 kullanıcı, 3 asistan) | Görseli verilen bir logoya ilişkin geri bildirim; marka/proje kimliği bu kayıttan belirlenemiyor. |
+| Kuşların İletişimi 3D mi? | `69dd0c0a-7864-8327-976c-c91f4c792613` | 2 (1 kullanıcı, 1 asistan) | Tekil bilimsel/varsayımsal soru; proje değil. |
+| Kuranda Yaratılış Evreleri | `6b0ca987-8440-83eb-b96f-8b5f7ffaf063` | 5 (1 kullanıcı, 4 asistan) | Kozmoloji ve metin yorumunu karşılaştıran tekil soru; uygulama/yazarlık projesine bağlanmadı. |
+| Akışı Bozan Cümle | `6b26dc18-015c-83ed-b0c8-1dca333c169e` | 25 (11 kullanıcı, 14 asistan) | KPSS/Türkçe soru çözümü ve açıklamaları; Testmatik uygulamasının geliştirilmesine ilişkin talep veya karar içermiyor. |
+| Esprili Cevap Yazma | `6b27ba25-00e4-83eb-8ef7-852f647a2ca9` | 30 (13 kullanıcı, 17 asistan) | Sosyal konuşmaya cevap hazırlama; kalıcı ürün/yazarlık projesi değil. |
+| Matrix Simülasyonu İpuçları | `9a69a869-f21d-4e94-9c2b-adb600905bb6` | 2 (1 kullanıcı, 1 asistan) | Felsefi/teorik tekil soru; Matrix temalı ürün veya roman kararı yok. |
+| Trend Videolarını Bulma | `c267f790-9fc0-47af-bafc-484a56da5d08` | 2 (1 kullanıcı, 1 asistan) | İnternet araştırma yöntemi tavsiyesi; ürün geliştirme talebi değil. |
+
+- Bu 15 sohbet için yeni proje klasörü açılmadı ve mevcut projelerin kaynak sayılarına ekleme yapılmadı.
+- Özellikle film önerisi, Testmatik soru çözümü ve karakter/film karşılaştırmaları, konu benzerliği nedeniyle ilgili ürünlerin doğrudan geliştirme kaynağına dönüştürülmedi.
+- Ham dışa aktarım dosyaları GitHub'a yüklenmedi.
+- PDF → EPUB Dönüştürücü, Pixelfang ve İZ GAME gibi önceki kayıtlarda tamamlandığı belirtilen projeler bu turda yeniden incelenmedi.
+
+## Açık kontroller — sonraki tur
+- 173 sohbetlik dışa aktarımın kalan ve henüz sınıflandırma kaydı bulunmayan kimliklerini tekilleştirilmiş bir artık-küme olarak belirle.
+- Yalnızca bu artık-kümedeki sohbetleri incele; proje indeksinde/ilerleme kaydında bulunan conversation_id değerlerini yeniden açma.
+- Artık-küme tamamen sınıflandırıldığında genel kaynak denetimini kapat ve son envanter mutabakatını yap.
