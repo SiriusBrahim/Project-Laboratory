@@ -31,3 +31,13 @@ Bir konuşmada geçen bildirimler güncel canlı sistem durumu olarak kabul edil
 - Kaynaklar: `sources/external_sources/` altında tutulur.
 - Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
 - Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+
+## Doğrudan ChatGPT proje kaynakları
+
+- 2026-05-03 — Plan Geliştirme Önerileri — 14 mesaj.
+- 2026-05-07 — Yama Kodu Eklemek — 136 mesaj.
+- 2026-05-20 — Sirius AI Haber Yapısı — 7 mesaj.
+- 2026-05-28 — Radyo Özelliği Planı — 9 mesaj.
+
+Doğrudan proje toplamı: 14 sohbet / 500 mesaj (Gemini 10/334, ChatGPT 4/166). 06.04.2026 SIRIUSAI logo değerlendirmesi (6 mesaj) olası marka bağlamıdır; haber uygulamasına kesin bağı olmadığı için ayrı tutulur.
