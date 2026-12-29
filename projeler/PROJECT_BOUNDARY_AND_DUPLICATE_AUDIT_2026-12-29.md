@@ -139,3 +139,32 @@ Yazarlık kök proje sayısı 21 olarak kalır: eski Tanrı ile Diyalog kökü b
 - Gemini `2026-03-20_yapay-gaia-kaan.md` sohbetinde kullanıcı, Terminatör benzeri AI felaketi üzerine düşünmüş ve zombi dönüşümünden farklı bir biyolojik etki fikrini sormuştur.
 - Gaia, Kaan, Dr. Aylin, “Sıfır Protokolü: Algoritmik Veba”, “Sinyal Paraziti”, mekanizma ve final akışı Gemini'nin ürettiği önerilerdir. Kullanıcı bunları kesin eser adı, karakter veya kurgu kanonu olarak onaylamamıştır.
 - Bu malzeme Bilimkurgu Evreni projesinde alternatif hikâye adayıdır; ana iki-medeniyet fikriyle aynı evrende olduğu henüz belli değildir.
+
+
+## 18. AI Yazar Stüdyosu kaynak grubu — altı sohbetin yeniden sınıflandırılması
+
+### Yeni ayrı projeler
+
+- **Dilekçe Stüdyosu AI** — 10.03.2026 Gemini sohbeti, 5 mesaj. Kullanıcı, yalnızca kendisinin kullanacağı; serbest olay anlatımından dilekçe türü, konu, muhatap ve talepleri çıkaran; önce kısa taslak hazırlayıp onaydan sonra kişi bilgileriyle kişiselleştiren ayrı bir uygulama tarif etti. Literary OS ile ürün hedefi farklıdır.
+- **AI Kodlama Tarayıcısı** — 16–18.11.2026 Gemini sohbeti, 4 mesaj. API anahtarı gerektirmeyen hesap tabanlı web AI oturumlarını yerel kod dosyalarına bağlayan, üç ajanlı planlama ve manuel/otomatik iş akışı içeren ayrı bir masaüstü/tarayıcı ürünü tarif edildi.
+
+### Mevcut projeye yeniden atanan kaynak
+
+- **AI Debate Hub** — 21.10.2026 Gemini sohbeti, 4 mesaj. ChatGPT ve Gemini'nin API'siz hesap oturumlarıyla aynı tartışmada karşılıklı cevap aktarması; bölünmüş ekran, otomatik/manüel aktarım ve kullanıcı müdahalesi istenir. Aynı gün yaklaşık bir dakika sonra verilen “AI Debate Hub adlı Gemini Canvas oluşturuldu” tek mesajlık kaydıyla ürün adı ve zaman açısından eşleşir. İki sohbet / 5 mesaj AI Debate Hub'a atanmıştır.
+
+### Kapsam dışı genel keşif
+
+- 01.02.2026 — kişisel dijital klon chatbot ve WhatsApp/Instagram sohbet dışa aktarma (4 mesaj): erken soru düzeyinde kalır; kalıcı ürün akışı/özelliği tanımlanmadığından yeni proje oluşturulmadı.
+- 03.10.2026 — yerel AI modeli arayışı (1 mesaj) ve 17.10.2026 — OpenRouter/yerel kodlama AI araçları (2 mesaj): genel araç araştırmasıdır. AI Kodlama Tarayıcısı ile tematik yakınlık vardır, ancak doğrudan ürün gereksinimi veya açık devamlılık kanıtı yoktur.
+
+### AI Yazar Stüdyosu güncel kaynak sayımı
+
+- Doğrudan kaynak: 24 sohbet / 528 mesaj.
+- Gemini: 17 sohbet / 268 mesaj.
+- ChatGPT: 7 sohbet / 260 mesaj.
+- Önceki 23 Gemini sohbetinden altısı yeniden sınıflandırılmış; 17 doğrudan Gemini sohbeti kalmıştır.
+- Eski proje kökü içindeki kaynak klasörlemesi ürün sınırı kanıtı olarak kabul edilmemiştir.
+
+### İlişkili projeler ayrı kalır
+
+AI Debate Hub, AI Kodlama Tarayıcısı ve AI Yazar Stüdyosu aynı kullanıcı oturumlarını/API'siz web AI erişimini kullanma yönünden benzer olabilir; ancak birincisi AI'lar arası tartışma, ikincisi yerel kod ve çoklu ajan yazılım geliştirme, üçüncüsü yazarlık pipeline'ıdır. Birbirlerine birleştirilmemiştir.
