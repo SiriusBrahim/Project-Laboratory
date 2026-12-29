@@ -29,3 +29,10 @@ Ham sohbetlerde önceki, kesinleşmiş bir ürün kararının sessizce kayboldu�
 - Kaynaklar: `sources/external_sources/` altında tutulur.
 - Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
 - Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## 2026-12-29 — Kaynak mutabakatı
+
+- Telefon karşılaştırma fikri Celebrity Score'un alt özelliği değildir; ayrı telefon-karsilastirma-uygulamasi köküne aittir.
+- Doğrudan Celebrity Score kaynak kümesi 2 Gemini + 1 ChatGPT sohbetidir. ChatGPT sohbeti 6acbbb95-9b38-83eb-96d1-5cc33cb14d2e kimliğiyle conversations-001.json içinde doğrulandı; 8 mesaj düğümü vardır.
+- 17.10.2026 Gemini kaydındaki CineTrack pasajları ayrı ürün bağlamında tutulur; proje birleştirme kararı yoktur.
+- Kullanıcının 5 boyutlu ilk taslağı ile ChatGPT'nin daha sade MVP önerisi arasında seçim yapılmış değildir.
