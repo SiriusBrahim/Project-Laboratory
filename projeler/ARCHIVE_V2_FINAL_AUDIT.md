@@ -109,3 +109,13 @@ Kanonik envanter güncellendi: **Uygulama 36, Yazarlık 21, Fiziksel 4; toplam 6
 - PDF → EPUB dönüştürücü de ayrı bir ürün olarak kalır.
 
 Bu denetim proje sayısını değiştirmez: Uygulama 36, Yazarlık 21, Fiziksel 4; toplam **61 proje**.
+
+
+## 12. E-posta, PDF kataloğu ve EPUB dönüştürme sınırı — 29.12.2026
+
+- Outlook E-posta Arşivleme: 1 Gemini sohbeti / 31 mesaj (10–11.10.2026). Kullanıcı 1.015 e-posta indirdiğini bildirmiştir; bu sayı tekrar sayılmadı. Hedef e-posta veri edinimi, TXT/PDF dışa aktarma ve ön işlemedir.
+- Kitap Parçaları Arşivleme: 3 sohbet / 18 mesaj (23.10.2026; Gemini1/2, ChatGPT2/16). E-posta kaynaklı yaklaşık 1.000 PDF kitap parçasını teknik metadata, anlamsal kimlik, arama ve ilişki keşfiyle kataloglama hedefidir.
+- PDF–EPUB Dönüştürücü: 2 sohbet / 23 mesaj (25–26.01.2026; Gemini1/7, ChatGPT1/16). PDF/görsel girdisini EPUB'a dönüştürme, OCR, kapak ve içerik kalitesi üzerine ayrı üründür.
+- Karar: Outlook ile Kitap Parçaları Arşivi arasında veri kaynağı/ön işleme ilişkisi vardır; aynı ürün veya çalışan otomatik entegrasyon oldukları kanıtlanmamıştır. PDF–EPUB ayrı tutulur.
+
+Bu kaynak sınırı düzeltmesi proje köklerini değiştirmez: **Uygulama 36, Yazarlık 21, Fiziksel 4; toplam 61**. PDF–EPUB ayrıntılı sentezindeki hatalı “1 ham sohbet” sayısı 2 sohbet / 23 mesaj olarak düzeltilmiştir.
