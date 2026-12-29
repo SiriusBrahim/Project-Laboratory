@@ -62,3 +62,13 @@ Ham sohbet Markdown transkriptleri, ZIP dışa aktarımları ve conversations-00
 - PixelFang 2026-11-26 denetim istemindeki CineBabylonTower bağlantısı, aynı kaynak yanıtında ayrı 3D prototip olarak tanımlanmıştır; PixelFang incelemesinin kapsamı yalnızca PixelFang'dır.
 - 2026-02-12 Son Kitap sohbeti, 2087 distopyası/Mira öyküsüdür; Sarı romanı ve Google Books yayınlama kayıtlarından ayrıdır.
 - 2025 Tanrı ile Diyalog ve 2026 Ayna Hikâyesi kaynakları aynı bulut/ayna/Tanrı karşılaşmasının erken ve sonraki taslaklarıdır; tek Ayna kök projesinde birleştirilmiştir.
+
+
+## 8. 29.12.2026 — Ham sohbetle proje sınırı doğrulaması
+
+- **Second Brain AI / Sirius Enterprise Nexus:** Aynı 12 mesajlık Gemini sohbetinde ayrı kullanıcı hedefleri olarak geliştirildikleri doğrulandı. Second Brain kişisel operasyon merkezi olarak daha sonra ele alınmak üzere saklandı; SEN ise büyük firmalara yönelik kurumsal platform tasarımıdır. Ayrı proje kökleri korunur.
+- **Bilimkurgu Evreni Geliştirme:** 20.03.2026 tarihli “Geleceğin Medeniyet Senaryoları” ChatGPT kaydı, aynı gün Gemini'de açılan iki medeniyetli gelecek sorusunun paralel kaydıdır. Kayıt Sirius Atlantis / Antika'dan buraya eşlendi. Güncel kaynak toplamı 3 sohbet / 8 mesajdır.
+- **Sirius Atlantis / Sirius Antika:** 20.03.2026 paralel soru buradan çıkarılınca 8 sohbet / 45 mesaj kalır (Gemini 1/5; ChatGPT 7/40). 01.07.2026 tarihli roman serisi fikri bu projenin açık yaratıcı çekirdeğidir; diğer bilim/uzay sohbetleri referans statüsündedir.
+- **Gaia / Kaan / Aylin adayı:** AI felaketi ve zombi dışı biyolojik etki sohbeti, Bilimkurgu Evreni içinde alternatif fikir olarak kaydedilir. Karakterler, adlar, mekanizma ve final Gemini tarafından önerilmiş, kullanıcı tarafından kesin kanon olarak onaylanmamıştır.
+
+Bu güncelleme proje kök sayısını değiştirmez: Uygulama 34, Yazarlık 21, Fiziksel 4; toplam **59**.
