@@ -194,3 +194,10 @@ AI Debate Hub, AI Kodlama Tarayıcısı ve AI Yazar Stüdyosu aynı kullanıcı 
 - 03.07.2026 tarihli üç mesajlık Gemini sohbeti, lens/balık gözü efektli etkileşimli poster duvarı ve bunun mobil sürüme uyarlanması fikrini anlatır.
 - Poster katalogu ve TMDB tematik yakınlığı olsa da sohbet bunu CineTrack'in bir ekranı/özelliği olarak tanımlamaz. Bu yüzden `Uygulama/web-uygulama-gelistirme` altında bağımsız konsept olarak kalır; Cinethos'a birleştirilmez.
 - Benzer şekilde PDF→EPUB dönüştürücü ile Cinethos ortak “web app” kategorisinde olsa da birbirinden farklı ürün amaçlarıdır.
+
+
+### Cinethos ile karışan genel arşiv otomasyonu sohbeti
+
+- ChatGPT `Otomasyonları Hatırlama`, 21.12.2026, conversation ID `6b298c02-3c00-83eb-a975-b456cc00063a`.
+- Ham kullanıcı mesajı, Gemini ve ChatGPT otomasyonlarıyla ilgili geçmişi sorar; ardından sohbetleri merkezi Project-Laboratory GitHub deposuna proje halinde aktararak mevcut kaynaklarla paralel kontrol etme talebine döner. Devamı ChatGPT Projeler alanı ve dışa aktarım yöntemini sorgular.
+- Bu içerik Cinethos ürün işlevi/kararı değildir. Merkezi arşiv/otomasyon çapraz bağlamında tutulur; Cinethos doğrudan kaynak sayımına eklenmez.
