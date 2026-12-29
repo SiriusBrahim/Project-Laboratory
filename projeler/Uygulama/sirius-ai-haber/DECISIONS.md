@@ -1,25 +1,40 @@
-# Sirius AI Haber Uygulaması - Kararlar
+# Sirius AI Haber Uygulaması — Kararlar ve Karar Sınırları
 
-## Doğrulanmış kararlar
+## Kaynaklarda açıkça görülen kullanıcı hedefleri
 
-- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
-- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
+- Türkiye haber akışını RSS kaynakları üzerinden toplamak.
+- Haber toplama, işleme ve benzer haberleri gruplama altyapısını geliştirmek.
+- Android uygulamasında AI haber analizi sunmak.
+- Uygulamaya maddi destek/ödeme seçeneği ekleme yollarını araştırmak.
+- Reklamlı müzik ve AI sesli haber bülteni içeren dinamik ses/radyo özelliğini değerlendirmek.
 
-## Belirtilmemiş / Açık soru
+## 28.05.2026 — Radyo özelliği için kullanıcı tarafından verilen başlangıç planı
 
-- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
-- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.
+Kullanıcı, kod uygulaması istemediğini ve o aşamada yalnızca iş planı hazırladığını açıkça belirtti. Verdiği dört fazlı taslak:
+1. Müzik/reklam/AI haber varlıkları için veri tablosu, Storage ve playlist endpoint'i.
+2. Uygulama içi player, URL üzerinden sıralı/karışık çalma ve arka plan oynatma.
+3. Reklam araya ekleme algoritması, dinlenme/tamamlama analitiği ve web tabanlı CMS.
+4. AI TTS haber bülteni üretimi, streaming performans/stres testi ve canlıya çıkış.
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+Bu dört faz, kullanıcının geliştirilmesini istediği başlangıç planıdır; seçilmiş teknik mimari veya tamamlanmış uygulama kararı değildir.
 
-- Ham sohbet kaynakları: Gemini `10`, ChatGPT `4`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+## Asistan önerileri — kullanıcı tarafından onaylandığı doğrulanmamış
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+- Gerçek canlı radyo yerine ilk sürümde dinamik sesli akış (cihaz tarafında playlist oynatma) ile başlamak.
+- Firebase/AWS yerine mevcut Supabase Storage/PostgreSQL/Edge Function altyapısını değerlendirmek.
+- Android tarafında Media3 ExoPlayer ve MediaSessionService kullanmak.
+- Yayın modelini, lisansları, RTÜK/KVKK ve müzik teliflerini kodlamadan önce incelemek.
+- İlk taslağı dört haftadan sekiz fazlı/8–10 haftalık yol haritasına genişletmek.
 
-- Dış kaynak dosyası sayısı: **40**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Bunlar konuşmada verilmiş teknik/ürün tavsiyeleridir. Kullanıcı tarafından ayrıca onaylandıkları veya uygulandıkları kanıtlanmadığından kesin karar olarak işaretlenmez.
+
+## Henüz kararlaştırılmayanlar
+
+- Ürünün gerçek zamanlı radyo mı, dinamik sesli akış mı, kişiselleştirilmiş audio feed mi olacağı.
+- Ses depolama sağlayıcısı, endpoint sözleşmesi ve playlist üretim kuralları.
+- Android player/background service tasarımı.
+- Reklam sıklığı, frekans sınırı, ölçüm ve raporlama tanımları.
+- CMS yetkilendirmesi ve içerik yayınlama akışı.
+- TTS sağlayıcısı, ses kimliği, haber seçimi ve bülten zamanlaması.
+- Telif/lisans, yayın mevzuatı, KVKK, maliyet ve gelir modeli.
+- Test kapsamı ve canlıya çıkış kabul kriterleri.
