@@ -1,37 +1,40 @@
-# Sirius AI Haber Uygulaması - Ayrıntılı Kaynak Sentezi
+# Sirius AI Haber — Ayrıntılı Kaynak Sentezi
 
 ## Kaynak kapsamı
 
-- Bu sentezin kaynağı: 10 ham sohbet dosyası.
-- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
+- Doğrudan ürün kaynakları: **14 sohbet / 500 mesaj**.
+- Gemini: 10 sohbet / 334 mesaj.
+- ChatGPT: 4 sohbet / 166 mesaj.
+- 06.04.2026 SIRIUSAI logo değerlendirmesi 1 sohbet / 6 mesajdır; uygulamaya açık bağ kurulmadığı için marka bağlamı adayı olarak ayrıca tutulur.
 
-## Kaynaklanan kullanıcı taleplerinden örnekler
+## Ürünün ilk tanımı
 
-- Türkiyedeki tüm haber akışını çeken bir uygulama yapmayı düşünüyorum. Sanırım RSS ile bu mümkün olur
-- bir uygulama yapıyorum. benim için TRT Haber, AA, Hürriyet gibi kurumların RSS linklerini bir liste olarak tutacağız. bu türkiyedeki haber kurumlarının rss linklerini paylaşır mısın
-- Proje İş Planı adlı Gemini Canvas oluşturuldu
-- faz 1 planını uygulayarak kod yazmaya başlar mısın
-- uygulamayı çalıştırdığımda resimdeki uyarıyı veriyor? sorun çözebilir misin?
-- -- 1. Index (performans için kritik) CREATE INDEX IF NOT EXISTS idx_story_clusters_last_updated ON story_clusters(last_updated DESC); -- 2. Lock tablosu (eğer yoksa) CREATE TABLE IF NOT EXISTS process_locks ( lock_key TEXT PRIMARY KEY, lock_id UUID NOT NULL, acquired_at TIMESTAMPTZ NOT NULL, expires_at TIMESTAMPTZ NOT NULL ); CREATE INDEX idx_process_locks_expires ON process_locks(expires_at); yukarıdaki kodu sql editörde çalıştırınca aşağıdaki hata verdi çözümü ne? Error running SQL query Faile
-- Database Operations Fix adlı Gemini Canvas oluşturuldu
-- Database Operations adlı Gemini Canvas oluşturuldu
-- mobil uygulamama maddi destek vermek isteyenleri google playde paketler almaya nasıl yönlendirebilirim?
-- Kurguladığım haber uygulaması için şöyle bir fikrim var. Radyo gibi reklamlı müzik çalma özelliği ekleyebilir miyiz? Reklam veya müzikler için sürekli uygulama güncellemesi yapmak zorunda kalmamalıyız.
+16.04.2026 tarihli 191 mesajlık Gemini sohbetinde kullanıcı Türkiye haberlerini RSS ile toplama, haberleri sosyal medya benzeri kart akışında gösterme ve özetleme fikrini geliştirdi. İlk fikirde AI tabanlı dedektif/olay analizi modülü de bulunuyordu. Bu, başlangıç vizyonudur; daha sonraki sadeleştirme kararıyla aynı güncel kapsamda tutulmamalıdır.
 
-## Belirsizlikler
+17.04.2026 tarihli 13 mesajlık sohbet RSS kaynaklarını listeleme ve feedparser ile başlık/link/özet verisini çekme konularını ele alır.
 
-- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
-- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+## Kapsam sadeleştirme ve bulut mimarisi
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+21.04.2026 tarihli ana sohbet içinde kullanıcı, mobil uygulamayı yalnızca haber akışı gösteren sade bir uygulama haline getirmek, dedektif ve diğer ikincil özellikleri kaldırmak, fakat küme mantığını korumak istediğini açıkça belirtti.
 
-- Dış kaynak dosyası sayısı: **40**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Önce haberlerin yerel cihazda çalışması konuşuldu. Ardından her kurulumun ortak ücretsiz bulut veritabanını beslemesi ve aynı havuzdaki haberleri okuması fikri geliştirildi; kullanıcı bu planı onayladı. Kullanıcı ayrıca geçmiş haberleri görüntülemek için bulut arşivinin korunmasını istedi. Dolayısıyla ürün sınırı yalnızca tamamen çevrimdışı/yerel bir okuyucu değil; cihaz cache'i ile ortak bulut haber havuzunun birlikte çalıştığı yapıdır.
 
-## Güncel Harici Kaynak Durumu
+## Kümeleme ve veri işleme
 
-- Doğrulanmış harici kaynak sayısı: 40.
-- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
-- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.
+Nisan sonu–Mayıs ortası kaynakları Supabase/PostgreSQL veri katmanı, RSS kaynaklarının toplanması, haberlerin normalize edilmesi, duplicate kontrolü ve story cluster üretimi üzerinde yoğunlaşır. Mayıs 9–13 sohbetlerinde semantic key, entity/title benzerliği, zaman etkisi, lock, batch, retry ve dead-letter queue gibi ayrıntılar tartışılır.
+
+13.05.2026 tarihinde kullanıcı, kota tüketmemek için o aşamadaki kümeleme kodunun yapay zekâ API çağrısı kullanmamasını istedi. Bu karar, deterministic/kurallı benzerlik yaklaşımını o an için tercih ettiğini gösterir; gelecekteki tüm haber özeti veya AI alanları için genel ve kalıcı yasak olarak yorumlanmamalıdır.
+
+## Android istemci ve ek ürün fikirleri
+
+- 15–20.05 kaynakları Kotlin/Jetpack Compose Android istemcisi, Supabase/PostgREST, Room cache, DataStore, WorkManager ve haber detayındaki AI analiz kartı gibi alanları kullanıcı tarafından raporlanan uygulama mimarisi olarak tarif eder. Bunlar güncel build'in bağımsız doğrulaması değildir.
+- Google Play üzerinden destek/ödeme yaklaşımı ile Instagram/Facebook gibi senkron sosyal hesaplara otomatik haber gönderme fikirleri araştırılmıştır.
+- 28.05.2026 tarihli iki kaynak, radyo/müzik ve reklamlı yayın fikrini uygulamaya sonradan içerik ekleyerek, uygulama güncellemesine ihtiyaç duymadan yönetme yönünde planlar. Bu işlev tamamlanmış sayılmaz.
+
+## Kaynak sınırı ve marka bağı
+
+2026-04-06 tarihli ChatGPT logo değerlendirmesi genel SIRIUSAI kelime markalı bir logo tasarımını ele alır. Sohbet haber uygulamasının adını, amacını veya logonun kesin kullanıldığı ürünü belirtmez. Bu nedenle ortak marka bağlamı olarak listelenir; doğrudan haber uygulaması kararı veya onaylı logo kanıtı kabul edilmez.
+
+## Kanıt sınırı
+
+Ham sohbetler geçmiş geliştirme isteklerini, kod önerilerini ve kullanıcının o tarihteki test sonuçlarını belgeler. Bunlar güncel Supabase, Android build, Play Store yayını, canlı haber toplayıcı veya clustering davranışını otomatik olarak kanıtlamaz. Güncel durum için son kaynak kodu, veritabanı yapısı ve test/log kanıtları gerekir.
