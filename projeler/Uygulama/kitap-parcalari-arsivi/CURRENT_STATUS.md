@@ -8,7 +8,7 @@
 - CineTrack'e uyarlanabilecek film ilişki haritasının ayrı bir çalışma kolu.
 
 ## Kaynak sayısı
-3 sohbet (Gemini 1, ChatGPT 2), tümü 2026-10-23.
+2 sohbet / 10 mesaj (Gemini 1/2 mesaj; ChatGPT 1/8 mesaj), tümü 2026-10-23.
 
 ## Doğrulanmamış
 PDF'lerin gerçekten işlendiği, dosya sayısının 1.000 olduğu, OCR/embedding/LLM hattı, kod, build, veri tabanı ve test durumu bağımsız doğrulanmamıştır.
