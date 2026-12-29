@@ -1,19 +1,18 @@
-# Ayna Hikâyesi — Gemini + ChatGPT Kaynak Referansı
+# Ayna Hikâyesi / Tanrı ile Diyalog — Gemini + ChatGPT Kaynak Referansı
 
-- Kaynak: `tum_projeler_tam_export.zip` → `projeler/Yazarlık/ayna-hikayesi/`.
-- Toplam **6 sohbet / 23 mesaj**: Gemini 1, ChatGPT 5.
-- Tarih aralığı: 2024-06-30 – 2026-11-29.
-- Ham metinler bu commit'e kopyalanmadı; dosya adları ZIP'teki `ham_sohbetler/` içinden kaydedildi.
+- Kaynak arşivi: tum_projeler_tam_export.zip.
+- Toplam 6 benzersiz sohbet / 23 mesaj.
+- Gemini: 1 sohbet / 2 mesaj.
+- ChatGPT: 5 sohbet / 21 mesaj.
 
-## Kaynak dosyaları
-- `chatgpt_2024-06-30_matrix-simulasyonu-ipuclar.md`
-- `chatgpt_2025-06-04_ozgurluk-ve-sorumluluk.md`
-- `chatgpt_2025-06-04_tanr-ile-diyalog.md`
-- `chatgpt_2026-03-09_ayna-hikayesi.md`
-- `2026-03-09_adam-tanri-senin.md` (Gemini)
-- `chatgpt_2026-11-29_kuranda-yarat-l-s-evreleri.md`
+## Gemini kaynağı
+- 2026-03-09_adam-tanri-senin.md — 2 mesaj; 2025 Tanrı ile Diyalog sahnesinin 2026 Ayna taslak evrenindeki devamı.
 
-## Kaynak kapsamı ve kanon ayrımı
-- Çekirdek taslak: bulutların üzerinde dev bir aynanın karşısında hafızasız uyanan adam ve aynadaki Tanrı/Yaratıcı ile diyalog.
-- Diğer kayıtlar Matrix simülasyonunu fark etme, özgürlük/sorumluluk ve Kur'an'daki yaratılış evrelerinin değerlendirilmesini içerir.
-- Kullanıcı bu sohbetleri aynı yazarlık fikri altında gruplamıştır; bu, bütün tartışma başlıklarının tek hikâyenin kesin olay örgüsü veya kanonu olduğunu kanıtlamaz.
+## ChatGPT kaynakları
+- 2024-06-30 chatgpt_2024-06-30_matrix-simulasyonu-ipuclar.md.
+- 2025-06-04 chatgpt_2025-06-04_tanr-ile-diyalog.md.
+- 2025-06-04 chatgpt_2025-06-04_ozgurluk-ve-sorumluluk.md.
+- 2026-03-09 chatgpt_2026-03-09_ayna-hikayesi.md.
+- 2026-11-29 chatgpt_2026-11-29_kuranda-yarat-l-s-evreleri.md.
+
+Tanrı ile Diyalog eski çalışma adı/erken sahne taslağı olarak Ayna Hikâyesi altında birleştirilmiştir. Özgürlük ve Sorumluluk, Matrix simülasyonu ve Kuranda Yaratılış Evreleri kaynakları tematik/araştırma bağlamıdır; kullanıcı onayı olmadan kesin olay örgüsü sayılmaz.

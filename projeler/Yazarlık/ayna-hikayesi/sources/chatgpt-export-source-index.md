@@ -1,5 +1,11 @@
-# Ayna Hikâyesi — ChatGPT Dışa Aktarım Kaynakları
+# Ayna Hikâyesi / Tanrı ile Diyalog — ChatGPT Dışa Aktarım Kaynakları
 
-- 2026-03-09 — Ayna Hikayesi — `69ae3b41-2f38-832b-b72a-3b69b57fcb75`
+| Tarih | Sohbet | Conversation ID | Mesaj | Kaynak durumu |
+|---|---|---|---:|---|
+| 2024-06-30 | Matrix Simülasyonu İpuçları | 9a69a869-f21d-4e94-9c2b-adb600905bb6 | 2 | Tematik/araştırma |
+| 2025-06-04 | Tanrı ile Diyalog | 68402186-f284-8011-aab6-d8b01ba1e20c | 8 | Ana hikâye çekirdeği / erken çalışma adı |
+| 2025-06-04 | Özgürlük ve Sorumluluk | 68404f19-24e8-8011-a377-4a5e5476a07c | 4 | Tematik çapraz kaynak; kesin kanon değil |
+| 2026-03-09 | Ayna Hikayesi | 69ae3b41-2f38-832b-b72a-3b69b57fcb75 | 2 | Ana hikâye taslağı |
+| 2026-11-29 | Kuranda Yaratılış Evreleri | 6b0ca987-8440-83eb-b96f-8b5f7ffaf063 | 5 | Araştırma/tematik bağlam; kesin kanon değil |
 
-Tam mesaj metinleri orijinal `conversations-000.json` ve `conversations-001.json` dosyalarında korunur. Bu dosya kaynak envanteridir; tam transkript değildir. Görsel/ses/video ekleri burada yeniden üretilmez.
+Toplam 5 ChatGPT sohbeti / 21 mesaj. Ham mesaj gövdeleri orijinal conversations-000.json ve conversations-001.json dosyalarındadır; bu indeks tam transkript değildir. Görsel ekler dışa aktarımda ayrıca incelenmelidir.

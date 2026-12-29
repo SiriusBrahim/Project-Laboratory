@@ -1,17 +1,16 @@
-# Ayna Hikâyesi — Kararlar ve kaynak ayrımı
+# Ayna Hikâyesi / Tanrı ile Diyalog — Kararlar ve Kaynak Ayrımı
 
-## Kullanıcı tarafından açıkça belirtilenler
+## Kullanıcının açıkça belirttiği çekirdek
+- Bulutların üzerinde dev bir aynanın karşısında uyanan, önceki durumunu hatırlamayan bir adam.
+- Aynadaki yansıma adama benzer ama farklıdır; yansımanın Tanrı/Allah/Yaratıcı olduğu anlaşılır.
+- Hikâye, adam ile Tanrı arasındaki diyaloglarla gelişebilir; melekler ve şeytan olası karakterler olarak gündeme getirilmiştir.
 
-- Mevcut ham kaynakta bulutlar üstündeki aynada uyanan adam ve aynadaki Tanrı ile konuşma fikri vardır. Kullanıcı dört sohbeti bu yazarlık fikri altında toplamayı istedi; diğer fikirlerin olay örgüsüne dahil edildiği henüz doğrulanmamıştır.
+## Proje birleştirme kararı — 29.12.2026 kaynak denetimi
+2025-06-04 Tanrı ile Diyalog ve 2026-03-09 Ayna Hikâyesi sohbetleri aynı temel kurgusal karşılaşmayı tarif eder. Tanrı ile Diyalog, Ayna Hikâyesi'nin önceki anlatım/çalışma adı ve kaynak başlangıcı olarak kanonik kök projeye alındı. Eski Tanrı ile Diyalog belge seti tarihsel kopya olarak birlesik_kaynaklar/onceki-tanri-ile-diyalog altında korundu; ayrı proje olarak sayılmaz.
 
-## Açık kalanlar
+## Tematik kaynaklar — kesin kanon değil
+- Özgürlük ve Sorumluluk sohbeti, felsefi temalar açısından bağlıdır; aynı eserin parçası olduğu doğrulanmamıştır.
+- Matrix simülasyonu ve Kuranda Yaratılış Evreleri sohbetleri araştırma/tema bağlamıdır; olay örgüsü kararı değildir.
 
-- Dosyaların aynı klasörde arşivlenmesi, her ayrıntının tek bir kanona/ürüne ait olduğunu kanıtlamaz.
-- Asistan yanıtları kullanıcı kararı veya bağımsız doğrulanmış gerçek sayılmaz.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Öneri / karar ayrımı
+Asistanın yazdığı Tanrı cevapları, özgürlük, sevgi, adalet veya acı üzerine tartışmalı retorik taslaklardır. Bunlar kullanıcı tarafından benimsenmiş kesin teolojik hüküm değildir.

@@ -1,23 +1,14 @@
-# Ayna Hikâyesi — Proje Geçmişi
+# Ayna Hikâyesi / Tanrı ile Diyalog — Proje Geçmişi
 
-## Kaynak sohbet kronolojisi
+## Kaynak kronolojisi
+- 2024-06-30 — ChatGPT: Matrix Simülasyonu İpuçları (2 mesaj). Simülasyon fikri üzerine genel soru; tematik araştırma bağlamı.
+- 2025-06-04 — ChatGPT: Tanrı ile Diyalog (8 mesaj). Bulutlar üzerindeki dev aynada Tanrı/Yaratıcı ile karşılaşma kurgusu ve varoluşsal sorular. Bu, hikâyenin kaydedilmiş ilk diyalog taslağıdır.
+- 2025-06-04 — ChatGPT: Özgürlük ve Sorumluluk (4 mesaj). Özgür irade, müdahale, sorumluluk ve Kabil-Habil itirazları üzerine tematik çapraz metin; kanon olduğu kesin değil.
+- 2026-03-09 — ChatGPT: Ayna Hikayesi (2 mesaj). Aynı ayna/Tanrı sahnesi, açık hikâye taslağı olarak yeniden ifade edildi.
+- 2026-03-09 — Gemini: 2026-03-09_adam-tanri-senin.md (2 mesaj). Aynadaki Tanrı ile diyalog, melekler ve şeytan ihtimali üzerine devam taslağı.
+- 2026-11-29 — ChatGPT: Kuranda Yaratılış Evreleri (5 mesaj). Yaratılış evrelerine ilişkin araştırma/değerlendirme; kesin hikâye kanonu değildir.
 
-- 2024-06-30 [ChatGPT] `chatgpt_2024-06-30_matrix-simulasyonu-ipuclar.md` — 2 mesaj — Matrix benzeri bir simülasyonda bulunma olasılığının nasıl fark edilebileceği soruldu.
-- 2025-06-04 [ChatGPT] `chatgpt_2025-06-04_tanr-ile-diyalog.md` — 8 mesaj — Aynadaki Tanrı/Yaratıcı diyaloğu üzerine hikâye yanıtı taslağı.
-- 2025-06-04 [ChatGPT] `chatgpt_2025-06-04_ozgurluk-ve-sorumluluk.md` — 4 mesaj — İki özgürlük/sorumluluk metnini birleştirme ve kısaltma talebi.
-- 2026-03-09 [ChatGPT] `chatgpt_2026-03-09_ayna-hikayesi.md` — 2 mesaj — Bir hikaye taslağı bu. Adam, kendini bulutların üzerinde bir dev ayna karşısında aynadaki yansıyan silüetine bakarken bulur. (Öncesini hatırlamaz, o ana nasıl geldiğini vs. Sanki hayata İlk kez gözlerini o ayna karşısında açmış gibidir). Ke
-- 2026-03-09 [Gemini] `2026-03-09_adam-tanri-senin.md` — 2 mesaj — Bir hikaye taslağı bu. Adam, kendini bulutların üzerinde bir dev ayna karşısında aynadaki yansıyan silüetine bakarken bulur. (Öncesini hatırlamaz, o ana nasıl geldiğini vs. Sanki hayata İlk kez gözlerini o ayna karşısında açmış gibidir). Ke
-- 2026-11-29 [ChatGPT] `chatgpt_2026-11-29_kuranda-yarat-l-s-evreleri.md` — 5 mesaj — Kullanıcı, Kur’an’daki altı gün/evre anlatısını kozmoloji ve Dünya tarihine eşleyen altı aşamalı taslağın değerlendirilmesini istedi.
+Toplam: 6 benzersiz sohbet / 23 mesaj (ChatGPT 5 / 21 mesaj, Gemini 1 / 2 mesaj).
 
-Toplam: Gemini 1, ChatGPT 5; 6 sohbet / 23 mesaj.
-
-## Kaynak sınırı
-
-Tarih, kaynak ve mesaj sayıları ham dosya frontmatter’ından alınmıştır; sohbetlerdeki fikir veya asistan yanıtları bağımsız olarak doğrulanmış sayılmaz.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Klasör geçmişi
+2025 Tanrı ile Diyalog belgesi daha önce ayrı bir Yazarlık/tanri-ile-diyalog kök projesi olarak tutuluyordu. Ham kaynakların aynı temel ayna karşılaşmasını tarif ettiği doğrulandığı için bu proje Ayna Hikâyesi altında birleştirildi. Eski sekiz belge `birlesik_kaynaklar/onceki-tanri-ile-diyalog/` konumunda tarihsel kopya olarak korunur; kaynak transkriptleri GitHub'a kopyalanmadı.
