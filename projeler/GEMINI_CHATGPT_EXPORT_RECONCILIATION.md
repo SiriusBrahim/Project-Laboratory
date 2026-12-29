@@ -112,3 +112,8 @@ Bu denetim proje kök sayılarını değiştirmez: 36 Uygulama, 21 Yazarlık, 4 
 - Sınır kararı: Outlook veri edinme/ön işleme hattıdır; Kitap Parçaları Arşivi PDF'lerin katalog ve semantik keşif ürünüdür. Outlook arşivi ikincisine kaynak sağlayabilir ancak otomatik entegrasyon kanıtlanmamıştır. PDF–EPUB ise dönüştürme çıktısı farklı olduğu için ayrı kalır.
 
 Kanonik proje sayısı değişmez: **36 Uygulama, 21 Yazarlık, 4 Fiziksel; toplam 61**.
+
+
+### Kitap Parçaları Arşivi — duplicate ChatGPT source ID correction
+
+Önceki proje kaynak indeksinde 23.10.2026 ChatGPT kaydı hem `6adbcbee-3564-83ed-b981-e7223a50cb79` conversation ID hem de `chatgpt_2026-10-23_uygulama-plan.md` dosya adıyla iki satırda sayılmıştı. Ham JSON'da tek 8 mesajlık conversation kaydı bulunduğundan düzeltilmiş kapsam 2 benzersiz sohbet / 10 mesajdır (Gemini 1/2, ChatGPT 1/8). Merkezi ChatGPT source manifestindeki tek UUID ataması değişmez.
