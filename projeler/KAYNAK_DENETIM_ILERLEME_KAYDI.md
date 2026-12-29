@@ -54,7 +54,17 @@
 
 Bu grupta yeni proje kökü açılmadı ve mevcut kaynak sayımları değiştirilmedi. At Yarışı eklerinin içerikleri doğrulanamadığı için dosya içeriği veya veri şeması hakkında çıkarım yapılmadı.
 
+### 2026-12-30 — Fiziksel proje kaynak denetimi: Havuzlu Kafe / Doğal Kafe
+
+- `projeler/Fiziksel/dogal-kafe-bahce-lezzet/` kanonik klasörü ve sekiz temel belge kontrol edildi.
+- README ve ChatGPT kaynak indeksi 1 Gemini + 4 ChatGPT sohbetini (toplam 5) gösteriyor; dört ChatGPT kaydı kaynak JSON'daki başlık ve ID'lerle eşleşiyor.
+- Mayıs 2026'daki 1 dönüm havuzlu kafe, asimetrik parsel konteyner kafe ve ayrıntılı “Doğal Kafe - Bahçe & Lezzet” brief'i aynı proje ailesinin farklı iterasyonları olarak tutuldu.
+- 23.09.2026 tarihli “Kafe Tasarımı” ayrı bir görsel düzenleme turu olarak indekste mevcut. 40×26 m dikdörtgen tanımı ile Mayıs ayındaki 40×26×11×19 m asimetrik parselin aynı saha olduğu varsayılmadı.
+- Tespit edilen belge tutarsızlığı: `sources/DETAILED_SOURCE_SYNTHESIS.md` yalnızca tek ham sohbetten söz ediyor ve eski genel ifade dört ChatGPT kaynağını kapsamıyordu. Dosya, dört ChatGPT kaynağını ID ve kapsamlarıyla açıklayacak şekilde tamamlandı.
+- Diğer temel belgelerde kaynak sayısı ve kaynak sınırı zaten tutarlıydı; bu nedenle README, kararlar, durum, geçmiş, sonraki adımlar ve zaman çizelgesi gereksiz yere değiştirilmedi.
+- Yedi görsel pointer'ının erişim durumu indeks üzerinden korundu. Pointer'lar gerçek dosya varlığı olarak sunulmadı; GitHub'a ham JSON veya görsel binary yüklenmedi.
+- Yeni proje açılmadı; fiziksel proje sayısı ve toplam envanter değiştirilmedi.
+
 ## Açık kontroller — sonraki tur
-- Uygulama dışa aktarımındaki henüz ayrıntılı sınır kontrolü yapılmamış oyun/araç sohbetlerini taramaya devam et.
-- Fiziksel proje ailesindeki kafe/havuz ve konteyner kafe sohbetlerinin doğru kanonik klasör ve kaynak indekslerine dağıtıldığını kontrol et.
-- Yeni kaynak bulunduğunda mevcut sayımlarla karşılaştır; aynı sohbeti veya eki ikinci kez sayma.
+- Fiziksel proje ailesindeki diğer kaynakların (Antarktika Keşif Karakolu, Katlanabilir Buggy, Soma-Pentomino) ChatGPT/Gemini kaynak sınırlarını ve indeks tutarlılığını denetle.
+- Sonrasında uygulama dışa aktarımında henüz incelenmemiş sohbet başlıklarına dön; mevcut kaynak sayımlarını yalnızca yeni kanıtla değiştir.
