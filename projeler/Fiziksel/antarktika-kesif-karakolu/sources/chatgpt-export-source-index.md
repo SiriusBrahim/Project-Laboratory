@@ -1,19 +1,14 @@
-# Kaynak İndeksi
+# ChatGPT Kaynak İndeksi
 
-| Tarih | Kaynak | Arşiv dosyası | Mesaj | İçerik |
-|---|---|---|---:|---|
-| 2026-01-08 | ChatGPT | `ham_sohbetler/chatgpt_2026-01-08_antarktika-arac-tasar-m.md` | 17 | AKK tasarımı, mürettebat ve ön fizibilite. |
-| 2026-01-08 | Gemini | `ham_sohbetler/2026-01-08_arac-enerji-antarktika.md` | 6 | AKK sistemi, ölçek ve stres senaryoları. |<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+| Tarih | Sohbet başlığı | Conversation ID | Arşiv dosyası | Mesaj | İçerik |
+|---|---|---|---|---:|---|
+| 2026-01-08 | Antarktika Araç Tasarımı | `695fc116-6ea0-8326-a4d6-e2f3accbf545` | `ham_sohbetler/chatgpt_2026-01-08_antarktika-arac-tasar-m.md` | 17 (9 kullanıcı, 8 asistan) | AKK tasarımı, mürettebat, ölçüler ve ön fizibilite/stres senaryoları. |
+
+Gemini kaynağı ayrı olarak `gemini-chatgpt-export-reference.md` içinde kayıtlıdır; bu indeks yalnızca ChatGPT dışa aktarımını listeler.
 
 ## Dış Kaynak Güncellemesi (2026-12-26)
 
 - Dış kaynak dosyası sayısı: **0**.
 - Kaynaklar: `sources/external_sources/` altında tutulur.
 - Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
-
-## Harici Kaynak Özeti
-
-- Harici kaynak klasörü: `external_sources/`
-- Harici kaynak sayısı: 0
-- Ayrıntılı dosya yolu ve hash listesi: `EXTERNAL_SOURCES.md`
+- Ham sohbet JSON/ZIP dosyaları bu depoya yüklenmez.
