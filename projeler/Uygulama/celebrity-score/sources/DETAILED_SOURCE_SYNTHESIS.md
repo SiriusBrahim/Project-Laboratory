@@ -1,30 +1,29 @@
-# PublicPulse / Telefon Karşılaştırma Uygulaması / Ünlü Popülerlik Puanlama Uygulaması - Ayrıntılı Kaynak Sentezi
+# Celebrity Score / Public Pulse — Ayrıntılı Kaynak Sentezi
 
-## Kaynak kapsamı
+## Doğrudan kaynak kapsamı
+- **3 sohbet:** 2 Gemini + 1 ChatGPT.
+- 11.10.2026 — Gemini — 2026-10-11_skor-kullanici-sosyal.md: ünlülerin sevilirlik/popülerlik algısını ölçme fikri.
+- 17.10.2026 — Gemini — 2026-10-17_main-public-pulse.md: PublicPulse uygulamasına ilişkin kodlama tavsiyesini uygulanabilir görevlere dönüştürme ve ürün/arayüz konuşmaları. Aynı transkriptte CineTrack konuları da bulunur; bunlar ayrı ürün bağlamı olarak işaretlenmiştir.
+- 11.10.2026 — ChatGPT — **Skorlama Tavsiyeleri**, conversation ID 6acbbb95-9b38-83eb-96d1-5cc33cb14d2e: 8 mesaj düğümü (2 kullanıcı, 6 asistan), conversations-001.json içinde doğrulandı.
 
-- Bu sentezin kaynağı: 3 ham sohbet dosyası.
-- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
+## Kullanıcı tarafından belirtilen ürün yönü
+Black Mirror'ın *Nosedive* bölümünden esinlenen; ilk aşamada Türkiye'deki ünlüleri (oyuncu, şarkıcı, sporcu, fenomen) ele alan, ileride Public Pulse ile daha geniş gündem/topluluk özelliklerine açılabilecek sosyal eğlence platformu. Temel ilke, tek bir “insan değeri” puanı üretmek yerine kamu algısının farklı boyutlarını ve ölçüm belirsizliğini şeffaf göstermektir.
 
-## Kaynaklanan kullanıcı taleplerinden örnekler
+Kullanıcının sunduğu taslakta:
+- Sevilirlik %30, popülerlik %25, saygınlık %20, gündem etkisi %20 ağırlıkları;
+- Tartışmalılık/kutuplaşma için ayrı gösterge ve ceza tartışması; Momentum için trend göstergesi;
+- kategori bazlı normalizasyon, 1–5 yıldız oylama ve tanıma düzeyi sorusu;
+- sosyal medya büyüme/etkileşim, Google Trends, Wikipedia, haber, müzik/video ve gişe verileri gibi kaynak adayları;
+- Bayesçi ortalama/Wilson, zaman ağırlığı/decay, güven düzeyi, manipülasyon önlemleri;
+- itiraz/düzeltme, KVKK ve kişilik hakları gibi etik/hukuki ilkeler bulunur.
+Bunlar kullanıcı taslağındaki hedef ve adaylardır; uygulanmış özellik veya doğrulanmış veri bağlantısı değildir.
 
-- bu sohbette sana; başka bir yapay zekadan aldığım kodlama tavsiyesini mümkün olduğunca kısaltıp kodlayıcı yapay zekanın anlayabileceği şekilde bana geri verir misin? yapay zeka doğrudan verilen komutu uygulamaya geçsin analiz etme ve tarama ile uğraşmasına gerek kalmadan doğrudan verilen görevleri yerine getirsin
-- Bir uygulama fikrim var. Daha doğrusu web uggulaması da olabilir. Telefon özellikleri bakımından kıyaslandığı uygulama olacak. Ama benimkini benzerlerinden ayıran özellik şu olacak. Diyelimki bir telefon seçtiğinde benzer özellikte telefonlar da sıralanabilecek. Ayrıca fiyat gösterimi de yapacağım için insanlar benzer özelliklere sahip telefonları daha ucuza bulabilecek.
-- blackmirror dan etkilenerek şöyle bir uygulama fikri geldi: ünlüleri puanlayan sevilirliğini popülerliğini puanlayan bir uygulama düşünüyorum. ama tam olarak neye göre skorlama yapacağımı bulamadım. bana skorlama için tavsiyelerde bulunur musun?
+## Asistan yanıtlarından ayrıştırılan öneriler
+ChatGPT, ilk ağırlıkların toplamının %95 olmasını ve kutuplaşmanın bağımsız gösterge olarak tanımlanırken bileşik skordan ceza olarak çıkarılmasını tutarsızlık olarak işaretledi. MVP'de genel bileşik puan yerine sevilirlik, popülerlik ve kutuplaşmayı ayrı göstermeyi; zaman pencerelerinin çakışmasını önlemeyi önerdi. Kullanıcının bu önerileri kabul ettiği veya nihai formül olarak seçtiği kaynakta doğrulanmıyor.
 
-## Belirsizlikler
+## Ayrı tutulması gereken ürünler
+- **Telefon Karşılaştırma:** 10.08.2026 tarihli Gemini sohbeti ayrı Uygulama/telefon-karsilastirma-uygulamasi projesine aittir; Celebrity Score kaynağı değildir.
+- **CineTrack / Cinethos:** 17.10.2026 Gemini transkriptinde PublicPulse ile aynı dosyada görünen film-dizi takip, katalog, proxy ve öneri konuları ayrı ürün bağlamıdır. Aynı transkriptte bulunmaları ürünlerin birleştiğini kanıtlamaz.
 
-- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
-- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
-
-## Güncel Harici Kaynak Durumu
-
-- Doğrulanmış harici kaynak sayısı: 0.
-- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
-- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.
+## Açık kararlar ve doğrulama sınırı
+Nihai skor formülü, MVP boyutları, veri sağlayıcılarının erişim/lisans koşulları, moderasyon/itiraz operasyonu, kullanıcı ağırlığı ve lansman kararı kesinleşmemiştir. Sohbette raporlanan kod gözlemleri güncel kod/build/test kanıtı sayılmaz. Ham Gemini/ChatGPT transkriptleri GitHub'a kopyalanmamıştır; bu belge kaynak sentezidir.
