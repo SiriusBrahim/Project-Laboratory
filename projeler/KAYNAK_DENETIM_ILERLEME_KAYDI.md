@@ -41,8 +41,20 @@
 - Bu turun başında `archive_v2` dalı mevcuttu; merkezi denetim dosyasında 13 bölüm vardı.
 - Bu belge, her turun kontrol edilen kaynaklarını ve kararlarını izlemek için oluşturuldu. Merkezi `ARCHIVE_V2_FINAL_AUDIT.md` ise daha kapsamlı denetim sonuçlarının ana kaydı olmaya devam eder.
 
-## Açık kontroller
-- AI Yazar Stüdyosu'nun ChatGPT kaynak indeksinde Kotlin Android dönüşüm sohbetinin kimlik bazında yer alıp almadığını kontrol et.
-- Element Savaş Oyunu'nun doğrudan kaynak listesinde `Oyun fikri tasarımı` konuşmasının bulunup bulunmadığını kontrol et; varsa sayımları çift saymadan düzelt.
-- Triangle Oyunu ve SEN kaynak indekslerinde ilgili ChatGPT sohbetlerinin tam kaynak kapsamını teyit et.
-- Kalan uygulama sohbetlerini aynı yöntemle taramaya devam et; proje dışı kaynakları da gerekçesiyle kaydet.
+
+### 2026-12-30 — Uygulama kaynak indeksleri ikinci kontrol grubu
+
+| Proje | Kontrol edilen kaynak | Sonuç |
+|---|---|---|
+| Kromatik Sudoku | `Kromatik Sudoku Tasarımı` ve aynı proje için kaynak indeksi | İndeks 4 sohbet / 104 mesaj gösteriyor; 05–06.06.2026, 15.08.2026, 25.09–22.10.2026 ve 06–07.11.2026 kayıtları mevcut. Bu turdaki kaynak kapsamı zaten indeksli. |
+| Mobil Lades | `Mobil Lades Oyunu Tasarımı` | 19.03.2026 tarihli kaynak, 4 mesaj olarak indekslenmiş. |
+| Antik Bilgi Ağı | `Antik Bilgi Ağı Tasarımı` ve `Antik Bilgi Ağı Fikri` | İki sohbet aynı proje altında indekslenmiş; ayrı proje açılmasına gerek yok. |
+| At Yarışı Analiz Programı | Doğrudan ChatGPT kaynak indeksi | 12–14.02.2026 kaydı mevcut; 125 mesaj metadata / 122 indekslenmiş metin mesajı. İki DB eki ve CSV eki yalnızca metadata düzeyinde doğrulanmış; dosya baytları mevcut değil. |
+| Yatırım Araştırma Asistanı | Doğrudan ChatGPT kaynak indeksi | 2 sohbet / 20 mesaj kayıtlı; TradingView Bot Geliştirme aynı birleşik proje ailesinde modül olarak korunuyor. |
+
+Bu grupta yeni proje kökü açılmadı ve mevcut kaynak sayımları değiştirilmedi. At Yarışı eklerinin içerikleri doğrulanamadığı için dosya içeriği veya veri şeması hakkında çıkarım yapılmadı.
+
+## Açık kontroller — sonraki tur
+- Uygulama dışa aktarımındaki henüz ayrıntılı sınır kontrolü yapılmamış oyun/araç sohbetlerini taramaya devam et.
+- Fiziksel proje ailesindeki kafe/havuz ve konteyner kafe sohbetlerinin doğru kanonik klasör ve kaynak indekslerine dağıtıldığını kontrol et.
+- Yeni kaynak bulunduğunda mevcut sayımlarla karşılaştır; aynı sohbeti veya eki ikinci kez sayma.
