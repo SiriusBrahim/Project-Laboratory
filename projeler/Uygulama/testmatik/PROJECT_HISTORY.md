@@ -1,25 +1,17 @@
-# testmatik
+# Testmatik — Proje Geçmişi
 
-## Durum
+## 2026-05-24 — İlk ürün tanımı
 
-- Bu, ham sohbetlerden oluşturulan Uygulama proje kaydıdır.
-- Gemini sohbet sayısı: 0
-- ChatGPT sohbet sayısı: 1
+**Kaynak:** ChatGPT, “Mobil uygulama Testmatik” — Conversation ID `6a1349de-d7f8-83eb-ba21-70d37ff7f428`.
 
-## Belirtilmemiş / Açık Sorular
+Kullanıcı Android sınav hazırlık uygulamasının ilk ürün çekirdeğini tanımladı:
+- Girişte seviye profili oluşturulması.
+- KPSS/LGS gibi sınav türüne veya matematik/Türkçe/edebiyat gibi derse göre soru bankası seçimi.
+- Süre ve soru adedi sınırı bulunmayan deneme/pratik modu.
+- Süre ve soru adedi sınırı bulunan sınav modu.
 
-- Netleştirilmemiş mimari, kapsam ve sonraki adımlar ham kayıtlara göre doğrulanmalıdır.
+Dışa aktarımda 6 mesaj kaydı (1 kullanıcı, 5 asistan) ve toplam 7 mapping düğümü bulunur. Kullanıcı mesajına bağlı `Soru-sınav.txt` eki asistan tarafından hazırlanmış örnek plan/tavsiye metnidir; kullanıcı tarafından onaylanmış karar listesi değildir.
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+## 2026-12-30 — Kaynak-klasör mutabakatı
 
-- Ham sohbet kaynakları: Gemini `0`, ChatGPT `1`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Sohbet başlığı, kimliği ve doğrudan gereksinimler mevcut `Uygulama/testmatik/` klasörüyle eşleşti. Başka projeyle birleştirme veya klasör taşıma gerekmedi. Kaynak sayımı ve düğüm terminolojisi netleştirildi.
