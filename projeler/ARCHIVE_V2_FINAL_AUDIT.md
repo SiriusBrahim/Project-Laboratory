@@ -153,3 +153,14 @@ Bu denetim proje sayısını değiştirmez: Uygulama 34, Yazarlık 21, Fiziksel 
 - Güncel recursive Git tree: **903 kayıt**; kesilme yok.
 - Kategori indeksleri: Uygulama 34/34, Yazarlık 21/21, Fiziksel 4/4. Standart yedi belge setinde eksik: **0/59**.
 - Üç finans projesi kaynak ataması yeniden korunmuştur: Yatırım Araştırma Asistanı 6/31, TradingView Bot 2/20, Algoritmik Ticaret Araştırma Sistemi 1/1.
+
+
+## 18. Kullanıcı kararıyla finans projelerinin birleştirilmesi — 29.12.2026
+
+- **Tek kanonik proje:** `Uygulama/yatirim-arastirma-asistani` — Yatırım Araştırma ve Algoritmik Ticaret Sistemi.
+- Eski TradingView Bot ve Algoritmik Ticaret Araştırma Sistemi kökleri kaldırıldı; dokümanları ana proje altında sırasıyla `modules/tradingview-screener/` ve `modules/algorithmic-trading/` konumlarına taşındı. Kaynak ekleri ve kod/plan belgeleri korundu.
+- Birleşik kaynak: **9 sohbet / 52 mesaj** (Gemini 7/32; ChatGPT 2/20). Kaynak ID'leri tek ana proje kaynak indeksinde yer alır; modül indeksleri detaylı tarihsel iz olarak korunur.
+- Uygulama kökü sayısı **32**, Yazarlık 21, Fiziksel 4; toplam **57**.
+- Recursive tree: beklenen 900 kayıt (903 önceki ağaçtan iki kök dizininin çıkarılması ve 21 dosyanın alt dizinlere taşınması nedeniyle tree kaydı net -3).
+- Ham transkript, ZIP veya dışa aktarım JSON'u GitHub'a eklenmedi.
+- Bu işlem dokümantasyon/ürün taksonomisi birleştirmesidir; kod modüllerinin gerçekten entegre edildiği anlamına gelmez.

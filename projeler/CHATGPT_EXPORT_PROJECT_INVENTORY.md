@@ -17,9 +17,8 @@ Kaynaklar: `conversations-000.json` (100) ve `conversations-001.json` (73), topl
 - **Sirius Enterprise Nexus (SEN)** — `Uygulama/sirius-enterprise-nexus`
 - **Vortex Drift 313** — `Uygulama/vortex-drift-313`
 - **Mobil Testmatik** — `Uygulama/testmatik`
-- **TradingView Bot** — `Uygulama/tradingview-bot`
 - **Mobil Lades Oyunu** — `Uygulama/mobil-lades`
-- **Yatırım Araştırma Asistanı** — `Uygulama/yatirim-arastirma-asistani`
+- **Yatırım Araştırma ve Algoritmik Ticaret Sistemi** — `Uygulama/yatirim-arastirma-asistani` (Yatırım Araştırma Asistanı, TradingView Bot ve Algoritmik Ticaret Araştırma Sistemi 29.12.2026 tarihinde kullanıcı kararıyla tek projede birleştirildi.)
 - **PDF → EPUB Dönüştürücü** — `Uygulama/pdf-epub-donusturucu`
 - **Celebrity Score / Public Pulse** — `Uygulama/celebrity-score`
 - **Onayla Beni / ApproveMe** — `Uygulama/onayla-beni`

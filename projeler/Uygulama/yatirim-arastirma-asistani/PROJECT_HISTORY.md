@@ -1,23 +1,16 @@
-# Yatırım Araştırma Asistanı — Proje Geçmişi
+# Birleşik Proje Geçmişi
 
-## Doğrudan kaynak sohbetleri
+## 2026-03-25 – 2026-04-07 | Yatırım araştırma çekirdeği
+Beş Gemini sohbeti / 29 mesaj ve bir ChatGPT sohbeti / 2 mesaj. BIST odaklı yatırım araştırma ajanı, modüler veri toplama, temel/teknik analiz, puanlama, görselleştirme ve yatırım vadelerine göre raporlama.
 
-| Tarih | Kaynak | Sohbet dosyası | Mesaj | Kayıt |
-|---|---|---|---:|---|
-| 2026-03-25 | Gemini | `2026-03-25_analiz-teknik-sadece.md` | 7 | Yatırım araştırma ajanı ve teknik analiz planı. |
-| 2026-03-25 | Gemini | `2026-03-25_yatirim-arastirma-asistani.md` | 1 | Yatırım Araştırma Asistanı prototip Canvas kaydı. |
-| 2026-03-26 | Gemini | `2026-03-26_modulu-guncellemesi-adli.md` | 2 | Fetcher/modül güncelleme konuşması. |
-| 2026-03-27 | Gemini | `2026-03-27_gelismis-analizor-gorsellestirme.md` | 1 | Analizör ve görselleştirme Canvas kaydı. |
-| 2026-03-27 | Gemini | `2026-03-27_teknik-analiz-sadece.md` | 18 | Analiz modüllerini geliştirme ve yatırım ufukları. |
-| 2026-04-07 | ChatGPT | `chatgpt_2026-04-07_yat-r-m-arast-rma-asistan.md` | 2 | Mevcut yatırım araştırma programı ve asistan katmanı hakkında değerlendirme. |
+## 2026-06-04 | TradingView screener/browser modülü
+Bir Gemini sohbeti / 2 mesaj ve bir ChatGPT sohbeti / 18 mesaj. Doğal dilde tarama komutları, filtre planı, başka AI öneri/kodlarının birleştirilmesi ve tam sürüm iş planı. Önceki bağımsız proje arşivi artık `modules/tradingview-screener/` altında korunur.
 
-**Doğrudan toplam:** 6 sohbet / 31 mesaj (Gemini 5/29; ChatGPT 1/2).
+## 2026-11-15 | Algoritmik strateji araştırma ve risk kapıları
+Bir Gemini sohbeti / 1 mesaj. Kullanıcı ekli altı sayfalık teknik planı uygulanabilir plana dönüştürmek istedi; ancak makalenin kendisi ham ZIP'te yoktur. Gemini yanıtında araştırma/yürütme/denetim ayrımı, strateji keşfi, backtest, stres testi, risk onayı ve paper-trading önerilmiştir. Önceki belge seti `modules/algorithmic-trading/` altında korunur.
 
-## Çapraz bağlam / ayrı kollar
+## 2026-12-29 | Kullanıcı kararıyla tek projede birleştirme
+Kullanıcı üç ticaret projesinin tek proje olarak geliştirilmesine karar verdi. Üç kök, Yatırım Araştırma ve Algoritmik Ticaret Sistemi çatısı altında birleştirildi. Kaynak sahipliği toplamı 9 sohbet / 52 mesajdır; ortak/tekrarlı sohbet ID bulunmadığı önceki ham kaynak denetiminde doğrulanmıştır.
 
-- 2026-03-17 Gemini `birlesik_yapay-zeka-botu__2026-03-17_videodaki-claude-veri.md` — 1 mesaj. Polymarket/Claude tabanlı video botu keşfidir; doğrudan BIST araştırma asistanı gereksinimi değildir. Tarihsel not `birlesik_kaynaklar/yapay-zeka-botu/` altında korunur.
-- 2026-06-04 tarihli TradingView Bot konuşmaları (Gemini 1/2; ChatGPT 1/18) ayrı `Uygulama/tradingview-bot` projesine atanmıştır; bu geçmişte Yatırım Araştırma Asistanı kaynak toplamına dahil edilmişti, şimdi çıkarılmıştır.
-
-## Kaynak sınırı
-
-Arşiv klasörlerinin önceki birleşik adlandırması, ortak kod tabanı veya çalışan entegrasyon kanıtı değildir.
+## Kanıt sınırı
+Bu geçmiş ürün hedefi ve arşiv kararlarını kaydeder. Kod entegrasyonu, çalışan uygulama, veri/broker bağlantısı, test veya canlı performans kanıtı değildir.

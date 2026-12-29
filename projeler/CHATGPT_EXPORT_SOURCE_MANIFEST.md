@@ -575,3 +575,8 @@ PDF ve görsel biçimindeki kaynak eklerin Library'de bulunması GitHub'a yükle
 
 - ChatGPT conversation ID `6a21c418-71e0-8387-9fdd-3600a1b90cab` yalnızca **TradingView Bot / Sirius AI Market Scanner** projesine atanmıştır. Manifest içinde genel conversation-ID listesinde ve daha sonraki ek dosya denetimi bölümünde tekrar görünmesi aynı kaydın iki farklı indeks görünümüdür; ikinci bir sohbet veya ikinci proje ataması değildir.
 - Yatırım Araştırma Asistanı'nın doğrudan ChatGPT kaydı `69d4fdb5-d36c-832e-bca0-c026078e4ac9` kimliğidir. TradingView Bot conversation ID'si yatırım asistanı kaynak indeksinden çıkarılmıştır.
+
+
+## 2026-12-29 — Üç finans projesinin tek ürün olarak birleştirilmesi
+
+Kullanıcı kararıyla Yatırım Araştırma Asistanı, TradingView Bot / Sirius AI Market Scanner ve Algoritmik Ticaret Araştırma Sistemi tek bir kanonik proje altında birleştirilmiştir: `Uygulama/yatirim-arastirma-asistani`. Doğrudan kaynak kümeleri birleştirilmiş toplam **9 sohbet / 52 mesajdır** (Gemini 7/32; ChatGPT 2/20). Eski TradingView ve algoritmik ticaret belge setleri ana proje içindeki `modules/tradingview-screener/` ve `modules/algorithmic-trading/` klasörlerinde korunur. ChatGPT ID `6a21c418-71e0-8387-9fdd-3600a1b90cab` yalnızca birleşik projenin bir kez sayılan doğrudan kaynağıdır.

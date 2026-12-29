@@ -1,19 +1,33 @@
-# Yatırım Araştırma Asistanı
+# Yatırım Araştırma ve Algoritmik Ticaret Sistemi
+
+Tek bir bütünleşik yatırım araştırma, piyasa tarama ve algoritmik strateji geliştirme projesi. Önceki üç proje artık bağımsız ürün değildir; tek ürünün birbirini tamamlayan modülleridir.
 
 - Kategori: Uygulama
-- Doğrudan ham sohbet kapsamı: **6 sohbet / 31 mesaj**
-- Kaynak dağılımı: Gemini 5 sohbet / 29 mesaj; ChatGPT 1 sohbet / 2 mesaj
+- Doğrudan ham kaynak: **9 sohbet / 52 mesaj**
+- Gemini: 7 sohbet / 32 mesaj
+- ChatGPT: 2 sohbet / 20 mesaj
 
-## Ürün kapsamı
+## Birleşik ürün kapsamı
 
-Mart–Nisan 2026 kaynakları; BIST odaklı yatırım araştırma ajanı, modüler veri toplama, temel/teknik analiz, puanlama ve farklı yatırım vadeleri için raporlama üzerine odaklanır. Canvas prototipleri ve kod güncellemeleri konuşulmuştur; mevcut kodun/Canvas içeriğinin tamamı ham dışa aktarımda bulunmadığından çalışan uygulama durumu doğrulanmış değildir.
+1. **Yatırım araştırma ve analiz:** BIST/varlık verisi toplama, temel ve teknik analiz, metrik bazlı puanlama, farklı yatırım ufukları için araştırma ve raporlama.
+2. **Piyasa tarama ve etkileşim:** Doğal dil komutlarını doğrulanmış ScreenerPlan'lara çevirme; filtre manifesti, whitelist, validator, risk guard, provider router ve kontrollü TradingView/browser etkileşimi.
+3. **Algoritmik strateji araştırma ve kontrollü yürütme:** Hipotez üretimi, karşı argüman incelemesi, backtest, maliyet/stres testleri, risk kapıları, paper-trading ve insan onayından sonra değerlendirilecek yürütme katmanı.
 
-## Kaynak sınırları
+## Modül belgeleri
 
-- 04.06.2026 tarihli TradingView screener/tarayıcı botu bu uygulamanın doğrudan kaynağı değildir. Artık ayrı kanonik kök olan [TradingView Bot / Sirius AI Market Scanner](../tradingview-bot/README.md) altında sayılır: 2 sohbet / 20 mesaj.
-- 17.03.2026 tarihli Claude/Polymarket video-botu sorusu ayrı bir keşif koludur. `birlesik_kaynaklar/yapay-zeka-botu/` altında tarihsel bağlam olarak korunur; bu uygulamanın 6/31 doğrudan kaynak sayısına dahil değildir.
-- `birlesik_kaynaklar/onceki-yatirim-arastirma-asistani/` önceki belge setinin tarihsel snapshot'ıdır; yeni sohbet veya ayrı proje değildir.
+- [Yatırım araştırma çekirdeği](CURRENT_STATUS.md)
+- [TradingView / doğal dil screener modülü](modules/tradingview-screener/README.md)
+- [Algoritmik ticaret araştırma modülü](modules/algorithmic-trading/README.md)
+- [Birleşik kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
 
-## Arşiv kanıtı
+## Mimari ilke
 
-Eksik Canvas/ek içeriği, Orchestrator, güncel veri sağlayıcısı/lisansı, çalıştırma, test ve dağıtım durumu ayrıca doğrulanmalıdır. Harici analiz raporları `sources/external_sources/` altında tutulur.
+Araştırma/analiz ajanı salt okunur ve öneri üretici katmanda kalır. Veri sağlayıcı, browser/screener, strateji test ortamı ve emir yürütme yetkileri ayrı sınırlar olarak tasarlanır. Canlı sermayeye erişim varsayılan değildir; lisans, risk limitleri, backtest ve paper-trading doğrulaması tamamlanmadan canlı işlem etkinleştirilmez.
+
+## Kanıt ve durum sınırı
+
+Arşivde üç önceki proje koluna ait planlar ve sohbet referansları bulunur. Bu, çalışan bütünleşik yazılım, canlı veri bağlantısı, broker entegrasyonu, doğrulanmış strateji performansı veya deployment bulunduğu anlamına gelmez. Algoritmik Ticaret kaynağında atıf yapılan altı sayfalık teknik makale ham ZIP'te bulunmamaktadır; ilgili plan Gemini yanıtından türetilmiştir.
+
+## Kaynak sahipliği
+
+Üç eski kaynak kümesi tek projeye birleştirilmiştir. Kaynak kimlikleri benzersiz olarak tek birleşik proje altında sayılır; önceki modül dizinleri tarihsel teknik kayıt olarak korunur.

@@ -2,14 +2,13 @@
 
 Uygulama ve oyun projeleri bu klasörde tutulur. Her proje kendi alt klasöründedir.
 
-**Kanonik proje sayısı: 34**
+**Kanonik proje sayısı: 32**
 
 ## Projeler
 - [adim-odullu-uygulama](./adim-odullu-uygulama/)
 - [ai-debate-hub](./ai-debate-hub/)
 - [ai-kodlama-tarayicisi](./ai-kodlama-tarayicisi/)
 - [ai-yazar-studyosu](./ai-yazar-studyosu/)
-- [algoritmik-ticaret-arastirma](./algoritmik-ticaret-arastirma/)
 - [android-icon-pack](./android-icon-pack/)
 - [antik-bilgi-agi](./antik-bilgi-agi/)
 - [ar-gorev-uygulamasi](./ar-gorev-uygulamasi/)
@@ -34,11 +33,10 @@ Uygulama ve oyun projeleri bu klasörde tutulur. Her proje kendi alt klasöründ
 - [spotify-playlist-scraper](./spotify-playlist-scraper/)
 - [telefon-karsilastirma-uygulamasi](./telefon-karsilastirma-uygulamasi/)
 - [testmatik](./testmatik/)
-- [tradingview-bot](./tradingview-bot/)
 - [triangle-oyunu](./triangle-oyunu/)
 - [vortex-drift-313](./vortex-drift-313/)
 - [web-uygulama-gelistirme](./web-uygulama-gelistirme/)
-- [yatirim-arastirma-asistani](./yatirim-arastirma-asistani/)
+- [Yatırım Araştırma ve Algoritmik Ticaret Sistemi](./yatirim-arastirma-asistani/)
 
 ## Proje sınırları ve arşiv
 - [Proje sınırları ve tekrar denetimi](../PROJECT_BOUNDARY_AND_DUPLICATE_AUDIT_2026-12-29.md)

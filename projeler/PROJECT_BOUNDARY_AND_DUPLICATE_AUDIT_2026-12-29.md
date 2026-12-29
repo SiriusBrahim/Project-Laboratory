@@ -241,3 +241,13 @@ AI Debate Hub, AI Kodlama Tarayıcısı ve AI Yazar Stüdyosu aynı kullanıcı 
 - Bulunan yanlış atama, TradingView Bot'un 04.06.2026 tarihli iki sohbetinin Yatırım Araştırma Asistanı altında da doğrudan kaynak sayılmasıydı. Bu atama düzeltildi.
 - Aynı ChatGPT TradingView transkriptinin `eslesmemis_7_sohbet` içindeki ikinci dosyası bir dosya çoğaltmasıdır; sohbet sayısına eklenmez.
 - Ürünlerin ortak finansal analiz, AI veya piyasa verisi kavramları kaynak/ürün birleştirmesi için yeterli kanıt değildir.
+
+
+## 22. Üç finans projesinin kullanıcı kararıyla ürün birleştirmesi — 29.12.2026
+
+- Kullanıcı, Yatırım Araştırma Asistanı, TradingView Bot / Sirius AI Market Scanner ve Algoritmik Ticaret Araştırma Sistemi'nin tek proje olarak geliştirilmesine karar verdi.
+- Kanonik proje: `Uygulama/yatirim-arastirma-asistani`; görünen ürün adı **Yatırım Araştırma ve Algoritmik Ticaret Sistemi**.
+- Birleşik modüller: (1) yatırım araştırma/temel-teknik analiz, (2) doğal dil TradingView screener/browser/provider, (3) strateji araştırma/backtest/risk/paper-trading.
+- Önceki TradingView ve Algoritmik Ticaret doküman setleri `modules/tradingview-screener/` ve `modules/algorithmic-trading/` altında korunur; bağımsız proje kökü değildir.
+- Birleşik doğrudan kaynak kapsamı **9 sohbet / 52 mesaj** (Gemini 7/32; ChatGPT 2/20). Üç kaynak kümesi arasında ortak sohbet kimliği bulunmadığı önceki ham kaynak denetiminde doğrulanmıştır.
+- Bu bir ürün/roadmap birleştirmesidir; kod entegrasyonu veya çalışan tek sistem kanıtı değildir. Önceki denetimin 21. bölümü tarihsel kaynak sahipliği bulgusudur; ürün sınırı kararı bu bölümle güncellenmiştir.

@@ -41,7 +41,7 @@ ZIP ana indeksi:
 - `Uygulama/dort-islem-bulmaca-oyunu` → `Uygulama/matematik-islem-bulmacasi`.
 - `Yazarlık/dunyanin-sonu-kisa-filmi` → `Yazarlık/men-rabbuke`.
 - Şeytanın Laneti ve Şeytanın Gözyaşları ayrı tutuldu.
-- TradingView Bot, Yatırım Araştırma Asistanı ve Algoritmik Ticaret Araştırma Sistemi ayrı tutuldu.
+- TradingView Bot, Yatırım Araştırma Asistanı ve Algoritmik Ticaret Araştırma Sistemi ilk arşiv sınıflandırmasında ayrı tutuldu; 29.12.2026 kullanıcı kararıyla tek bir proje çatısında birleştirildi.
 - Kromatik Sudoku ve Triangle / Üçgen Oyunu ayrı tutuldu.
 - AI Whispers ve YouTube Film Tanıtım Shorts ayrı tutuldu.
 
@@ -117,3 +117,8 @@ Bu denetim proje kök sayılarını değiştirmez: 34 Uygulama, 21 Yazarlık, 4 
 - **Algoritmik Ticaret Araştırma Sistemi:** 15.11.2026 tarihli 1 Gemini sohbeti / 1 mesaj. Kaynak kimliği diğer iki projeyle eşleşmez. Kullanıcının atıf yaptığı altı sayfalık teknik makale ham ZIP'te bulunmadığından ek kaynak içeriği doğrulanamamıştır.
 - Ham ZIP'te TradingView ChatGPT transkriptinin `eslesmemis_7_sohbet` altındaki kopyası kanonik proje klasöründeki dosyayla byte-for-byte aynı SHA-256'ya sahiptir; ikinci sohbet olarak sayılmadı.
 - Sonuç: Üç projenin doğrudan kaynakları 9 sohbet / 52 mesajdır. Ortak conversation ID veya iki farklı projeye atanmış aynı doğrudan sohbet kalmamıştır. TradingView Bot'un iki sohbetinin Yatırım Araştırma Asistanı kaynak toplamında bulunması eski atama hatasıydı; düzeltildi.
+
+
+## 29.12.2026 — Üç finans projesinin tek proje olarak birleştirilmesi
+
+Yatırım Araştırma Asistanı, TradingView Bot / Sirius AI Market Scanner ve Algoritmik Ticaret Araştırma Sistemi kullanıcı kararıyla tek üründe birleştirildi. Kanonik kök `Uygulama/yatirim-arastirma-asistani`; eski TradingView ve Algoritmik Ticaret proje belgeleri `modules/tradingview-screener/` ve `modules/algorithmic-trading/` altında tutulur. Birleşik kaynak kapsamı 9 sohbet / 52 mesajdır (Gemini 7/32; ChatGPT 2/20). Önceki 21. bölümdeki kaynak sahipliği tablosu tarihsel denetimdir; üç ürünün ayrı geliştirilmesi yönünde güncel karar değildir.

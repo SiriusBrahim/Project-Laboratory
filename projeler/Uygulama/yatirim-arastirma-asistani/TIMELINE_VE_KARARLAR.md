@@ -1,24 +1,19 @@
-# Yatırım Araştırma Asistanı — Zaman Çizelgesi ve Kararlar
+# Birleşik Proje — Zaman Çizelgesi ve Kararlar
 
-## 1. Doğrudan kaynak zaman çizelgesi
+| Tarih | Kaynak kümesi | Sohbet / mesaj | İçerik |
+|---|---|---:|---|
+| 25–27.03.2026 | Gemini yatırım araştırması | 5 / 29 | BIST araştırma ajanı, veri toplama, temel/teknik analiz, puanlama, vadeli raporlama |
+| 07.04.2026 | ChatGPT yatırım asistanı | 1 / 2 | Bulk veri, scoring ve analiz katmanı değerlendirmesi |
+| 04.06.2026 | Gemini + ChatGPT TradingView | 2 / 20 | Doğal dil screener, filtre planı, browser/provider ve tam ürün planı |
+| 15.11.2026 | Gemini algoritmik ticaret | 1 / 1 | Strateji araştırması, backtest kalite kapıları, risk kontrolü, paper-trading |
+| 29.12.2026 | Kullanıcı birleştirme kararı | — | Üç ayrı kök tek kanonik proje altında birleştirildi |
 
-| Tarih | Kaynak | Sohbet dosyası | Somut kayıt |
-|---|---|---|---|
-| 2026-03-25 | Gemini | `2026-03-25_analiz-teknik-sadece.md` | Yatırım araştırma ajanı ve veri/analiz/risk/reporting planı. |
-| 2026-03-25 | Gemini | `2026-03-25_yatirim-arastirma-asistani.md` | Prototip Canvas kaydı. |
-| 2026-03-26 | Gemini | `2026-03-26_modulu-guncellemesi-adli.md` | Modüler fetcher/analiz güncellemeleri. |
-| 2026-03-27 | Gemini | `2026-03-27_gelismis-analizor-gorsellestirme.md` | Analizör ve görselleştirme Canvas kaydı. |
-| 2026-03-27 | Gemini | `2026-03-27_teknik-analiz-sadece.md` | Modüllerin uzmanlaştırılması ve çoklu yatırım ufukları. |
-| 2026-04-07 | ChatGPT | `chatgpt_2026-04-07_yat-r-m-arast-rma-asistan.md` | Asistan katmanı ve analiz programı hakkında değerlendirme. |
+## Birleşik kararlar
+- Araştırma, screener ve algoritmik strateji işlevleri aynı ürünün ayrı modülleridir.
+- Araştırma ajanının salt okunur kalması ve emir yürütme yetkisinden ayrılması güvenlik ilkesi olarak korunur.
+- TradingView otomatik veri toplama ve yeniden dağıtım koşulları güncel lisans/şartlar üzerinden doğrulanmalıdır.
+- Canlı sermaye öncesi backtest, stres testi, paper-trading ve insan/risk onayı gerekir.
+- Asistan yanıtında verilen sayısal eşikler kullanıcı tarafından onaylanmış kabul edilmez.
 
-Doğrudan toplam: **6 sohbet / 31 mesaj**.
-
-## 2. Çapraz bağlam ve ayrılan kaynaklar
-
-- 17.03.2026 Gemini video-bot kaydı (1 mesaj), Polymarket/Claude yaklaşımını tartışan ayrı bir keşif koludur; doğrudan Yatırım Araştırma Asistanı gereksinimi değildir.
-- 04.06.2026 TradingView screener botu (Gemini 1/2; ChatGPT 1/18), ayrı `Uygulama/tradingview-bot` köküne aittir. Bu iki kayıt eski birleşik Yatırım Asistanı sayımından çıkarıldı.
-- TradingView Bot'un mevcut tasarımı otomatik al-sat yürütme değildir; bu kapsam Algoritmik Ticaret Araştırma Sistemi'nin ayrı planından da farklıdır.
-
-## 3. Karar ve kanıt sınırı
-
-Modüler analiz, puanlama ve yatırım ufukları kullanıcı tarafından istenen yönlerdir. Bazı model, metrik ve AI yorumlama ayrıntıları asistan önerisidir; uygulanmış özellik veya doğrulanmış yöntem kabul edilmez. Canvas içerikleri ve güncel kaynak kodu ayrıca doğrulanmalıdır.
+## Kaynak kapsamı
+Toplam 9 sohbet / 52 mesaj: Gemini 7/32, ChatGPT 2/20. Kaynak ID'leri modül kaynak indekslerinde tam olarak korunmuştur.

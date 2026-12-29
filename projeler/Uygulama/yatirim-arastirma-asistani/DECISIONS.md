@@ -1,19 +1,23 @@
-# Yatırım Araştırma Asistanı — Kararlar ve Kaynak Sınırları
+# Birleşik Yatırım Araştırma ve Algoritmik Ticaret Sistemi — Kararlar
 
-## Kaynakta görülen kullanıcı talepleri
+## Kullanıcı kararı
 
-- Modüler ve daha uzman bir yatırım araştırma programı.
-- Temel/teknik analiz metriklerinin ve puanlama yaklaşımının geliştirilmesi.
-- Çok kısa (1–3 gün), kısa, orta ve uzun vadeli ayrı değerlendirmeler.
-- Kişisel kullanım için AI API ile verilerin yorumlanması.
+- 29.12.2026: Yatırım Araştırma Asistanı, TradingView Bot / Sirius AI Market Scanner ve Algoritmik Ticaret Araştırma Sistemi tek proje olarak geliştirilecektir.
+- Önceki üç kök klasör bağımsız proje olarak tutulmayacak; tek kanonik kök `Uygulama/yatirim-arastirma-asistani` olacaktır.
+- Önceki iki proje doküman seti silinmek yerine `modules/` altında modül arşivi olarak korunur. Kaynak sohbetleri tek birleşik ürünün kaynakları olarak sayılır.
 
-## Kaynak atama kararları
+## Birleşik mimari yönü
 
-- 25–27.03 ve 07.04.2026 sohbetleri Yatırım Araştırma Asistanı'nın doğrudan kaynaklarıdır: 6 sohbet / 31 mesaj.
-- 04.06.2026 TradingView screener/tarayıcı botu kaynakları ayrı `Uygulama/tradingview-bot` köküne aittir. Yatırım Asistanı'nın doğrudan kaynaklarından çıkarılmıştır.
-- 17.03.2026 Polymarket/Claude video botu ayrı keşif koludur; `birlesik_kaynaklar/yapay-zeka-botu/` altında tarihsel bağlam olarak korunur, doğrudan ürün kaynağı sayılmaz.
-- Önceki yatırım asistanı belge seti `birlesik_kaynaklar/onceki-yatirim-arastirma-asistani/` altında snapshot olarak kalır; bağımsız proje veya yeni sohbet kümesi değildir.
+- Yatırım araştırma/temel-teknik analiz çekirdeği.
+- Doğal dil screener ve kontrollü browser/provider katmanı.
+- Strateji keşfi, backtest, risk kontrolü ve paper-trading katmanı.
+- Araştırma ajanı ile veri toplama ve emir yürütme yetkileri ayrılmalıdır.
+- Canlı işlem veya broker erişimi varsayılan özellik değildir; ayrı güvenlik, lisans ve kullanıcı onayı gerektirir.
 
-## Öneri ve doğrulama sınırı
+## Öneri ile kullanıcı kararı ayrımı
 
-Gemini/ChatGPT tarafından önerilen metrik, puan, model ve AI yorumlama fikirleri kullanıcı kararı veya doğrulanmış finansal yöntem sayılmaz. Güncel kod, veri lisansı, test ve performans kanıtı ayrıca gereklidir.
+Playwright, Pydantic, ProviderRouter, Sharpe/Profit Factor eşikleri, örneklem sayıları, belirli AI servisleri ve katman ayrımları kaynaklarda asistan tarafından önerilmiştir. Bunlar kullanıcı tarafından ayrıca onaylanmadıkça kesin teknoloji seçimi veya kabul kriteri sayılmaz.
+
+## Açık doğrulamalar
+
+Veri/broker sağlayıcıları ve lisansları, varlık evreni, strateji kapsamı, risk bütçesi, canlı işlem yetkisi, backtest metodolojisi ve eksik teknik makale doğrulanmalıdır.
