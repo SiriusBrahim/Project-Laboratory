@@ -68,3 +68,21 @@ Bu grupta yeni proje kökü açılmadı ve mevcut kaynak sayımları değiştiri
 ## Açık kontroller — sonraki tur
 - Fiziksel proje ailesindeki diğer kaynakların (Antarktika Keşif Karakolu, Katlanabilir Buggy, Soma-Pentomino) ChatGPT/Gemini kaynak sınırlarını ve indeks tutarlılığını denetle.
 - Sonrasında uygulama dışa aktarımında henüz incelenmemiş sohbet başlıklarına dön; mevcut kaynak sayımlarını yalnızca yeni kanıtla değiştir.
+
+### 2026-12-30 — Fiziksel proje kaynak denetimi: AKK / Katlanabilir Buggy / Soma-Pentomino
+
+| Proje | Ham dışa aktarım kontrolü | Sonuç / düzeltme |
+|---|---|---|
+| Antarktika Keşif Karakolu | ChatGPT başlığı: “Antarktika Araç Tasarımı”; ID `695fc116-6ea0-8326-a4d6-e2f3accbf545`; 2026-01-08; 17 mesaj kaydı (9 kullanıcı, 8 asistan). Gemini kaynağı ayrıca 6 mesaj. | Proje toplamı 2 sohbet / 23 mesaj olarak doğrulandı. ChatGPT kaynak indeksinde ID ve gerçek sohbet başlığı eksikti; indeks ve ayrıntılı sentez düzeltildi. ChatGPT indeksi Gemini kaynağını ayrı referans dosyasına yönlendiriyor. |
+| Katlanabilir Buggy | ChatGPT başlığı: “Katlanabilir Araç Tasarımı”; ID `6aa1c49a-c5f4-83eb-8c3a-915b4812646e`; 2026-09-09; 8 mesaj kaydı (2 kullanıcı, 6 asistan). | Belgelerdeki 7 mesaj sayısı hatalıydı; README, sentez, proje geçmişi ve zaman çizelgesi 8 olarak düzeltildi ve sohbet ID'si eklendi. Referans video/görsel dışa aktarımda bulunmadığından mekanizma hakkında çıkarım yapılmadı. |
+| Soma / Pentomino Fiziksel Bulmacası | ChatGPT başlığı: “Fiziksel Tetris Tasarımı”; ID `68458e6e-ae0c-8011-bbb8-b922564c613d`; 2025-06-08; 6 mesaj kaydı (3 kullanıcı, 3 asistan). | Mevcut 1 sohbet / 6 mesaj sayımı doğrulandı; ChatGPT kaynak indeksine gerçek başlık, ID ve rol dağılımı eklendi. Soma/Pentomino fikri ayrı bir fiziksel proje olarak tutuldu; başka matematik bulmacası sohbetiyle birleştirilmedi. |
+
+- Kaynak kimlikleri ve mesaj sayıları iki ham ChatGPT JSON dışa aktarımından kontrol edildi.
+- Antarktika sohbetindeki asistan/Grok kaynaklı teknik öneriler kullanıcı tarafından onaylanmış mühendislik kararları olarak değerlendirilmedi.
+- Bu üç proje için yeni kök açılmadı; mevcut 4 fiziksel proje ve 57 toplam proje sayısı değişmedi.
+- Ham JSON/ZIP/transkriptler GitHub'a yüklenmedi.
+- Değiştirilen dosyalar güncel SHA'larıyla güncellendi; doğrulama okuması bu turdan sonra yapılacak.
+
+## Açık kontroller — sonraki tur
+- Fiziksel proje grubunun kaynak denetimi tamamlandı.
+- Uygulama dışa aktarımında henüz ayrıntılı olarak incelenmemiş sohbet başlıklarına dön; proje eşleşmelerini ve mevcut indeksleri kanıtla karşılaştır.
