@@ -126,3 +126,18 @@ Bu kaynak sınırı düzeltmesi proje köklerini değiştirmez: **Uygulama 36, Y
 - ChatGPT `6adbcbee-3564-83ed-b981-e7223a50cb79` UUID'si ve `chatgpt_2026-10-23_uygulama-plan.md` aynı 8 mesajlık konuşmadır; iki sohbet olarak sayılmamalıdır.
 - Kitap Parçaları Arşivi kaynak toplamı **2 benzersiz sohbet / 10 mesaj** (Gemini 1/2, ChatGPT 1/8) olarak düzeltildi.
 - Kaynak projesi ve 61 proje kökünün sayısı değişmez.
+
+
+## 14. Güncel kaynak ve yapısal doğrulama — 29.12.2026
+
+- Dal: `archive_v2`.
+- Recursive Git tree: 933 kayıt; sonuç kesilmedi.
+- Kanonik kökler: Uygulama 36, Yazarlık 21, Fiziksel 4; toplam **61**.
+- Kategori README indeksleri gerçek klasör adlarıyla birebir eşleşiyor: Uygulama 36/36, Yazarlık 21/21, Fiziksel 4/4.
+- 61 proje için standart yedi belge setinde eksik: **0**.
+- Kanonik proje klasörleri arasında aynı blob SHA'ya sahip birebir içerik grubu: **0**.
+- GitHub dalında ham conversation ZIP/JSON export dosyası: **0**.
+- Kitap Parçaları Arşivi'nin kaynak toplamı duplicate conversation ID kontrolünden sonra **2 sohbet / 10 mesaj** (Gemini 1/2, ChatGPT 1/8) olarak düzeltildi.
+- Outlook E-posta Arşivleme (1 Gemini sohbeti / 31 mesaj), Kitap Parçaları Arşivi (2 sohbet / 10 mesaj) ve PDF–EPUB Dönüştürücü (2 sohbet / 23 mesaj) ayrı ürün hedefleri olarak belgelendi; olası veri yaşam döngüsü bağlantıları çapraz referanslandı, ürünler birleştirilmedi.
+
+Bu doğrulama klasör/indeks ve kaynak belge tutarlılığı içindir; uygulama kodu, derleme, canlı servis, veri kaynağı erişimi veya ürün davranışının çalışma testi değildir.
