@@ -2,17 +2,19 @@
 
 - Kategori: Uygulama
 - Depo durumu: Mevcut
-- Ham sohbet sayısı: 10
+- Doğrudan ürün kaynağı: **14 sohbet / 500 mesaj** (Gemini 10/334, ChatGPT 4/166).
+- Ek marka bağlamı adayı: 1 ChatGPT sohbeti / 6 mesaj; doğrudan ürün sayımına dahil değildir.
 
 ## Kapsam
 
-Bu klasör, Gemini sohbet geçmişinde Sirius AI Haber Uygulaması bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
+Bu klasör, Sirius AI Haber uygulamasına ilişkin Gemini ve ChatGPT sohbetlerinden çıkarılan proje belgelerini, kaynak eşlemelerini ve doğrulanmış harici proje dosyası kayıtlarını tutar.
 
 ## Sonuçların kapsam sınırı
 
-- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
-- Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
+- Belgeler kaynak sohbetlerde görülen kullanıcı taleplerini, asistan önerilerini ve doğrulanmamış iddiaları birbirinden ayırır.
+- Sohbette tamamlandı denilen işler güncel kod veya canlı sistem üzerinde bağımsız doğrulama sayılmaz.
 - Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
+- 28.05.2026 tarihli radyo konuşması yalnızca iş planı geliştirme talebidir; uygulama özelliğinin geliştirildiği veya yayına alındığı kanıtı değildir.
 
 ## Arşiv belgeleri
 
@@ -21,13 +23,13 @@ Bu klasör, Gemini sohbet geçmişinde Sirius AI Haber Uygulaması bağlamında 
 - Sonraki adımlar: NEXT_STEPS.md
 - Proje geçmişi: PROJECT_HISTORY.md
 - Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md
+- Birleşik zaman çizelgesi: TIMELINE_VE_KARARLAR.md
+- ChatGPT kaynak indeksi: sources/chatgpt-export-source-index.md
+- Gemini + ChatGPT kaynak referansı: sources/gemini-chatgpt-export-reference.md
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+## Kaynak doğrulama notu
 
-- Ham sohbet kaynakları: Gemini `10`, ChatGPT `4`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+ChatGPT kaynak indeksinde 4 doğrudan ürün sohbeti / 166 mesaj kaydı bulunur. 06.04.2026 SIRIUSAI logo konuşması yalnızca marka bağlamı adayıdır; ürün sohbeti sayısına dahil edilmez. Gemini kaynakları 10 sohbet / 334 mesajdır.
 
 ## Dış Kaynak Güncellemesi (2026-12-26)
 
