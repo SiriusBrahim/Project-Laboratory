@@ -90,3 +90,8 @@ Git blob SHA karşılaştırması mevcut proje ağacındaki tüm dosyaları kaps
 | **Toplam** | **59** |
 
 Semantik inceleme kaynak sentezi, README, proje geçmişi, kaynak indeksleri ve mevcut eşleme kayıtlarını karşılaştırır. Ham transkriptler branch'te bulunmadığından bütün içerikleri otomatik ve satır satır karşılaştırdığı iddia edilmez.
+
+## 12. Ortak kaynak atfı olan ama aynı eser olduğu kanıtlanmayan yazarlık kayıtları
+
+- Ayna Hikâyesi ve Tanrı ile Diyalog klasörleri 2025-06-04 tarihli aynı Tanrı/Yaratıcı diyaloğu sohbetini çapraz referanslar. Ayna Hikâyesi'nin 2026-03-09 tarihli kendi hikâye taslağı ayrı kaynaktır. Bu nedenle iki klasör bu aşamada silinmedi veya birleştirilmedi.
+- Sirius Atlantis / Sirius Antika içindeki astronomi ve uzay sohbetleri kullanıcı tarafından kurgu araştırma bağlamına bağlanmıştır; Bilimkurgu Evreni Geliştirme ile aynı eserin parçaları oldukları doğrulanmadı.

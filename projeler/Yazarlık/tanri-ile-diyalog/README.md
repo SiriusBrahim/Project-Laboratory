@@ -10,3 +10,7 @@ Bulutların üzerindeki dev aynanın karşısında kendini bulan kişinin özgü
 ## Zaman çizelgesi
 
 [Kaynaklara dayalı zaman çizelgesi ve karar takibi](TIMELINE_VE_KARARLAR.md).
+
+
+## Ayna Hikâyesi ile ilişki
+Bu 2025-06-04 sohbeti, kullanıcının ilişkilendirdiği Ayna Hikâyesi arşivinde de tematik öncül olarak referanslanır. Ayna Hikâyesi'nin 2026-03-09 taslak sohbetleri ayrı kaynaklardır; bu ortak tematik atıf eserlerin aynı olduğunu kanıtlamaz.

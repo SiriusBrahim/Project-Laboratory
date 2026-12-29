@@ -27,3 +27,7 @@ Arşiv klasörüne kullanıcı yönlendirmesiyle birlikte alınmış olmaları, 
 - Kaynaklar: `sources/external_sources/` altında tutulur.
 - Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
 - Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+
+## İlişkili fakat ayrı tutulan kaynak
+2025-06-04 tarihli Tanrı ile Diyalog sohbeti, tanri-ile-diyalog klasöründe kendi kanonik kaynak referansına sahiptir. Ayna Hikâyesi bu sohbeti tematik öncül/ilişkili bağlam olarak kullanır; 2026-03-09 tarihli ayna hikâyesi taslağı ayrı kaynak kaydıdır. Ortak sohbet atfı, iki eserin aynı olduğu veya bir klasörün silinmesi gerektiği anlamına gelmez.
