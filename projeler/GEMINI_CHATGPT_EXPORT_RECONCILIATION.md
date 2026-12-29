@@ -14,10 +14,10 @@ ZIP ana indeksi:
 ## archive_v2 güncel proje yapısı
 | Kategori | Proje klasörü |
 |---|---:|
-| Uygulama | 31 |
+| Uygulama | 34 |
 | Yazarlık | 21 |
 | Fiziksel | 4 |
-| **Toplam** | **56** |
+| **Toplam** | **59** |
 
 ## Son eklenen projeler ve eşleştirmeler
 - `Diger/ai-debate-hub` → `Uygulama/ai-debate-hub`. Yalnızca 2026-10-21 Gemini Canvas oluşturma beyanı vardır; Canvas içeriği ve işlevleri dışa aktarımda yoktur.
@@ -56,3 +56,14 @@ Ham sohbet Markdown, ZIP, `conversations-000.json`, `conversations-001.json` ve 
 - `Uygulama/fiziksel-tetris` ayrı uygulama değildir; fiziksel Tetris'ten Soma/Pentomino bulmacasına evrilen aynı projenin önceki klasörüdür. Ayrıntılı 23.12.2026 kaynak arşivi `Fiziksel/soma-pentomino-bulmacasi/sources/` altına taşınmıştır.
 
 Üç takma/tekrar klasörü kaldırıldı. Kanonik envanter 31 Uygulama, 21 Yazarlık ve 4 Fiziksel proje olmak üzere 56 klasördür.
+
+## 29.12.2026 — İkinci semantik kaynak sınırı denetimi
+
+- 2026-08-10 telefon benzerlik sohbeti celebrity-score klasöründen ayrılarak Uygulama/telefon-karsilastirma-uygulamasi projesine alındı.
+- 2026-07-15 yürüyüş ödülü sohbeti onayla-beni klasöründen ayrılarak Uygulama/adim-odullu-uygulama projesine alındı.
+- 2026-11-10 bilye/ritim sohbeti kromatik-sudoku klasöründen ayrılarak Uygulama/mermer-ritim-oyunu projesine alındı.
+- 2026-10-23 PDF kitap parçası metadata ve uygulama planı sohbetleri Yazarlık/son-kitap yerine Uygulama/kitap-parcalari-arsivi altında toplandı.
+- 2026-11-08 Triangle kaydı Kromatik Sudoku'nun kaynak referansından çıkarıldı; kanonik kaynak triangle-oyunu klasöründedir.
+- 13 Bulut zaman çizelgesindeki 2026-03-20 Sonsuz Merdiven düşünce deneyi kaydı çıkarıldı.
+
+Güncel kanonik envanter: 34 Uygulama, 21 Yazarlık, 4 Fiziksel; toplam 59 proje. Ham sohbet transkriptleri depoya eklenmedi.

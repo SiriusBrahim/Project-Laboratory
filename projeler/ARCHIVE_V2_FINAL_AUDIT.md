@@ -1,59 +1,57 @@
 # archive_v2 — Güncel Yapısal ve Kaynak Denetimi
 
-**Denetim tarihi:** 2026-12-29  
-**Hedef dal:** `archive_v2`  
-**Kapsam:** ZIP içe aktarma, kanonik proje klasörleri, kategori indeksleri, temel arşiv belgeleri ve kaynak sınırları.
+**Denetim tarihi:** 29.12.2026
+**Hedef dal:** archive_v2
 
-## 1. Dal ve depo sınırları
-- Bu işlem yalnızca `archive_v2` dalında yürütülmüştür.
-- `main` ve diğer dallar hedeflenmemiştir.
-- Ham sohbet dışa aktarımları, `conversations-000.json`, `conversations-001.json` ve ZIP dosyalarının ham sohbet içerikleri GitHub'a yüklenmemiştir.
-- Proje kaynak arşivleri ve kullanıcı tarafından ayrıca sağlanan proje materyalleri ilgili proje klasörlerinde tutulur.
+## 1. Kanonik proje envanteri
 
-## 2. Kanonik proje envanteri
-
-| Kategori | Proje klasörü |
+| Kategori | Proje sayısı |
 |---|---:|
-| `projeler/Uygulama` | 31 |
-| `projeler/Yazarlık` | 21 |
-| `projeler/Fiziksel` | 4 |
-| **Toplam** | **56** |
+| Uygulama | 34 |
+| Yazarlık | 21 |
+| Fiziksel | 4 |
+| **Toplam** | **59** |
 
-Kategori ana sayfaları ve `projeler/README.md` bu sayılarla eşleştirilmiştir. Kategori `README.md` dosyaları proje klasörü olarak sayılmamıştır.
+Kategori README dosyaları gerçek klasör isimleriyle eşleştirilmiştir. Üç yeni Uygulama projesi, daha önce başka projelerin klasörlerinde birlikte tutulan farklı ürün fikirlerinin ayrıştırılmasıyla oluşturuldu: telefon karşılaştırma, yürüyüş ödülü ve Mermer Ritim Oyunu.
 
-## 3. Arşiv içe aktarma ve normalizasyon
-29.12.2026 ZIP içe aktarma raporunda ilk aktarım için 2 yeni klasör, 227 eklenen dosya, 301 güncellenen temel belge ve 32 korunarak atlanan ek dosya kaydedilmiştir. Sonraki proje sınırı denetiminde yeni klasörlerin ayrı proje olmadığı belirlenmiştir:
-- `balikgozu-galeri` → `web-uygulama-gelistirme`
-- `dunyanin-sonu-kisa-filmi` → `men-rabbuke`
-- `fiziksel-tetris` → `Fiziksel/soma-pentomino-bulmacasi`
+## 2. Standart proje belge seti
 
-Üç tekrar klasörü kaldırılmış; 23.12.2026 ayrıntılı Soma/Pentomino kaynak arşivi kanonik Fiziksel klasöre taşınmıştır. Ayrıntılar: [Proje sınırları ve tekrar denetimi](PROJECT_BOUNDARY_AND_DUPLICATE_AUDIT_2026-12-29.md).
+Her proje klasöründe bulunması gereken yedi belge:
+- README.md
+- PROJECT_HISTORY.md
+- CURRENT_STATUS.md
+- DECISIONS.md
+- NEXT_STEPS.md
+- TIMELINE_VE_KARARLAR.md
+- sources/DETAILED_SOURCE_SYNTHESIS.md
 
-## 4. Standart belge seti
-Her kanonik proje klasöründe şu temel belgeler bulunmalıdır:
-- `README.md`
-- `PROJECT_HISTORY.md`
-- `CURRENT_STATUS.md`
-- `DECISIONS.md`
-- `NEXT_STEPS.md`
-- `TIMELINE_VE_KARARLAR.md`
-- `sources/DETAILED_SOURCE_SYNTHESIS.md`
+Bu turda açılan üç yeni klasörün tamamında bu yedi belge oluşturuldu. Tüm 59 proje için son recursive tree doğrulaması yapılmalıdır; bu denetim sürümü, dosya yazma işlemlerinden sonra yapılan doğrulama ile birlikte okunmalıdır.
 
-Doğrulama sonucu: 56 projenin tamamında bu yedi dosyanın yedisi de mevcuttur; eksik standart belge sayısı 0'dır. Kaynak içeriğinin ham transkriptle aynı şey olmadığı, her proje sentezinde ayrıca belirtilmelidir.
+## 3. Bu turdaki yüksek güvenli kaynak ayrıştırmaları
 
-## 5. Kaynak kapsamı ve ham veri sınırı
-Kaynak ZIP indeksi daha önce 83 proje/konu kümesi, 623 ham sohbet (524 Gemini, 99 ChatGPT) ve 5.797 mesaj bildirir. Bu kümelerin tümü bağımsız proje değildir; genel konu koleksiyonları ve tek seferlik sohbetler ayrı tutulmuştur.
+- celebrity-score: 2026-08-10 telefon benzerlik sohbeti telefon-karsilastirma-uygulamasi klasörüne ayrıldı. Celebrity Score/PublicPulse kaynak kümesi 3 sohbete indirildi.
+- onayla-beni: 2026-07-15 yürüyüş ödülü sohbeti adim-odullu-uygulama klasörüne ayrıldı. ApproveMe kaynak kümesi 2 sohbet olarak kaldı.
+- kromatik-sudoku: 2026-11-10 bilye/ritim sohbeti mermer-ritim-oyunu klasörüne ayrıldı; 2026-11-08 Triangle kaydı yalnızca triangle-oyunu projesinde tutulacak şekilde Kromatik kaynak referansından çıkarıldı.
+- son-kitap: 2026-10-23 PDF kataloglama ve uygulama planı sohbetleri kitap-parcalari-arsivi uygulamasına taşındı. Son Kitap yazarlık/yayınlama kaydı 4 sohbete indirildi.
+- sirius-enterprise-nexus: 2026-04-25 Gemini sohbetindeki kurumsal SEN ve kişisel Second Brain AI bölümleri birbirinden ayrıştırıldı; marka/logo çalışması teknik SEN kapsamından ayrıldı.
+- sonsuz-merdiven: 13 Bulut zaman çizelgesinden 2026-03-20 Sonsuz Merdiven düşünce deneyi kaydı çıkarıldı; bu sohbet ayrı sonsuz-merdiven-dusunce-deneyi projesindedir.
 
-Ham sohbet Markdown transkriptleri ve JSON dışa aktarımları bu dala yüklenmemiştir. Dosya adı, konuşma kimliği ve mesaj sayısı referansları tam transkript yerine geçmez.
+## 4. Kaynak sayımı düzeltmeleri
 
-## 6. Proje sınırları
-- Dinozor-UFO romanı ve Men Rabbüke kısa filmi ayrı tutulur.
-- AI Yazar Stüdyosu, AI Whispers, Podcast ve YouTube Film Tanıtım Shorts farklı ürün/içerik fikirleridir.
-- Yatırım Araştırma Asistanı, TradingView Bot ve Algoritmik Ticaret Araştırma Sistemi ayrı tutulur.
-- Sirius Enterprise Nexus ve Second Brain AI ayrı tutulur.
-- Matematik İşlem Bulmacası, Triangle Oyunu ve Kromatik Sudoku ayrı tutulur.
-- Gölge Han, Yankı Odası, Şeytanın Laneti ve Şeytanın Gözyaşları ayrı eserler olarak korunur.
-- Kişisel marka işi, yeni kategori onayı olmadığı için aktarılmamıştır.
+- AI Yazar Stüdyosu: 30 sohbet / 548 mesaj (Gemini 23, ChatGPT 7).
+- Cinethos: 32 sohbet (Gemini 22, ChatGPT 10).
+- PixelFang: 9 sohbet / 195 mesaj (Gemini 7, ChatGPT 2).
 
-## 7. Son denetim notu
-Bu rapor yapısal ve dokümantasyon denetimidir. Kaynak kodun derlenebilirliği, uygulama testi, canlı servis, güvenlik, lisans, ticari fizibilite veya fiziksel üretim doğrulaması değildir.
+## 5. İlişkili fakat ayrı tutulan iş akışları
+
+- Outlook E-posta Arşivleme, PDF kitap parçalarını toplama/ön işleme hattı olarak kitap-parcalari-arsivi ile ilişkili olabilir; aynı uygulama oldukları kanıtlanmadı.
+- Yatırım Araştırma Asistanı, TradingView Bot ve Algoritmik Ticaret Araştırma Sistemi ayrı kaldı.
+- Sirius Enterprise Nexus ve Second Brain AI ayrı kaldı.
+- AI Yazar Stüdyosu, AI Whispers, Podcast ve YouTube Film Tanıtım Shorts farklı ürün/içerik türleri olarak korundu.
+- Kromatik Sudoku, Triangle / Üçgen Oyunu ve Mermer Ritim Oyunu ayrı kaldı.
+- Ayna Hikâyesi ile Tanrı ile Diyalog arasında ortak kaynak/tematik öncül ilişkisi vardır; eserlerin aynı olduğu kesinleştirilmedi.
+- Sirius Atlantis / Sirius Antika içindeki uzay/astronomi kaynaklarının Bilimkurgu Evreni Geliştirme ile tema yakınlığı, aynı eser olduklarını kanıtlamaz.
+
+## 6. Ham veri ve denetim sınırı
+
+Ham sohbet Markdown transkriptleri, ZIP dışa aktarımları ve conversations-000/001 JSON dosyaları branch'e yüklenmedi. Dosya adı, conversation ID, kaynak indeksi veya özet tam ham transkript değildir. Bu çalışma doküman ve proje sınırı denetimidir; kod, build, canlı servis, lisans, güvenlik veya fiziksel prototip doğrulaması değildir.

@@ -571,3 +571,16 @@ Mevcut depoda ZIP'te bulunmayan ek dosyalar silinmedi. Var olan projelerde yaln�
 - `Uygulama/fiziksel-tetris` → `Fiziksel/soma-pentomino-bulmacasi`; 23.12.2026 tarihli ayrıntılı kaynak arşivi kanonik `sources/` klasörüne taşındı.
 
 Üç yinelenen klasör kaldırıldı. Son kategori envanteri: Uygulama 31, Yazarlık 21, Fiziksel 4; toplam 56.
+
+## 29.12.2026 — İkinci semantik kaynak sınırı düzeltmesi
+
+İlk ZIP içe aktarım sayaçları tarihsel kayıt olarak korunmuştur. Sonraki belge incelemesinde aynı klasör altında birleştirilmiş farklı uygulama fikirleri ayrıldı ve yazarlık klasöründeki uygulama kaynakları doğru uygulama projesine alındı:
+
+- Telefon karşılaştırma sohbeti → Uygulama/telefon-karsilastirma-uygulamasi.
+- Yürüyüş ödülü sohbeti → Uygulama/adim-odullu-uygulama.
+- Mermer ritim/bilye sohbeti → Uygulama/mermer-ritim-oyunu.
+- 1.000 PDF kitap parçası kataloglama ve uygulama planı sohbetleri → Uygulama/kitap-parcalari-arsivi.
+- Triangle sohbeti triangle-oyunu altında kanonik bırakıldı; Kromatik kaynak kümesinden çıkarıldı.
+- Sonsuz Merdiven düşünce deneyi 13 Bulut zaman çizelgesinden çıkarıldı ve kendi projesinde tutuldu.
+
+Güncel kanonik sayım: 34 Uygulama, 21 Yazarlık, 4 Fiziksel; toplam 59 proje. Ham sohbet transkriptleri bu commit'e eklenmedi.

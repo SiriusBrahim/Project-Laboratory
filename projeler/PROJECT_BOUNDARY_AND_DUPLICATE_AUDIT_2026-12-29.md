@@ -59,3 +59,34 @@ Bu çalışma Git klasör ağacı, proje dokümanları, kaynak kimlikleri ve ar�
 ## 7. Semantik denetimin kapsamı
 
 Git blob SHA karşılaştırması mevcut proje ağacındaki tüm dosyaları kapsar ve farklı proje klasörleri arasında birebir aynı içerik bulunmadığını gösterir. Anlamsal proje sınırı incelemesi ise özellikle aynı kaynak sohbet kimliği/tarihi, benzer klasör adı, önceki birleştirme kararı veya güçlü konu yakınlığı görülen yüksek riskli eşleşmelere odaklanmıştır. Bu çalışma 56 projenin her kaynak belgesini satır satır birbirine karşı kıyaslayan tam kapsamlı bir semantik benzerlik taraması değildir. Ham transkriptler dalda bulunmadığından, kaynak kimlikleri ve mevcut proje sentezleri dışındaki gizli/atlanmış mesaj bağlamı hakkında kesin hüküm verilmemiştir.
+
+
+## 9. İkinci semantik denetim — yüksek güvenli ayrıştırmalar
+
+| Önceki klasör | Ayrılan kaynak | Kanonik proje | Neden |
+|---|---|---|---|
+| Uygulama/celebrity-score | 2026-08-10_telefon-benzerlik-veri.md | Uygulama/telefon-karsilastirma-uygulamasi | Telefon donanım/fiyat karşılaştırması, ünlü skorlamasından farklı kullanıcı hedefi. |
+| Uygulama/onayla-beni | 2026-07-15_puan-sistemin-sadece.md | Uygulama/adim-odullu-uygulama | Yürüyüşe bağlı ödül/gelir modeli, kişiye özel onay hizmetinden ayrı. |
+| Uygulama/kromatik-sudoku | 2026-11-10_oyun-midi-bilyenin.md | Uygulama/mermer-ritim-oyunu | Bilye ve müzik ritmi tabanlı oyun, piramit Sudoku'dan farklı. |
+| Yazarlık/son-kitap | 2026-10-23_metin-metnin-teknik.md + chatgpt_2026-10-23_uygulama-plan.md | Uygulama/kitap-parcalari-arsivi | PDF parçalarının metadata/anlamsal kataloğu ve uygulama planı, roman/yayınlama işinden farklı. |
+
+## 10. Diğer kaynak ve iş akışı sınırları
+
+- Kromatik Sudoku referansındaki 2026-11-08 Triangle sohbeti triangle-oyunu klasöründe kanoniktir; Kromatik kaynak listesinden çıkarıldı.
+- 13 Bulut zaman çizelgesindeki 2026-03-20 Sonsuz Merdiven düşünce deneyi kaydı yanlış klasördeydi; ayrı sonsuz-merdiven-dusunce-deneyi klasöründe tutulur.
+- SEN/Second Brain AI ortak 2026-04-25 sohbetinin farklı bölümlerine dayanır; aynı kaynak ID'yi paylaşmaları aynı ürün oldukları anlamına gelmez.
+- Ayna Hikâyesi ile Tanrı ile Diyalog ortak 2025-06-04 sohbetini tematik öncül olarak referanslar; iki ayrı proje klasörü bu aşamada korundu.
+- Outlook E-posta Arşivleme ile Kitap Parçaları Arşivleme ilişkili ama farklı araçlardır: biri e-posta veri alma/ön işleme, diğeri PDF içerik kimliği ve anlamsal keşif.
+- Sirius Atlantis / Sirius Antika ile Bilimkurgu Evreni Geliştirme tema yakınlığı gösterir; eser kimliğinin aynı olduğu kanıtlanmadı.
+- PixelFang sentezinde geçen telefon bulmaca önerisi ve CineBabylonTower ifadeleri ham transkript olmadığı için açık doğrulama adayıdır; gereksinim kabul edilmemelidir.
+
+## 11. Güncel kanonik sayım
+
+| Kategori | Sayı |
+|---|---:|
+| Uygulama | 34 |
+| Yazarlık | 21 |
+| Fiziksel | 4 |
+| **Toplam** | **59** |
+
+Semantik inceleme kaynak sentezi, README, proje geçmişi, kaynak indeksleri ve mevcut eşleme kayıtlarını karşılaştırır. Ham transkriptler branch'te bulunmadığından bütün içerikleri otomatik ve satır satır karşılaştırdığı iddia edilmez.
