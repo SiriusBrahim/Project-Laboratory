@@ -1,29 +1,33 @@
-# AI Kodlama Tarayıcısı — Mevcut Durum
+# AI Agent Browser Studio — Mevcut Durum
 
-**Aşama:** Kavramsal mimari / henüz doğrulanmış çalışan uygulama yok.
+**Aşama:** Birleşik ürün konsepti / teknik mimari taslağı; çalışan uygulama doğrulanmadı.
 
-## Kullanıcı tarafından doğrulanan hedef
+## Ürün kapsamı
 
-API anahtarı kullanmadan, ücretsiz web AI hizmetlerine kullanıcının kendi oturumuyla erişen ve bunları yerel kodlama ortamına bağlayan bir masaüstü çözümü istenmiştir. Ana işlev yalnızca sohbet etmek değil, AI çıktısını yerel proje dosyalarına kontrollü biçimde aktarabilmektir.
+İki önceki fikir tek ürün altında birleştirilmiştir:
+- **AI Debate modu:** Farklı AI sistemlerinin yanıtlarını birbirine aktararak tartışma, karşılaştırma ve çapraz değerlendirme.
+- **Coding Studio modu:** AI ajanlarını yerel proje dosyaları, plan sürümleri ve kontrollü kod değişiklikleriyle buluşturan çalışma alanı.
 
-## Önerilen iş akışı
+## Doğrulanmış kaynak kapsamı
 
-1. Kullanıcı proje fikrini veya görevi girer.
-2. Ajan 1 (Mimar) ilk planı üretir; çıktı plan_v1.md olarak saklanır.
-3. Ajan 2 (Denetçi) planı eksik, hata, güvenlik ve geliştirme açısından inceler; plan_v2.md üretir.
-4. Ajan 3 (Başmühendis) planı son hâle getirir; plan_final.md üretir.
-5. Manuel modda kullanıcı her adımda çıktıyı gözden geçirip düzenleyebilir; otomatik modda bir sonraki ajan devreye girer.
-6. Kod blokları yerel dosyalarla eşleştirilir; değişiklikler diff/önizleme ve onay sonrasında uygulanır.
+- 21.10.2026: AI Debate Hub, 2 Gemini sohbeti / 5 mesaj.
+- 16–18.11.2026: AI Kodlama Tarayıcısı, 1 Gemini sohbeti / 4 mesaj.
+- Toplam: **3 doğrudan Gemini sohbeti / 9 mesaj**.
+- 03.10.2026 yerel AI ve 17.10.2026 OpenRouter araştırmaları 2 ilişkili keşif sohbetidir; doğrudan ürün gereksinimlerine dahil edilmez.
+
+## Coding Studio için kullanıcı gereksinimleri
+
+- API anahtarı gerektirmeden kullanıcının kendi web AI hesaplarıyla çalışma hedefi.
+- Yerel proje dosyaları ve kod bloklarıyla etkileşim.
+- Mimar → Denetçi → Başmühendis şeklinde üç aşamalı ajan hattı.
+- Manuel ve otomatik çalışma modu.
+- Plan sürümlerini saklama ve AI kod çıktısını kullanıcı onayıyla dosyalara uygulama.
 
 ## Henüz doğrulanmayanlar
 
-- Uygulamanın gerçek kaynak kodu veya derlenebilir prototipi.
-- Electron/React veya başka bir framework seçimi.
-- AI sitelerinin oturum/otomasyon uyumluluğu ve platform kullanım koşulları.
-- Web arayüzünden DOM okuma/yazma yönteminin kararlılığı.
-- Çoklu ajanlar arası çıktı biçimi, hata toparlama ve güvenli dosya yazımı.
-- Planın Google AI Studio tarafından üretildiği belirtilse de planın kendisi ham dışa aktarımda bulunmamaktadır.
-
-## İlişkili araştırma kaynakları
-
-03.10.2026 yerel model arayışı ve 17.10.2026 OpenRouter/yerel kodlama AI araçları sohbetleri, benzer araç alanına dair keşif niteliğindedir. Kaynaklar AI Kodlama Tarayıcısı ile doğrudan devamlılığı kanıtlamaz; ana kaynak sayısına dahil edilmez.
+- Gemini Canvas'ın güncel içeriği ve erişilebilirliği.
+- AI Studio tarafından üretilen planın kendisi ve gerçek uygulama kaynak kodu.
+- Masaüstü kabuğu/framework seçimi.
+- Web AI oturumlarının otomasyon uyumluluğu, kullanım koşulları ve platform kısıtları.
+- DOM tabanlı yanıt algılama, çoklu ajan aktarımı, hata toparlama ve güvenli dosya yazımı.
+- Build, test, dağıtım veya canlı kullanım.
