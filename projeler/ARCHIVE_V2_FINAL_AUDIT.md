@@ -104,3 +104,14 @@ Kelime Labirenti için yedi standart belge oluşturuldu. Kaynak segmenti, orijin
 - Sirius AI Haber README, mevcut durum, kararlar, geçmiş, sonraki adımlar, zaman çizelgesi ve kaynak sentezi radyo planının doğru kapsamını gösterecek şekilde güncellendi. Mevcut ChatGPT kaynak indeksi zaten dört doğrudan sohbeti doğru saydığından değiştirilmedi.
 - Proje sınırları veya kanonik klasör sayısında değişiklik yoktur. Uygulama **32**, toplam proje **57** olarak kalır.
 - Ham JSON, ZIP veya transkriptler GitHub'a eklenmedi.
+
+
+## 11. 30.12.2026 — Cinethos/CineTrack kaynak ve proje sınırı denetimi
+
+- `Uygulama/cinethos` klasörü CineTrack'in eski adı ve devam eden ürün kimliği olarak doğrulandı; ayrı bir CineTrack klasörü açılmadı.
+- ChatGPT kaynak indeksindeki 10 doğrudan sohbetin tamamı dışa aktarım JSON'larında conversation_id ile bulundu: toplam **10 sohbet / 361 mesaj kaydı**. Gemini tarafındaki 22 sohbet ve kaynak ZIP envanterindeki toplam **32 sohbet / 741 mesaj** referansı korundu.
+- ChatGPT sohbetlerinin içerik kümeleri; ilk ürün gereksinimleri, kişisel öneri algoritması ve GitHub senkronizasyonu, IMDb/TMDB erişim yaklaşımı, Excel yedek tasarımı, zevk profili, tasarım ve teknik denetim, Android Native geçişi ve dal birleştirmesidir.
+- `Otomasyonları Hatırlama` sohbeti genel arşiv/otomasyon bağlamıdır; Cinethos ürün kaynağı sayılmaz. 23.10.2026 `Uygulama Planı` sohbetinin ana projesi Kitap Parçaları Arşivi'dir; yalnızca seçili ilişki keşfi pasajı çapraz bağlamdır.
+- `Uygulama/web-uygulama-gelistirme` altındaki Etkileşimli Film Afişi Duvarı, 03.07.2026 tarihli ayrı Gemini kaydıdır. TMDB/poster alanındaki tematik yakınlık, CineTrack/Cinethos ile aynı ürün olduğunu kanıtlamaz. `balikgozu-galeri` ise aynı kaynağın yinelenen klasörlemesi olarak mevcut projeye eşlenmiştir; yeni proje değildir.
+- Cinethos README, mevcut durum, proje geçmişi, ayrıntılı kaynak sentezi ve ChatGPT kaynak indeksi doğrulanmış sayımlarla güncellendi. Ham sohbetler GitHub'a kopyalanmadı.
+- Kanonik proje sayısı değişmedi: Uygulama **32**, toplam **57**.
