@@ -186,3 +186,19 @@ Bu turda, mevcut proje kaynak indeksleriyle karıştırılmaması gereken beş e
 - Ham dışa aktarımın kalan kimliklerinde proje çekirdeği olabilecek sohbetleri önce mevcut proje indeksleriyle eşleştir.
 - Tekil bilgi, kişisel yorum, isim/marka beyin fırtınası ve görsel istemleri proje kaynağına dönüştürme.
 - Yeni bir proje adayı bulunduğunda önce içerik ve kullanıcı kararı kanıtını kontrol et; sonra yalnızca gerekli belge ve kaynak indeksini güncelle.
+
+### 2026-12-30 — Sirius Atlantis Antika teknik kaynak sınıflandırması düzeltmesi
+
+Önceki “beş eski sohbetin sınıflandırılması” tablosunda Dyson Küresi Nedir ve Samanyolu Dalgalanması ve Uranüs sohbetleri proje dışı/tekil bilgi olarak işaretlenmişti. Sirius Atlantis Antika için teknik araştırma katmanını değerlendirme sırasında bu sınıflandırma yeniden ele alındı ve aşağıdaki şekilde düzeltildi:
+
+| Sohbet | Conversation ID | Güncel sınıflandırma | Kullanım sınırı |
+|---|---|---|---|
+| Dyson Küresi Nedir | `66df74c0-349c-8011-a8eb-1481bf0cde1f` | Sirius Atlantis Antika — teknik araştırma kaynağı | Dyson kabuğu, Dyson sürüsü ve statit/balon kavramları; ileri uygarlıkların yıldız ölçeğinde enerji altyapısı için referans. Spekülatif mühendislik, doğrulanmış teknoloji gibi sunulmaz. |
+| Samanyolu Dalgalanması ve Uranüs | `6971f752-5e80-8331-ad7b-7312fa152b61` | Sirius Atlantis Antika — teknik araştırma kaynağı | Galaktik warp, Uranüs'ün yerel halka sistemi ve uzayın seyrek ortamı arasındaki fiziksel ölçek ayrımı için referans. Kaynak sohbetin bilimsel açıklamaları gerektiğinde güncel kaynaklarla doğrulanır. |
+
+- Bu iki sohbetin Sirius Atlantis Antika kaynak indeksinde zaten bulunduğu doğrulandı; yeni sohbet kaydı veya kaynak sayısı eklenmedi.
+- Proje köküne `TECHNICAL_KNOWLEDGE_BASE.md` eklendi; kaynak sentezi ve ChatGPT kaynak indeksi teknik araştırma statüsünü açıklayacak şekilde güncellendi.
+- **Sınıflandırma düzeltmesi:** Bu iki ID için önceki “proje dışı/tekil bilgi” sonucu artık geçerli değildir; güncel karar, Sirius Atlantis Antika'ya bağlı teknik araştırma kaynağı olmalarıdır.
+- **Kanon sınırı:** Kullanıcı açıkça benimsemedikçe bu bilgiler roman kanonu, olay örgüsü kararı veya kesin evren kuralı değildir.
+- Diğer üç sohbet (Yoksulluk sınırı Aralık 2024, Rüya Yorumu Freud Perspektifi, İsim önerisi ve kelime oyunu) önceki sınıflandırmasında bırakıldı.
+- Ham JSON/ZIP/transkript GitHub'a yüklenmedi; yeni proje açılmadı ve 57 proje toplamı değiştirilmedi.
