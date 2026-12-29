@@ -233,3 +233,14 @@ Bu turda, mevcut proje kaynak indeksleriyle karıştırılmaması gereken beş e
 - `YouTube Nişleri Sıralaması` — `6ac4d125-bdfc-83eb-a2ab-bae5d1e0163f` — 7 mesaj; daha önce kullanıcı talimatıyla AI Whispers projesine bağlanmış araştırma kaynağı.
 
 `projeler/Yazarlık/ai-whispers/sources/chatgpt-export-source-index.md` dosyasına iki ID eklendi. Bu iki sohbet, ilk 64'lük ID farkının gerçek anlamda yeni sınıflandırma gerektiren kısmından çıkarılmalıdır. İlk 10 sınıflandırma kaydı bundan etkilenmez.
+
+
+### 2026-12-30 — Kullanıcı geri bildirimiyle iki sohbetin yeniden sınıflandırılması
+
+| Sohbet | Conversation ID | Güncel karar | Belge işlemi / sınır |
+|---|---|---|---|
+| İnsanlık Amacı Felsefesi | `680bf40a-d838-8011-8180-8cb57e3191fd` | **Bir Günlüğüne İnsan Olsaydın?** yazarlık projesine tematik/felsefi arka plan kaynağı olarak bağlandı. | Ham sohbet 2 mesajdır; insanlığın amacı, anlam ve varoluş üzerine genel bir soru-cevap içerir. Projenin mevcut README ve sentezinde zaten kaynak kapsamı içinde sayıldığı görüldü; ChatGPT kaynak indeksine eksik ID eklendi ve sentezde rolü netleştirildi. Ana hikâyeye, karaktere veya kanona doğrudan bağlandığı varsayılmıyor. Önceki “proje dışı” sınıflandırması bu ID için geçersizdir. |
+| Logo Tasarımı Konsepti | `67e38e27-d074-8011-825a-50f3d217643b` | Şimdilik proje dışı / bağımsız kişisel logo çalışması olarak kaldı. | Ham sohbet, Sirius yıldızı ve “Sirius Brahim” adıyla kişisel logo konsepti geliştirilmesini istiyor. `archive_v2` proje ağacında ayrı bir marka/kurumsal kimlik tasarımı projesi bulunmadı. Kullanıcının “varsa” koşulu nedeniyle yeni proje kökü açılmadı ve ilgisiz bir projeye zorla bağlanmadı. İleride kişisel marka kimliği için kanonik bir proje oluşturulursa yeniden eşleştirilebilir. |
+
+- Bu düzeltme proje sayısını değiştirmez; yeni proje kökü oluşturulmadı.
+- Ham JSON/ZIP/transkript GitHub'a yüklenmedi.
