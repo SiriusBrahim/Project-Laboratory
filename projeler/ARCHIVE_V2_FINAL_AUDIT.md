@@ -142,3 +142,14 @@ Bu denetim proje sayısını değiştirmez: Uygulama 34, Yazarlık 21, Fiziksel 
 - TradingView Bot ChatGPT transkriptinin `eslesmemis_7_sohbet` altındaki kopyası kanonik dosyanın birebir aynısıdır; ikinci konuşma değildir.
 - Algoritmik Ticaret kaynağı `https://gemini.google.com/app/1761deb12bb6beaf`, diğer projelerin kaynak kimlikleriyle eşleşmez. Atıf yapılan altı sayfalık teknik makale ZIP'te yoktur.
 - Üç projenin doğrudan kaynakları toplam **9 sohbet / 52 mesaj**; ortak kaynak ID veya aynı doğrudan ham sohbet kalmamıştır.
+
+
+## 17. ZIP içe aktarma otomasyonunun geri getirdiği klasörlerin temizlenmesi — 29.12.2026
+
+- 18:20 UTC civarında tamamlanan ZIP içe aktarma workflow çalışması, tarihsel arşivlerde kalan klasörlerden dört proje kökünü yeniden oluşturdu: iki kullanıcı tarafından silinmiş uygulama (`outlook-eposta-arsivleme`, `kitap-parcalari-arsivi`) ve daha önce birleştirilmiş/alias olarak kaldırılmış iki klasör (`balikgozu-galeri`, `dunyanin-sonu-kisa-filmi`).
+- Bu dört kök ve TradingView Bot'un Yatırım Asistanı içindeki eski iç içe snapshotı tekrar kaldırıldı. Kanonik TradingView Bot kardeş proje klasörü korunur.
+- ZIP import workflow'u otomatik push olayında artık çalışmayacak şekilde koruma aldı; yalnızca `workflow_dispatch` ile elle başlatıldığında çalışır. Elle içe aktarmada da yukarıdaki dört kök ve eski nested TradingView snapshotı açıkça atlanır.
+- Güncel kanonik kökler: **Uygulama 34, Yazarlık 21, Fiziksel 4; toplam 59**.
+- Güncel recursive Git tree: **903 kayıt**; kesilme yok.
+- Kategori indeksleri: Uygulama 34/34, Yazarlık 21/21, Fiziksel 4/4. Standart yedi belge setinde eksik: **0/59**.
+- Üç finans projesi kaynak ataması yeniden korunmuştur: Yatırım Araştırma Asistanı 6/31, TradingView Bot 2/20, Algoritmik Ticaret Araştırma Sistemi 1/1.

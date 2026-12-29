@@ -16,6 +16,9 @@ permissions:
 
 jobs:
   extract-and-import:
+    # Push imports are disabled: ZIPs are historical snapshots and must not
+    # resurrect user-removed projects. Run manually when a reviewed import is intended.
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout archive_v2
@@ -63,14 +66,25 @@ jobs:
               ("diğer projeler", "podcast-projesi"): ("Yazarlık", "podcast-projesi"),
               ("diğer projeler", "youtube-film-tanitim-shorts"): ("Yazarlık", "youtube-film-tanitim-shorts"),
           }
+          # Canonically removed projects / duplicate source-folder aliases must never
+          # be re-imported from historical ZIP snapshots.
+          excluded_projects = {
+              ("25 uygulama", "outlook-eposta-arsivleme"),
+              ("25 uygulama", "kitap-parcalari-arsivi"),
+              ("25 uygulama", "balikgozu-galeri"),
+              ("Yazarlik", "dunyanin-sonu-kisa-filmi"),
+          }
           new_projects = []
           added, updated, preserved = [], [], []
           skipped = []
 
           def safe_source(p):
-              parts = {x.lower() for x in p.parts}
-              if parts & {"ham_sohbetler", "raw_chats", "raw-chats", "conversations", "chat_exports"}:
+              parts = [x.lower() for x in p.parts]
+              if set(parts) & {"ham_sohbetler", "raw_chats", "raw-chats", "conversations", "chat_exports"}:
                   return False
+              for i in range(len(parts) - 1):
+                  if parts[i:i+2] == ["birlesik_kaynaklar", "tradingview-bot"]:
+                      return False
               n = p.name.lower()
               if n.startswith("conversations-") and n.endswith(".json"):
                   return False
@@ -108,6 +122,9 @@ jobs:
           app_root = root / "25 uygulama"
           for src in sorted(p for p in app_root.iterdir() if p.is_dir()):
               key = ("25 uygulama", src.name)
+              if key in excluded_projects:
+                  skipped.append(f"{key[1]}: user-removed or duplicate project; skipped.")
+                  continue
               category, slug = aliases.get(key, ("Uygulama", src.name))
               import_project(src, repo / category / slug)
 
@@ -115,7 +132,11 @@ jobs:
           writing_root = root / "Yazarlik" / "Yazarlik"
           if writing_root.exists():
               for src in sorted(p for p in writing_root.iterdir() if p.is_dir()):
-                  category, slug = aliases.get(("Yazarlik", src.name), ("Yazarlık", src.name))
+                  key = ("Yazarlik", src.name)
+                  if key in excluded_projects:
+                      skipped.append(f"{key[1]}: duplicate project alias; skipped.")
+                      continue
+                  category, slug = aliases.get(key, ("Yazarlık", src.name))
                   import_project(src, repo / category / slug)
 
           # Physical projects and separate content concepts. Brand is intentionally held
