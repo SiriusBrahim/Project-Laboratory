@@ -34,6 +34,7 @@ Kaynaklar: `conversations-000.json` (100) ve `conversations-001.json` (73), topl
 - Tanrı ile Diyalog — `Yazarlık/ayna-hikayesi` (Ayna Hikâyesi'nin 2025 erken sahne taslağı/çalışma adı; eski belge seti nested tarihsel snapshot'ta korunur)
 - Ayna Hikâyesi — `Yazarlık/ayna-hikayesi` (Tanrı ile Diyalog ile tek kanonik kök proje)
 - Men Rabbüke — `Yazarlık/men-rabbuke`
+- Bilimkurgu Evreni Geliştirme — `Yazarlık/bilimkurgu-evreni-gelistirme` (2026-03-20; 1 ChatGPT sohbet / 2 mesaj, aynı gün Gemini'de sorulan iki medeniyetli gelecek sorusunun paralel kaydı).
 - Sirius Atlantis / Sirius Antika — `Yazarlık/sirius-atlantis-antika`
 - Bir Günlüğüne İnsan Olsaydın? — `Yazarlık/bir-gunlugune-insan-olsaydin`
 - At Yarışı Analiz Programı — `Uygulama/at-yarisi-analiz`
@@ -308,3 +309,13 @@ Bu yedili grubun dört KPSS sohbeti kullanıcı talebiyle kaldırılan proje ola
 - `Son Kitap` adı artık yalnızca 2087 distopik kısa öykü için kullanılır; kaynak conversation ID `698db6ea-fd74-8332-84a9-98a7498a36a7`.
 - Sarı romanı/Google Books kayıtları eski `son-kitap` klasöründen `sari-romani-yayinlama` yoluna alındı.
 - `Tanrı ile Diyalog` ve `Ayna Hikâyesi` iki ayrı kök proje değildir. İlk konuşma, aynı bulut/ayna/Tanrı sahnesinin erken kaynak taslağıdır; kanonik kök `ayna-hikayesi` olur.
+
+
+## 29.12.2026 — Ham sohbetle sınır doğrulaması
+
+- **Sirius Enterprise Nexus / Second Brain AI:** 25–26.04.2026 tarihli aynı 12 mesajlık Gemini sohbetinde önce kişisel operasyon merkezi önerisi “Second Brain AI” olarak sunulmuş, kullanıcı bu fikrin daha sonra ele alınmak üzere saklanmasını istemiş; ardından ayrı bir büyük şirketler platformu tasarımına geçmiştir. İki ürün aynı sohbeti paylaşsa da farklı kullanıcı hedefleri ve kapsamları nedeniyle `Uygulama/second-brain-ai` ile `Uygulama/sirius-enterprise-nexus` altında ayrı kalır.
+- **Bilimkurgu Evreni / Sirius Atlantis:** 20.03.2026 tarihli ChatGPT “Geleceğin Medeniyet Senaryoları” (`69bd0c84-f270-8330-aaa2-976bbb4fa471`) kullanıcının aynı sabah Gemini'de sorduğu ileri/gerilemiş toplumlar sorusuyla neredeyse aynıdır. Kayıt Sirius Atlantis / Antika'dan çıkarılıp `Yazarlık/bilimkurgu-evreni-gelistirme` kaynaklarına eşlendi.
+- **Sirius Atlantis / Sirius Antika:** 01.07.2026 tarihli kullanıcı sohbeti, Sirius Atlantis ve Sirius Antika adlarından yola çıkarak bağlantılı ama farklı sürümleri olan bir roman serisi geliştirme fikrini açıkça ortaya koyar. Diğer uzay/astronomi/Enok/komplo kayıtları referans malzemesi olarak kalır; otomatik olarak hikâye kanonu değildir.
+- **Gaia / Kaan / Aylin:** 20.03.2026 Gemini sohbetindeki AI felaketi ve zombi dışı biyolojik etki hattı, Bilimkurgu Evreni içinde alternatif hikâye adayı olarak işaretlendi. İsimler, “Sıfır Protokolü”, “Sinyal Paraziti” ve olay örgüsü Gemini önerisidir; kullanıcı tarafından kesinleştirilmemiştir.
+
+Bu düzeltmeler yeni kök proje oluşturmaz; kanonik proje sayısı **59** olarak kalır.
