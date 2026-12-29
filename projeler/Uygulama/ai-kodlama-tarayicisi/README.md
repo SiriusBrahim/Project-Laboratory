@@ -1,38 +1,43 @@
-# AI Kodlama Tarayıcısı / Multi-Agent AI Browser Studio
+# AI Agent Browser Studio
 
+- Eski adlar: AI Kodlama Tarayıcısı, AI Debate Hub
 - Kategori: Uygulama
 - Aşama: Erken ürün konsepti ve teknik mimari tasarımı
-- Ana kaynak: 1 Gemini sohbeti / 4 mesaj (16–18.11.2026)
-- İlişkili araştırma: yerel AI/kodlama araçları üzerine 2 ayrı Gemini sohbeti; bu mesajlar doğrudan ürün gereksinimi sayılmaz.
+- Doğrudan kaynak: 3 Gemini sohbeti / 9 mesaj (21.10.2026 ve 16–18.11.2026)
+- İlişkili keşif: 2 Gemini sohbeti / 3 mesaj (03.10 ve 17.10.2026); doğrudan gereksinim sayımına dahil değildir.
 
-## Amaç
+## Birleşik ürün amacı
 
-Kullanıcının kendi bilgisayarındaki proje dosyalarıyla API anahtarı gerektirmeden, web hesapları üzerinden eriştiği farklı yapay zekâları çok aşamalı kodlama ve planlama ajanları olarak kullanabileceği masaüstü tarayıcı/çalışma ortamı.
+Kullanıcının kendi web hesaplarıyla eriştiği farklı AI sistemlerini tek bir masaüstü/tarayıcı çalışma ortamında bir araya getirmek. Sistem hem AI'ların birbirlerinin yanıtlarını tartışıp değerlendirdiği bir AI Debate alanı hem de bu etkileşimi yerel proje dosyalarına ve çok aşamalı geliştirme sürecine bağlayan bir Coding Studio sunar.
 
-## Kaynakta açıkça belirtilen gereksinimler
+İki çalışma modu:
+1. **Debate modu:** Bir AI'ın yanıtını diğerine aktararak karşı görüş, eleştiri ve çapraz değerlendirme almak.
+2. **Coding Studio modu:** Yerel proje dosyaları üzerinde görev yürütmek; Mimar → Denetçi → Başmühendis aşamalarında planı olgunlaştırmak, kod değişikliklerini diff/önizleme ve kullanıcı onayıyla uygulamak.
 
-- API gerektirmeyen, kullanıcının kendi web hesaplarıyla çalışan AI arayüzleri.
+## Coding Studio için doğrulanmış kullanıcı gereksinimleri
+
+- API anahtarı gerektirmeyen, kullanıcının kendi AI web hesaplarıyla çalışma hedefi.
 - Yerel proje dosyaları ve kod bloklarıyla çalışma.
 - Birden fazla AI ajanının sırayla aynı proje fikrini geliştirmesi.
-- Rol tabanlı sıra: ilk planı hazırlayan mimar, planı eleştiren/denetleyen ajan, son hâle getiren başmühendis.
-- Otomatik ve adım adım manuel çalışma modu.
-- Plan sürümlerinin dosya olarak korunması; örneğin plan_v1, plan_v2 ve plan_final.
-- Ajan çıktılarının kullanıcı onayıyla yerel dosyalara uygulanması.
+- Mimar, Denetçi ve Başmühendis rollerinden oluşan üç aşamalı planlama hattı.
+- Manuel ve otomatik çalışma seçenekleri.
+- Plan sürümlerinin dosya olarak korunması (plan_v1, plan_v2, plan_final).
+- AI çıktılarının kullanıcı onayıyla yerel dosyalara uygulanması.
 
-## Mimari taslakta tartışılanlar
+## Mimari sınırı
 
-Gemini; Electron, WebContentsView, DOM gözlemi, MutationObserver, Markdown çıkarımı, yerel dosya/diff yönetimi ve retry/timeout gibi teknik yaklaşımlar önermiştir. Bunlar kullanıcı tarafından seçilmiş nihai teknoloji kararları değil, teknik tasarım önerileridir.
+Electron, WebContentsView, DOM gözlemi, MutationObserver, Markdown çıkarımı, retry/timeout ve benzeri teknikler konuşmalarda önerilmiştir; kesinleşmiş teknoloji kararları veya çalışan özellikler değildir. AI sağlayıcılarının web oturumlarını otomatikleştirmek platform kullanım koşulları, güvenlik ve kararlılık açısından ayrıca değerlendirilmelidir.
 
-## İlişkili fakat ayrı proje
+## Kaynak eşlemesi
 
-21.10.2026 tarihli AI Debate Hub, ChatGPT ve Gemini arasında karşılıklı tartışma/cevap aktarımı içindir. Bu proje ise kodlama iş akışı, yerel dosyalar ve çok aşamalı ajan orkestrasyonuna odaklanır. Benzer API'siz tarayıcı yaklaşımına rağmen iki ürün birleştirilmemiştir.
+- AI Debate: 21.10.2026 tarihli 2 Gemini sohbeti / 5 mesaj.
+- Coding Studio: 16–18.11.2026 tarihli 1 Gemini sohbeti / 4 mesaj.
+- İlişkili keşif: 03.10 yerel AI arayışı (1 mesaj) ve 17.10 OpenRouter/yerel kodlama araçları (2 mesaj); doğrudan ürün gereksinimi sayılmaz.
 
-## Belgeler
+## Kanonik klasör ve eski adlar
 
-- [Mevcut durum](CURRENT_STATUS.md)
-- [Proje geçmişi](PROJECT_HISTORY.md)
-- [Kararlar](DECISIONS.md)
-- [Sonraki adımlar](NEXT_STEPS.md)
-- [Zaman çizelgesi](TIMELINE_VE_KARARLAR.md)
-- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [Kaynak referansı](sources/gemini-chatgpt-export-reference.md)
+Birleşik ürün ai-kodlama-tarayicisi klasöründe tutulur. AI Debate Hub ve AI Kodlama Tarayıcısı ayrı proje kökleri değil, birleşik ürünün eski adları/kaynak dönemleridir.
+
+## Kanıt sınırı
+
+Canvas'ın oluşturulmasına ilişkin sohbet kaydı vardır; güncel Canvas içeriği, AI Studio planı, uygulama kodu, derlenebilirlik, web otomasyonu, test veya dağıtım bağımsız olarak doğrulanmamıştır.
