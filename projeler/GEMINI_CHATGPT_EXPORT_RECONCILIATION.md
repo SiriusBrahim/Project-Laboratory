@@ -92,3 +92,13 @@ Ham kaynak grubundaki AI Writer Studio klasörünün 23 Gemini sohbeti / 288 mes
 Böylece AI Yazar Stüdyosu doğrudan kaynak toplamı 24 sohbet / 528 mesaj olarak düzeltildi: Gemini 17 sohbet / 268 mesaj, ChatGPT 7 sohbet / 260 mesaj. AI Debate Hub 2 sohbet / 5 mesaja ulaştı. Dilekçe Stüdyosu AI ve AI Kodlama Tarayıcısı ayrı erken aşama proje kökleri olarak açıldı.
 
 Güncel kanonik envanter: **36 Uygulama, 21 Yazarlık, 4 Fiziksel; toplam 61 proje**.
+
+
+## 29.12.2026 — Haber, film/dizi ve web uygulaması kaynak kapsamı doğrulaması
+
+- **Sirius AI Haber:** Doğrudan ürün kaynakları 14 sohbet / 500 mesajdır (Gemini 10/334; ChatGPT 4/166). 06.04.2026 SIRIUSAI logo sohbeti 1/6 olası marka bağlamıdır; haber uygulamasına açık bağ kurulmadığı için doğrudan sayımdan çıkarılmıştır.
+- **Cinethos / CineTrack:** Doğrudan kaynak toplamı 32 sohbet / 741 mesajdır (Gemini 22/380; ChatGPT 10/361). ChatGPT kaynak indeksinde 30.10.2025 “Uygulama geliştirme sıralaması” ilk ürün sohbeti olarak eklendi. 23.10.2026 “Uygulama Planı” tam sohbeti Kitap Parçaları Arşivi kaynağıdır; yalnızca seçili ilişki keşfi talebi CineTrack'e çapraz bağlamdır.
+- **Etkileşimli Film Afişi Duvarı:** 03.07.2026 tarihli 3 mesajlık Gemini kaydı ayrı bir web/mobil poster duvarı konseptidir. Cinethos'un bir modülü olduğuna dair doğrudan kanıt olmadığından ayrı kök proje olarak korunur.
+- **PDF → EPUB:** 25.01.2026 tarihli Gemini ve ChatGPT kaynakları PDF'den EPUB'a dönüştürme uygulamasını tanımlar; CineTrack veya poster duvarıyla aynı ürün değildir.
+
+Bu denetim proje kök sayılarını değiştirmez: 36 Uygulama, 21 Yazarlık, 4 Fiziksel; toplam 61.
