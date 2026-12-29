@@ -114,8 +114,15 @@ Bu denetim proje sayısını değiştirmez: Uygulama 36, Yazarlık 21, Fiziksel 
 ## 12. E-posta, PDF kataloğu ve EPUB dönüştürme sınırı — 29.12.2026
 
 - Outlook E-posta Arşivleme: 1 Gemini sohbeti / 31 mesaj (10–11.10.2026). Kullanıcı 1.015 e-posta indirdiğini bildirmiştir; bu sayı tekrar sayılmadı. Hedef e-posta veri edinimi, TXT/PDF dışa aktarma ve ön işlemedir.
-- Kitap Parçaları Arşivleme: 3 sohbet / 18 mesaj (23.10.2026; Gemini1/2, ChatGPT2/16). E-posta kaynaklı yaklaşık 1.000 PDF kitap parçasını teknik metadata, anlamsal kimlik, arama ve ilişki keşfiyle kataloglama hedefidir.
+- Kitap Parçaları Arşivleme: **2 benzersiz sohbet / 10 mesaj** (23.10.2026; Gemini1/2, ChatGPT1/8). E-posta kaynaklı yaklaşık 1.000 PDF kitap parçasını teknik metadata, anlamsal kimlik, arama ve ilişki keşfiyle kataloglama hedefidir.
 - PDF–EPUB Dönüştürücü: 2 sohbet / 23 mesaj (25–26.01.2026; Gemini1/7, ChatGPT1/16). PDF/görsel girdisini EPUB'a dönüştürme, OCR, kapak ve içerik kalitesi üzerine ayrı üründür.
 - Karar: Outlook ile Kitap Parçaları Arşivi arasında veri kaynağı/ön işleme ilişkisi vardır; aynı ürün veya çalışan otomatik entegrasyon oldukları kanıtlanmamıştır. PDF–EPUB ayrı tutulur.
 
 Bu kaynak sınırı düzeltmesi proje köklerini değiştirmez: **Uygulama 36, Yazarlık 21, Fiziksel 4; toplam 61**. PDF–EPUB ayrıntılı sentezindeki hatalı “1 ham sohbet” sayısı 2 sohbet / 23 mesaj olarak düzeltilmiştir.
+
+
+## 13. Kitap Parçaları Arşivi duplicate source ID düzeltmesi — 29.12.2026
+
+- ChatGPT `6adbcbee-3564-83ed-b981-e7223a50cb79` UUID'si ve `chatgpt_2026-10-23_uygulama-plan.md` aynı 8 mesajlık konuşmadır; iki sohbet olarak sayılmamalıdır.
+- Kitap Parçaları Arşivi kaynak toplamı **2 benzersiz sohbet / 10 mesaj** (Gemini 1/2, ChatGPT 1/8) olarak düzeltildi.
+- Kaynak projesi ve 61 proje kökünün sayısı değişmez.
