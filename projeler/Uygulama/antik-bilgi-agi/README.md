@@ -30,3 +30,7 @@ Bu arşivdeki notlar yalnızca `ham_sohbetler/` altındaki üç ham Markdown kay
 - Kaynaklar: `sources/external_sources/` altında tutulur.
 - Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
 - Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Kaynak mutabakatı — 2026-12-29
+
+Önceki metindeki “ham sohbetler/ altındaki üç ham Markdown kaydı” ifadesi GitHub dalındaki dosya ağacıyla uyuşmuyordu. Kaynak eşlemesi: 1 Gemini sohbeti + 2 ChatGPT sohbeti = 3 sohbet / 10 mesaj. ChatGPT kaynakları conversations-001.json içinde şu kimliklerle doğrulandı: 6adcc7e8-b298-83eb-a842-a2fd49b1621a (Antik Bilgi Ağı Tasarımı) ve 6adcc834-c720-83ed-b687-7249fe74b501 (Antik Bilgi Ağı Fikri). Ham JSON/Markdown transkriptleri GitHub'a kopyalanmadı; kaynaklar dışa aktarım dosyasında/Library'de bulunur. Bu ek, eski ham_sohbetler yolu iddiasını geçersiz kılar.
