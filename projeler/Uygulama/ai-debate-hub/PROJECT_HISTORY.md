@@ -1,17 +1,8 @@
-# AI Debate Hub - Proje Geçmişi
+# AI Debate Hub — Proje Geçmişi
 
-## Sohbet kronolojisi
+- 2026-10-21 — Gemini — `2026-10-21_chatgpt-gemini-chrome.md` — 4 mesaj; AI/Chrome tabanlı yanıt aktarımı ve kullanım akışı.
+- 2026-10-21 — Gemini — `2026-10-21_debate-adli-gemini.md` — 1 mesaj; AI Debate Hub adlı Gemini Canvas oluşturma kaydı.
 
-- 2026-10-21 - 2026-10-21_debate-adli-gemini.md - 1 mesaj
+**Toplam:** 2 Gemini sohbeti / 5 mesaj.
 
-## Kaynak sınırı
-
-Bu kronoloji ham sohbet dosyalarının tarih ve mesaj metadata'sına dayanır.
-Bir konuşmada geçen bildirimler güncel canlı sistem durumu olarak kabul edilmemelidir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+İlk kaynak eski dışa aktarım klasörlemesinde AI Yazar Stüdyosu altında bulunmuş olsa da içerik ve ürün kimliği nedeniyle AI Debate Hub'a atanmıştır. Bu, AI Yazar Stüdyosu ile proje birleşmesi anlamına gelmez.
