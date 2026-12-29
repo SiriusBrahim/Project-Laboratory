@@ -124,3 +124,10 @@ Kelime Labirenti için yedi standart belge oluşturuldu. Kaynak segmenti, orijin
 - ChatGPT Conversation ID `6accbd9c-05f8-83eb-871e-32f30a16454d` dışa aktarımda doğrulandı: 12 mesaj kaydı (1 kullanıcı, 11 asistan), 13 mapping düğümü.
 - 15.07.2026 `2026-07-15_puan-sistemin-sadece.md` yürüyüş/adım ödülü sohbeti yalnızca `Uygulama/adim-odullu-uygulama/` projesine aittir; ApproveMe kaynak sayımından çıkarıldı.
 - Proje klasörleri zaten ayrılmış olduğundan kanonik proje sayısı değişmedi. Ham transkriptler GitHub'a eklenmedi.
+
+## 13. 30.12.2026 — Tekil görsel/öğrenme sohbetleri ve belirsiz tema talebi
+
+- **Galeri oluşturma** (`6ad784cb-d69c-83eb-a5cb-49438ffa6d28`, 20.10.2026): sohbet, ChatGPT ile yapılabilecek etkileşimli/görsel çalışmalar için fikir istemiyle başlar ve yıldız yaşam döngüsünü açıklayan tekil bir etkileşimli SVG deneyimi içerir. Kalıcı ürün kapsamı, uygulama gereksinimi veya devam eden proje kararı bulunmadığından bağımsız uygulama projesi sayılmadı.
+- **HTML CSS Öğrenme** (`6ad933f2-6930-83ed-bff1-f859aff1d352`, 21.10.2026): canlı önizleme aracı arayışı ve temel HTML/CSS öğrenme adımlarından oluşur. Bir editör/öğrenme ürünü geliştirme talebi değil, mevcut araçlarla öğrenme oturumudur; proje envanterine eklenmedi.
+- **Korku teması uygulama** (`6ae70e17-8834-83eb-bef1-fa3da9849f00`, 01.11.2026): dışa aktarımda yalnızca “Korku teması uygular mısın” kullanıcı mesajı vardır. Hedef uygulama, ekran, görsel ek veya devam bağlamı bu kaynak kaydında bulunmadığından herhangi bir projeye kesin atanmadı. Bu kayıt, Cinethos veya başka bir uygulamanın tema kararı olarak yorumlanmamalıdır.
+- Bu üç sohbetten yeni kanonik proje oluşturulmadı; mevcut proje kökleri ve sayımlar değiştirilmedi. Kaynak JSON'ları/transkriptleri GitHub'a eklenmedi.
