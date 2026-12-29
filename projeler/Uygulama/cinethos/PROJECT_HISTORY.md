@@ -43,3 +43,10 @@ Bir konuşmada geçen bildirimler güncel canlı sistem durumu olarak kabul edil
 - Kaynaklar: `sources/external_sources/` altında tutulur.
 - Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
 - Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+
+## ChatGPT ilk ürün kaynağı ve çapraz bağlam düzeltmesi
+
+- 30.10.2025 tarihli “Uygulama geliştirme sıralaması” sohbeti (2 mesaj), film/dizi takip, izleme listeleri, profil istatistikleri ve öneri uygulamasının temel gereksinimlerini ilk kez açıkça tanımlar. Doğrudan ürün kaynağıdır.
+- 23.10.2026 tarihli “Uygulama Planı” sohbetinin ana projesi PDF kitap parçalarının anlamsal arşivlenmesidir. Kullanıcı yalnızca “İlişki keşfi” bölümünü CineTrack'e uyarlamayı istemiştir; bu nedenle tam sohbet Cinethos doğrudan kaynak sayımına dahil edilmez.
+- Doğrudan toplam: Gemini 22 sohbet / 380 mesaj; ChatGPT 10 sohbet / 361 mesaj; **32 sohbet / 741 mesaj**.
