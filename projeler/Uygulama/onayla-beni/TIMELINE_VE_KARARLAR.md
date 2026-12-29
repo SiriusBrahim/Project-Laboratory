@@ -1,44 +1,33 @@
 ---
 kaynaklar: "Gemini ve ChatGPT"
 proje: "onayla-beni"
-guncelleme_tarihi: "2026-12-24"
+guncelleme_tarihi: "2026-12-30"
 ---
 
-# onayla-beni - Birleşik Zaman Çizelgesi ve Karar Takibi
+# Onayla Beni / ApproveMe — Zaman Çizelgesi ve Karar Takibi
 
-Bu dosya yalnızca `ham_sohbetler/` altındaki Gemini ve ChatGPT ham sohbet metinlerinden ve bağlantılı eşleme kanıtlarından üretilmiştir.
+Bu zaman çizelgesi yalnızca ApproveMe'ye doğrudan ait iki kaynak sohbeti kapsar.
 
-## 1. Birleşik İlerleme Zaman Çizelgesi
+## 1. Birleşik ilerleme zaman çizelgesi
 
-| Tarih | Kaynak | Sohbet Dosyası | Somut adım / karar |
+| Tarih | Kaynak | Sohbet dosyası | Somut adım / karar |
 |---|---|---|---|
-| 2026-07-15 | Gemini | `2026-07-15_puan-sistemin-sadece.md` | Kullanıcı **Tarih:** 2026-07-15T02:37:22.412Z Kullanıcılarına gerçekten yürüdükçe ödül veren bir uygulama yapabilir miyiz? Ama sistem kendi kendini beslemeli. Yani hem bana kazandırmalı hem kullanıcılara Gemini |
-| 2026-10-12 | ChatGPT | `chatgpt_2026-10-12_onayla-beni-uygulama.md` | 2026-10-12: Mizahi, resmi veya övgülü yanıt veren mobil hizmet tasarlandı. Model küçük ödemeli mikro işlemlere dayanıyordu. |
-| 2026-10-12 | Gemini | `2026-10-12_onay-kullanici-kullanicinin.md` | Kullanıcı **Tarih:** 2026-10-12T10:44:36.688Z akşam izlediğim skeçten bir uygulama fikri geldi aklıma. onaylanma üzerine bir skeçti. atıyorum yaptığın birşey onaylansın ister ya insan. işte uygulamada hesap açan insanlar; yaptığı,söylediği, veya herhangi bir şeyi uygulama tarafın... |
+| 2026-10-12 | Gemini | `2026-10-12_onay-kullanici-kullanicinin.md` | Kullanıcı, günlük olayların/kararların/başarıların kişiselleştirilmiş onaylanacağı bir uygulama fikri sundu. |
+| 2026-10-12 | ChatGPT | `chatgpt_2026-10-12_onayla-beni-uygulama.md` | Kullanıcı ApproveMe ürün özetini sundu: metin/ses girdisi, resmî/övgülü/mizahi onay modları, sesli VIP ve küçük ücretli işlem yaklaşımı. ChatGPT dışa aktarımında 12 mesaj kaydı (1 kullanıcı, 11 asistan) ve 13 mapping düğümü vardır. |
 
-## 2. Özellik ve Karar Yaşam Döngüsü
+## 2. Özellik ve karar yaşam döngüsü
 
-| Özellik / Karar | İlk Tarih & Kaynak | Son Durum | Durum Etiketi | Not |
+| Özellik / karar | İlk tarih ve kaynak | Son durum | Durum etiketi | Not |
 |---|---|---|---|---|
-| Belirli özellik/karar yaşam döngüsü | Belirlenemedi | Ham sohbetlerde devamlılık veya değişim kanıtı yetersiz | Durum belirlenemedi | Bu nedenle karar yaşam döngüsü etiketi atanmadı. |
+| Kişiselleştirilmiş onay/sertifika | 2026-10-12, Gemini + ChatGPT | Ürün fikri ve planlama aşaması | Taslak | Kod, ödeme entegrasyonu veya canlı hizmet kanıtı yok. |
+| Mikro-ödeme | 2026-10-12, ChatGPT | Kullanıcının tarif ettiği gelir yaklaşımı | Kullanıcı hedefi | Kesin fiyat/ödeme sağlayıcısı belirlenmedi. |
 
-## 3. Çapraz Kaynak Çelişkileri
+## 3. Çapraz kaynak ve klasör sınırı
 
-- Ham sohbet dosyaları arasında doğrudan, aynı konuya ait açık bir çelişki veya kopukluk bulunamadı.
+- 15.07.2026 tarihli `2026-07-15_puan-sistemin-sadece.md` yürüyüş/adım ödülü fikridir; ApproveMe'ye ait değildir.
+- Yürüyüş ödülü kaydı `Uygulama/adim-odullu-uygulama/` altında tek kanonik proje kaynağı olarak korunur.
+- Aynı klasörde daha önce görünmüş olması, iki fikrin birleştirildiği anlamına gelmez.
 
-## Ek: Ham Kaynakta Eksik Dış Kaynaklar
+## 4. Kanıt sınırı
 
-- 2026-10-12 - `chatgpt_2026-10-12_onayla-beni-uygulama.md`: Google Play, Apple App Store ve KVKK yönergeleri bağlantılı; sayfa içerikleri dışa aktarımda arşivli değil.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
-
-## Dış Kaynaklar ve Kanıtlar
-
-- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
-- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
-- Bu proje için doğrulanmış dış kaynak dosyası bulunmadı.
+Asistanın kredi ekonomisi, ödeme sağlayıcısı, büyüme ve mimari önerileri kullanıcı kararı olarak sınıflandırılmaz. Kod, test, ödeme ve dağıtım kanıtı bulunmamaktadır.
