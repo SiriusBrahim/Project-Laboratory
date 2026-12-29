@@ -14,7 +14,7 @@
 - 2026-03-09 [Gemini] `2026-03-09_adam-tanri-senin.md` — 2 mesaj — Bir hikaye taslağı bu. Adam, kendini bulutların üzerinde bir dev ayna karşısında aynadaki yansıyan silüetine bakarken bulur. (Öncesini hatırlamaz, o ana nasıl geldiğini vs. Sanki hayata İlk kez gözlerini o ayna karşısında açmış gibidir). Ke
 - 2026-11-29 [ChatGPT] `chatgpt_2026-11-29_kuranda-yarat-l-s-evreleri.md` — 5 mesaj — Kullanıcı, Kur’an’daki altı gün/evre anlatısını kozmoloji ve Dünya tarihine eşleyen altı aşamalı taslağın değerlendirilmesini istedi.
 
-- 2025-06 [ChatGPT] `Kurbanın Anlamı ve Değişimi` — 2 mesaj — Kurban ibadetinin tarihsel ve manevi anlamındaki değişimine ilişkin bir metni düzenleme/genişletme talebi. Ayna Hikâyesi projesine kullanıcı onayıyla kavramsal/felsefi arka plan kaynağı olarak eklendi; fedakârlık, teslimiyet, değer ve vazgeçme iradesi gibi temalar için düşünsel referanstır. Sohbetin kendi başına hikâye sahnesi, karakter kararı veya kanon oluşturduğu varsayılmaz. Tarihin günü mevcut kayıt bağlamında doğrulanamadığı için ay düzeyinde yazılmıştır.
+- [ChatGPT; tarih doğrulanmadı] `Kurbanın Anlamı ve Değişimi` — 2 mesaj — Kurban ibadetinin tarihsel ve manevi anlamındaki değişimine ilişkin bir metni düzenleme/genişletme talebi. Ayna Hikâyesi projesine kullanıcı onayıyla kavramsal/felsefi arka plan kaynağı olarak eklendi; fedakârlık, teslimiyet, değer ve vazgeçme iradesi gibi temalar için düşünsel referanstır. Sohbetin kendi başına hikâye sahnesi, karakter kararı veya kanon oluşturduğu varsayılmaz. Tarihin günü mevcut kayıt bağlamında doğrulanamadığı için ay düzeyinde yazılmıştır.
 
 ## Sınırlar
 
