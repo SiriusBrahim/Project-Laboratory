@@ -1,5 +1,5 @@
-# Kaynak İndeksi — Tarihsel Dosya Adı Uyumluluğu
+# İlham Uygulaması — Tarihsel Kaynak İndeksi Uyumluluğu
 
-Bu dosya eski arşiv sürümünde yanlışlıkla ChatGPT kaynak indeksi adıyla oluşturulmuştur. Projenin doğrudan kaynağı ChatGPT değil, Gemini'dir.
+Bu yol eski arşiv sürümünde yanlışlıkla ChatGPT kaynak indeksi olarak adlandırılmıştır. İlham Uygulaması'nın 11.10.2026 tarihli doğrudan kaynağı Gemini sohbetidir.
 
-Güncel indeks: [gemini-source-index.md](gemini-source-index.md).
+Doğru kayıt: [gemini-source-index.md](gemini-source-index.md). Bu projeye eşlenmiş ChatGPT sohbeti bulunmamaktadır.
