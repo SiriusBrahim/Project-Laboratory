@@ -1,36 +1,23 @@
-# ai-debate-hub - Birleşik Zaman Çizelgesi ve Karar Takibi
+# AI Debate Hub — Zaman Çizelgesi ve Kararlar
 
-Bu dosya yalnızca `ham_sohbetler/` altındaki ham sohbet metinlerinden üretilmiştir.
+| Tarih / saat (UTC) | Kaynak | Gelişme |
+|---|---|---|
+| 2026-10-21 19:27 | Gemini | API'siz, hesap oturumlarını kullanan ChatGPT + Gemini tarayıcı uygulaması talebi. |
+| 2026-10-21 19:31 | Gemini | Bölünmüş ekran ve cevapların birbirine aktarılması talebi. |
+| 2026-10-21 19:33 | Gemini | Otomatik aktarım ve manuel aktarım butonları; kullanıcının müdahale edebilmesi. |
+| 2026-10-21 19:34 | Gemini | AI Debate Hub adlı Canvas oluşturma kaydı. |
 
-## 1. Birleşik İlerleme Zaman Çizelgesi
+## Karar durumu
 
-| Tarih | Kaynak | Sohbet Dosyası | Somut adım / karar |
-|---|---|---|---|
-| 2026-10-21 | Gemini | `2026-10-21_debate-adli-gemini.md` | Kullanıcı **Tarih:** 2026-10-21T19:34:41.628Z AI Debate Hub adlı Gemini Canvas oluşturuldu Gemini **Tarih:** 2026-10-21T19:34:41.628Z _(Yanıt yok veya yapılandırılmış HTML içerik bulunamadı)_ --- |
+| Başlık | Durum |
+|---|---|
+| İki AI web arayüzünü aynı akışta kullanma | Kullanıcı gereksinimi |
+| API gerektirmeyen oturum tabanlı kullanım | Kullanıcı gereksinimi |
+| Otomatik ve manuel cevap aktarımı | Kullanıcı gereksinimi |
+| Kullanıcının akışa müdahalesi | Kullanıcı gereksinimi |
+| Chrome Extension ve DOM otomasyonu | Asistanın teknik önerisi |
+| Çalışan prototip/Canvas kapsamı | Dışa aktarımda doğrulanamadı |
 
-## 2. Özellik ve Karar Yaşam Döngüsü
+## Kaynak atama notu
 
-| Özellik / Karar | İlk Tarih & Kaynak | Son Durum | Durum Etiketi | Not |
-|---|---|---|---|---|
-| 2026-10-21_debate-adli-gemini | 2026-10-21 & Gemini | Kaynak metinde geçen proje bağlamı doğrulanıyor | AKTİF | `2026-10-21_debate-adli-gemini.md` |
-
-## 3. Çapraz Kaynak Çelişkileri
-
-- Ham sohbetlerde aynı konuda açık bir karşıtlık veya çelişen karar bulunmadı; eksik veya belirsiz karşılaştırmalar için ham kaynaklar esas alınmalıdır.
-
-## Kaynak Belirsizlikleri
-
-- Bu dosyada yargı veya iddia eklenmemiştir; tablolar yalnızca ham dosya adları, tarihleri ve metinlerden okunabilir kısa özetleri listeler.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
-
-## Dış Kaynaklar ve Kanıtlar
-
-- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
-- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
-- Bu proje için doğrulanmış dış kaynak dosyası bulunmadı.
+Dört mesajlık ana sohbet ve aynı tarih/saatteki Canvas oluşturma kaydı birlikte değerlendirilir: 2 Gemini sohbeti / 5 mesaj.

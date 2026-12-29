@@ -1,22 +1,25 @@
-# AI Debate Hub - Mevcut Durum
+# AI Debate Hub — Mevcut Durum
 
-## Kaynaklardan görülen durum
+**Aşama:** Erken ürün gereksinimi ve Canvas oluşturma beyanı. Çalışan uygulama doğrulanmamıştır.
 
-- Sohbet arşivinde bu bağlamda 1 konuşma bulunmuştur.
-- Konuşmaların somut proje kararları ve raporlanan durumları ham sohbetlerde korunmuştur.
+## Kaynak kapsamı
 
-## Öne çıkan kullanıcı taleplerinden örnekler
+- 2 Gemini sohbeti / 5 mesaj.
+- 21.10.2026 19:27–19:37 UTC: dört mesajlık ürün gereksinimi konuşması.
+- 21.10.2026 19:34 UTC: “AI Debate Hub adlı Gemini Canvas oluşturuldu” şeklinde bir mesajlık oluşturma kaydı.
 
-- AI Debate Hub adlı Gemini Canvas oluşturuldu
+## Netleşen işlevler
 
-## Belirtilmemiş / Açık soru
+- ChatGPT ve Gemini'yi API kullanmadan, oturum açılmış web hesapları üzerinden kullanma.
+- İki AI ekranını bölünmüş görünümde izleme.
+- Bir AI'ın cevabını diğerine otomatik veya kullanıcı tarafından tetiklenen manuel aktarım ile iletme.
+- Kullanıcının tartışmayı durdurup kendi mesajını ekleyebilmesi ve akışı yönlendirmesi.
 
-- Güncel kod, derleme veya canlı sistem durumu bağımsız olarak doğrulanmamıştır.
-- Sohbetlerde tamamlandı olarak belirtilmeyen işler doğrulanmış tamamlanmış iş sayılmamıştır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+## Henüz belirlenmeyenler
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+- Uzantı, bağımsız masaüstü tarayıcısı veya başka bir platform olarak mı geliştirileceği.
+- Otomatik aktarımın sınırları, tur sayısı, durdurma koşulu ve döngü koruması.
+- Oturum yönetimi, web sitelerinin otomasyon/iframe politikaları ve arayüz değişimlerine dayanıklılık.
+- Gerçek kaynak kodu, test, paketleme ve dağıtım durumu.
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Gemini'nin Chrome Extension, DOM injection ve otomatik tartışma döngüsü önerileri uygulanmış karar olarak kabul edilmez.

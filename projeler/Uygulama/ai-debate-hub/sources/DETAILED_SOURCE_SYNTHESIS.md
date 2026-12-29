@@ -1,28 +1,34 @@
-# AI Debate Hub - Ayrıntılı Kaynak Sentezi
+# AI Debate Hub — Ayrıntılı Kaynak Sentezi
 
 ## Kaynak kapsamı
 
-- Bu sentezin kaynağı: 1 ham sohbet dosyası.
-- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
+- Gemini: **2 sohbet / 5 mesaj**.
+- Ana sohbet: `2026-10-21_chatgpt-gemini-chrome.md` — 4 mesaj.
+- Canvas kayıt sohbeti: `2026-10-21_debate-adli-gemini.md` — 1 mesaj.
 
-## Kaynaklanan kullanıcı taleplerinden örnekler
+## Kullanıcı tarafından tarif edilen ürün
 
-- AI Debate Hub adlı Gemini Canvas oluşturuldu
+Kullanıcı ChatGPT ve Gemini'yi API anahtarı gerektirmeden, kendi hesap oturumları üzerinden tek bir uygulamada kullanmak ister. İki AI bölünmüş ekranda görünür; birinin cevabı diğerine aktarılır ve iki AI kullanıcının başlattığı konu üzerinden karşılıklı cevap üretir.
 
-## Belirsizlikler
+İkinci kullanıcı mesajı, iki AI'ın birbirinin cevabını kullanıcı adına iletmesini talep eder. Üçüncü kullanıcı mesajı, otomatik aktarımın yanında manuel aktarım butonları ve kullanıcının araya girerek akışı yönetebilmesini açıkça ekler.
 
-- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
-- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+## Kaynak eşleştirmesi
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+21.10.2026 19:34:41 UTC zaman damgalı tek mesaj “AI Debate Hub adlı Gemini Canvas oluşturuldu” kaydı, aynı gün yaklaşık bir dakika önce devam eden ChatGPT/Gemini tartışma konsolu sohbetiyle ürün adı ve amaç bakımından eşleşir. Bu nedenle iki kaynak tek proje altında birleştirilmiştir.
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Asistanın teknik önerileri
 
-## Güncel Harici Kaynak Durumu
+Chrome Extension, tabs/scripting izinleri, content script, DOM alanlarına mesaj yazma ve cevapları otomatik alıp aktarma Gemini'nin önerileridir. Dışa aktarımda uzantının kaynak kodu, Canvas içeriği, test veya paketleme kanıtı bulunmaz.
 
-- Doğrulanmış harici kaynak sayısı: 0.
-- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
-- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.
+## Açık noktalar ve riskler
+
+- AI sitelerinin iframe/otomasyon kısıtlamaları ve DOM arayüzlerinin değişmesi.
+- Çerez/oturum yönetiminin güvenliği ve kullanıcı verilerinin korunması.
+- Otomatik aktarımın sonsuz döngüye girmemesi için azami tur ve durdurma kuralları.
+- Kullanıcı araya girdiğinde mevcut turun nasıl bölüneceği.
+- Mesaj aktarılmadan önce düzenleme ve denetleme.
+- Çalışan Canvas/prototipin gerçek kapsamı.
+
+## Kaynak sınırı
+
+Canvas oluşturma kaydı, Canvas içeriğinin dışa aktarımda bulunduğu anlamına gelmez. Bu sentez 2 sohbet / 5 mesajı kapsar ve uygulama başarıyla tamamlandı iddiasında bulunmaz.
