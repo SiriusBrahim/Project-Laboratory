@@ -72,3 +72,15 @@ Ham sohbet Markdown transkriptleri, ZIP dışa aktarımları ve conversations-00
 - **Gaia / Kaan / Aylin adayı:** AI felaketi ve zombi dışı biyolojik etki sohbeti, Bilimkurgu Evreni içinde alternatif fikir olarak kaydedilir. Karakterler, adlar, mekanizma ve final Gemini tarafından önerilmiş, kullanıcı tarafından kesin kanon olarak onaylanmamıştır.
 
 Bu güncelleme proje kök sayısını değiştirmez: Uygulama 34, Yazarlık 21, Fiziksel 4; toplam **59**.
+
+
+## 9. AI Yazar Stüdyosu kaynak sınırı düzeltmesi — 29.12.2026
+
+- AI Yazar Stüdyosu kaynak grubu 23 Gemini / 7 ChatGPT kaydı ile başlamıştı. Ham transkript incelemesi sonrası 6 Gemini sohbeti ayrıldı: 3 sohbet ayrı uygulamaya atandı (Dilekçe Stüdyosu AI, AI Debate Hub, AI Kodlama Tarayıcısı), 3 sohbet genel keşif olarak kapsam dışında bırakıldı.
+- AI Yazar Stüdyosu güncel doğrudan kaynakları: **24 sohbet / 528 mesaj** (Gemini 17/268; ChatGPT 7/260).
+- AI Debate Hub: **2 Gemini sohbeti / 5 mesaj**. 21 Ekim gereksinim konuşması, aynı günkü Canvas oluşturma kaydıyla eşlendi.
+- Dilekçe Stüdyosu AI: **1 Gemini sohbeti / 5 mesaj**; yeni proje kökü.
+- AI Kodlama Tarayıcısı: **1 Gemini sohbeti / 4 mesaj**; 16–18 Kasım çoklu ajan ve yerel kod iş akışı fikri; yeni proje kökü.
+- Genel keşif: 1 Şubat kişisel klon chatbotu (4 mesaj), 3 Ekim yerel model arayışı (1 mesaj), 17 Ekim OpenRouter/yerel kodlama aracı (2 mesaj) proje kökü oluşturmadan kaynak dışı olarak kaydedildi.
+
+Kanonik envanter güncellendi: **Uygulama 36, Yazarlık 21, Fiziksel 4; toplam 61 proje**.
