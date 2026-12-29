@@ -128,5 +128,5 @@ Bu denetim proje sayısını değiştirmez: Uygulama 34, Yazarlık 21, Fiziksel 
 - CineTrack'in silinen kaynaklardan türeyen çapraz referansları kaldırıldı; doğrudan kaynakları ve bağımsız özellik kayıtları korundu.
 - Ana yazarlık ZIP arşivindeki yinelenen ek dosyaları, kanonik proje klasörlerinde tutuldukları için arşiv kopyasından çıkarıldı.
 - Güncel kanonik kökler: **Uygulama 34, Yazarlık 21, Fiziksel 4; toplam 59**.
-- Güncel recursive tree: **915 kayıt**; kesilme yok.
+- Güncel recursive tree: **912 kayıt**; kesilme yok.
 - Kategori README indeksleri: Uygulama 34/34, Yazarlık 21/21, Fiziksel 4/4. Standart yedi belge setinde eksik: **0/59**.

@@ -2,7 +2,7 @@
 
 Uygulama ve oyun projeleri bu klasörde tutulur. Her proje kendi alt klasöründedir.
 
-**Kanonik proje sayısı: 36**
+**Kanonik proje sayısı: 34**
 
 ## Projeler
 - [adim-odullu-uygulama](./adim-odullu-uygulama/)
