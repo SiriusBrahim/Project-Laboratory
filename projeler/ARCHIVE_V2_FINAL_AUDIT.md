@@ -98,3 +98,14 @@ Kanonik envanter güncellendi: **Uygulama 36, Yazarlık 21, Fiziksel 4; toplam 6
 - AI Kodlama Tarayıcısı: 1 Gemini sohbeti / 4 mesaj; iki genel yerel model araştırması ilişkili fakat doğrudan olmayan bağlam olarak ayrı tutuldu.
 - Ham ZIP/JSON sohbet dışa aktarımları GitHub dalında: **0**.
 - Yeni iki kök için README, PROJECT_HISTORY, CURRENT_STATUS, DECISIONS, NEXT_STEPS, TIMELINE_VE_KARARLAR ve sources/DETAILED_SOURCE_SYNTHESIS belgeleri mevcut.
+
+
+## 11. Haber ve film uygulamaları için ham kaynak denetimi — 29.12.2026
+
+- Sirius AI Haber doğrudan kapsamı 14 sohbet / 500 mesaj (Gemini 10/334; ChatGPT 4/166) olarak belgelendi. 06.04.2026 SIRIUSAI logo konuşması uygulamaya açıkça bağlanmadığı için 1 sohbet / 6 mesajlık ortak marka adayı statüsünde ve ürün sayımına dahil değil.
+- Sirius AI Haber'de 21.04.2026 sadeleştirme kararı dedektif modülünü kaldırır, clustering mantığını korur; ortak bulut havuzu kullanıcı tarafından onaylanır. 13.05.2026'da o aşamadaki clustering kodunda kota tüketmemek için AI kullanılmaması istenir.
+- Cinethos / CineTrack doğrudan kaynak toplamı 32 sohbet / 741 mesajdır. ChatGPT indeksine 30.10.2025 temel ürün gereksinim kaydı eklendi; 23.10.2026 PDF arşivi sohbeti tam kaynak olarak Cinethos'tan çıkarılıp yalnızca seçili pasaj düzeyinde çapraz bağlam olarak belirtildi.
+- Etkileşimli Film Afişi Duvarı, 03.07.2026 tarihli üç mesajlık ayrı bir web/mobil konsepttir; poster görselleri ve TMDB teması nedeniyle Cinethos ile konu yakınlığı olsa da ürün birleşmesi için kanıt yoktur.
+- PDF → EPUB dönüştürücü de ayrı bir ürün olarak kalır.
+
+Bu denetim proje sayısını değiştirmez: Uygulama 36, Yazarlık 21, Fiziksel 4; toplam **61 proje**.
