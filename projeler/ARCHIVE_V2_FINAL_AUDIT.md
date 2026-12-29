@@ -45,7 +45,7 @@ Kelime Labirenti için yedi standart belge oluşturuldu. Kaynak segmenti, orijin
 
 ## 5. Son doğrulama
 
-- Son proje değişiklikleri ve audit güncellemesi sonrasında recursive Git tree yeniden doğrulandı: **914 kayıt**, kesilme yok.
+- Son proje değişiklikleri ve audit güncellemesi sonrasında recursive Git tree yeniden doğrulandı: **918 kayıt**, kesilme yok.
 - Kategori indeksi: Uygulama **33/33** gerçek proje köküyle birebir eşleşiyor.
 - Standart yedi belge seti: **0/58 eksik**.
 - Farklı proje kökleri arasında birebir aynı blob içeriği: **0**.
