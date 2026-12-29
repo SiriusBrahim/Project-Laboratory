@@ -9,3 +9,12 @@
 
 ## Kanıt ayrımı
 Kullanıcı gereksinimleri, asistan önerileri ve sohbet içinde bildirilen durumlar ayrıntılı sentezde ayrıştırılmıştır. Öneri, uygulanmış karar olarak yorumlanmamalıdır.
+
+
+## Kaynak zinciri ve sınır — 29.12.2026
+
+- Kullanıcı 23.10.2026 sohbetinin başında yaklaşık 1.000 kitap parçasını e-postasından PDF olarak indirdiğini belirtmiştir. Bu, Outlook E-posta Arşivleme çalışmasıyla veri kökeni düzeyinde ilişkiyi destekler.
+- Outlook E-posta Arşivleme, e-postadan dosya çıkarma/ön işleme hattı olarak ayrı kalır.
+- Kitap Parçaları Arşivi, elde edilmiş PDF parçalarına katalog, metadata, anlamsal kimlik ve keşif katmanı sunan ayrı uygulamadır.
+- Outlook→Kitap Arşivi otomatik entegrasyonu veya ortak kod tabanı kaynakta belirtilmemiştir.
+- PDF→EPUB, yalnızca dosya formatı ve içerik dönüşümüne odaklanan bağımsız araçtır.
