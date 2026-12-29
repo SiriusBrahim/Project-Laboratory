@@ -1,30 +1,19 @@
 # AI Debate Hub
 
-- Kategori: Diger
-- Depo durumu: Yeni
-- Ham sohbet sayısı: 1
+- Kategori: Uygulama
+- Aşama: Gemini Canvas / erken ürün fikri
+- Doğrudan kaynak: 2 Gemini sohbeti / 5 mesaj (21.10.2026)
 
-## Kapsam
+## Amaç
+ChatGPT ve Gemini gibi farklı yapay zekâların yanıtlarını karşılıklı olarak birbirine aktararak tartışma/karşılaştırma akışı oluşturmak. Kaynaklardan biri AI Debate Hub Canvas oluşturma kaydı, diğeri aynı gün AI sohbetlerini Chrome üzerinden kullanma/bağlama bağlamındaki gereksinim konuşmasıdır.
 
-Bu klasör, Gemini sohbet geçmişinde AI Debate Hub bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
+## Kaynak eşlemesi
+- `2026-10-21_chatgpt-gemini-chrome.md` — Gemini, 4 mesaj.
+- `2026-10-21_debate-adli-gemini.md` — Gemini, 1 mesaj.
+- Toplam 2 sohbet / 5 mesaj.
 
-## Sonuçların kapsam sınırı
+## Ayrı tutulması gereken proje
+AI Kodlama Tarayıcısı, yerel proje dosyaları ve üç aşamalı kodlama ajanı iş akışına odaklanır. AI Debate Hub ise AI'lar arası tartışma/yanıt aktarımıdır. Tarayıcı yaklaşımındaki benzerlik ürün birleşmesi değildir.
 
-- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
-- Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
-- Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
-
-## Arşiv belgeleri
-
-- Mevcut durum: CURRENT_STATUS.md
-- Kararlar: DECISIONS.md
-- Sonraki adımlar: NEXT_STEPS.md
-- Proje geçmişi: PROJECT_HISTORY.md
-- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Kanıt sınırı
+Canvas'ın oluşturulduğuna ilişkin sohbet kaydı vardır; güncel Canvas içeriği, uygulama kodu, derlenebilirlik veya canlı servis durumu bağımsız olarak doğrulanmamıştır.
