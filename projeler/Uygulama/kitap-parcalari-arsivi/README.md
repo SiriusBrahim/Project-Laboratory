@@ -2,7 +2,7 @@
 
 Yaklaşık 1.000 PDF kitap parçasına teknik ve anlamsal kimlik kazandırmayı; doğal dilde arama, ortak kavram, benzer metin ve karşıt fikir keşfini sağlamayı hedefleyen yerel-first metin arşivi.
 
-- Kaynak: 3 sohbet (Gemini 1, ChatGPT 2), 18 mesaj; tümü 2026-10-23.
+- Kaynak: **2 sohbet / 10 mesaj** (Gemini 1/2 mesaj; ChatGPT 1/8 mesaj); tümü 2026-10-23.
 - Aşama: Ürün gereksinimi ve mimari taslak.
 
 ## Kaynak temelli kapsam
