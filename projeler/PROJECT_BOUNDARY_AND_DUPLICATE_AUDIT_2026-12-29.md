@@ -201,3 +201,36 @@ AI Debate Hub, AI Kodlama Tarayıcısı ve AI Yazar Stüdyosu aynı kullanıcı 
 - ChatGPT `Otomasyonları Hatırlama`, 21.12.2026, conversation ID `6b298c02-3c00-83eb-a975-b456cc00063a`.
 - Ham kullanıcı mesajı, Gemini ve ChatGPT otomasyonlarıyla ilgili geçmişi sorar; ardından sohbetleri merkezi Project-Laboratory GitHub deposuna proje halinde aktararak mevcut kaynaklarla paralel kontrol etme talebine döner. Devamı ChatGPT Projeler alanı ve dışa aktarım yöntemini sorgular.
 - Bu içerik Cinethos ürün işlevi/kararı değildir. Merkezi arşiv/otomasyon çapraz bağlamında tutulur; Cinethos doğrudan kaynak sayımına eklenmez.
+
+
+## 20. E-posta, PDF kitap kataloğu ve EPUB dönüştürme hattı — 29.12.2026
+
+Ham sohbetler üç farklı uygulama hedefini gösterir. Aynı PDF/metin dosyalarıyla çalışmaları, tek ürün veya tek uygulama olduklarını göstermez.
+
+### Outlook E-posta Arşivleme — veri edinme / ön işleme
+
+- Kaynak: Gemini `2026-10-10_text-outlook-python.md`, 10–11.10.2026, 31 mesaj.
+- İlk hedef seçili Outlook e-postalarının gövdesini ayrı TXT dosyaları olarak indirmektir.
+- Yeni Outlook/Office COM uyumsuzluğu ve IMAP kimlik doğrulama sorunları ele alınmış; kullanıcı IMAP'e geçtikten sonra 1.015 e-postanın dönüştürüldüğünü bildirmiştir. 1.015 sayısı kullanıcı beyanıdır; bu arşiv turunda dosyalar yeniden sayılmamıştır.
+- Sohbetin devamında e-posta gövdelerinden kitap parçası PDF'leri oluşturma, klasörleme, kullanıcının kendi hikâyesini PDF olarak verip anlamsal ilham eşleştirme ve canlı ilerleme gösteren dashboard talepleri açılmıştır.
+- Ürün odağı: kaynağı e-posta olan veri edinimi, dışa aktarma ve ön işleme.
+
+### Kitap Parçaları Arşivleme — katalog ve semantik keşif
+
+- Kaynaklar: 23.10.2026 tarihli 3 sohbet / 18 mesaj (Gemini 1/2; ChatGPT 2/16).
+- Kullanıcı, yaklaşık 1.000 farklı kitaptan gelen kısa parçaları daha önce e-postasından PDF olarak indirdiğini belirtmiş; ihtiyacını bu parçaların teknik detaylarını ve anlamsal kimliğini çıkaran basit bir program olarak tanımlamıştır.
+- Ayrı ürün hedefi: PDF başına teknik metadata, tür/alt tür, anlatım, varlıklar, kavramlar, temalar, doğal dilde arama ve benzer/ortak/karşıt fikir ilişkilerini açıklanabilir kanıtlarla göstermek.
+- Outlook E-posta Arşivleme'den gelen dosyalar olası giriş verisidir; fakat otomatik entegrasyon, ortak kod tabanı veya tek uygulama oldukları kaynaklarda belirtilmemiştir.
+
+### PDF–EPUB Dönüştürücü — format dönüşümü
+
+- Kaynaklar: 25–26.01.2026, 2 sohbet / 23 mesaj (Gemini 1/7; ChatGPT 1/16).
+- Kullanıcı PDF/görsel girdilerinden daha profesyonel EPUB çıktısı üretmeye yönelik mevcut web uygulamasını geliştirmek istemiştir.
+- Konular OCR, satır başı bozuk karakterler, sayfa numarası/dipnot ayrıştırma, kapak tespiti, dosya türü seçimi, çoklu PDF metadata kapsamı ve mobil dağıtımdır.
+- Ürün odağı dönüştürme motorudur; Outlook e-postalarını toplama veya PDF parça kataloğu oluşturma değildir.
+
+### Sınır kararı
+
+- Outlook → Kitap Parçaları Arşivi ilişkisi **olası kaynak/veri yaşam döngüsü bağlantısı** olarak gösterilir; doğrulanmış entegrasyon iddiası yapılmaz.
+- PDF–EPUB Dönüştürücü, aynı dosya formatıyla çalışmasına rağmen farklı giriş/çıktı amacı nedeniyle ayrı kalır.
+- Bu üç proje birleştirilmez; birbirlerine yalnızca açık çapraz bağlantılar verilir.
