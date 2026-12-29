@@ -28,3 +28,7 @@ Ayrıntılı kayıt: `TIMELINE_VE_KARARLAR.md`.
 - Kaynaklar: `sources/external_sources/` altında tutulur.
 - Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
 - Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## 2026-12-29 kaynak doğrulama eki
+
+ChatGPT dışa aktarımındaki iki kayıt (6adcc7e8-b298-83eb-a842-a2fd49b1621a, 6adcc834-c720-83ed-b687-7249fe74b501) doğrulandı. Her biri 4 mesaj düğümü (1 kullanıcı, 3 asistan) içerir. Gemini kaydıyla birlikte proje kaynak toplamı 3 sohbet / 10 mesajdır. Ham transkriptler GitHub dalında bulunmaz; kaynak JSON Library/dışa aktarım dosyasında kalır.
