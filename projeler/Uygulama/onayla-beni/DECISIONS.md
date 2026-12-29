@@ -1,24 +1,19 @@
-# Yürüyüş Ödülü ve OnaylaBeni Fikirleri — Kararlar
+# OnaylaBeni / ApproveMe ve Yürüyüş Ödülü — Kararlar
 
-## Kullanıcının belirttiği noktalar
-- Yürüdükçe ödül veren, geliştirene ve kullanıcıya yarar sağlayan fikir sordu (2026-07-15; `2026-07-15_puan-sistemin-sadece.md`); bu model kararı değil.
-- Her onaylanmanın cüzi ücretli olacağını belirtti (2026-10-12; `2026-10-12_onay-kullanici-kullanicinin.md`).
-- Koddan önce yapının ayrıntılı anlatılmasını istedi (2026-10-12; aynı dosya).
-## Asistan önerileri (seçilmiş sayılmaz)
-B2B/affiliate, kredi, ücretsiz hak, sertifika, ses, AI modları ve mimari önerileri kullanıcı tarafından tek tek kabul edilmedi (`2026-07-15_puan-sistemin-sadece.md`, `2026-10-12_onay-kullanici-kullanicinin.md`, `chatgpt_2026-10-12_onayla-beni-uygulama.md`).
-## Gözden Geçirilmesi Gereken Eski Kararlar
-Sessizce terk edilmiş seçilmiş karar kanıtı yok; Temmuz ve Ekim fikirleri ayrı tutuldu.
+## Ürün sınırı
+Yürüyüşe dayalı ödül fikri ile ücretli yapay zekâ onay/sertifika fikri farklı kullanıcı problemlerini çözer. Aynı klasörde bulunmaları ürün birleştirme kararı değildir.
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+## Kullanıcının açıkça belirttiği ApproveMe unsurları
+- Kullanıcı günlük olayını, kararını veya başarısını metin ya da sesle anlatabilir.
+- Onay biçimi: Resmî Mahkeme, Övgü, Mizahi/Sarkastik ve Sesli & Alkışlı VIP.
+- Her onay için küçük ücretli işlem yaklaşımı.
+- Kodlamadan önce ürün yapısının ayrıntılandırılması isteği.
 
-- Ham sohbet kaynakları: Gemini `2`, ChatGPT `1`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+## Henüz kararlaştırılmamışlar
+- Kesin fiyat, kredi paketleri ve ücretsiz kullanım kotası.
+- Ödeme sağlayıcısı, abonelik veya mikro-ödeme altyapısı.
+- Moderasyon, kötüye kullanım ve hukuki temsil/gerçek mahkeme kararı olmadığını açıklama.
+- Ses üretim sağlayıcısı ve VIP kapsamının teknik maliyeti.
+- MVP platformu, mimari ve kullanıcı test planı.
 
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Asistanın sunduğu öneriler, kullanıcı tarafından açıkça seçilmedikçe onaylanmış karar değildir.

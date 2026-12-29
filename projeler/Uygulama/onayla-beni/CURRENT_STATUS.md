@@ -1,17 +1,23 @@
-# Yürüyüş Ödülü ve OnaylaBeni Fikirleri — Mevcut Durum
+# OnaylaBeni / ApproveMe ve Yürüyüş Ödülü Fikri — Mevcut Durum
 
-2026-07-15’te kullanıcı yürüyüşe dayalı ödül ve gelir fikrini sordu; gelir/token önerileri asistan tarafından verildi. 2026-10-12’de kullanıcı ayrı bir onaylanma uygulaması fikrini, her onay için cüzi ücret almayı ve koddan önce yapıyı detaylandırmayı istedi. Kod, kesin fiyat, ödeme entegrasyonu veya kullanıcı testi kanıtı yoktur. Kaynak: `2026-07-15_puan-sistemin-sadece.md` (2026-07-15); `2026-10-12_onay-kullanici-kullanicinin.md` (2026-10-12); `chatgpt_2026-10-12_onayla-beni-uygulama.md` (2026-10-12).
+Bu klasörde iki ayrı ürün fikri bulunur; tek ürün veya tek gelir modeli olarak birleştirilmemelidir.
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+## 1. Yürüyüş ödülü fikri
+15.07.2026 tarihli Gemini sohbetinde kullanıcı yürüyüşe dayalı ödül/gelir fikrini sordu. Sohbetin mevcut kaynak kaydında ayrıntılı, seçilmiş bir ürün şartnamesi veya uygulama kodu kanıtı yoktur.
 
-- Ham sohbet kaynakları: Gemini `2`, ChatGPT `1`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+## 2. ApproveMe / OnaylaBeni
+12.10.2026 tarihli Gemini ve ChatGPT konuşmalarında kullanıcı; gündelik olayları, kararları veya başarıları anlatarak kişiselleştirilmiş mizahi/resmî/övgülü onay ve sertifika alacağı bir uygulama fikrini sundu. Kullanıcı, her onay için küçük ücretli işlem modelini belirtti ve koddan önce yapının detaylandırılmasını istedi.
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+Kullanıcının açıkça tarif ettiği girdi ve modlar:
+- Metin veya sesli anlatım.
+- Resmî mahkeme modu.
+- Övgü modu.
+- Mizahi/sarkastik mod.
+- Sesli/alkışlı VIP modu.
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Bu aşamada bunlar fikir ve kullanıcı talebidir; ödeme altyapısı, fiyatlandırma, üretim kalitesi, uygulama kodu ve kullanıcı testi kanıtı değildir. Gemini/ChatGPT yanıtlarındaki kredi ekonomisi, ücretsiz hak, sertifika ayrıntıları, mimari ve büyüme önerileri kullanıcı tarafından ayrıca onaylanmış karar olarak gösterilmemelidir.
+
+## Kanıt sınırı
+- Sohbet kaynakları: 2 Gemini + 1 ChatGPT (önceki arşiv sayımı).
+- Kod, ödeme entegrasyonu, gerçek fiyat, canlı servis veya kullanıcı testi doğrulanmadı.
+- Yürüyüş ödülü fikri ayrı proje köküne taşınmayı gerektirebilir; mevcut arşivde aynı klasörde tutulması yalnızca geçici kaynak gruplamasıdır.

@@ -1,35 +1,54 @@
-# PixelFang- Snake Maze / SnakeInfiniteMazeWeb Oyunu / SnakeMaze2026 Android Oyunu - Mevcut Durum
+# PixelFang: Snake Maze — Mevcut Durum
 
-## Kaynaklardan görülen durum
+**Son kaynak karşılaştırması:** 29.12.2026  
+**Doğrudan kaynak kapsamı:** 7 Gemini + 2 ChatGPT sohbeti / 9 sohbet, 195 mesaj (kaynak referansına göre).
 
-- Sohbet arşivinde bu bağlamda 7 konuşma bulunmuştur.
-- Konuşmaların somut proje kararları ve raporlanan durumları ham sohbetlerde korunmuştur.
+## Ürün ve platform
 
-## Öne çıkan kullanıcı taleplerinden örnekler
+- Android sürümü, Google Play hazırlığı ve PixelFang: Snake Maze markası kullanıcı tarafından seçildi.
+- Web oyunu ve Android oyunu aynı oyun ailesinin geliştirme geçmişi olarak belgelenir; Android yayın hedefi ayrı belirtilmiştir.
+- CineBabylonTower bağlantısı içeren 26.11 tarihli denetim istemi PixelFang'ı hedefler; CineBabylonTower ayrı 3D prototip olarak kalır.
 
-- https://github.com/6yildiz9-maker/SnakeMaze2026Android oyunumu google play'de yayınlamadan önce onun için icon ve oyun içi PixelFang: Snake Maze tasarımı için yardımcı olur musun?
-- Oyun İçi Tasarım ve PixelFang Teması Uyarlaması (SnakeCanvas & UI) Kod tabanınızdaki bileşenleri (SnakeCanvas.tsx, MenuScreen.tsx, GameScreen.tsx) incelediğimizde retro bir pixel art havası hedeflediğiniz anlaşılıyor. Oyun içi tasarımı Google Play standartlarına ve oyuncu deneyimine göre şu şekilde optimize edebilirsiniz: - Labirent Duvarları (Walls): Düz gri veya siyah çizgiler yerine, 8-bit tarzı hafif gölgelendirilmiş taş veya neon devre yolları desenli bloklar kullanın. Bu, "labirent" teması
-- GitHub https://github.com/SiriusBrahim/CineBabylonTower PIXELFANG – KAPSAMLI PROJE DENETİMİ, TEKNİK ANALİZ VE GELİŞTİRME YOL HARİTASI 1. Görev ve temel amaç PixelFang-Snake-Maze projesini kıdemli bir oyun yazılım mimarı, Android geliştiricisi, oyun tasarımcısı, UX/UI tasarımcısı, performans mühendisi ve ürün stratejisti bakış açılarıyla uçtan uca incele. Bu çalışma sıradan bir kod incelemesi değildir. Amacın, oyunun mevcut durumunu bütün yönleriyle ortaya çıkarmak; teknik sorunları, eksik özelli
-- PIXELFANG BUG REPORT – İKİNCİ AŞAMA KANIT DOĞRULAMA Önceki analizini yeniden değerlendirmeni istiyorum. Bu aşamada yeni hata tahminleri üretmek yerine önceki raporundaki iddiaların gerçekten Bug Report kayıtlarıyla desteklenip desteklenmediğini doğrula. 1. Paket adı ve süreç doğrulaması Öncelikle aşağıdaki paket kimliğini doğrula: "com.aiwhishpers.snakemaze2026" - Bug Report içerisinde bu paket adı bulunuyor mu? - Uygulamanın PID değeri nedir? - WebView Renderer hangi PID ile çalışıyor? - İncele
-- PIXELFANG – SNAKE MAZE | ANDROID BUG REPORT FORENSIC ANALYSIS Rolün Sen kıdemli bir Android sistem mühendisi, Android oyun geliştiricisi ve performans/hata ayıklama uzmanısın. Görevin, eklediğim Android Bug Report dosyasını adli teknik analiz (forensic debugging) yaklaşımıyla incelemek ve PixelFang: Snake Maze uygulamasında yaşanan aralıklı donma (freeze) probleminin gerçek nedenini tespit etmektir. Yüzeysel yorum yapma. Log kayıtlarını, zaman damgalarını, thread durumlarını ve uygulama yaşam dö
-- Https://github.com/6yildiz9-maker/SnakeInfiniteMazeWeb Bu oyunun teknik yapımını kodlama yapan bir yapay zekanın anlayacağı şekilde anlatır, tarif eder misin?
-- telefon için bulmaca oyunu tavsiyesi verebilir misin?
+## Son kullanıcı tarafından onaylanan yiyecek sistemi
 
-## Belirtilmemiş / Açık soru
+| Tür | Puan | Boy | Yenince etkinin süresi | Haritada kalma |
+|---|---:|---:|---|---:|
+| Normal | +1 | +1 | Yok | Süresiz |
+| Altın | +5 | +2 | Yok | 8 sn |
+| Buz | +1 | +1 | Hız %25 azalır, 5 sn | 9 sn |
+| Zehir | -1 | -3 (minimum boy 3) | Hız %20 artar, 4 sn; engel gibi davranır | 12 sn |
+| Hayalet | +2 | +1 | Engel ve kuyruk geçişi, 5 sn | 7 sn |
+| Gizem | Seçilen Altın/Buz/Zehir/Hayalet etkisinin 2 katı | Seçilen etkinin 2 katı | Seçilen etkiye bağlı | 7 sn |
+| Bonus | +10 | +1 | İkincil ekstra yem | 5 sn |
 
-- Güncel kod, derleme veya canlı sistem durumu bağımsız olarak doğrulanmamıştır.
-- Sohbetlerde tamamlandı olarak belirtilmeyen işler doğrulanmış tamamlanmış iş sayılmamıştır.
+### Onaylanan doğma kuralları
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+- Normal özel yemlerin doğma aralığı 5–10 normal yem.
+- Gizem, her 20 normal yem sayımında öncelik kazanır.
+- Bonus, 50 puandan sonra her 10 normal yem sayımında bağımsız olarak doğar.
+- Gizem ve normal özel yem aynı anda hak kazanırsa Gizem önceliklidir; normal özel yem sayacı yeniden başlatılır.
+- Haritada kalma süresi ile yenildikten sonra uygulanan etki süresi ayrı sayaçlardır.
 
-- Ham sohbet kaynakları: Gemini `7`, ChatGPT `2`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+## Son test / kalite durumu — 01.12.2026 kaynaklı
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+Kullanıcının son geri bildirimi:
+- Modern tema sorunları devam ediyor.
+- Game Over ekranında donma sorunu devam ediyor.
+- Teknik kalite ve güvenilirlik testleri talep edildi.
+- Son kullanıcı deneyimi (UX) henüz yapılmadı.
 
-- Dış kaynak dosyası sayısı: **6**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Önceki asistan mesajında 19 test dosyası / 165 test, TypeScript-ESLint ve üretim derlemesi, Android debug APK ve imza doğrulaması başarılı olarak raporlandı. Aynı mesajda güvenlik denetiminin bir kritik ve bir orta seviyeli bağımlılık açığı nedeniyle başarısız olduğu, `cross-spawn` ve `glob` paketlerinin işaretlendiği söylendi. Bunlar sohbet içinde raporlanmış sonuçlardır; bu arşiv turunda CI run ve loglar yeniden açılıp bağımsız doğrulanmadı.
+
+**Önemli:** Önceki test raporları Game Over donmasını veya modern tema kusurlarını kapatmaz. Kullanıcının sonraki cihaz geri bildirimi bu iki sorunun sürdüğünü açıkça doğrular. Son kullanıcı UX testi yapılmış değildir.
+
+## Açık işler
+
+1. Modern temayı tüm ilgili ekranlarda ve yılan çiziminde tutarlı hâle getir; klasik temayı bozmadan cihazda doğrula.
+2. Game Over donmasının kök nedenini log/thread/lifecycle kanıtlarıyla tespit et; yalnızca build başarısını çözüm kabul etme.
+3. Teknik kalite ve güvenilirlik testlerini yeniden çalıştır; güvenlik taramasındaki bağımlılık bulgularını sürüm ve lockfile üzerinden doğrula.
+4. Son kullanıcı UX testi henüz yapılmadı; teknik testlerden ayrı planlanmalı.
+5. Gerçek cihaz testleriyle yiyecek doğma, etki ve despawn sayaçlarını doğrula.
+
+## Kanıt sınırı
+
+Sohbet içindeki test ve kod güncelleme iddiaları, güncel repo/CI logu veya cihaz testiyle eşleştirilmedikçe bağımsız doğrulanmış kabul edilmez. Son kullanıcı tarafından bildirilen devam eden sorunlar açık kalır.

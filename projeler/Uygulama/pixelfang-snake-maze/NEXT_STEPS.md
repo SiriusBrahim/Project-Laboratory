@@ -1,26 +1,32 @@
-# PixelFang- Snake Maze / SnakeInfiniteMazeWeb Oyunu / SnakeMaze2026 Android Oyunu - Sonraki Adımlar
+# PixelFang: Snake Maze — Sonraki Adımlar
 
-## Belge öncelikleri
+## Öncelik 1 — Kullanıcı tarafından doğrulanan açık hatalar
+1. Modern tema kusurlarını ekran bazında yeniden üret; yılan çizimi, Kariyer ve Başarımlar dahil bütün ekranları kontrol et. Klasik temanın retro görünümünü koru.
+2. Game Over donmasını yeniden üret ve kök neden analizi yap. Ana thread blokajı, WebView/renderer, lifecycle, oyun döngüsü ve state geçişleri log/trace ile ayrıştırılmalı.
+3. Düzeltmeleri gerçek Android cihazda doğrula; yalnızca CI/build başarısı yeterli değildir.
 
-1. İlgili ham sohbetlerdeki somut görevleri kaynak bazında doğrula.
-2. Proje için yeni kararları ayrı bir kayıtla belgele.
-3. Tamamlanmış üretim, test ve dağıtım kanıtlarını kaynaklarla eşleştir.
+## Öncelik 2 — Teknik kalite ve güvenilirlik
+- Test suite kapsamını ve testlerin gerçekten hangi davranışları doğruladığını incele.
+- Game Over, pause/resume, background/foreground, ekran dönüşü, uzun oyun oturumu ve hızlı tekrar başlatma senaryolarını test et.
+- 29.11 tarihli konuşmada raporlanan `cross-spawn` ve `glob` güvenlik bulgularını güncel lockfile ve advisory verisiyle kontrol et; uyumluluk testi olmadan körlemesine yükseltme yapma.
+- CI run bağlantıları ve logları sakla; test sayısını tek başına kalite kanıtı olarak kullanma.
 
-## Kabul ölçütü
+## Öncelik 3 — Oynanış doğrulaması
+- Normal özel yem doğma aralığı 5–10 normal yem.
+- Gizem 20 normal yem döngüsünde öncelikli.
+- Bonus 50 puan sonrası her 10 normal yem sayımında bağımsız.
+- Yiyeceklerin ekranda kalma süresi ile yenildikten sonraki etki süresi ayrı.
+- Buz/Zehir geçici hız etkilerinin üst üste binme ve süre bitişi davranışını doğrula.
+- Zehir minimum uzunluğu 3'ün altına indirmemeli.
+- Hayaletin 5 saniyelik kuyruk geçişi sırasında kendi üzerine binme/çarpışma kenar durumlarını test et.
+- Gizem'in dört etkiyi iki kat uygulamasını test et.
 
-- Yeni adım yalnızca sohbet geçmişi veya bağımsız doğrulanmış kanıtla desteklenmelidir.
-- Riskler ve bilinmeyenler açıkça bırakılmalıdır.
+## Öncelik 4 — Son kullanıcı deneyimi
+- UX testi henüz yapılmadı. Teknik kalite testleri tamamlandıktan sonra ayrı kullanıcı testi yürütülmeli.
+- Kullanıcı testi yapılmadan UX tamamlandı işaretlenmemeli.
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
-
-- Ham sohbet kaynakları: Gemini `7`, ChatGPT `2`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **6**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Kabul ölçütleri
+- Modern tema ve Game Over sorunları kullanıcı cihazında tekrar üretilemez ve regresyon testiyle korunur.
+- Güvenlik bulguları güncel raporla kapatılmış veya gerekçeli olarak kabul edilmiş olmalı.
+- Yiyecek mekanikleri otomatik ve cihaz testleriyle doğrulanmalı.
+- Son kullanıcı UX sonucu ayrı raporlanmalı.
