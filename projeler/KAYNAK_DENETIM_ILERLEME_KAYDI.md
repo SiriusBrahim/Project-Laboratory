@@ -307,3 +307,30 @@ Bu grup, önceki iki artık-küme grubunun ardından ham dışa aktarımın kron
 - Fotoğraf düzenleme ve video promptu sohbetleri tekil araç kullanımı olarak sınıflandırıldı.
 - Yeni proje kökü oluşturulmadı; kanonik envanter 32 uygulama + 21 yazarlık + 4 fiziksel proje = 57 olarak kaldı.
 - Ham sohbet JSON/ZIP/transkript GitHub'a yüklenmedi.
+
+
+### 2026-12-30 — Artık-küme denetimi, 4. grup (10 sohbet)
+
+Bu grup, 3. grubun son kaydından sonraki kronolojik sırada, mevcut proje kaynak indekslerinde bulunmayan ve önceki artık-küme ilerleme kayıtlarında henüz ayrı grup olarak raporlanmamış kayıtlar arasından seçildi. Ham dışa aktarım üzerinden başlık, conversation_id ve mesaj sayıları doğrulandı. Önceki kaynak manifestindeki açıklamalarla da çapraz kontrol yapıldı.
+
+| Sohbet | Conversation ID | Mesaj | Sınıflandırma / gerekçe |
+|---|---|---:|---|
+| Portre Yeniden Oluşturma | `69a79da8-6580-8329-ac56-df3ff08e4186` | 1 (1 kullanıcı, 0 asistan) | Kullanıcının yüzünü referans alarak tek bir portreyi yeniden oluşturma talebi. İki görsel eki bulunan tek seferlik kişisel görsel üretim isteği; kalıcı portre/marka projesi veya mevcut eserle açık bağ yok. |
+| Bozkurt ve Boğa Tasviri | `69a99d51-3038-8325-b16b-1fe9a1060a22` | 1 (1 kullanıcı, 0 asistan) | İspanya bayraklı forma giymiş bozkurt ve Türkiye bayraklı forma giymiş boğa tasviri için tek cümlelik görsel üretim talebi. Bağımsız görsel fikri; devam eden karakter, oyun veya marka projesi kanıtı yok. |
+| Fotoğraf netleştirme isteği | `69bc4db8-f8a8-832e-9e11-f4e903fb84d0` | 5 (5 kullanıcı, 0 asistan) | Aile fotoğrafının, özellikle annenin gençlik portresinin, güncel fotoğraf referans alınarak doğal biçimde netleştirilmesi/restorasyonu. Beş görsel eki olan kişisel fotoğraf restorasyon oturumu; kalıcı proje bağlantısı yok. |
+| Çerçeve Boşluğunu Kaldır | `69c3cabb-2fa0-8331-a573-27cb4662a077` | 1 (1 kullanıcı, 0 asistan) | Tek görselde çerçeve boşluğunu kaldırma talebi. Bir PNG eki bulunan tek adımlı görsel düzenleme; proje niteliği yok. |
+| Yüksek Kaliteli Fotoğraf | `69ccd7a2-39c4-832b-9be8-db8af8e81760` | 1 (1 kullanıcı, 0 asistan) | Tek fotoğrafı yüksek kaliteli hale getirme talebi. Bir JPEG eki bulunan bağımsız görüntü iyileştirme işlemi; önceki fotoğraf restorasyon sohbetleriyle aynı devam eden çalışma olduğuna dair açık bağ yok. |
+| Şarkı Sözleri Düzenleme | `69d9706c-1520-8330-87b9-05ee0f1b16f8` | 8 (4 kullanıcı, 4 asistan) | İbrahim/putlar, Nemrutlar ve içsel sorgulama imgeleri içeren şarkı sözlerinin düzenlenmesi; daha ritmik, sufi tarzında bir yorum ve tok erkek vokal için Suno stil promptu. Bağımsız müzik/söz çalışması. Diğer şarkı sohbetleriyle aynı proje olduğu veya belirli bir yazarlık projesine ait olduğu kullanıcı tarafından belirtilmedi; zorla bağlanmadı. |
+| Animasyon Yeniden Oluşturma | `69dd58f0-9df8-832c-97c9-b6a2a07dbd1d` | 5 (3 kullanıcı, 2 asistan) | Tek bir animasyon karesini gerçekçi insan/çevre görünümüne dönüştürme ve kısa fotogerçekçi prompt isteme. Bir görsel eki mevcut; tekil görsel dönüştürme denemesi, oyun veya yazarlık projesiyle kanıtlı bağ yok. |
+| Fotoğraf Düzenleme Talebi | `6a292be8-e4f8-83eb-a037-88a523fb473a` | 20 (6 kullanıcı, 14 asistan) | Instagram hikâyesi için kişisel portreyi doğal ışık, cilt/sakal dokusu ve sinematik renk düzeniyle iyileştirme; kullanıcı aşırı Photoshop etkisine itiraz etti ve ardından aynı portre için Viking savaşçısı dönüşümünü istedi. Tekil kişisel fotoğraf düzenleme oturumu; ayrı Viking portre sohbeti aşağıda çapraz notlandı. |
+| Viking Savaşçı Portresi | `6a29326f-ba3c-83eb-a3ab-9ac514fc5a66` | 3 (1 kullanıcı, 2 asistan) | Önceki “Fotoğraf Düzenleme Talebi” sohbetinde istenen Viking savaşçısı portre dönüşüm promptunun ayrı bir sohbette tekrar kullanılması. Aynı görsel dönüşüm niyetiyle ilişkili, fakat bağımsız kalıcı proje değil; iki sohbet birbirine çapraz referanslandı. |
+| Görsel Oluşturma Talebi | `6a29ff68-5ac0-83eb-90c6-cb639077d5e8` | 7 (2 kullanıcı, 5 asistan) | Sokak lambası/boş yol temalı, gece atmosferli Instagram hikâyesi görseli oluşturma; sonrasında paylaşım için şarkı önerisi isteme. Tek seferlik sosyal medya görseli ve müzik önerisi; kalıcı proje bağlantısı yok. |
+
+#### Grup değerlendirmesi
+
+- On sohbetin hiçbiri için yeni proje kökü oluşturulmadı.
+- “Fotoğraf Düzenleme Talebi” ile “Viking Savaşçı Portresi” aynı kişisel portre dönüşüm isteğinin iki sohbet içindeki devamı olarak çapraz ilişkilendirildi; proje olarak yükseltilmedi.
+- Şarkı sözü çalışması, önceki müzik oturumlarıyla tür benzerliği taşısa da aynı eser/seri olduğu kanıtlanmadığından bağımsız tutuldu.
+- Fotoğraf restorasyonu ve tekil görsel düzenlemeleri, yalnızca benzer araç kullanımı nedeniyle ortak bir projeye dönüştürülmedi.
+- Kanonik envanter değişmedi: 32 uygulama + 21 yazarlık + 4 fiziksel proje = 57.
+- Ham sohbet JSON/ZIP/transkript GitHub'a yüklenmedi.
