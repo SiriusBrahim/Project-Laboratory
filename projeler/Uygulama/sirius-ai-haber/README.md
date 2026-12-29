@@ -2,7 +2,7 @@
 
 - Kategori: Uygulama
 - Depo durumu: Mevcut
-- Doğrudan ürün kaynakları: **14 sohbet / 500 mesaj** (Gemini 10/334; ChatGPT 4/166).
+- Ham sohbet sayısı: 10
 
 ## Kapsam
 
@@ -24,8 +24,7 @@ Bu klasör, Gemini sohbet geçmişinde Sirius AI Haber Uygulaması bağlamında 
 
 ## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-- Doğrudan ürün kaynakları: Gemini `10` / `334 mesaj`, ChatGPT `4` / `166 mesaj`.
-- Ek marka bağlamı: 2026-04-06 SIRIUSAI logo sohbeti `1` / `6 mesaj`; uygulamaya bağı açıkça kurulmadığı için doğrudan kaynak sayımına dahil değildir.
+- Ham sohbet kaynakları: Gemini `10`, ChatGPT `4`.
 - Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
 - Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
 - Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->

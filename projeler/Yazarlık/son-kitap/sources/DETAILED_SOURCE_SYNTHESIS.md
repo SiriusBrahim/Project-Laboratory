@@ -1,23 +1,31 @@
-# Son Kitap — Ayrıntılı Kaynak Sentezi
+# Kitap Metinleri İçin Anlamsal Kataloglama / Kitap Yayıncılığı / Kitap Yayınlama / Sarı romanı - Ayrıntılı Kaynak Sentezi
 
 ## Kaynak kapsamı
-- 1 ChatGPT sohbeti / 4 mesaj.
-- Başlık: Distopik Kitap Arşivi.
-- Tarih: 2026-02-12.
-- Conversation ID: 698db6ea-fd74-8332-84a9-98a7498a36a7.
 
-## Kullanıcının öykü taslağı
-2087 yılında kitaplar müzelerde sergilenen antikalara dönüşmüştür. Mira, milyonlarca insanın zihnine doğrudan bilgi aktaran Merkezi Bilgi Dağıtım Sistemi'nde çalışan bir teknisyendir. 2070 Bilgi Standardizasyonu Yasası sonrasında yalnızca sistemin onayladığı önceden işlenmiş bilgi paketleri dolaşımdadır. Mira, sistemin derinliklerinde Kitap_Arşivi_Gizli adlı yasaklı dijital koleksiyonu bulur; 1984 ve Fahrenheit 451'i okuması gözetim ve düşünce suçları üzerine farkındalık oluşturur. Güvenlik Polisi tarafından yakalanmadan önce seçtiği kitapları veri diskine kopyalar ve apartman duvarındaki çatlağa saklar. Zihin temizleme sonrasında Mira sisteme uyumlu hâle gelse de disk, düşünce özgürlüğünü yeniden keşfetme umudunu taşır.
+- Bu sentezin kaynağı: 4 ham sohbet dosyası.
+- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
 
-## Tematik omurga
-- Bilgi tekeli ve sansür.
-- Standardize edilmiş bilgiyle düşünce çeşitliliğinin ortadan kalkması.
-- Yasaklı kitapların eleştirel düşünceyi uyandırması.
-- Hafıza/zihin temizleme ve bireysel direniş.
-- Saklanan arşivin gelecek kuşaklara umut bırakması.
+## Kaynaklanan kullanıcı taleplerinden örnekler
 
-## Asistanın geliştirme önerileri
-Merkezi sistemin çalışma biçimi, nöral implant olasılığı, bilgi kotası, duygusal filtreleme, toplum psikolojisi ve Mira'nın kişisel iç çatışması için öneriler sunulmuştur. Bunlar kullanıcı tarafından onaylanmadıkça hikâye kararı değildir.
+- seninle daha önce konuşmuş muyduk hatırlamıyorum. mailimle yaklaşık 1000 tane kadar farklı kitaplardan kısa parçalar var. bunları pdf olarak indirdim. şu an benim ihtiyacım olan bunların teknik detayını otomatik belirleyecek bir basit program. ama ondan önce bu yazıların kimliğini oluşturacak bu teknik detaylar ne olabilir onları belirlemek
+- kitabı google kitaplarda yayınlamayı düşünüyorum kısa bir açıklama yazısı hazırlayabilir misin? ve bir de kitap türü kodlarını verir misin
+- bu adımda tıkandım. Bu adımdan sonra ne yapmalıyım?
+- bir metin editörü gibi davranarak bu metinde yapılmasını tavsiye edebileceğin şeyler neler? maddeler halinde yazabilir misin?
 
-## Kaynak anomalisi
-Kullanıcının taslağının ardından sürdürülebilir enerji teknolojileri hakkında ayrı bir paragraf yer alır. ChatGPT bu paragrafın anlatıdan kopuk olduğunu; yanlışlıkla eklenmiş veya Merkezi Sistemin standart bilgi paketi olarak bilinçli bir kontrast olabileceğini belirtmiştir. Kullanıcı bu olasılıklardan birini onaylamamıştır. Bu paragraf, ayrı karar alınana kadar Son Kitap kanonuna alınmaz.
+## Belirsizlikler
+
+- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
+- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Güncel Harici Kaynak Durumu
+
+- Doğrulanmış harici kaynak sayısı: 0.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

@@ -1,45 +1,50 @@
-# AI Yazar Stüdyosu / Literary OS — Ayrıntılı Kaynak Sentezi
+# AI Yazar Uygulaması / AI Yazar ve Anlatı Mimarisi Uygulaması / Dilekçe Stüdyosu AI / Kişisel Sohbet Botu / Kodlama İçin Yapay Zekâ Tarayıcısı / Literary OS - AI Yazar Stüdyosu / Ollama ve Yerel Yapay Zekâ - Ayrıntılı Kaynak Sentezi
 
 ## Kaynak kapsamı
 
-- Doğrudan kaynak: **24 sohbet / 528 mesaj**.
-- Gemini: 17 sohbet / 268 mesaj.
-- ChatGPT: 7 sohbet / 260 mesaj.
-- Eski kaynak klasörü 30 sohbet / 548 mesajdı; 6 Gemini kaydı proje kapsamından ayrıldı.
+- Bu sentezin kaynağı: 23 ham sohbet dosyası.
+- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
 
-## Ana ürün çizgisi
+## Kaynaklanan kullanıcı taleplerinden örnekler
 
-Birden fazla AI yazar prototipini tek bir kişisel yazarlık atölyesi ve kontrollü fikstür/pipeline altında birleştirme isteği. Solda sabit thumb-index fikstür navigasyonu; Taslak, Proje DNA, Karakterler, Dünya/Mekân, Olay Örgüsü, Sahneler, Prose, Revizyon ve Çıktı gibi ayrılmış alanlar konuşulmuştur.
+- burada api key hatası alıyorum bunun sebebi nedir ve düzeltebilir misin?
+- ekteki dosya ai yazar uygulamasının taslak versiyonları. bana kod yazma. sadece uygulamanın tüm versiyonlarını birleştirip bir pipline yapmanı istiyorum. yani bana çıktıyı en profesyonel sağlayan bir uygulama atölyesi istiyorum.
+- ai yazar uygulamasının kod harici alt başlıklarının görselleştirilmesi için aşağıdaki yapıyı düşünüyorum. önerilerinle iyileştirir misin? # 01. Taslak Giriş – Pencere Tasarımı Aşağıda, **Taslak Giriş** fikstürünün her bir alt başlığının kullanıcı arayüzünde nasıl görüneceğini, hangi bileşenlerden oluşacağını görselleştiren metinsel bir tasarım bulacaksınız. Kod veya teknik tanım yok, sadece görsel düzen. --- ## 01.01 Yeni Taslak Oluştur **Pencere öğesi:** Üst araç çubuğunda bir **buton** - Buton
+- aşağıdaki pipeline 'a sahip. ana başlıkların fikstür şeklinde solda göründüğü ve açılış birin fikstürün göründüğü uygulama görseli oluştur. --- # AI Yazar Uygulaması – Tam Pipeline Tasarımı (Başlık Hiyerarşisi) ## 01. Taslak Giriş - 01.01 Yeni Taslak Oluştur - 01.02 Taslak Türü Seçimi - 01.03 Ham Girdi Alanı - 01.04 Yardımcı Girdi Alanları - 01.05 Dosya / Metin İçe Aktarma - 01.06 İlk Temizleme - 01.07 AI Ön Okuma - 01.08 Taslak Sınıflandırma - 01.09 Taslak Çekirdeği Oluşturma - 01.10 Eksik Bilg
+- Büyük Birleşik Uygulama Planı V3.5 adlı Gemini Canvas oluşturuldu
+- planı canvasa ekle. ekran görüntülerinki alanlar içinde iyileştirme tavsiyelerini plana entegre et
+- Kullanıldı: Gemini Uygulamaları
+- _(Boş kullanıcı mesajı)_
+- Benim Bir klonum gibi olan sohbet botu nasıl oluşturabilirim.
+- Bana çok basit bir tarayıcı uygulaması lazım. Gemini ve chatgpt yapay zekalarını api gerektirmeden hesabımla tarayıcı üzerinden buluşturacağız. Mobilden veya bilgisayardan kullanılabilir basit bir uygulama nasıl yapabilirim
+- Kodlama için kendi tarayıcımı yapabilir miyim? Mesela ücretsiz olarak kullandığım api gerektirmeden yapay zekaların kod blokları üzerinde çalışmasını sağlayayım istiyorum
+-  AI Yazar Stüdyosu - Çift Yazar Sistemi * { box-sizing: border-box; margin: 0; padding: 0 } :root { --bg: #07090f; --bg2: #0d1117; --card: rgba(255,255,255,.04); --border: rgba(255,255,255,.08); --p1: #f97316; --p2: #fb923c; --p3: #a855f7; --p4: #c084fc; --p5: #22c55e; --text: #e2e8f0; --muted: #64748b; --success: #10b981; --mistral: #ff6b6b; --grok: #4ecdc4; } body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; overflow-x: hidden; } body::befor
+- Kullanıldı: Gemini Uygulamaları
+- Kullanıldı: Gemini Uygulamaları
+- AI Writer Studio Elite adlı Gemini Canvas oluşturuldu
+- Kullanıldı: Gemini Uygulamaları
+- Kullanıldı: Gemini Uygulamaları
+- Kullanıldı: Gemini Uygulamaları
+- Bu taslakları analiz edip, en iyi özellikleri birleştirerek kapsamlı bir **Literary OS Pro v3 - Unified Architecture** tasarımı oluşturacağım. ## 📋 EXECUTIVE SUMMARY | Versiyon | Temel Katkı | Entegre Edilecek | |----------|-------------|------------------| | v6.x | Deterministic Audit Matrix, Engine Strategies | ✅ Temel kalite sistemi | | v7 | Pre-Production Blueprint, Living Agents, Ghost Text | ✅ Yapısal planlama | | v8.x | Recursive Refinement, Deep Branching, Health-Aware Predictive | ✅ İte
+- Literary OS Sovereign V6 adlı Gemini Canvas oluşturuldu
+- Kullanıldı: Gemini Uygulamaları
+- bilgisayarda yerel olarak çalışacak güçlü bir yapay zeka arıyorum. ücretsiz github da araştırma yapar mısın? ama kapladığı alan çok olmamalı
+- openrouter'da bir ücretsiz yapay zeka aracını kullanmak istiyorum bunu nasıl yapabilirim
 
-## Ana özellik ve tasarım alanları
+## Belirsizlikler
 
-- İlk taslak ve metin/dosya içe aktarma.
-- Yazı analizi, tür/tarz değerlendirmesi ve üretim aşamaları.
-- Karakter DNA, dünya/mekân, olay örgüsü ve sahne fikstürleri.
-- Fikstürler arası kontrollü veri aktarımı ve tek kaynak/şema yaklaşımı.
-- Otomatik kayıt, sürüm geçmişi, undo/redo ve veri bütünlüğü.
-- Farklı AI sağlayıcılarını fikstür/pipeline aşamalarına bağlama.
-- Uzun metni bölüm/sahne/parça bazında işleme.
-- TTS, görsel ilham ve PDF/DOCX/TXT aktarımı gibi yardımcı yetenekler.
+- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
+- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Ayrı projelere yeniden atanan kaynaklar
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-| Kaynak | Mesaj | Güncel atama |
-|---|---:|---|
-| 2026-03-10_dilekce-yapay-olay.md | 5 | Uygulama/dilekce-studyosu-ai |
-| 2026-10-21_chatgpt-gemini-chrome.md | 4 | Uygulama/ai-debate-hub |
-| 2026-11-16_yapay-plan-tarayici.md | 4 | Uygulama/ai-kodlama-tarayicisi |
+- Dış kaynak dosyası sayısı: **4**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
 
-Bu sohbetler eski ZIP klasöründe aynı kaynak klasörü altında bulunmasına rağmen farklı kullanıcı hedefleri tarif eder; Literary OS'un modülü olarak sayılmaz.
+## Güncel Harici Kaynak Durumu
 
-## Genel keşif olarak bırakılan kaynaklar
-
-- 2026-02-01_whatsapp-google-eger.md — 4 mesaj: kişisel dijital klon sohbet botu ve WhatsApp/Instagram dışa aktarma hakkında erken keşif; kalıcı bir ürün gereksinim seti oluşmadı.
-- 2026-10-03_ollama-github-alan.md — 1 mesaj: az disk alanı kullanan yerel AI modeli araştırması.
-- 2026-10-17_ucretsiz-ollama-openrouter.md — 2 mesaj: ücretsiz OpenRouter ve yerel kodlama AI aracı araştırması. AI Kodlama Tarayıcısı ile tematik yakınlık vardır ama doğrudan ürün kaynağı değildir.
-
-## Prototip ve kanıt sınırı
-
-HTML/React, Electron/Node ve Kotlin Android portu farklı aşama/denemelerdir; tek bir derlenmiş ürün sürümü gibi birleştirilmemelidir. Haziran kaynaklarında fikstür/pipeline mimarisi ve kayıt şeması ayrıntılıdır; güncel build/test durumu bağımsız doğrulanmalıdır.
-
-Voice Passport/Ses Pasaportu, karakter sesinin çok parçalı üretimde tutarlı kalması için kullanıcı tarafından daha sonra eklenmesi istenen gelecek özelliğidir; tamamlanmış bir modül olarak değerlendirilmez.
+- Doğrulanmış harici kaynak sayısı: 4.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

@@ -1,15 +1,20 @@
-# Sirius Enterprise Nexus / SiriusAI Marka Bağlamı
+# SiriusAi Marka/Logo ve Sirius Enterprise Nexus
 
-- Kaynak: 4 sohbet / 38 mesaj (Gemini 3, ChatGPT 1).
-- Durum: Ayrı iki çalışma kolu; konsept ve tasarım arşivi.
+İki ilişkili ama farklı kapsam: SiriusAi yazılım markası/logo (2026-04-06) ve Sirius Enterprise Nexus kurumsal sistem mimarisi (2026-04-26). Bunlar fikir/tasarım konuşmalarıdır; nihai logo veya gerçek deployment kanıtı yok.
 
-## Çalışma kolları
-1. SiriusAI marka kimliği: 2026-04-06 tarihli marka adı, yıldız sembolü, tipografi ve logo revizyonları.
-2. Sirius Enterprise Nexus: 2026-04-25 Gemini kurumsal platform bölümü ve 2026-04-26 ChatGPT modüler mimari çalışması.
+## Kapsam
+Bu notlar ham konuşmalara dayanır. Asistan önerileri kullanıcı kararı sayılmaz; çalışan kod, test veya canlı deployment bağımsız doğrulanmamıştır.
 
-SiriusAI marka/Logo çalışması, SEN'in ürün mimarisi değildir. Aynı marka bağlamında arşivlendiği için burada ayrı iş kolu olarak korunur; yeni bir Marka kategorisi açılmamıştır.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-## Second Brain AI ile sınır
-2026-04-25 Gemini sohbetindeki kişisel operasyon merkezi önerisi second-brain-ai projesindedir; SEN'e ait kurumsal platform içeriğinden ayrıdır.
+- Ham sohbet kaynakları: Gemini `2`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-Nihai logo, çalışan SEN platformu, gerçek bulut deployment, kod veya test doğrulanmamıştır.
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

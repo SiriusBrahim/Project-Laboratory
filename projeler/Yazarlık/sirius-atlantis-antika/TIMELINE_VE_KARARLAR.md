@@ -1,24 +1,38 @@
-# Sirius Atlantis / Sirius Antika — Zaman Çizelgesi ve Kaynak Kararları
+# Sirius Atlantis / Sirius Antika — Birleşik Zaman Çizelgesi ve Karar Takibi
 
-## Ham kaynak zaman çizelgesi
+## 1. Birleşik ilerleme zaman çizelgesi
 
-| Tarih | Platform | Sohbet | Mesaj | Kaynak statüsü |
-|---|---|---|---:|---|
-| 2024-06-25 | ChatGPT | Gezegen X'nin varlığı belirsiz | 2 | Genel astronomi referansı. |
-| 2024-09-09 | ChatGPT | Dyson Küresi Nedir | 8 | Uzay/enerji referansı. |
-| 2025-06-21 | ChatGPT | En yakın yıldızlar | 8 | Astronomi referansı. |
-| 2026-01-22 | ChatGPT | Samanyolu Dalgalanması ve Uranüs | 2 | Astronomi referansı. |
-| 2026-02-28 | ChatGPT | Yıldızlararası Seyahat ve Erişim | 8 | Varsayımsal uzay yolculuğu referansı. |
-| 2026-03-26 | Gemini | Enok Tufan Kitabı | 5 | Mitoloji/dinler tarihi referansı; kurgu kararı değil. |
-| 2026-05-29 | ChatGPT | KOMPLO TEORİSİ | 8 | Araştırma ve fikir değerlendirmesi. |
-| 2026-07-01 | ChatGPT | Sirius Atlantis Antika Roman | 4 | Kullanıcının bağlantılı ama farklı sürümler/soylar ve roman serisi yönelimi. |
+| Tarih | Kaynak | Sohbet dosyası | Ham kayıttaki konu / talep |
+|---|---|---|---|
+| 2024-06-25 | ChatGPT | `chatgpt_2024-06-25_gezegen-x-nin-varl-g-belirsiz.md` | Gezegen X’in varlığı hakkında kısa soru. |
+| 2024-09-09 | ChatGPT | `chatgpt_2024-09-09_dyson-kuresi-nedir.md` | Dyson küresi ve Dyson balonları hakkında açıklama ve görselleştirme isteği. |
+| 2025-06-21 | ChatGPT | `chatgpt_2025-06-21_en-yak-n-y-ld-zlar.md` | En yakın yıldızlar ve Proxima Centauri’nin görünür hareketi hakkında soru-cevap. |
+| 2026-01-22 | ChatGPT | `chatgpt_2026-01-22_samanyolu-dalgalanmas-ve-uranus.md` | Samanyolu diskinin dalgalı yapısı ve Uranüs’ün halkalarıyla olası ilişki hakkında bilimsel soru. |
+| 2026-02-28 | ChatGPT | `chatgpt_2026-02-28_y-ld-zlararas-seyahat-ve-erisim.md` | Yıldızlararası seyahate erişim, kriyojenik yolculuk ve olası keşif görevleri üzerine varsayımsal tartışma. |
+| 2026-03-20 | ChatGPT | `chatgpt_2026-03-20_gelecegin-medeniyet-senaryolar.md` | İleri teknolojiye ulaşmış ve gerilemiş gelecek medeniyet senaryolarını karşılaştıran düşünce sorusu. |
+| 2026-03-26 | Gemini | `2026-03-26_enok-tufan-kitabi.md` | Enok Kitabı’nın konusu hakkında bilgi sorusu; roman kurgusu için doğrulanmış karar değildir. |
+| 2026-05-29 | ChatGPT | `chatgpt_2026-05-29_komplo-teorisi.md` | Kullanıcı yeni, çağdaş bir komplo kuramı fikri ve başka yapay zekâların ekli yanıtlarının değerlendirmesini istedi; ek dosya arşivde yok. |
+| 2026-07-01 | ChatGPT | `chatgpt_2026-07-01_sirius-atlantis-antika-roman.md` | Sirius Atlantis ve Sirius Antika adlarını bağlantılı ama ayrı sürümler/soylar olarak ele alan roman serisi fikri konuşuldu. |
 
-## Proje sınırı kararları
+## 2. Özellik ve karar yaşam döngüsü
 
-- 01.07.2026 tarihli Sirius Atlantis / Antika sohbeti, bu arşivin açık roman serisi çekirdeğidir.
-- 20.03.2026 tarihli “Geleceğin Medeniyet Senaryoları” ChatGPT kaydı buraya ait değildir; aynı gün Gemini'de açılan Bilimkurgu Evreni sorusunun paralel kaydıdır.
-- Diğer astronomi, uzay, Enok ve komplo sohbetleri araştırma malzemesidir; bilimsel doğrulukları ayrıca doğrulanmadan ve kullanıcı seçimi olmadan romana kanon olarak eklenmez.
+| Özellik / karar | İlk tarih ve kaynak | Son durum | Etiket | Not |
+|---|---|---|---|---|
+| Proje kapsamı / kanon | Kullanıcı gruplaması | Aşağıda belirtilen açık kararlar dışında belirlenmemiş | KONTROL ET | Arşiv yerleşimi, hikâye/ürün kararlarının onaylandığını göstermez. |
 
-## Güncel kaynak sayımı
+## 3. Çapraz kaynak notları
 
-Gemini 1 sohbet / 5 mesaj; ChatGPT 7 sohbet / 40 mesaj; toplam **8 sohbet / 45 mesaj**.
+- Bu arşiv güncellemesinde yalnızca kaynakların yerleşimi ve içerik başlıkları düzenlendi; bilimsel, finansal veya yaratıcı iddialar bağımsız olarak doğrulanmadı.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Dış Kaynaklar ve Kanıtlar
+
+- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
+- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
+- Bu proje için doğrulanmış dış kaynak dosyası bulunmadı.

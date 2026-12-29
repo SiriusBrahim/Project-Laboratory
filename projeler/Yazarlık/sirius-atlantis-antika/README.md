@@ -1,32 +1,32 @@
 # Sirius Atlantis / Sirius Antika
 
-- Kategori: Yazarlık
-- Durum: Kullanıcı yönlendirmeli roman serisi fikri ve referans/araştırma arşivi
-- Ham kaynak: Gemini 1, ChatGPT 7; **toplam 8 sohbet / 45 mesaj** (Gemini 5 mesaj, ChatGPT 40 mesaj).
+- Kategori: Yazarlik
+- Durum: Kullanıcı yönlendirmeli arşiv
+- Ham sohbet: Gemini 1, ChatGPT 8; toplam 9 sohbet / 47 mesaj
 
 ## Kapsam
 
-Kullanıcının Sirius Atlantis ve Sirius Antika adlarını birbirine bağlı fakat farklı roman sürümleri/soyları olarak ele alan seri fikri. 01.07.2026 tarihli sohbet bu yaratıcı çekirdeği açıkça kurar.
+Kullanıcının birbirine bağlı fakat ayrı Sirius Atlantis / Sirius Antika roman adları etrafındaki fikri ile kullanıcı tarafından bu kurguya bağlanan astronomy/space-themed source chats. The chats are idea/reference material, not established science or story canon.
 
-Diğer astronomi, uzay, Enok ve komplo teorisi sohbetleri kullanıcının yönlendirmesiyle bu klasörde referans/araştırma malzemesi olarak korunur; bunlar otomatik olarak roman kanonu veya doğrulanmış bilimsel bilgi sayılmaz. 20.03.2026 tarihli “Geleceğin Medeniyet Senaryoları” kaydı aynı sabah Gemini'de açılan Bilimkurgu Evreni fikrinin paralel kaynağı olduğundan buradan çıkarılmıştır.
+## Ham kaynaklar
 
-## Ham kaynakların başlıkları
+- 2024-06-25 [ChatGPT] `chatgpt_2024-06-25_gezegen-x-nin-varl-g-belirsiz.md` — 2 mesaj — Gezegen X’in varlığı hakkında kısa soru.
+- 2024-09-09 [ChatGPT] `chatgpt_2024-09-09_dyson-kuresi-nedir.md` — 8 mesaj — Dyson küresi ve Dyson balonları hakkında açıklama ve görselleştirme isteği.
+- 2025-06-21 [ChatGPT] `chatgpt_2025-06-21_en-yak-n-y-ld-zlar.md` — 8 mesaj — En yakın yıldızlar ve Proxima Centauri’nin görünür hareketi hakkında soru-cevap.
+- 2026-01-22 [ChatGPT] `chatgpt_2026-01-22_samanyolu-dalgalanmas-ve-uranus.md` — 2 mesaj — Samanyolu diskinin dalgalı yapısı ve Uranüs’ün halkalarıyla olası ilişki hakkında bilimsel soru.
+- 2026-02-28 [ChatGPT] `chatgpt_2026-02-28_y-ld-zlararas-seyahat-ve-erisim.md` — 8 mesaj — Yıldızlararası seyahate erişim, kriyojenik yolculuk ve olası keşif görevleri üzerine varsayımsal tartışma.
+- 2026-03-20 [ChatGPT] `chatgpt_2026-03-20_gelecegin-medeniyet-senaryolar.md` — 2 mesaj — İleri teknolojiye ulaşmış ve gerilemiş gelecek medeniyet senaryolarını karşılaştıran düşünce sorusu.
+- 2026-03-26 [Gemini] `2026-03-26_enok-tufan-kitabi.md` — 5 mesaj — Enok Kitabı’nın konusu hakkında bilgi sorusu; roman kurgusu için doğrulanmış karar değildir.
+- 2026-05-29 [ChatGPT] `chatgpt_2026-05-29_komplo-teorisi.md` — 8 mesaj — Kullanıcı yeni, çağdaş bir komplo kuramı fikri ve başka yapay zekâların ekli yanıtlarının değerlendirmesini istedi; ek dosya arşivde yok.
+- 2026-07-01 [ChatGPT] `chatgpt_2026-07-01_sirius-atlantis-antika-roman.md` — 4 mesaj — Sirius Atlantis ve Sirius Antika adlarını bağlantılı ama ayrı sürümler/soylar olarak ele alan roman serisi fikri konuşuldu.
 
-- 2024-06-25 [ChatGPT] Gezegen X'nin varlığı belirsiz — 2 mesaj.
-- 2024-09-09 [ChatGPT] Dyson Küresi Nedir — 8 mesaj.
-- 2025-06-21 [ChatGPT] En yakın yıldızlar — 8 mesaj.
-- 2026-01-22 [ChatGPT] Samanyolu Dalgalanması ve Uranüs — 2 mesaj.
-- 2026-02-28 [ChatGPT] Yıldızlararası Seyahat ve Erişim — 8 mesaj.
-- 2026-03-26 [Gemini] Enok Tufan Kitabı — 5 mesaj.
-- 2026-05-29 [ChatGPT] KOMPLO TEORİSİ — 8 mesaj.
-- 2026-07-01 [ChatGPT] Sirius Atlantis Antika Roman — 4 mesaj.
+## Kanıt sınırı
 
-## Temel belgeler
+Arşiv klasörüne kullanıcı yönlendirmesiyle birlikte alınmış olmaları, her sohbet fikrinin nihai proje kararı veya doğrulanmış gerçek olduğu anlamına gelmez. Ham sohbetler ve dış kaynak eksikleri ayrı değerlendirilmelidir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-- [Proje geçmişi](PROJECT_HISTORY.md)
-- [Mevcut durum](CURRENT_STATUS.md)
-- [Kararlar](DECISIONS.md)
-- [Sonraki adımlar](NEXT_STEPS.md)
-- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [ChatGPT kaynak indeksi](sources/chatgpt-export-source-index.md)
-- [Gemini + ChatGPT kaynak referansı](sources/gemini-chatgpt-export-reference.md)
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

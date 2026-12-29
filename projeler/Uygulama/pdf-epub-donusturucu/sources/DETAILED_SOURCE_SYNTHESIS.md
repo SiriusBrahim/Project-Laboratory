@@ -1,36 +1,28 @@
-# PDF–EPUB Dönüştürücü — Ayrıntılı Kaynak Sentezi
+# PDF-to-EPUB Uygulaması - Ayrıntılı Kaynak Sentezi
 
 ## Kaynak kapsamı
 
-- **2 sohbet / 23 mesaj**.
-- Gemini: 1 sohbet / 7 mesaj — `2026-01-25_text-image-sayfa.md`.
-- ChatGPT: 1 sohbet / 16 mesaj — `chatgpt_2026-01-25_web-uygulamas-tavsiyeleri.md`, conversation ID `6976342f-6f94-8327-a98d-c8f1c5114afd`.
+- Bu sentezin kaynağı: 1 ham sohbet dosyası.
+- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
 
-## Kullanıcı tarafından tanımlanan ürün
+## Kaynaklanan kullanıcı taleplerinden örnekler
 
-Mevcut basit PDF→EPUB web uygulamasını geliştirmek. Sohbetlerde OCR kalitesi, satır başında bozuk karakterler, sayfa numarası ve dipnotların ana metne karışması, kapak görselinin ayrıştırılması, farklı dosya türleri, çoklu PDF ve kitap metadata'sı, daha profesyonel EPUB çıktısı ve mobil yayınlama ele alınır.
+- basit bir pdf to epub web sayfası yaptım. bu web sayfasını geliştirmek için neler tavsiye edebilirsin?
 
-## Öne çıkan sorunlar ve istekler
+## Belirsizlikler
 
-- OCR sonrasında satır sonu/satır başında anlamsız karakterler üretilmesi.
-- Sayfa numarası, dipnot ve alt bilgilerin ana metin içine girmesi.
-- Kitap kapağının EPUB'a alınmaması; kapak görseli ile normal kitap sayfası/görselinin ayrılması.
-- PDF ve görsel formatlarının kullanıcı tarafından ayrı dönüşüm modları olarak seçilebilmesi.
-- Birden fazla PDF yüklendiğinde kitap metadata'sının tek dosyaya mı, tüm dosyalara mı uygulanacağının açık olması.
-- Daha profesyonel EPUB yapısı, bölümleme, CSS ve kapak işleme.
+- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
+- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Asistanın teknik önerileri — kabul/uygulama kanıtı değildir
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-Sohbetlerde OCR ön işleme, sayfa kırpma, satır temizleme, dosya bazlı metadata, EPUB üretici modülü, background job ve ilerleme takibi, web arayüzü iyileştirmeleri önerilmiştir. Bunlar kullanıcı tarafından uygulanmış nihai mimari veya test başarısı sayılmaz.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
 
-## Diğer projelerle sınır
+## Güncel Harici Kaynak Durumu
 
-- Outlook E-posta Arşivleme: e-posta gövdelerinin TXT/PDF olarak alınması ve ön işlenmesi.
-- Kitap Parçaları Arşivi: PDF kitap parçalarının teknik ve anlamsal kimlikle kataloglanması ve keşfi.
-- PDF–EPUB Dönüştürücü: PDF/görsel girdisini EPUB çıktısına dönüştürme.
-
-Üçü de PDF/metin dosyalarıyla çalışır; ancak ayrı amaçları ve çıktıları vardır. Kaynaklarda aralarında otomatik entegrasyon veya tek bir ürün kimliği belirtilmemiştir.
-
-## Kanıt sınırı
-
-İki sohbet, kullanıcının bir web dönüştürücü geliştirdiği ve ekli kod/örnek dosyalar üzerinde çalıştığını söylediğini gösterir. İlgili ikili eklerin ham ZIP/JSON'daki varlığı ve içeriği her zaman korunmadığından, son çalışan uygulama, OCR doğruluğu, EPUB kalitesi, mobil dağıtım veya son düzeltmeler bağımsız olarak doğrulanmış değildir.
+- Doğrulanmış harici kaynak sayısı: 0.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

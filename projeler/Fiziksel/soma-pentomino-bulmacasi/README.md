@@ -1,39 +1,28 @@
 # Soma / Pentomino Fiziksel Bulmacası
 
-- **Kategori:** Fiziksel İşler
-- **Durum:** Fikir geliştirme ve konsept aşaması
-- **Kanonik klasör:** `projeler/Fiziksel/soma-pentomino-bulmacasi/`
-- **Eski/başlangıç adı:** Fiziksel Tetris
+- Kategori: Fiziksel İşler
+- Arşiv durumu: Yeni proje çekirdeği
+- Ham sohbet: 1 (ChatGPT 1); 6 mesaj
 
-## Proje kapsamı
+## Kapsam
 
-Fiziksel Tetris fikrindeki satır temizleme ve çok hücreli parçaların kısmen ayrılması sorunlarından hareketle Soma Küpü'ne, ardından Pentomino + Soma temelli görev kartlı fiziksel geometrik zekâ oyunu fikrine evrilmiştir. Fiziksel Tetris ayrı bir uygulama değildir; projenin tarihsel başlangıç fikridir.
+Soma / Pentomino Fiziksel Bulmacası için yalnızca ham sohbetlerde desteklenen içerik arşivlenmiştir.
 
-## Kaynak kaydı
+## Kaynaklar
 
-- **08.06.2025 — ChatGPT dışa aktarımı:** `chatgpt_2025-06-08_fiziksel-tetris-tasar-m.md`, 6 mesaj. Fiziksel Tetris'in fiziksel uygulanabilirliği, Soma alternatifi ve Pentomino fikrinin ilk kaynak kaydı.
-- **23.12.2026 — Ayrıntılı sohbet arşivi:** [2026-12-23-pentomino-soma-kupu-kaynak-sohbet-arsivi.md](sources/2026-12-23-pentomino-soma-kupu-kaynak-sohbet-arsivi.md). Daha sonraki fikir geliştirme konuşmasının kapsamlı kaynak arşividir; ayrı proje veya bağımsız ürün değildir.
+- ChatGPT: `ham_sohbetler/chatgpt_2025-06-08_fiziksel-tetris-tasar-m.md` — 6 mesaj — Fiziksel Tetris’in parça temizleme sorunu ardından Soma/Pentomino fikri.
 
-## Tasarım evrimi
+## Kanıt sınırı
 
-1. **Fiziksel Tetris:** Satır temizleme ve T benzeri parçanın yalnızca bir bölümünü fiziksel olarak ayırma sorunu.
-2. **Soma Küpü:** Hareketli mekanizma gerektirmeyen statik geometrik bulmaca alternatifi.
-3. **Soma + Pentomino:** Küp ve alternatif şekiller için görev kartları içeren, genişletilebilir fiziksel bulmaca sistemi.
-
-## Temel geometrik sınır
-
-Klasik Soma Küpü 7 parçadan ve toplam 27 birim küpten oluşur; 3×3×3 küp hedefi vardır. Klasik Pentomino 12 adet beş kareli parçadan oluşur; toplam 60 birim kare içerir. Bu sistemlerin aynı fiziksel üründe doğrudan uyumlu olduğu varsayılmamalıdır. Ortak ölçü, kalınlık, bağlantı, 2B/3B dönüşüm ve hedef hacim tasarlanıp matematiksel olarak doğrulanmalıdır.
-
-## Durum ve kanıt sınırı
-
-Fiziksel prototip, CAD/STL, üretim veya oynanış testi doğrulanmamıştır. 19 parçalı set, 2 cm birim, malzeme, mıknatıs, AR ve oyun modları asistan önerileri olarak kalır; kullanıcı tarafından kesinleştirilmiş değildir.
+Asistan/Grok önerileri kullanıcı kararı veya doğrulanmış teknik gerçek sayılmaz. Eksik ekler ve açık sorular aşağıdaki belgelerde belirtilmiştir. Uygulanmış ürün ya da doğrulanmış mühendislik iddiası yoktur.
 
 ## Belgeler
-- [Mevcut durum](CURRENT_STATUS.md)
-- [Kararlar](DECISIONS.md)
-- [Sonraki adımlar](NEXT_STEPS.md)
-- [Proje geçmişi](PROJECT_HISTORY.md)
-- [Zaman çizelgesi](TIMELINE_VE_KARARLAR.md)
-- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
-- [2025 ChatGPT kaynak dizini](sources/chatgpt-export-source-index.md)
-- [2026 ayrıntılı sohbet arşivi](sources/2026-12-23-pentomino-soma-kupu-kaynak-sohbet-arsivi.md)
+
+`CURRENT_STATUS.md` · `DECISIONS.md` · `NEXT_STEPS.md` · `PROJECT_HISTORY.md` · `TIMELINE_VE_KARARLAR.md` · `sources/DETAILED_SOURCE_SYNTHESIS.md` · `sources/chatgpt-export-source-index.md`<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

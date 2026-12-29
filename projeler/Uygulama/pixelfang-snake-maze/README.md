@@ -1,10 +1,37 @@
-# PixelFang: Snake Maze
+# PixelFang- Snake Maze / SnakeInfiniteMazeWeb Oyunu / SnakeMaze2026 Android Oyunu
 
-- Toplam kaynak: 9 sohbet / 195 mesaj (Gemini 7, ChatGPT 2).
-- Kapsam: SnakeMaze2026 Android oyunu, PixelFang tema/Google Play hazırlığı, Android bug report ve teknik denetim çalışmaları.
+- Kategori: Uygulama
+- Depo durumu: Mevcut
+- Ham sohbet sayısı: 7
 
-2026-02-16 tarihli 87 mesajlık geliştirme sohbeti telefon bulmaca önerisiyle başlar; hemen ardından kullanıcı popüler bulmaca türlerinden esinlenen mobil oyun geliştirmek ve pazar araştırması yapmak istediğini belirtir. Bu ilk soru aynı proje sohbetinin keşif aşamasıdır; ayrı uygulama veya bağımsız proje sayılmaz.
+## Kapsam
 
-SnakeInfiniteMazeWeb ilişkili bir web kod tabanıdır; Android ve web sürümleri tek çalışma ağacı veya aynı build olarak kabul edilmemelidir. 2026-11-26 PixelFang denetim istemindeki CineBabylonTower bağlantısı ayrı bir prototip bağlantısıdır; kaynak yanıtı denetim kapsamının PixelFang olduğunu açıkça belirtir.
+Bu klasör, Gemini sohbet geçmişinde PixelFang- Snake Maze / SnakeInfiniteMazeWeb Oyunu / SnakeMaze2026 Android Oyunu bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
 
-Kaynaklardaki test/bug report bildirimleri tarihsel arşivdir; bugünkü CI ve gerçek cihaz davranışı ayrıca doğrulanmalıdır.
+## Sonuçların kapsam sınırı
+
+- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
+- Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
+- Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
+
+## Arşiv belgeleri
+
+- Mevcut durum: CURRENT_STATUS.md
+- Kararlar: DECISIONS.md
+- Sonraki adımlar: NEXT_STEPS.md
+- Proje geçmişi: PROJECT_HISTORY.md
+- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `7`, ChatGPT `2`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **6**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

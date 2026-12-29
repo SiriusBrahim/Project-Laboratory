@@ -1,21 +1,32 @@
 # Soma / Pentomino Fiziksel Bulmacası — Birleşik Zaman Çizelgesi ve Kararlar
 
-## Kaynak kronolojisi
+Bu dosya yalnızca `ham_sohbetler/` kaynaklarıyla doğrulanabilen kullanıcı taleplerini kaydeder.
 
-| Tarih | Kaynak | Kayıt | Somut çalışma |
+## Birleşik ilerleme zaman çizelgesi
+
+| Tarih | Kaynak | Sohbet dosyası | Somut talep / çalışma |
 |---|---|---|---|
-| 08.06.2025 | ChatGPT dışa aktarımı | `chatgpt_2025-06-08_fiziksel-tetris-tasar-m.md` — 6 mesaj | Fiziksel Tetris mekaniklerini sorgulama; Soma alternatifi ve Pentomino ile görev kartları fikri. |
-| 23.12.2026 | Erişilebilir sohbetin ayrıntılı arşivi | [Kaynak sohbet arşivi](sources/2026-12-23-pentomino-soma-kupu-kaynak-sohbet-arsivi.md) | Fiziksel Tetris → Soma Küpü → Pentomino + Soma evrimi; kullanıcı fikirleri ve asistan önerileri ayrıştırıldı. |
-| 29.12.2026 | Arşiv yapısal denetimi | Proje sınırları denetimi | İki klasörün aynı fiziksel bulmaca projesini anlattığı doğrulanarak kaynak tek kanonik Fiziksel klasör altında birleştirildi. |
+| 2025-06-08 | ChatGPT | `ham_sohbetler/chatgpt_2025-06-08_fiziksel-tetris-tasar-m.md` | Fiziksel Tetris’in parça temizleme sorunu ardından Soma/Pentomino fikri. |
 
-## Kullanıcı tarafından belirtilen yön
-- Fiziksel Tetris'in pratikliğini sorgulamak.
-- Soma Küpü'nü alternatif olarak değerlendirmek.
-- Soma ve Pentomino'yu birleştirme fikri.
-- Küp ve alternatif şekiller için görev kartları.
+## Kullanıcı kararları
 
-## Asistan önerileri — karara bağlanmamış
-Servo/panel, mıknatıs, sensör, LED, 19 parçalı set, 2 cm ölçü, malzeme seçenekleri, AR ve oyun modları kesin kullanıcı kararı değildir.
+- Fiziksel Tetris yerine Soma/Pentomino birleşimini araştırmak kullanıcı önerisidir.
+- Küp ve görev kartları olası oyun biçimleridir; nihai kurallar değildir.
 
-## Açık konular
-Ortak geometri, hedef hacim, görev çözülebilirliği, birim ölçüsü, bağlantı, malzeme, oyuncu sayısı, hedef kitle ve prototip kapsamı belirlenmemiştir.
+## Açık sorular / kaynak sınırlamaları
+
+- Parça seti, yaş grubu, kazanma koşulları, malzeme ve üretim yöntemi belirtilmemiştir.
+- Fiziksel prototip veya test yoktur.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Dış Kaynaklar ve Kanıtlar
+
+- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
+- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
+- Bu proje için doğrulanmış dış kaynak dosyası bulunmadı.

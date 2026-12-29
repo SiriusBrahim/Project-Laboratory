@@ -1,32 +1,26 @@
 # Sirius Atlantis / Sirius Antika — Proje Geçmişi
 
-## Kullanıcının açık yaratıcı çekirdeği
+## Kaynak sohbet kronolojisi
 
-### 2026-07-01 — Sirius Atlantis / Sirius Antika roman serisi
-**ChatGPT kaynağı:** `chatgpt_2026-07-01_sirius-atlantis-antika-roman.md`; conversation ID `6a445af3-0fb8-83eb-9de0-0ac0b94da1c7`; 4 mesaj.
+- 2024-06-25 [ChatGPT] `chatgpt_2024-06-25_gezegen-x-nin-varl-g-belirsiz.md` — 2 mesaj — Gezegen X’in varlığı hakkında kısa soru.
+- 2024-09-09 [ChatGPT] `chatgpt_2024-09-09_dyson-kuresi-nedir.md` — 8 mesaj — Dyson küresi ve Dyson balonları hakkında açıklama ve görselleştirme isteği.
+- 2025-06-21 [ChatGPT] `chatgpt_2025-06-21_en-yak-n-y-ld-zlar.md` — 8 mesaj — En yakın yıldızlar ve Proxima Centauri’nin görünür hareketi hakkında soru-cevap.
+- 2026-01-22 [ChatGPT] `chatgpt_2026-01-22_samanyolu-dalgalanmas-ve-uranus.md` — 2 mesaj — Samanyolu diskinin dalgalı yapısı ve Uranüs’ün halkalarıyla olası ilişki hakkında bilimsel soru.
+- 2026-02-28 [ChatGPT] `chatgpt_2026-02-28_y-ld-zlararas-seyahat-ve-erisim.md` — 8 mesaj — Yıldızlararası seyahate erişim, kriyojenik yolculuk ve olası keşif görevleri üzerine varsayımsal tartışma.
+- 2026-03-20 [ChatGPT] `chatgpt_2026-03-20_gelecegin-medeniyet-senaryolar.md` — 2 mesaj — İleri teknolojiye ulaşmış ve gerilemiş gelecek medeniyet senaryolarını karşılaştıran düşünce sorusu.
+- 2026-03-26 [Gemini] `2026-03-26_enok-tufan-kitabi.md` — 5 mesaj — Enok Kitabı’nın konusu hakkında bilgi sorusu; roman kurgusu için doğrulanmış karar değildir.
+- 2026-05-29 [ChatGPT] `chatgpt_2026-05-29_komplo-teorisi.md` — 8 mesaj — Kullanıcı yeni, çağdaş bir komplo kuramı fikri ve başka yapay zekâların ekli yanıtlarının değerlendirmesini istedi; ek dosya arşivde yok.
+- 2026-07-01 [ChatGPT] `chatgpt_2026-07-01_sirius-atlantis-antika-roman.md` — 4 mesaj — Sirius Atlantis ve Sirius Antika adlarını bağlantılı ama ayrı sürümler/soylar olarak ele alan roman serisi fikri konuşuldu.
 
-Kullanıcı, Sirius Atlantis ve Sirius Antika adlarını birbirine bağlı fakat farklı sürümler/soylar gibi tasavvur etmeyi ve isimlerden yola çıkarak bir roman serisi geliştirmeyi önerdi. Bu, kaynaklarda açıkça görülen yaratıcı başlangıçtır.
+Toplam: Gemini 1, ChatGPT 8; 9 sohbet / 47 mesaj.
 
-## Referans ve araştırma sohbetleri
+## Kaynak sınırı
 
-| Tarih | Platform / kaynak | Mesaj | Kapsam |
-|---|---|---:|---|
-| 2024-06-25 | ChatGPT — Gezegen X'nin varlığı belirsiz | 2 | Gezegen X hakkında genel soru. |
-| 2024-09-09 | ChatGPT — Dyson Küresi Nedir | 8 | Dyson küresi ve Dyson balonları. |
-| 2025-06-21 | ChatGPT — En yakın yıldızlar | 8 | Yakın yıldızlar ve Proxima Centauri. |
-| 2026-01-22 | ChatGPT — Samanyolu Dalgalanması ve Uranüs | 2 | Samanyolu diskinin dalgalanması ve Uranüs halkaları. |
-| 2026-02-28 | ChatGPT — Yıldızlararası Seyahat ve Erişim | 8 | Yıldızlararası yolculuk, kriyojenik seyahat ve keşif. |
-| 2026-03-26 | Gemini — Enok Tufan Kitabı | 5 | Enok Kitabı hakkında bilgi; kanon kararı değil. |
-| 2026-05-29 | ChatGPT — KOMPLO TEORİSİ | 8 | Çağdaş komplo kuramı fikrinin araştırılması/değerlendirilmesi. |
+Tarih, kaynak ve mesaj sayıları ham dosya frontmatter’ından alınmıştır; sohbetlerdeki fikir veya asistan yanıtları bağımsız olarak doğrulanmış sayılmaz.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
-## Kaynak düzeltmesi
+## Dış Kaynak Güncellemesi (2026-12-26)
 
-20.03.2026 tarihli ChatGPT “Geleceğin Medeniyet Senaryoları” kaydı (`69bd0c84-f270-8330-aaa2-976bbb4fa471`) aynı gün Gemini'de açılan ileri/gerilemiş toplumlar sorusunun paralel kaydıdır. Bu nedenle Bilimkurgu Evreni Geliştirme projesine eşlenmiş ve bu projenin kaynak sayımından çıkarılmıştır.
-
-## Güncel kaynak sayımı
-
-- Gemini: 1 sohbet / 5 mesaj.
-- ChatGPT: 7 sohbet / 40 mesaj.
-- **Toplam: 8 sohbet / 45 mesaj.**
-
-Diğer sohbetler referans/araştırma malzemesidir; aynı klasörde bulunmaları tüm içeriklerin roman kanonuna alındığını göstermez.
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

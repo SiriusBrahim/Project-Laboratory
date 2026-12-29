@@ -1,18 +1,25 @@
-# Son Kitap — Kararlar ve Açık Konular
+# Kitap Metinleri İçin Anlamsal Kataloglama / Kitap Yayıncılığı / Kitap Yayınlama / Sarı romanı - Kararlar
 
-## Kullanıcı taslağında açıkça bulunanlar
-- 2087 distopik gelecek ve kitapların kültürel/teknolojik olarak ortadan kalkması.
-- Merkezi Bilgi Dağıtım Sistemi ve zihne doğrudan bilgi aktarımı.
-- 2070 Bilgi Standardizasyonu Yasası.
-- Mira'nın yasaklı kitap arşivini keşfetmesi ve düşünce özgürlüğüyle yüzleşmesi.
-- Veri diskindeki kitapları saklayarak gelecek kuşağa umut bırakması.
+## Doğrulanmış kararlar
 
-## Kanon olmayan asistan önerileri
-Nöral implant, bilgi kotası, duygusal filtreleme, toplumun psikolojik hâli ve Mira'nın kişisel geçmişi hakkındaki öneriler kullanıcı tarafından onaylanmadıkça kesin hikâye kararı sayılmaz.
+- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
+- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
 
-## Açık kararlar
-- Mira'nın geçmişi, ailesi ve sisteme başlangıçtaki inancı.
-- Arşivin kaynağı ve devletin kitapları yasaklama gerekçesinin ayrıntısı.
-- Güvenlik Polisinin kimliği ve Mira'nın yakalanma öncesi seçimleri.
-- Öykünün bakış açısı, sahne sayısı, uzunluğu ve son versiyonu.
-- Sürdürülebilir enerji paragrafının yanlışlıkla mı eklendiği, yoksa Merkezi Sistemin standart bilgi paketi olarak mı kullanılacağı. Kullanıcı onayı yok; şimdilik kanon dışıdır.
+## Belirtilmemiş / Açık soru
+
+- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
+- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `4`, ChatGPT `2`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

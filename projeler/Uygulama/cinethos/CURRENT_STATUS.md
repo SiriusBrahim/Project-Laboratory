@@ -2,7 +2,7 @@
 
 ## Kaynaklardan görülen durum
 
-- Doğrudan kaynak arşivi: **32 sohbet / 741 mesaj** (Gemini 22/380; ChatGPT 10/361).
+- Sohbet arşivinde bu bağlamda 22 konuşma bulunmuştur.
 - Konuşmaların somut proje kararları ve raporlanan durumları ham sohbetlerde korunmuştur.
 
 ## Öne çıkan kullanıcı taleplerinden örnekler
@@ -25,8 +25,7 @@
 
 ## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-- Ham doğrudan kaynaklar: Gemini `22`, ChatGPT `10`.
-- 23.10.2026 tarihli PDF arşivi sohbetinin yalnızca seçili bir metni CineTrack ile çapraz bağlamdır; bu sohbetin tamamı Cinethos'a ait değildir.
+- Ham sohbet kaynakları: Gemini `22`, ChatGPT `10`.
 - Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
 - Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
 - Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->

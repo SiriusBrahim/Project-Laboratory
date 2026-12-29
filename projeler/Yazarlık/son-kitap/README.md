@@ -1,21 +1,37 @@
-# Son Kitap — 2087 Distopyası
+# Kitap Metinleri İçin Anlamsal Kataloglama / Kitap Yayıncılığı / Kitap Yayınlama / Sarı romanı
 
-- Kategori: Yazarlık / kısa öykü
-- Kaynak: 1 ChatGPT sohbeti / 4 mesaj
-- Tarih: 2026-02-12
-- Aşama: İlk hikâye taslağı ve geliştirme önerileri
+- Kategori: Yazarlik
+- Depo durumu: Mevcut
+- Ham sohbet sayısı: 4
 
-## Çekirdek kurgu
-2087 yılında kitapların antika hâline geldiği, devletin 2070'te çıkardığı Bilgi Standardizasyonu Yasası ile düşünceyi ve bilgi akışını tek merkezden düzenlediği bir dünyada, Merkezi Bilgi Dağıtım Sistemi'nde çalışan Mira gizli bir dijital kitap arşivi keşfeder. Okuduğu yasak kitaplar yaşadığı düzeni sorgulamasına yol açar. Yakalanacağını anlayınca kitapların kopyalarını bir veri diskine alıp saklar; zihni temizlenirken arşiv gelecekte bulunmayı bekler.
+## Kapsam
 
-## Proje sınırı
-Bu öykü, önceki Yazarlık/son-kitap klasöründe tutulmuş Sarı romanı/Google Books yayınlama çalışmasından ayrıdır. Sarı Romanı arşivi sari-romani-yayinlama klasöründedir.
+Bu klasör, Gemini sohbet geçmişinde Kitap Metinleri İçin Anlamsal Kataloglama / Kitap Yayıncılığı / Kitap Yayınlama / Sarı romanı bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
 
-## Belgeler
-- CURRENT_STATUS.md · DECISIONS.md · NEXT_STEPS.md
-- PROJECT_HISTORY.md · TIMELINE_VE_KARARLAR.md
-- sources/DETAILED_SOURCE_SYNTHESIS.md
-- sources/chatgpt-export-source-index.md
+## Sonuçların kapsam sınırı
 
-## Kanıt sınırı
-Kaynak, tek kullanıcı hikâye taslağı ve devamındaki geliştirme konuşmasıdır. Asistanın dünya inşası önerileri kullanıcı kararı veya kesin hikâye kanonu değildir.
+- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
+- Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
+- Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
+
+## Arşiv belgeleri
+
+- Mevcut durum: CURRENT_STATUS.md
+- Kararlar: DECISIONS.md
+- Sonraki adımlar: NEXT_STEPS.md
+- Proje geçmişi: PROJECT_HISTORY.md
+- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `4`, ChatGPT `2`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

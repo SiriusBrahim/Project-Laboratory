@@ -1,15 +1,33 @@
-# Kromatik Sudoku — Mevcut Durum
+# Mermer Ritim Oyunu / Piramit Sudoku Oyunu - Mevcut Durum
 
-## Kaynaklardan doğrulanan çalışma
-- 2026-06-05: Klasik Sudoku'dan farklı piramit tabanlı tam oyun tasarımı istendi.
-- 2026-08-14 ve 2026-08-31: Kare tabanlı piramit, dört üçgen yüz ve görsel/topolojik yapı üzerine çalışıldı.
-- 2026-09-25: Dört üçgen yüzlü kare tabanlı piramidin 2D açınımı ve hücre adlandırması talep edildi.
-- 2026-11-06: Hücre merkezlerine sayı yerleştiren kod çıktısının geometriye uygun düzeltilmesi istendi.
+## Kaynaklardan görülen durum
 
-## Kritik topoloji ayrımı
-Kaynaklarda 36 etkin hücreli dört büyük üçgen yaklaşımı ile 9×9 merkez kare + dört 81 hücreli üçgen yüzden oluşan 405 hücreli açınım farklı tasarım denemeleridir. Aynı tahta topolojisiymiş gibi birleştirilmemelidir. 2026-12-24 kabul notuna göre son 405 hücre denemesi istenen sonucu vermemiştir; nihai tahta/solver doğrulanmış değildir.
+- Sohbet arşivinde bu bağlamda 5 konuşma bulunmuştur.
+- Konuşmaların somut proje kararları ve raporlanan durumları ham sohbetlerde korunmuştur.
 
-## Sınır düzeltmesi
-Bilye/ritim oyunu ve bağımsız üçgen koordinat deneyi bu projeden ayrılmıştır; ayrı klasörleri README'de bağlantılıdır.
+## Öne çıkan kullanıcı taleplerinden örnekler
 
-Nihai hücre topolojisi, solver doğruluğu, son geometri, çalışan oyun kodu, build ve test durumu bağımsız olarak doğrulanmamıştır.
+- Bilyenin aşağı düşerken ritim çalması nasıl sağlanıyor. Bir uygulama veya site mi var? Bunu her şarkıya uyarlayan bir uygulama/oyun yapabilir miyiz?
+- Yeni bir oyun tasarımı yapalım. Ekteki dosyalar oyun görseli ve plan aşaması var. Full sürüm tasarım yapalım. Mvp veya fazlara ayrılmış plan istemiyorum. Kromatik sudoku olacak. Klasik sudokolardan farkı piramit sudoku olacak. Tasarımını bu bilgilere göre yap
+- Concept art for a mobile puzzle game: a 3D square pyramid sudoku board. The pyramid surface is wrapped with a glowing grid: 9 horizontal ring bands from apex to base, each band divided into 9 trapezoid cells, forming a 9x9 grid curved onto the pyramid. Thin luminous gold grid lines on dark obsidian stone. Several cells contain softly glowing numbers. Nine vertical ray lines run from the apex down across the faces to the base. A single radiant white apex cell glows at the tip where all rays conve
+- Bunu ben çizdim. İsmi ne olsun 😂
+- bu görüntüdeki üçgeni referans alarak 4 kenar üçgene sahip bir kare tabana sahip piramit oluşturur musun? istediğim piramiti 2D düzlemde kenarları açılmış halde gösterir misin? ve referans görseldeki gibi her bir üçgen kenarı 9 küçük üçgen hücreye böl. kare tabanı da 9*9 küçük kareye böl. daha sonra herbir küçük hücreye kısa isimlendirme yap
+
+## Belirtilmemiş / Açık soru
+
+- Güncel kod, derleme veya canlı sistem durumu bağımsız olarak doğrulanmamıştır.
+- Sohbetlerde tamamlandı olarak belirtilmeyen işler doğrulanmış tamamlanmış iş sayılmamıştır.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `5`, ChatGPT `5`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **7**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

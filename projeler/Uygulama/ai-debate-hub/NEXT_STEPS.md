@@ -1,8 +1,19 @@
-# AI Debate Hub — Sonraki Adımlar
+# AI Debate Hub - Sonraki Adımlar
 
-1. Hedef platformu seç: Chrome/Edge uzantısı, masaüstü uygulaması veya ayrı tarayıcı.
-2. Kullanıcı mesajı, AI-A yanıtı, AI-B yanıtı ve kullanıcı müdahalesi için açık bir tur/state modeli tanımla.
-3. Otomatik modda azami tur sayısı, döngü tespiti, durdurma ve acil durdurma ekle.
-4. Manuel aktarımda karşı tarafa gitmeden önce metni inceleme/düzenleme olanağı tanımla.
-5. AI web sitelerinin oturum, otomasyon, iframe ve kullanım koşullarıyla uyumluluğu test edilmeden teknik yaklaşım seçme.
-6. Canvas içeriği veya uygulama kaynağı bulunursa arşive kaynak ve test kanıtıyla ekle.
+## Belge öncelikleri
+
+1. İlgili ham sohbetlerdeki somut görevleri kaynak bazında doğrula.
+2. Proje için yeni kararları ayrı bir kayıtla belgele.
+3. Tamamlanmış üretim, test ve dağıtım kanıtlarını kaynaklarla eşleştir.
+
+## Kabul ölçütü
+
+- Yeni adım yalnızca sohbet geçmişi veya bağımsız doğrulanmış kanıtla desteklenmelidir.
+- Riskler ve bilinmeyenler açıkça bırakılmalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

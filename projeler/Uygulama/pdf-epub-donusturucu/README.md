@@ -5,11 +5,6 @@ Ocak 2026 konuşmaları PDF→EPUB web sayfası; OCR, EPUB görünümü, çoklu 
 ## Kapsam
 Bu notlar ham konuşmalara dayanır. Öneriler karar sayılmaz; kod, test ve canlı sistem durumu bağımsız olarak doğrulanmamıştır.
 
-## İlişkili fakat ayrı dosya iş akışları
-- [Outlook E-posta Arşivleme](../outlook-eposta-arsivleme/) e-posta gövdelerinden TXT/PDF çıkarma ve ön işlemeye odaklanır.
-- [Kitap Parçaları Arşivleme](../kitap-parcalari-arsivi/) PDF kitap parçalarına teknik/anlamsal kimlik vererek aranabilir katalog oluşturmayı hedefler.
-- Bu proje ise PDF veya görsel girdisini EPUB e-kitap çıktısına dönüştürmeye odaklanır. Üç proje aynı PDF dosya türünü kullanabilir; ürün amacı ve ana çıktı farklıdır. Kaynaklarda otomatik entegrasyon veya tek bir ortak uygulama olduklarına dair kanıt yoktur.
-
 ## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
 - Ham sohbet kaynakları: Gemini `1`, ChatGPT `1`.

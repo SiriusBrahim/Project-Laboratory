@@ -1,20 +1,34 @@
-# PixelFang: Snake Maze — Ayrıntılı Kaynak Sentezi
+# PixelFang- Snake Maze / SnakeInfiniteMazeWeb Oyunu / SnakeMaze2026 Android Oyunu - Ayrıntılı Kaynak Sentezi
 
 ## Kaynak kapsamı
-- Toplam 9 sohbet / 195 mesaj: Gemini 7, ChatGPT 2.
-- Gemini kaynakları gemini-chatgpt-export-reference.md; ChatGPT kaynakları chatgpt-export-source-index.md içindedir.
 
-## Ürün çizgisi
-Android SnakeMaze2026 oyununun 2026-02-16 tarihli başlangıcı, 2026-10/11 dönemindeki retro/neon tema ve Google Play hazırlığı, Android durum/CellSize/WebView görüşmeleri ile ChatGPT teknik denetim ve bug report analizi.
+- Bu sentezin kaynağı: 7 ham sohbet dosyası.
+- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
 
-## 2026-02-16 erken keşif sohbetinin kapsamı
-87 mesajlık Gemini konuşması telefona bulmaca oyunu tavsiyesi sorusuyla açılır. Kullanıcı hemen ardından popüler bulmaca oyunlarının tarzını araştırıp benzerlerinden esinlenen bir mobil oyun yapmak istediğini belirtir. Konuşma aynı oturumda pazar/mekanik araştırmasından mobil oyun geliştirme hattına ilerlediği için ilk telefon-puzzle sorusu bağımsız proje değildir; PixelFang'ın erken keşif/başlangıç bağlamıdır.
+## Kaynaklanan kullanıcı taleplerinden örnekler
 
-## CineBabylonTower bağlantısının doğru yorumu
-2026-11-26 tarihli PixelFang denetim isteminin ilk satırında CineBabylonTower GitHub bağlantısı bulunur. Aynı istem PixelFang-Snake-Maze için kapsamlı denetim talep eder; Gemini yanıtı CineBabylonTower'ın ayrı bir 3D film afişi kulesi prototipi olduğunu ve inceleme kapsamının PixelFang olduğunu açıkça belirtir. Bu bağlantı yanlışlıkla eklenmiş/karıştırıcı referans olarak ele alınmalı; CineBabylonTower PixelFang'ın parçası veya gereksinimi sayılmamalıdır.
+- https://github.com/6yildiz9-maker/SnakeMaze2026Android oyunumu google play'de yayınlamadan önce onun için icon ve oyun içi PixelFang: Snake Maze tasarımı için yardımcı olur musun?
+- Oyun İçi Tasarım ve PixelFang Teması Uyarlaması (SnakeCanvas & UI) Kod tabanınızdaki bileşenleri (SnakeCanvas.tsx, MenuScreen.tsx, GameScreen.tsx) incelediğimizde retro bir pixel art havası hedeflediğiniz anlaşılıyor. Oyun içi tasarımı Google Play standartlarına ve oyuncu deneyimine göre şu şekilde optimize edebilirsiniz: - Labirent Duvarları (Walls): Düz gri veya siyah çizgiler yerine, 8-bit tarzı hafif gölgelendirilmiş taş veya neon devre yolları desenli bloklar kullanın. Bu, "labirent" teması
+- GitHub https://github.com/SiriusBrahim/CineBabylonTower PIXELFANG – KAPSAMLI PROJE DENETİMİ, TEKNİK ANALİZ VE GELİŞTİRME YOL HARİTASI 1. Görev ve temel amaç PixelFang-Snake-Maze projesini kıdemli bir oyun yazılım mimarı, Android geliştiricisi, oyun tasarımcısı, UX/UI tasarımcısı, performans mühendisi ve ürün stratejisti bakış açılarıyla uçtan uca incele. Bu çalışma sıradan bir kod incelemesi değildir. Amacın, oyunun mevcut durumunu bütün yönleriyle ortaya çıkarmak; teknik sorunları, eksik özelli
+- PIXELFANG BUG REPORT – İKİNCİ AŞAMA KANIT DOĞRULAMA Önceki analizini yeniden değerlendirmeni istiyorum. Bu aşamada yeni hata tahminleri üretmek yerine önceki raporundaki iddiaların gerçekten Bug Report kayıtlarıyla desteklenip desteklenmediğini doğrula. 1. Paket adı ve süreç doğrulaması Öncelikle aşağıdaki paket kimliğini doğrula: "com.aiwhishpers.snakemaze2026" - Bug Report içerisinde bu paket adı bulunuyor mu? - Uygulamanın PID değeri nedir? - WebView Renderer hangi PID ile çalışıyor? - İncele
+- PIXELFANG – SNAKE MAZE | ANDROID BUG REPORT FORENSIC ANALYSIS Rolün Sen kıdemli bir Android sistem mühendisi, Android oyun geliştiricisi ve performans/hata ayıklama uzmanısın. Görevin, eklediğim Android Bug Report dosyasını adli teknik analiz (forensic debugging) yaklaşımıyla incelemek ve PixelFang: Snake Maze uygulamasında yaşanan aralıklı donma (freeze) probleminin gerçek nedenini tespit etmektir. Yüzeysel yorum yapma. Log kayıtlarını, zaman damgalarını, thread durumlarını ve uygulama yaşam dö
+- Https://github.com/6yildiz9-maker/SnakeInfiniteMazeWeb Bu oyunun teknik yapımını kodlama yapan bir yapay zekanın anlayacağı şekilde anlatır, tarif eder misin?
+- telefon için bulmaca oyunu tavsiyesi verebilir misin?
 
-## İlişkili web sürümü
-SnakeInfiniteMazeWeb ilişkili bir web kod tabanıdır; Android ve web sürümleri aynı çalışma ağacı veya aynı build olarak kabul edilmemelidir.
+## Belirsizlikler
 
-## Kanıt sınırı
-165 otomatik test, debug APK ve bağımlılık denetimi hakkındaki bildirimler tarihsel sohbet çıktılarıdır. Bunlar bugünkü CI, gerçek cihaz UX veya mağaza sürümü doğrulaması değildir. Modern tema ve Game Over donması, mevcut arşivde ayrıca cihaz doğrulaması gerektiren konular olarak kalır.
+- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
+- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **6**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Güncel Harici Kaynak Durumu
+
+- Doğrulanmış harici kaynak sayısı: 6.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

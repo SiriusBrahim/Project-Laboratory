@@ -1,19 +1,28 @@
-# Kromatik Sudoku — Proje Geçmişi
+# Mermer Ritim Oyunu / Piramit Sudoku Oyunu - Proje Geçmişi
 
-## Gemini kaynakları
-- 2026-06-05 — 2026-06-05_piramit-sudoku-full.md: tam piramit Sudoku tasarımı.
-- 2026-08-14 — 2026-08-14_pyramid-with-game.md: piramit Sudoku görsel konsepti.
-- 2026-08-31 — 2026-08-31_ucgen-piramit-hayir.md: çizilen piramit geometrisi üzerine isimlendirme/tasarım.
-- 2026-09-25 — 2026-09-25_ucgen-kare-kucuk.md: piramit açınımı ve hücre adlandırma.
+## Sohbet kronolojisi
 
-## ChatGPT kaynakları
-- 2026-06-05 — chatgpt_2026-06-05_kromatik-sudoku-tasar-m.md.
-- 2026-08-15 — chatgpt_2026-08-15_kromatik-sudoku-projesi.md.
-- 2026-09-25 — chatgpt_2026-09-25_piramit-sablonu-olusturma.md.
-- 2026-11-06 — chatgpt_2026-11-06_kod-hatas-duzeltme.md.
+- 2026-06-05 - 2026-06-05_piramit-sudoku-full.md - 7 mesaj
+- 2026-08-14 - 2026-08-14_pyramid-with-game.md - 3 mesaj
+- 2026-08-31 - 2026-08-31_ucgen-piramit-hayir.md - 55 mesaj
+- 2026-09-25 - 2026-09-25_ucgen-kare-kucuk.md - 9 mesaj
+- 2026-11-10 - 2026-11-10_oyun-midi-bilyenin.md - 1 mesaj
 
-Toplam 8 kaynak sohbeti: Gemini 4, ChatGPT 4.
+## Kaynak sınırı
 
-## Ayrıştırılan kaynaklar
-- 2026-11-10 bilye/ritim fikri mermer-ritim-oyunu klasörüne taşındı.
-- 2026-11-08 üçgen koordinat fikri triangle-oyunu klasöründe kanonik tutulur; Kromatik Sudoku kaynak referansından çıkarıldı.
+Bu kronoloji ham sohbet dosyalarının tarih ve mesaj metadata'sına dayanır.
+Bir konuşmada geçen bildirimler güncel canlı sistem durumu olarak kabul edilmemelidir.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `5`, ChatGPT `5`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **7**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

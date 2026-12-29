@@ -1,13 +1,29 @@
-# Onayla Beni / ApproveMe — Ayrıntılı Kaynak Sentezi
+# Adım Ödüllü Uygulama / Onaylama Uygulaması - Ayrıntılı Kaynak Sentezi
 
 ## Kaynak kapsamı
-- 2 sohbet: Gemini 1, ChatGPT 1; ikisi de 2026-10-12 tarihlidir.
 
-## Kullanıcı fikri
-İnsanların yaptığı, söylediği veya paylaştığı şeyler hakkında kişiye özel onay/olumlu geri bildirim veren uygulama. Kullanıcı, her onay için cüzi ücret fikrini ve koddan önce tasarımın ayrıntılandırılmasını belirtti.
+- Bu sentezin kaynağı: 2 ham sohbet dosyası.
+- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
 
-## Asistan taslakları
-ChatGPT modlar, ücret, kullanıcı akışı ve ürün tasarımı önerileri sundu. Bu öneriler kullanıcı kararı veya çalışan işlev kanıtı değildir.
+## Kaynaklanan kullanıcı taleplerinden örnekler
 
-## Kaynak sınırı
-2026-07-15 tarihli yürüyüş ödülü uygulaması fikri aynı önceki arşiv klasöründeydi; farklı ürün hedefi nedeniyle adim-odullu-uygulama klasörüne ayrılmıştır.
+- Kullanıcılarına gerçekten yürüdükçe ödül veren bir uygulama yapabilir miyiz? Ama sistem kendi kendini beslemeli. Yani hem bana kazandırmalı hem kullanıcılara
+- akşam izlediğim skeçten bir uygulama fikri geldi aklıma. onaylanma üzerine bir skeçti. atıyorum yaptığın birşey onaylansın ister ya insan. işte uygulamada hesap açan insanlar; yaptığı,söylediği, veya herhangi bir şeyi uygulama tarafından kullanıcının hoşuna gidecek ve anlattığı şeye göre özel onaylama yapcak
+
+## Belirsizlikler
+
+- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
+- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Güncel Harici Kaynak Durumu
+
+- Doğrulanmış harici kaynak sayısı: 0.
+- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
+- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.

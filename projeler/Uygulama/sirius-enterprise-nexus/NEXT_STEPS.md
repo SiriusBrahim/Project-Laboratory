@@ -1,9 +1,20 @@
-# Sirius Enterprise Nexus / SiriusAI — Sonraki Adımlar
+# SiriusAi Marka/Logo ve Sirius Enterprise Nexus — Kaynakta açık kalanlar
 
-1. Marka kimliği ve SEN ürün mimarisini ayrı teslimat listeleri olarak yönet.
-2. SiriusAI logo revizyonları içinden kullanıcı tarafından açıkça onaylanmış son sürümü doğrula; nihai logo dosyası yoksa tamamlandı işaretleme.
-3. SEN için V1 kapsamını ve kullanıcı/rol/iş akışı sınırlarını belirle.
-4. V1 modüler monolit ile V2 servisleşme sınırlarını ürün gereksinimleri üzerinden kıyasla.
-5. Veri izolasyonu, kimlik/erişim, denetim izi, yedekleme ve hata izolasyonu gereksinimlerini netleştir.
-6. AWS/Azure diyagramlarını kaynakta öneri olarak tut; gerçek ortam ve deployment kanıtı olmadan canlı sistem sayma.
-7. 2026-04-25 ortak sohbetin Second Brain AI bölümünü bu ürün kapsamına geri ekleme; ayrı klasörde koru.
+## Kaynakta açık kalanlar
+- SiriusAi logosunun nihai geometrisi, renkleri ve onaylanmış görsel çıktısı belirtilmedi (2026-04-06; `2026-04-06_biraz-yildiz-isik.md`, `2026-04-06_yapay-siriusai-modern.md`).
+- SEN’in gerçek ürün kapsamı, V1 özellikleri ve kesin teknoloji/bulut seçimi netleşmedi (2026-04-26; `chatgpt_2026-04-26_sen-moduler-sistem-gelistirmesi.md`).
+- AWS/Azure diyagramları talep/öneri seviyesinde; kaynak oluşturma veya çalışan sistem kanıtı yok.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `2`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

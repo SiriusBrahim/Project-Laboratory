@@ -1,9 +1,16 @@
-# Ayna Hikâyesi — Sonraki Adımlar
+# Ayna Hikâyesi — Teyit gerekenler
 
-1. 2025 Tanrı ile Diyalog ve 2026 Ayna taslaklarında ortak çekirdek sahneyi tek bir ana sahne taslağında birleştir; tarihsel sürüm ayrımını kaynaklarda koru.
-2. Adamın kimliği, hafıza kaybının nedeni ve aynadaki varlığın ne ölçüde Tanrı olarak doğrulanacağı konusunda dramatik karar ver.
-3. Rıza olmadan yaratılma, önceden bilme/özgür irade, kötülüğe müdahale, masumların acısı, ibadet/ödül ve adalet temalarını ayrı argüman çatışmaları olarak düzenle.
-4. Tanrı'nın cevaplarını kolay teselli veya tek bir tartışmasız öğreti gibi yazma; itirazların en güçlü biçimini koru.
-5. Özgürlük ve Sorumluluk metninin doğrudan sahneye mi, karakterin argümanına mı, yoksa yalnızca tematik araştırmaya mı dönüşeceğini ayrıca kararlaştır.
-6. Melekler ve şeytanın anlatıya gerçekten katılıp katılmayacağını ve hikâyenin tek sahne/uzun öykü formatını belirle.
-7. Yeni kararları tarih ve kullanıcı onayıyla DECISIONS.md içine işle.
+Aşağıdakiler öneridir; tamamlanmış iş veya kullanıcı taahhüdü değildir.
+
+1. Hangi kaynak fikirlerinin Ayna Hikâyesi’nin kanonuna gireceğini seç.
+2. Yaratılış ve simülasyon tartışmalarını kurgu kararıyla gerçek iddialardan ayır.
+3. Özgürlük/sorumluluk metinlerinin diyalog ya da anlatı biçimine dönüşüp dönüşmeyeceğini belirle.
+
+- Yeni kararlar alınırsa tarih ve ham kaynakla kaydedilmelidir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

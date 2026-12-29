@@ -1,8 +1,26 @@
-# Celebrity Score / PublicPulse — Mevcut Durum
+# Celebrity Score / Public Pulse — Mevcut Durum
 
-- 2026-10-11: Kullanıcı ünlülerin popülerlik/sevilirlik puanlamasını düşündü. Farklı göstergeleri birbirinden ayıran çok boyutlu yaklaşım konuşuldu.
-- 2026-10-11: ChatGPT skor göstergeleri, formül ve MVP önerileri verdi; ağırlık toplamı ve tartışmalılık cezası gibi taslaktaki tutarsızlıklara dikkat çekti. Bu önerilerin kullanıcı tarafından kesin karar olarak kabul edildiği doğrulanmıyor.
-- 2026-10-17–19: PublicPulse kod/ürün konuşmaları yapıldı. Aynı kaynak dosyasında CineTrack katalog, izleme listesi, proxy, öneri ve profil senkronizasyonu pasajları da bulunur; bunlar ayrı CineTrack bağlamıdır.
+## Ham sohbetlerden görülen durum
+
+- **2026-08-10:** Kullanıcı bir telefon seçilince benzer özellikli telefonları sıralayıp daha ucuz alternatif göstermeyi amaçlayan ayrı bir web/uygulama fikri sundu. Sonraki ünlü skor fikriyle bağlantı belirtilmedi.
+- **2026-10-11:** Kullanıcı ünlülerin sevilirliği/popülerliğini puanlama fikrini sundu. Sonraki kullanıcı taslağı çok boyutlu skorlar, oylar, veri kaynakları, etik/hukuk ve aşamalı kapsam içeriyor. ChatGPT; %95 ağırlık toplamını ve tartışmalılığı cezaya dönüştürme yaklaşımını tutarsız bulup MVP'de genel bileşik puan yerine ayrı göstergeler önerdi. Bu öneri için kullanıcı onayı görünmüyor.
+- **2026-10-17–19:** Aynı ham dosyada PublicPulse kod inceleme/iyileştirme notlarıyla birlikte CineTrack film-dizi katalog, kişisel izleme, proxy, öneri ve profil senkronizasyonu üzerine ayrı bir iş akışı da var. Projeler arası bağ belirsiz.
+- 2026-10-18 arşivli kod inceleme metni, o tarihte bakılan bir PublicPulse kopyasında örnek profil/kullanıcı oylarının yerelde tutulduğunu ve Wikipedia ölçümlerinin sınırlı/periodik olduğunu rapor eder; bu güncel kod doğrulaması değildir.
 
 ## Bilinmeyenler
-Nihai skor formülü, veri erişim/lisans koşulları, kullanıcı itirazı ve moderasyon akışı, hukuk/etik değerlendirmesi, güncel kod durumu, test ve lansman doğrulanmamıştır.
+
+Ünlü puanlama için nihai formül, veri erişim koşulları, hukuk incelemesi ve lansman durumu karara bağlanmış görünmüyor. İncelenen kod deposunun mevcut hali, arşivdeki patch önerilerinin uygulanıp uygulanmadığı ve test/build sonucu doğrulanmamıştır. CineTrack'in aynı proje olup olmadığı da açık değildir.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `3`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

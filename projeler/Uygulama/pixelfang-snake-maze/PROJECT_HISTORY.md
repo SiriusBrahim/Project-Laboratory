@@ -1,11 +1,30 @@
-# PixelFang: Snake Maze — Proje Geçmişi
+# PixelFang- Snake Maze / SnakeInfiniteMazeWeb Oyunu / SnakeMaze2026 Android Oyunu - Proje Geçmişi
 
-- **2026-02-16 – 2026-02-25 — Gemini:** 2026-02-16_android-this-private.md, 87 mesaj. İlk soru telefona bulmaca oyunu tavsiyesi hakkındadır; kullanıcı devamında popüler bulmaca türlerinden esinlenen mobil oyun geliştirmek ve pazar araştırması yapmak istediğini söyler. Bu, aynı geliştirme sohbetinin keşif başlangıcıdır.
-- **2026-10-25 — Gemini:** snake-camera-head üzerine sohbet.
-- **2026-11-09 — ChatGPT:** Oyun inceleme raporu.
-- **2026-11-10 — Gemini:** Google Play hazırlığı ve neon/retro yılan oyunu teması.
-- **2026-11-26 — Gemini:** Android oyun durumu / PixelFang denetim istemi. İstemde CineBabylonTower bağlantısı da geçer; yanıt bunun ayrı prototip olduğunu ve denetimin PixelFang'a odaklandığını açıklar.
-- **2026-11-27 — Gemini:** CellSize ve WebView oyun bağlantısı konuları.
-- **2026-11-29 — ChatGPT:** PixelFang geliştirme ve Android test kontrolü.
+## Sohbet kronolojisi
 
-Toplam 9 sohbet / 195 mesaj (Gemini 7, ChatGPT 2). SnakeInfiniteMazeWeb ilişkili web uygulamasıdır; Android ile aynı kod tabanı kabul edilmez.
+- 2026-02-16 - 2026-02-16_android-this-private.md - 87 mesaj
+- 2026-10-25 - 2026-10-25_snake-camera-head.md - 1 mesaj
+- 2026-11-10 - 2026-11-10_google-play-oyun.md - 4 mesaj
+- 2026-11-10 - 2026-11-10_neon-retro-yilan.md - 3 mesaj
+- 2026-11-26 - 2026-11-26_android-oyun-mevcut.md - 1 mesaj
+- 2026-11-27 - 2026-11-27_cellsize-const-important.md - 7 mesaj
+- 2026-11-27 - 2026-11-27_oyun-game-webview.md - 1 mesaj
+
+## Kaynak sınırı
+
+Bu kronoloji ham sohbet dosyalarının tarih ve mesaj metadata'sına dayanır.
+Bir konuşmada geçen bildirimler güncel canlı sistem durumu olarak kabul edilmemelidir.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `7`, ChatGPT `2`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **6**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

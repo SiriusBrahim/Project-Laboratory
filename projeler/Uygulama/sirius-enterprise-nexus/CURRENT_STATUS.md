@@ -1,13 +1,17 @@
-# Sirius Enterprise Nexus / SiriusAI — Mevcut Durum
+# SiriusAi Marka/Logo ve Sirius Enterprise Nexus — Mevcut Durum
 
-## Kaynaklardan görülen durum
-- SiriusAI adı, kullanıcının yapay zekâ destekli programlarını yayımlamak üzere oluşturduğu marka olarak sunulmuştur.
-- Logo çalışmasında geometrik yıldız, modern sans-serif tipografi, gece mavisi/elektrik mavisi ve glow/yerleşim revizyonları konuşulmuştur.
-- SEN için modüler kurumsal platform mimarisi; V1 modüler monolit, V2 servisleşme ve V3 enterprise vizyonu; AWS/Azure deployment diyagramları ele alınmıştır.
-- 2026-04-25 Gemini sohbeti hem SEN hem Second Brain AI içeriği taşır. Kişisel operasyon merkezi bölümü Second Brain AI projesine ayrılmıştır.
+Kullanıcı SiriusAi markasını yapay zekâ destekli programları yayımlamak üzere kurduğunu söyledi ve logo istedi; sonraki gün içi mesajlarda yıldız, tipografi, glow, konum ve constellation ayrıntılarını art arda revize etti. Nihai logo onayı görünmüyor. 2026-04-26’da kullanıcı modüler kurumsal sistem mimarisi sundu, V2 şemasını geliştirme ve V1/V2/V3 aşamalarını iyileştirme istedi; son olarak AWS/Azure deployment diyagramı talep etti. Mimari öneriler taslaktır; gerçek kurulum/deploy kanıtı yok. Kaynak: `2026-04-06_yapay-siriusai-modern.md`, `2026-04-06_biraz-yildiz-isik.md`, `chatgpt_2026-04-26_sen-moduler-sistem-gelistirmesi.md`.
 
-## Ayrı kapsamlar
-Marka/Logo çalışması, SEN'in teknik ürün gereksinimi değildir. İki çalışma aynı SiriusAI bağlamında arşivlenmiştir; nihai görsel kimlik veya marka kiti onayı doğrulanmamıştır.
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-## Açık / doğrulanmamış
-SEN'in kesin ürün kapsamı, teknoloji/bulut seçimi, veri modeli, kodu, çalışan ortamı ve deployment'ı bağımsız doğrulanmamıştır.
+- Ham sohbet kaynakları: Gemini `2`, ChatGPT `1`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

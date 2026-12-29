@@ -1,9 +1,26 @@
-# Son Kitap — Sonraki Adımlar
+# Kitap Metinleri İçin Anlamsal Kataloglama / Kitap Yayıncılığı / Kitap Yayınlama / Sarı romanı - Sonraki Adımlar
 
-1. Mira'nın kişisel motivasyonunu ve Merkezi Sisteme başlangıçtaki tutumunu tanımla.
-2. Bilgi Standardizasyonu Yasası'nın nasıl uygulandığını, kitapların neden tehdit sayıldığını ve zihne aktarımın nasıl çalıştığını tutarlı kurallarla netleştir.
-3. Mira'nın gizli arşive erişimi, kopyalama ve saklama adımlarına inandırıcı teknik/lojistik zemin hazırla.
-4. 1984 ve Fahrenheit 451 göndermelerinin öyküdeki işlevini belirle; karakterin düşünce dönüşümüne bağla.
-5. Güvenlik Polisi karşılaşmasını, Mira'nın seçimini ve finaldeki umut unsurunu sahne düzeyinde geliştir.
-6. Sürdürülebilir enerji paragrafını ancak bilinçli anlatı tekniği olarak kullanılmasına karar verilirse değerlendir; mevcut durumda hikâye kanonuna ekleme.
-7. Genişletilmiş taslağı kullanıcı kabulünden sonra nihai kanon olarak kaydet.
+## Belge öncelikleri
+
+1. İlgili ham sohbetlerdeki somut görevleri kaynak bazında doğrula.
+2. Proje için yeni kararları ayrı bir kayıtla belgele.
+3. Tamamlanmış üretim, test ve dağıtım kanıtlarını kaynaklarla eşleştir.
+
+## Kabul ölçütü
+
+- Yeni adım yalnızca sohbet geçmişi veya bağımsız doğrulanmış kanıtla desteklenmelidir.
+- Riskler ve bilinmeyenler açıkça bırakılmalıdır.
+
+## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+
+- Ham sohbet kaynakları: Gemini `4`, ChatGPT `2`.
+- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
+- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
+- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+
+## Dış Kaynak Güncellemesi (2026-12-26)
+
+- Dış kaynak dosyası sayısı: **0**.
+- Kaynaklar: `sources/external_sources/` altında tutulur.
+- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
