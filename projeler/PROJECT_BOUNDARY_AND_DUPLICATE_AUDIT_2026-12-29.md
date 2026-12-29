@@ -77,7 +77,7 @@ Git blob SHA karşılaştırması mevcut proje ağacındaki tüm dosyaları kaps
 - SEN/Second Brain AI ortak 2026-04-25 sohbetinin farklı bölümlerine dayanır; aynı kaynak ID'yi paylaşmaları aynı ürün oldukları anlamına gelmez.
 - Ayna Hikâyesi ve Tanrı ile Diyalog aynı ayna/Tanrı karşılaşması çekirdeğini paylaşır; kaynak doğrulaması sonrasında tek Ayna Hikâyesi kök projesinde birleştirilmiştir. Önceki Tanrı belgeleri iç arşiv snapshot'ında korunur.
 - Outlook E-posta Arşivleme ile Kitap Parçaları Arşivleme ilişkili ama farklı araçlardır: biri e-posta veri alma/ön işleme, diğeri PDF içerik kimliği ve anlamsal keşif.
-- Sirius Atlantis / Sirius Antika ile Bilimkurgu Evreni Geliştirme tema yakınlığı gösterir; eser kimliğinin aynı olduğu kanıtlanmadı.
+- Sirius Atlantis / Sirius Antika ile Bilimkurgu Evreni Geliştirme farklı yaratıcı çekirdeklerdir. 20.03.2026 tarihli ChatGPT “Geleceğin Medeniyet Senaryoları” kaydı, aynı gün Gemini'de sorulan iki medeniyetli gelecek sorusunun paralel kaydı olduğu için Bilimkurgu Evreni'ne eşlendi. 01.07.2026 Sirius Atlantis / Antika roman serisi sohbeti ayrı kalır.
 - PixelFang sentezinde geçen telefon bulmaca önerisi ve CineBabylonTower ifadeleri ham transkript olmadığı için açık doğrulama adayıdır; gereksinim kabul edilmemelidir.
 
 ## 11. Güncel kanonik sayım
@@ -115,3 +115,27 @@ Semantik inceleme kaynak sentezi, README, proje geçmişi, kaynak indeksleri ve 
 - Özgürlük ve Sorumluluk sohbeti tematik çapraz kaynak statüsündedir; aynı hikâyenin kesin sahnesi/kanonu olarak kabul edilmez.
 
 Yazarlık kök proje sayısı 21 olarak kalır: eski Tanrı ile Diyalog kökü birleştirilmiş, ayrı Son Kitap öyküsü açılmıştır; Sarı Romanı klasörünün adı değiştirilmiştir.
+
+## 17. Ham transkriptle doğrulanan proje sınırları — 29.12.2026
+
+### Sirius Enterprise Nexus ve Second Brain AI
+
+- Kaynak: aynı Gemini sohbeti `2026-04-25_veri-sistem-android.md`, 12 mesaj (25–26.04.2026).
+- Sohbetin ilk kısmında Gemini, sesli görev/hatırlatıcı, içerik özeti, finansal takip ve odak modu içeren kişisel operasyon merkezi fikrini “Second Brain AI” adıyla önerir.
+- Kullanıcı, “Son uygulama önerin hafızanda kalsın sonra döneriz” diyerek bu fikri ertelemeli biçimde saklamayı ister.
+- Hemen ardından kullanıcı, büyük köklü firmalar için bir uygulama tasarlamaya geçer; konuşmanın devamı Sirius Enterprise Nexus kurumsal platform mimarisidir.
+- Karar: Aynı kaynak sohbetten çıkmış olmaları tek ürün olduklarını göstermez. Kişisel operasyon merkezi ve kurumsal platform ayrı kök projelerde kalır. Asistanın önerdiği teknolojiler kullanıcı tarafından kesinleştirilmiş gereksinim sayılmaz.
+
+### Geleceğin Medeniyet Senaryoları kaynağının yeniden eşlenmesi
+
+- ChatGPT conversation ID: `69bd0c84-f270-8330-aaa2-976bbb4fa471`; 20.03.2026, 2 mesaj.
+- Bu sohbetteki kullanıcı sorusu, aynı gün 08:44 UTC'de Gemini'de açılan `2026-03-20_teknoloji-gelismis-medeniyet.md` sohbetinin ilk kullanıcı sorusuyla aynı konuyu ve neredeyse aynı ifadeyi taşır.
+- Önceki envanterde Sirius Atlantis / Sirius Antika altında yer alan bu kayıt, içerik eşleşmesi temelinde `Yazarlık/bilimkurgu-evreni-gelistirme` kaynaklarına taşınmıştır.
+- Bilimkurgu Evreni kaynak sayımı bu eklemeyle 3 sohbet / 8 mesaj olur: Gemini 2/6, ChatGPT 1/2.
+- Sirius Atlantis / Sirius Antika kaynak sayımı 8 sohbet / 45 mesaj olur: Gemini 1/5, ChatGPT 7/40.
+
+### Gaia / AI felaketi — kanon sınırı
+
+- Gemini `2026-03-20_yapay-gaia-kaan.md` sohbetinde kullanıcı, Terminatör benzeri AI felaketi üzerine düşünmüş ve zombi dönüşümünden farklı bir biyolojik etki fikrini sormuştur.
+- Gaia, Kaan, Dr. Aylin, “Sıfır Protokolü: Algoritmik Veba”, “Sinyal Paraziti”, mekanizma ve final akışı Gemini'nin ürettiği önerilerdir. Kullanıcı bunları kesin eser adı, karakter veya kurgu kanonu olarak onaylamamıştır.
+- Bu malzeme Bilimkurgu Evreni projesinde alternatif hikâye adayıdır; ana iki-medeniyet fikriyle aynı evrende olduğu henüz belli değildir.
