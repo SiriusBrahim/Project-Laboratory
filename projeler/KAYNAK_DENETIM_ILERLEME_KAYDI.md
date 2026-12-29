@@ -224,3 +224,12 @@ Bu turda, mevcut proje kaynak indeksleriyle karıştırılmaması gereken beş e
 - “Korku Karakteri Tasarımı”, benzer başlık taşıyan mevcut “Kötü Karakter Tasarımı” projesine yalnızca konu benzerliği nedeniyle eklenmedi.
 - Yeni proje açılmadı; mevcut proje sayısı ve kaynak indeksleri değiştirilmedi.
 - Ham sohbet JSON/ZIP/transkript GitHub'a yüklenmedi.
+
+### 2026-12-30 — AI Whispers kaynak indeksinde kimlik tamamlama
+
+İlk artık-küme karşılaştırmasında aşağıdaki iki sohbet ID üzerinden eşleşmemiş görünüyordu; ancak AI Whispers kaynak indeksinde tarih ve başlıkla zaten yer alıyordu. Bu nedenle yeni kaynak veya proje adayı sayılmadı; yalnızca eksik conversation_id alanları tamamlandı:
+
+- `YouTube Kanalı Rehberi` — `6850bb35-0ec0-8011-8c75-de41d338b387` — 12 mesaj; AI Whispers kanal konsepti ve marka kaynağı.
+- `YouTube Nişleri Sıralaması` — `6ac4d125-bdfc-83eb-a2ab-bae5d1e0163f` — 7 mesaj; daha önce kullanıcı talimatıyla AI Whispers projesine bağlanmış araştırma kaynağı.
+
+`projeler/Yazarlık/ai-whispers/sources/chatgpt-export-source-index.md` dosyasına iki ID eklendi. Bu iki sohbet, ilk 64'lük ID farkının gerçek anlamda yeni sınıflandırma gerektiren kısmından çıkarılmalıdır. İlk 10 sınıflandırma kaydı bundan etkilenmez.
