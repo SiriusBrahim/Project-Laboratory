@@ -115,3 +115,12 @@ Kelime Labirenti için yedi standart belge oluşturuldu. Kaynak segmenti, orijin
 - `Uygulama/web-uygulama-gelistirme` altındaki Etkileşimli Film Afişi Duvarı, 03.07.2026 tarihli ayrı Gemini kaydıdır. TMDB/poster alanındaki tematik yakınlık, CineTrack/Cinethos ile aynı ürün olduğunu kanıtlamaz. `balikgozu-galeri` ise aynı kaynağın yinelenen klasörlemesi olarak mevcut projeye eşlenmiştir; yeni proje değildir.
 - Cinethos README, mevcut durum, proje geçmişi, ayrıntılı kaynak sentezi ve ChatGPT kaynak indeksi doğrulanmış sayımlarla güncellendi. Ham sohbetler GitHub'a kopyalanmadı.
 - Kanonik proje sayısı değişmedi: Uygulama **32**, toplam **57**.
+
+
+## 12. 30.12.2026 — ApproveMe / Adım Ödüllü Uygulama kaynak sınırı düzeltmesi
+
+- Önceki turda `onayla-beni/README.md` yürüyüş ödülü kaydından arındırılmıştı; ancak `CURRENT_STATUS.md`, `PROJECT_HISTORY.md`, `DECISIONS.md`, `NEXT_STEPS.md`, `TIMELINE_VE_KARARLAR.md` ve kaynak sentezi eski iki-proje karışımını sürdürüyordu.
+- Bu belgeler yeniden yazılarak ApproveMe'nin yalnızca 12.10.2026 tarihli Gemini 1 + ChatGPT 1 sohbetini kapsaması sağlandı.
+- ChatGPT Conversation ID `6accbd9c-05f8-83eb-871e-32f30a16454d` dışa aktarımda doğrulandı: 12 mesaj kaydı (1 kullanıcı, 11 asistan), 13 mapping düğümü.
+- 15.07.2026 `2026-07-15_puan-sistemin-sadece.md` yürüyüş/adım ödülü sohbeti yalnızca `Uygulama/adim-odullu-uygulama/` projesine aittir; ApproveMe kaynak sayımından çıkarıldı.
+- Proje klasörleri zaten ayrılmış olduğundan kanonik proje sayısı değişmedi. Ham transkriptler GitHub'a eklenmedi.
