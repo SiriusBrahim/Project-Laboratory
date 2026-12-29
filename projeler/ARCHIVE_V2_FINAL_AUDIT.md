@@ -7,10 +7,10 @@
 
 | Kategori | Proje sayısı |
 |---|---:|
-| Uygulama | 33 |
+| Uygulama | 32 |
 | Yazarlık | 21 |
 | Fiziksel | 4 |
-| **Toplam** | **58** |
+| **Toplam** | **57** |
 
 Kategori indeksleri gerçek proje kökleriyle eşleşmelidir. Son kaynak ayrıştırmasında Mobil Lades'in aynı Gemini konuşmasındaki bağımsız kelime-grid fikri `Uygulama/kelime-labirenti` olarak ayrıldı.
 
@@ -45,9 +45,9 @@ Kelime Labirenti için yedi standart belge oluşturuldu. Kaynak segmenti, orijin
 
 ## 5. Son doğrulama
 
-- Son proje değişiklikleri ve audit güncellemesi sonrasında recursive Git tree yeniden doğrulandı: **918 kayıt**, kesilme yok.
-- Kategori indeksi: Uygulama **33/33** gerçek proje köküyle birebir eşleşiyor.
-- Standart yedi belge seti: **0/58 eksik**.
+- Son proje değişiklikleri ve audit güncellemesi sonrasında recursive Git tree yeniden doğrulandı: **908 kayıt**, kesilme yok.
+- Kategori indeksi: Uygulama **32/32** gerçek proje köküyle birebir eşleşiyor.
+- Standart yedi belge seti: **0/57 eksik**.
 - Farklı proje kökleri arasında birebir aynı blob içeriği: **0**.
 - Kelime Labirenti projesinde ham sohbet kopyası bulunmuyor; tam Gemini transkripti Mobil Lades klasöründe tek kopya olarak korunuyor.
 - Hedef dal: `archive_v2`.
@@ -82,3 +82,12 @@ Kelime Labirenti için yedi standart belge oluşturuldu. Kaynak segmenti, orijin
 - AI Kodlama Tarayıcısı: 1 Gemini sohbeti / 4 mesaj; Ekim ayındaki yerel AI/OpenRouter araştırmaları ilişkili keşifler olarak ana kaynak sayımından ayrı tutuldu.
 - AI Debate Hub ve AI Kodlama Tarayıcısı farklı kullanıcı amaçlarına sahip oldukları için ayrı projelerdir.
 - Bu turda ham sohbet/JSON GitHub'a eklenmedi; yalnızca proje belgeleri, kaynak indeksleri ve denetim kayıtları güncellendi.
+
+
+## 9. 30.12.2026 — AI araçları proje birleştirmesi
+
+- Kullanıcı kararıyla AI Debate Hub ve AI Kodlama Tarayıcısı tek ürün olan **AI Agent Browser Studio** altında birleştirildi.
+- Kanonik klasör `Uygulama/ai-kodlama-tarayicisi` olarak korundu; ürün adı AI Agent Browser Studio olarak güncellendi. `ai-debate-hub` klasöründeki proje belgeleri kaldırıldı; içerikleri birleşik proje sentezine ve kaynak indeksine taşındı.
+- Debate modülü: 2 Gemini sohbeti / 5 mesaj. Coding Studio modülü: 1 Gemini sohbeti / 4 mesaj. Toplam: 3 doğrudan Gemini sohbeti / 9 mesaj.
+- Uygulama proje sayısı 33'ten 32'ye, toplam kanonik proje sayısı 58'den 57'ye indirildi.
+- Ham sohbet/Canvas/JSON içerikleri GitHub'a eklenmedi. Birleşik klasörde yedi standart proje belgesi ve kaynak referansları korunur.
