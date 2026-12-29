@@ -58,7 +58,7 @@ Bu çalışma Git klasör ağacı, proje dokümanları, kaynak kimlikleri ve ar�
 
 ## 7. Semantik denetimin kapsamı
 
-Git blob SHA karşılaştırması mevcut proje ağacındaki tüm dosyaları kapsar ve farklı proje klasörleri arasında birebir aynı içerik bulunmadığını gösterir. Anlamsal proje sınırı incelemesi ise özellikle aynı kaynak sohbet kimliği/tarihi, benzer klasör adı, önceki birleştirme kararı veya güçlü konu yakınlığı görülen yüksek riskli eşleşmelere odaklanmıştır. Bu çalışma 59 projenin her kaynak belgesini satır satır birbirine karşı kıyaslayan tam kapsamlı bir semantik benzerlik taraması değildir. Ham transkriptler dalda bulunmadığından, kaynak kimlikleri ve mevcut proje sentezleri dışındaki gizli/atlanmış mesaj bağlamı hakkında kesin hüküm verilmemiştir.
+Git blob SHA karşılaştırması mevcut proje ağacındaki tüm dosyaları kapsar ve farklı proje klasörleri arasında birebir aynı içerik bulunmadığını gösterir. Anlamsal proje sınırı incelemesi ise özellikle aynı kaynak sohbet kimliği/tarihi, benzer klasör adı, önceki birleştirme kararı veya güçlü konu yakınlığı görülen yüksek riskli eşleşmelere odaklanmıştır. Bu çalışma 61 projenin her kaynak belgesini satır satır birbirine karşı kıyaslayan tam kapsamlı bir semantik benzerlik taraması değildir. Ham transkriptler dalda bulunmadığından, kaynak kimlikleri ve mevcut proje sentezleri dışındaki gizli/atlanmış mesaj bağlamı hakkında kesin hüküm verilmemiştir.
 
 
 ## 9. İkinci semantik denetim — yüksek güvenli ayrıştırmalar
