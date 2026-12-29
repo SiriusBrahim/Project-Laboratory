@@ -8,7 +8,11 @@
 
 Aynadaki Tanrı/Yaratıcı ile diyalog fikrinin yanına kullanıcı isteğiyle Matrix simülasyonu, yaratılış evreleri ve özgürlük/sorumluluk sohbetleri arşivlendi. Bu gruplama yeni unsurların tamamının hikâye kanonu olduğunu göstermez.
 
-## Kapsama eklenen kavramsal kaynak\n\n- `Kurbanın Anlamı ve Değişimi` — fedakârlık, teslimiyet, değer ve vazgeçme iradesi üzerine kavramsal/felsefi arka plan. Kullanıcı onayıyla projeye eklendi; hikâye kanonu, sahne veya karakter kararı değildir.\n\n## Ham kaynaklar
+## Kapsama eklenen kavramsal kaynak
+
+- `Kurbanın Anlamı ve Değişimi` — fedakârlık, teslimiyet, değer ve vazgeçme iradesi üzerine kavramsal/felsefi arka plan. Kullanıcı onayıyla projeye eklendi; hikâye kanonu, sahne veya karakter kararı değildir.
+
+## Ham kaynaklar
 
 - 2024-06-30 [ChatGPT] `chatgpt_2024-06-30_matrix-simulasyonu-ipuclar.md` — 2 mesaj — Matrix benzeri bir simülasyonda bulunma olasılığının nasıl fark edilebileceği soruldu.
 - 2025-06-04 [ChatGPT] `chatgpt_2025-06-04_tanr-ile-diyalog.md` — 8 mesaj — Aynadaki Tanrı/Yaratıcı diyaloğu üzerine hikâye yanıtı taslağı.
