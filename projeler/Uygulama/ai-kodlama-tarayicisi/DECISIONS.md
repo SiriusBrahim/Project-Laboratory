@@ -1,27 +1,43 @@
-# AI Kodlama Tarayıcısı — Kararlar ve Karar Sınırları
+# AI Agent Browser Studio — Kararlar ve Karar Sınırları
 
-## Kullanıcının açık gereksinimleri
+## Kullanıcı tarafından ifade edilmiş gereksinimler
 
-- API anahtarı gerektirmeyen, kullanıcının kendi AI web hesapları üzerinden çalışan bir çözüm.
+- Kullanıcının kendi web AI hesapları üzerinden, API anahtarı gerektirmeyen çalışma hedefi.
+- Farklı AI sistemlerinin yanıtlarını birbirine aktararak tartışma ve karşılaştırma yapabilme.
 - AI yanıtlarını yerel kod blokları/dosya iş akışına bağlama.
 - Birden fazla AI ajanının ardışık rol paylaşımıyla planı geliştirmesi.
-- Manuel ve otomatik çalıştırma.
-- Ajan aşamalarının çıktısını saklama ve gerektiğinde düzenleme.
+- Mimar → Denetçi → Başmühendis şeklinde üç aşamalı plan iyileştirme.
+- Manuel ve otomatik yürütme seçenekleri.
+- Ajan aşamalarının çıktılarını sürümlü dosyalar olarak saklama.
+- Kod değişikliklerini kullanıcı onayıyla yerel dosyalara uygulama.
 
-## Kaynakta tanımlanan ajan rolleri
+## Birleşik ürün kararı (30.12.2026)
+
+AI Debate Hub ve AI Kodlama Tarayıcısı tek ürün olarak yönetilir:
+1. **Debate modu:** AI'lar arası yanıt aktarımı, tartışma ve çapraz değerlendirme.
+2. **Coding Studio modu:** Yerel dosya bağlamı, çok aşamalı ajan orkestrasyonu, plan sürümleme ve onaylı kod uygulama.
+
+Eski proje adları ayrı ürün veya ayrı kanonik klasör olarak sürdürülmez.
+
+## Ajan rolleri
 
 1. **Mimar / Planlayıcı:** İlk proje planını oluşturur.
-2. **Denetçi / Eleştirmen:** İlk plandaki eksik, hata, güvenlik ve iyileştirme alanlarını bulur.
-3. **Başmühendis / Geliştirici:** İkinci sürümü ileri seviye iyileştirmeler, edge-case ve dosya ağacıyla olgunlaştırır.
+2. **Denetçi / Eleştirmen:** Eksik, hata, güvenlik ve iyileştirme alanlarını bulur.
+3. **Başmühendis / Geliştirici:** Planı edge-case ve dosya ağacıyla olgunlaştırır.
 
-Bu rol adları örnek olarak konuşmada önerilmiştir; kullanıcı üç aşamalı işleyişi istemiştir, sağlayıcı/model atamaları kesinleştirilmemiştir.
+Rol adları ve işlevleri kaynakta tartışılmıştır; sağlayıcı/model atamaları kesinleştirilmemiştir.
 
 ## Asistan önerisi; kullanıcı kararı değildir
 
-- Electron, React/Vanilla JS, WebContentsView, WebContentsView tabanlı üç ayrı oturum, Turndown, MutationObserver ve clipboard üzerinden yapıştırma gibi çözümler Gemini önerisidir.
-- DOM otomasyonu, oturum çerezleri ve User-Agent değişikliği gibi ayrıntılar uygulanmış veya doğrulanmış değildir.
-- Gemini'nin 5 teknik iyileştirme önerisi kullanıcı tarafından tek tek kabul edilmiş nihai mimari kararı sayılmaz.
+- Electron, Tauri, React/Vanilla JS, WebContentsView, DOM gözlemi, MutationObserver, Turndown, clipboard ve belirli selector stratejileri teknik önerilerdir.
+- Oturum çerezleri, User-Agent değişikliği veya web arayüzü otomasyonu uygulanmış/doğrulanmış değildir.
+- Üç ayrı WebContentsView gibi belirli bir uygulama mimarisi onaylanmış nihai karar değildir.
 
-## AI Debate Hub ile sınır
+## Açık kararlar
 
-AI Debate Hub, iki AI'ın birbirine cevap aktardığı tartışma aracıdır. AI Kodlama Tarayıcısı ise yerel dosya sistemi, kod uygulama, plan sürümleri ve çok aşamalı geliştirme ajanlarına odaklanır. Aynı web-AI oturum yaklaşımı ortak olsa da farklı ürün hedefleridir.
+- Ürün masaüstü kabuğu mu, mevcut tarayıcıya eşlik eden uygulama mı olacak?
+- Debate ve Coding Studio aynı konuşma/ajan oturumunu paylaşacak mı?
+- Sağlayıcı adaptörleri ve kullanıcı oturumları nasıl yönetilecek?
+- Yerel dosya izinleri, diff, geri alma, atomik yazma ve yedekleme modeli nasıl tasarlanacak?
+- Manuel/otomatik modların güvenlik sınırları nasıl belirlenecek?
+- Web hizmetlerinin kullanım koşulları ve otomasyon kısıtları nasıl karşılanacak?
