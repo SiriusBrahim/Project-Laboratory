@@ -281,3 +281,29 @@ Bu grup, güncel `archive_v2` dalındaki 50 kaynak indeksinin başlık/ID kayıt
 | Kurbanın Anlamı ve Değişimi | `68430aac-4230-8011-a80d-2be826ff7e87` | 2 (1 kullanıcı, 1 asistan) | **Ayna Hikâyesi / Tanrı ile Diyalog** projesine kavramsal ve felsefi arka plan kaynağı olarak eklendi. |
 
 Kullanıcı, önceki sınıflandırma önerisini onayladı. Kaynak; fedakârlık, teslimiyet, değer, kişinin vazgeçtiği şeyle kurduğu bağ ve vazgeçme iradesi gibi tematik sorular için yardımcı düşünce zemini olarak tutulur. Sohbetin içeriği doğrudan olay örgüsüne, karakterlere veya hikâye kanonuna aktarılmış sayılmaz. Önceki “proje dışı/bağımsız düşünce metni” kararı bu sohbet için geçersizdir. Ayna Hikâyesi kaynak indeksi, ayrıntılı sentezi ve README'si güncellendi; proje kökü veya yeni proje oluşturulmadı. Sohbetin kesin tarihi bu işlem sırasında ham dışa aktarım üzerinden doğrulanamadığı için proje belgelerine tarih uydurulmadı; kaynak başlığı ve conversation_id ile indekslendi.
+
+
+### 2026-12-30 — Artık-küme denetimi, 3. grup (10 sohbet)
+
+Bu grup, önceki iki artık-küme grubunun ardından ham dışa aktarımın kronolojik sırasındaki sonraki eşleşmemiş kayıtlar arasından seçildi. Başlıklar, conversation_id değerleri ve mesaj sayıları ham JSON üzerinden kontrol edildi. Mevcut proje indekslerinde veya önceki denetim kararlarında bulunan yakın tarihli kayıtlar (ör. “Çocuklarla Barış Mümkün Mü”, “Uygulama geliştirme sıralaması”, “İsim önerisi ve kelime oyunu”, “V'Ger devam filmi önerisi”, Gölge Han ve Yankı Odası kaynakları) yeniden sınıflandırmaya alınmadı.
+
+| Sohbet | Conversation ID | Mesaj | Sınıflandırma / gerekçe |
+|---|---|---:|---|
+| Çizim yapma talebi | `68a78f31-34f0-832c-9add-6d37ab429724` | 2 (2 kullanıcı, 0 asistan) | Labubu benzeri sevimli karakterin beyaz arka planlı, kalın siyah konturlu 2D çizim olarak üretilmesi. Tekil görsel üretim isteği; kalıcı karakter/ürün projesi veya mevcut esere bağlayan açık karar yok. |
+| 5 saniyelik video promptu | `68aa749a-73f8-8321-a903-3f71eddf5dd2` | 2 (1 kullanıcı, 1 asistan) | Konusu serbest bırakılmış, ses efekti içeren beş saniyelik video promptu talebi. Tekil araç/prompt denemesi; proje geliştirme kaynağı değil. |
+| Fotoğraf düzenleme isteği | `68e559ba-1760-8331-9ee1-683681edf582` | 8 (5 kullanıcı, 3 asistan) | Yapay zekâyla oluşturulmuş arka plan ile kişinin fotoğrafı arasındaki ışık/renk uyumunu düzenleme; yüz kimliğinin korunması konusunda geri bildirim. Tekil fotoğraf düzenleme oturumu; kalıcı görsel/ürün projesi değil. |
+| Kendini tanımlama isteği | `68f7d743-4790-8327-b989-3c63b742a022` | 10 (5 kullanıcı, 5 asistan) | Önceki konuşmalara dayalı öz tanımlama ve güvenlik görevlisi iş görüşmesinde “beş yıl sonra” sorusuna verilecek yanıtın geliştirilmesi. Kişisel kariyer hazırlığı; yazarlık veya uygulama projesi değil. |
+| Yüz yerleştirme promptu | `695d7602-7da8-8329-816a-bb6ced3d9f55` | 14 (8 kullanıcı, 6 asistan) | Kullanıcının yüzünü kapüşonlu referans fotoğrafa doğal biçimde yerleştirmek ve görsel düzenleme aracının kimliği değiştirmesini önlemek için prompt iterasyonları. Tekil kişisel fotoğraf düzenleme iş akışı; kalıcı proje bağlantısı yok. |
+| Shakira Şarkı | `6961615a-05c8-8325-9f76-493f93cb73c0` | 56 (29 kullanıcı, 27 asistan) | Türkiye ve Türk dünyası temalı, çok dilli/çok lehçeli şarkı sözü uyarlaması; ardından Türk etnik halk enstrümanları ve milli marş niteliğinde ayrı şarkı fikri üzerine yaratıcı çalışma. Müzik/yazarlık alanında kalıcı proje veya kullanıcı tarafından verilmiş proje bağlantısı bulunmadığından bağımsız yaratıcı oturum olarak bırakıldı. Telifli şarkının sözleri arşiv özetine kopyalanmadı. |
+| Hüzünlü şarkı promtu | `69648868-5ac0-8332-936b-b13e1e7a07c0` | 12 (6 kullanıcı, 6 asistan) | Yağmur, pişmanlık ve kayıp temalı sözler için karanlık/orkestral müzik promptu; devamında şömine başı sakin enstrümantal müzik istemi. “Shakira Şarkı” ile aynı müzik projesi olduğu kanıtlanmadığından ayrı tekil yaratıcı çalışma olarak tutuldu. |
+| Cinematic Portrait Request | `696f5784-0ebc-832e-9a28-246f5a9cfce9` | 1 (1 kullanıcı, 0 asistan) | Sağlanan portre fotoğrafına dayalı, kimliği ve yüz oranlarını koruyan sinematik portre düzenleme promptu. Tekil görsel/prompt talebi. |
+| Fotoğrafla Video Promptu | `69744cf1-617c-8333-9be3-6628588a27ff` | 2 (1 kullanıcı, 1 asistan) | Sağlanan fotoğraftan video üretmek için İngilizce prompt talebi. Tekil görselden video üretim denemesi; kalıcı proje bağlantısı yok. |
+| Atom altı yapılar | `69768329-40ac-832c-9772-da83d1923c0b` | 2 (1 kullanıcı, 1 asistan) | Maddenin hücreden atomlara ve daha temel parçacıklara doğru yapısını öğrenmeye yönelik tekil bilim sorusu. Eğitim/bilgi talebi; proje kaynağı değil. |
+
+#### Grup değerlendirmesi
+
+- Bu 10 sohbetten hiçbiri mevcut proje klasörlerine yalnızca konu benzerliği nedeniyle bağlanmadı.
+- “Shakira Şarkı” ve “Hüzünlü şarkı promtu” müzik üretimiyle ilgili olsa da aynı devam eden çalışma olduklarına dair açık kullanıcı kararı yok; ayrı tutuldu.
+- Fotoğraf düzenleme ve video promptu sohbetleri tekil araç kullanımı olarak sınıflandırıldı.
+- Yeni proje kökü oluşturulmadı; kanonik envanter 32 uygulama + 21 yazarlık + 4 fiziksel proje = 57 olarak kaldı.
+- Ham sohbet JSON/ZIP/transkript GitHub'a yüklenmedi.
