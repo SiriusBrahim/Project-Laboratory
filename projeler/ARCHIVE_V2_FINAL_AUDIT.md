@@ -80,7 +80,7 @@ Kelime Labirenti için yedi standart belge oluşturuldu. Kaynak segmenti, orijin
 - ApproveMe / Onayla Beni, 12.10.2026 tarihli kişiselleştirilmiş onay uygulaması olarak ayrı tutulmuştur. 15.07 yürüyüş ödülü sohbeti yanlış eski ZIP klasörlemesinden ayrıştırılmıştır.
 - AI Debate Hub: 2 Gemini sohbeti / 5 mesaj; önceki kaynak sentezi ve indeksindeki tek sohbet/ChatGPT sınıflaması düzeltildi.
 - AI Kodlama Tarayıcısı: 1 Gemini sohbeti / 4 mesaj; Ekim ayındaki yerel AI/OpenRouter araştırmaları ilişkili keşifler olarak ana kaynak sayımından ayrı tutuldu.
-- AI Debate Hub ve AI Kodlama Tarayıcısı farklı kullanıcı amaçlarına sahip oldukları için ayrı projelerdir.
+- AI Debate Hub ile AI Kodlama Tarayıcısı, 30.12.2026 tarihli kullanıcı kararıyla AI Agent Browser Studio adı altında birleştirilmiştir; bu iki eski proje adı ayrı kanonik proje sayılmaz. Ayrıntı bölüm 9'dadır.
 - Bu turda ham sohbet/JSON GitHub'a eklenmedi; yalnızca proje belgeleri, kaynak indeksleri ve denetim kayıtları güncellendi.
 
 
@@ -91,3 +91,16 @@ Kelime Labirenti için yedi standart belge oluşturuldu. Kaynak segmenti, orijin
 - Debate modülü: 2 Gemini sohbeti / 5 mesaj. Coding Studio modülü: 1 Gemini sohbeti / 4 mesaj. Toplam: 3 doğrudan Gemini sohbeti / 9 mesaj.
 - Uygulama proje sayısı 33'ten 32'ye, toplam kanonik proje sayısı 58'den 57'ye indirildi.
 - Ham sohbet/Canvas/JSON içerikleri GitHub'a eklenmedi. Birleşik klasörde yedi standart proje belgesi ve kaynak referansları korunur.
+
+
+## 10. 30.12.2026 — Testmatik ve Sirius AI Haber kaynak denetimi
+
+| Proje | Doğrudan kaynak | Denetim sonucu |
+|---|---|---|
+| Testmatik | 1 ChatGPT / 6 mesaj kaydı | `6a1349de-d7f8-83eb-ba21-70d37ff7f428` kimliği ve 24.05.2026 tarihli sohbet, mevcut `Uygulama/testmatik` klasörüyle eşleşti. 6 mesaj kaydı (1 kullanıcı, 5 asistan) ve 7 mapping düğümü ayrıştırıldı. Dört temel kullanıcı gereksinimi doğru; asistanın `Soru-sınav.txt` önerileri kullanıcı kararı olarak sınıflandırılmadı. |
+| Sirius AI Haber | 14 doğrudan sohbet / 500 mesaj (Gemini 10/334, ChatGPT 4/166) | 28.05.2026 tarihli `Radyo Özelliği Planı` sohbeti `6a18d43b-f050-83eb-aaf4-e8920bdd7357` kimliğiyle doğrulandı. 9 mesaj kaydı (1 kullanıcı, 8 asistan) ve 10 mapping düğümü. Dört fazlı kullanıcı taslağı ile asistanın mimari önerileri ayrıştırıldı; sohbet planlama talebidir, uygulama kanıtı değildir. |
+
+- Testmatik README, mevcut durum, geçmiş, sonraki adımlar, kaynak sentezi ve ChatGPT kaynak indeksi kaynak sayımı/kanıt sınırı açısından güncellendi.
+- Sirius AI Haber README, mevcut durum, kararlar, geçmiş, sonraki adımlar, zaman çizelgesi ve kaynak sentezi radyo planının doğru kapsamını gösterecek şekilde güncellendi. Mevcut ChatGPT kaynak indeksi zaten dört doğrudan sohbeti doğru saydığından değiştirilmedi.
+- Proje sınırları veya kanonik klasör sayısında değişiklik yoktur. Uygulama **32**, toplam proje **57** olarak kalır.
+- Ham JSON, ZIP veya transkriptler GitHub'a eklenmedi.
