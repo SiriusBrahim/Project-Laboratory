@@ -72,3 +72,10 @@ Kromatik Sudoku'da 36 hücreli erken model ile daha sonra istenen 81 hücre/yüz
 - PixelFang, Vortex Drift ve Triangle projelerinin mevcut kaynak indeksleri ham ChatGPT JSON'daki sohbet kimliği ve mesaj düğümü sayılarıyla kontrol edildi; bu turda proje sınırı değişikliği gerektiren yeni bir çakışma bulunmadı.
 - ChatGPT başlığı `Web Uygulaması Tavsiyeleri` olan PDF→EPUB sohbeti, `Etkileşimli Film Afişi Duvarı` projesine ait değildir. İki uygulama farklı kaynak ve ürün hedefleriyle ayrı tutulmalıdır.
 - Bu kontrol, kaynak indekslerini ve dışa aktarım metadata'sını doğrular; eksik PDF/EPUB/app dosyalarının çalışma davranışını veya projelerin güncel build durumunu doğrulamaz.
+
+## 8. Kaynak indekslerinin doğrudan JSON karşılaştırması — 29.12.2026
+
+- **Antik Bilgi Ağı:** conversations-001.json içinde iki ChatGPT konuşması doğrulandı: 6adcc7e8-b298-83eb-a842-a2fd49b1621a ve 6adcc834-c720-83ed-b687-7249fe74b501. Her biri 4 mesaj düğümü (1 kullanıcı, 3 asistan); Gemini kaydıyla birlikte toplam 3 sohbet / 10 mesaj. İki ChatGPT kaydı aynı proje fikrinin iterasyonlarıdır.
+- **Celebrity Score / Public Pulse:** ChatGPT kaydı 6acbbb95-9b38-83eb-96d1-5cc33cb14d2e, conversations-001.json içinde doğrulandı; 8 mesaj düğümü (2 kullanıcı, 6 asistan). Kaynak indeksinde daha önce yazan conversations-000.json dosya adı yanlıştır; conversations-001.json olarak düzeltildi.
+- Telefon benzerliği sohbeti Celebrity Score kapsamından ayrıdır ve telefon-karsilastirma-uygulamasi altında tutulur. 17.10.2026 PublicPulse Gemini transkriptindeki CineTrack pasajları da ayrı ürün sınırında kalır.
+- Ham JSON ve Gemini transkriptleri GitHub'a yüklenmedi. Bu karşılaştırma Library'deki dışa aktarım JSON'u ve mevcut Gemini kaynak referanslarını kullandı.
