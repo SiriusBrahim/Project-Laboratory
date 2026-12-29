@@ -86,3 +86,22 @@ Bu grupta yeni proje kökü açılmadı ve mevcut kaynak sayımları değiştiri
 ## Açık kontroller — sonraki tur
 - Fiziksel proje grubunun kaynak denetimi tamamlandı.
 - Uygulama dışa aktarımında henüz ayrıntılı olarak incelenmemiş sohbet başlıklarına dön; proje eşleşmelerini ve mevcut indeksleri kanıtla karşılaştır.
+
+
+### 2026-12-30 — Uygulama dışa aktarımı: mevcut proje indekslerinin çapraz kontrolü
+
+| Proje / kayıt | Ham dışa aktarım kontrolü | Sonuç |
+|---|---|---|
+| PDF → EPUB Dönüştürücü | `Web Uygulaması Tavsiyeleri` — ID `6976342f-6f94-8327-a98d-c8f1c5114afd`; 2026-01-25; 16 mesaj kaydı (8 kullanıcı, 8 asistan). Gemini tarafında 1 kaynak / 7 mesaj. | Mevcut kaynak sentezi, ChatGPT indeksi ve proje geçmişiyle uyumlu. Ek metadata'sı (iki app.py, PDF ve EPUB) kaynak sentezinde doğru sınırlandırılmış; dosyaların içeriğinin bağımsız test edildiği iddia edilmiyor. Çoklu dosya dönüşümü kullanıcı tarafından kesin karar olarak verilmemiş. Belge değişikliği gerekmedi. |
+| Pixelfang: Snake Maze | `Oyun İnceleme Raporu` — 67 mesaj; `Pixelfang geliştirme ve Android test kontrolü (10)` — 24 mesaj. | Kaynak indeksi iki sohbeti toplam 91 ChatGPT mesaj kaydı olarak doğru listeliyor. Sentezde 9 sohbet / 195 toplam Gemini+ChatGPT envanteriyle uyumlu. Kullanıcının bildirdiği Modern tema ve Game Over sorunları açık hata olarak kalıyor; asistanın build/test beyanları bağımsız doğrulama sayılmıyor. |
+| İZ GAME | `İZ GAME` — ID `6a11d089-5f2c-83eb-b00a-032cd5a6eec8`; 100 mesaj kaydı (17 kullanıcı, 83 asistan). | Ayrıntılı sentezdeki kimlik ve rol dağılımı ham JSON ile eşleşiyor. Önceki kapsamlı proje denetiminde 4 Gemini + 1 ChatGPT kaynak sayımı zaten işlenmiş; bu turda tekrar yazım yapılmadı. |
+| KPSS tercih/Excel sohbet dizisi | 17–18.12.2026 tarihli dört `KPSS Promptu Hazırlama` sohbeti ve 16.12.2026 `Ücretsiz görev limitleri (10)` kaydı. | KPSS Tercih Analizi ve Excel Otomasyonu klasörü 24.12.2026 tarihinde kullanıcının talebiyle arşivden çıkarılmıştır. Bu sohbetler yeniden proje kaynağı olarak eklenmedi; silme denetim izi ve kullanıcı kapsam kararı korundu. `Ücretsiz görev limitleri` ise çapraz bağlam olarak kesin projeye atanmadı. |
+
+- Bu çapraz kontrolde PDF→EPUB, Pixelfang ve İZ GAME belgelerinde yeni bir kaynak sayımı veya sınıflandırma hatası bulunmadı; mevcut dosyalar gereksiz yere değiştirilmedi.
+- KPSS projesi kullanıcı talimatına uygun biçimde arşiv dışında bırakıldı.
+- Yeni proje kökü açılmadı; kanonik proje envanteri değişmedi.
+- Ham dışa aktarım JSON/ZIP/transkriptleri GitHub'a yüklenmedi.
+
+## Açık kontroller — sonraki tur
+- Uygulama kaynak manifestinde henüz doğrudan proje senteziyle karşılaştırılmamış kalan ChatGPT sohbetlerini ve çapraz bağlam kayıtlarını taramaya devam et.
+- Özellikle uygulama adı taşımayan kısa teknik/iyileştirme sohbetlerini, yalnızca mesaj içeriği mevcut bir projeyle açık bağ kuruyorsa eşleştir; aksi durumda belirsiz olarak bırak.
