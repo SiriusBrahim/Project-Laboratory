@@ -26,3 +26,9 @@ Ham sohbetlerde daha önce kesinleşmiş olup sonradan sessizce kaybolduğu kan�
 - Kaynaklar: `sources/external_sources/` altında tutulur.
 - Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
 - Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## 2026-12-29 — Kaynak karşılaştırması düzeltmesi
+
+- İki ayrı ChatGPT konuşma kimliği doğrulandı; ikisi de aynı Antik Bilgi Ağı fikrinin erken fikir/tasarım iterasyonlarıdır.
+- Kesinleşmiş teknoloji yığını, ilk uygarlık/kaynak kümesi, ürün modu veya bütçe hâlâ yoktur. Bilgi grafiği, RAG ve kanıt sınıflandırması asistan önerisi olarak kalır.
+- Önceki metinlerdeki ham_sohbetler/ yolu GitHub dalında bulunmaz; ham sohbetler GitHub'a yüklenmemiştir.
