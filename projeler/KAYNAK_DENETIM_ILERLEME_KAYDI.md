@@ -163,3 +163,26 @@ Bu turda önceki ayrıntılı proje denetimlerini tekrarlamak yerine, dışa akt
 - Ham dışa aktarımda henüz ilerleme kaydında sınıflandırılmamış conversation_id değerlerinden devam et.
 - İlk aşamada yalnızca ID-kapsama karşılaştırması yap; mevcut indekslerde bulunan ID'leri tekrar içerik incelemesine alma.
 - Kalan yeni kimlikleri proje kaynağı, çapraz bağlam veya tekil/proje dışı olarak sınıflandır; yalnızca kanıtlanan eksikleri güncelle.
+
+
+### 2026-12-30 — Ham dışa aktarımda beş eski sohbetin sınıflandırılması
+
+Bu turda, mevcut proje kaynak indeksleriyle karıştırılmaması gereken beş erken dönem sohbetin içerik ve amaç sınırı kontrol edildi.
+
+| Sohbet | Conversation ID | Ham kayıt | Sınıflandırma ve karar |
+|---|---|---:|---|
+| Dyson Küresi Nedir | 66df74c0-349c-8011-a8eb-1481bf0cde1f | 9 mapping düğümü | Dyson küresi hakkında açıklama ve görsel örnek istemleri. Tekil bilim/konsept öğrenme ve görselleştirme; kalıcı ürün ya da yazarlık projesi değil. |
+| Yoksulluk sınırı Aralık 2024 | 674fe986-8754-8011-bd87-0fc1af03d69b | 9 mapping düğümü | Belirli aya ilişkin ekonomik gösterge sorusu. Güncel bilgi talebi; proje kaynağı değil. |
+| Rüya Yorumu Freud Perspektifi | 6781b83d-c77c-8011-9558-d08ceffee1c8 | 27 mapping düğümü | Kişisel rüyaların Freud/Jung ve diğer psikoloji yaklaşımlarıyla yorumlanması. Uzun sohbet olması tek başına yazarlık projesi yapmaz; kurgu eseri geliştirme talebi veya proje kararı yok. |
+| İsim önerisi ve kelime oyunu | 69062a46-f38c-8326-bdf8-afe4bdff669f | 5 mapping düğümü | Böcek ilaçlama firması için kelime oyunlu ad önerileri ve Defender + Haşere birleşimi. Kullanıcıya ait kalıcı firma/proje oluşturulduğuna dair kanıt yok; tekil isim beyin fırtınası. |
+| Samanyolu Dalgalanması ve Uranüs | 6971f752-5e80-8331-ad7b-7312fa152b61 | 3 mapping düğümü | Galaktik warp, Uranüs halkaları ve su üzerindeki saman analojisi hakkında bilimsel soru. Bilgi tartışması; proje/kurgu geliştirme talebi değil. |
+
+- Beş kaydın hiçbiri için yeni proje açılmadı veya mevcut bir projeye zorla bağ kurulmadı.
+- Rüya Yorumu Freud Perspektifi içindeki birden fazla rüya anlatımı, kullanıcı tarafından bir eser taslağına dönüştürülmediğinden yazarlık envanterine eklenmedi.
+- Dyson Küresi Nedir sohbetindeki görsel istemleri kalıcı ürün geliştirme kanıtı sayılmadı.
+- Ham JSON GitHub'a yüklenmedi.
+
+## Açık kontroller — sonraki tur
+- Ham dışa aktarımın kalan kimliklerinde proje çekirdeği olabilecek sohbetleri önce mevcut proje indeksleriyle eşleştir.
+- Tekil bilgi, kişisel yorum, isim/marka beyin fırtınası ve görsel istemleri proje kaynağına dönüştürme.
+- Yeni bir proje adayı bulunduğunda önce içerik ve kullanıcı kararı kanıtını kontrol et; sonra yalnızca gerekli belge ve kaynak indeksini güncelle.
