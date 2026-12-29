@@ -1,25 +1,19 @@
-# testmatik
+# Testmatik — Mobil Sınav ve Soru Bankası Uygulaması
 
-## Durum
+- Kategori: Uygulama
+- Doğrudan kaynak: 1 ChatGPT sohbeti, 6 mesaj düğümü (1 kullanıcı mesajı)
+- Tarih: 24.05.2026
+- Kaynak kimliği: `6a1349de-d7f8-83eb-ba21-70d37ff7f428`
 
-- Bu, ham sohbetlerden oluşturulan Uygulama proje kaydıdır.
-- Gemini sohbet sayısı: 0
-- ChatGPT sohbet sayısı: 1
+## Kullanıcı tarafından belirtilen çekirdek
 
-## Belirtilmemiş / Açık Sorular
+Kullanıcı, girişte seviye profili oluşturulan bir Android sınav hazırlık uygulaması tarif etti. Seviye profiline göre kullanıcı:
+- KPSS/LGS gibi sınav türüne göre veya matematik/Türkçe/edebiyat gibi derse göre soru bankası seçebilecek.
+- Süre ve soru sayısı sınırı olmayan deneme/pratik modunu kullanabilecek.
+- Süre ve soru sayısı sınırı bulunan sınav modunu kullanabilecek.
 
-- Netleştirilmemiş mimari, kapsam ve sonraki adımlar ham kayıtlara göre doğrulanmalıdır.
+## Kaynak ve kanıt sınırı
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+Sohbette taslak plan ekran görüntüsüne atıf vardır; görsel dışa aktarım JSON'unda mevcut değildir. Ekli `Soru-sınav.txt` (6.265 byte) asistanın oluşturduğu kapsamlı örnek plan metnidir; kullanıcı tarafından yazılmış veya tüm maddeleri onaylanmış ürün gereksinimi sayılmaz. Kotlin/Compose, Room, çizim alanı, AI açıklama, istatistik, streak ve benzeri teknik/ürün önerileri bu ek içindeki asistan önerileridir; kullanıcı kararı olarak kabul edilmemiştir.
 
-- Ham sohbet kaynakları: Gemini `0`, ChatGPT `1`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Ayrıntılar: [mevcut durum](CURRENT_STATUS.md), [kararlar](DECISIONS.md), [kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md), [kaynak indeksi](sources/chatgpt-export-source-index.md) ve [zaman çizelgesi](TIMELINE_VE_KARARLAR.md).

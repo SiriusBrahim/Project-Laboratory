@@ -64,3 +64,11 @@ Bu turda kaynak kimliği, transkript metni, JSON mesaj/ek metadata'sı, mevcut p
 - **Mermer Ritim Oyunu:** 1 Gemini sohbeti / 1 mesaj. Kromatik Sudoku'dan ayrı ürün sınırı ve Gemini sohbet kimliği eklendi.
 
 Kromatik Sudoku'da 36 hücreli erken model ile daha sonra istenen 81 hücre/yüz modeli arasındaki geçiş ve 405 hücre terminal çıktısının doğruluğu açık konu olarak bırakıldı. Ham sohbet kopyaları çoğaltılmadı.
+
+## 7. Sonraki uygulama kaynak sınırı kontrolü — 29.12.2026
+
+- Testmatik'in ChatGPT kaynak indeksi 3 mesajdan 6 mesaj düğümüne düzeltildi; kullanıcı mesajı sayısı 1'dir. Asistan üretimi `Soru-sınav.txt` içeriği onaylanmış gereksinim olarak sınıflandırılmadı.
+- PDF→EPUB ayrıntılı sentezi, 1 Gemini + 1 ChatGPT sohbeti ve ChatGPT'deki 16 mesaj düğümü/ek metadata'sını yansıtacak şekilde düzeltildi.
+- PixelFang, Vortex Drift ve Triangle projelerinin mevcut kaynak indeksleri ham ChatGPT JSON'daki sohbet kimliği ve mesaj düğümü sayılarıyla kontrol edildi; bu turda proje sınırı değişikliği gerektiren yeni bir çakışma bulunmadı.
+- ChatGPT başlığı `Web Uygulaması Tavsiyeleri` olan PDF→EPUB sohbeti, `Etkileşimli Film Afişi Duvarı` projesine ait değildir. İki uygulama farklı kaynak ve ürün hedefleriyle ayrı tutulmalıdır.
+- Bu kontrol, kaynak indekslerini ve dışa aktarım metadata'sını doğrular; eksik PDF/EPUB/app dosyalarının çalışma davranışını veya projelerin güncel build durumunu doğrulamaz.

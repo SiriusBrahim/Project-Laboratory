@@ -1,28 +1,30 @@
-# testmatik - Ayrıntılı Kaynak Sentezi
+# Testmatik — Ayrıntılı Kaynak Sentezi
 
 ## Kaynak kapsamı
 
-- Bu sentezin kaynağı: 1 ham sohbet dosyası.
-- Dosyalar, hiçbir satır silinmeden veya kısaltılmadan `ham_sohbetler/` altında tutulmuştur.
+- Platform: ChatGPT
+- Tarih: 24.05.2026
+- Sohbet başlığı: Mobil uygulama Testmatik
+- Conversation ID: `6a1349de-d7f8-83eb-ba21-70d37ff7f428`
+- Kaynak dosyası: `conversations-001.json`
+- Mesaj düğümü sayısı: 6 (1 kullanıcı mesajı; kalan düğümler asistan/araç akışıdır).
+- Ek: `Soru-sınav.txt`, 6.265 byte, text/plain.
 
-## Ham kaynaklardan somut bağlam
+## Kullanıcının doğrudan tarif ettiği ürün
 
-- `chatgpt_2026-05-24_mobil-uygulama-testmatik.md` — Mobil uygulama Testmatik: [2026-05-24 19:02] **Kullanıcı** Yeni bir mobil android program projesi geliştiriyorum. Taslak plan ekrandaki gibi. Kullanıcı girişte Seviye profili oluşturacak, Seviye profiline göre ister sınav türüne göre (kpss, lgs g [kısaltıldı]
+Kullanıcı yeni bir Android mobil uygulama geliştirdiğini, taslak planın ekranda olduğunu belirterek şu işlevleri tarif etti:
+- Girişte seviye profili oluşturma.
+- Seviye profiline göre sınav türüne (KPSS, LGS gibi) veya derse (matematik, Türkçe, edebiyat gibi) göre soru bankası seçimi.
+- Süre ve soru sayısı kısıtı olmayan deneme/pratik modu.
+- Süre ve soru sayısı kısıtı olan sınav modu.
 
-## Belirsizlikler
+## Ek dosyanın niteliği
 
-- Tamamlanma iddiası veya teknik özellik ancak ham metinde açıkça görülen bilgilerle sınırlandırılmıştır.
-- Bağımsız kod, test, ekran veya ek dosya kanıtı bulunmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+`Soru-sınav.txt`, kullanıcı mesajına eklenmiş olsa da içeriği asistanın hazırladığı kapsamlı örnek uygulama planıdır. Ana sayfa, soru çözüm ekranı, sayısal/sözel yerleşim, çizim alanı, Kotlin/Jetpack Compose, Room, veri modeli, aşamalı geliştirme, AI açıklama, video çözüm ve monetizasyon gibi öneriler içerir. Bunlar kullanıcı tarafından ayrıca onaylanmış kararlar değildir. Kaynak ekinin varlığı, önerilen teknolojilerin veya özelliklerin uygulandığını kanıtlamaz.
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+## Kaynakta bulunmayan / doğrulanamayan unsurlar
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
-
-## Güncel Harici Kaynak Durumu
-
-- Doğrulanmış harici kaynak sayısı: 0.
-- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
-- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.
+- Taslak plan ekran görüntüsü dışa aktarım JSON'unda bulunmuyor.
+- Uygulama kaynak kodu, APK, test çıktısı veya yayın kanıtı bu sohbet kaydında yok.
+- Soru bankalarının gerçek veri kaynağı, lisans durumu ve kapsamı belirlenmemiştir.
+- Kullanıcının seviye profili oluşturma ifadesinin nasıl ölçüleceği açıklanmamıştır.

@@ -1,25 +1,23 @@
-# testmatik
+# Testmatik — Kararlar ve Gereksinim Kaydı
 
-## Durum
+## Kullanıcı tarafından açıkça belirtilen gereksinimler
 
-- Bu, ham sohbetlerden oluşturulan Uygulama proje kaydıdır.
-- Gemini sohbet sayısı: 0
-- ChatGPT sohbet sayısı: 1
+| ID | Gereksinim | Kaynak | Durum |
+|---|---|---|---|
+| TST-01 | Kullanıcı uygulamaya girişte seviye profili oluşturur. | 24.05.2026 ChatGPT | Kullanıcı tarafından tarif edildi |
+| TST-02 | Soru bankaları sınav türüne (KPSS, LGS vb.) veya derse (matematik, Türkçe, edebiyat vb.) göre seçilebilir. | 24.05.2026 ChatGPT | Kullanıcı tarafından tarif edildi |
+| TST-03 | Deneme/pratik modunda süre ve soru sayısı sınırı bulunmaz. | 24.05.2026 ChatGPT | Kullanıcı tarafından tarif edildi |
+| TST-04 | Sınav modunda süre ve soru sayısı sınırı bulunur. | 24.05.2026 ChatGPT | Kullanıcı tarafından tarif edildi |
 
-## Belirtilmemiş / Açık Sorular
+## Karar sayılmayan ekler
 
-- Netleştirilmemiş mimari, kapsam ve sonraki adımlar ham kayıtlara göre doğrulanmalıdır.
+`Soru-sınav.txt` eki asistan tarafından oluşturulmuş örnek plan metnidir. Kotlin/Jetpack Compose, Room, Remote API, çizim/kalem alanı, MathJax/KaTeX, AI açıklama, video çözüm, istatistik, Pomodoro, karanlık mod, reklam/abonelik ve MVP/faz önerileri kullanıcı tarafından açıkça seçilmemiştir. Bunlar onaylanmış mimari veya kapsam değildir.
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+## Henüz kararlaştırılmayanlar
 
-- Ham sohbet kaynakları: Gemini `0`, ChatGPT `1`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+- Seviye profili ölçütü ve seviye değişimi.
+- Soru bankalarının kaynağı, doğrulama ve lisans modeli.
+- Soru tipleri ve cevap değerlendirme biçimi.
+- Pratik/sınav modu dışındaki olası modlar.
+- İlerleme, not/çizim, istatistik ve çevrimdışı veri gereksinimleri.
+- Android teknoloji yığını, backend ve hesap sistemi.

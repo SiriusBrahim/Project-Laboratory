@@ -1,25 +1,20 @@
-# testmatik
+# Testmatik — Mevcut Durum
 
-## Durum
+## Doğrulanan kapsam
 
-- Bu, ham sohbetlerden oluşturulan Uygulama proje kaydıdır.
-- Gemini sohbet sayısı: 0
-- ChatGPT sohbet sayısı: 1
+24.05.2026 tarihli tek ChatGPT sohbetinde kullanıcı, Android sınav/soru bankası uygulaması için şu çekirdeği tarif etti:
+1. Kullanıcı girişte seviye profili oluşturur.
+2. Soru bankaları sınav türüne (ör. KPSS, LGS) veya derse (ör. matematik, Türkçe, edebiyat) göre seçilir.
+3. Deneme/pratik modu süre ve soru sayısı sınırı olmadan çalışır.
+4. Sınav modu süre ve soru sayısı sınırı uygular.
 
-## Belirtilmemiş / Açık Sorular
+## Kaynak sayımı
 
-- Netleştirilmemiş mimari, kapsam ve sonraki adımlar ham kayıtlara göre doğrulanmalıdır.
+- ChatGPT: 1 sohbet / 6 mesaj düğümü (1 kullanıcı mesajı).
+- Gemini: 0 sohbet.
+- Kaynak kimliği: `6a1349de-d7f8-83eb-ba21-70d37ff7f428`.
+- Ek: `Soru-sınav.txt`, 6.265 byte; asistan tarafından üretilmiş örnek plan/tavsiye metni. Bu ek kullanıcı kararı değildir.
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+## Açık kalanlar
 
-- Ham sohbet kaynakları: Gemini `0`, ChatGPT `1`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Profil seviyelerinin nasıl belirleneceği, soru bankası içerik/lisans kaynağı, soru türleri, cevap ve çözüm akışı, ilerleme kaydı, çevrimdışı çalışma, veri modeli, teknoloji seçimi, hesap/senkronizasyon ve gelir modeli kullanıcı tarafından kararlaştırılmamıştır. Taslak plan ekran görüntüsü dışa aktarımda yoktur. Kod, çalışan APK, test veya yayın kanıtı bulunmamaktadır.

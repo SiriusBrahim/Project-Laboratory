@@ -118,3 +118,27 @@ Güncel kanonik sayım: **Uygulama 33, Yazarlık 21, Fiziksel 4; toplam 58 proje
 - 10.11.2026 tarihli 1 Gemini mesajı ve sohbet kimliği kaynak referansına eklendi. Bilye düşüşünü ritimle eşleştirme fikri Kromatik Sudoku'dan bağımsızdır.
 
 Bu beş projenin kaynak indeksleri ve temel belge setleri güncellendi. Ham ZIP/JSON ve özel sohbet transkriptleri GitHub'a yüklenmedi.
+
+
+## 29.12.2026 — Sonraki uygulama kaynak karşılaştırması
+
+### Testmatik — kaynak sayımı ve gereksinim ayrıntısı düzeltildi
+- ChatGPT conversation_id `6a1349de-d7f8-83eb-ba21-70d37ff7f428`, 24.05.2026 tarihli tek sohbet.
+- JSON'da 6 mesaj düğümü (1 kullanıcı mesajı) bulunuyor; önceki kaynak indeksindeki 3 mesaj sayısı 6 olarak düzeltildi.
+- Kullanıcı çekirdeği: seviye profili; sınav türü veya ders bazlı soru bankası; limitsiz deneme/pratik modu; süre ve soru sayısı sınırları olan sınav modu.
+- `Soru-sınav.txt` (6.265 byte) ek metadata'sı ve içeriği incelendi. Bu metin asistan tarafından hazırlanmış örnek plandır; içindeki Kotlin/Compose, Room, çizim, AI, istatistik ve monetizasyon önerileri kullanıcı kararı değildir.
+- README, CURRENT_STATUS, DECISIONS, ayrıntılı sentez ve kaynak indeksi düzeltildi.
+
+### PDF → EPUB — kaynak sentezi kapsamı düzeltildi
+- ChatGPT `6976342f-6f94-8327-a98d-c8f1c5114afd`: 16 mesaj düğümü / 8 kullanıcı mesajı; Gemini 25.01.2026 kaynak segmentiyle birlikte 2 sohbet.
+- ChatGPT ek metadata'sında iki `app.py`, iki `kitaptest.pdf` ve bir `deneme1.epub` kaydı yer alıyor.
+- Kullanıcının EPUB görünümü ve satır başı karakter bozulması sorunlarını bildirdiği, `epub_builder.py` taslağına geçmeyi kabul ettiği doğrulandı. Çoklu dosya dönüştürme sorusu kesin karar olarak yazılmadı.
+- Ayrıntılı kaynak sentezindeki hatalı "1 ham sohbet dosyası" ifadesi düzeltildi. Dosya eklerinin davranışı yeniden çalıştırılarak test edilmiş değildir.
+
+### Mevcut belgeleriyle eşleşen diğer projeler
+- **PixelFang:** 7 Gemini + 2 ChatGPT sohbeti. ChatGPT kaynak indeksindeki 09.11.2026 (67 mesaj) ve 29.11.2026 (24 mesaj) kayıtları, JSON'daki 67 ve 24 mesaj düğümüyle eşleşiyor. 29.11 kaydındaki özel yem değerleri ve devam eden modern tema/Game Over sorunları mevcut zaman çizelgesinde doğru temsil edilmiş.
+- **Vortex Drift: 313:** 2 Gemini + 2 ChatGPT sohbeti / 24 mesaj. 23.05.2026 Android oyun planı ve 18.09.2026 motosiklet görsel talebi mevcut kaynak indeksleriyle eşleşiyor; 10.05 Gemini araba oyunu fikrinin kullanıcı tarafından Vortex'in ilk fikri olarak bağlanması korunuyor.
+- **Triangle / Üçgen Oyunu:** 08.11.2026 tarihli 1 ChatGPT sohbeti / 8 mesaj düğümü. Eşkenar üçgen geometrisi ve 32 birim aralık konuşması mevcut README kapsamıyla eşleşiyor; hesaplanan koordinatların dik öteleme olup olmadığı ayrıca doğrulanmalı.
+- **Etkileşimli Film Afişi Duvarı:** `web-uygulama-gelistirme` klasörü PDF→EPUB değildir. ChatGPT başlığı `Web Uygulaması Tavsiyeleri` olan 25.01.2026 kaydı PDF→EPUB projesine aittir; iki ürün sınırı ayrı tutulmuştur.
+
+Bu turda kanıtlanmış belge düzeltmeleri Testmatik ve PDF→EPUB sentezinde yapıldı. Diğer üç projenin kaynak sayımı ve temel kapsamı mevcut belgeleriyle tutarlı bulundu.

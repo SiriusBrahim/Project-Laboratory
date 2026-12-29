@@ -1,28 +1,25 @@
-# PDF-to-EPUB Uygulaması - Ayrıntılı Kaynak Sentezi
+# PDF → EPUB Dönüştürücü — Ayrıntılı Kaynak Sentezi
 
 ## Kaynak kapsamı
 
-- Bu sentezin kaynağı: 1 ham sohbet dosyası.
-- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
+- Toplam: 2 sohbet — 1 ChatGPT ve 1 Gemini.
+- ChatGPT: 25.01.2026, `Web Uygulaması Tavsiyeleri`, conversation_id `6976342f-6f94-8327-a98d-c8f1c5114afd`, 16 mesaj düğümü (8 kullanıcı mesajı).
+- Gemini: 25.01.2026 tarihli `text-image-sayfa` kaynak segmenti; aynı PDF→EPUB web uygulaması.
+- ChatGPT ekleri: `app.py` (40.540 byte), `kitaptest.pdf` (283.360 byte), `deneme1.epub` (5.379 byte), sonraki turda `app.py` (17.608 byte) ve `kitaptest.pdf` (283.360 byte). Ek metadata'sı doğrulanmıştır; bu sentez dosya baytlarının kod/kitap içeriğini bağımsız test ettiği anlamına gelmez.
 
-## Kaynaklanan kullanıcı taleplerinden örnekler
+## Kullanıcının doğrudan bildirdiği ve istediği
 
-- basit bir pdf to epub web sayfası yaptım. bu web sayfasını geliştirmek için neler tavsiye edebilirsin?
+1. Basit bir PDF→EPUB dönüştürme web uygulaması geliştirdiğini, uygulama dosyasını ve örnek PDF'yi ekleyerek geliştirme ve sayfa yapısı tavsiyesi istedi.
+2. Öneriler sonrası uygulama, PDF ve dönüştürülmüş EPUB dosyalarını yeniden ekledi; EPUB görünümünü profesyonel bulmadığını belirtti.
+3. Profesyonel EPUB üretecek `epub_builder.py` taslağına geçmeyi kabul etti.
+4. Farklı dosya türleri arasında dönüştürme desteği ekleme fikrini sordu.
+5. İki sayfalı PDF görünümünde, EPUB'a dönüşümde sayfa başındaki satır başlarında anlamsız sembol/harf oluştuğunu bildirdi; sonraki mesajlarında sorunun sürdüğünü ve satır başlarının tanınmamasından kaynaklanabileceğini düşündüğünü söyledi.
+6. Birden fazla PDF eklendiğinde kitap bilgilerinin yalnızca bir kitapta mı yoksa tüm PDF'lerde mi güncelleneceğini sordu ve tavsiye istedi.
 
-## Belirsizlikler
+## Karar ve öneri ayrımı
 
-- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
-- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+Kullanıcının `epub_builder.py` taslağına geçme onayı doğrudan bir sonraki çalışma adımıdır. Çoklu dosya dönüşümünü ekleme ise soru/öneri talebidir; kesin ürün kararı değildir. OCR, satır başı normalizasyonu, metadata işleme ve profesyonel EPUB düzeniyle ilgili asistan önerileri, uygulandığı veya test edildiği bağımsız doğrulanmadıkça tamamlanmış özellik sayılmaz.
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+## Kanıt sınırı
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
-
-## Güncel Harici Kaynak Durumu
-
-- Doğrulanmış harici kaynak sayısı: 0.
-- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
-- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.
+Sohbetler uygulama geliştirme ve hata ayıklama sürecini anlatır; güncel kod, başarılı dönüşüm, EPUB uyumluluk testi veya son kullanıcı kalite onayı kanıtı değildir. Eklerin metadata'sı transkriptteki varlıklarını gösterir, ancak burada gerçek dosya davranışı yeniden test edilmemiştir.
