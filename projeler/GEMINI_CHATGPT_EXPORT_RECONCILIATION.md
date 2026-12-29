@@ -62,7 +62,6 @@ Ham sohbet Markdown, ZIP, `conversations-000.json`, `conversations-001.json` ve 
 - 2026-08-10 telefon benzerlik sohbeti celebrity-score klasöründen ayrılarak Uygulama/telefon-karsilastirma-uygulamasi projesine alındı.
 - 2026-07-15 yürüyüş ödülü sohbeti onayla-beni klasöründen ayrılarak Uygulama/adim-odullu-uygulama projesine alındı.
 - 2026-11-10 bilye/ritim sohbeti kromatik-sudoku klasöründen ayrılarak Uygulama/mermer-ritim-oyunu projesine alındı.
-- 2026-10-23 PDF kitap parçası metadata ve uygulama planı sohbetleri Yazarlık/son-kitap yerine Uygulama/kitap-parcalari-arsivi altında toplandı.
 - 2026-11-08 Triangle kaydı Kromatik Sudoku'nun kaynak referansından çıkarıldı; kanonik kaynak triangle-oyunu klasöründedir.
 - 13 Bulut zaman çizelgesindeki 2026-03-20 Sonsuz Merdiven düşünce deneyi kaydı çıkarıldı.
 
@@ -91,29 +90,21 @@ Ham kaynak grubundaki AI Writer Studio klasörünün 23 Gemini sohbeti / 288 mes
 
 Böylece AI Yazar Stüdyosu doğrudan kaynak toplamı 24 sohbet / 528 mesaj olarak düzeltildi: Gemini 17 sohbet / 268 mesaj, ChatGPT 7 sohbet / 260 mesaj. AI Debate Hub 2 sohbet / 5 mesaja ulaştı. Dilekçe Stüdyosu AI ve AI Kodlama Tarayıcısı ayrı erken aşama proje kökleri olarak açıldı.
 
-Güncel kanonik envanter: **36 Uygulama, 21 Yazarlık, 4 Fiziksel; toplam 61 proje**.
+Güncel kanonik envanter: **34 Uygulama, 21 Yazarlık, 4 Fiziksel; toplam 59 proje**.
 
 
 ## 29.12.2026 — Haber, film/dizi ve web uygulaması kaynak kapsamı doğrulaması
 
 - **Sirius AI Haber:** Doğrudan ürün kaynakları 14 sohbet / 500 mesajdır (Gemini 10/334; ChatGPT 4/166). 06.04.2026 SIRIUSAI logo sohbeti 1/6 olası marka bağlamıdır; haber uygulamasına açık bağ kurulmadığı için doğrudan sayımdan çıkarılmıştır.
-- **Cinethos / CineTrack:** Doğrudan kaynak toplamı 32 sohbet / 741 mesajdır (Gemini 22/380; ChatGPT 10/361). ChatGPT kaynak indeksinde 30.10.2025 “Uygulama geliştirme sıralaması” ilk ürün sohbeti olarak eklendi. 23.10.2026 “Uygulama Planı” tam sohbeti Kitap Parçaları Arşivi kaynağıdır; yalnızca seçili ilişki keşfi talebi CineTrack'e çapraz bağlamdır.
+- **Cinethos / CineTrack:** Doğrudan kaynak toplamı 32 sohbet / 741 mesajdır (Gemini 22/380; ChatGPT 10/361). ChatGPT kaynak indeksinde 30.10.2025 “Uygulama geliştirme sıralaması” ilk ürün sohbeti olarak eklendi.
 - **Etkileşimli Film Afişi Duvarı:** 03.07.2026 tarihli 3 mesajlık Gemini kaydı ayrı bir web/mobil poster duvarı konseptidir. Cinethos'un bir modülü olduğuna dair doğrudan kanıt olmadığından ayrı kök proje olarak korunur.
 - **PDF → EPUB:** 25.01.2026 tarihli Gemini ve ChatGPT kaynakları PDF'den EPUB'a dönüştürme uygulamasını tanımlar; CineTrack veya poster duvarıyla aynı ürün değildir.
 
 Bu denetim proje kök sayılarını değiştirmez: 36 Uygulama, 21 Yazarlık, 4 Fiziksel; toplam 61.
 
 
-## 29.12.2026 — E-posta/PDF/kitap parçası uygulama zinciri kaynak denetimi
+## 29.12.2026 — PDF → EPUB Dönüştürücü kaynak kapsamı
 
-- **Outlook E-posta Arşivleme:** 10–11.10.2026 Gemini sohbeti (1 sohbet / 31 mesaj). Seçili e-postaları TXT olarak indirme, IMAP'e geçiş, kullanıcının 1.015 e-postanın dönüştüğünü bildirmesi, e-posta kitap parçalarının PDF olarak gruplandırılması ve hikâye-PDF ilham eşleştirme dashboard'u. 1.015 sayısı kullanıcı beyanıdır.
-- **Kitap Parçaları Arşivleme:** 23.10.2026 tarihinde 3 sohbet / 18 mesaj (Gemini 1/2, ChatGPT 2/16). Kullanıcı, e-postasından PDF olarak indirdiği yaklaşık 1.000 kitap parçasına teknik metadata, anlamsal kimlik, doğal dilde arama ve ilişki keşfi ekleyen ayrı masaüstü uygulaması istemiştir.
-- **PDF–EPUB Dönüştürücü:** 25–26.01.2026 tarihinde 2 sohbet / 23 mesaj (Gemini 1/7, ChatGPT 1/16). PDF veya görsel girdilerini OCR/kapak/metadata işleme üzerinden EPUB'a dönüştüren ayrı web ürünü.
-- Sınır kararı: Outlook veri edinme/ön işleme hattıdır; Kitap Parçaları Arşivi PDF'lerin katalog ve semantik keşif ürünüdür. Outlook arşivi ikincisine kaynak sağlayabilir ancak otomatik entegrasyon kanıtlanmamıştır. PDF–EPUB ise dönüştürme çıktısı farklı olduğu için ayrı kalır.
-
-Kanonik proje sayısı değişmez: **36 Uygulama, 21 Yazarlık, 4 Fiziksel; toplam 61**.
-
-
-### Kitap Parçaları Arşivi — duplicate ChatGPT source ID correction
-
-Önceki proje kaynak indeksinde 23.10.2026 ChatGPT kaydı hem `6adbcbee-3564-83ed-b981-e7223a50cb79` conversation ID hem de `chatgpt_2026-10-23_uygulama-plan.md` dosya adıyla iki satırda sayılmıştı. Ham JSON'da tek 8 mesajlık conversation kaydı bulunduğundan düzeltilmiş kapsam 2 benzersiz sohbet / 10 mesajdır (Gemini 1/2, ChatGPT 1/8). Merkezi ChatGPT source manifestindeki tek UUID ataması değişmez.
+- Kaynaklar: 25–26.01.2026 tarihli iki sohbet / 23 mesaj (Gemini 1/7; ChatGPT 1/16).
+- Ürün odağı, PDF veya görsel girdilerinden OCR, kapak ve metadata işlemleriyle EPUB çıktısı üretmektir.
+- Konuşmalarda OCR hataları, satır başı bozuk karakterler, sayfa numarası/dipnot ayrıştırma, kapak tespiti, dosya türü seçimi, çoklu PDF metadata kapsamı ve mobil dağıtım ele alınmıştır.

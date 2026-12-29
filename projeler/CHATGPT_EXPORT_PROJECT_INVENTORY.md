@@ -21,7 +21,6 @@ Kaynaklar: `conversations-000.json` (100) ve `conversations-001.json` (73), topl
 - **Mobil Lades Oyunu** — `Uygulama/mobil-lades`
 - **Yatırım Araştırma Asistanı** — `Uygulama/yatirim-arastirma-asistani`
 - **PDF → EPUB Dönüştürücü** — `Uygulama/pdf-epub-donusturucu`
-- **Kitap Parçaları Arşivleme Uygulaması** — `Uygulama/kitap-parcalari-arsivi`
 - **Celebrity Score / Public Pulse** — `Uygulama/celebrity-score`
 - **Onayla Beni / ApproveMe** — `Uygulama/onayla-beni`
 - **Element Birleştirme Savaş Oyunu** — `Uygulama/element-savas-oyunu`
@@ -181,7 +180,6 @@ Bu grupta 10 proje durum/takip belgesi güncellendi. Kaynak transkriptleri deği
 ## 2026-12-24 on üçüncü grup — beş uygulama projesi kaynak/karar denetimi
 Beş mevcut proje, dışa aktarım JSON kayıtları ve mevcut kaynak sentezleriyle yeniden karşılaştırıldı; yeni klasör oluşturulmadı:
 - İZ GAME — Uygulama/iz-game: 2026-05-23 tarihli 51 metin düğümlü sohbet; son kullanıcı düzeltmesindeki görünür duvar + duvarsız mini map + kısa iz kuyruğu tasarım önceliği olarak netleştirildi.
-- Kitap Parçaları Arşivleme Uygulaması — Uygulama/kitap-parcalari-arsivi: 2026-10-23 tarihli 8 mesaj; yaklaşık 1000 PDF kullanıcı tahmini olarak tutuldu, CineTrack'e ilişki keşfi aktarımı ayrı proje fikri olarak sınırlandı.
 - Onayla Beni / ApproveMe — Uygulama/onayla-beni: 2026-10-12 tarihli 5 metin düğümü; kullanıcı çekirdek fikri ile asistanın mod/gelir önerileri ayrıştırıldı; güvenlik ve mahremiyet kapıları belirginleştirildi.
 - Sirius Enterprise Nexus — Uygulama/sirius-enterprise-nexus: 2026-04-26 tarihli 12 metin düğümü; V1 modüler monolit → V2 mikroservis → V3 Enterprise evrim modeli ve gerçek hata izolasyonu kabul ölçütleri netleştirildi.
 - Celebrity Score / Public Pulse — Uygulama/celebrity-score: 2026-10-11 tarihli 8 mesaj; %95 ağırlık toplamı, Polarization belirsizliği, zaman ağırlığı örnekleri ve MVP önerilerinin karar statüsü ayrıştırıldı.

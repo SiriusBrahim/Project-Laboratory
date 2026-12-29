@@ -16,12 +16,13 @@ Bu indeks doğrudan ilgili sohbetleri ve yalnızca bağlam sağlayan ortak sohbe
 
 ## Ortak/çapraz bağlam
 - 2026-12-21 — Otomasyonları Hatırlama — 6b298c02-3c00-83eb-a975-b456cc00063a (merkezi Project-Laboratory envanterine sohbetleri taşıma ve ChatGPT Projeler alanı ile GitHub klasörlerini ayırt etme üzerine genel arşiv/otomasyon sohbeti; Cinethos ürün kaynağı değildir.)
-- 2026-10-23 — Uygulama Planı — 6adbcbee-3564-83ed-b981-e7223a50cb79 (ana konusu PDF kitap parçalarının metadata/arşivlenmesi uygulamasıdır; kullanıcı yalnızca seçili “İlişki keşfi” bölümünün CineTrack'e uyarlanmasını istedi. Tam sohbet Cinethos kaynağı değildir; yalnızca seçili pasaj çapraz bağlamdır.)
 - 2026-12-14 — İki Eseri Yazımda Geliştir — 6b203f99-c358-83eb-9c1a-1e13cd7ee68e
 - 2026-12-16 — Ücretsiz görev limitleri (10) — 6b21d6a8-1844-83ed-b183-77b7fd1e8cd5
 
 ## Kaynak notu
-2026-10-23 tarihli Uygulama Planı sohbetinin ana konusu PDF metin parçalarının anlamsal arşivlenmesidir. Kullanıcı yalnızca ilişki keşfi haritasının CineTrack'e uyarlanmasını istemiştir. Bu nedenle sohbet Kitap Parçaları Arşivi projesinin kaynağıdır; yalnızca seçili pasaj Cinethos ile çapraz bağlamdır. CineTrack'in ilk doğrudan ChatGPT gereksinim kaynağı 2025-10-30 tarihli Uygulama geliştirme sıralaması sohbetidir.
+
+Bu indeks başlık ve kapsam notlarını listeler; tam mesaj gövdeleri kaynak dışa aktarımındadır.
+
 
 Tam mesaj gövdeleri orijinal conversations-000.json ve conversations-001.json dosyalarındadır. Bu indeks transkriptin kendisi değildir.
 

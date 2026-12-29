@@ -58,7 +58,7 @@ Bu çalışma Git klasör ağacı, proje dokümanları, kaynak kimlikleri ve ar�
 
 ## 7. Semantik denetimin kapsamı
 
-Git blob SHA karşılaştırması mevcut proje ağacındaki tüm dosyaları kapsar ve farklı proje klasörleri arasında birebir aynı içerik bulunmadığını gösterir. Anlamsal proje sınırı incelemesi ise özellikle aynı kaynak sohbet kimliği/tarihi, benzer klasör adı, önceki birleştirme kararı veya güçlü konu yakınlığı görülen yüksek riskli eşleşmelere odaklanmıştır. Bu çalışma 61 projenin her kaynak belgesini satır satır birbirine karşı kıyaslayan tam kapsamlı bir semantik benzerlik taraması değildir. Ham transkriptler dalda bulunmadığından, kaynak kimlikleri ve mevcut proje sentezleri dışındaki gizli/atlanmış mesaj bağlamı hakkında kesin hüküm verilmemiştir.
+Git blob SHA karşılaştırması mevcut proje ağacındaki tüm dosyaları kapsar ve farklı proje klasörleri arasında birebir aynı içerik bulunmadığını gösterir. Anlamsal proje sınırı incelemesi ise özellikle aynı kaynak sohbet kimliği/tarihi, benzer klasör adı, önceki birleştirme kararı veya güçlü konu yakınlığı görülen yüksek riskli eşleşmelere odaklanmıştır. Bu çalışma 59 projenin her kaynak belgesini satır satır birbirine karşı kıyaslayan tam kapsamlı bir semantik benzerlik taraması değildir. Ham transkriptler dalda bulunmadığından, kaynak kimlikleri ve mevcut proje sentezleri dışındaki gizli/atlanmış mesaj bağlamı hakkında kesin hüküm verilmemiştir.
 
 
 ## 9. İkinci semantik denetim — yüksek güvenli ayrıştırmalar
@@ -68,7 +68,6 @@ Git blob SHA karşılaştırması mevcut proje ağacındaki tüm dosyaları kaps
 | Uygulama/celebrity-score | 2026-08-10_telefon-benzerlik-veri.md | Uygulama/telefon-karsilastirma-uygulamasi | Telefon donanım/fiyat karşılaştırması, ünlü skorlamasından farklı kullanıcı hedefi. |
 | Uygulama/onayla-beni | 2026-07-15_puan-sistemin-sadece.md | Uygulama/adim-odullu-uygulama | Yürüyüşe bağlı ödül/gelir modeli, kişiye özel onay hizmetinden ayrı. |
 | Uygulama/kromatik-sudoku | 2026-11-10_oyun-midi-bilyenin.md | Uygulama/mermer-ritim-oyunu | Bilye ve müzik ritmi tabanlı oyun, piramit Sudoku'dan farklı. |
-| Yazarlık/son-kitap | 2026-10-23_metin-metnin-teknik.md + chatgpt_2026-10-23_uygulama-plan.md | Uygulama/kitap-parcalari-arsivi | PDF parçalarının metadata/anlamsal kataloğu ve uygulama planı, roman/yayınlama işinden farklı. |
 
 ## 10. Diğer kaynak ve iş akışı sınırları
 
@@ -76,7 +75,6 @@ Git blob SHA karşılaştırması mevcut proje ağacındaki tüm dosyaları kaps
 - 13 Bulut zaman çizelgesindeki 2026-03-20 Sonsuz Merdiven düşünce deneyi kaydı yanlış klasördeydi; ayrı sonsuz-merdiven-dusunce-deneyi klasöründe tutulur.
 - SEN/Second Brain AI ortak 2026-04-25 sohbetinin farklı bölümlerine dayanır; aynı kaynak ID'yi paylaşmaları aynı ürün oldukları anlamına gelmez.
 - Ayna Hikâyesi ve Tanrı ile Diyalog aynı ayna/Tanrı karşılaşması çekirdeğini paylaşır; kaynak doğrulaması sonrasında tek Ayna Hikâyesi kök projesinde birleştirilmiştir. Önceki Tanrı belgeleri iç arşiv snapshot'ında korunur.
-- Outlook E-posta Arşivleme ile Kitap Parçaları Arşivleme ilişkili ama farklı araçlardır: biri e-posta veri alma/ön işleme, diğeri PDF içerik kimliği ve anlamsal keşif.
 - Sirius Atlantis / Sirius Antika ile Bilimkurgu Evreni Geliştirme farklı yaratıcı çekirdeklerdir. 20.03.2026 tarihli ChatGPT “Geleceğin Medeniyet Senaryoları” kaydı, aynı gün Gemini'de sorulan iki medeniyetli gelecek sorusunun paralel kaydı olduğu için Bilimkurgu Evreni'ne eşlendi. 01.07.2026 Sirius Atlantis / Antika roman serisi sohbeti ayrı kalır.
 - PixelFang sentezinde geçen telefon bulmaca önerisi ve CineBabylonTower ifadeleri ham transkript olmadığı için açık doğrulama adayıdır; gereksinim kabul edilmemelidir.
 
@@ -185,9 +183,7 @@ AI Debate Hub, AI Kodlama Tarayıcısı ve AI Yazar Stüdyosu aynı kullanıcı 
 ### Cinethos / CineTrack ChatGPT kaynak indeksi düzeltmesi
 
 - Doğrudan ChatGPT kaynak kümesi: **10 sohbet / 361 mesaj**. 30.10.2025 tarihli “Uygulama geliştirme sıralaması” (2 mesaj) ilk film/dizi takip uygulaması gereksinimlerini tanımlar; eksik indeks satırı olarak eklendi.
-- 23.10.2026 tarihli “Uygulama Planı” (conversation ID `6adbcbee-3564-83ed-b981-e7223a50cb79`) Kitap Parçaları Arşivi uygulamasının ana kaynağıdır. Kullanıcı yalnızca “İlişki keşfi” bölümünün CineTrack'e uyarlanmasını istemiştir; bu nedenle tüm sohbet Cinethos doğrudan kaynağı sayılmaz. Seçili pasaj çapraz bağlam olarak korunur.
 - Cinethos toplamı değişmez: Gemini 22 sohbet / 380 mesaj; ChatGPT 10 sohbet / 361 mesaj; **32 sohbet / 741 mesaj**.
-- ChatGPT kaynak manifestinde 30.10.2025 CineTrack kaydı ve 23.10.2026 Kitap Parçaları Arşivi kaydı zaten ayrı proje atamalarındadır; düzeltme proje klasörü indeksinin merkezi atamayla eşleşmesini sağlar.
 
 ### Etkileşimli Film Afişi Duvarı ve Cinethos
 
@@ -203,42 +199,8 @@ AI Debate Hub, AI Kodlama Tarayıcısı ve AI Yazar Stüdyosu aynı kullanıcı 
 - Bu içerik Cinethos ürün işlevi/kararı değildir. Merkezi arşiv/otomasyon çapraz bağlamında tutulur; Cinethos doğrudan kaynak sayımına eklenmez.
 
 
-## 20. E-posta, PDF kitap kataloğu ve EPUB dönüştürme hattı — 29.12.2026
+## 20. PDF → EPUB Dönüştürücü kaynak sınırı — 29.12.2026
 
-Ham sohbetler üç farklı uygulama hedefini gösterir. Aynı PDF/metin dosyalarıyla çalışmaları, tek ürün veya tek uygulama olduklarını göstermez.
-
-### Outlook E-posta Arşivleme — veri edinme / ön işleme
-
-- Kaynak: Gemini `2026-10-10_text-outlook-python.md`, 10–11.10.2026, 31 mesaj.
-- İlk hedef seçili Outlook e-postalarının gövdesini ayrı TXT dosyaları olarak indirmektir.
-- Yeni Outlook/Office COM uyumsuzluğu ve IMAP kimlik doğrulama sorunları ele alınmış; kullanıcı IMAP'e geçtikten sonra 1.015 e-postanın dönüştürüldüğünü bildirmiştir. 1.015 sayısı kullanıcı beyanıdır; bu arşiv turunda dosyalar yeniden sayılmamıştır.
-- Sohbetin devamında e-posta gövdelerinden kitap parçası PDF'leri oluşturma, klasörleme, kullanıcının kendi hikâyesini PDF olarak verip anlamsal ilham eşleştirme ve canlı ilerleme gösteren dashboard talepleri açılmıştır.
-- Ürün odağı: kaynağı e-posta olan veri edinimi, dışa aktarma ve ön işleme.
-
-### Kitap Parçaları Arşivleme — katalog ve semantik keşif
-
-- Kaynaklar: 23.10.2026 tarihli **2 benzersiz sohbet / 10 mesaj** (Gemini 1/2; ChatGPT 1/8).
-- Kullanıcı, yaklaşık 1.000 farklı kitaptan gelen kısa parçaları daha önce e-postasından PDF olarak indirdiğini belirtmiş; ihtiyacını bu parçaların teknik detaylarını ve anlamsal kimliğini çıkaran basit bir program olarak tanımlamıştır.
-- Ayrı ürün hedefi: PDF başına teknik metadata, tür/alt tür, anlatım, varlıklar, kavramlar, temalar, doğal dilde arama ve benzer/ortak/karşıt fikir ilişkilerini açıklanabilir kanıtlarla göstermek.
-- Outlook E-posta Arşivleme'den gelen dosyalar olası giriş verisidir; fakat otomatik entegrasyon, ortak kod tabanı veya tek uygulama oldukları kaynaklarda belirtilmemiştir.
-
-### PDF–EPUB Dönüştürücü — format dönüşümü
-
-- Kaynaklar: 25–26.01.2026, 2 sohbet / 23 mesaj (Gemini 1/7; ChatGPT 1/16).
-- Kullanıcı PDF/görsel girdilerinden daha profesyonel EPUB çıktısı üretmeye yönelik mevcut web uygulamasını geliştirmek istemiştir.
-- Konular OCR, satır başı bozuk karakterler, sayfa numarası/dipnot ayrıştırma, kapak tespiti, dosya türü seçimi, çoklu PDF metadata kapsamı ve mobil dağıtımdır.
-- Ürün odağı dönüştürme motorudur; Outlook e-postalarını toplama veya PDF parça kataloğu oluşturma değildir.
-
-### Sınır kararı
-
-- Outlook → Kitap Parçaları Arşivi ilişkisi **olası kaynak/veri yaşam döngüsü bağlantısı** olarak gösterilir; doğrulanmış entegrasyon iddiası yapılmaz.
-- PDF–EPUB Dönüştürücü, aynı dosya formatıyla çalışmasına rağmen farklı giriş/çıktı amacı nedeniyle ayrı kalır.
-- Bu üç proje birleştirilmez; birbirlerine yalnızca açık çapraz bağlantılar verilir.
-
-
-## 21. Kitap Parçaları Arşivi kaynak çift sayım düzeltmesi — 29.12.2026
-
-- Ham Gemini kaydı: `2026-10-23_metin-metnin-teknik.md`, 2 mesaj.
-- Ham ChatGPT dışa aktarımında tek benzersiz konuşma: `6adbcbee-3564-83ed-b981-e7223a50cb79`, başlık “Uygulama Planı”, 8 mesaj.
-- Proje klasöründeki `chatgpt_2026-10-23_uygulama-plan.md` aynı conversation ID'nin kaynak metin dosyasıdır; yeni bir sohbet değildir. Önceki envanterde UUID ve dosya adı ayrı ChatGPT kaynakları olarak iki kez sayılmıştı.
-- Doğru kaynak toplamı **2 sohbet / 10 mesaj** (Gemini 1/2; ChatGPT 1/8). Proje klasörü ve merkezi kaynak eşleştirmesi aynı tek ChatGPT conversation ID ile tutarlıdır.
+- Kaynaklar: 25–26.01.2026, iki sohbet / 23 mesaj (Gemini 1/7; ChatGPT 1/16).
+- PDF veya görsel girdisinin OCR, kapak tespiti, metadata ve EPUB çıktı düzeniyle dönüştürülmesi üzerine ayrı bir üründür.
+- Ürün odağı format dönüşümüdür.

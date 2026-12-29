@@ -139,8 +139,6 @@ Aşağıdaki UUID değerleri dışa aktarımdaki `conversation_id` alanlarıdır
 ### PDF → EPUB
 - 2026-01-25 — Web Uygulaması Tavsiyeleri — `6976342f-6f94-8327-a98d-c8f1c5114afd`
 
-### Kitap Parçaları Arşivi
-- 2026-10-23 — Uygulama Planı — `6adbcbee-3564-83ed-b981-e7223a50cb79`
 
 ### Antik Bilgi Ağı
 - 2026-10-24 — Antik Bilgi Ağı Tasarımı — `6adcc7e8-b298-83eb-a842-a2fd49b1621a`
@@ -330,9 +328,6 @@ Bu grup, mevcut kaynak indekslerinde yer alan kayıtları yeniden değerlendirdi
 - 2026-05-23 — İZ GAME — `6a11d089-5f2c-83eb-b00a-032cd5a6eec8` — conversations-000.json — 51 metin içeren mesaj düğümü.
 - Kaynak kapsamı: konsept, tam oyun tasarımı, görsel/teknik yön ve mini map/duvar davranışına ilişkin son kullanıcı düzeltmesi. İlk mesajdaki konsept eki dışa aktarım metninde görünmediğinden ayrıca doğrulanmış sayılmadı.
 
-### Uygulama / Kitap Parçaları Arşivleme Uygulaması
-- 2026-10-23 — Uygulama Planı — `6adbcbee-3564-83ed-b981-e7223a50cb79` — conversations-001.json — 8 metin mesajı.
-- Konu: yaklaşık 1000 PDF için teknik/anlamsal kimlik; ilişki keşfi yaklaşımının CineTrack'e uyarlanması ayrı çapraz proje talebi olarak ele alındı.
 
 ### Uygulama / Onayla Beni / ApproveMe
 - 2026-10-12 — Onayla Beni - Uygulama — `6accbd9c-05f8-83eb-871e-32f30a16454d` — conversations-001.json — 5 metin içeren mesaj düğümü.
