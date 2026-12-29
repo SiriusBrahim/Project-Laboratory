@@ -1,75 +1,8 @@
-# archive_v2 — Güncel Yapısal ve Kaynak Denetimi
+## 8. 30.12.2026 — Adım ödülü ve AI araçları kaynak mutabakatı
 
-**Denetim tarihi:** 29.12.2026
-**Hedef dal:** `archive_v2`
-
-## 1. Kanonik proje envanteri
-
-| Kategori | Proje sayısı |
-|---|---:|
-| Uygulama | 33 |
-| Yazarlık | 21 |
-| Fiziksel | 4 |
-| **Toplam** | **58** |
-
-Kategori indeksleri gerçek proje kökleriyle eşleşmelidir. Son kaynak ayrıştırmasında Mobil Lades'in aynı Gemini konuşmasındaki bağımsız kelime-grid fikri `Uygulama/kelime-labirenti` olarak ayrıldı.
-
-## 2. Standart proje belge seti
-
-Her proje kökünde bulunması gereken yedi belge:
-- `README.md`
-- `PROJECT_HISTORY.md`
-- `CURRENT_STATUS.md`
-- `DECISIONS.md`
-- `NEXT_STEPS.md`
-- `TIMELINE_VE_KARARLAR.md`
-- `sources/DETAILED_SOURCE_SYNTHESIS.md`
-
-Kelime Labirenti için yedi standart belge oluşturuldu. Kaynak segmenti, orijinal tam Gemini transkripti başka projede zaten korunduğu için tekrar yüklenmedi.
-
-## 3. 29.12.2026 son kaynak karşılaştırması
-
-- **Android Icon Pack:** 1 ChatGPT sohbeti / 2 mesaj. Mevcut belge seti ham kullanıcı talebini doğru yansıtıyor; yeni karar veya kapsam düzeltmesi gerekmedi.
-- **AR Görev ve Yerel Ödül Uygulaması:** 1 ChatGPT sohbeti / 2 mesaj. Yerel işletme indirimleri, görev tamamlama ve AR motivasyon noktaları doğru eşlenmiş.
-- **At Yarışı Analiz Programı:** 1 ChatGPT sohbeti. Kullanıcı yalnızca tahmin odaklı sistem istedi; ROI/bahis optimizasyonu hedef değil. Son iki günden artımlı güncelleme ve her hipodrom/koşu için ayrı tahmin beklentisi belgelendi. JSON ek metadata'sında iki `tjk_turkish_only.db` (77,615,104 byte) ve bir CSV (7,766 byte) kaydı bulundu; dosya baytları erişilebilir ZIP/repo içinde olmadığı için içerikleri incelenmedi.
-- **Element Savaş Oyunu:** 1 Gemini + 1 ChatGPT sohbeti. ChatGPT JSON'unda 3 mesaj kaydı ve 2,775 byte Gemini tavsiye eki doğrulandı; sentezdeki kaynak sayısı ve ChatGPT indeksindeki mesaj sayısı düzeltildi. Ek bilimsel/kimyasal doğrulama değildir.
-- **Mobil Lades / Kelime Labirenti:** 19.03.2026 Gemini konuşmasının ilk iki turu Lades'e; 09.04.2026 tarihli sonraki üç turu ayrı Kelime Labirenti fikrine aittir. ChatGPT Lades sohbeti Lades'e atanır. Orijinal Gemini transkripti tek kopya olarak korunur.
-
-## 4. Kanıt ve güven sınırı
-
-- Kaynak sohbet indeksleri tam transkript veya ek dosya kopyası değildir.
-- Sohbetlerde raporlanan kod/komut/çıktılar, güncel kod veya çalışan uygulama kanıtı sayılmaz.
-- At Yarışı DB/CSV eklerinin metadata'sı doğrulanmıştır; içerikleri doğrulanmamıştır.
-- Element Savaş ekindeki kimya örnekleri oyun önerisidir; gerçek kimyasal doğruluk/güvenlik kanıtı değildir.
-- Ham dışa aktarım ZIP/JSON dosyaları GitHub dalına eklenmemiştir. Kelime Labirenti için de ham transkript çoğaltılmamıştır.
-
-## 5. Son doğrulama
-
-- Son proje değişiklikleri ve audit güncellemesi sonrasında recursive Git tree yeniden doğrulandı: **918 kayıt**, kesilme yok.
-- Kategori indeksi: Uygulama **33/33** gerçek proje köküyle birebir eşleşiyor.
-- Standart yedi belge seti: **0/58 eksik**.
-- Farklı proje kökleri arasında birebir aynı blob içeriği: **0**.
-- Kelime Labirenti projesinde ham sohbet kopyası bulunmuyor; tam Gemini transkripti Mobil Lades klasöründe tek kopya olarak korunuyor.
-- Hedef dal: `archive_v2`.
-
-
-## 6. 29.12.2026 — Beş uygulama projesinin kaynak karşılaştırması
-
-| Proje | Doğrudan kaynak | Sonuç |
-|---|---|---|
-| İlham Uygulaması | 1 Gemini / 2 mesaj | Yerel kod eki ZIP'te yok; asistanın kod gözlemleri bağımsız doğrulanmış sayılmadı. |
-| İZ Game | 4 Gemini / 32 + 1 ChatGPT / 100 | Tasarım kararları, hareket kuralları, mini map kuyruğu, manuel 48 harita ve menü/ayar talepleri güncellendi. |
-| Kromatik Sudoku | 4 Gemini / 74 + 4 ChatGPT / 104 | Toplam 8 sohbet / 178 mesaj; Mermer ve Triangle kaynakları ayrıştırıldı; geometri belirsizliği kaydedildi. |
-| Kur’an Çeviri Uygulaması | 1 Gemini / 2 mesaj | Kişisel kullanım, kelime anlam havuzu, AI bağlam desteği ve sure dosyasına otomatik kayıt doğrulandı. |
-| Mermer Ritim Oyunu | 1 Gemini / 1 mesaj | Kromatik'ten bağımsız kaynak kimliği eklendi. |
-
-- Beş projenin kaynak indeksleri ve ilgili README/CURRENT_STATUS/DECISIONS/sentez belgeleri güncellendi.
-- Eski dosya adlarından kaynaklanan iki yanlış ChatGPT indeks başlığı Gemini kaynaklarına yönlendiren uyumluluk notuna çevrildi.
-- Ham sohbet/JSON/ZIP GitHub'a yüklenmedi.
-
-## 7. 29.12.2026 — Antik Bilgi Ağı ve Celebrity Score kaynak mutabakatı
-
-- Antik Bilgi Ağı: 2 ChatGPT kaydı özgün conversations-001.json içinde kimlikleriyle doğrulandı; 1 Gemini kaydıyla toplam 3 sohbet / 10 mesaj. İki ChatGPT kaydı aynı projenin yinelenen/derinleşen fikir kayıtlarıdır.
-- Celebrity Score: ChatGPT kaydı 6acbbb95-9b38-83eb-96d1-5cc33cb14d2e özgün conversations-001.json içinde bulundu; 8 mesaj düğümü. Kaynak indeksindeki conversations-000.json atfı düzeltildi.
-- Telefon karşılaştırma fikri Celebrity Score'dan ayrı tutuldu. 17.10 Gemini kaydındaki CineTrack pasajları ayrı ürün bağlamı olarak korundu.
-- Her iki projenin sentez ve temel durum/karar/geçmiş belgelerine kaynak düzeltmesi işlendi. Ham JSON/transkriptler depoya eklenmedi.
+- Adım Ödüllü Uygulama ile Yürüyüş Ödülü aynı proje adı varyantlarıdır; tek kanonik kök `Uygulama/adim-odullu-uygulama`, tek doğrudan kaynak 15.07.2026 Gemini sohbetidir. Ayrı proje olarak sayılmamıştır.
+- ApproveMe / Onayla Beni, 12.10.2026 tarihli kişiselleştirilmiş onay uygulaması olarak ayrı tutulmuştur. 15.07 yürüyüş ödülü sohbeti yanlış eski ZIP klasörlemesinden ayrıştırılmıştır.
+- AI Debate Hub: 2 Gemini sohbeti / 5 mesaj; önceki kaynak sentezi ve indeksindeki tek sohbet/ChatGPT sınıflaması düzeltildi.
+- AI Kodlama Tarayıcısı: 1 Gemini sohbeti / 4 mesaj; Ekim ayındaki yerel AI/OpenRouter araştırmaları ilişkili keşifler olarak ana kaynak sayımından ayrı tutuldu.
+- AI Debate Hub ve AI Kodlama Tarayıcısı farklı kullanıcı amaçlarına sahip oldukları için ayrı projelerdir.
+- Bu turda ham sohbet/JSON GitHub'a eklenmedi; yalnızca proje belgeleri, kaynak indeksleri ve denetim kayıtları güncellendi.
