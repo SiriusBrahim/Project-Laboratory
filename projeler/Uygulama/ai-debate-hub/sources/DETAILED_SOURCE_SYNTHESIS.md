@@ -1,28 +1,20 @@
-# AI Debate Hub - Ayrıntılı Kaynak Sentezi
+# AI Debate Hub — Ayrıntılı Kaynak Sentezi
 
 ## Kaynak kapsamı
+- **2 Gemini sohbeti / 5 mesaj.**
+- `2026-10-21_chatgpt-gemini-chrome.md` — 4 mesaj.
+- `2026-10-21_debate-adli-gemini.md` — 1 mesaj.
 
-- Bu sentezin kaynağı: 1 ham sohbet dosyası.
-- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
+## Kullanıcı amacı
+Birden fazla AI sisteminin (özellikle ChatGPT ve Gemini) yanıtlarını birbirine aktararak karşılıklı değerlendirme/tartışma deneyimi oluşturmak. Chrome ve AI web arayüzlerinin birlikte kullanımı konuşma bağlamının parçasıdır.
 
-## Kaynaklanan kullanıcı taleplerinden örnekler
+## İkinci kayıt
+AI Debate Hub adlı Gemini Canvas oluşturma kaydıdır. Aynı gün ve yakın zamanlı gereksinim konuşmasıyla ürün kimliği eşleştiğinden aynı projeye atanmıştır.
 
-- AI Debate Hub adlı Gemini Canvas oluşturuldu
+## Ayrıştırma
+- Kaynakların ikisi de Gemini sohbetidir; ChatGPT dışa aktarımında bir ChatGPT sohbeti olarak sayılmamalıdır.
+- AI Kodlama Tarayıcısı ayrı projedir: yerel kod dosyaları, kod bloklarını kontrollü uygulama ve üç aşamalı ajan planı üzerine kuruludur.
+- AI Yazar Stüdyosu da ayrı üründür; eski ZIP klasörlemesi altında görünmek, aynı ürün olduğunu kanıtlamaz.
 
-## Belirsizlikler
-
-- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
-- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
-
-## Güncel Harici Kaynak Durumu
-
-- Doğrulanmış harici kaynak sayısı: 0.
-- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
-- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.
+## Kanıt sınırı
+Canvas'ın varlığı sohbet kaydında bildirilmiştir; Canvas içeriği veya uygulama kodu bu kaynak setinde yer almamaktadır. Çalışan entegrasyon, otomasyon, test ve dağıtım doğrulanmamıştır.
