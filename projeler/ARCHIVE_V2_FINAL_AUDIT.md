@@ -131,3 +131,12 @@ Kelime Labirenti için yedi standart belge oluşturuldu. Kaynak segmenti, orijin
 - **HTML CSS Öğrenme** (`6ad933f2-6930-83ed-bff1-f859aff1d352`, 21.10.2026): canlı önizleme aracı arayışı ve temel HTML/CSS öğrenme adımlarından oluşur. Bir editör/öğrenme ürünü geliştirme talebi değil, mevcut araçlarla öğrenme oturumudur; proje envanterine eklenmedi.
 - **Korku teması uygulama** (`6ae70e17-8834-83eb-bef1-fa3da9849f00`, 01.11.2026): dışa aktarımda yalnızca “Korku teması uygular mısın” kullanıcı mesajı vardır. Hedef uygulama, ekran, görsel ek veya devam bağlamı bu kaynak kaydında bulunmadığından herhangi bir projeye kesin atanmadı. Bu kayıt, Cinethos veya başka bir uygulamanın tema kararı olarak yorumlanmamalıdır.
 - Bu üç sohbetten yeni kanonik proje oluşturulmadı; mevcut proje kökleri ve sayımlar değiştirilmedi. Kaynak JSON'ları/transkriptleri GitHub'a eklenmedi.
+
+## 14. 30.12.2026 — Sonraki uygulama sohbetleri: ön sınıflandırma
+
+- `Kotlin Android Uygulaması` (`69a7aa20-681c-832f-903f-0591aa4f2972`): React tabanlı Literary OS / AI Yazar Stüdyosu taslağının Kotlin Android dosya yapısına dönüştürülmesi talebidir. Mevcut `Uygulama/ai-yazar-studyosu` ürün ailesiyle ilişkilidir; bağımsız yeni uygulama olarak sayılmamalıdır. ChatGPT kaynak indeksinde kimlik bazında mevcut olup olmadığı ayrıca doğrulanacaktır.
+- `Yapay Zeka Video Araçları` (`6791804f-4b6c-8011-b4c3-540f156f9893`): YouTube için film tanıtım Shorts videolarında kullanılacak AI araçları hakkında tavsiye isteğidir; bir yazılım ürünü geliştirme talebi değildir.
+- `Oyun fikri tasarımı` (`6ae3904a-1448-83eb-9d35-68e1e26aeb4d`): element birleştirme ve savaş mekaniği fikri, mevcut Element Savaş Oyunu projesiyle aynı ürün bağlamındadır. Kaynak indeksinde yinelenen sayım olup olmadığı ayrıca teyit edilecektir.
+- `triangle üçgen oyunu taslak` (`6af0c88e-10c8-83ed-885d-32ae4b9a1a23`): eşkenar üçgende içeri doğru paralel çizgi koordinatları üzerine teknik/matematiksel bir konuşmadır; `triangle-oyunu` ile konu bakımından ilişkilidir. Tek başına yeni proje veya kapsam genişlemesi kanıtı değildir.
+- `SEN Modüler Sistem Geliştirmesi` (`69ee7564-17e0-83eb-8e59-cbe2f246bc55`): Sirius Enterprise Nexus'un modüler kurumsal sistem mimarisini ele alır ve mevcut `sirius-enterprise-nexus` projesine aittir.
+- Bu turda kaynak denetimi ilerleme ve açık kontroller için `projeler/KAYNAK_DENETIM_ILERLEME_KAYDI.md` oluşturuldu. Kimlik bazında indeks doğrulamaları tamamlanmadan sohbet sayıları değiştirilmedi.
