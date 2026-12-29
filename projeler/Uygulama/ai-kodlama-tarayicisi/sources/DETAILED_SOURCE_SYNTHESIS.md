@@ -1,48 +1,51 @@
-# AI Kodlama Tarayıcısı — Ayrıntılı Kaynak Sentezi
+# AI Agent Browser Studio — Ayrıntılı Kaynak Sentezi
 
-## Ana kaynak
+## Doğrudan kaynak kapsamı
 
-- Platform: Gemini.
-- Kaynak dosyası: 2026-11-16_yapay-plan-tarayici.md.
-- Sohbet URL/ID: https://gemini.google.com/app/43af6e538a2d3bed.
-- Tarih: 2026-11-16 – 2026-11-18.
-- Toplam: **1 doğrudan sohbet / 4 mesaj**.
+Birleşik ürünün iki eski proje kaynağı vardır:
+- **AI Debate Hub:** 21.10.2026 tarihli 2 Gemini sohbeti / 5 mesaj.
+  - 2026-10-21_chatgpt-gemini-chrome.md — 4 mesaj.
+  - 2026-10-21_debate-adli-gemini.md — 1 mesaj.
+- **AI Kodlama Tarayıcısı:** 16–18.11.2026 tarihli 1 Gemini sohbeti / 4 mesaj.
+  - 2026-11-16_yapay-plan-tarayici.md — 4 mesaj.
+- **Toplam: 3 doğrudan Gemini sohbeti / 9 mesaj.**
 
-## Kullanıcı ihtiyacının ayrıntısı
+## Modül A — AI Debate
 
-Kullanıcı, ücretsiz web tabanlı AI hizmetlerini kendi oturumlarıyla ve API anahtarı kullanmadan kodlama yardımına bağlayan kişisel bir tarayıcı/masaüstü çalışma alanı istedi. Bunun içinde yerel proje dosyaları, kod editörü, AI yanıtlarından kod bloklarını yakalama ve seçili yerel dosyaya kontrollü uygulama fikri bulunur.
+Kullanıcı, özellikle ChatGPT ve Gemini gibi farklı AI sistemlerinin yanıtlarını karşılıklı aktararak tartışma/karşılaştırma deneyimi oluşturma fikrini ele aldı. Chrome ve AI web arayüzlerinin birlikte kullanımı konuşma bağlamının parçasıdır. İkinci kayıt AI Debate Hub adlı Gemini Canvas oluşturma kaydıdır.
 
-İkinci kullanıcı mesajı, basit bir AI panelinden çoklu ajan orkestrasyonuna geçişi açıkça tarif eder:
-- İlk ajan ham proje fikrinden plan üretir.
-- İkinci ajan plandaki eksik, hata ve geliştirmeleri bulur.
-- Üçüncü ajan planı daha ileri bir seviyeye taşır.
-- Adımlar manuel veya otomatik çalıştırılabilmelidir.
+Kaynaklar:
+- 2026-10-21_chatgpt-gemini-chrome.md — Gemini, 4 mesaj.
+- 2026-10-21_debate-adli-gemini.md — Gemini, 1 mesaj.
 
-Sonraki kullanıcı mesajları, tam uygulama planını Google AI Studio ile oluşturma ve üretilen planı iyileştirme üzerinedir.
+## Modül B — Coding Studio ve çoklu ajan iş akışı
 
-## Önerilen tasarım öğeleri
+Kullanıcı, ücretsiz web tabanlı AI hizmetlerini kendi oturumlarıyla ve API anahtarı kullanmadan kodlama yardımına bağlayan kişisel bir tarayıcı/masaüstü çalışma alanı istedi. Yerel proje dosyaları, kod editörü, AI yanıtlarından kod bloklarını yakalama ve seçili yerel dosyaya kontrollü uygulama fikri bulunur.
 
-Gemini'nin konuşmada sunduğu mimari öneriler:
-- Electron, Tauri veya Python + PySide6/PyQtWebEngine gibi masaüstü kabukları.
-- Kalıcı kullanıcı oturumları ve birden fazla AI web görünümü.
-- DOM gözlemcisiyle prompt gönderimi ve yanıtın tamamlandığını anlama.
-- Kod bloğu çıkarımı, diff ve kullanıcı onaylı dosya yazımı.
-- Üç rollü ajan hattı, manuel/otomatik mod, plan_v1/plan_v2/plan_final gibi sürümlü plan dosyaları.
-- Retry/timeout, hata toparlama ve platforma özgü selector dosyaları.
+Üç aşamalı ajan akışı:
+1. İlk ajan ham proje fikrinden plan üretir.
+2. İkinci ajan plandaki eksik, hata ve geliştirmeleri bulur.
+3. Üçüncü ajan planı ileri seviyeye taşır.
+4. Adımlar manuel veya otomatik çalıştırılabilir.
+5. Plan sürümleri (plan_v1, plan_v2, plan_final) saklanır; kod değişiklikleri kullanıcı onayıyla uygulanır.
 
-Bunlar konuşmada tartışılan asistan tavsiyeleridir; kullanıcının nihai teknoloji seçimi veya tamamlanmış kodu değildir.
+Ana kaynak: Gemini, 2026-11-16_yapay-plan-tarayici.md, 16–18.11.2026, 4 mesaj. Sohbet URL/ID: https://gemini.google.com/app/43af6e538a2d3bed.
 
-## Yakın fakat ayrı ürün
+## Birleşik ürün yorumu
 
-AI Debate Hub sohbeti, ChatGPT ve Gemini'nin kullanıcı adına birbirinin yanıtını aldığı bir tartışma konsolu ister. Buradaki proje kodlama planı ve yerel dosya uygulama aracıdır. İkisi oturum açılmış AI web sitelerini kullanma bakımından benzerdir; kullanıcı tarafından aynı uygulama olarak tanımlanmamıştır.
+İki fikir aynı ürün çatısı altında iki çalışma modu olarak yönetilir. Debate modu AI'lar arası eleştiri/yanıt döngüsünü sağlar; Coding Studio bu tür çoklu-AI etkileşimini proje planlama, kod inceleme ve yerel dosya değişikliklerine taşır. Ortak sağlayıcı/oturum katmanı ve modlar arası bağlam paylaşımı mantıklı bir birleşik ürün yönüdür; ancak bunların uygulama mimarisi henüz belirlenmemiştir.
 
-## İlişkili araştırma, ana sayıya dahil değil
+## Teknik öneriler — kullanıcı kararı değildir
 
-- 2026-10-03_ollama-github-alan.md — 1 Gemini mesajı; bilgisayarda az yer kaplayan yerel AI model/çalıştırıcı araştırması.
-- 2026-10-17_ucretsiz-ollama-openrouter.md — 2 Gemini mesajı; ücretsiz OpenRouter ve yerel kodlama AI aracı araştırması.
+Gemini'nin önerileri arasında Electron, Tauri veya Python + PySide6/PyQtWebEngine; kalıcı web oturumları; DOM gözlemcisi; Markdown çıkarımı; kod bloğu yakalama; diff ve kullanıcı onaylı dosya yazımı; retry/timeout ve platforma özel selector katmanı bulunur. Bunlar nihai teknoloji seçimi veya tamamlanmış özellik değildir.
 
-Bu kayıtlar ürünün doğrudan gereksinimlerini tanımlamaz ve bu sentezin ana sohbet sayısına dahil edilmez.
+## İlişkili keşif; doğrudan kaynak sayısına dahil değil
 
-## Açık noktalar
+- 2026-10-03_ollama-github-alan.md — 1 Gemini mesajı; yerel model/çalıştırma ortamı araştırması.
+- 2026-10-17_ucretsiz-ollama-openrouter.md — 2 Gemini mesajı; ücretsiz OpenRouter ve yerel kodlama AI araçları.
 
-Uygulamanın gerçek masaüstü kabuğu, model/sağlayıcı sayısı, web otomasyonu yöntemleri, ajan çıktısı formatı, güvenlik modeli ve test/dağıtım süreci belirlenmemiştir. AI Studio planı ve kodu kaynak dışa aktarımında yoktur.
+Bu iki kayıt alan araştırmasıdır; birleşik ürünün doğrudan gereksinim kaynağı sayılmaz.
+
+## Kanıt sınırı ve açık noktalar
+
+Gemini Canvas'ın güncel içeriği, AI Studio tarafından üretilen plan ve uygulama kaynak kodları mevcut dışa aktarımda yoktur. Çalışan entegrasyon, otomasyon kararlılığı, platform uyumluluğu, build, test ve dağıtım doğrulanmamıştır. Web otomasyonunun hizmet koşulları ve oturum güvenliği ayrıca incelenmelidir.
