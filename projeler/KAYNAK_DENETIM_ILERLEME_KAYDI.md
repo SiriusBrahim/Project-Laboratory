@@ -202,3 +202,25 @@ Bu turda, mevcut proje kaynak indeksleriyle karıştırılmaması gereken beş e
 - **Kanon sınırı:** Kullanıcı açıkça benimsemedikçe bu bilgiler roman kanonu, olay örgüsü kararı veya kesin evren kuralı değildir.
 - Diğer üç sohbet (Yoksulluk sınırı Aralık 2024, Rüya Yorumu Freud Perspektifi, İsim önerisi ve kelime oyunu) önceki sınıflandırmasında bırakıldı.
 - Ham JSON/ZIP/transkript GitHub'a yüklenmedi; yeni proje açılmadı ve 57 proje toplamı değiştirilmedi.
+
+### 2026-12-30 — Artık-küme denetimi: ilk 10 sohbet
+
+Önceki ID-kapsama karşılaştırmasında mevcut proje kaynak indeksleri ve ilerleme kaydında eşleşmesi bulunmayan ilk 10 sohbet, ham dışa aktarımın mesaj rolleri ve kullanıcı talepleri üzerinden sınıflandırıldı.
+
+| Sohbet | Conversation ID | Mesaj | Sınıflandırma / gerekçe |
+|---|---|---:|---|
+| Logo Tasarımı Konsepti | `67e38e27-d074-8011-825a-50f3d217643b` | 8 (4 kullanıcı, 4 asistan) | Sirius Brahim adı ve Sirius yıldızıyla kişisel logo konsepti. Tekil görsel/marka tasarım istemi; kalıcı ürün veya mevcut proje için açık bağlantı yok. |
+| Hayatta Kalma Planı | `67fc35fa-a224-8011-8a88-158e892ad7d8` | 2 (1 kullanıcı, 1 asistan) | Varsayımsal, süre baskılı para kazanma senaryosu. Tek seferlik düşünce/plan talebi; proje değil. |
+| Esprili Karikatür Fikri | `680b6114-b184-8011-9e21-c89bd4416028` | 3 (2 kullanıcı, 1 asistan) | Asistanın kendisini karikatür olarak çizme ve görsel istemi. Tekil görsel üretim etkileşimi. |
+| İnsanlık Amacı Felsefesi | `680bf40a-d838-8011-8180-8cb57e3191fd` | 2 (1 kullanıcı, 1 asistan) | İnsan varoluşunun felsefi/dini anlamına ilişkin tekil soru; yazarlık veya ürün geliştirme kararı yok. |
+| Kurgusal Karakter Betimlemesi | `6820d2b4-aa34-8011-a4b3-e9e70ec0b84a` | 2 (1 kullanıcı, 1 asistan) | Görseldeki kurgusal karakteri betimleme talebi. Bağımsız karakter/roman projesi kurulduğuna dair kanıt yok. |
+| Korku Karakteri Tasarımı | `6825c10c-3e84-8011-903f-c029b6b9313e` | 3 (3 kullanıcı, 0 asistan) | Korku filmi karakteri için tekil görsel tasarım ve görünüş düzeltmeleri. Mevcut “Kötü Karakter Tasarımı” projesindeki farklı kaynakla aynı karakter veya aynı eser olduğuna dair kanıt bulunmadığından oraya eklenmedi. |
+| Altın Rengi Kodu | `6826ed14-4178-8011-acf0-be621e771943` | 19 (10 kullanıcı, 9 asistan) | Altın/metal altın renk kodlarını belirleme ve ton varyasyonları. Tekil tasarım yardımı; bağımsız proje değil. |
+| Kalp Krizi İlk Yardım | `682bd616-bf74-8011-bfa5-ba94d7a1553a` | 2 (1 kullanıcı, 1 asistan) | Genel ilk yardım bilgi sorusu; proje kaynağı değil. |
+| Güneşe Bakınca Görülen İz | `682e56bf-6f0c-8011-94df-81acc64b307e` | 2 (1 kullanıcı, 1 asistan) | Parlak ışık sonrası görülen görsel iz hakkında tekil sağlık/bilgi sorusu; proje kaynağı değil. |
+| Ceket Motifi Görseli | `6830eee3-4624-8011-a753-0f3245950c1d` | 4 (3 kullanıcı, 1 asistan) | Referans görseldeki ceket motifini iki renkli çıkartma estetiğinde yeniden üretme talebi. Tekil görsel düzenleme; fiziksel ürün projesi değil. |
+
+- Bu 10 sohbetin hiçbirinde mevcut bir ürün/yazarlık projesine bağlayan açık kullanıcı kararı veya devam eden proje gereksinimi bulunmadı.
+- “Korku Karakteri Tasarımı”, benzer başlık taşıyan mevcut “Kötü Karakter Tasarımı” projesine yalnızca konu benzerliği nedeniyle eklenmedi.
+- Yeni proje açılmadı; mevcut proje sayısı ve kaynak indeksleri değiştirilmedi.
+- Ham sohbet JSON/ZIP/transkript GitHub'a yüklenmedi.
