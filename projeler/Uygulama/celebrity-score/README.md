@@ -25,3 +25,7 @@ Bu belgeler dört ham Markdown dosyasındaki konuşmaları özetler. Kod incelem
 - Kaynaklar: `sources/external_sources/` altında tutulur.
 - Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
 - Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+## Kaynak mutabakatı — 2026-12-29
+
+Telefon karşılaştırma fikri bu projenin kapsamından çıkarılmıştır; ayrı kanonik proje Uygulama/telefon-karsilastirma-uygulamasi altında tutulur. Celebrity Score / Public Pulse doğrudan kaynakları 2 Gemini + 1 ChatGPT olmak üzere 3 sohbettir. ChatGPT kaydı conversations-001.json içinde 6acbbb95-9b38-83eb-96d1-5cc33cb14d2e kimliğiyle doğrulandı (8 mesaj düğümü: 2 kullanıcı, 6 asistan). 2026-10-17 Gemini kaydı CineTrack'e ait ayrı pasajlar da içerir; CineTrack kapsamı Celebrity Score'a otomatik aktarılmaz. Ham sohbetler GitHub'a yüklenmemiştir. Bu ek, yukarıdaki eski telefon kapsamı ifadesini geçersiz kılar.
