@@ -1,10 +1,12 @@
-# AI Kodlama Tarayıcısı — Sonraki Adımlar
+# AI Agent Browser Studio — Sonraki Adımlar
 
-1. İlk sürümün platformunu ve kapsamını seç: gerçek masaüstü kabuğu mu, mevcut tarayıcıya eşlik eden yardımcı uygulama mı?
-2. Ajan/sağlayıcı eşlemesini kullanıcı tarafından yapılandırılabilir yap; sabit Gemini/Claude/ChatGPT sıralamasına bağlama.
-3. Plan sürümlerinin şemasını ve ajanlar arası aktarım sözleşmesini tanımla.
-4. Web AI yanıtının tamamlandığını güvenilir biçimde belirlemek için platforma özel selector/adapter katmanı tasarla; kırılabilir DOM bağımlılıklarını izole et.
-5. Yerel dosya erişiminde izinli proje kökü, diff önizlemesi, geri alma, atomik yazma ve yedekleme korumalarını tanımla.
-6. Manuel modun varsayılan olmasını değerlendir; otomatik mod için adım sınırı, durdurma, retry ve timeout ekle.
-7. Web hizmetlerinin kullanım koşulları, oturum gizliliği, hesap kısıtlamaları ve otomasyon engellerini hukuki/teknik risk olarak incele.
-8. AI Studio üretim planı veya üretilmiş kod bulunursa kaynaklara ekle; henüz mevcutmuş gibi varsayma.
+1. Birleşik ürünün kapsamını ve kullanıcı akışlarını tanımla: Debate modu, Coding Studio modu ve bu modların ortak oturum/bağlam kullanımı.
+2. İlk sürüm platformunu seç: masaüstü kabuğu mu, mevcut tarayıcıya eşlik eden yardımcı uygulama mı?
+3. AI sağlayıcı/oturum adaptörlerini yapılandırılabilir tasarla; sabit sağlayıcı sırasına bağlama.
+4. Debate oturumunda yanıt aktarımı, tur kontrolü, alıntı/kaynak bağlamı, kullanıcı müdahalesi ve konuşma kaydını tanımla.
+5. Coding Studio için Mimar → Denetçi → Başmühendis ajan sözleşmelerini ve plan sürümü şemasını belirle.
+6. Web AI yanıtının tamamlandığını güvenilir biçimde algılamak için platforma özel adapter katmanı tasarla; kırılabilir DOM bağımlılıklarını izole et.
+7. Yerel dosya erişiminde izinli proje kökü, diff önizlemesi, kullanıcı onayı, geri alma, atomik yazma ve yedekleme korumalarını tanımla.
+8. Manuel modu güvenli varsayılan olarak değerlendir; otomatik mod için adım sınırı, durdurma, retry ve timeout ekle.
+9. Web hizmetlerinin kullanım koşulları, oturum gizliliği, hesap kısıtlamaları ve otomasyon engellerini incele.
+10. Gemini Canvas'ın ve AI Studio planının güncel içerikleri veya üretilmiş kod bulunursa kaynaklara ekle; mevcutmuş gibi varsayma.
