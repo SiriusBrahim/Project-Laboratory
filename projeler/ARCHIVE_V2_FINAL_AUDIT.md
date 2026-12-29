@@ -25,7 +25,7 @@ Her proje klasöründe bulunması gereken yedi belge:
 - TIMELINE_VE_KARARLAR.md
 - sources/DETAILED_SOURCE_SYNTHESIS.md
 
-Bu turda açılan üç yeni klasörün tamamında bu yedi belge oluşturuldu. Tüm 59 proje için son recursive tree doğrulaması yapılmalıdır; bu denetim sürümü, dosya yazma işlemlerinden sonra yapılan doğrulama ile birlikte okunmalıdır.
+Bu turda açılan üç yeni klasörün tamamında bu yedi belge oluşturuldu. Tüm 61 proje için son recursive tree doğrulaması yapılmalıdır; bu denetim sürümü, dosya yazma işlemlerinden sonra yapılan doğrulama ile birlikte okunmalıdır.
 
 ## 3. Bu turdaki yüksek güvenli kaynak ayrıştırmaları
 
@@ -84,3 +84,17 @@ Bu güncelleme proje kök sayısını değiştirmez: Uygulama 34, Yazarlık 21, 
 - Genel keşif: 1 Şubat kişisel klon chatbotu (4 mesaj), 3 Ekim yerel model arayışı (1 mesaj), 17 Ekim OpenRouter/yerel kodlama aracı (2 mesaj) proje kökü oluşturmadan kaynak dışı olarak kaydedildi.
 
 Kanonik envanter güncellendi: **Uygulama 36, Yazarlık 21, Fiziksel 4; toplam 61 proje**.
+
+
+## 10. Son yapısal doğrulama — AI Writer sınır düzeltmesi sonrası
+
+- Dal: `archive_v2`.
+- Kanonik proje kökleri: Uygulama 36, Yazarlık 21, Fiziksel 4; toplam **61**.
+- Recursive tree tam döndü; kesilme yok.
+- Standart belge seti eksik proje kökü: **0 / 61**.
+- AI Yazar Stüdyosu doğrudan kaynak: 24 sohbet / 528 mesaj (Gemini 17/268; ChatGPT 7/260).
+- AI Debate Hub: 2 Gemini sohbeti / 5 mesaj.
+- Dilekçe Stüdyosu AI: 1 Gemini sohbeti / 5 mesaj.
+- AI Kodlama Tarayıcısı: 1 Gemini sohbeti / 4 mesaj; iki genel yerel model araştırması ilişkili fakat doğrudan olmayan bağlam olarak ayrı tutuldu.
+- Ham ZIP/JSON sohbet dışa aktarımları GitHub dalında: **0**.
+- Yeni iki kök için README, PROJECT_HISTORY, CURRENT_STATUS, DECISIONS, NEXT_STEPS, TIMELINE_VE_KARARLAR ve sources/DETAILED_SOURCE_SYNTHESIS belgeleri mevcut.
