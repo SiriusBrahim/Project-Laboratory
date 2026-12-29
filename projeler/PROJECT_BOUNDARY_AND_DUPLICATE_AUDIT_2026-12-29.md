@@ -95,3 +95,23 @@ Semantik inceleme kaynak sentezi, README, proje geçmişi, kaynak indeksleri ve 
 
 - Ayna Hikâyesi ve Tanrı ile Diyalog klasörleri 2025-06-04 tarihli aynı Tanrı/Yaratıcı diyaloğu sohbetini çapraz referanslar. Ayna Hikâyesi'nin 2026-03-09 tarihli kendi hikâye taslağı ayrı kaynaktır. Bu nedenle iki klasör bu aşamada silinmedi veya birleştirilmedi.
 - Sirius Atlantis / Sirius Antika içindeki astronomi ve uzay sohbetleri kullanıcı tarafından kurgu araştırma bağlamına bağlanmıştır; Bilimkurgu Evreni Geliştirme ile aynı eserin parçaları oldukları doğrulanmadı.
+
+
+## 16. Ham sohbetle doğrulanan kaynak sınırları ve birleştirmeler
+
+### PixelFang
+- 2026-02-16_android-this-private.md 87 mesajlık tek Gemini sohbetidir. İlk telefon bulmaca önerisi sorusunu hemen ardından mobil oyun pazar araştırması ve oyun geliştirme isteği izler; bu nedenle başlangıç sorusu aynı PixelFang köken sohbetinin keşif parçasıdır.
+- 2026-11-26_android-oyun-mevcut.md dosyasındaki CineBabylonTower bağlantısı aynı Gemini yanıtında PixelFang dışı ayrı 3D film afişi kulesi prototipi olarak ayrıştırılır. PixelFang denetimi yalnızca PixelFang-Snake-Maze içindir.
+
+### Son Kitap ve Sarı Romanı
+- 2026-02-12 ChatGPT "Distopik Kitap Arşivi" sohbeti 2087 yılında kitapların yasaklandığı Mira merkezli kısa öykü taslağıdır.
+- Önceki Yazarlık/son-kitap klasöründeki Sarı romanı ve Google Books kaynakları sari-romani-yayinlama olarak yeniden adlandırılmıştır; 3 Gemini sohbeti / 81 mesaj.
+- Son Kitap distopyası Yazarlık/son-kitap altında ayrı kök proje olarak tutulur; 1 ChatGPT sohbeti / 4 mesaj.
+- Son Kitap sohbetindeki sürdürülebilir enerji paragrafı anlatı dışı olabilecek kaynak anomalisi olarak işaretlenmiştir; kullanıcı onayı olmadan kanona alınmamıştır.
+
+### Ayna Hikâyesi ve Tanrı ile Diyalog
+- 2025-06-04 Tanrı ile Diyalog ve 2026-03-09 Ayna Hikâyesi sohbetleri aynı bulutlar üzerindeki dev ayna ve Tanrı/Yaratıcı karşılaşmasını kurar.
+- Tanrı ile Diyalog ayrı kök proje olmaktan çıkarıldı ve Ayna Hikâyesi altında birleştirildi. Önceki kök klasörün sekiz belgesi birlesik_kaynaklar/onceki-tanri-ile-diyalog altında tarihsel snapshot olarak eksiksiz saklanır.
+- Özgürlük ve Sorumluluk sohbeti tematik çapraz kaynak statüsündedir; aynı hikâyenin kesin sahnesi/kanonu olarak kabul edilmez.
+
+Yazarlık kök proje sayısı 21 olarak kalır: eski Tanrı ile Diyalog kökü birleştirilmiş, ayrı Son Kitap öyküsü açılmıştır; Sarı Romanı klasörünün adı değiştirilmiştir.

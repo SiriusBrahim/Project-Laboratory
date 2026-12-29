@@ -40,7 +40,7 @@ Bu turda açılan üç yeni klasörün tamamında bu yedi belge oluşturuldu. T�
 
 - AI Yazar Stüdyosu: 30 sohbet / 548 mesaj (Gemini 23, ChatGPT 7).
 - Cinethos: 32 sohbet (Gemini 22, ChatGPT 10).
-- PixelFang: 9 sohbet / 195 mesaj (Gemini 7, ChatGPT 2).
+- PixelFang: 9 sohbet / 195 mesaj (Gemini 7, ChatGPT 2). 2026-02-16 mobil bulmaca önerisi aynı 87 mesajlık geliştirme konuşmasının keşif başlangıcıdır; 2026-11-26 CineBabylonTower URL'si ayrı prototip bağlantısıdır ve PixelFang gereksinimi değildir.
 
 ## 5. İlişkili fakat ayrı tutulan iş akışları
 
@@ -49,9 +49,16 @@ Bu turda açılan üç yeni klasörün tamamında bu yedi belge oluşturuldu. T�
 - Sirius Enterprise Nexus ve Second Brain AI ayrı kaldı.
 - AI Yazar Stüdyosu, AI Whispers, Podcast ve YouTube Film Tanıtım Shorts farklı ürün/içerik türleri olarak korundu.
 - Kromatik Sudoku, Triangle / Üçgen Oyunu ve Mermer Ritim Oyunu ayrı kaldı.
-- Ayna Hikâyesi ile Tanrı ile Diyalog arasında ortak kaynak/tematik öncül ilişkisi vardır; eserlerin aynı olduğu kesinleştirilmedi.
+- Ayna Hikâyesi ile Tanrı ile Diyalog ham taslakları aynı bulutlar üzerindeki dev ayna ve Tanrı/Yaratıcı karşılaşmasını tarif eder. Tanrı ile Diyalog, Ayna Hikâyesi'nin erken çalışma adı/kurgusal sahne kaynağı olarak birleştirildi; eski belge seti Ayna altında tarihsel snapshot olarak korundu.
 - Sirius Atlantis / Sirius Antika içindeki uzay/astronomi kaynaklarının Bilimkurgu Evreni Geliştirme ile tema yakınlığı, aynı eser olduklarını kanıtlamaz.
 
 ## 6. Ham veri ve denetim sınırı
 
 Ham sohbet Markdown transkriptleri, ZIP dışa aktarımları ve conversations-000/001 JSON dosyaları branch'e yüklenmedi. Dosya adı, conversation ID, kaynak indeksi veya özet tam ham transkript değildir. Bu çalışma doküman ve proje sınırı denetimidir; kod, build, canlı servis, lisans, güvenlik veya fiziksel prototip doğrulaması değildir.
+
+## 7. Ham sohbetle doğrulanan son kaynak sınırları
+
+- PixelFang 2026-02-16 sohbetindeki telefon bulmaca sorusu, aynı 87 mesajlık konuşmanın mobil oyun pazarını keşfetme başlangıcıdır; bağımsız uygulama değildir.
+- PixelFang 2026-11-26 denetim istemindeki CineBabylonTower bağlantısı, aynı kaynak yanıtında ayrı 3D prototip olarak tanımlanmıştır; PixelFang incelemesinin kapsamı yalnızca PixelFang'dır.
+- 2026-02-12 Son Kitap sohbeti, 2087 distopyası/Mira öyküsüdür; Sarı romanı ve Google Books yayınlama kayıtlarından ayrıdır.
+- 2025 Tanrı ile Diyalog ve 2026 Ayna Hikâyesi kaynakları aynı bulut/ayna/Tanrı karşılaşmasının erken ve sonraki taslaklarıdır; tek Ayna kök projesinde birleştirilmiştir.

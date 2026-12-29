@@ -29,9 +29,10 @@ Kaynaklar: `conversations-000.json` (100) ve `conversations-001.json` (73), topl
 - **Fiziksel Tetris Tasarımı** — `Uygulama/fiziksel-tetris`
 - Gölge Han — `Yazarlık/golge-han`
 - Yankı Odası — `Yazarlık/yanki-odasi`
-- Son Kitap — `Yazarlık/son-kitap`
-- Tanrı ile Diyalog — `Yazarlık/tanri-ile-diyalog`
-- Ayna Hikâyesi — `Yazarlık/ayna-hikayesi`
+- Son Kitap — `Yazarlık/son-kitap` (2026-02-12, 2087 distopik kısa öykü; 1 sohbet / 4 mesaj)
+- Sarı Romanı / Google Books — `Yazarlık/sari-romani-yayinlama` (eski `Yazarlık/son-kitap` klasörü; 3 Gemini sohbeti / 81 mesaj)
+- Tanrı ile Diyalog — `Yazarlık/ayna-hikayesi` (Ayna Hikâyesi'nin 2025 erken sahne taslağı/çalışma adı; eski belge seti nested tarihsel snapshot'ta korunur)
+- Ayna Hikâyesi — `Yazarlık/ayna-hikayesi` (Tanrı ile Diyalog ile tek kanonik kök proje)
 - Men Rabbüke — `Yazarlık/men-rabbuke`
 - Sirius Atlantis / Sirius Antika — `Yazarlık/sirius-atlantis-antika`
 - Bir Günlüğüne İnsan Olsaydın? — `Yazarlık/bir-gunlugune-insan-olsaydin`
@@ -300,3 +301,10 @@ Bu yedili grubun dört KPSS sohbeti kullanıcı talebiyle kaldırılan proje ola
 
 ## 2026-12-24 — Kullanıcı talebiyle kaldırılan proje kaydı
 - **KPSS Tercih Analizi ve Excel Otomasyonu** klasörü kullanıcı talebiyle arşivden kaldırılmıştır. Dört kaynak sohbet proje envanterinde aktif klasör eşleşmesi sayılmaz; ham dışa aktarım JSON'larında korunur. Ayrıntılı kaynak kimlikleri ve silme denetim izi merkezi kaynak manifestindedir.
+
+
+## 29.12.2026 — Kanonik klasör adı ve birleştirme güncellemesi
+
+- `Son Kitap` adı artık yalnızca 2087 distopik kısa öykü için kullanılır; kaynak conversation ID `698db6ea-fd74-8332-84a9-98a7498a36a7`.
+- Sarı romanı/Google Books kayıtları eski `son-kitap` klasöründen `sari-romani-yayinlama` yoluna alındı.
+- `Tanrı ile Diyalog` ve `Ayna Hikâyesi` iki ayrı kök proje değildir. İlk konuşma, aynı bulut/ayna/Tanrı sahnesinin erken kaynak taslağıdır; kanonik kök `ayna-hikayesi` olur.

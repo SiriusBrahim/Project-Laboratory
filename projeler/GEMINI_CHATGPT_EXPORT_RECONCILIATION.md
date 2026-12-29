@@ -67,3 +67,14 @@ Ham sohbet Markdown, ZIP, `conversations-000.json`, `conversations-001.json` ve 
 - 13 Bulut zaman çizelgesindeki 2026-03-20 Sonsuz Merdiven düşünce deneyi kaydı çıkarıldı.
 
 Güncel kanonik envanter: 34 Uygulama, 21 Yazarlık, 4 Fiziksel; toplam 59 proje. Ham sohbet transkriptleri depoya eklenmedi.
+
+## 29.12.2026 — Ham transkriptle doğrulanan üçüncü sınır düzeltmesi
+
+- `2026-02-12 Distopik Kitap Arşivi` (`698db6ea-fd74-8332-84a9-98a7498a36a7`, 4 mesaj) 2087 yılında kitapların yasaklandığı Mira merkezli kısa öykü **Son Kitap**'tır. Yeni kanonik klasör: `Yazarlık/son-kitap`.
+- Önceki `Yazarlık/son-kitap` klasöründeki Sarı romanı/Google Books kaynakları `Yazarlık/sari-romani-yayinlama` olarak yeniden adlandırıldı. Bu klasörde 3 Gemini sohbeti / 81 mesaj bulunur.
+- `Tanrı ile Diyalog` (`68402186-f284-8011-aab6-d8b01ba1e20c`) ve `Ayna Hikayesi` (`69ae3b41-2f38-832b-b72a-3b69b57fcb75`) aynı bulutlar üzerindeki ayna/Tanrı karşılaşmasını kurar. Tanrı ile Diyalog erken çalışma adı/ilk diyalog taslağı olarak kanonik `Yazarlık/ayna-hikayesi` köküne birleştirildi; eski belge seti nested tarihsel snapshot'ta saklandı. Özgürlük ve Sorumluluk tematik çapraz kaynak statüsündedir.
+- PixelFang'ın 2026-02-16 tarihli ilk telefon bulmaca sorusu aynı 87 mesajlık mobil oyun geliştirme sohbetinin keşif başlangıcıdır; ayrı proje değildir.
+- PixelFang 2026-11-26 denetim isteminde geçen CineBabylonTower URL'si ayrı 3D prototip bağlantısıdır; PixelFang'ın parçası değildir.
+- Son Kitap taslağındaki sürdürülebilir enerji paragrafı kullanıcı tarafından öykü kanonu olarak onaylanmamıştır; açık kaynak anomalisi olarak kaydedilir.
+
+Kanonik sayım: 34 Uygulama, 21 Yazarlık, 4 Fiziksel; toplam 59 kök proje.

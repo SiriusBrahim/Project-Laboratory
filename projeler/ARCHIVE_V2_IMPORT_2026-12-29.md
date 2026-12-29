@@ -584,3 +584,11 @@ Mevcut depoda ZIP'te bulunmayan ek dosyalar silinmedi. Var olan projelerde yaln�
 - Sonsuz Merdiven düşünce deneyi 13 Bulut zaman çizelgesinden çıkarıldı ve kendi projesinde tutuldu.
 
 Güncel kanonik sayım: 34 Uygulama, 21 Yazarlık, 4 Fiziksel; toplam 59 proje. Ham sohbet transkriptleri bu commit'e eklenmedi.
+
+## 29.12.2026 — Ham sohbet doğrulamasıyla son yazarlık/PixelFang normalizasyonu
+
+- Önceki Yazarlık/son-kitap klasörü `sari-romani-yayinlama` olarak yeniden adlandırıldı; burada 3 Gemini sohbeti / 81 mesaj (Sarı romanı ve Google Books) bulunur.
+- 2026-02-12 tarihli 2087 distopyası Son Kitap, ayrı Yazarlık/son-kitap kök projesi olarak oluşturuldu (1 ChatGPT sohbeti / 4 mesaj).
+- Tanrı ile Diyalog kök proje belgeleri Ayna Hikâyesi altında birleştirildi; eski 8 belge birlesik_kaynaklar/onceki-tanri-ile-diyalog yolunda korundu.
+- PixelFang kaynak sentezindeki telefon bulmaca önerisinin aynı 87 mesajlık başlangıç sohbetinin keşif aşaması olduğu; CineBabylonTower bağlantısının ayrı bir 3D prototipe ait olduğu ham kaynaktan doğrulandı.
+- Yazarlıkta bir kök proje birleştirildi, bir ayrı öykü projesi açıldı. Son kök sayısı değişmedi: Yazarlık 21, toplam 59.
