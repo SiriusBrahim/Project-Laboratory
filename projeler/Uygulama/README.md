@@ -2,11 +2,12 @@
 
 Uygulama ve oyun projeleri bu klasörde tutulur. Her proje kendi alt klasöründedir.
 
-**Kanonik proje sayısı: 34**
+**Kanonik proje sayısı: 36**
 
 ## Projeler
 - [adim-odullu-uygulama](./adim-odullu-uygulama/)
 - [ai-debate-hub](./ai-debate-hub/)
+- [ai-kodlama-tarayicisi](./ai-kodlama-tarayicisi/)
 - [ai-yazar-studyosu](./ai-yazar-studyosu/)
 - [algoritmik-ticaret-arastirma](./algoritmik-ticaret-arastirma/)
 - [android-icon-pack](./android-icon-pack/)
@@ -15,6 +16,7 @@ Uygulama ve oyun projeleri bu klasörde tutulur. Her proje kendi alt klasöründ
 - [at-yarisi-analiz](./at-yarisi-analiz/)
 - [celebrity-score](./celebrity-score/)
 - [cinethos](./cinethos/)
+- [dilekce-studyosu-ai](./dilekce-studyosu-ai/)
 - [element-savas-oyunu](./element-savas-oyunu/)
 - [ilham-uygulamasi](./ilham-uygulamasi/)
 - [iz-game](./iz-game/)
