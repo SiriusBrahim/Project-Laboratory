@@ -3,16 +3,21 @@
 Bu indeks doğrudan ilgili sohbetleri ve yalnızca bağlam sağlayan ortak sohbetleri ayırır. UUID'ler, yüklenen ChatGPT dışa aktarımındaki conversation_id alanlarıdır.
 
 ## Doğrudan proje sohbetleri
-- 2025-10-30 — Uygulama geliştirme sıralaması — 69039e07-5184-8328-9df0-1e1bd50c9e7b (CineTrack'in ilk temel gereksinimlerini tanımlar).
-- 2026-10-25 — Kişisel öneri algoritması (1) — 6ade57be-da4c-83eb-99f5-dd10e90b2b9c
-- 2026-10-27 — Kişisel öneri algoritması (2) — 6ae0b333-0528-83ed-b2b5-6947389f60d4
-- 2026-11-01 — Zevk Profili Tasarımı — 6ae74246-51e0-83eb-8152-7011ee5ad3b7
-- 2026-11-04 — Görsel Tasarım İyileştirme — 6aebbcd5-2efc-83eb-a759-1a7bc6bd0793
-- 2026-11-08 — Uygulama İnceleme Raporu — 6af0cf5c-761c-83ed-81be-864273a00453
-- 2026-11-14 — Proje Denetimi — 6af82eef-62f4-83ed-a17b-5034e9580eb0
-- 2026-12-14 — Android_Native (2) — 6b1fc683-3690-83eb-8944-cf47994a9068
-- 2026-12-15 — Tasarım Önerileri (2) — 6b217b34-ac50-83eb-b3da-99021917d44d
-- 2026-12-21 — Dalları Birleştirme — 6b2934cd-f50c-83ed-bbea-28b850c74138
+
+Dışa aktarım JSON'unda kimlik bazında doğrulanan mesaj kaydı sayıları aşağıda verilmiştir. Mapping düğümü sayısı, mesaj kaydı sayısından bir fazla olabilir.
+
+- 2025-10-30 — Uygulama geliştirme sıralaması — 69039e07-5184-8328-9df0-1e1bd50c9e7b (CineTrack'in ilk temel gereksinimlerini tanımlar). — 2 mesaj
+- 2026-10-25 — Kişisel öneri algoritması (1) — 6ade57be-da4c-83eb-99f5-dd10e90b2b9c — 40 mesaj
+- 2026-10-27 — Kişisel öneri algoritması (2) — 6ae0b333-0528-83ed-b2b5-6947389f60d4 — 68 mesaj
+- 2026-11-01 — Zevk Profili Tasarımı — 6ae74246-51e0-83eb-8152-7011ee5ad3b7 — 45 mesaj
+- 2026-11-04 — Görsel Tasarım İyileştirme — 6aebbcd5-2efc-83eb-a759-1a7bc6bd0793 — 12 mesaj
+- 2026-11-08 — Uygulama İnceleme Raporu — 6af0cf5c-761c-83ed-81be-864273a00453 — 30 mesaj
+- 2026-11-14 — Proje Denetimi — 6af82eef-62f4-83ed-a17b-5034e9580eb0 — 51 mesaj
+- 2026-12-14 — Android_Native (2) — 6b1fc683-3690-83eb-8944-cf47994a9068 — 97 mesaj
+- 2026-12-15 — Tasarım Önerileri (2) — 6b217b34-ac50-83eb-b3da-99021917d44d — 7 mesaj
+- 2026-12-21 — Dalları Birleştirme — 6b2934cd-f50c-83ed-bbea-28b850c74138 — 9 mesaj
+
+**Doğrudan ChatGPT kaynak toplamı: 10 sohbet / 361 mesaj.**
 
 ## Ortak/çapraz bağlam
 - 2026-12-21 — Otomasyonları Hatırlama — 6b298c02-3c00-83eb-a975-b456cc00063a (merkezi Project-Laboratory envanterine sohbetleri taşıma ve ChatGPT Projeler alanı ile GitHub klasörlerini ayırt etme üzerine genel arşiv/otomasyon sohbeti; Cinethos ürün kaynağı değildir.)
