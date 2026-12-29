@@ -1,18 +1,18 @@
 # Sirius Atlantis / Sirius Antika — Mevcut Durum
 
+**Aşama:** Kullanıcı yönlendirmeli erken roman serisi fikri ve referans/araştırma arşivi.
+
+## Kaynak sayımı
+
+- Toplam: **8 sohbet / 45 mesaj** (Gemini 1 sohbet / 5 mesaj; ChatGPT 7 sohbet / 40 mesaj).
+- 20.03.2026 tarihli “Geleceğin Medeniyet Senaryoları” kaydı, aynı gün Gemini'de sorulan iki medeniyetli gelecek sorusunun paralel ChatGPT kaydı olduğu için bu klasörden çıkarılmıştır.
+
 ## Ham sohbetlerden doğrulananlar
 
-- Kullanıcının birbirine bağlı fakat ayrı Sirius Atlantis / Sirius Antika roman adları etrafındaki fikri ile kullanıcı tarafından bu kurguya bağlanan astronomy/space-themed source chats. The chats are idea/reference material, not established science or story canon.
-- Kaynak toplamı: Gemini 1, ChatGPT 8; 9 sohbet / 47 mesaj.
+- Kullanıcı, Sirius Atlantis ve Sirius Antika adlarını birbirine bağlı ancak farklı sürümler/soylar gibi ele almayı ve isimlerden yola çıkarak bir roman serisi geliştirmeyi önerdi.
+- Uzay/astronomi, yıldızlararası yolculuk, Enok Kitabı ve komplo teorisi sohbetleri bu klasörde referans/araştırma malzemesi olarak bulunur.
+- Bu sohbetlerdeki bilimsel açıklamalar, spekülasyonlar veya asistan önerileri otomatik olarak roman kanonu değildir.
 
-## Belirtilmemiş / açık sorular
+## Doğrulanmayanlar
 
-- Hangi fikirlerin nihai eser/proje kapsamına gireceği yalnızca ham sohbetlerden kesinleşmiyor.
-- Asistan önerileri kullanıcı tarafından açıkça benimsenmedikçe karar değildir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Romanın kesin olay örgüsü, karakterleri, zaman çizgisi, bilimsel/mitolojik unsurların hangi ölçüde kullanılacağı ve serinin kitap yapısı tamamlanmış değildir. Bitmiş roman veya doğrulanmış bilimsel kurgu dosyası yoktur.

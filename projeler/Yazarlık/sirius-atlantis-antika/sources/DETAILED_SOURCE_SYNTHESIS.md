@@ -2,34 +2,36 @@
 
 ## Kaynak kapsamı
 
-- Ham kaynaklar: 9 sohbet / 47 mesaj (Gemini 1, ChatGPT 8).
-- Her ham sohbet dosyası olduğu gibi `ham_sohbetler/` altında saklanır.
+- Toplam: **8 sohbet / 45 mesaj**.
+- Gemini: 1 sohbet / 5 mesaj.
+- ChatGPT: 7 sohbet / 40 mesaj.
 
-## Kaynak listesi ve kapsam
+## 1. Açık yaratıcı çekirdek — 2026-07-01
 
-- 2024-06-25 [ChatGPT] `chatgpt_2024-06-25_gezegen-x-nin-varl-g-belirsiz.md` — 2 mesaj — Gezegen X’in varlığı hakkında kısa soru.
-- 2024-09-09 [ChatGPT] `chatgpt_2024-09-09_dyson-kuresi-nedir.md` — 8 mesaj — Dyson küresi ve Dyson balonları hakkında açıklama ve görselleştirme isteği.
-- 2025-06-21 [ChatGPT] `chatgpt_2025-06-21_en-yak-n-y-ld-zlar.md` — 8 mesaj — En yakın yıldızlar ve Proxima Centauri’nin görünür hareketi hakkında soru-cevap.
-- 2026-01-22 [ChatGPT] `chatgpt_2026-01-22_samanyolu-dalgalanmas-ve-uranus.md` — 2 mesaj — Samanyolu diskinin dalgalı yapısı ve Uranüs’ün halkalarıyla olası ilişki hakkında bilimsel soru.
-- 2026-02-28 [ChatGPT] `chatgpt_2026-02-28_y-ld-zlararas-seyahat-ve-erisim.md` — 8 mesaj — Yıldızlararası seyahate erişim, kriyojenik yolculuk ve olası keşif görevleri üzerine varsayımsal tartışma.
-- 2026-03-20 [ChatGPT] `chatgpt_2026-03-20_gelecegin-medeniyet-senaryolar.md` — 2 mesaj — İleri teknolojiye ulaşmış ve gerilemiş gelecek medeniyet senaryolarını karşılaştıran düşünce sorusu.
-- 2026-03-26 [Gemini] `2026-03-26_enok-tufan-kitabi.md` — 5 mesaj — Enok Kitabı’nın konusu hakkında bilgi sorusu; roman kurgusu için doğrulanmış karar değildir.
-- 2026-05-29 [ChatGPT] `chatgpt_2026-05-29_komplo-teorisi.md` — 8 mesaj — Kullanıcı yeni, çağdaş bir komplo kuramı fikri ve başka yapay zekâların ekli yanıtlarının değerlendirmesini istedi; ek dosya arşivde yok.
-- 2026-07-01 [ChatGPT] `chatgpt_2026-07-01_sirius-atlantis-antika-roman.md` — 4 mesaj — Sirius Atlantis ve Sirius Antika adlarını bağlantılı ama ayrı sürümler/soylar olarak ele alan roman serisi fikri konuşuldu.
+ChatGPT sohbetinde kullanıcı, Sirius Atlantis ve Sirius Antika adlarını birbirine bağlı fakat farklı modeller/sürümler/soylar gibi tasavvur etmeyi önerdi. Ardından, isimlerden yola çıkarak roman serisi geliştirme fikrini kabul etti. Bu, kaynaklarda doğrulanan esas yazarlık başlangıcıdır.
 
-## Sınırlar
+## 2. Uzay ve astronomi araştırma kayıtları
 
-Bu sentez sohbet başlıkları ve ilk kullanıcı taleplerinden çıkarılmıştır. Sohbetlerdeki ekler dışa aktarımda yoksa ek içeriği hakkında çıkarım yapılmamıştır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+- 2024-06-25 — Gezegen X'nin varlığı belirsiz (ChatGPT, 2 mesaj).
+- 2024-09-09 — Dyson Küresi Nedir (ChatGPT, 8 mesaj).
+- 2025-06-21 — En yakın yıldızlar (ChatGPT, 8 mesaj).
+- 2026-01-22 — Samanyolu Dalgalanması ve Uranüs (ChatGPT, 2 mesaj).
+- 2026-02-28 — Yıldızlararası Seyahat ve Erişim (ChatGPT, 8 mesaj).
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+Bu sohbetler fikir ve referans malzemesidir; bilimsel açıklamalar bağımsız olarak doğrulanmış sayılmaz ve roman kanonuna otomatik aktarılmaz.
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## 3. Diğer referans kayıtları
 
-## Güncel Harici Kaynak Durumu
+- 2026-03-26 — Enok Tufan Kitabı (Gemini, 5 mesaj): genel bilgi sohbeti; kullanıcı tarafından kesin kurgu kararı olarak kabul edilmemiştir.
+- 2026-05-29 — KOMPLO TEORİSİ (ChatGPT, 8 mesaj): yeni/çağdaş komplo kuramı fikri ve başka yapay zekâ yanıtlarının değerlendirilmesi; ek dosyanın içeriği bu sentezde varsayılmamıştır.
 
-- Doğrulanmış harici kaynak sayısı: 0.
-- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
-- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.
+## 4. Kaynak atama düzeltmesi
+
+2026-03-20 tarihli ChatGPT “Geleceğin Medeniyet Senaryoları” kaydı (`69bd0c84-f270-8330-aaa2-976bbb4fa471`) buradan çıkarılmıştır. Bu sohbetteki kullanıcı sorusu, aynı gün 08:44 UTC'de Gemini'de sorulan teknolojik açıdan gelişmiş ve gerilemiş toplumlar sorusunun neredeyse aynısıdır; doğru kanonik kaynak projesi `Yazarlık/bilimkurgu-evreni-gelistirme` olarak belirlenmiştir.
+
+## 5. Kanıt ve karar sınırı
+
+- Aynı arşiv klasöründe bulunmak, her araştırma sohbetinin roman kanonu olduğu anlamına gelmez.
+- 01.07.2026 tarihli isimlerden hareketle seri geliştirme fikri kullanıcı tarafından açıkça ifade edilmiştir.
+- Asistanın ürettiği dünya, olay örgüsü, tarihsel/mitolojik bağlantılar veya bilimsel varsayımlar kullanıcı tarafından benimsenmedikçe karar değildir.
+- Kaynak toplamı 8 sohbet / 45 mesajdır (Gemini 1/5; ChatGPT 7/40).
