@@ -52,7 +52,16 @@ Aşağıdaki UUID değerleri dışa aktarımdaki `conversation_id` alanlarıdır
 ### Men Rabbüke
 - 2026-03-14 — Men Rabbüke Kısa Film — `69b57ee9-a494-832e-b52b-c5187d8c09ea`
 
+### Bilimkurgu Evreni Geliştirme
+- 2026-03-20 — Geleceğin Medeniyet Senaryoları — `69bd0c84-f270-8330-aaa2-976bbb4fa471` — 2 mesaj; aynı gün Gemini'deki teknolojik olarak ayrışmış medeniyetler sorusunun paralel kaydı.
+
 ### Sirius Atlantis / Sirius Antika
+- 2024-06-25 — Gezegen X'nin varlığı belirsiz — `fa4793a1-206c-4c9b-a6fd-f4727d465059`
+- 2024-09-09 — Dyson Küresi Nedir — `66df74c0-349c-8011-a8eb-1481bf0cde1f`
+- 2025-06-21 — En yakın yıldızlar — `6856784d-4884-8011-bce1-dc862a539b89`
+- 2026-01-22 — Samanyolu Dalgalanması ve Uranüs — `6971f752-5e80-8331-ad7b-7312fa152b61`
+- 2026-02-28 — Yıldızlararası Seyahat ve Erişim — `69a2990e-4094-832d-bef3-6cfcf5c0554d`
+- 2026-05-29 — KOMPLO TEORİSİ — `6a19877b-c7ec-83eb-b31e-c458c659e73d`
 - 2026-07-01 — Sirius Atlantis Antika Roman — `6a445af3-0fb8-83eb-9de0-0ac0b94da1c7`
 
 ### Bir Günlüğüne İnsan Olsaydın?
@@ -559,3 +568,9 @@ Bu denetim turunda, yalnızca `archive_v2` dalında aşağıdaki doğrulanmış 
 - Bir Günlüğüne İnsan Olsaydın? projesinin ikinci kaynak sohbeti (`6af8c0a8-41a0-83ed-be00-4d74c2d47d32`) ayrıca incelendi; diyalog biçimi, D. Ada / A. Turing çalışma isimleri ve finaldeki kimlik ters köşesi ayrıntılı senteze işlendi. İsim açılımları son metinde kesinleştirilecek çalışma önerisi olarak işaretlendi. Yankı Odası'ndaki 2026-03-18 çapraz editoryal sohbetin aynı esere aitliği kesin kabul edilmedi.
 
 PDF ve görsel biçimindeki kaynak eklerin Library'de bulunması GitHub'a yüklendikleri anlamına gelmez. Kromatik Sudoku final PDF/rehber görseli, Pixelfang teknik PDF/tema görselleri, Gölge Han PDF snapshot'ı ve diğer erişilebilir ikili medya dosyaları bu düzeltme turunda GitHub'a binary olarak aktarılmadı; ilgili kaynak indekslerinde Library/pending durumu korunur.
+
+
+## 2026-12-29 — Kaynak sınırı düzeltmesi
+
+- `69bd0c84-f270-8330-aaa2-976bbb4fa471` (“Geleceğin Medeniyet Senaryoları”) aynı gün Gemini'de açılan `2026-03-20_teknoloji-gelismis-medeniyet.md` sorusunun paralel ChatGPT kaydıdır. Kaynak bu nedenle `Yazarlık/bilimkurgu-evreni-gelistirme` altına eşlendi.
+- Sirius Atlantis / Sirius Antika için kalan yedi ChatGPT UUID'si yukarıda eksiksiz listelenmiştir.
