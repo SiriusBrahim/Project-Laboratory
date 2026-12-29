@@ -39,3 +39,9 @@ Bu dosya yalnızca `ham_sohbetler/` altındaki Gemini ve ChatGPT ham sohbet meti
 - Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
 - Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
 - Bu proje için doğrulanmış dış kaynak dosyası bulunmadı.
+
+## 2026-12-29 — Kaynak sınırı düzeltmesi
+
+- Bu çizelgedeki 10.08.2026 telefon karşılaştırma satırı Celebrity Score kronolojisine ait değildir; ayrı Uygulama/telefon-karsilastirma-uygulamasi projesine taşınmış kabul edilmelidir.
+- Celebrity Score'un doğrudan kaynak kümesi 11.10 Gemini, 17.10 Gemini ve 11.10 ChatGPT kayıtlarından oluşur. ChatGPT conversation ID 6acbbb95-9b38-83eb-96d1-5cc33cb14d2e, conversations-001.json içinde 8 mesaj düğümüyle doğrulandı.
+- 17.10 Gemini transkriptinde CineTrack konuları da yer aldığından, bu satırın tüm içeriği Celebrity Score'a mal edilmemelidir.
