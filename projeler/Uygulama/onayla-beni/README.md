@@ -1,20 +1,13 @@
-# Yürüyüş Ödülü ve OnaylaBeni Fikirleri
+# Onayla Beni / ApproveMe
 
-Klasörde iki ayrı fikir var: Temmuzda yürüdükçe ödül veren sürdürülebilir model; Ekimde ücretli, kişiselleştirilmiş onay uygulaması. Ham kayıtlar bunları tek ürün saymıyor.
+Bu klasör yalnızca 12.10.2026 tarihli kişiselleştirilmiş onay uygulaması fikrini içerir.
 
 ## Kapsam
-Bu notlar ham konuşmalara dayanır. Öneriler karar sayılmaz; kod, test ve canlı sistem durumu bağımsız olarak doğrulanmamıştır.
+- Kullanıcıya yönelik ücretli/kişiselleştirilmiş onay hizmeti fikri.
+- Gemini ve ChatGPT kaynakları: 2 sohbet (Gemini 1, ChatGPT 1).
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+## Proje sınırı düzeltmesi
+15.07.2026 tarihli `2026-07-15_puan-sistemin-sadece.md` yürüyüş/adım karşılığında ödül fikridir. Bu kayıt bu klasörden ayrılmış ve tek kanonik proje olan [Adım Ödüllü Uygulama](../adim-odullu-uygulama/README.md) altına eşlenmiştir. Yürüyüş Ödülü / Adım Ödüllü Uygulama, ApproveMe'nin özelliği veya alt ürünü değildir.
 
-- Ham sohbet kaynakları: Gemini `2`, ChatGPT `1`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Kanıt sınırı
+Öneriler karar sayılmaz; kod, test ve canlı sistem durumu bağımsız olarak doğrulanmamıştır.
