@@ -1,23 +1,34 @@
-# OnaylaBeni / ApproveMe ve Yürüyüş Ödülü Fikri — Mevcut Durum
+# Onayla Beni / ApproveMe — Mevcut Durum
 
-Bu klasörde iki ayrı ürün fikri bulunur; tek ürün veya tek gelir modeli olarak birleştirilmemelidir.
+## Ürün kapsamı
 
-## 1. Yürüyüş ödülü fikri
-15.07.2026 tarihli Gemini sohbetinde kullanıcı yürüyüşe dayalı ödül/gelir fikrini sordu. Sohbetin mevcut kaynak kaydında ayrıntılı, seçilmiş bir ürün şartnamesi veya uygulama kodu kanıtı yoktur.
+Bu klasör yalnızca 12.10.2026 tarihli kişiselleştirilmiş onay/sertifika uygulaması fikrini içerir. Yürüyüşe dayalı ödül fikri bu projeye ait değildir; ayrı kanonik klasör `Uygulama/adim-odullu-uygulama/` altında tutulur.
 
-## 2. ApproveMe / OnaylaBeni
-12.10.2026 tarihli Gemini ve ChatGPT konuşmalarında kullanıcı; gündelik olayları, kararları veya başarıları anlatarak kişiselleştirilmiş mizahi/resmî/övgülü onay ve sertifika alacağı bir uygulama fikrini sundu. Kullanıcı, her onay için küçük ücretli işlem modelini belirtti ve koddan önce yapının detaylandırılmasını istedi.
+## Doğrulanan kaynaklar
 
-Kullanıcının açıkça tarif ettiği girdi ve modlar:
-- Metin veya sesli anlatım.
-- Resmî mahkeme modu.
+- Gemini: 1 sohbet — `2026-10-12_onay-kullanici-kullanicinin.md`.
+- ChatGPT: 1 sohbet — `chatgpt_2026-10-12_onayla-beni-uygulama.md`, Conversation ID `6accbd9c-05f8-83eb-871e-32f30a16454d`.
+- ChatGPT dışa aktarımında 12 mesaj kaydı (1 kullanıcı, 11 asistan) ve 13 mapping düğümü bulunur.
+- Toplam doğrudan kaynak: 2 sohbet (Gemini 1, ChatGPT 1).
+
+## Kullanıcının açıkça tarif ettiği ürün
+
+Kullanıcı gündelik olaylarını, aldığı kararları veya başardığı şeyleri metin ya da sesle anlatır; uygulama bu anlatıma göre kişiselleştirilmiş onay ve sertifika üretir.
+
+Tarif edilen onay modları:
+- Resmî Mahkeme modu.
 - Övgü modu.
-- Mizahi/sarkastik mod.
-- Sesli/alkışlı VIP modu.
+- Mizahi/Sarkastik mod.
+- Sesli ve alkışlı VIP modu.
 
-Bu aşamada bunlar fikir ve kullanıcı talebidir; ödeme altyapısı, fiyatlandırma, üretim kalitesi, uygulama kodu ve kullanıcı testi kanıtı değildir. Gemini/ChatGPT yanıtlarındaki kredi ekonomisi, ücretsiz hak, sertifika ayrıntıları, mimari ve büyüme önerileri kullanıcı tarafından ayrıca onaylanmış karar olarak gösterilmemelidir.
+Kullanıcı, küçük ücretli işlem/mikro-ödeme yaklaşımını da ürün fikrinin parçası olarak belirtti ve kodlamadan önce ürün yapısının detaylandırılmasını istedi.
 
-## Kanıt sınırı
-- Sohbet kaynakları: 2 Gemini + 1 ChatGPT (önceki arşiv sayımı).
-- Kod, ödeme entegrasyonu, gerçek fiyat, canlı servis veya kullanıcı testi doğrulanmadı.
-- Yürüyüş ödülü fikri ayrı proje köküne taşınmayı gerektirebilir; mevcut arşivde aynı klasörde tutulması yalnızca geçici kaynak gruplamasıdır.
+## Henüz doğrulanmayanlar
+
+- Uygulama kodu, çalışan servis, ödeme entegrasyonu veya yayın kanıtı yoktur.
+- Fiyat, kredi paketi, ücretsiz hak, ödeme sağlayıcısı, moderasyon ve üretim kalitesi kesinleştirilmemiştir.
+- Asistanın önerdiği ek ekonomi, büyüme, teknik mimari ve sertifika özellikleri kullanıcı tarafından ayrıca onaylanmış karar değildir.
+
+## Proje sınırı denetimi
+
+15.07.2026 tarihli yürüyüş ödülü sohbeti ApproveMe'nin kaynağı değildir. Bu fikir `Uygulama/adim-odullu-uygulama/` altında ayrı tutulur.
