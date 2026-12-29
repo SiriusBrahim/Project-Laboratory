@@ -115,7 +115,7 @@ Kaynak önerileri kullanıcı kararlarından ayrıldı; repo/build/test kanıtı
 Library ikili dosyaları bu committe GitHub'a kopyalanmadı; kaynak indekslerinde kimlik ve kapsamları kaydedildi. Öneriler kullanıcı kararlarından ayrı tutuldu.
 
 ## 2026-12-24 yedinci grup — beş proje kaynak sentezi
-- Tanrı ile Diyalog — Yazarlık/tanri-ile-diyalog (2025-06-04; 1 sohbet; özgür irade, kötülük problemi, ilahi müdahale ve José Saramago'nun Kabil diyaloğu).
+- Tanrı ile Diyalog — Yazarlık/ayna-hikayesi (2025-06-04; 1 ana sohbet; Ayna Hikâyesi'nin erken sahne taslağı/çalışma adı; eski kök belge seti iç arşiv snapshot'ında korunur).
 - Men Rabbüke — Yazarlık/men-rabbuke (2026-03-14; 1 sohbet; 3–4 dakikalık kısa film senaryosu, dış ses Arapça, sahne aksiyonları İngilizce).
 - Sirius Atlantis / Sirius Antika — Yazarlık/sirius-atlantis-antika (2026-07-01; 1 sohbet; isimlerden roman evreni ve seri fikri).
 - Bir Günlüğüne İnsan Olsaydın? — Yazarlık/bir-gunlugune-insan-olsaydin (2026-11-14; 1 sohbet; 07.00–07.00 varsayımsal 24 saat anlatısı).
@@ -150,7 +150,7 @@ Beş yazarlık projesinin mevcut durum ve sonraki adımlar belgeleri, kaynak sen
 - Çocuklarla Barış Mümkün Mü? — Yazarlık/cocuklarla-baris-mumkun-mu. Tam sohbet metninin proje kaynaklarında bulunmadığı ve yalnızca sınırlı konseptin doğrulanabildiği korundu.
 - Şeytanın Gözyaşları — Yazarlık/seytanin-gozyaslari. Kullanıcının açılış fikri ile asistanın fısıltı cümlesi, bölüm planı ve final önerileri ayrıştırıldı.
 - Sirius Atlantis / Sirius Antika — Yazarlık/sirius-atlantis-antika. Kullanıcının isimlerden hareketle seri geliştirme yaklaşımı ile asistanın dünya/üçleme önerileri ayrıldı.
-- Tanrı ile Diyalog — Yazarlık/tanri-ile-diyalog. Özgür irade ve kötülük problemi etrafındaki diyalog taslakları, kesin teolojik hüküm veya tamamlanmış eser olarak sunulmadı.
+- Tanrı ile Diyalog — Yazarlık/ayna-hikayesi/birlesik_kaynaklar/onceki-tanri-ile-diyalog. Eski belge seti tarihsel snapshot olarak korunur; bağımsız kök proje değildir.
 
 Bu beş projede CURRENT_STATUS.md ve NEXT_STEPS.md güncellendi. Bir Günlüğüne İnsan Olsaydın? için DETAILED_SOURCE_SYNTHESIS.md kapsam notu da düzeltildi. Ham dışa aktarım JSON'ları GitHub'a yüklenmedi; kaynaklarda bulunmayan ayrıntılar eklenmedi.
 
@@ -241,7 +241,7 @@ Bu grup için yeni proje klasörü açılmadı. Logo ile ilgili iki sohbetin ola
 
 10 sohbetin tam metin içerikleri dışa aktarım JSON'undan incelendi. Yalnızca **Özgürlük ve Sorumluluk** (2025-06-04, `68404f19-24e8-8011-a377-4a5e5476a07c`) Tanrı ile Diyalog projesiyle güçlü tematik bağ gösterdi; aynı eserin parçası olduğu kesin olmadığından çapraz kaynak olarak eklendi. Diğer dokuz sohbet (Dengeli Portföy Oluşturma, Neon tarzı görsel, Profesyonel Tasarım İsteği, Duvar Kağıdı Tasarımı, Kurbanın Anlamı ve Değişimi, Görsel Tasarım Talebi, Altın Şerit Ekleme, Öbür Gün Tercihi, Uzay Fotoğrafı İsteği) tek seferlik finansal içerik düzenleme, görsel tasarım, yazı düzenleme veya şiir yorumlama talepleri olarak sınıflandırıldı. Yeni proje klasörü açılmadı.
 
-Tanrı ile Diyalog klasörünün yedi standart belgesi yeni çapraz kaynağı ve eşleşme belirsizliğini yansıtacak biçimde güncellendi.
+Tanrı ile Diyalog eski kök klasörü Ayna Hikâyesi ile birleştirildi; önceki yedi standart belge snapshot içinde korunarak ayrı proje envanterinden çıkarıldı.
 
 
 ## 2026-12-24 — On dokuzuncu grup kaynak kapsam denetimi

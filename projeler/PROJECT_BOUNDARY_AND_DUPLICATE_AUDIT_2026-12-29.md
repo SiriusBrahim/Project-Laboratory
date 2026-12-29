@@ -75,7 +75,7 @@ Git blob SHA karşılaştırması mevcut proje ağacındaki tüm dosyaları kaps
 - Kromatik Sudoku referansındaki 2026-11-08 Triangle sohbeti triangle-oyunu klasöründe kanoniktir; Kromatik kaynak listesinden çıkarıldı.
 - 13 Bulut zaman çizelgesindeki 2026-03-20 Sonsuz Merdiven düşünce deneyi kaydı yanlış klasördeydi; ayrı sonsuz-merdiven-dusunce-deneyi klasöründe tutulur.
 - SEN/Second Brain AI ortak 2026-04-25 sohbetinin farklı bölümlerine dayanır; aynı kaynak ID'yi paylaşmaları aynı ürün oldukları anlamına gelmez.
-- Ayna Hikâyesi ile Tanrı ile Diyalog ortak 2025-06-04 sohbetini tematik öncül olarak referanslar; iki ayrı proje klasörü bu aşamada korundu.
+- Ayna Hikâyesi ve Tanrı ile Diyalog aynı ayna/Tanrı karşılaşması çekirdeğini paylaşır; kaynak doğrulaması sonrasında tek Ayna Hikâyesi kök projesinde birleştirilmiştir. Önceki Tanrı belgeleri iç arşiv snapshot'ında korunur.
 - Outlook E-posta Arşivleme ile Kitap Parçaları Arşivleme ilişkili ama farklı araçlardır: biri e-posta veri alma/ön işleme, diğeri PDF içerik kimliği ve anlamsal keşif.
 - Sirius Atlantis / Sirius Antika ile Bilimkurgu Evreni Geliştirme tema yakınlığı gösterir; eser kimliğinin aynı olduğu kanıtlanmadı.
 - PixelFang sentezinde geçen telefon bulmaca önerisi ve CineBabylonTower ifadeleri ham transkript olmadığı için açık doğrulama adayıdır; gereksinim kabul edilmemelidir.
@@ -93,7 +93,7 @@ Semantik inceleme kaynak sentezi, README, proje geçmişi, kaynak indeksleri ve 
 
 ## 12. Ortak kaynak atfı olan ama aynı eser olduğu kanıtlanmayan yazarlık kayıtları
 
-- Ayna Hikâyesi ve Tanrı ile Diyalog klasörleri 2025-06-04 tarihli aynı Tanrı/Yaratıcı diyaloğu sohbetini çapraz referanslar. Ayna Hikâyesi'nin 2026-03-09 tarihli kendi hikâye taslağı ayrı kaynaktır. Bu nedenle iki klasör bu aşamada silinmedi veya birleştirilmedi.
+- Ayna Hikâyesi ve Tanrı ile Diyalog ayrı kök proje olarak tutulmuyor. 2025-06-04 Tanrı ile Diyalog sohbeti, 2026-03-09 Ayna Hikâyesi'nde yeniden kurulan aynı bulut/ayna/Tanrı karşılaşmasının erken taslağı olarak kabul edildi. Tanrı ile Diyalog belge seti Ayna Hikâyesi altında tarihsel snapshot olarak korundu.
 - Sirius Atlantis / Sirius Antika içindeki astronomi ve uzay sohbetleri kullanıcı tarafından kurgu araştırma bağlamına bağlanmıştır; Bilimkurgu Evreni Geliştirme ile aynı eserin parçaları oldukları doğrulanmadı.
 
 
