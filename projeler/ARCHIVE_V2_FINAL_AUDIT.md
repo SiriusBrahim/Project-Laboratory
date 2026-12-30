@@ -46,9 +46,9 @@ Kelime Labirenti için yedi standart belge oluşturuldu. Kaynak segmenti, orijin
 ## 5. Son doğrulama
 
 - Son proje değişiklikleri ve audit güncellemesi sonrasında recursive Git tree yeniden doğrulandı: **908 kayıt**, kesilme yok.
-- Kategori indeksi: Uygulama **32/32** gerçek proje köküyle birebir eşleşiyor.
-- Standart yedi belge seti: **0/57 eksik**.
-- Farklı proje kökleri arasında birebir aynı blob içeriği: **0**.
+- Kategori indeksi: Uygulama **33/33** gerçek proje köküyle birebir eşleşiyor.
+- Standart yedi belge seti: **0/58 eksik**.
+- Standart belge içeriklerinde mükerrerlik tespit edilmedi; ancak kaynak/harici varlık dosyalarında aynı SHA-1 içeriğe sahip **14 dosya grubu** bulundu (Cinethos 3, İZ Game 8, Kromatik Sudoku 1, Sirius AI Haber 2). Bunlar farklı adlarla saklanan aynı içeriklerdir; kaynak kökeni doğrulanmadan silinmeyecek.
 - Kelime Labirenti projesinde ham sohbet kopyası bulunmuyor; tam Gemini transkripti Mobil Lades klasöründe tek kopya olarak korunuyor.
 - Hedef dal: `archive_v2`.
 
@@ -148,3 +148,12 @@ Kelime Labirenti için yedi standart belge oluşturuldu. Kaynak segmenti, orijin
 - Üç proje için bazı belgelerde `ham_sohbetler/` altındaki transkriptler depo içinde varmış gibi gösteriliyordu. Git ağacında bu dosyalar bulunmadı. Kaynak ZIP içindeki gerçek dosya adı ve ZIP yolu yazılarak bu yanlış yerel dosya izlenimi kaldırıldı; ham transkriptlerin GitHub'a kopyalanmadığı açıklandı.
 - Katlanabilir Buggy ChatGPT kaydı ham dışa aktarımda 8 mesaj kaydıdır (2 kullanıcı, 6 asistan). Kaynak indeksi ve ZIP referansındaki hatalı 7 sayısı düzeltildi.
 - Kanonik klasör sayısı güncel Git ağacına göre Uygulama 33, Yazarlık 21, Fiziksel 4; toplam 58 olarak güncellendi.
+
+
+## 16. 30.12.2026 — Aşama 2 kapanış kontrolü ve Aşama 3 başlangıç ölçümü
+
+- Önceki beşli belge iyileştirme turları ve son açık proje kayıtları birlikte ele alındı. Antarktika Keşif Karakolu, Katlanabilir Buggy ve Soma / Pentomino kaynak referansları yeniden kontrol edildi; Katlanabilir Buggy'nin 8 mesajlık kaydı tüm belgelerde tutarlı hâle getirildi.
+- Kitap Parçaları Arşivi için eksik `PROJECT_HISTORY.md`, `TIMELINE_VE_KARARLAR.md` ve `sources/DETAILED_SOURCE_SYNTHESIS.md` oluşturuldu; ChatGPT kaynak indeksi eklendi. 23.10.2026 tarihli `Uygulama Planı` kaydı `6adbcbee-3564-83ed-b981-e7223a50cb79` kimliğiyle doğrulandı.
+- Güncel Git ağacı: **58 kanonik proje** (Uygulama 33, Yazarlık 21, Fiziksel 4). Her proje yedi standart belgeye sahip: **58/58**.
+- Bu kontrolle Aşama 2'nin bilinen açık belge eksikleri kapatıldı. Aşama 3, bütün projeleri ve merkezi kayıtları beşli gruplar hâlinde çapraz doğrulama aşamasıdır.
+- Aşama 3 başlangıç taramasında 14 aynı içerik grubu bulundu. Kaynakların hash-suffixed kopyaları otomatik silinmedi; ilk inceleme grubu içinde köken ve amaçları değerlendirilecek.
