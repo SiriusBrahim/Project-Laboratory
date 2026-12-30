@@ -2,7 +2,7 @@
 
 | Tarih | Sohbet başlığı | Conversation ID | Arşiv dosyası | Mesaj | İçerik |
 |---|---|---|---|---:|---|
-| 2025-06-08 | Fiziksel Tetris Tasarımı | `68458e6e-ae0c-8011-bbb8-b922564c613d` | `tum_projeler_tam_export.zip içindeki ChatGPT kaydı: `chatgpt_2025-06-08_fiziksel-tetris-tasar-m.md` (ZIP yolu: `projeler/Fiziksel_Isler/soma-pentomino-bulmacasi/`)` | 6 (3 kullanıcı, 3 asistan) | Fiziksel Tetris’in parça temizleme sorunu ardından Soma/Pentomino fikri. |
+| 2025-06-08 | Fiziksel Tetris Tasarımı | `68458e6e-ae0c-8011-bbb8-b922564c613d` | `tum_projeler_tam_export.zip` → `projeler/Fiziksel_Isler/soma-pentomino-bulmacasi/chatgpt_2025-06-08_fiziksel-tetris-tasar-m.md` | 6 (3 kullanıcı, 3 asistan) | Fiziksel Tetris’in parça temizleme sorunu ardından Soma/Pentomino fikri. |
 
 ## Dış Kaynak Güncellemesi (2026-12-26)
 
