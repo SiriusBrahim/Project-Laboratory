@@ -1,37 +1,24 @@
-# Kitap Metinleri İçin Anlamsal Kataloglama / Kitap Yayıncılığı / Kitap Yayınlama / Sarı romanı
+# Son Kitap
 
-- Kategori: Yazarlik
-- Depo durumu: Mevcut
-- Ham sohbet sayısı: 4
+- Kategori: Yazarlık
+- Doğrudan kaynak: **1 ChatGPT sohbeti / 4 mesaj**.
+- Kaynak: 2026-02-12 — **Distopik Kitap Arşivi** — `698db6ea-fd74-8332-84a9-98a7498a36a7`.
 
-## Kapsam
+## Proje kapsamı
 
-Bu klasör, Gemini sohbet geçmişinde Kitap Metinleri İçin Anlamsal Kataloglama / Kitap Yayıncılığı / Kitap Yayınlama / Sarı romanı bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
+2087 yılında kitapların yasaklandığı distopik dünyada Mira'nın gizli kitap arşivini keşfetmesini anlatan kısa öykü.
 
-## Sonuçların kapsam sınırı
-
-- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
-- Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
-- Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
+Bu klasör yalnızca bu öyküye ait ChatGPT kaynağını ve taslak belgelerini kapsar. Sarı romanı / Google Books yayınlama sohbetleri ayrı `Yazarlık/sari-romani-yayinlama` projesindedir. 2026-10-23 tarihli PDF metin arşivi sohbetleri ise `Uygulama/kitap-parcalari-arsivi` projesine aittir; bu klasöre dahil değildir.
 
 ## Arşiv belgeleri
 
-- Mevcut durum: CURRENT_STATUS.md
-- Kararlar: DECISIONS.md
-- Sonraki adımlar: NEXT_STEPS.md
-- Proje geçmişi: PROJECT_HISTORY.md
-- Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md
+- [Mevcut durum](CURRENT_STATUS.md)
+- [Kararlar](DECISIONS.md)
+- [Sonraki adımlar](NEXT_STEPS.md)
+- [Proje geçmişi](PROJECT_HISTORY.md)
+- [Zaman çizelgesi ve kararlar](TIMELINE_VE_KARARLAR.md)
+- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+- [ChatGPT kaynak indeksi](sources/chatgpt-export-source-index.md)
+- [Kaynak referansı](sources/gemini-chatgpt-export-reference.md)
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
-
-- Ham sohbet kaynakları: Gemini `4`, ChatGPT `2`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Ham transkript GitHub'a kopyalanmamıştır; kaynak kimliği ve 4 mesajlık sayım kaynak indeksinde korunur.
