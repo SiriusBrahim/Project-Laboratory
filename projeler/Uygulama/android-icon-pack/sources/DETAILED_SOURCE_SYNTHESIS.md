@@ -3,7 +3,7 @@
 ## Kaynak kapsamı
 
 - Ham kaynaklar: 1 sohbet / 2 mesaj (Gemini 0, ChatGPT 1).
-- Her ham sohbet dosyası olduğu gibi `ham_sohbetler/` altında saklanır.
+- Ham transkript GitHub proje klasörüne kopyalanmamıştır; kaynak `conversations-000.json` içindeki conversation ID üzerinden izlenir.
 
 ## Kaynak listesi ve kapsam
 
