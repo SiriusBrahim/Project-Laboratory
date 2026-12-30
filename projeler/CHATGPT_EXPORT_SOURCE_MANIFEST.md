@@ -376,7 +376,7 @@ Bu beş sohbet genel/tek seferlik içerik veya fiziksel tasarım niteliğinde ol
 Bu grupta 10 sohbetin dışa aktarım JSON'undaki metin içerikleri incelendi. Hiçbiri mevcut Yazarlık/Uygulama taksonomisinde kalıcı bir proje olarak tanımlanmadı; yeni proje klasörü açılmadı.
 
 - 2024-06-25 — Gezegen X'nin varlığı belirsiz. — `fa4793a1-206c-4c9b-a6fd-f4727d465059` — Gezegen X/Planet Nine'ın varlığı hakkında tek soruluk bilimsel bilgi talebi; proje veya araştırma çalışması planı yok.
-- 2024-06-30 — Matrix Simülasyonu İpuçları — `9a69a869-f21d-4e94-9c2b-adb600905bb6` — Simülasyonda yaşadığını fark etme üzerine tek soruluk düşünsel sohbet; eser veya uygulama geliştirme süreci yok.
+- 2024-06-30 — Matrix Simülasyonu İpuçları — `9a69a869-f21d-4e94-9c2b-adb600905bb6` — Kullanıcı talebiyle Ayna Hikâyesi'ne tematik/araştırma çapraz kaynağı olarak eklendi; doğrudan hikâye kanonu değil ve ayrı proje kökü açılmadı.
 - 2024-07-26 — Film Türü Önerileri — `10b83bfb-80f4-4a9e-b8d1-63efa06c9901` — Bilim kurgu film önerileri ve izlenmiş filmlere göre ek öneriler; kalıcı film/medya ürünü projesi değil.
 - 2024-08-16 — Trend Videolarını Bulma — `c267f790-9fc0-47af-bafc-484a56da5d08` — İnternette popüler videoları bulma yöntemleri hakkında genel bilgi talebi; içerik üretim projesi tanımlanmamış.
 - 2024-09-09 — Dyson Küresi Nedir — `66df74c0-349c-8011-a8eb-1481bf0cde1f` — Dyson küresi ve Dyson balonları hakkında açıklama/örnek görsel talepleri; tek seferlik bilimsel görselleştirme, ürün veya uygulama projesi değil.
@@ -543,7 +543,7 @@ Bu grupta bir fiziksel proje eşleşmesi işlendi; aile soyağacı kaydı kullan
 - Bu not yalnızca arşiv değişikliğinin denetim izidir.
 
 ### Proje klasörü açılmayan sohbetler
-- 2026-11-29 — Kuranda Yaratılış Evreleri — 6b0ca987-8440-83eb-b96f-8b5f7ffaf063 — conversations-001.json — Kur'an'daki altı yevm anlatısı ve kozmolojik/biyolojik evrelerin karşılaştırılması üzerine tekil tartışma.
+- 2026-11-29 — Kuranda Yaratılış Evreleri — 6b0ca987-8440-83eb-b96f-8b5f7ffaf063 — conversations-001.json — Kullanıcı talebiyle Ayna Hikâyesi'ne tematik araştırma çapraz kaynağı olarak eklendi; doğrudan hikâye kanonu değil.
 - 2026-12-19 — Akışı Bozan Cümle — 6b26dc18-015c-83ed-b0c8-1dca333c169e — conversations-001.json — lise düzeyi bilgi değerlendirmesi, soru planı ve kümülatif başarı formülü üzerine kişisel çalışma tablosu danışmanlığı; KPSS tercih Excel projesinden ayrı, bağımsız ürün kararı yok.
 - 2026-12-20 — Esprili Cevap Yazma — 6b27ba25-00e4-83eb-8ef7-852f647a2ca9 — conversations-001.json — kişisel sohbet için esprili/hafif flörtöz yanıt taslakları; proje değil.
 
@@ -623,3 +623,8 @@ Bu son grubun toplamı 7 sohbet / 250 mesajdır (85 kullanıcı, 165 asistan). �
 - 2026-10-23 — **Uygulama Planı** — `6adbcbee-3564-83ed-b981-e7223a50cb79` — 8 mesaj kaydı (2 kullanıcı, 6 asistan) — yaklaşık 1.000 PDF metin parçasının teknik ve anlamsal kimliğini oluşturacak genel amaçlı arşiv fikri. Kaynak `conversations-001.json`; doğrudan proje kaynağı.
 - Aynı sohbetteki CineTrack ilişki keşfi uyarlama talebi, PDF projesinin kapsamı değildir; CineTrack/Cinethos için çapraz bağlam olarak ayrılmıştır.
 - 2026-12-30 tarihli kullanıcı onayıyla AI/LLM'siz, bağımsız genel amaçlı bilgi motoru vizyonu geçerli yön olarak kaydedilmiştir; eski LLM/embedding önerileri tarihsel öneri statüsündedir.
+
+
+## 2026-12-30 — Ayna Hikâyesi tematik kaynak sınıflandırma düzeltmesi
+
+Matrix Simülasyonu İpuçları (`9a69a869-f21d-4e94-9c2b-adb600905bb6`) ve Kuranda Yaratılış Evreleri (`6b0ca987-8440-83eb-b96f-8b5f7ffaf063`) ilk denetimde tekil bilgi/düşünsel sohbet olarak proje dışı sınıflandırılmıştı. Kullanıcı yönlendirmesiyle mevcut Ayna Hikâyesi klasörüne tematik araştırma kaynağı olarak dahil edildiler. Bu atama yeni bir proje kökü oluşturmaz ve iki sohbeti hikâyenin kanonik olay örgüsü olarak kabul etmez.
