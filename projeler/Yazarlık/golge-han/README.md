@@ -1,7 +1,7 @@
 # Gölge Han: 313
 
 - Kategori: Yazarlik
-- Ham konuşma dosyası: 11 (6 ChatGPT, 5 Gemini; `ham_sohbetler/`)
+- Doğrudan kaynak: **11 sohbet / 417 mesaj** (ChatGPT 6, Gemini 5). Ham transkriptler GitHub klasörüne kopyalanmamıştır; kaynak adları ZIP referansında korunur.
 - Kapsam: Gölge Han / 313 numaralı oda romanı ve bunun tanıtım, kapak ve bölüm editörlüğü konuşmaları.
 
 ## Belgeler
@@ -19,7 +19,7 @@ Bu notlar yalnızca listelenen ham konuşmalara dayanır. Başka klasörlerdeki 
 
 ## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-- Ham sohbet kaynakları: Gemini `5`, ChatGPT `6`.
+- Doğrudan kaynak toplamı: Gemini `5`, ChatGPT `6` — toplam `11 sohbet / 417 mesaj`.
 - Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
 - Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
 - Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
