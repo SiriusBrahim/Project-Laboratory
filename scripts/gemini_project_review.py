@@ -202,11 +202,16 @@ def make_context(root: Path, project: dict) -> tuple[str, list[str], bool, str]:
     if baseline and subprocess.run(["git", "cat-file", "-e", baseline + "^{commit}"],
                                    cwd=root, capture_output=True).returncode == 0:
         proc = subprocess.run(
-            ["git", "diff", "--no-ext-diff", "--binary", baseline, "HEAD", "--",
+            ["git", "diff", "--no-ext-diff", baseline, "HEAD", "--",
              "projeler/taslak/" + project["slug"],
              ":!**/node_modules/**", ":!**/build/**", ":!**/dist/**",
-             ":!**/.gradle/**", ":!**/vendor/**", ":!**/generated/**", ":!**/*.lock"],
-            cwd=root, text=True, capture_output=True, check=False,
+             ":!**/.gradle/**", ":!**/vendor/**", ":!**/generated/**",
+             ":!**/*snapshot*", ":!**/*.lock", ":!**/*.min.js", ":!**/*.min.css",
+             ":!**/*.png", ":!**/*.jpg", ":!**/*.jpeg", ":!**/*.webp", ":!**/*.gif",
+             ":!**/*.ico", ":!**/*.pdf", ":!**/*.zip", ":!**/*.jar", ":!**/*.class",
+             ":!**/*.apk", ":!**/*.aab", ":!**/*.mp3", ":!**/*.mp4", ":!**/*.wav",
+             ":!**/*.ttf", ":!**/*.otf", ":!**/*.woff", ":!**/*.woff2"],
+            cwd=root, text=True, encoding="utf-8", errors="replace", capture_output=True, check=False,
         )
         diff = proc.stdout
     else:
@@ -351,7 +356,8 @@ def main() -> int:
     if not api_key:
         print("GEMINI_API_KEY tanımlı değil.", file=sys.stderr)
         return 2
-    print("::add-mask::" + api_key)
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        print("::add-mask::" + api_key)
     context, files_used, context_cut, baseline = make_context(root, project)
     prompt = REPORT_INSTRUCTIONS + "\n\nPROJE SLUG: " + project["slug"] + \
         "\nREADME YOLU: " + project["readme"] + "\nÖNCEKİ BAZ COMMIT: " + \
