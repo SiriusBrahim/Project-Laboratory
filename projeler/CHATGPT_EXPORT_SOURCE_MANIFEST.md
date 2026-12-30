@@ -601,4 +601,4 @@ Ham dışa aktarımın 156–165. kronolojik kayıtları tam mesaj sayılarıyla
 - Proje dışı — “Eserleri Yazımda Geliştir” — `6b22eb22-a7c4-83eb-a439-7b456eec99a7` — 4 mesaj, 0 kullanıcı mesajı.
 - Daha önce kaldırılmış KPSS projesiyle ilişkili devam sohbeti — “KPSS Promptu Hazırlama” — `6b244056-3e64-83ed-a1a4-7072e174cab7` — 162 mesaj. 2026-12-24 tarihli kullanıcı kaldırma kararı korunmuştur; bu kayıt proje envanterine geri eklenmemiştir.
 
-Bu on kaydın toplamı 339 mesajdır (55 kullanıcı, 284 asistan). Kaynakların ham JSON'daki varlığı korunur; proje dışı olarak sınıflandırılan sohbetler proje klasörlerine veya kaynak indekslerine eklenmez.
+Bu on kaydın toplamı 339 mesajdır (61 kullanıcı, 278 asistan). Kaynakların ham JSON'daki varlığı korunur; proje dışı olarak sınıflandırılan sohbetler proje klasörlerine veya kaynak indekslerine eklenmez.
