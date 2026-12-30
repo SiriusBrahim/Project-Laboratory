@@ -209,3 +209,16 @@ Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç t
 | At Yarışı Analiz | 1 ChatGPT sohbeti; transcript metadata 125 mesaj, kaynak indeksi 122 metin mesajı gösteriyor. Gemini kaynağı yok. | Üç boş/ek taşıyıcı kayıt ile metin mesajı sayısı ayrımı korunuyor. DB ve CSV eklerinin baytları erişilebilir değil; aynı dosya adı/boyutu içerik eşitliği kanıtı değildir. Sentezde ZIP içindeki kaynak yolu açıklandı; transkript GitHub'da varmış gibi gösterilmiyor. |
 
 **Üçüncü beşli sonucu:** Yatırım projesinde eski modül sahipliği ve tekil kaynak sayımı doğrulandı; Mobil Lades–Kelime Labirenti segment sınırı açıklaştırıldı. Testmatik, Men Rabbüke ve At Yarışı kaynak kayıtları mevcut kanıt sınırlarıyla tutarlı bulundu. Hiçbir kaynak/ek dosya silinmedi.
+
+
+## 20. 30.12.2026 — Aşama 3 dördüncü beşli çapraz kaynak doğrulaması
+
+| Proje | Kontrol sonucu | Düzeltme / karar |
+|---|---|---|
+| Ayna Hikâyesi / Tanrı ile Diyalog | 7 sohbet / 25 mesaj: Gemini 1/2, ChatGPT 6/23. | Matrix Simülasyonu İpuçları kaydı ChatGPT kaynak indeksinde zaten vardı ancak bazı özetlerde eksik sayılmıştı; kaynak toplamları düzeltildi. Matrix ve Kuranda Yaratılış Evreleri kullanıcı talebiyle tematik çapraz kaynak olarak tutulur, hikâye kanonu değildir. |
+| Triangle / Üçgen Oyunu | 1 ChatGPT sohbeti / 8 mesaj. | Kaynak indeksi, sentez ve proje gereksinimlerinde 60°/32 birim tanımı tutarlı; kullanıcı tanımı korunur, geometri çözümü ayrıca doğrulanmadan uygulanmış kabul edilmez. |
+| Son Kitap | 1 ChatGPT sohbeti / 4 mesaj; 2087 distopik öykü. | Önceki klasör geçmişindeki 2025-12/2026-01 Sarı Romanı sohbetleri `sari-romani-yayinlama` projesine; 2026-10-23 Gemini ve ChatGPT PDF arşivi sohbetleri `kitap-parcalari-arsivi` projesine ayrıldı. Son Kitap'ın README, status, history, timeline ve synthesis belgeleri yalnızca kendi kaynağına göre yeniden yazıldı. |
+| Android Icon Pack | 1 ChatGPT sohbeti / 2 mesaj; Gemini kaynağı yok. | Sentezde GitHub'da bulunmayan `ham_sohbetler/` klasörüne yönelik iddia kaldırıldı; kaynak `conversations-000.json` kimliğiyle izleniyor. |
+| Antik Bilgi Ağı | 3 sohbet / 10 mesaj: Gemini 1, ChatGPT 2. | README'deki “ham_sohbetler/ altında üç Markdown dosyası” iddiası kaldırıldı; ham transkriptlerin GitHub'a kopyalanmadığı açıklandı. Örnekler araştırma sorusu/hipotezdir, doğrulanmış tarihsel bulgu değildir. |
+
+**Dördüncü beşli sonucu:** Son Kitap'taki iki ayrı proje kaynağı kümesi doğru projelere taşındı; PDF Bilgi Motoru doğrudan kaynak toplamı 2 sohbet / 10 mesaja tamamlandı. Ayna Hikâyesi'nin tematik kaynak sayımı ve Android/Antik kaynak yolu iddiaları düzeltildi. Triangle için kaynak ve gereksinim tutarlılığı doğrulandı. Hiçbir kaynak veya binary silinmedi.
