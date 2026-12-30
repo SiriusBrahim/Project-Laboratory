@@ -243,13 +243,13 @@ def make_context(root: Path, project: dict) -> tuple[str, list[str], bool, str]:
         # Keep GEMINI.md and the selected README intact; trim the prior report first.
         overflow = len(context.encode("utf-8")) - MAX_CONTEXT_BYTES
         previous, extra_cut = truncate_utf8(previous, max(0, len(previous.encode("utf-8")) - overflow))
-        pieces[2] = ("ÖNCEKİ GEMINI RAPORU", previous or "Önceki rapor yok.")
+        pieces[3] = ("ÖNCEKİ GEMINI RAPORU", previous or "Önceki rapor yok.")
         context = "\n\n".join("### " + title + "\n" + value for title, value in pieces)
         was_cut = True
     if len(context.encode("utf-8")) > MAX_CONTEXT_BYTES:
         overflow = len(context.encode("utf-8")) - MAX_CONTEXT_BYTES
         diff, _ = truncate_utf8(diff, max(0, len(diff.encode("utf-8")) - overflow))
-        pieces[3] = ("SEÇİLİ PROJE GIT DIFF", diff)
+        pieces[4] = ("SEÇİLİ PROJE GIT DIFF", diff)
         context = "\n\n".join("### " + title + "\n" + value for title, value in pieces)
         was_cut = True
     if len(context.encode("utf-8")) > MAX_CONTEXT_BYTES:
@@ -496,6 +496,15 @@ def run_self_tests() -> int:
             self.assertFalse(should_review(False, True, False, "2020-01-01T00:00:00Z"))
         def test_force_review_bypasses_no_change_skip(self):
             self.assertTrue(should_review(False, True, True, "2020-01-01T00:00:00Z"))
+        def test_new_project_handoff_triggers_review(self):
+            import tempfile
+            with tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                handoff = root / "raporlar/ortak-hafiza/demo/durum.json"
+                handoff.parent.mkdir(parents=True)
+                handoff.write_text(json.dumps({"PROJECT_HANDOFF_ID":"2026-12-31T11:00:00Z-demo"}))
+                state = {"consumed_project_handoff_id":"old","last_reviewed_commit":"same","source_readme_sha256":"same"}
+                self.assertTrue(project_changed(root,"demo",state,"same"))
         def test_inventory_slug_excluded(self):
             self.assertEqual(is_excluded("golge-han-313", "projeler/taslak/golge-han-313/README.md",
                 {"works":[{"slug":"golge-han-313"}]}, {})[0], True)
