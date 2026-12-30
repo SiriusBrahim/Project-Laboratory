@@ -956,3 +956,32 @@ Bu işlem yalnızca kategori değişikliğidir; kaynak sohbet sayıları, proje 
 | Etkileşimli Film Afişi Duvarı / Web Uygulama Geliştirme | 1 Gemini sohbeti / 3 mesaj. README ve sentez, referans videonun dışa aktarımda bulunmadığını açıkça belirtir. | Eksik referans videoyu kaydeden manifest oluşturuldu; README bağlantısı eklendi. |
 
 **Grup sonucu:** Testmatik ve Web Uygulama Geliştirme için iki manifest eklendi. Second Brain, Telefon Karşılaştırma ve Triangle projelerinde bu turda ayrı harici dosya eki kanıtı olmadığından boş manifest oluşturulmadı. Testmatik'teki Soru-sınav.txt kullanıcı eki/nihai gereksinim gibi sunulmadı.
+
+
+### 2026-12-31 — Manifesti olmayan 17 proje kökünün son kontrolü
+
+Recursive Git tree 58 proje kökü gösterir. 41 kökte sources/EXTERNAL_SOURCES.md mevcuttur; kalan 17 kök README, kaynak sentezi ve proje ağacı üzerinden ayrı ayrı kontrol edilmiştir:
+
+| Proje kökü | Sonuç |
+|---|---|
+| Uygulama/adim-odullu-uygulama | 1 Gemini fikir sohbeti; ayrı harici binary/kod eki kanıtı yok. |
+| Uygulama/kelime-labirenti | Gemini'nin 09.04.2026 tarihli üç turluk segmenti; tam transkript kaynak ZIP'te Mobil Lades ile aynı dosyanın içinde tek kopyadır. |
+| Uygulama/kitap-parcalari-arsivi | Yaklaşık 1.000 PDF parçası kullanıcı tarafından hedef koleksiyon olarak anlatılmıştır; mevcut arşivde bu koleksiyonun gerçek dosyaları eklenmemiştir. |
+| Uygulama/kuran-ceviri-uygulamasi | 1 Gemini fikir sohbeti; sözlük/veri seti/model henüz seçilmemiş, dosya eki yok. |
+| Uygulama/mermer-ritim-oyunu | 1 Gemini fikir sohbeti; müzik dosyası veya prototip eki yok. |
+| Uygulama/mobil-lades | 2 doğrudan kaynak segmenti; tam Gemini transkripti kaynak ZIP'te tek kopya, ayrı binary eki yok. |
+| Uygulama/onayla-beni | Gemini ve ChatGPT fikir sohbetleri; yürüyüş ödülü kaydı Adım Ödüllü Uygulama'ya aittir, harici dosya eki yok. |
+| Uygulama/second-brain-ai | 1 ortak kaynak sohbetinin kişisel operasyon merkezi segmenti; ayrı dosya eki yok. |
+| Uygulama/telefon-karsilastirma-uygulamasi | 1 Gemini fikir sohbeti; kod, veri seti veya harici dosya eki yok. |
+| Uygulama/triangle-oyunu | 1 ChatGPT geometri/koordinat sohbeti; görsel veya kod eki yok. |
+| Yazarlık/bilimkurgu-evreni-gelistirme | Fikir ve alternatif hikâye adayları; metin/ek binary yok. |
+| Yazarlık/cocuklarla-baris-mumkun-mu | 1 ChatGPT konsept sohbeti; kaynak JSON Library'de, proje binary eki yok. |
+| Yazarlık/sari-romani-yayinlama | 3 Gemini yazım/yayın araştırması sohbeti; roman dosyası/yayın çıktısı kaynaklarda doğrulanmadı. |
+| Yazarlık/seytanin-gozyaslari | 1 ChatGPT fikir sohbeti; tamamlanmış roman dosyası/ek binary yok. |
+| Yazarlık/seytanin-laneti | 1 ChatGPT fikir sohbeti; ayrı Şeytanın Gözyaşları projesinin kaynağı buraya taşınmaz; binary eki yok. |
+| Yazarlık/son-kitap | 1 ChatGPT kısa fikir sohbeti; tam öykü dosyası eki yok. |
+| Yazarlık/sonsuz-merdiven-dusunce-deneyi | 1 ChatGPT düşünce deneyi sohbeti; bağımsız eser dosyası/ek binary yok. |
+
+**Karar:** Bu 17 kökte harici dosya manifesti bulunmaması, arşiv standardı ihlali değildir; mevcut kanıtta dosya düzeyinde harici kaynak yoktur. Sırf her kökte manifest bulunsun diye 17 boş manifest oluşturulmadı. Kullanıcının gelecekte gerçek dosya/kod/korpus sağlaması hâlinde ilgili proje için manifest ve hash envanteri açılmalıdır.
+
+**Genel manifest kapsamı:** 58 proje kökünün 41'inde manifest vardır; 17 kök için kaynak/ek denetimi manifest gerektirmediği sonucuna varılmıştır. Bu sayı, harici binary sayısı değil, proje köklerinde manifest belgesi bulunma sayısıdır.

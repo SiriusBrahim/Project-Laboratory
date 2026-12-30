@@ -523,3 +523,16 @@ Second Brain AI, Telefon Karşılaştırma, Testmatik, Triangle / Üçgen Oyunu 
 - Second Brain AI ile Sirius Enterprise Nexus arasındaki aynı sohbet kaynak kapsam sınırı korundu; Triangle'ın koordinat/geometri belirsizliği ek dosya eksikliği olarak yorumlanmadı.
 
 **Sonuç:** İki eksik kaynak artefaktı manifestlendi ve README'lere bağlandı. Ürün kodu, test, video veya ekran görüntüsü varlığına ilişkin kanıtsız iddia eklenmedi.
+
+
+## 45. 31.12.2026 — Manifest kapsamının 58 proje kökünde son kontrolü
+
+Güncel recursive Git tree 58 proje kökünü ve 41 adet sources/EXTERNAL_SOURCES.md dosyasını gösterir. Kalan 17 kökün kaynak README/sentezleri ve proje ağaçları incelendi; bunlarda ayrı harici binary, kod eki veya dosya düzeyinde bekleyen dış kaynak kanıtı bulunmadı.
+
+Kontrol edilen manifest bulunmayan kökler:
+- **Uygulama (10):** adim-odullu-uygulama, kelime-labirenti, kitap-parcalari-arsivi, kuran-ceviri-uygulamasi, mermer-ritim-oyunu, mobil-lades, onayla-beni, second-brain-ai, telefon-karsilastirma-uygulamasi, triangle-oyunu.
+- **Yazarlık (7):** bilimkurgu-evreni-gelistirme, cocuklarla-baris-mumkun-mu, sari-romani-yayinlama, seytanin-gozyaslari, seytanin-laneti, son-kitap, sonsuz-merdiven-dusunce-deneyi.
+
+**Karar:** 17 kökte boş manifest oluşturulmadı. Bu projelerin kaynakları sohbet/fikir metinleridir; gelecekteki veri havuzları, roman dosyaları veya prototip hedefleri mevcut dosya eki sayılmadı. Manifest gerektiren belirli dosya veya attachment bulunduğunda ilgili köke kayıt eklenmelidir.
+
+**Sonuç:** 41/58 proje kökünde manifest mevcut; kalan 17 kökün bu aşamadaki dosya kanıtı denetimi kapatıldı. Bu sonuç ürünlerin tamamlandığını, kodun test edildiğini veya sohbetlerde hayali olarak anılan gelecekteki girdilerin mevcut olduğunu göstermez.
