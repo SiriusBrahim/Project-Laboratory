@@ -2,11 +2,11 @@
 
 - Kategori: Yazarlik
 - Depo durumu: Mevcut
-- Ham sohbet sayısı: 2
+- Doğrudan proje kaynağı: 2 Gemini sohbeti / 6 mesaj. Ayrıca aynı merdiven önermesini içeren 1 ChatGPT sohbeti / 2 mesaj ayrı `sonsuz-merdiven-dusunce-deneyi` projesinde tutulur; bu klasörde yalnızca çapraz bağlam referansıdır.
 
 ## Kapsam
 
-Bu klasör, Gemini sohbet geçmişinde 13 Bulut Hikâyesi bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
+Bu klasör, Gemini sohbet geçmişinde 13 Bulut Hikâyesi bağlamında toplanan iki doğrudan Gemini kaydını ve bunlardan çıkarılan proje notlarını tutar. 2026-03-20 tarihli ChatGPT Sonsuz Merdiven sohbeti aynı önermeyi kullansa da bağımsız düşünce deneyi projesinde tutulur; burada doğrudan kaynak sayılmaz.
 
 ## Sonuçların kapsam sınırı
 
