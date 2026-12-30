@@ -698,3 +698,16 @@ ChatGPT dışa aktarımının 173 sohbetlik sınıflandırması tamamlandığın
 - Mobil Lades README, Gemini 5 mesaj + ChatGPT 4 mesajdan oluşan 2 sohbet/9 mesajlık kaynak kümesini ve Lades/Kelime Labirenti segment ayrımını netleştirdi.
 
 **Grup sonucu:** Beş proje denetlendi; önceki gruptan Kromatik Sudoku'da iki, Mobil Lades'te bir kaynak/başlık düzeltmesi doğrulandı. Vortex Drift manifesti 5/5 dosya eşleşmesi gösterdi. Bu gruptaki diğer beş projede kaynak sahipliği veya içerik çelişkisi görülmedi; build/test yapılmadı.
+
+
+### 2026-12-31 — Aşama 4 sekizinci grup: Uygulama kategorisinin son iki proje kökü
+
+**Denetlenen proje kökleri:**
+1. `projeler/Uygulama/web-uygulama-gelistirme` (Etkileşimli Film Afişi Duvarı)
+2. `projeler/Uygulama/yatirim-arastirma-asistani` (Birleşik Yatırım Araştırma ve Algoritmik Ticaret Sistemi)
+
+**Proje bulguları:**
+- **Etkileşimli Film Afişi Duvarı:** 03.07.2026 tarihli tek Gemini sohbeti/3 mesaj. Lens/balık gözü deformasyonlu poster duvarı, mobil uyarlama, planlı poster güncellemesi ve atlas fikri kaynakta bulunur. TMDB, Three.js/PixiJS, WebGL, shader ve texture atlas asistan önerileridir; kesin teknik karar değildir. Referans video/ek yoktur; CineTrack/Cinethos ile ürün bağı kesinleşmemiştir. 29.12.2026 içe aktarılan `balikgozu-galeri` aynı sohbet ve 3 mesaj olduğundan mükerrer proje sayılmamıştır.
+- **Yatırım Araştırma ve Algoritmik Ticaret Sistemi:** Kullanıcının 29.12.2026 kararıyla Yatırım Araştırma Asistanı, TradingView Bot/Sirius AI Market Scanner ve Algoritmik Ticaret Araştırma Sistemi tek kanonik proje altında birleştirilmiştir. Kaynak toplamı 9 sohbet/52 mesaj (Gemini 7/32, ChatGPT 2/20). Önceki modül dokümanları `modules/` altında korunur; kaynak kimlikleri tek kez sayılır. Araştırma, screener ve strateji katmanları plan düzeyindedir; çalışan entegre uygulama, lisanslı veri/broker bağlantısı, backtest performansı, paper-trading veya canlı yürütme kanıtı yoktur. Algoritmik ticaret kaynağında atıf yapılan altı sayfalık teknik makale erişilebilir değildir.
+
+**Grup sonucu:** İki proje için kaynak sahipliği ve belge tutarlılığında düzeltme gerektiren bir çelişki bulunmadı. Referans video ve teknik makale gibi eksik kaynaklar tamamlandı sayılmadı. Bu grupla Uygulama kategorisindeki 33 proje kökünün tamamı Aşama 4 kapsamında taranmış oldu; bu, Yazarlık (21) ve Fiziksel (4) kategorilerinin denetlendiği anlamına gelmez.
