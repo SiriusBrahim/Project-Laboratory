@@ -4,7 +4,7 @@
 
 - 1 Gemini konuşmasının 09.04.2026 tarihli 3 turu.
 - Kaynak kimliği: `https://gemini.google.com/app/c2769a1be369d57a`.
-- Tam konuşma, `Uygulama/mobil-lades/ham_sohbetler/2026-03-19_oyuncu-lades-oyun.md` içinde tek kopya olarak tutulur.
+- Tam konuşma kaynak ZIP'teki `2026-03-19_oyuncu-lades-oyun.md` dosyasındadır; ham transkript GitHub'a kopyalanmamıştır.
 - Bu proje klasöründe ham transkript kopyası yoktur; `gemini-source-segment-index.md` ilgili mesajları tarih aralığıyla gösterir.
 
 ## Kullanıcının geliştirdiği fikir
