@@ -33,7 +33,7 @@ Bir konuşmada geçen bildirimler güncel canlı sistem durumu olarak kabul edil
 
 ## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-- Ham sohbet kaynakları: Gemini `23`, ChatGPT `7`.
+- Doğrudan kaynak toplamı: Gemini `17` sohbet / `268` mesaj; ChatGPT `7` sohbet / `261` mesaj; toplam `24` sohbet / `529` mesaj. Eski Gemini kümesindeki 23 dosyanın 6'sı başka projelere yeniden eşlendi veya genel keşif olarak ayrıldı.
 - Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
 - Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
 - Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
