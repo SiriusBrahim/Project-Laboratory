@@ -9,7 +9,7 @@
 ## Kaynak
 
 - 1 Gemini konuşmasının 09.04.2026 tarihli 3 kullanıcı turu ve 3 Gemini yanıtından oluşan segmenti.
-- Tam konuşma `../mobil-lades/ham_sohbetler/2026-03-19_oyuncu-lades-oyun.md` altında tek kopya olarak korunur. Bu proje klasöründe ham sohbet kopyası bulunmaz.
+- Tam konuşma kaynak ZIP'teki `2026-03-19_oyuncu-lades-oyun.md` dosyasındadır. Ham transkript GitHub'a kopyalanmamıştır; bu proje yalnızca 3 turluk Kelime Labirenti segmentini referanslar.
 
 ## Açık kalanlar
 
