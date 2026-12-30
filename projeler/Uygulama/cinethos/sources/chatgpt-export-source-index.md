@@ -15,15 +15,17 @@ Dışa aktarım JSON'unda kimlik bazında doğrulanan mesaj kaydı sayıları a�
 - 2026-11-14 — Proje Denetimi — 6af82eef-62f4-83ed-a17b-5034e9580eb0 — 51 mesaj
 - 2026-12-14 — Android_Native (2) — 6b1fc683-3690-83eb-8944-cf47994a9068 — 97 mesaj
 - 2026-12-15 — Tasarım Önerileri (2) — 6b217b34-ac50-83eb-b3da-99021917d44d — 7 mesaj
+
 - 2026-12-21 — Dalları Birleştirme — 6b2934cd-f50c-83ed-bbea-28b850c74138 — 9 mesaj
 
-**Doğrudan ChatGPT kaynak toplamı: 10 sohbet / 361 mesaj.**
+**Doğrudan ChatGPT kaynak toplamı: 11 sohbet / 370 mesaj.**
 
 ## Ortak/çapraz bağlam
 - 2026-12-21 — Otomasyonları Hatırlama — 6b298c02-3c00-83eb-a975-b456cc00063a (merkezi Project-Laboratory envanterine sohbetleri taşıma ve ChatGPT Projeler alanı ile GitHub klasörlerini ayırt etme üzerine genel arşiv/otomasyon sohbeti; Cinethos ürün kaynağı değildir.)
 - 2026-10-23 — Uygulama Planı — 6adbcbee-3564-83ed-b981-e7223a50cb79 (ana konusu PDF kitap parçalarının metadata/arşivlenmesi uygulamasıdır; kullanıcı yalnızca seçili “İlişki keşfi” bölümünün CineTrack'e uyarlanmasını istedi. Tam sohbet Cinethos kaynağı değildir; yalnızca seçili pasaj çapraz bağlamdır.)
 - 2026-12-14 — İki Eseri Yazımda Geliştir — 6b203f99-c358-83eb-9c1a-1e13cd7ee68e
 - 2026-12-16 — Ücretsiz görev limitleri (10) — 6b21d6a8-1844-83ed-b183-77b7fd1e8cd5
+- 2026-12-21 — Otomasyonları Hatırlama — 6b298c02-3c00-83eb-a975-b456cc00063a (Gemini Project Review / Writing Review otomasyonlarının hatırlanması ve ChatGPT Projelerinin Project-Laboratory ile eşleştirilmesi üzerine merkezi arşiv çapraz bağlamı; Cinethos ürün kaynağı değildir.)
 
 ## Kaynak notu
 2026-10-23 tarihli Uygulama Planı sohbetinin ana konusu PDF metin parçalarının anlamsal arşivlenmesidir. Kullanıcı yalnızca ilişki keşfi haritasının CineTrack'e uyarlanmasını istemiştir. Bu nedenle sohbet Kitap Parçaları Arşivi projesinin kaynağıdır; yalnızca seçili pasaj Cinethos ile çapraz bağlamdır. CineTrack'in ilk doğrudan ChatGPT gereksinim kaynağı 2025-10-30 tarihli Uygulama geliştirme sıralaması sohbetidir.
