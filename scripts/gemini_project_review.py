@@ -120,6 +120,10 @@ def has_excluded_marker(readme: str, scope: dict) -> bool:
     lower = readme.casefold()
     return any(str(marker).casefold() in lower for marker in scope.get("excluded_readme_markers", []))
 
+def should_review(changed: bool, has_report: bool, force_review: bool) -> bool:
+    # Age is deliberately not a review trigger: unchanged projects never consume quota.
+    return force_review or changed or not has_report
+
 def project_changed(root: Path, slug: str, state: dict, readme_sha: str) -> bool:
     baseline = str(state.get("last_reviewed_commit", "")).strip()
     old_sha = str(state.get("source_readme_sha256", "")).strip()
@@ -137,8 +141,12 @@ def project_changed(root: Path, slug: str, state: dict, readme_sha: str) -> bool
     ).returncode
     return changed != 0
 
+SELECTION_SKIP_REASON = "no_meaningful_change"
+
 def select_project(root: Path, force_review: bool) -> dict | None:
+    global SELECTION_SKIP_REASON
     inventory = read_json(root / "raporlar/yazarlik/eser-envanteri.json", {})
+    excluded_reasons = []
     scope = read_json(root / "config/project-review-kapsam.json", {})
     candidates = sorted((root / "projeler/taslak").glob("*/README.md"))
     eligible = []
@@ -147,6 +155,7 @@ def select_project(root: Path, force_review: bool) -> dict | None:
         relative = readme_path.relative_to(root).as_posix()
         excluded, reason = is_excluded(slug, relative, inventory, scope)
         if excluded:
+            excluded_reasons.append(reason)
             continue
         readme, _ = truncate_utf8(readme_path.read_text(encoding="utf-8", errors="replace"), MAX_README_BYTES)
         if has_excluded_marker(readme, scope):
@@ -156,7 +165,7 @@ def select_project(root: Path, force_review: bool) -> dict | None:
         state = read_json(state_path, {})
         digest = sha256_text(readme_path.read_text(encoding="utf-8", errors="replace"))
         changed = project_changed(root, slug, state, digest)
-        if not force_review and not changed and report_path.is_file():
+        if not should_review(changed, report_path.is_file(), force_review):
             continue
         priority = 0 if changed and state.get("last_reviewed_commit") else 1
         eligible.append((priority, str(state.get("last_reviewed_at", "")), {
@@ -165,7 +174,11 @@ def select_project(root: Path, force_review: bool) -> dict | None:
             "state_path": state_path, "report_path": report_path,
         }))
     if not eligible:
+        SELECTION_SKIP_REASON = ("scope_filter" if "scope_filter" in excluded_reasons
+                                 else "literary_inventory" if excluded_reasons
+                                 else "no_meaningful_change")
         return None
+    SELECTION_SKIP_REASON = ""
     eligible.sort(key=lambda item: (item[0], item[1]))
     return eligible[0][2]
 
@@ -176,6 +189,7 @@ def make_context(root: Path, project: dict) -> tuple[str, list[str], bool, str]:
         MAX_GEMINI_MD_BYTES,
     )
     previous = ""
+    cut_previous = False
     if project["report_path"].is_file():
         previous, cut_previous = truncate_utf8(
             project["report_path"].read_text(encoding="utf-8", errors="replace"), MAX_REPORT_BYTES
@@ -302,19 +316,23 @@ def main() -> int:
     if args.self_test:
         return run_self_tests()
     root = Path.cwd()
-    api_key = os.environ.get("GEMINI_API_KEY", "")
     model = os.environ.get("GEMINI_MODEL_ID", MODEL_DEFAULT)
+    project = select_project(root, args.force_review)
+    if project is None:
+        reason = SELECTION_SKIP_REASON
+        record = {"status": "skipped", "api_requests": 0, "model_id": model}
+        if reason == "scope_filter" or reason == "literary_inventory":
+            record["excluded_by"] = reason
+        else:
+            record["skipped_reason"] = "no_meaningful_change"
+        write_run_record(root, record, args.dry_run)
+        set_output("has_project", "false")
+        return 0
+    api_key = os.environ.get("GEMINI_API_KEY", "")
     if not api_key:
         print("GEMINI_API_KEY tanımlı değil.", file=sys.stderr)
         return 2
     print("::add-mask::" + api_key)
-    project = select_project(root, args.force_review)
-    if project is None:
-        record = {"status": "no_change", "skipped_reason": "no_meaningful_change",
-                  "api_requests": 0, "model_id": model}
-        write_run_record(root, record, args.dry_run)
-        set_output("has_project", "false")
-        return 0
     context, files_used, context_cut, baseline = make_context(root, project)
     prompt = REPORT_INSTRUCTIONS + "\n\nPROJE SLUG: " + project["slug"] + \
         "\nREADME YOLU: " + project["readme"] + "\nÖNCEKİ BAZ COMMIT: " + \
@@ -410,7 +428,12 @@ def write_run_record(root: Path, record: dict, dry_run: bool) -> None:
 
 def run_self_tests() -> int:
     import unittest
+    from unittest.mock import patch, MagicMock
     class QuotaReviewTests(unittest.TestCase):
+        def test_no_change_skips_even_after_seven_days(self):
+            self.assertFalse(should_review(False, True, False))
+        def test_force_review_bypasses_no_change_skip(self):
+            self.assertTrue(should_review(False, True, True))
         def test_inventory_slug_excluded(self):
             self.assertEqual(is_excluded("golge-han-313", "projeler/taslak/golge-han-313/README.md",
                 {"works":[{"slug":"golge-han-313"}]}, {})[0], True)
@@ -427,6 +450,26 @@ def run_self_tests() -> int:
         def test_schema_has_response_schema(self):
             self.assertIn("type", SCHEMA)
             self.assertIn("report_markdown", SCHEMA["properties"])
+        def test_generate_content_is_called_once(self):
+            fake_response = MagicMock()
+            fake_response.__enter__.return_value.read.return_value = b'{"candidates":[]}'
+            with patch("urllib.request.urlopen", return_value=fake_response) as mocked:
+                try:
+                    call_gemini("test-key", "test-model", "prompt")
+                except Exception:
+                    pass
+            self.assertEqual(mocked.call_count, 1)
+            request = mocked.call_args.args[0]
+            self.assertEqual(request.get_header("X-goog-api-key"), "test-key")
+            self.assertNotIn("key=", request.full_url)
+        def test_max_tokens_is_rejected(self):
+            payload = {"candidates":[{"finishReason":"MAX_TOKENS","content":{"parts":[{"text":"{}"}]}}]}
+            with self.assertRaises(ValueError):
+                validate_payload(payload)
+        def test_malformed_json_is_rejected(self):
+            payload = {"candidates":[{"finishReason":"STOP","content":{"parts":[{"text":"not json"}]}}]}
+            with self.assertRaises(json.JSONDecodeError):
+                validate_payload(payload)
     suite = unittest.defaultTestLoader.loadTestsFromTestCase(QuotaReviewTests)
     result = unittest.TextTestRunner(verbosity=2).run(suite)
     return 0 if result.wasSuccessful() else 1
