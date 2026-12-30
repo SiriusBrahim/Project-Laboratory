@@ -336,3 +336,15 @@ Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç t
 | Yatırım Araştırma ve Algoritmik Ticaret Sistemi | 9 sohbet / 52 mesaj (Gemini 7/32, ChatGPT 2/20); üç önceki proje tek kanonik kökte birleştirilmiş. | Eski modül belgeleri `modules/` altında korunur, kaynaklar benzersiz sayılır. Çalışan entegre uygulama, lisanslı veri/broker, backtest, paper-trading veya canlı işlem kanıtı yok; altı sayfalık teknik makale eksik. |
 
 **Uygulama kategorisi sonucu:** 33/33 proje kökü Aşama 4 kapsamında incelendi (PDF→EPUB ilk örnek inceleme dahil). Bu tamamlanma yalnızca Uygulama kategorisinin belge/kaynak denetimini ifade eder; Yazarlık kategorisindeki 21 ve Fiziksel kategorisindeki 4 proje kökü henüz bu aşamada incelenmemiştir.
+
+## 30. 31.12.2026 — Yazarlık kategorisi ilk beşli kaynak ve kanon denetimi
+
+| Proje | Kontrol sonucu | Düzeltme / karar |
+|---|---|---|
+| AI Whispers | 2 ChatGPT sohbeti / 19 mesaj. | Kanal adı ve üç dakikalık AI hikâye konsepti kullanıcı yönelimidir; niş, dil, yayın ve logo kesinleşmemiştir. |
+| Ayna Hikâyesi | 1 Gemini + 6 ChatGPT = 7 sohbet / 25 mesaj. | Tarihi doğrulanmayan `Kurbanın Anlamı ve Değişimi` kaydı README, PROJECT_HISTORY ve TIMELINE'a eklendi; kavramsal kaynak, kanon değil. |
+| Bilimkurgu Evreni Geliştirme | 2 Gemini + 1 ChatGPT = 3 sohbet / 8 mesaj. | İki medeniyetli ana fikir ile AI kaynaklı kriz/alternatif biyolojik etki kolu ayrı kanıt statülerinde tutulur. |
+| Bir Günlüğüne İnsan Olsaydın | 4 ChatGPT sohbeti / 29 mesaj. | Kullanıcı yönlendirmeli arşiv gruplaması korunur; eklenen felsefi sohbetlerin ana hikâyeye ait olduğu varsayılmaz. |
+| Çocuklarla Barış Mümkün Mü? | 1 ChatGPT sohbeti; kaynak ID `68f42985-0c0c-8329-90b0-5ee52032ef06`. | Library'deki conversations-000.json kaydı bulundu; kullanıcı film önermesi ve ana barış sorusu senteze eklendi. Asistanın çözüm önerileri kanon/karar sayılmadı. |
+
+**Yazarlık ilk beşli sonucu:** Ayna Hikâyesi kaynak listesi ile 7/25 toplamı tutarlı hâle getirildi. Çocuklarla Barış sentezi mevcut kaynak kaydına göre genişletildi. Hiçbir hikâye unsuru kullanıcı onayı olmadan kanona yükseltilmedi.
