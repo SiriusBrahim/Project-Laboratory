@@ -19,7 +19,7 @@ Ham sohbetlerde kesinleşip sonraki kayıtta sessizce kaybolduğu kanıtlanan bi
 
 ## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-- Ham sohbet kaynakları: Gemini `1`, ChatGPT `4`.
+- Ham sohbet kaynakları: Gemini `2`, ChatGPT `4`.
 - Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
 - Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
 - Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
