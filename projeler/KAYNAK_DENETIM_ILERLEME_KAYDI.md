@@ -784,3 +784,9 @@ ChatGPT dışa aktarımının 173 sohbetlik sınıflandırması tamamlandığın
 - Dünyanın Sonu, Gece Yarısı ve Neon Işıkları, Kötü Karakter Tasarımı ve Men Rabbüke için eksik `sources/EXTERNAL_SOURCES.md` manifestleri 0 doğrulanmış dosya kaydıyla oluşturuldu.
 
 **Grup sonucu:** Beş proje kökü incelendi. Üç içerik/provenans belgesi düzeltildi; dört eksik boş harici kaynak manifesti oluşturuldu. Gölge Han'daki beş binary hedef dosya ve byte boyutları yapısal olarak doğrulandı; hash'ler yeniden hesaplanmadı. Kaynak ZIP'inde veya dışa aktarımda adı geçen, fakat GitHub'da bulunmayan transkript, görsel, WAV, storyboard ve prodüksiyon dosyaları varmış gibi gösterilmedi. Build/test veya edebî kalite onayı yapılmadı.
+
+
+**Ek tutarlılık düzeltmesi (aynı grup, doğrulama turu):**
+- Dünyanın Sonu README/CURRENT_STATUS/DECISIONS içindeki yazılım projesi şablonundan kalmış “kaynak kod/derleme/canlı servis” ifadeleri roman ve video üretim kanıtı sınırlarıyla değiştirildi; iki anlatı hattının ayrılığı daha açık kaydedildi.
+- Kötü Karakter Tasarımı PROJECT_HISTORY'deki kaynak sayılarının “ham dosya frontmatter'ından” alındığı ifadesi, GitHub'da ham transkript bulunmadığı gerçeğine uygun olarak dışa aktarım envanteri ve kaynak indeksi referansına dönüştürüldü.
+- Beş proje kökünün her birinde altı kök standart belge ve bir ayrıntılı kaynak sentezi (7/7) ile ChatGPT kaynak indeksi bulunduğu tree üzerinden doğrulandı.
