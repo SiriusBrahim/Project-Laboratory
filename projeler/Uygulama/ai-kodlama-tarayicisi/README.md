@@ -41,3 +41,8 @@ Birleşik ürün ai-kodlama-tarayicisi klasöründe tutulur. AI Debate Hub ve AI
 ## Kanıt sınırı
 
 Canvas'ın oluşturulmasına ilişkin sohbet kaydı vardır; güncel Canvas içeriği, AI Studio planı, uygulama kodu, derlenebilirlik, web otomasyonu, test veya dağıtım bağımsız olarak doğrulanmamıştır.
+
+
+## Ek dosya ve Canvas provenansı
+
+- [Ek/harici dosya manifesti](sources/EXTERNAL_SOURCES.md) — Gemini Canvas içeriği, AI Studio planı ve uygulama kaynak kodu bu arşiv kopyasında bulunmamaktadır.

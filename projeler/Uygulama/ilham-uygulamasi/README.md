@@ -14,3 +14,8 @@ Gemini yanıtı uygulamayı PDF/metin arşivinden ilham bulmaya yarayan bir ara�
 
 ## Kanıt sınırı
 Sohbet metni dışa aktarımda yer alır; yerel kod eki bu arşiv kopyasında yoktur. Kodun dili, mimarisi, güvenliği, performansı ve çalışırlığı doğrulanmamıştır.
+
+
+## Ek dosya provenansı
+
+- [Ek/harici dosya manifesti](sources/EXTERNAL_SOURCES.md) — yerel kod eki kaynakta anılır, ancak dosya binary'si dışa aktarımda ve GitHub proje ağacında bulunmamaktadır.

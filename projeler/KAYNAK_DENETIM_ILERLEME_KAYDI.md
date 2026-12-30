@@ -917,3 +917,16 @@ Bu işlem yalnızca kategori değişikliğidir; kaynak sohbet sayıları, proje 
 | Kromatik Sudoku | 06.11.2026 ChatGPT sohbeti attachment metadata'sı ve script2.py kaynak kodu; aynı mesajda eklenmiş numarali_piramit_TAM_OTURAN.png incelendi. | 200.264 B, 1014×1024 görsel GitHub external_sources kopyasıyla SHA-256 eşleşmesi gösterdi. script2.py ise depoda olmayan sources/piramit_acinimi.png yolunu açıyor. Ekli görsel zaten 1–405 numaralıdır; boş şablon olduğu kabul edilmedi. Kodun W*0.366 varsayımı 371,124 px merkez kare üretirken gerçek görselin 9×9 merkezi yaklaşık 300×300 px'dir. Attachment script2.py 3.699 B, GitHub kopyası 3.589 B; birebir eşitlik doğrulanmamıştır. | Dosya yolu ve geometri sorunu kaynak/şablon belirsizliğinden ayrıldı. Doğru numarasız şablon belirlenmeden script değiştirilmedi veya runtime testi yapılmadı. |
 
 **Grup sonucu:** Doğal Kafe'nin üç görseli yeniden erişilebilir ve hash'li duruma getirildi; dört görsel ve Gölge Han'ın dört pointer'ı beklemede. Kromatik Sudoku'da temel asset'in mevcut olduğu, ancak scriptin beklediği giriş yolunun ve ölçek varsayımının uyumsuz olduğu belgelendi. Binary görsel yüklemesi ve uygulama testi yapılmadı.
+
+
+### 2026-12-31 — Uygulama projelerinde eksik kod/Canvas artefaktları: ilk beşli
+
+| Proje | Kaynak denetimi | Sonuç / işlem |
+|---|---|---|
+| Adım Ödüllü Uygulama | 1 Gemini sohbeti / 1 kaynak; mevcut proje belgelerinde ek binary, kod paketi veya bağımsız dosya eki gösterilmedi. | Harici dosya manifesti oluşturulmadı; bu turda kanıtlanmış dosya eki eksikliği yok. |
+| AI Agent Browser Studio | 3 Gemini sohbeti / 9 doğrudan mesaj. Sentez ve kaynak referansı, güncel Gemini Canvas içeriği, AI Studio planı ve Coding Studio kaynak kodunun mevcut export'ta bulunmadığını belirtiyor. | 0 doğrulanmış binary + üç eksik artefakt sınıfını kaydeden sources/EXTERNAL_SOURCES.md eklendi; README manifest bağlantısı aldı. |
+| İlham Uygulaması | 1 Gemini sohbeti / 2 mesaj. Kullanıcı yereldeki uygulama dosyasını paylaştığını söyledi; kaynak sentezi dosyanın ham ZIP'te bulunmadığını kaydediyor. | Dosya adı/ID/boyut doğrulanamadı. 0 doğrulanmış binary + çözümlenmemiş yerel kod eki kaydeden manifest eklendi; README bağlantısı eklendi. |
+| Kelime Labirenti | 09.04.2026 Gemini konuşmasının üç turluk segmenti mevcut. Tam konuşma kaynak ZIP'te Mobil Lades altında tek kopya; bu proje klasöründe ham transkript/binary yok. | Ayrı harici dosya eki veya eksik uygulama kodu kanıtı yok; mükerrer transkript kopyası oluşturulmadı ve manifest eklenmedi. |
+| Kitap Parçaları Arşivi | Kullanıcı yaklaşık 1.000 PDF metin parçasından oluşan bir arşiv hedefini tarif etmiştir; kaynak belgeleri bunu kullanıcı beyanı/ürün hedefi olarak ayırır. Mevcut proje ağacında bu koleksiyonun kendisi veya dosya eki doğrulanmadı. | Hedeflenen koleksiyon, yüklenmiş gerçek dosya envanteri gibi sunulmadı. Bu turda harici manifest eklenmedi; gerçek PDF corpus sağlandığında dosya seviyesinde envanter gerekir. |
+
+**Grup sonucu:** İki projede kaynakta anılan fakat arşivde bulunmayan kod/Canvas artefaktları için manifestler eklendi. Diğer üç projede bağımsız ek dosya eksikliği kanıtlanmadığından boş manifest üretilmedi; Kelime Labirenti'nin tam sohbeti kaynak arşivinde Mobil Lades klasöründe tek kopya olarak korunur.

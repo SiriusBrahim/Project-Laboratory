@@ -486,3 +486,16 @@ Yedi manifest 0 doğrulanmış harici binary/doküman kaydı içerir. Sirius Atl
 - Kafe aktarım belgesi, proje README/CURRENT_STATUS, Kromatik CURRENT_STATUS/NEXT_STEPS, Gölge Han CURRENT_STATUS ve merkezi pending register bu bulgularla güncellendi.
 
 **Sonuç:** Kafe'nin üç sohbet görseli yeniden erişilebilir ve hash'li hâle getirildi; binary'ler GitHub'a aktarılmadı. Kromatik dosya sorunu eksik asset değil, script girdi yolu/şablon seçimi ve geometrik parametre uyumsuzluğu olarak yeniden sınıflandırıldı. Gölge Han'ın dört görseli hâlâ çözümlenmemiştir.
+
+
+## 42. 31.12.2026 — Uygulama kaynak artefaktları: ilk beş kök
+
+Adım Ödüllü Uygulama, AI Agent Browser Studio, İlham Uygulaması, Kelime Labirenti ve Kitap Parçaları Arşivi incelendi.
+
+- **AI Agent Browser Studio:** Güncel Gemini Canvas içeriği, AI Studio planı ve Coding Studio kaynak kodu mevcut export/GitHub kopyasında bulunmuyor; 0 doğrulanmış binary ve çözümlenmemiş artefaktları kaydeden manifest eklendi.
+- **İlham Uygulaması:** Kullanıcının sohbette paylaştığını belirttiği yerel kod dosyası ham ZIP'te ve GitHub proje klasöründe yok; dosya adı/ID/boyut bilinmiyor. Manifest eklendi.
+- **Adım Ödüllü:** Bu kaynak grubunda ayrı binary/ek dosya kanıtı yok.
+- **Kelime Labirenti:** Tam Gemini transkripti kaynak ZIP'te Mobil Lades klasöründe tek kopya; Kelime Labirenti projesinde tekrar kopyalanmadı.
+- **Kitap Parçaları Arşivi:** Yaklaşık 1.000 PDF parçası kullanıcı tarafından hedef koleksiyon olarak tarif edilmiş; bu turda gerçek corpus dosyaları sağlanmış/tespit edilmiş değildir.
+
+**Sonuç:** İki eksik artefakt manifesti eklendi ve README'lere bağlandı. Boş/kanıtsız üç manifest üretilmedi; ürün kodu veya corpus varlığı iddia edilmedi.
