@@ -424,3 +424,13 @@ Bu grup, 3. grubun son kaydından sonraki kronolojik sırada, mevcut proje kayna
 **Sınır:** Bu ürün CineTrack/Cinethos'tan bağımsızdır. Önceki PDF arşivi sohbetinin yalnızca “ilişki keşfi” bölümünün CineTrack'e uyarlanması kararı değişmez; genel amaçlı belge/metin sınıflandırma ürünü CineTrack'in alt modülü yapılmayacaktır.
 
 Bu karar, fikrin ayrı uygulama projesi olarak geliştirilmesi yönünü onaylar. Bu kayıtla birlikte henüz proje klasörü, teknik mimari veya uygulama kodu oluşturulmuş sayılmaz; bunlar ayrı proje başlatma ve tasarım adımlarında hazırlanacaktır.
+
+
+### 2026-12-30 — Kitap Parçaları Arşivi / PDF Bilgi Motoru vizyon kaydı
+
+- Kullanıcı onayıyla bağımsız genel amaçlı PDF/metin bilgi motoru projesi `Uygulama/kitap-parcalari-arsivi` altında kaydedildi.
+- Vizyon: AI/LLM kullanmadan belge işleme, anlamsal sınıflandırma, kavram/varlık çıkarımı, ilişki-benzerlik keşfi ve belge/bölüm/pasaj indeksleme.
+- Uzun vadeli ilişki: Antik Bilgi Ağı'na, genel motoru alan-özel tarihsel ontoloji ve kaynak/iddia/kanıt katmanıyla kullanan ayrı bir adaptör/entegrasyon sağlayabilir. İki proje birleştirilmedi; PDF→EPUB Dönüştürücü de ayrı ürün olarak korundu.
+- Hedef mimari ve kalite ölçütleri `VISION.md`; kullanıcı kararları `DECISIONS.md`; mevcut doğrulama sınırları `CURRENT_STATUS.md`; önerilen aşamalar `NEXT_STEPS.md` içinde.
+- TF-IDF, BM25, n-gram, ontoloji, konu modelleme ve grafik algoritmaları teknoloji kararı değil, araştırılacak adaylar olarak işaretlendi. “AI seviyesinde başarı” ölçülmüş sonuç değil, Precision/Recall/F1, Top-k ve insan değerlendirmesiyle sınanacak vizyon hedefidir.
+- Yeni proje kökü envantere eklendi. Toplam klasör sayısı ayrıca yeniden sayılmadı; önceki 57 kök sayımı ile envanter belgesindeki eski 59 sayısı arasındaki tutarsızlık bu kayıtla çözülmüş sayılmaz.
