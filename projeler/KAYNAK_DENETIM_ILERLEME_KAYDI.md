@@ -516,3 +516,13 @@ Ham dışa aktarımın son yedi kronolojik kaydı, başlık/UUID/mesaj sayılar�
 - “Dalları Birleştirme” mevcut Cinethos projesinin doğrudan kaynağı olarak doğrulandı; ilgili indeks kaydı zaten bulunduğundan tekrar eklenmedi.
 - “Otomasyonları Hatırlama” merkezi arşiv ve otomasyon iş akışı çapraz bağlamıdır; yeni proje kökü açılmadı.
 - Bu grupla 173 sohbetlik dışa aktarımın tamamı kronolojik olarak incelendi. Ham JSON/ZIP/transkript GitHub'a yüklenmedi.
+
+
+### 2026-12-30 — Kanonik proje sayısı tutarlılık düzeltmesi
+
+GitHub `archive_v2` dalının recursive Git tree kaydı doğrudan sayıldı. README dosyası bulunan benzersiz proje kökleri: **Uygulama 33, Yazarlık 21, Fiziksel 4; toplam 58**. Bu sayı Gemini–ChatGPT uzlaştırma raporundaki 58 toplamıyla eşleşiyor.
+
+- `Uygulama/README.md` içindeki eski 32 sayısı 33 olarak düzeltildi; listedeki 33 proje klasörü ağaçla eşleşiyor.
+- Merkezi ChatGPT proje envanterindeki 59 sayısı, eski ad/alias kayıtlarını ayrı proje gibi saydığı için yanlıştı; 58 benzersiz kök olarak düzeltildi.
+- Envanterdeki eski `Uygulama/fiziksel-tetris` yolu, kanonik `Fiziksel/soma-pentomino-bulmacasi` yoluna yönlendirildi.
+- Bu işlem proje klasörü açmadı/silmedi; yalnızca sayım ve eski yol referansını düzeltti.
