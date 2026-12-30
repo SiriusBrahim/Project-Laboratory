@@ -335,7 +335,7 @@ Bu grup yeni proje kökü oluşturmaz. Kanonik proje klasörleri sayısı deği�
 
 ## 2026-12-30 — Son grup sınıflandırması (166–172. kayıtlar)
 
-- **Mevcut projeye bağlanan:** CineTrack / Cinethos — “Dalları Birleştirme” (9 mesaj). Depodaki dalların güvenli aktarım ve silme adaylarını değerlendiren doğrudan proje kaynağı; Cinethos kaynak indeksine eklendi.
+- **Mevcut projeye bağlanan:** CineTrack / Cinethos — “Dalları Birleştirme” (9 mesaj). Depodaki dalların güvenli aktarım ve silme adaylarını değerlendiren doğrudan proje kaynağı; Cinethos kaynak indeksinde zaten kayıtlıydı; mükerrer kayıt oluşturulmadı.
 - **Genel arşiv/otomasyon çapraz bağlamı:** “Otomasyonları Hatırlama” (23 mesaj). Gemini Project Review ve Writing Review otomasyonları ile ChatGPT Projelerinin merkezi GitHub arşivine eşleştirilmesi konularını içerir. Yeni bir uygulama/yazarlık projesi değildir; otomasyonların teknik ayrıntıları yalnızca asistanın hatırlama yanıtına dayanarak doğrulanmış kabul edilmedi.
 - **Proje dışı:** “Akışı Bozan Cümle” (25 mesaj; kişisel bilgi/başarı takip tablosu danışmanlığı) ve “Esprili Cevap Yazma” (30 mesaj; kişisel sohbet yanıtları).
 - **Kullanıcı talebiyle kaldırılmış proje:** “KPSS Promptu Hazırlama (1)” (57 mesaj), “KPSS Promptu Hazırlama (2)” (54 mesaj) ve “KPSS Promptu Hazırlama (3)” (52 mesaj). Bunlar 2026-12-24 tarihinde kaldırılan KPSS Tercih Analizi ve Excel Otomasyonu'nun devam kaynaklarıdır; proje envanterine geri eklenmedi.
