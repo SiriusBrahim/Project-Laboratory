@@ -843,3 +843,14 @@ ChatGPT dışa aktarımının 173 sohbetlik sınıflandırması tamamlandığın
 
 
 **Aşama 4 ek doğrulama — Fiziksel dış kaynak manifestleri:** İlk denetimde dört projede eksik olduğu saptanan `sources/EXTERNAL_SOURCES.md` dosyaları, her projede **0 doğrulanmış harici dosya** kaydıyla oluşturuldu. Doğrudan sohbet kaynakları ve Natural Kafe'nin görsel pointer metadata'sı bu manifestte binary dosya gibi sayılmadı; Natural Kafe'nin 7 görsel eki `IMAGE_ASSETS_PENDING.md` içinde ayrı izlenir. Dört yeni manifest GitHub'a yazıldı.
+
+
+### 2026-12-31 — Kullanıcı kararı: Podcast ve YouTube içerik fikirlerini İş Fikirleri kategorisine taşıma
+
+Kullanıcı talimatı doğrultusunda iki proje `Yazarlık` kategorisinden yeni `Is_Fikirleri` kategorisine taşındı:
+- **Podcast Projesi:** `projeler/Is_Fikirleri/podcast-projesi` — 1 Gemini sohbeti / 2 mesaj.
+- **YouTube Film Tanıtım Shorts:** `projeler/Is_Fikirleri/youtube-film-tanitim-shorts` — 1 ChatGPT sohbeti / 2 mesaj.
+
+Her iki projenin altı standart belgesi ve kaynak dosyaları yeni konuma kopyalandı; eski Yazarlık yollarındaki dosyalar kaldırıldı. README içindeki kategori bilgileri ve yeni kategori yolları güncellendi. `projeler/Is_Fikirleri/README.md` oluşturuldu; ana proje indeksi, Yazarlık kategori indeksi, ChatGPT eşleştirme envanteri ve bu ilerleme kaydı güncellendi. Proje sayısı artmadı: kanonik toplam 58 olarak kaldı; güncel dağılım Uygulama 33, Yazarlık 19, Fiziksel 4, İş Fikirleri 2.
+
+Bu işlem yalnızca kategori değişikliğidir; kaynak sohbet sayıları, proje kanıt sınırları ve yayın/uygulama durumu değişmedi. Podcast için Gemini kaynak referansı, YouTube projesi için ChatGPT kaynak indeksi korunmuştur. Eski tarihli denetim bölümleri tarihsel kayıt olarak bırakılmış; güncel sınıflandırma bu notla geçersiz kılınmıştır.
