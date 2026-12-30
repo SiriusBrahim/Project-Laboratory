@@ -157,7 +157,7 @@ def select_project(root: Path, force_review: bool) -> dict | None:
         if excluded:
             excluded_reasons.append(reason)
             continue
-        readme, _ = truncate_utf8(readme_path.read_text(encoding="utf-8", errors="replace"), MAX_README_BYTES)
+        readme, readme_cut = truncate_utf8(readme_path.read_text(encoding="utf-8", errors="replace"), MAX_README_BYTES)
         if has_excluded_marker(readme, scope):
             continue
         state_path = root / "raporlar/gemini/state" / (slug + ".json")
@@ -170,7 +170,7 @@ def select_project(root: Path, force_review: bool) -> dict | None:
         priority = 0 if changed and state.get("last_reviewed_commit") else 1
         eligible.append((priority, str(state.get("last_reviewed_at", "")), {
             "slug": slug, "readme": relative, "readme_text": readme,
-            "readme_sha256": digest, "state": state,
+            "readme_sha256": digest, "readme_truncated": readme_cut, "state": state,
             "state_path": state_path, "report_path": report_path,
         }))
     if not eligible:
@@ -218,14 +218,22 @@ def make_context(root: Path, project: dict) -> tuple[str, list[str], bool, str]:
         ("SEÇİLİ PROJE GIT DIFF", diff),
     ]
     context = "\n\n".join("### " + title + "\n" + value for title, value in pieces)
-    was_cut = cut_gemini or cut_previous or cut_diff
+    was_cut = cut_gemini or cut_previous or cut_diff or project.get("readme_truncated", False)
     if len(context.encode("utf-8")) > MAX_CONTEXT_BYTES:
-        # Keep the system rules and selected README intact; reduce previous report, then diff.
+        # Keep GEMINI.md and the selected README intact; trim the prior report first.
         overflow = len(context.encode("utf-8")) - MAX_CONTEXT_BYTES
-        previous, _ = truncate_utf8(previous, max(0, MAX_REPORT_BYTES - overflow))
+        previous, extra_cut = truncate_utf8(previous, max(0, len(previous.encode("utf-8")) - overflow))
         pieces[2] = ("ÖNCEKİ GEMINI RAPORU", previous or "Önceki rapor yok.")
         context = "\n\n".join("### " + title + "\n" + value for title, value in pieces)
+        was_cut = True or extra_cut
+    if len(context.encode("utf-8")) > MAX_CONTEXT_BYTES:
+        overflow = len(context.encode("utf-8")) - MAX_CONTEXT_BYTES
+        diff, _ = truncate_utf8(diff, max(0, len(diff.encode("utf-8")) - overflow))
+        pieces[3] = ("SEÇİLİ PROJE GIT DIFF", diff)
+        context = "\n\n".join("### " + title + "\n" + value for title, value in pieces)
         was_cut = True
+    if len(context.encode("utf-8")) > MAX_CONTEXT_BYTES:
+        raise ValueError("Deterministik bağlam bütçesi 100 KB sınırına indirilemedi.")
     used = ["GEMINI.md", project["readme"]]
     if project["report_path"].is_file():
         used.append(project["report_path"].relative_to(root).as_posix())
@@ -241,11 +249,11 @@ def classify_error(error: Exception) -> str:
                 body = error.read().decode("utf-8", "replace").lower()
             except Exception:
                 pass
-            if "requests_per_day" in body or "rpd" in body:
+            if "requests_per_day" in body or "requestsperday" in body or "rpd" in body:
                 return "quota_exceeded_rpd"
-            if "tokens_per_minute" in body or "tpm" in body:
+            if "tokens_per_minute" in body or "tokensperminute" in body or "tpm" in body:
                 return "quota_exceeded_tpm"
-            if "requests_per_minute" in body or "rpm" in body:
+            if "requests_per_minute" in body or "requestsperminute" in body or "rpm" in body:
                 return "quota_exceeded_rpm"
             return "unknown_quota_error"
         if error.code >= 500:
@@ -364,7 +372,7 @@ def main() -> int:
         return 1
     now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     state = merge_success_state(project["state"], {
-        "provider": state.get("provider", "gemini"),
+        "provider": project["state"].get("provider", "gemini"),
         "project_slug": project["slug"],
         "last_reviewed_commit": git_text(root, "rev-parse", "HEAD"),
         "source_readme_sha256": project["readme_sha256"],
