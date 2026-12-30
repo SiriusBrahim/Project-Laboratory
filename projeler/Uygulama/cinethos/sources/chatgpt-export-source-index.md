@@ -18,7 +18,7 @@ Dışa aktarım JSON'unda kimlik bazında doğrulanan mesaj kaydı sayıları a�
 
 - 2026-12-21 — Dalları Birleştirme — 6b2934cd-f50c-83ed-bbea-28b850c74138 — 9 mesaj
 
-**Doğrudan ChatGPT kaynak toplamı: 11 sohbet / 370 mesaj.**
+**Doğrudan ChatGPT kaynak toplamı: 10 sohbet / 361 mesaj.**
 
 ## Ortak/çapraz bağlam
 - 2026-12-21 — Otomasyonları Hatırlama — 6b298c02-3c00-83eb-a975-b456cc00063a (merkezi Project-Laboratory envanterine sohbetleri taşıma ve ChatGPT Projeler alanı ile GitHub klasörlerini ayırt etme üzerine genel arşiv/otomasyon sohbeti; Cinethos ürün kaynağı değildir.)
