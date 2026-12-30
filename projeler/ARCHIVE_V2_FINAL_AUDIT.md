@@ -261,3 +261,16 @@ Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç t
 | Spotify Playlist Scraper | 2 Gemini sohbeti / 70 mesaj. | DECISIONS.md'ye kullanıcı kaynak talebi ve henüz seçilmemiş teknik kararların sınırı eklendi. Kod/build/deployment kanıtı yok. |
 
 **İkinci beşli sonucu:** İki proje belgesinde düzeltme yapıldı (Sirius AI Haber timeline, Spotify karar kaydı). Diğer üç projede belge çelişkisi veya kanıtla desteklenen düzeltme ihtiyacı görülmedi. Eksik ikili dosyalar tamamlandı sayılmadı; uygulama testleri çalıştırılmadı.
+
+
+## 24. 31.12.2026 — Aşama 4 üçüncü beşli proje içerik ve kaynak sahipliği denetimi
+
+| Proje | Kontrol sonucu | Düzeltme / karar |
+|---|---|---|
+| Adım Ödüllü Uygulama | 1 Gemini sohbeti; erken fikir ve iş modeli araştırması. | “Yürüyüş Ödülü” aynı projenin alternatif adıdır; ApproveMe ayrıdır. Ödül, gelir, doğrulama, hile önleme ve platform kararları açık; kod/pilot kanıtı yok. |
+| AI Agent Browser Studio | 3 Gemini sohbeti / 9 mesaj; AI Debate ve Coding Studio modları. | İki ilişkili keşif sohbeti doğrudan kapsam dışı tutulmuş. AI Yazar Stüdyosu ile paylaşılan eski kaynak klasörleri mükerrer proje sahipliği sayılmadı. |
+| AI Yazar Stüdyosu / Literary OS | Doğrudan 17 Gemini/268 + 7 ChatGPT/261 = 24 sohbet/529 mesaj. | PROJECT_HISTORY ve TIMELINE'dan altı yeniden atanmış/genel keşif kaydı çıkarıldı; DECISIONS ve NEXT_STEPS kaynak sayımı düzeltildi. AI Debate/Coding Studio kayıtları ayrı projeye aittir. |
+| Android Icon Pack | 1 ChatGPT sohbeti / 2 mesaj; yalnızca yöntem sorusu. | Tasarım/uyumluluk/yayın kararı veya uygulama kanıtı yok; mevcut kaynak sınırı tutarlı. |
+| Antik Bilgi Ağı | 1 Gemini + 2 ChatGPT sohbeti / 10 mesaj. | Erken ürün fikri olarak korunur; önerilen RAG/bilgi grafiği ve araştırma hipotezleri kesin karar/bilimsel bulgu değildir. Ekin içeriği erişilebilir değildir. |
+
+**Üçüncü beşli sonucu:** AI Yazar Stüdyosu kaynak sahipliği ve sayım çelişkisi giderildi. Diğer dört projede mevcut kaynak/kanıt sınırları tutarlı bulundu. Hiçbir kaynak dosyası veya binary silinmedi; uygulama testi yapılmadı.
