@@ -43,6 +43,6 @@
 | `txt/news-processor-f0ef5c23d9ec857f.txt` | 10349 B | `b4787542469d2dcefabfeacf2100648415a68d87fb4172ac382525204d52a909` | `Uygulama/sirius-ai-haber/sources/external_sources/news-processor-f0ef5c23d9ec857f.txt` |
 | `txt/news-processor-f63f8e488dd51732.txt` | 14257 B | `62de70786d00d0434c84ca94e01668af8a7252625a0d12f4d8d82f6767ee60ed` | `Uygulama/sirius-ai-haber/sources/external_sources/news-processor-f63f8e488dd51732.txt` |
 | `txt/semantikyeni-a3c3c270c8a67445.txt` | 31511 B | `d09be005c1286c39f73f8afd498a3c80c73983879161384bfbdea73788256bcc` | `Uygulama/sirius-ai-haber/sources/external_sources/semantikyeni-a3c3c270c8a67445.txt` |
-| `zip/SiriusAIHaber-7f1fc0e1250c57fc.zip` | 58961468 B | `49a0b69ad5aaa962b9526495d01aa9cf9e219a4342c5857c8bc060d1423a348e` | `Uygulama/sirius-ai-haber/sources/external_sources/SiriusAIHaber-7f1fc0e1250c57fc.zip` |
-| `zip/SiriusAIHaber-d6e381a110d267a0.zip` | 58961468 B | `49a0b69ad5aaa962b9526495d01aa9cf9e219a4342c5857c8bc060d1423a348e` | `Uygulama/sirius-ai-haber/sources/external_sources/SiriusAIHaber-d6e381a110d267a0.zip` |
-| `zip/SiriusAIHaber-dcfdaa78bc7e95ae.zip` | 58961468 B | `49a0b69ad5aaa962b9526495d01aa9cf9e219a4342c5857c8bc060d1423a348e` | `Uygulama/sirius-ai-haber/sources/external_sources/SiriusAIHaber-dcfdaa78bc7e95ae.zip` |
+| `zip/SiriusAIHaber-7f1fc0e1250c57fc.zip` | 58961468 B | `49a0b69ad5aaa962b9526495d01aa9cf9e219a4342c5857c8bc060d1423a348e` | PENDING — not present in current GitHub tree |
+| `zip/SiriusAIHaber-d6e381a110d267a0.zip` | 58961468 B | `49a0b69ad5aaa962b9526495d01aa9cf9e219a4342c5857c8bc060d1423a348e` | PENDING — not present in current GitHub tree |
+| `zip/SiriusAIHaber-dcfdaa78bc7e95ae.zip` | 58961468 B | `49a0b69ad5aaa962b9526495d01aa9cf9e219a4342c5857c8bc060d1423a348e` | PENDING — not present in current GitHub tree |
