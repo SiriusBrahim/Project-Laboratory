@@ -287,3 +287,16 @@ Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç t
 | Dilekçe Stüdyosu AI | 1 Gemini sohbeti / 5 mesaj; tek operatörlü kişisel dilekçe akışı. | Kullanıcı gereksinimleri tutarlı; ekli HTML, API entegrasyonu ve çalışan uygulama doğrulanamadı. |
 
 **Dördüncü beşli sonucu:** Celebrity Score ve Cinethos kaynak/karar belgelerinde düzeltmeler yapıldı. Cinethos'un 25/25 harici kaynak dosyası GitHub'da bulundu. At Yarışı ve Dilekçe ekleri için yalnızca dışa aktarım metadata'sı vardır; içerik kanıtı yoktur. Hiçbir uygulama build'i veya canlı servis bu turda test edilmedi.
+
+
+## 26. 31.12.2026 — Aşama 4 beşinci beşli kaynak ve mimari sınır denetimi
+
+| Proje | Kontrol sonucu | Düzeltme / karar |
+|---|---|---|
+| Element Savaş Oyunu | 1 Gemini + 1 ChatGPT sohbeti; 2.775 byte destekleyici not dosyası GitHub'da mevcut. | Çekirdek oyun fikri ile asistanın oyun türü/kimya önerileri ayrıldı; not dosyası bağımsız sohbet veya bilimsel kaynak sayılmadı. |
+| İlham Uygulaması | 1 Gemini sohbeti / 2 mesaj; mevcut uygulama inceleme talebi. | Yerel kod eki yok; Gemini'nin teknik açıklamaları çalışan kod kanıtı değildir. |
+| İZ Game | 4 Gemini/32 + 1 ChatGPT/100 = 5 sohbet/132 mesaj; 54 manifest kaydı ve 54 GitHub dosyası. | Kullanıcı oyun kuralları tutarlı; APK/build ve 48 harita testi bağımsız doğrulanmadı. |
+| Kelime Labirenti | Mobil Lades'teki tek Gemini sohbetinin 3 turu / 6 mesajlık segmenti. | Kaynak dosya adı 19.03.2026, ilgili mesaj zamanları 09.04.2026; bu fark source index ve timeline'da açıklandı. |
+| Kitap Parçaları Arşivi | 1 Gemini + 1 ChatGPT sohbeti / 10 mesaj; kullanıcı onaylı bağımsız AI/LLM'siz çekirdek vizyonu. | Sentezde embedding ifadesi AI/LLM'siz, açıklanabilir sözcüksel/istatistiksel arama sınırına göre düzeltildi. |
+
+**Beşinci beşli sonucu:** Kitap Parçaları Arşivi ve Kelime Labirenti'nde iki kaynak açıklığı giderildi. İZ Game 54/54 dosya eşleşmesiyle doğrulandı. İlham uygulamasının yerel kod eki eksik kaldı; Element Savaş not eki mevcut. Çalışan uygulama veya performans iddiası eklenmedi.
