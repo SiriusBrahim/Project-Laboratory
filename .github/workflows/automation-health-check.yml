@@ -1,6 +1,15 @@
 name: Automation Health Check
 
 on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/automation-health-check.yml'
+      - '.github/workflows/gemini-project-review.yml'
+      - '.github/workflows/gemini-writing-review.yml'
+      - 'scripts/gemini_project_review.py'
+      - 'scripts/gemini_writing_review.py'
   workflow_dispatch:
   schedule:
     # 07:00 UTC = 10:00 Türkiye saati
@@ -84,6 +93,7 @@ jobs:
           PY
 
       - name: Check scheduled workflow health
+        if: github.event_name != 'pull_request'
         uses: actions/github-script@v7
         with:
           script: |
