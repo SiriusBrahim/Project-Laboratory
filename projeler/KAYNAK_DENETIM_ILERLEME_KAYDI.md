@@ -411,3 +411,16 @@ Bu grup, 3. grubun son kaydından sonraki kronolojik sırada, mevcut proje kayna
 - “Galeri oluşturma”, “HTML CSS Öğrenme” ve “Korku teması uygulama” sohbetleri öğrenme/tekil görsel tema talepleri olduğundan proje klasörüne dönüştürülmedi.
 - Yeni proje kökü oluşturulmadı. Klasör ağacının doğrudan sayımı 32 uygulama + 21 yazarlık + 4 fiziksel = **57 proje kökü** veriyor. Buna karşılık `CHATGPT_EXPORT_PROJECT_INVENTORY.md` son notunda 59 yazıyor. Bu iki kayıt çeliştiğinden toplam sayı bu aşamada kesinleştirilmedi; 59 değeri doğrulanmış kabul edilmedi ve envanter belgesindeki fark ayrıca uzlaştırılmalı.
 - Ham sohbet JSON/ZIP/transkript GitHub'a yüklenmedi.
+
+
+### 2026-12-30 — Kullanıcı kararı: PDF metin arşivi genel amaçlı uygulama yönüne alındı
+
+Önceki 7. grup incelemesinde “Uygulama Planı” (`6adbcbee-3564-83ed-b981-e7223a50cb79`) sohbeti erken aşama proje adayı olarak bırakılmıştı. Kullanıcı, 2026-12-30 tarihinde bu fikrin genel amaçlı bir uygulama olarak geliştirilebileceğini açıkça belirtti. Kapsam yalnızca kişisel kitap/PDF parçalarını arşivlemekle sınırlı değildir.
+
+**Ürün yönü:** PDF ve benzeri belgelerden çıkarılan metinleri otomatik sınıflandıran, konu ve kavram ilişkilerini kuran, aranabilir ve keşfedilebilir bir metin bilgi arşivi.
+
+**Temel teknik ilke:** Yapay zekâ modeli/servisi kullanmadan, metin sınıflandırma ve anlamsal ilişkilendirmede yapay zekâ kalitesine yaklaşmayı hedeflemek. Bu bir başarı garantisi değil, ölçülebilir ürün hedefidir. Klasik NLP, dilbilimsel/istatistiksel özellikler, sözlükler ve ontolojiler, TF-IDF/BM25, konu modelleme, benzerlik ölçümleri, kural tabanlı çıkarım ve açıklanabilir puanlama gibi yöntemler değerlendirilecektir. Performans, etiketli test kümesi ve insan değerlendirmesiyle ölçülmelidir.
+
+**Sınır:** Bu ürün CineTrack/Cinethos'tan bağımsızdır. Önceki PDF arşivi sohbetinin yalnızca “ilişki keşfi” bölümünün CineTrack'e uyarlanması kararı değişmez; genel amaçlı belge/metin sınıflandırma ürünü CineTrack'in alt modülü yapılmayacaktır.
+
+Bu karar, fikrin ayrı uygulama projesi olarak geliştirilmesi yönünü onaylar. Bu kayıtla birlikte henüz proje klasörü, teknik mimari veya uygulama kodu oluşturulmuş sayılmaz; bunlar ayrı proje başlatma ve tasarım adımlarında hazırlanacaktır.
