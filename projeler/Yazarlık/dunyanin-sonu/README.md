@@ -10,9 +10,9 @@ Bu klasör, Dinozor-UFO romanı hattına ait 2026-02-23 Gemini ve 2026-03-02 Cha
 
 ## Sonuçların kapsam sınırı
 
-- Bu belgeler yalnızca mevcut sohbet kayıtlarından çıkarılmıştır.
+- Bu belgeler kaynak sohbet kayıtları ve proje klasöründeki tarihli kaynak arşivinden çıkarılmıştır.
 - Sohbetlerde doğrulanmamış veya belirsiz bilgiler 'Belirtilmemiş / Açık soru' olarak ele alınmıştır.
-- Kaynak kodun güncel derlenebilirliği veya canlı servis durumu ayrıca doğrulanmalıdır.
+- Romanın nihai metni ile video çalışmasının tamamlanmış üretim/yayın durumu bağımsız olarak doğrulanmamıştır.
 
 ## Arşiv belgeleri
 
@@ -21,17 +21,16 @@ Bu klasör, Dinozor-UFO romanı hattına ait 2026-02-23 Gemini ve 2026-03-02 Cha
 - Sonraki adımlar: NEXT_STEPS.md
 - Proje geçmişi: PROJECT_HISTORY.md
 - Ayrıntılı kaynak sentezi: sources/DETAILED_SOURCE_SYNTHESIS.md
+- 2026-12-22 video kaynak arşivi: sources/2026-12-22-kaynak-sohbet-arsivi.md
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+## Birleşik Sohbet Analizi
 
 - Ham sohbet kaynakları: Gemini `1`, ChatGPT `1`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+- Güncel karar ve içerik sınırı: `TIMELINE_VE_KARARLAR.md`.
+- Video kaynak arşivi dışa aktarım sohbet toplamına dahil değildir; ayrı bir proje içi kaynak devir belgesidir.
+- Belirtilmemiş olay örgüsü, karakter, kanon veya video üretim durumu uydurulmamalıdır.
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+## Dış Kaynaklar
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+- Doğrulanmış harici binary dosya sayısı: **0**.
+- Manifest: `sources/EXTERNAL_SOURCES.md`.
