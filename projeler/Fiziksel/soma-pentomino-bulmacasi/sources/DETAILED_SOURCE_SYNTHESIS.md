@@ -3,7 +3,7 @@
 ## Kaynak kapsamı
 
 - Ham kaynak: 1 sohbet, 6 mesaj.
-- Ham metinler `ham_sohbetler/` altında korunur.
+- Tam sohbet metni kaynak ZIP'te korunur; GitHub deposuna ham transkript kopyalanmamıştır.
 
 ## Doğrulanmış içerik
 
@@ -13,7 +13,7 @@
 
 ## Kaynaklar
 
-- ChatGPT: `ham_sohbetler/chatgpt_2025-06-08_fiziksel-tetris-tasar-m.md` — 6 mesaj — Fiziksel Tetris’in parça temizleme sorunu ardından Soma/Pentomino fikri.
+- ChatGPT: `tum_projeler_tam_export.zip içindeki ChatGPT kaydı: `chatgpt_2025-06-08_fiziksel-tetris-tasar-m.md` (ZIP yolu: `projeler/Fiziksel_Isler/soma-pentomino-bulmacasi/`)` — 6 mesaj — Fiziksel Tetris’in parça temizleme sorunu ardından Soma/Pentomino fikri.
 
 ## Sınırlar
 
