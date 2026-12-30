@@ -3,7 +3,7 @@
 - Kaynak arşivi: tum_projeler_tam_export.zip.
 - Toplam 7 benzersiz sohbet / 25 mesaj.
 - Gemini: 1 sohbet / 2 mesaj.
-- ChatGPT: 5 sohbet / 21 mesaj.
+- ChatGPT: 6 sohbet / 23 mesaj.
 
 ## Gemini kaynağı
 - 2026-03-09_adam-tanri-senin.md — 2 mesaj; 2025 Tanrı ile Diyalog sahnesinin 2026 Ayna taslak evrenindeki devamı.
