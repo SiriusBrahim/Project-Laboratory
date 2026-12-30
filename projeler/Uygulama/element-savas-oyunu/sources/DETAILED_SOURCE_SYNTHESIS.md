@@ -2,8 +2,8 @@
 
 ## Kaynak kapsamı
 
-- Gemini: `ham_sohbetler/2026-10-29_element-oyun-text.md` — 29.10.2026 tarihli 1 kullanıcı turu ve Gemini yanıtı.
-- ChatGPT: `ham_sohbetler/chatgpt_2026-10-29_oyun-fikri-tasar-m.md` — conversation ID `6ae3904a-1448-83eb-9d35-68e1e26aeb4d`; JSON'da 3 mesaj kaydı.
+- Gemini: ZIP içindeki `2026-10-29_element-oyun-text.md` (ham transkript GitHub'a kopyalanmamıştır) — 29.10.2026 tarihli 1 kullanıcı turu ve Gemini yanıtı.
+- ChatGPT: ChatGPT dışa aktarımındaki `6ae3904a-1448-83eb-9d35-68e1e26aeb4d` sohbeti — conversation ID `6ae3904a-1448-83eb-9d35-68e1e26aeb4d`; JSON'da 3 mesaj kaydı.
 - Ek dosya: `sources/Notes_261029_212803.txt` — 2,775 byte; ChatGPT JSON'unda kullanıcı mesajına eklenmiş Gemini tavsiye metni.
 
 Bu nedenle proje iki kaynak konuşma ve bir destekleyici ek içerir. Ek dosya bağımsız sohbet veya doğrulanmış bilimsel kaynak değildir.
