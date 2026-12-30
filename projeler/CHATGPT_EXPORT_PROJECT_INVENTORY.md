@@ -322,3 +322,12 @@ Bu düzeltmeler yeni kök proje oluşturmaz; kanonik proje sayısı **59** olara
 ## 30.12.2026 — Proje sınıflandırması dışında tutulan içerik
 
 Kullanıcı kararıyla Suno, şarkı, müzik, şarkı sözü ve benzeri müzik üretimi/denemesi sohbetleri proje envanteri kapsamı dışındadır. Bunlar proje veya proje adayı sayılmaz; proje kökü ve kaynak indeksi oluşturulmaz.
+
+## 2026-12-30 — 9. grup sınıflandırma sonucu
+
+- **Mevcut projelere bağlananlar:** Pixelfang: Snake Maze — “Pixelfang geliştirme ve Android test kontrolü (10)” (24 mesaj); CineTrack / Cinethos — “Android_Native (2)” (97 mesaj) ve “Tasarım Önerileri (2)” (7 mesaj). Üç kaynak da ilgili proje indekslerinde zaten kayıtlıdır; yeni satır/klasör açılmadı.
+- **Genel arşiv ve otomasyon çapraz bağlamı:** “İki Eseri Yazımda Geliştir” (7 mesaj) ve “Ücretsiz görev limitleri (10)” (21 mesaj). Bunlar bağımsız uygulama/yazarlık projesi olarak değerlendirilmedi.
+- **Proje dışı:** “Kuranda Yaratılış Evreleri” (5 mesaj), yalnızca asistan mesajı içeren “Eserleri Yazımda Geliştir” (4 mesaj) ve müzik/Suno kapsam dışı kuralına giren “Suno Ağıt Güçlendirme” (2 mesaj) ile “Türkçe Şarkı Düzenleme” (10 mesaj).
+- **KPSS kapsam kararı:** “KPSS Promptu Hazırlama” (162 mesaj) daha önce kullanıcı talebiyle kaldırılan KPSS Tercih Analizi ve Excel Otomasyonu'yla ilişkilidir. Yeni sohbetin varlığı, 2026-12-24 tarihli kaldırma kararını değiştirmez; proje aktif envantere alınmamıştır.
+
+Bu grup yeni proje kökü oluşturmaz. Kanonik proje klasörleri sayısı değişmemiştir.
