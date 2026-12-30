@@ -2,7 +2,7 @@
 
 - Kategori: Yazarlik
 - Depo durumu: Mevcut
-- Ham sohbet sayısı: 25 (Gemini 19, ChatGPT 6; toplam 536 mesaj)
+- Doğrudan proje kaynakları: **24 sohbet / 532 mesaj** (Gemini 19 / 284; ChatGPT 5 / 248). Ayrıca 1 çapraz bağlam ChatGPT sohbeti / 4 mesaj vardır; tüm kaynak kümesi 25 sohbet / 536 mesajdır.
 
 ## Kapsam
 
@@ -24,7 +24,7 @@ Bu klasör, Gemini ve ChatGPT sohbet geçmişinde Hikâye Editörlüğü / Yank�
 
 ## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-- Ham sohbet kaynakları: Gemini `19`, ChatGPT `6` (toplam 25 sohbet / 536 mesaj).
+- Doğrudan proje kaynakları: Gemini `19` / `284`, ChatGPT `5` / `248` (toplam 24 / 532); çapraz bağlam: ChatGPT 1 / 4.
 - Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
 - Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
 - Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
