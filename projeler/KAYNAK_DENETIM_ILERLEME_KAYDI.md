@@ -466,3 +466,29 @@ Bu karar, fikrin ayrı uygulama projesi olarak geliştirilmesi yönünü onaylar
 Kullanıcının açık kararı: **Suno, şarkı, müzik, şarkı sözü ve benzeri müzik üretimi/deneme sohbetleri proje arşivinin dışında tutulacak; proje olarak değerlendirilmeyecek.** Bu kural geçmişe dönük ve sonraki tüm kaynak denetimlerinde geçerlidir. Bu sohbetler genel ham dışa aktarımda bulunabilir ancak proje envanterine, proje kaynak indekslerine veya yeni proje adaylarına alınmaz. Önceki gruplarda bu sınıfa yanlışlıkla proje ilişkisi verilmiş kayıtlar yeniden gözden geçirilecek.
 
 8. grup düzeltmesi: “Şarkı Sözlerini Güçlendir (1)” (`6afa37d1-408c-83ed-ad65-392aea32764e`, 3 mesaj) artık proje ilişkisiyle anılmayacaktır; **proje arşivi dışında / proje sınıflandırması yapılmaz** olarak kabul edilir.
+
+### 2026-12-30 — Artık-küme denetimi, 9. grup (10 sohbet)
+
+8. grubun son kaydı olan “Şarkı Sözlerini Güçlendir (1)” sonrasındaki kronolojik 10 sohbet, ham dışa aktarım JSON'undan tam mesaj kayıtlarıyla incelendi. Başlık, UUID, tarih ve mesaj sayıları kaynak dosyalarından doğrulandı; merkezi manifest ve mevcut proje kaynak indeksleriyle karşılaştırıldı.
+
+| Sohbet | Conversation ID | Mesaj | Sınıflandırma / gerekçe |
+|---|---|---:|---|
+| Pixelfang geliştirme ve Android test kontrolü (10) | `6b0c29bf-34c0-83ed-885a-f74dbf911c8f` | 24 (5 kullanıcı, 19 asistan) | Pixelfang: Snake Maze oyunundaki yiyecek türleri/etkileri, modern tema ve Game Over donması, teknik kalite ve güvenilirlik testleri. Mevcut Pixelfang projesinin devamı; kaynak indeksi zaten içeriyor. |
+| Suno Ağıt Güçlendirme | `6b0c3a65-37a0-83eb-849e-902a72ffa48a` | 2 (1 kullanıcı, 1 asistan) | Suno ağıt/şarkı üretimi denemesi. Kullanıcının müzik/Suno dışlama kuralı gereği proje arşivi dışında. |
+| Kuranda Yaratılış Evreleri | `6b0ca987-8440-83eb-b96f-8b5f7ffaf063` | 5 (1 kullanıcı, 4 asistan) | Kur'an'daki yaratılış anlatısı ile kozmolojik evreler hakkında tekil bilgi/tartışma; bağımsız yazarlık veya uygulama projesi kararı yok. Proje dışı. |
+| Türkçe Şarkı Düzenleme | `6b11bdcc-84d8-83eb-ab85-d25c3e2a82e1` | 10 (4 kullanıcı, 6 asistan) | Suno için Türkçe şarkı uyarlaması ve söz/stil düzenleme denemesi. Müzik/Suno dışlama kuralı gereği proje arşivi dışında. |
+| Android_Native (2) | `6b1fc683-3690-83eb-8944-cf47994a9068` | 97 (8 kullanıcı, 89 asistan) | Proxy'nin APK içinde kullanımı ve uygulamaya bağlanmadan ayrı proxy altyapısı hazırlama, yapılandırma ve derleme hatası takibi. Mevcut **CineTrack / Cinethos** Android Native geliştirme zincirinin doğrudan kaynağı; Cinethos kaynak indeksinde zaten kayıtlı. |
+| İki Eseri Yazımda Geliştir | `6b203f99-c358-83eb-9c1a-1e13cd7ee68e` | 7 (1 kullanıcı, 6 asistan) | Kullanıcının Projeler alanında düzenlediği yazılı eser ve uygulama sohbetlerinin GitHub'daki mevcut proje taslaklarına işlenmesi yönündeki genel arşiv talimatı. Bağımsız eser/proje değildir; proje arşivinin yürütülmesine ilişkin çapraz bağlam kaydıdır. |
+| Tasarım Önerileri (2) | `6b217b34-ac50-83eb-b3da-99021917d44d` | 7 (3 kullanıcı, 4 asistan) | Cinethos profil ekranına ilişkin Jetpack Compose kodu ve tasarım iterasyonları. Mevcut **CineTrack / Cinethos** projesinin devamı; kaynak indeksinde zaten kayıtlı. |
+| Ücretsiz görev limitleri (10) | `6b21d6a8-1844-83ed-b183-77b7fd1e8cd5` | 21 (4 kullanıcı, 17 asistan) | Gemini Project Review ve Gemini Writing Review otomasyonlarının hata düzeltmeleri/başarılı çalışma durumu ile genel Project-Laboratory arşiv talimatlarını içerir. Mevcut proje otomasyonlarına/arşiv sürecine ilişkin çapraz bağlamdır; yeni uygulama veya yazarlık projesi değildir. Cinethos indeksinde ürün kaynağı değil, çapraz bağlam olarak kayıtlıdır. |
+| Eserleri Yazımda Geliştir | `6b22eb22-a7c4-83eb-a439-7b456eec99a7` | 4 (0 kullanıcı, 4 asistan) | Kullanıcı mesajı içermeyen, yalnızca asistan kayıtlarından oluşan sohbet. Kullanıcı kararı veya bağımsız proje içeriği kanıtı bulunmadığından proje kaynağı sayılmadı. |
+| KPSS Promptu Hazırlama | `6b244056-3e64-83ed-a1a4-7072e174cab7` | 162 (34 kullanıcı, 128 asistan) | KPSS tercihleri için kişiselleştirilmiş Excel filtreleme/puanlama sistemi ve formüller üzerine kapsamlı devam sohbeti. Ancak **KPSS Tercih Analizi ve Excel Otomasyonu** projesi 2026-12-24 tarihinde kullanıcının açık talebiyle arşivden kaldırılmıştı. Bu yeni sohbet, önceki kaldırma kararını kendiliğinden geçersiz kılmaz; kaynak ham dışa aktarımda kalır ancak proje envanterine/indeksine geri eklenmez. |
+
+#### Grup değerlendirmesi
+
+- Üç sohbet mevcut proje kaynaklarına bağlandı: bir Pixelfang ve iki Cinethos. Bu üç sohbetin UUID'leri ilgili kaynak indekslerinde zaten bulunduğundan mükerrer kayıt eklenmedi.
+- İki sohbet (İki Eseri Yazımda Geliştir; Ücretsiz görev limitleri) genel arşiv/otomasyon yürütme bağlamı olarak değerlendirildi; bağımsız proje kaynağı sayılmadı.
+- İki müzik/Suno sohbeti açık kullanıcı kuralı gereği proje arşivi dışında bırakıldı.
+- Kuranda Yaratılış Evreleri ve kullanıcı mesajı olmayan Eserleri Yazımda Geliştir sohbetleri proje dışıdır.
+- KPSS sohbeti kapsamlı olsa da daha önceki açık kaldırma kararı nedeniyle proje klasörüne geri alınmadı.
+- Bu grupta yeni proje kökü oluşturulmadı. Ham sohbet JSON/ZIP/transkript GitHub'a yüklenmedi.
