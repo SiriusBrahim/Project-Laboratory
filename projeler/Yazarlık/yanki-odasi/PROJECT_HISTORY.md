@@ -28,7 +28,7 @@
 - 2026-08-21 - [Gemini] `2026-08-21_ekteki-hikayeyi-editor.md` - 1 mesaj
 - 2026-08-21 - [Gemini] `2026-08-21_hikaye-i-ncelemesi-editoryal.md` - 1 mesaj
 
-Toplam: Gemini 19, ChatGPT 6; 25 sohbet / 536 mesaj.
+Kaynak kümesi toplam: Gemini 19 / 284, ChatGPT 6 / 252; 25 sohbet / 536 mesaj. ChatGPT kayıtlarından 5 sohbet / 248 mesajı doğrudan projeye, 1 sohbet / 4 mesajı çapraz bağlama aittir. Doğrudan proje toplamı 24 sohbet / 532 mesajdır.
 
 ## Kaynak sınırı
 
@@ -37,7 +37,7 @@ Bir konuşmada geçen bildirimler güncel canlı sistem durumu olarak kabul edil
 
 ## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-- Ham sohbet kaynakları: Gemini `19`, ChatGPT `6` (toplam 25 sohbet / 536 mesaj).
+- Doğrudan proje kaynakları: Gemini `19` / `284`, ChatGPT `5` / `248` (toplam 24 / 532); çapraz bağlam: ChatGPT 1 / 4.
 - Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
 - Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
 - Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
