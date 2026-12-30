@@ -9,10 +9,11 @@
 | 2025-06-21 | ChatGPT | `chatgpt_2025-06-21_en-yak-n-y-ld-zlar.md` | En yakın yıldızlar ve Proxima Centauri’nin görünür hareketi hakkında soru-cevap. |
 | 2026-01-22 | ChatGPT | `chatgpt_2026-01-22_samanyolu-dalgalanmas-ve-uranus.md` | Samanyolu diskinin dalgalı yapısı ve Uranüs’ün halkalarıyla olası ilişki hakkında bilimsel soru. |
 | 2026-02-28 | ChatGPT | `chatgpt_2026-02-28_y-ld-zlararas-seyahat-ve-erisim.md` | Yıldızlararası seyahate erişim, kriyojenik yolculuk ve olası keşif görevleri üzerine varsayımsal tartışma. |
-| 2026-03-20 | ChatGPT | `chatgpt_2026-03-20_gelecegin-medeniyet-senaryolar.md` | İleri teknolojiye ulaşmış ve gerilemiş gelecek medeniyet senaryolarını karşılaştıran düşünce sorusu. |
 | 2026-03-26 | Gemini | `2026-03-26_enok-tufan-kitabi.md` | Enok Kitabı’nın konusu hakkında bilgi sorusu; roman kurgusu için doğrulanmış karar değildir. |
 | 2026-05-29 | ChatGPT | `chatgpt_2026-05-29_komplo-teorisi.md` | Kullanıcı yeni, çağdaş bir komplo kuramı fikri ve başka yapay zekâların ekli yanıtlarının değerlendirmesini istedi; ek dosya arşivde yok. |
 | 2026-07-01 | ChatGPT | `chatgpt_2026-07-01_sirius-atlantis-antika-roman.md` | Sirius Atlantis ve Sirius Antika adlarını bağlantılı ama ayrı sürümler/soylar olarak ele alan roman serisi fikri konuşuldu. |
+
+2026-03-20 tarihli “Geleceğin Medeniyet Senaryoları” sohbeti, aynı gün Gemini'de açılan paralel kullanıcı talebiyle birlikte `Yazarlık/bilimkurgu-evreni-gelistirme` projesine atanmıştır; bu zaman çizelgesinin doğrudan kaynak toplamına dahil değildir.
 
 ## 2. Özellik ve karar yaşam döngüsü
 
