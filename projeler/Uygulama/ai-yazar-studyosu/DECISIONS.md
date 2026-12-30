@@ -12,7 +12,7 @@
 
 ## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-- Ham sohbet kaynakları: Gemini `23`, ChatGPT `7`.
+- Doğrudan ham sohbet kaynakları: Gemini `17` sohbet / `268` mesaj, ChatGPT `7` sohbet / `261` mesaj; toplam `24 sohbet / 529 mesaj`. Altı kayıt eski Gemini kümesinden başka projeye veya genel keşfe ayrılmıştır.
 - Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
 - Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
 - Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
@@ -23,3 +23,11 @@
 - Kaynaklar: `sources/external_sources/` altında tutulur.
 - Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
 - Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+
+## 2026-12-31 — Kaynak sahipliği kararı
+
+- AI Yazar Stüdyosu'nun kanonik doğrudan kaynak kapsamı Gemini 17/268 ve ChatGPT 7/261'dir.
+- AI Debate ve Coding Studio sohbetleri AI Agent Browser Studio'ya aittir; Dilekçe Stüdyosu sohbeti kendi uygulama projesine aittir.
+- Genel chatbot ve yerel/ücretsiz AI keşifleri doğrudan ürün kaynağı sayılmaz.
+- Aynı Gemini konuşma grubunun eski arşiv klasöründe görünmesi, ilgili kaydın iki projede birden doğrudan kaynak olarak sayılmasını haklı çıkarmaz.
