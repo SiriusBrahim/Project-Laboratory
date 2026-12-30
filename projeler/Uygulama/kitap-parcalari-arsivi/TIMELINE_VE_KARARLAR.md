@@ -10,6 +10,8 @@ Bu dosya, kaynak sohbetlerde doğrulanan kullanıcı taleplerini ve daha sonraki
 | 2026-10-23 | Aynı sohbet içindeki çapraz talep | Aynı ID | İlişki keşfi fikrinin CineTrack'e uyarlanması istendi. Bu yan talep PDF projesinin kapsamına değil, CineTrack/Cinethos bağlamına aittir. |
 | 2026-12-30 | Kullanıcı onaylı mimari vizyon | Bu konuşma dizisi | Bağımsız genel amaçlı PDF/metin bilgi motoru; çekirdekte AI/LLM kullanmayan, açıklanabilir deterministik/istatistiksel analiz yaklaşımı; ileride Antik Bilgi Ağı adaptörü olasılığı. |
 
+**Dışa aktarım kaynak toplamı:** 2 sohbet / 10 mesaj (Gemini 1 / 2; ChatGPT 1 / 8).
+
 ## Kullanıcı tarafından onaylanan kararlar
 
 1. Proje, Antik Bilgi Ağı'nın alt modülü değil, bağımsız genel amaçlı belge işleme ve bilgi keşfi uygulamasıdır.
