@@ -434,3 +434,28 @@ Bu karar, fikrin ayrı uygulama projesi olarak geliştirilmesi yönünü onaylar
 - Hedef mimari ve kalite ölçütleri `VISION.md`; kullanıcı kararları `DECISIONS.md`; mevcut doğrulama sınırları `CURRENT_STATUS.md`; önerilen aşamalar `NEXT_STEPS.md` içinde.
 - TF-IDF, BM25, n-gram, ontoloji, konu modelleme ve grafik algoritmaları teknoloji kararı değil, araştırılacak adaylar olarak işaretlendi. “AI seviyesinde başarı” ölçülmüş sonuç değil, Precision/Recall/F1, Top-k ve insan değerlendirmesiyle sınanacak vizyon hedefidir.
 - Yeni proje kökü envantere eklendi. Toplam klasör sayısı ayrıca yeniden sayılmadı; önceki 57 kök sayımı ile envanter belgesindeki eski 59 sayısı arasındaki tutarsızlık bu kayıtla çözülmüş sayılmaz.
+
+
+### 2026-12-30 — Artık-küme denetimi, 8. grup (10 sohbet)
+
+7. grubun son kaydı olan “Zevk Profili Tasarımı” sonrasındaki kronolojik 10 sohbet, ham dışa aktarım JSON'undan tam mesaj kayıtlarıyla incelendi. Başlıklar, UUID'ler ve mesaj sayıları kaynak dosyalarından doğrulandı; merkezi manifest ve mevcut proje kaynak indeksleriyle karşılaştırıldı.
+
+| Sohbet | Conversation ID | Mesaj | Sınıflandırma / gerekçe |
+|---|---|---:|---|
+| Görsel Tasarım İyileştirme | `6aebbcd5-2efc-83eb-a759-1a7bc6bd0793` | 12 (2 kullanıcı, 10 asistan) | CineTrack arayüzünün yalnızca görsel katmanını iyileştirme ve profil izleme listelerinde dikey kaydırma sorununu çözme. Kullanıcı özellikle bellek/veri/iş mantığına dokunulmamasını istedi. Mevcut **CineTrack / Cinethos** projesinin doğrudan kaynağı; kaynak indeksinde kayıtlı. |
+| Kod Hatası Düzeltme | `6aee3f23-a4e8-83eb-852f-e5f6d37cdd72` | 38 (4 kullanıcı, 34 asistan) | Kare ve dört üçgen yüzden oluşan 405 hücreli piramit açınımının koordinat, merkezleme ve terminal gösterimi; oyun altyapısında kullanılacak geometrik hücre verileri. Konu **Kromatik Sudoku** piramit geometrisiyle aynı kaynak zincirine doğrudan bağlıdır; ilgili indeks kaydı mevcut. |
+| triangle üçgen oyunu taslak | `6af0c88e-10c8-83ed-885d-32ae4b9a1a23` | 8 (4 kullanıcı, 4 asistan) | Eşkenar üçgende 60° geometriyle kenara paralel, kademeli kısalan çizgilerin koordinatlarının hesaplanması. Ayrı **Triangle / Üçgen Oyunu** projesinin doğrudan teknik taslak sohbetidir; kendi kaynak indeksinde kayıtlıdır. |
+| Uygulama İnceleme Raporu | `6af0cf5c-761c-83ed-81be-864273a00453` | 30 (1 kullanıcı, 29 asistan) | Kullanıcının CineTrack GitHub deposu için uzman yazılım/tasarım incelemesi istemesi. Mevcut **CineTrack / Cinethos** projesinin doğrudan denetim kaynağı; indeksinde kayıtlıdır. |
+| Oyun İnceleme Raporu | `6af200d2-d448-83eb-9af5-37d2f0db9ae1` | 67 (5 kullanıcı, 62 asistan) | SnakeMaze Android oyununun Pixelfang: Snake Maze adıyla devam ettirilmesi; kullanıcı tarafından belirtilen oyun hataları, iş planı, isim/ikon tasarımı ve yeniden inceleme. Mevcut **Pixelfang: Snake Maze** projesinin doğrudan kaynak sohbeti; indeksinde kayıtlıdır. |
+| Editoryal Değerlendirme | `6af62b72-6c6c-83eb-b0b5-6ad7f596c081` | 29 (8 kullanıcı, 21 asistan) | **Gölge Han** romanının 2–6. bölümlerinde editoryal değerlendirme; Burhan'ın kayıt tarihi, 13.12 ile tutarlılık ve zaman/mekânın doğaüstü işleyişi üzerine kullanıcı kararları. Mevcut Gölge Han projesinin doğrudan yazım kaynağı; indeksinde kayıtlıdır. |
+| Proje Denetimi | `6af82eef-62f4-83ed-a17b-5034e9580eb0` | 51 (3 kullanıcı, 48 asistan) | CineTrack deposu için mimari, kod kalitesi, güvenlik, UX/UI, somut düzeltmeler ve yenilikçi özellikler içeren çok disiplinli denetim; kullanıcı sonraki sürümlerde tamamlanan/kalan işleri planlatmıştır. Mevcut **CineTrack / Cinethos** projesinin doğrudan kaynak sohbeti; indeksinde kayıtlıdır. |
+| İnsan Olma Hayali | `6af8b46c-9164-83ed-85ad-aedf867de34a` | 2 (1 kullanıcı, 1 asistan) | “Bir günlüğüne insan olsaydın?” düşünce deneyi. Aynı gün geliştirilen **Bir Günlüğüne İnsan Olsaydın?** kitabının başlangıç sohbeti; kaynak indeksinde kayıtlıdır. |
+| Metni Birleştir y | `6af8c0a8-41a0-83ed-be00-4d74c2d47d32` | 23 (8 kullanıcı, 15 asistan) | Farklı yapay zekâların insan olma üzerine açılış metinlerini birleştirme; ardından saatlik anlatı, insan–AI diyalog yapısı ve finalde A. Turing / D. Ada kimlik ters köşesini geliştirme. **Bir Günlüğüne İnsan Olsaydın?** kitabının doğrudan devam kaynağı; indeksinde kayıtlıdır. |
+| Şarkı Sözlerini Güçlendir (1) | `6afa37d1-408c-83ed-ad65-392aea32764e` | 3 (1 kullanıcı, 2 asistan) | Suno çıktısının şarkı/ilahi yerine nefes ve ritimle yürüyen toplu zikir formunda olması talebi. Mevcut müzik/şarkı denemeleri kaynak kümesiyle ilişkilidir; ancak bu tek sohbetten ayrı bir proje veya yeni proje kökü çıkarılmadı. |
+
+#### Grup değerlendirmesi
+
+- Dokuz sohbet mevcut proje kaynaklarına bağlandı: üç CineTrack/Cinethos; bir Kromatik Sudoku; bir Triangle / Üçgen Oyunu; bir Pixelfang; bir Gölge Han; iki Bir Günlüğüne İnsan Olsaydın?. Bu kayıtların UUID'leri ilgili kaynak indekslerinde zaten bulunduğundan mükerrer satır eklenmedi.
+- “Kod Hatası Düzeltme” sohbeti Kromatik Sudoku piramit geometrisiyle, “triangle üçgen oyunu taslak” ise ayrı Triangle oyunuyla ilişkilidir; iki geometri çalışması birbirine karıştırılmadı.
+- “Şarkı Sözlerini Güçlendir (1)” müzik denemeleriyle bağlantılıdır ancak bu sohbet tek başına yeni proje açma gerekçesi değildir.
+- Ham sohbet JSON/ZIP/transkript GitHub'a yüklenmedi. Bu grupta yeni proje kökü oluşturulmadı.
