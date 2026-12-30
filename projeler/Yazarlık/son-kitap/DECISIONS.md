@@ -1,25 +1,17 @@
-# Kitap Metinleri İçin Anlamsal Kataloglama / Kitap Yayıncılığı / Kitap Yayınlama / Sarı romanı - Kararlar
+# Son Kitap — Kararlar ve Açık Sorular
 
-## Doğrulanmış kararlar
+## Kaynakla doğrulanan proje çerçevesi
 
-- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
-- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
+- Doğrudan kaynak: 2026-02-12 tarihli tek ChatGPT sohbeti, **Distopik Kitap Arşivi** (4 mesaj).
+- 2087 yılında kitapların yasaklandığı bir dünyada Mira'nın gizli kitap arşivini keşfetmesi, kaynakta yer alan kısa öykü önermesidir.
+- Sarı Romanı / Google Books yayınlama ve Kitap Parçaları Arşivi kaynakları bu projenin kapsamı dışındadır.
 
-## Belirtilmemiş / Açık soru
+## Kullanıcı tarafından kesinleştirilmeyenler
 
-- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
-- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.
+- Dört mesajlık başlangıç fikrinin ötesinde tam öykü, karakter gelişimi, olay örgüsü ve final doğrulanmamıştır.
+- Nihai metin, yayın kararı veya kitap dosyası bulunduğuna dair kanıt yoktur.
+- Kaynakta açıkça verilmemiş dünya kuralları ve anlatı kararları eklenmemiştir.
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+## Kanon sınırı
 
-- Ham sohbet kaynakları: Gemini `4`, ChatGPT `2`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Kaynakta yer alan Mira, 2087 ve yasak kitap arşivi önermesi proje çekirdeğidir. Ayrıntılı sahneler veya asistan tarafından üretilebilecek genişletmeler kullanıcı onayı olmadan kesin kanon sayılmaz.
