@@ -127,6 +127,13 @@ def should_review(changed: bool, has_report: bool, force_review: bool,
     return force_review or changed or not has_report
 
 def project_changed(root: Path, slug: str, state: dict, readme_sha: str) -> bool:
+    # A fresh ChatGPT handoff is an independent review trigger, even when source files are unchanged.
+    handoff_path = root / "raporlar/ortak-hafiza" / slug / "durum.json"
+    handoff = read_json(handoff_path, {})
+    current_handoff = str(handoff.get("PROJECT_HANDOFF_ID", "")).strip()
+    consumed_handoff = str(state.get("consumed_project_handoff_id", "")).strip()
+    if current_handoff and current_handoff != consumed_handoff:
+        return True
     baseline = str(state.get("last_reviewed_commit", "")).strip()
     old_sha = str(state.get("source_readme_sha256", "")).strip()
     if not baseline or not old_sha:
@@ -220,14 +227,18 @@ def make_context(root: Path, project: dict) -> tuple[str, list[str], bool, str]:
         diff = "İlk baz çizgisi incelemesi; önceki commit farkı mevcut değil."
     diff, cut_diff = truncate_utf8(diff, MAX_DIFF_BYTES)
     readme = project["readme_text"]
+    handoff_path = root / "raporlar/ortak-hafiza" / project["slug"] / "durum.json"
+    handoff_text = handoff_path.read_text(encoding="utf-8", errors="replace") if handoff_path.is_file() else "ChatGPT proje devri henüz yok."
+    handoff_text, cut_handoff = truncate_utf8(handoff_text, 8000)
     pieces = [
         ("GEMINI.md KURALLARI", gemini_md),
         ("SEÇİLİ PROJE README", readme),
+        ("CHATGPT PROJECT HANDOFF", handoff_text),
         ("ÖNCEKİ GEMINI RAPORU", previous or "Önceki rapor yok."),
         ("SEÇİLİ PROJE GIT DIFF", diff),
     ]
     context = "\n\n".join("### " + title + "\n" + value for title, value in pieces)
-    was_cut = cut_gemini or cut_previous or cut_diff or project.get("readme_truncated", False)
+    was_cut = cut_gemini or cut_previous or cut_diff or cut_handoff or project.get("readme_truncated", False)
     if len(context.encode("utf-8")) > MAX_CONTEXT_BYTES:
         # Keep GEMINI.md and the selected README intact; trim the prior report first.
         overflow = len(context.encode("utf-8")) - MAX_CONTEXT_BYTES
@@ -244,6 +255,8 @@ def make_context(root: Path, project: dict) -> tuple[str, list[str], bool, str]:
     if len(context.encode("utf-8")) > MAX_CONTEXT_BYTES:
         raise ValueError("Deterministik bağlam bütçesi 100 KB sınırına indirilemedi.")
     used = ["GEMINI.md", project["readme"]]
+    if handoff_path.is_file():
+        used.append(handoff_path.relative_to(root).as_posix())
     if project["report_path"].is_file():
         used.append(project["report_path"].relative_to(root).as_posix())
     if baseline:
@@ -407,6 +420,7 @@ def main() -> int:
         "project_slug": project["slug"],
         "last_reviewed_commit": git_text(root, "rev-parse", "HEAD"),
         "source_readme_sha256": project["readme_sha256"],
+        "consumed_project_handoff_id": str(read_json(root / "raporlar/ortak-hafiza" / project["slug"] / "durum.json", {}).get("PROJECT_HANDOFF_ID", "")),
         "last_reviewed_at": now,
         "last_successful_run": now,
         "last_run_id": os.environ.get("GITHUB_RUN_ID", "local-dry-run"),
@@ -429,7 +443,9 @@ def main() -> int:
         "open_questions": result["open_questions"],
     })
     record = {
-        "status": "success", "project_slug": project["slug"], "model_id": model,
+        "status": "success", "project_slug": project["slug"],
+        "project_handoff_id": str(read_json(root / "raporlar/ortak-hafiza" / project["slug"] / "durum.json", {}).get("PROJECT_HANDOFF_ID", "")),
+        "model_id": model,
         "api_requests": 1, "finishReason": finish,
         "promptTokenCount": usage.get("promptTokenCount"),
         "candidatesTokenCount": usage.get("candidatesTokenCount"),
