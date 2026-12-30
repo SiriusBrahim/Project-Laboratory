@@ -12,7 +12,6 @@ Bu dosya Gemini/ChatGPT kaynak arşivindeki sohbetlerden ve eşleme kanıtların
 
 | Tarih | Kaynak | Sohbet Dosyası | Somut adım / karar |
 |---|---|---|---|
-| 2026-02-01 | Gemini | `2026-02-01_whatsapp-google-eger.md` | Kullanıcı **Tarih:** 2026-02-01T11:13:47.822Z Benim Bir klonum gibi olan sohbet botu nasıl oluşturabilirim. Gemini |
 | 2026-02-25 | Gemini | `2026-02-25_const-state-text.md` | Kullanıcı **Tarih:** 2026-02-25T13:48:51.270Z <!DOCTYPE html> <html lang="tr"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>AI Yazar Stüdyosu - Çift Yazar Sistemi</title> <link href="https://fonts.googleapis.com/css2?... |
 | 2026-02-25 | Gemini | `2026-02-25_kullanildi-gemini-uygulamalari.md` | Kullanıcı **Tarih:** 2026-02-25T13:57:02.839Z Kullanıldı: Gemini Uygulamaları Gemini |
 | 2026-02-26 | ChatGPT | `chatgpt_2026-02-26_yapay-zeka-yazar-studyosu.md` | 2026-02-26: Kullanıcı yapay zekâ destekli yazar stüdyosu uygulamasını geliştirdi. İşlevler yazı taslağı analizi, tür/tarz ve anlatım değerlendirmesi ile üretim aşamalarını kapsıyordu. |
@@ -26,7 +25,6 @@ Bu dosya Gemini/ChatGPT kaynak arşivindeki sohbetlerden ve eşleme kanıtların
 | 2026-03-03 | Gemini | `2026-03-03_literary-sovereign-adli.md` | Kullanıcı **Tarih:** 2026-03-03T15:26:31.050Z Literary OS Sovereign V6 adlı Gemini Canvas oluşturuldu Gemini |
 | 2026-03-04 | ChatGPT | `chatgpt_2026-03-04_kotlin-android-uygulamas.md` | 2026-03-04: Kullanıcı uygulamanın Kotlin Android sürümünü geliştirdi. Önceki stüdyo uygulamasının yazı analizi/üretim işlevleri mobil sürüme aktarılıyordu. |
 | 2026-03-06 | Gemini | `2026-03-06_gemini-literary-adli.md` | Kullanıcı **Tarih:** 2026-03-06T19:06:47.316Z Kullanıldı: Gemini Uygulamaları Gemini |
-| 2026-03-10 | Gemini | `2026-03-10_dilekce-yapay-olay.md` | Kullanıcı **Tarih:** 2026-03-10T16:34:41.877Z _(Boş kullanıcı mesajı)_ Gemini |
 | 2026-04-16 | Gemini | `2026-04-16_gemini-kullanildi-uygulamalari.md` | Kullanıcı **Tarih:** 2026-04-16T12:41:40.766Z Kullanıldı: Gemini Uygulamaları Gemini |
 | 2026-04-16 | Gemini | `2026-04-16_gorsel-dosya-yazi.md` | Kullanıcı **Tarih:** 2026-04-16T12:31:39.304Z burada api key hatası alıyorum bunun sebebi nedir ve düzeltebilir misin? Gemini |
 | 2026-06-01 | ChatGPT | `chatgpt_2026-06-01_ai-yazar-atolyesi-pipeline.md` | The design goal is a single writing-workshop application that produces professional outputs. The user asks to merge all supplied versions into one pipeline and then asks whether further capabilities are missing. The work is explicitly at product/pipeline design stage, not implementation. |
@@ -38,10 +36,6 @@ Bu dosya Gemini/ChatGPT kaynak arşivindeki sohbetlerden ve eşleme kanıtların
 | 2026-06-10 | ChatGPT | `chatgpt_2026-06-10_ucretsiz-ai-api-secenekleri.md` | The answer compares Gemini, Groq, Mistral, Hugging Face, OpenRouter, Cohere, and Together AI. Suggested roles distinguish long-form generation, fast variants, editing, fallback/model comparison, embeddings, and experiments. The answer recommends beginning with Gemini, Groq, and OpenRouter rather than wiring every provider immediately. |
 | 2026-06-13 | Gemini | `2026-06-13_buyuk-birlesik-uygulama.md` | Kullanıcı **Tarih:** 2026-06-13T13:13:47.470Z Büyük Birleşik Uygulama Planı V3.5 adlı Gemini Canvas oluşturuldu Gemini |
 | 2026-06-13 | Gemini | `2026-06-13_ekran-entegre-yeni.md` | Kullanıcı **Tarih:** 2026-06-13T13:13:04.990Z planı canvasa ekle. ekran görüntülerinki alanlar içinde iyileştirme tavsiyelerini plana entegre et Gemini |
-| 2026-10-03 | Gemini | `2026-10-03_ollama-github-alan.md` | Kullanıcı **Tarih:** 2026-10-03T20:34:42.702Z bilgisayarda yerel olarak çalışacak güçlü bir yapay zeka arıyorum. ücretsiz github da araştırma yapar mısın? ama kapladığı alan çok olmamalı Gemini |
-| 2026-10-17 | Gemini | `2026-10-17_ucretsiz-ollama-openrouter.md` | Kullanıcı **Tarih:** 2026-10-17T17:24:13.504Z openrouter'da bir ücretsiz yapay zeka aracını kullanmak istiyorum bunu nasıl yapabilirim Gemini |
-| 2026-10-21 | Gemini | `2026-10-21_chatgpt-gemini-chrome.md` | Kullanıcı **Tarih:** 2026-10-21T19:27:58.270Z Bana çok basit bir tarayıcı uygulaması lazım. Gemini ve chatgpt yapay zekalarını api gerektirmeden hesabımla tarayıcı üzerinden buluşturacağız. Mobilden veya bilgisayardan kullanılabilir basit bir uygulama nasıl yapabilirim Gemini |
-| 2026-11-16 | Gemini | `2026-11-16_yapay-plan-tarayici.md` | Kullanıcı **Tarih:** 2026-11-16T00:01:47.449Z Kodlama için kendi tarayıcımı yapabilir miyim? Mesela ücretsiz olarak kullandığım api gerektirmeden yapay zekaların kod blokları üzerinde çalışmasını sağlayayım istiyorum Gemini |
 
 ## 2. Özellik ve Karar Yaşam Döngüsü
 
@@ -76,3 +70,15 @@ Bu dosya Gemini/ChatGPT kaynak arşivindeki sohbetlerden ve eşleme kanıtların
 - `kimi yazar-e1028e5ca4273c83.html`
 - `literary os-3ee0f83c4234e3da.txt`
 - `literary os-d352fb6c847ec884.pdf`
+
+
+## 4. 31.12.2026 — Doğrudan kaynak sınırının düzeltilmesi
+
+Bu zaman çizelgesinde yalnızca AI Yazar Stüdyosu/Literary OS'a doğrudan ait 17 Gemini sohbeti ve 7 ChatGPT sohbeti tutulur. Eski 23 dosyalık Gemini grubundan ayrılan altı kayıt:
+- kişisel chatbot/klon keşfi (2026-02-01),
+- Dilekçe Stüdyosu AI (2026-03-10),
+- genel yerel/ücretsiz AI keşifleri (2026-10-03 ve 2026-10-17),
+- AI Agent Browser Studio / AI Debate (2026-10-21),
+- AI Agent Browser Studio / Coding Studio (2026-11-16).
+
+Böylece doğrudan kapsam 24 sohbet / 529 mesajdır (Gemini 17/268, ChatGPT 7/261). AI Debate ve Coding Studio sohbetleri AI Agent Browser Studio klasöründe ayrı kaynak olarak izlenir; bu timeline'da ikinci kez sayılmaz.
