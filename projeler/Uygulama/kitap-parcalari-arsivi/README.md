@@ -18,6 +18,10 @@ Sınıflandırma, arama ve ilişki keşfi yapay zekâ/LLM çağrısı olmadan; b
 - Vizyon ve hedef mimari: `VISION.md`
 - Mevcut durum: `CURRENT_STATUS.md`
 - Kullanıcı kararları ve karar sınırları: `DECISIONS.md`
+- Proje geçmişi: `PROJECT_HISTORY.md`
+- Zaman çizelgesi ve kararlar: `TIMELINE_VE_KARARLAR.md`
+- Ayrıntılı kaynak sentezi: `sources/DETAILED_SOURCE_SYNTHESIS.md`
+- ChatGPT kaynak indeksi: `sources/chatgpt-export-source-index.md`
 - Sonraki adımlar: `NEXT_STEPS.md`
 
 ## Kaynak ve kanıt disiplini
