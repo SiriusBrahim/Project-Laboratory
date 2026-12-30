@@ -142,3 +142,10 @@ Bu beş projenin kaynak indeksleri ve temel belge setleri güncellendi. Ham ZIP/
 - **Etkileşimli Film Afişi Duvarı:** `web-uygulama-gelistirme` klasörü PDF→EPUB değildir. ChatGPT başlığı `Web Uygulaması Tavsiyeleri` olan 25.01.2026 kaydı PDF→EPUB projesine aittir; iki ürün sınırı ayrı tutulmuştur.
 
 Bu turda kanıtlanmış belge düzeltmeleri Testmatik ve PDF→EPUB sentezinde yapıldı. Diğer üç projenin kaynak sayımı ve temel kapsamı mevcut belgeleriyle tutarlı bulundu.
+
+
+## 30.12.2026 — Kitap Parçaları Arşivi kaynak sınırı
+
+- 23.10.2026 tarihli ChatGPT **Uygulama Planı** sohbeti (`6adbcbee-3564-83ed-b981-e7223a50cb79`, 8 mesaj / 2 kullanıcı + 6 asistan) yaklaşık 1.000 PDF metin parçasının teknik ve anlamsal kimliğini oluşturma fikrinin doğrudan kaynağıdır.
+- Aynı sohbetteki CineTrack ilişki keşfi uyarlama talebi ayrı ürün bağlamıdır; PDF motoruna aktarılmamıştır.
+- 30.12.2026 tarihinde kullanıcı, projeyi AI/LLM'siz genel amaçlı belge işleme ve bilgi keşfi motoru olarak bağımsız sürdürmeyi onayladı. İlk sohbetteki LLM/embedding önerileri tarihsel asistan önerileri olarak kalır; güncel mimari kararı değildir.
