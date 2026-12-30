@@ -73,7 +73,7 @@ jobs:
         if: steps.review.outputs.has_project == 'true'
         uses: peter-evans/create-pull-request@v7
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ github.token }}
           commit-message: "docs: add single-request Gemini project review"
           branch: automation/gemini-project-review
           delete-branch: false
