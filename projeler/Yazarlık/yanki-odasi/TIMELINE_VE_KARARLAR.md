@@ -6,7 +6,7 @@ guncelleme_tarihi: "2026-12-24"
 
 # yanki-odasi - Birleşik Zaman Çizelgesi ve Karar Takibi
 
-Bu dosya yalnızca `ham_sohbetler/` altındaki Gemini ve ChatGPT ham sohbet metinlerinden ve bağlantılı eşleme kanıtlarından üretilmiştir.
+Bu dosya kaynak ZIP'teki Gemini/ChatGPT sohbetlerinden ve bağlantılı eşleme kanıtlarından üretilmiştir. Ham transkriptler GitHub proje klasörüne kopyalanmamıştır.
 
 ## 1. Birleşik İlerleme Zaman Çizelgesi
 
