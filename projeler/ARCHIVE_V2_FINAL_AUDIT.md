@@ -403,3 +403,15 @@ Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç t
 **Proje:** YouTube Film Tanıtım Shorts — 1 ChatGPT sohbeti / 2 mesaj. Temel belgeler ve kaynak indeksi tutarlı; AI Whispers'tan ayrı tutulur. Sentezde GitHub'da mevcut olmayan `ham_sohbetler/` transkript yolu iddiası kaldırıldı. `EXTERNAL_SOURCES.md` manifesti bulunmadığından eksik olarak kaydedildi; kaynak dosyası üretilmedi.
 
 **Kategori kapanışı:** Yazarlık altındaki 21 proje kökü için kapsam sıralaması tamamlandı: ilk beşli, ikinci beşli, atlanmış üçüncü beşli, daha önce incelenmiş dördüncü beşli ve 21. tek kök. Bu aşama yalnızca kaynak/provenans ve belge tutarlılığı denetimidir; tam eser, yayın, teknik test veya edebî kalite onayı değildir.
+
+
+## 35. 31.12.2026 — Aşama 4 Fiziksel kategorisi kaynak ve kanıt bütünlüğü denetimi
+
+| Proje | Kaynak kapsamı | Denetim sonucu |
+|---|---|---|
+| Antarktika Keşif Karakolu | Gemini 1 / 6 + ChatGPT 1 / 17 = 2 sohbet / 23 mesaj | Kaynak sayımları uyumlu. Konsept; CAD, mühendislik hesabı, uzman incelemesi ve saha testiyle doğrulanmamış. |
+| Doğal Kafe / Havuzlu Kafe | Gemini 2 / 15 + ChatGPT 4 / 16 = 6 sohbet / 31 mesaj | README ve tarihçedeki 5/1 sayımı, referansta listelenen ikinci Gemini sohbetiyle 6/31 olarak düzeltildi. Altı belge güncellendi. 7 görsel pointer: 3 materialize edildi fakat hiçbiri GitHub'a yüklenmedi; 4 çözümlenemedi. |
+| Katlanabilir Buggy | ChatGPT 1 / 8 mesaj | Kaynak tutarlı; referans video/görsel yok, mekanizma ve fizibilite doğrulanmamış. |
+| Soma / Pentomino | ChatGPT 1 / 6 mesaj | Kaynak tutarlı. 2026-12-23 tarihli kapsamlı devir/arşiv belgesi türetilmiş proje dokümanıdır; ek ham sohbet sayılmaz. Prototip/CAD/STL/çözüm testi yok. |
+
+**Grup sonucu:** Dört proje denetlendi; Doğal Kafe'de 6 belge düzeltildi. Dört projede de `sources/EXTERNAL_SOURCES.md` bulunmadığından, sıfır dış kaynak beyanı ile manifest yokluğu birbirinden ayrılarak kaydedildi. Bu bölüm mühendislik veya üretim onayı değildir.
