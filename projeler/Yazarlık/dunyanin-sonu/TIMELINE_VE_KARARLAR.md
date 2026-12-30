@@ -1,39 +1,24 @@
----
-kaynaklar: "Gemini ve ChatGPT"
-proje: "dunyanin-sonu"
-guncelleme_tarihi: "2026-12-24"
----
+# Dünyanın Sonu — Zaman Çizelgesi ve Kararlar
 
-# dunyanin-sonu - Birleşik Zaman Çizelgesi ve Karar Takibi
+Bu dosya, dışa aktarım kaynaklarını ve 2026-12-22 tarihli ayrı kaynak arşivini birbirinden ayırır. Ham transkriptler GitHub'a kopyalanmamıştır.
 
-Bu dosya yalnızca `ham_sohbetler/` altındaki Gemini ve ChatGPT ham sohbet metinlerinden ve bağlantılı eşleme kanıtlarından üretilmiştir.
+## Dışa aktarım kaynakları
 
-## 1. Birleşik İlerleme Zaman Çizelgesi
+| Tarih | Kaynak | Kimlik / dosya | Mesaj | İçerik |
+|---|---|---|---:|---|
+| 2026-02-23 | Gemini | `2026-02-23_geminin-aslinda-dunya.md` | 4 | Dinozorları yok eden göktaşının UFO olması ve insanların bu UFO ile Dünya'ya gelişi üzerine roman fikri. |
+| 2026-03-02 | ChatGPT | `69a4f805-f694-832d-a753-853686b64db2` | 21 | Dünyanın Sonu - Roman; kaynak referansında önceki Dinozor/UFO anlatı hattıyla eşleştirilmiştir. |
 
-| Tarih | Kaynak | Sohbet Dosyası | Somut adım / karar |
-|---|---|---|---|
-| 2026-02-23 | Gemini | `2026-02-23_geminin-aslinda-dunya.md` | Kullanıcı **Tarih:** 2026-02-23T20:15:56.423Z Yeni hikaye konusu: dinozorları yok eden göktaşının ufo olduğu ve bu ufo ile insanlar dünyaya gelir. O günün teknolojine neden bugün sahip olamadığımız sırlı bölümlerle anlatılır. Gemini |
-| 2026-03-02 | ChatGPT | `chatgpt_2026-03-02_dunyan-n-sonu-roman.md` | 2026-03-02: Kullanıcı dünyanın sonu temalı romanı geliştirdi. Mevcut proje bağlamı dinozor/UFO unsurlu kıyamet anlatısıdır. Kısa film biçimindeki 14 Mart taslağıyla format ve gelişim akışı farklıdır. |
+**Dışa aktarım toplamı:** 2 sohbet / 25 mesaj.
 
-## 2. Özellik ve Karar Yaşam Döngüsü
+## Ayrı kaynak arşivi — 2026-12-22
 
-| Özellik / Karar | İlk Tarih & Kaynak | Son Durum | Durum Etiketi | Not |
-|---|---|---|---|---|
-| Belirli özellik/karar yaşam döngüsü | Belirlenemedi | Ham sohbetlerde devamlılık veya değişim kanıtı yetersiz | Durum belirlenemedi | Bu nedenle karar yaşam döngüsü etiketi atanmadı. |
+`sources/2026-12-22-kaynak-sohbet-arsivi.md`, kozmik felaket ve şehir yıkımı temalı sinematik video üretim sürecini kaydeder: senaryo, 19 görsel promptu, Can/Elif sahneleri ve seslendirme zamanlaması.
 
-## 3. Çapraz Kaynak Çelişkileri
+Bu video çalışmasının 2026-02/03 roman kaynaklarıyla aynı eser olduğu doğrulanmamıştır. Ortak “Dünyanın Sonu” adı tek başına aynı hikâye/evren olduklarını kanıtlamaz. Kullanıcı kararı olmadan iki hat birleştirilmez.
 
-- Ham sohbet dosyaları arasında doğrudan, aynı konuya ait açık bir çelişki veya kopukluk bulunamadı.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+## Açık kararlar
 
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
-
-## Dış Kaynaklar ve Kanıtlar
-
-- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
-- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
-- Bu proje için doğrulanmış dış kaynak dosyası bulunmadı.
+- Dinozor/UFO roman hattı ile 2026-12-22 kıyamet videosu aynı evrene mi ait, yoksa ayrı eserler mi?
+- 2026-03-02 roman sohbetindeki olay örgüsü ve 2026-02-23 Gemini fikrinin hangi ayrıntıları kanonik?
+- Video çalışmasındaki 19 görsel ve seslendirme zaman çizelgesinin son sürümü nedir?
