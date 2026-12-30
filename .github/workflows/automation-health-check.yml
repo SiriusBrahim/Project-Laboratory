@@ -60,6 +60,10 @@ jobs:
                   status = state.get("last_status")
                   if status == "quota_exceeded" or str(status).startswith("quota_exceeded_"):
                       problems.append(f"{path}: kota sınırı ({state.get('last_error', status)})")
+                  if state.get("skipped_reason"):
+                      warnings.append(f"{path}: atlama nedeni={state.get('skipped_reason')}")
+                  if state.get("api_requests") is not None:
+                      print(f"{path}: api_requests={state.get('api_requests')}, model={state.get('model_id', 'unknown')}")
                   if state.get("context_truncated") is True:
                       warnings.append(f"{path}: bağlam kesilmiş")
                   if state.get("output_mode") not in (None, "responseSchema"):
