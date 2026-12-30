@@ -310,7 +310,15 @@ def call_gemini(api_key: str, model: str, prompt: str) -> tuple[dict, float]:
         payload = json.loads(response.read().decode("utf-8"))
     return payload, time.monotonic() - started
 
-def validate_payload(payload: dict) -> tuple[dict, str]:
+def validate_report_metadata(report: str, expected_date: str, context_cut: bool) -> None:
+    expected = f"- **İnceleme Tarihi:** {expected_date} (UTC)"
+    if expected not in report:
+        raise ValueError("Rapor tarihi geçerli çalışma tarihiyle eşleşmiyor: " + expected_date)
+    expected_context = "- **Bağlam Kesintisi:** " + ("Var" if context_cut else "Yok")
+    if expected_context not in report:
+        raise ValueError("Rapor bağlam kesintisi işaretini içermiyor: " + expected_context)
+
+def validate_payload(payload: dict, expected_date: str | None = None, context_cut: bool = False) -> tuple[dict, str]:
     candidates = payload.get("candidates") or []
     if not candidates:
         raise ValueError("Gemini yanıtında candidate yok.")
@@ -328,6 +336,8 @@ def validate_payload(payload: dict) -> tuple[dict, str]:
     for heading in REQUIRED_HEADINGS:
         if heading not in report:
             raise ValueError("Zorunlu rapor başlığı eksik: " + heading)
+    if expected_date:
+        validate_report_metadata(report, expected_date, context_cut)
     score = state.get("readiness_score")
     if not isinstance(score, int) or not 0 <= score <= 100:
         raise ValueError("readiness_score 0-100 aralığında tam sayı olmalı.")
@@ -374,14 +384,18 @@ def main() -> int:
     if os.environ.get("GITHUB_ACTIONS") == "true":
         print("::add-mask::" + api_key)
     context, files_used, context_cut, baseline = make_context(root, project)
+    report_date = time.strftime("%Y-%m-%d", time.gmtime())
+    context_label = "Var" if context_cut else "Yok"
     prompt = REPORT_INSTRUCTIONS + "\n\nPROJE SLUG: " + project["slug"] + \
         "\nREADME YOLU: " + project["readme"] + "\nÖNCEKİ BAZ COMMIT: " + \
-        (baseline or "yok") + "\ncontext_truncated=" + str(context_cut).lower() + \
-        "\n\n" + context
+        (baseline or "yok") + "\nÇALIŞMA TARİHİ (UTC): " + report_date + \
+        "\nRaporda tam olarak `- **İnceleme Tarihi:** " + report_date + " (UTC)` satırını kullan; önceki raporun tarihini kopyalama." + \
+        "\nRaporda tam olarak `- **Bağlam Kesintisi:** " + context_label + "` satırını kullan; kesinti varsa kanıt sınırını açıkça belirt." + \
+        "\ncontext_truncated=" + str(context_cut).lower() + "\n\n" + context
     started = time.monotonic()
     try:
         payload, api_duration = call_gemini(api_key, model, prompt)
-        result, finish = validate_payload(payload)
+        result, finish = validate_payload(payload, report_date, context_cut)
     except Exception as exc:
         status = classify_error(exc)
         record = {"status": status, "error_type": type(exc).__name__,
@@ -565,6 +579,10 @@ def run_self_tests() -> int:
             value, cut = truncate_utf8("x" * 100, 20)
             self.assertTrue(cut)
             self.assertIn("BAĞLAM KESİLDİ", value)
+        def test_report_date_rejects_stale_report(self):
+            validate_report_metadata("- **İnceleme Tarihi:** 2026-12-31 (UTC)\\n- **Bağlam Kesintisi:** Var", "2026-12-31", True)
+            with self.assertRaises(ValueError):
+                validate_report_metadata("- **İnceleme Tarihi:** 2026-12-18 (UTC)\\n- **Bağlam Kesintisi:** Var", "2026-12-31", True)
     suite = unittest.defaultTestLoader.loadTestsFromTestCase(QuotaReviewTests)
     result = unittest.TextTestRunner(verbosity=2).run(suite)
     return 0 if result.wasSuccessful() else 1
