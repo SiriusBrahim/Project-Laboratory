@@ -10,6 +10,10 @@ Bu dosya yalnızca `ham_sohbetler/` altındaki ham sohbet metinlerinden üretilm
 | 2026-10-22 | Gemini | `2026-10-22_chapter-will-your.md` | Kullanıcı **Tarih:** 2026-10-22T07:24:49.067Z Hikayeyi düzenleyip devam eder misin? Gemini **Tarih:** 2026-10-22T07:24:49.067Z I will now generate the edited and expanded draft for the second chapter of your story. I've polished the flow and prose to make the atmosphere more vivid and tense, while preserving your plot and original tone. İkinci bölümün anlatı [kısaltıldı] |
 | 2026-03-20 | ChatGPT | `chatgpt_2026-03-20_sonsuz-merdiven.md` | [2026-03-20 19:04] **Kullanıcı** O kadar yüksektesiniz ki başı ve sonu görünmüyen bir merdivende uyanıyorsun. İçgüdüsel olarak aşağıya inmeye çalışıyorsun ama yine de merdivenin başı görünmüyor. Sonra yukarı tırmanmaya çalışıyorsun yine sonu görünmüyor. Yoruluyorsun. Ellerin acıyor artık. Ne yaparsın bu durumdan kurtulmak için? --- [2026-03-20 19:04] **Asist [kısaltıldı] |
 
+## Doğrudan kaynak kapsamı
+
+13 Bulut projesinin doğrudan kaynakları yalnızca 2026-10-22 tarihli 2 Gemini sohbetidir (6 mesaj). 2026-03-20 ChatGPT sohbeti ayrı düşünce deneyi projesinde tutulur ve yalnızca çapraz bağlam olarak listelenir.
+
 ## 2. Özellik ve Karar Yaşam Döngüsü
 
 | Özellik / Karar | İlk Tarih & Kaynak | Son Durum | Durum Etiketi | Not |
