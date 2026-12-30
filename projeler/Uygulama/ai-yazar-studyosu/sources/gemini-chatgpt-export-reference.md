@@ -3,8 +3,8 @@
 ## Doğrudan kaynak ve kapsam
 
 - Kaynak arşivi: tum_projeler_tam_export.zip.
-- Eski kaynak grubu: projeler/Uygulama/ai-yazar-studyosu/ham_sohbetler/.
-- Doğrudan toplam: **24 sohbet / 528 mesaj** — Gemini 17 sohbet / 268 mesaj; ChatGPT 7 sohbet / 260 mesaj.
+- Eski Gemini kaynak grubu: ZIP içindeki `projeler/Uygulama/ai-yazar-studyosu/ham_sohbetler/` yolu; bu klasör GitHub deposunda bulunmaz.
+- Doğrudan toplam: **24 sohbet / 529 mesaj** — Gemini 17 sohbet / 268 mesaj; ChatGPT 7 sohbet / 261 mesaj (ChatGPT mesaj sayısı ham dışa aktarım üzerinden yeniden sayıldı).
 - Tarih aralığı: 2026-02-25 – 2026-06-13 (Gemini) ve 2026-02-26 – 2026-06-10 (ChatGPT).
 
 ## Doğrudan Gemini kaynak dosyaları
