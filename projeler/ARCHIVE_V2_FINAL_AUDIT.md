@@ -156,4 +156,17 @@ Kelime Labirenti için yedi standart belge oluşturuldu. Kaynak segmenti, orijin
 - Kitap Parçaları Arşivi için eksik `PROJECT_HISTORY.md`, `TIMELINE_VE_KARARLAR.md` ve `sources/DETAILED_SOURCE_SYNTHESIS.md` oluşturuldu; ChatGPT kaynak indeksi eklendi. 23.10.2026 tarihli `Uygulama Planı` kaydı `6adbcbee-3564-83ed-b981-e7223a50cb79` kimliğiyle doğrulandı.
 - Güncel Git ağacı: **58 kanonik proje** (Uygulama 33, Yazarlık 21, Fiziksel 4). Her proje yedi standart belgeye sahip: **58/58**.
 - Bu kontrolle Aşama 2'nin bilinen açık belge eksikleri kapatıldı. Aşama 3, bütün projeleri ve merkezi kayıtları beşli gruplar hâlinde çapraz doğrulama aşamasıdır.
-- Aşama 3 başlangıç taramasında 14 aynı içerik grubu bulundu. Kaynakların hash-suffixed kopyaları otomatik silinmedi; ilk inceleme grubu içinde köken ve amaçları değerlendirilecek.
+- Aşama 3 başlangıç taramasında 14 aynı içerik grubu bulundu. Ayrıntılı yol/hash listesi [SOURCE_DUPLICATE_CONTENT_AUDIT.md](SOURCE_DUPLICATE_CONTENT_AUDIT.md) içinde tutulur. Kaynakların hash-suffixed kopyaları otomatik silinmedi; köken ve amaçları değerlendirilecek.
+
+
+## 17. 30.12.2026 — Aşama 3 ilk beşli çapraz kaynak doğrulaması
+
+| Proje | Kontrol sonucu | Düzeltme / karar |
+|---|---|---|
+| Şeytanın Laneti | Doğrudan kaynak 1 ChatGPT sohbeti / 4 mesaj. 2026 tarihli Şeytanın Gözyaşları kaydı ayrı proje klasöründe. | README, CURRENT_STATUS, PROJECT_HISTORY, TIMELINE ve ayrıntılı sentez 2025 kaynağıyla sınırlandı; 2026 sohbeti yalnızca ayrı proje referansı olarak gösterildi. |
+| Cinethos | Doğrudan ChatGPT kaynak toplamı 10 sohbet / 361 mesaj. 23.10.2026 `Uygulama Planı` PDF Bilgi Motoru'nun ana kaynağı; CineTrack ilişki keşfi talebi yalnızca çapraz bağlam. | Kaynak indeksi bu ayrımı zaten doğru yapıyordu; mükerrer doğrudan kaynak eklenmedi. Üç birebir HTML/JS kaynak grubu duplicate raporuna işlendi. |
+| AI Yazar Stüdyosu | Doğrudan kaynak 24 sohbet / 529 mesaj: Gemini 17/268, ChatGPT 7/261. | Zaman çizelgesinde bulunan ancak ChatGPT kaynak indeksinde eksik olan `Profesyonel Versiyon Mimari` (`69a4a820-70b4-832f-8e31-6653275358eb`, 14 mesaj) eklendi. Önceki 260 ChatGPT mesajı sayısı bir eksikti; ham dışa aktarım üzerinden 261 olarak düzeltildi. Eski Gemini kümesindeki 6 çapraz/kapsam dışı sohbet doğrudan sayımdan ayrıldı. |
+| Kromatik Sudoku | Doğrudan kaynak 8 sohbet / 178 mesaj; kaynak indeksi ve birleşik referans eşleşiyor. | Kök `sources/` ile `external_sources/` arasında byte-identical TXT kopyası bulundu. Provenans kaydı korundu; silme yapılmadı. |
+| Pixelfang: Snake Maze | Doğrudan kaynak 9 sohbet / 195 mesaj: Gemini 7, ChatGPT 2. | README, sentez, ChatGPT indeksi ve birleşik referans tutarlı; düzeltme gerekmedi. |
+
+**İlk beşli sonucu:** 2 kaynak sınırı/sayım düzeltmesi yapıldı (Şeytanın Laneti ve AI Yazar Stüdyosu); 3 proje için kaynak eşlemesi doğrulandı. Hiçbir kaynak dosyası veya binary silinmedi. Birebir içerik grupları [SOURCE_DUPLICATE_CONTENT_AUDIT.md](SOURCE_DUPLICATE_CONTENT_AUDIT.md) içinde provenance incelemesi için korunur.
