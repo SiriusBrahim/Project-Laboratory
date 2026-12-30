@@ -1,38 +1,52 @@
 ---
-kaynaklar: "Gemini ve ChatGPT"
+kaynaklar: "ChatGPT"
 proje: "gece-yarisi-neon"
-guncelleme_tarihi: "2026-12-24"
+guncelleme_tarihi: "2026-12-31"
 ---
 
-# gece-yarisi-neon - Birleşik Zaman Çizelgesi ve Karar Takibi
+# Gece Yarısı ve Neon Işıkları — Zaman Çizelgesi ve Karar Takibi
 
-Bu dosya yalnızca `ham_sohbetler/` altındaki Gemini ve ChatGPT ham sohbet metinlerinden ve bağlantılı eşleme kanıtlarından üretilmiştir.
+Bu dosya, ChatGPT dışa aktarımındaki tek doğrudan sohbetin kaynak indeksi ve proje klasöründe korunan 2026-12-23 tarihli kaynak sohbet arşiviyle eşleştirilmesiyle hazırlanmıştır. Ham dışa aktarım transkripti GitHub proje klasöründe bulunmaz; ZIP içindeki dosya adı kaynak referansında korunur.
 
-## 1. Birleşik İlerleme Zaman Çizelgesi
+## 1. Kaynak kapsamı
 
-| Tarih | Kaynak | Sohbet Dosyası | Somut adım / karar |
+- Doğrudan kaynak: **1 ChatGPT sohbeti / 10 mesaj**.
+- Tarih ve başlık: 2025-12-26 — “Cheri cheri Lady - Roman”.
+- Conversation ID: `694edf64-2e1c-8329-aa07-f64543389cd9`.
+- Kaynak sohbet arşivi: `sources/2026-12-23-kaynak-sohbet-arsivi.md`.
+- Gemini kaynağı: yok.
+
+## 2. Birleşik ilerleme zaman çizelgesi
+
+| Tarih | Kaynak | Sohbet referansı | Kullanıcı talebi / çalışma |
 |---|---|---|---|
-| 2025-12-26 | ChatGPT | `chatgpt_2025-12-26_cheri-cheri-lady-roman.md` | 2025-12-26: Roman için karakter ve ilişki dinamikleri geliştirildi. Elias, Lara ve Louie; gece kulübü ve müzikli ortam anlatının merkezinde. Kullanıcı hikâyenin devamı ve sahne kurgusu için yinelemeli yardım aldı. |
+| 2025-12-26 | ChatGPT | `694edf64-2e1c-8329-aa07-f64543389cd9` | Modern Talking'in “Cheri Cheri Lady” ve “Brother Louie” şarkılarından esinlenen; 1986'da, tek gecede ve diskotek atmosferinde geçen Elias–Lara–Louie aşk üçgeni. Kullanıcı tek mekân/tek zaman, duyusal atmosfer ve yaklaşık 1000 kelimelik tek parça öykü istedi. |
+| 2026-12-23 | Proje kaynak arşivi | `sources/2026-12-23-kaynak-sohbet-arsivi.md` | Sohbetin yaratıcı gelişimi ve ilk tamamlanmış kısa hikâye taslağı devir/arşiv belgesinde kaydedildi. Bu belge ham dışa aktarım transkripti değildir. |
 
-## 2. Özellik ve Karar Yaşam Döngüsü
+## 3. Kullanıcı tercihleri ve onay sınırı
 
-| Özellik / Karar | İlk Tarih & Kaynak | Son Durum | Durum Etiketi | Not |
+- Kullanıcı taslağında Elias'ın Lara'ya ilgisi, Louie'nin araya girmesi ve Lara'nın kimsenin mülkü olmayı reddetmesi bulunur.
+- 1986, diskotek, tek gece, tek mekân, iki şarkıdan tematik esin ve yaklaşık 1000 kelimelik tek parça öykü kullanıcı tarafından istenmiştir.
+- Kaynak sohbet arşivi ilk tamamlanmış öykü taslağının mevcut olduğunu belirtir; ancak son taslağın kullanıcı tarafından nihai eser olarak kabul edildiğini gösteren açık teyit yoktur.
+- Asistanın bakış açısı, yüzleşme sahnesi ve finaldeki bazı ayrıntıları kullanıcı tarafından açıkça onaylanmadıkça kanon kabul edilmemelidir.
+
+## 4. Karar yaşam döngüsü
+
+| Özellik / karar | Kaynak | Son durum | Etiket | Not |
 |---|---|---|---|---|
-| {'date': '2025-12-26', 'detail': 'Tekil fikir, karakterleri ve devam eden dramatik çatışması olan ayrı bir roman projesi olarak şekillendi.'} | 2025-12-26 & ChatGPT | Karar/özellik, kaynaktaki ilerleyen metinde doğrulanıyor. | AKTİF | `chatgpt_2025-12-26_cheri-cheri-lady-roman.md` |
+| 1986, diskotek ve tek gecelik anlatı çerçevesi | 2025-12-26 ChatGPT | Kullanıcı talebi | KULLANICI TERCİHİ | Mekân sınırının yalnızca diskotek içi olup olmadığı kesin değil. |
+| Elias–Lara–Louie aşk üçgeni | 2025-12-26 ChatGPT | Kullanıcı taslağı ve talebi | TASLAK | Karakterlerin tüm geçmişleri ve final davranışları kesinleşmiş değil. |
+| Yaklaşık 1000 kelimelik tek parça öykü | 2025-12-26 ChatGPT | İlk tamamlanmış taslak arşivlenmiş | TEYİT BEKLİYOR | Nihai kullanıcı kabulü görünmüyor. |
+| “Gece Yarısı ve Neon Işıkları” başlığı | 2025-12-26 ChatGPT | Taslak başlık | TEYİT BEKLİYOR | Nihai başlık olduğu doğrulanmadı. |
 
-## 3. Çapraz Kaynak Çelişkileri
+## 5. Açık sorular
 
-- Ham sohbet dosyaları arasında doğrudan, aynı konuya ait açık bir çelişki veya kopukluk bulunamadı.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+- Diskotek dış kapısı/arka alanı tek mekân kısıtına dahil mi?
+- İlk tamamlanmış öykü taslağı nihai sürüm olarak kabul edildi mi?
+- Başlık, bakış açısı ve final kesinleştirildi mi?
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+## 6. Çapraz kaynak ve proje sınırı
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
-
-## Dış Kaynaklar ve Kanıtlar
-
-- Bu bölüm 2026-12-26 tarihinde dışa aktarım klasöründeki doğrulanmış dosyalardan güncellenmiştir.
-- Ham sohbetlerde açıkça doğrulanmamış dış kaynak içeriği yeni proje iddiası olarak kabul edilmemiştir.
-- Bu proje için doğrulanmış dış kaynak dosyası bulunmadı.
+- Gemini sohbeti yoktur; kaynaklar arası çelişki değerlendirmesi yapılamaz.
+- Bu, şarkı üretimi veya Suno/şarkı sözü düzenleme projesi değil; şarkılardan esinlenen bağımsız bir kısa öykü çalışmasıdır.
+- Harici dosya/asset durumu `sources/EXTERNAL_SOURCES.md` manifestinde tutulur.
