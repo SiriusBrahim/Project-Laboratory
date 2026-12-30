@@ -734,3 +734,26 @@ ChatGPT dışa aktarımının 173 sohbetlik sınıflandırması tamamlandığın
 - AI Whispers, Bilimkurgu Evreni ve Bir Günlüğüne İnsan Olsaydın'da kanıtla desteklenen bir çelişki bulunmadı.
 
 **Grup sonucu:** Beş yazarlık projesi incelendi. Ayna Hikâyesi'nde eksik kaynak kaydı tamamlandı; Çocuklarla Barış'ta erişilebilir kaynak metninden proje sentezi genişletildi. Fikir/tematik kaynaklar kanon veya tamamlanmış eser sayılmadı.
+
+
+### 2026-12-31 — Yazarlık kategorisi dördüncü beşli: kaynak ve kapsam denetimi
+
+**Denetlenen proje kökleri (Yazarlık beşli 4):**
+1. `projeler/Yazarlık/son-kitap`
+2. `projeler/Yazarlık/son-mesaj`
+3. `projeler/Yazarlık/sonsuz-merdiven`
+4. `projeler/Yazarlık/sonsuz-merdiven-dusunce-deneyi`
+5. `projeler/Yazarlık/yanki-odasi`
+
+**Proje bulguları:**
+- **Son Kitap:** 12.02.2026 tarihli tek ChatGPT sohbeti / 4 mesaj. 2087 yılında kitapların yasaklandığı dünyada Mira'nın gizli kitap arşivini keşfetmesi önermesi kaynakla tutarlı. Sarı Romanı/Google Books (3 Gemini sohbeti/81 mesaj) ve Kitap Parçaları Arşivi kaynakları doğru biçimde ayrı tutulmuş. Ancak DECISIONS ve NEXT_STEPS dosyalarında eski, ilgisiz proje başlıkları ve Gemini 4 / ChatGPT 2 kaynak sayıları kalmıştı. İki belge Son Kitap'a özgü, kaynakla sınırlı içerikle değiştirildi.
+- **Son Mesaj:** 1 ChatGPT sohbeti / 4 mesaj; kullanıcı talebi 30 saniyelik AI video fikrinden gelecekteki kendisinden mesaj alan kişi üzerine kısa öykü/roman taslağına genişler. Asistanın karakter, mekanizma ve final fikirleri kullanıcı onaylı kanon değildir. README, CURRENT_STATUS, DECISIONS, NEXT_STEPS, sentez, kaynak indeksi ve referans arasında belirgin sayım çelişkisi görülmedi. Kaynak indeksi ID'si `6ad3ab20-38c0-83ed-9d28-39461b763061` olarak kayıtlıdır.
+- **Sonsuz Merdiven / 13 Bulut:** Doğrudan kaynak 22.10.2026 tarihli 2 Gemini sohbeti / 6 mesaj. 20.03.2026 tarihli ChatGPT Sonsuz Merdiven sohbeti aynı imgeyi kullansa da ayrı düşünce deneyi klasöründe kanonik olarak tutuluyor. Bu ChatGPT kaydı önce 13 Bulut zaman çizelgesinde doğrudan kaynak/aktif karar gibi görünerek toplamı belirsizleştiriyordu. README, CURRENT_STATUS, TIMELINE, kaynak indeksi, ayrıntılı sentez ve kaynak referansı güncellendi: ChatGPT sohbeti yalnızca çapraz bağlamdır; doğrudan kaynak toplamına eklenmez.
+- **Sonsuz Merdiven Düşünce Deneyi:** 20.03.2026 tarihli tek ChatGPT sohbeti / 2 mesaj. Başı ve sonu görünmeyen merdivende uyanma, yukarı/aşağı hareketle çıkış bulamama ve döngüyü sorgulama fikri bağımsız düşünce deneyi olarak belgelenmiştir. 13 Bulut ile aynı eser olduğu kanıtlanmadığından ayrı proje kararı korunmuştur. Kaynak referansı sohbet ID'sini doğrular; ayrı bir ChatGPT source-index dosyası proje ağacında bulunmuyor.
+- **Yankı Odası:** 19 Gemini / 284 mesaj + 5 doğrudan ChatGPT / 248 mesaj = 24 doğrudan sohbet / 532 mesaj. Ayrıca 1 çapraz bağlam ChatGPT sohbeti / 4 mesaj; tüm küme 25 sohbet / 536 mesajdır. README, CURRENT_STATUS, PROJECT_HISTORY, TIMELINE, sentez ve kaynak referansı bu ayrımı genel olarak koruyor. EXTERNAL_SOURCES manifestinde 2 dosya kayıtlı ve her iki hedef dosya proje ağacında mevcut. Manifest SHA-256 değerleri dosya byte'ları üzerinden bu turda yeniden hesaplanmadı.
+
+**Uygulanan düzeltmeler:**
+- Son Kitap `DECISIONS.md` ve `NEXT_STEPS.md`: yanlış proje başlıkları ve eski kaynak sayımı kaldırıldı; Son Kitap'ın gerçek kaynak kapsamı ve açık geliştirme başlıkları yazıldı.
+- 13 Bulut / Sonsuz Merdiven: ChatGPT düşünce deneyi kaydı doğrudan kaynak toplamından çıkarılarak çapraz bağlam olarak işaretlendi; doğrudan kaynak sayımı 2 Gemini sohbeti / 6 mesaj olarak açıklandı.
+
+**Grup sonucu:** Beş proje denetlendi. İki projede belge kapsamı/sayımı düzeltildi. Yankı Odası ek dosya manifesti 2 kayıt / 2 hedef dosya düzeyinde yapısal olarak eşleşiyor; hash yeniden hesaplanmadı. Bu denetim, eserlerin tam metinlerinin editoryal veya edebî kalite onayı değildir.
