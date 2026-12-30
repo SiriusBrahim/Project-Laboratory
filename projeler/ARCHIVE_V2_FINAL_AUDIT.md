@@ -248,3 +248,16 @@ Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç t
 | Matematik İşlem Bulmacası | 1 ChatGPT sohbeti / 2 mesaj; Gemini yok, dış kaynak dosyası yok. | README ve sentezde GitHub'da bulunmayan `ham_sohbetler/` yolu kaldırıldı; kaynak JSON kimliğiyle izleniyor. Kod/prototip kanıtı yok. |
 
 **Altıncı beşli sonucu:** Kitap Parçaları Arşivi'nin Gemini kaynağı eklendi; Sirius AI Haber'de 40 manifest kaydı ile 37 mevcut binary arasındaki fark açıkça kaydedildi. Onayla Beni'nin yürüyüş ödülü fikri ve diğer projelerin kaynak sınırları korundu. Hiçbir kaynak veya binary silinmedi.
+
+
+## 23. 31.12.2026 — Aşama 4 ikinci beşli proje içerik ve kanıt denetimi
+
+| Proje | Kontrol sonucu | Düzeltme / karar |
+|---|---|---|
+| PixelFang: Snake Maze | 7 Gemini + 2 ChatGPT sohbeti / 195 mesaj; altı harici kaynak dosyası GitHub ağacında. Üç Library binary'si indekste belgelenmiş, GitHub'da değil. Modern tema ve Game Over sorunları açık. | Kaynak indeksleri ve altı harici kaynak dosyası eşleşiyor. Build/test raporları sohbet kaynaklıdır; CI ve cihaz üzerinde bağımsız doğrulama yapılmadı. |
+| Second Brain AI | 25–26.04.2026 tarihli 12 mesajlık Gemini kaynağı; erken konsept. | Sirius Enterprise Nexus'tan ayrı tutulması ve kullanıcı tarafından daha sonra dönülmek üzere saklanması doğru. Kod/prototip kanıtı yok. |
+| Sirius AI Haber | 14 doğrudan sohbet / 500 mesaj; ayrıca 1 marka bağlamı adayı. Manifest 40 kayıt, GitHub 37 dosya; üç 58.961.468 byte ZIP PENDING. | Timeline tablo biçimi düzeltildi; eksik ZIP'ler ve görsel pointer/boyut uyuşmazlıkları açık kanıt boşluğu olarak kaydedildi. |
+| Sirius Enterprise Nexus | 2 Gemini marka/logo + 1 ChatGPT kurumsal mimari kaynağı. | Marka/logo ve SEN mimari kapsamları aynı klasörde ayrı izleniyor; Second Brain AI ayrımı korunuyor. Nihai logo ve deployment kanıtı yok. |
+| Spotify Playlist Scraper | 2 Gemini sohbeti / 70 mesaj. | DECISIONS.md'ye kullanıcı kaynak talebi ve henüz seçilmemiş teknik kararların sınırı eklendi. Kod/build/deployment kanıtı yok. |
+
+**İkinci beşli sonucu:** İki proje belgesinde düzeltme yapıldı (Sirius AI Haber timeline, Spotify karar kaydı). Diğer üç projede belge çelişkisi veya kanıtla desteklenen düzeltme ihtiyacı görülmedi. Eksik ikili dosyalar tamamlandı sayılmadı; uygulama testleri çalıştırılmadı.
