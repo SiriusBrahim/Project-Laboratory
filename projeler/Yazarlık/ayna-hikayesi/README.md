@@ -6,7 +6,7 @@
 
 ## Kapsam
 
-Aynadaki Tanrı/Yaratıcı ile diyalog fikrinin yanına kullanıcı isteğiyle Matrix simülasyonu, yaratılış evreleri ve özgürlük/sorumluluk sohbetleri arşivlendi. Bu gruplama yeni unsurların tamamının hikâye kanonu olduğunu göstermez.
+Aynadaki Tanrı/Yaratıcı ile diyalog fikrinin yanına kullanıcı isteğiyle Matrix simülasyonu, yaratılış evreleri, özgürlük/sorumluluk ve Kurbanın Anlamı ve Değişimi üzerine kavramsal sohbetler arşivlendi. Bu gruplama yeni unsurların tamamının hikâye kanonu olduğunu göstermez.
 
 ## Kapsama eklenen kavramsal kaynak
 
