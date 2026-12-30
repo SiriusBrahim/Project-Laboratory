@@ -2,7 +2,7 @@
 
 - Kategori: Uygulama
 - Durum: Erken konsept / oynanış kararı bekliyor
-- Doğrudan kaynak: 1 Gemini sohbetinin Lades'e ait ilk 2 turu + 1 ChatGPT sohbeti
+- Doğrudan Lades kapsamı: 1 Gemini sohbetinin ilk 2 turu + 1 ChatGPT sohbeti / 4 mesaj. Aynı Gemini sohbetindeki sonraki 3 tur Kelime Labirenti'ne aittir; toplam 9 mesajlık Gemini+ChatGPT kaynak kümesinin tamamı Lades'e mal edilmez.
 - Kaynak sınırı: Gemini'nin aynı konuşmasındaki 09.04.2026 tarihli sonraki 3 tur, ayrı **Kelime Labirenti** fikridir ve bu projenin kapsamına dahil değildir.
 
 ## Kapsam
