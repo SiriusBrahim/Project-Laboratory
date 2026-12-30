@@ -1,6 +1,6 @@
 # podcast-projesi - Birleşik Zaman Çizelgesi ve Karar Takibi
 
-Bu dosya yalnızca `ham_sohbetler/` altındaki ham sohbet metinlerinden üretilmiştir.
+Bu zaman çizelgesi ZIP içindeki Gemini sohbet kaydına dayalı proje notudur. Ham transkript GitHub proje ağacında bulunmamaktadır; kaynak referansı ZIP konumunu gösterir.
 
 ## 1. Birleşik İlerleme Zaman Çizelgesi
 
