@@ -3,7 +3,7 @@
 ## Kaynak kapsamı
 
 - Bu sentezin kaynağı: 1 ham sohbet dosyası.
-- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
+- Kaynak sohbet ZIP içindeki proje arşivinde referanslanır. Bu GitHub proje ağacında ham transkript dosyası veya `ham_sohbetler/` klasörü bulunmadığından birebir transkriptin burada saklandığı iddia edilmemelidir.
 
 ## Kaynaklanan kullanıcı taleplerinden örnekler
 
