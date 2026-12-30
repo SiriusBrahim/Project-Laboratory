@@ -10,7 +10,7 @@ Tek sohbetlik Android telefon ikon paketi oluşturma yöntem sorusu; uygulama ad
 
 ## Ham kaynaklar
 
-- 2025-01-02 [ChatGPT] `chatgpt_2025-01-02_icon-pack-olusturma.md` — 2 mesaj — Android telefon için ikon paketi oluşturma yöntemini sorma.
+- 2025-01-02 [ChatGPT] `conversations-000.json` — 2 mesaj — “Icon Pack Oluşturma” sohbeti; Android telefon için ikon paketi oluşturma yöntemini sorma.
 
 ## Kanıt sınırı
 
