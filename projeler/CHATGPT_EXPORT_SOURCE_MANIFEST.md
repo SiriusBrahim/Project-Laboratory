@@ -585,3 +585,20 @@ Kullanıcı kararıyla Yatırım Araştırma Asistanı, TradingView Bot / Sirius
 ## 2026-12-30 — Kullanıcı kapsam kararı: müzik denemeleri hariç
 
 Suno, şarkı, müzik, şarkı sözü ve benzeri müzik üretimi/denemelerine ilişkin sohbetler proje arşivinin kapsamı dışındadır. Bu sohbetler proje olarak sınıflandırılmaz; proje envanterine veya proje kaynak indekslerine eklenmez. Ham dışa aktarımın bütünlüğü korunurken bu kayıtlar proje arşivi dışında bırakılır. Kural geçmiş ve gelecek denetimlere uygulanır.
+
+## 2026-12-30 — 9. grup kaynak denetimi (156–165. kayıtlar)
+
+Ham dışa aktarımın 156–165. kronolojik kayıtları tam mesaj sayılarıyla incelendi. Proje eşleştirmeleri ve dışlama kararları:
+
+- Pixelfang: Snake Maze — “Pixelfang geliştirme ve Android test kontrolü (10)” — `6b0c29bf-34c0-83ed-885a-f74dbf911c8f` — 24 mesaj; mevcut kaynak indeksinde kayıtlı.
+- Proje dışı / müzik: “Suno Ağıt Güçlendirme” — `6b0c3a65-37a0-83eb-849e-902a72ffa48a` — 2 mesaj; Suno/müzik dışlama kuralı.
+- Proje dışı / tekil bilgi sohbeti: “Kuranda Yaratılış Evreleri” — `6b0ca987-8440-83eb-b96f-8b5f7ffaf063` — 5 mesaj.
+- Proje dışı / müzik: “Türkçe Şarkı Düzenleme” — `6b11bdcc-84d8-83eb-ab85-d25c3e2a82e1` — 10 mesaj; Suno/müzik dışlama kuralı.
+- CineTrack / Cinethos — “Android_Native (2)” — `6b1fc683-3690-83eb-8944-cf47994a9068` — 97 mesaj; mevcut kaynak indeksinde kayıtlı.
+- Genel arşiv talimatı / çapraz bağlam — “İki Eseri Yazımda Geliştir” — `6b203f99-c358-83eb-9c1a-1e13cd7ee68e` — 7 mesaj; yeni yazarlık eseri değildir.
+- CineTrack / Cinethos — “Tasarım Önerileri (2)” — `6b217b34-ac50-83eb-b3da-99021917d44d` — 7 mesaj; mevcut kaynak indeksinde kayıtlı.
+- Genel proje otomasyonu/arşiv çapraz bağlamı — “Ücretsiz görev limitleri (10)” — `6b21d6a8-1844-83ed-b183-77b7fd1e8cd5` — 21 mesaj; Cinethos ürün kaynağı olarak sayılmaz.
+- Proje dışı — “Eserleri Yazımda Geliştir” — `6b22eb22-a7c4-83eb-a439-7b456eec99a7` — 4 mesaj, 0 kullanıcı mesajı.
+- Daha önce kaldırılmış KPSS projesiyle ilişkili devam sohbeti — “KPSS Promptu Hazırlama” — `6b244056-3e64-83ed-a1a4-7072e174cab7` — 162 mesaj. 2026-12-24 tarihli kullanıcı kaldırma kararı korunmuştur; bu kayıt proje envanterine geri eklenmemiştir.
+
+Bu on kaydın toplamı 339 mesajdır (55 kullanıcı, 284 asistan). Kaynakların ham JSON'daki varlığı korunur; proje dışı olarak sınıflandırılan sohbetler proje klasörlerine veya kaynak indekslerine eklenmez.
