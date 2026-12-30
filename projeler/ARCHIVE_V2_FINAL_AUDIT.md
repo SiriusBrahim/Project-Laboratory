@@ -419,3 +419,12 @@ Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç t
 
 
 **Ek düzeltme:** Fiziksel kategorisinin dört projesi için eksik `sources/EXTERNAL_SOURCES.md` manifestleri oluşturuldu. Her manifestte 0 doğrulanmış harici binary/doküman dosyası kaydedildi; konuşma kaynakları ve görsel pointer metadata'sı harici binary dosya gibi gösterilmedi. Natural Kafe'nin yedi görsel eki ayrı pending kaydında tutulur.
+
+
+## 36. 31.12.2026 — Kullanıcı kararıyla İş Fikirleri kategorisinin oluşturulması ve iki projenin taşınması
+
+Kullanıcı isteğiyle Podcast Projesi ve YouTube Film Tanıtım Shorts, Yazarlık kategorisinden yeni `Is_Fikirleri` kategorisine taşındı. Kökler:
+- `Is_Fikirleri/podcast-projesi` — 1 Gemini sohbeti / 2 mesaj.
+- `Is_Fikirleri/youtube-film-tanitim-shorts` — 1 ChatGPT sohbeti / 2 mesaj.
+
+İki projenin tüm belge ve kaynak dosyaları yeni konuma kopyalandı; eski `Yazarlık` dosya yolları kaldırıldı. Kategori README'leri ve ana indeks güncellendi. Güncel kanonik envanter: Uygulama 33 + Yazarlık 19 + Fiziksel 4 + İş Fikirleri 2 = **58 proje**. Proje toplamı değişmedi; yalnızca taksonomi güncellendi. Önceki 33–35 numaralı denetim notları o tarihteki durumu yansıtan tarihsel kayıtlardır; güncel kategori konumu bu bölümle güncellenmiştir.
