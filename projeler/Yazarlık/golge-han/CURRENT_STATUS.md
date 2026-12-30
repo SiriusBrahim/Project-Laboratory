@@ -2,7 +2,7 @@
 
 ## Ham sohbetlerde doğrudan görülenler
 
-- İncelenen klasörde 11 ham konuşma dosyası vardır: 6 ChatGPT ve 5 Gemini kaydı.
+- Kaynak arşivinde bu projeye doğrudan eşlenen 11 sohbet vardır: 6 ChatGPT ve 5 Gemini. Ham transkriptler GitHub klasörüne kopyalanmamıştır.
 - Proje, 2025-06-14 tarihli “313 Numaralı Oda” kısa korku metninden, 2025 Aralık'taki bölüm bölüm roman düzenlemelerine; 2026 Kasım'daki bölüm editörlüğü ve tanıtım çalışmalarına uzanır.
 - 2025-12-24–12-31 konuşmasında kullanıcı, “Çağrı”, “Yaklaşma”, “Eşik”, “Yükseliş”, “Yüzleşme”, “Kayıt”, “Kayıp Eşyalar Odası”, “Kayıplar ve Kayıtlar”, “Çözülme ve Sahte Umut”, “Döngü” ve final bölümleri için metin, başlık ve sıra üzerinde tekrar tekrar çalışır; birçok bölüm için açıkça “kilitleyelim” der. Bu, o konuşmadaki taslak durumu bildirir; tüm romanın son sürümü olduğu kanıtı değildir.
 - Aynı konuşmada 1884, 1932, 1965 ve 1987 tarihli arşiv/geriye dönüş parçaları, Emine/Ebru/Öztürk ilişkisi ve “iki saniye” motifi tartışılır.
@@ -12,7 +12,7 @@
 
 ## Son bilinen çalışma alanı
 
-Son tarihli kapsamlı kayıt, `ham_sohbetler/chatgpt_2026-11-12_editoryal-degerlendirme.md` içindeki 2026-11-15 görüşmesidir: 6. bölüm “Yüzleşme”nin diyalog, Ece/Elara ilişkisi, Bay Araz'ın açıklamaları ve final dönüşümü için açık editoryal sorular vardır. Bunların çözüldüğünü gösteren sonraki bir kaynak yoktur.
+Son tarihli kapsamlı kayıt, ZIP kaynak arşivindeki `chatgpt_2026-11-12_editoryal-degerlendirme.md` dosyasında yer alan 2026-11-15 görüşmesidir: 6. bölüm “Yüzleşme”nin diyalog, Ece/Elara ilişkisi, Bay Araz'ın açıklamaları ve final dönüşümü için açık editoryal sorular vardır. Bunların çözüldüğünü gösteren sonraki bir kaynak yoktur.
 
 ## Belirsiz kalanlar
 
@@ -22,7 +22,7 @@ Son tarihli kapsamlı kayıt, `ham_sohbetler/chatgpt_2026-11-12_editoryal-degerl
 
 ## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-- Ham sohbet kaynakları: Gemini `5`, ChatGPT `6`.
+- Doğrudan kaynak toplamı: Gemini `5`, ChatGPT `6` — toplam `11 sohbet / 417 mesaj`.
 - Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
 - Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
 - Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
