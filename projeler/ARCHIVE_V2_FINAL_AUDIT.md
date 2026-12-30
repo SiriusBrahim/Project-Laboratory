@@ -274,3 +274,16 @@ Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç t
 | Antik Bilgi Ağı | 1 Gemini + 2 ChatGPT sohbeti / 10 mesaj. | Erken ürün fikri olarak korunur; önerilen RAG/bilgi grafiği ve araştırma hipotezleri kesin karar/bilimsel bulgu değildir. Ekin içeriği erişilebilir değildir. |
 
 **Üçüncü beşli sonucu:** AI Yazar Stüdyosu kaynak sahipliği ve sayım çelişkisi giderildi. Diğer dört projede mevcut kaynak/kanıt sınırları tutarlı bulundu. Hiçbir kaynak dosyası veya binary silinmedi; uygulama testi yapılmadı.
+
+
+## 25. 31.12.2026 — Aşama 4 dördüncü beşli proje içerik ve ek dosya denetimi
+
+| Proje | Kontrol sonucu | Düzeltme / karar |
+|---|---|---|
+| AR Görev ve Yerel Ödül Uygulaması | 1 ChatGPT sohbeti / 2 mesaj; yerel işletme ödülü ve AR motivasyon noktaları fikri. | Ürün fikri doğru sınırlandırılmış; kod/prototip kanıtı yok. |
+| At Yarışı Analiz | 1 ChatGPT sohbeti; transcript 125 mesaj, indeks 122 metin mesajı. 2 DB + 1 CSV ek metadata'sı, ancak dosya baytları yok. | Tahmin odaklı kullanıcı hedefi korunur; DB/CSV içeriği, SQL şeması, scraper ve model bağımsız doğrulanmış değildir. |
+| Celebrity Score / Public Pulse | Doğrudan 2 Gemini + 1 ChatGPT sohbeti. | Telefon karşılaştırma sohbeti ayrı projeye ayrıldı; tarihçe/timeline ve iki karar belgesindeki eski sayım düzeltildi. CineTrack pasajları çapraz bağlam olarak kaldı. |
+| Cinethos | 22 Gemini + 10 ChatGPT; toplam 32 sohbet / 741 mesaj. External manifest 25 kayıt ve GitHub tree 25 dosya. | Yinelenen çapraz bağlam satırı kaldırıldı; raw transcript ZIP/GitHub ayrımı netleştirildi; karar ve sonraki adım belgeleri kaynak temelli hâle getirildi. |
+| Dilekçe Stüdyosu AI | 1 Gemini sohbeti / 5 mesaj; tek operatörlü kişisel dilekçe akışı. | Kullanıcı gereksinimleri tutarlı; ekli HTML, API entegrasyonu ve çalışan uygulama doğrulanamadı. |
+
+**Dördüncü beşli sonucu:** Celebrity Score ve Cinethos kaynak/karar belgelerinde düzeltmeler yapıldı. Cinethos'un 25/25 harici kaynak dosyası GitHub'da bulundu. At Yarışı ve Dilekçe ekleri için yalnızca dışa aktarım metadata'sı vardır; içerik kanıtı yoktur. Hiçbir uygulama build'i veya canlı servis bu turda test edilmedi.
