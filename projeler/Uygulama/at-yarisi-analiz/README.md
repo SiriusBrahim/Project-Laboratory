@@ -26,3 +26,4 @@ Sohbette script, terminal çıktısı, veritabanı ve model performansı bildiri
 - Sonraki doğrulama adımları: `NEXT_STEPS.md`
 - Ayrıntılı sentez: `sources/DETAILED_SOURCE_SYNTHESIS.md`
 - Kaynak indeksi ve ek metadata'sı: `sources/chatgpt-export-source-index.md`
+- Ek dosya manifesti: [sources/EXTERNAL_SOURCES.md](sources/EXTERNAL_SOURCES.md). Üç dışa aktarım ek kaydı vardır; binary dosyalar erişilebilir değildir.

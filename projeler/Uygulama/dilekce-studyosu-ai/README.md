@@ -30,3 +30,4 @@ Kaynak sohbet, kullanıcının mevcut bir HTML dosyası eklediğini ve Gemini'ni
 - [Zaman çizelgesi](TIMELINE_VE_KARARLAR.md)
 - [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
 - [Kaynak referansı](sources/gemini-chatgpt-export-reference.md)
+- [Ek/harici dosya manifesti](sources/EXTERNAL_SOURCES.md) — HTML eki kaynakta anılır, ancak binary dosya arşivde bulunmamaktadır.

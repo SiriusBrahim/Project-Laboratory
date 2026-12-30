@@ -865,3 +865,19 @@ Bu işlem yalnızca kategori değişikliğidir; kaynak sohbet sayıları, proje 
 | YouTube Film Tanıtım Shorts | Yeni İş Fikirleri yolunda manifest ve proje ağacı | Sohbet kaynağı dışında doğrulanmış video/görsel/ses/proje dosyası bulunmadı. `sources/EXTERNAL_SOURCES.md` 0 doğrulanmış dosya beyanıyla oluşturuldu; README manifest bağlantısı eklendi. |
 
 **Sonuç:** Üç eksik ek-kaynak manifesti tamamlandı. PDF→EPUB için beş ek metadata kaydı gerçek dosya içeriğiymiş gibi sunulmadı; hiçbir binary uydurulmadı veya oluşturulmadı. Bu güncelleme 58 proje sayısını ve 33/19/4/2 kategori dağılımını değiştirmez. Sonraki adım, kullanıcı bu beş attachment'ın gerçek dosyalarını yeniden sağladığında hash ve teknik testleri yapmaktır.
+
+
+### 2026-12-31 — Aşama 4 uygulama ek dosya manifestleri: ilk sekiz eksik kök
+
+| Proje | Kaynak/ek bulgusu | Yapılan işlem |
+|---|---|---|
+| Android Icon Pack | README'de dış kaynak sayısı 0 olarak belirtilmişti; manifest yoktu. | 0 doğrulanmış harici dosyalı manifest oluşturuldu. |
+| Antik Bilgi Ağı | Kaynak sentezi kullanıcı tarafından anılan bir eki kaydediyor; dosya adı ve içeriği dışa aktarımda görünmüyor. | 0 doğrulanmış binary + çözümlenmemiş ek referansı manifestte ayrıldı. |
+| Adım Ödüllü / AR Görev Uygulaması | README'de dış kaynak sayısı 0 olarak belirtilmişti; manifest yoktu. | 0 doğrulanmış harici dosyalı manifest oluşturuldu. |
+| At Yarışı Analiz Programı | 2 DB (77.615.104 B × 2) ve 1 CSV (7.766 B) ek metadata kaydı kaynak belgelerde listeli; binary'ler erişilebilir değil. | Üç ek olayı pending olarak manifestte kayıtlandı; hash veya veri testi yapılmadı. README manifest bağlantısı eklendi. |
+| Celebrity Score / Public Pulse | README'de dış kaynak sayısı 0 olarak belirtilmişti; manifest yoktu. | 0 doğrulanmış harici dosyalı manifest oluşturuldu. |
+| Dilekçe Stüdyosu AI | Kaynak HTML/source attachment'ından söz ediyor; dosya adı/boyutu ve binary arşivde yok. | Çözümlenmemiş HTML ek referansı ve 0 doğrulanmış binary kaydı manifestte ayrıldı; README bağlantısı eklendi. |
+| Element Savaş Oyunu | 2.775 B destekleyici `Notes_261029_212803.txt` dosyası `sources/` altında mevcut; dış binary eki değil, türetilmiş proje notu. | Manifestte dosya sınıflandırması açıklandı; dış ek sayısı 0 korundu. |
+| Matematik İşlem Bulmacası | README'de dış kaynak sayısı 0 olarak belirtilmişti; manifest yoktu. | 0 doğrulanmış harici dosyalı manifest oluşturuldu. |
+
+**Grup sonucu:** Sekiz eksik kök için manifest oluşturuldu. At Yarışı ve Dilekçe ekleri yalnızca kaynakta görülen metadata/beyan düzeyinde tutuldu; dosya içerikleri mevcut değil. Hiçbir hash, kod, veri veya prototip testi uydurulmadı.

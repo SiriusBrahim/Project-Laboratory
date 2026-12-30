@@ -437,3 +437,16 @@ Kullanıcı isteğiyle Podcast Projesi ve YouTube Film Tanıtım Shorts, Yazarl�
 - **YouTube Film Tanıtım Shorts:** `Is_Fikirleri/youtube-film-tanitim-shorts/sources/EXTERNAL_SOURCES.md` oluşturuldu; 0 doğrulanmış harici binary/doküman. README manifest bağlantısı eklendi.
 
 **Grup kapanışı:** Üç eksik manifest tamamlandı. Proje toplamı 58, dağılım Uygulama 33 + Yazarlık 19 + Fiziksel 4 + İş Fikirleri 2 olarak kalır. Bu kayıt PDF→EPUB uygulamasının çalıştığını, PDF'nin doğru işlendiğini veya EPUB'un geçerli/görsel olarak kaliteli olduğunu kanıtlamaz; yalnızca kaynak ve ek provenansını düzenler.
+
+
+## 38. 31.12.2026 — Aşama 4 ek dosya manifestleri: uygulama grubunun ilk sekiz kökü
+
+Sekiz proje için eksik manifest eklendi: Android Icon Pack, Antik Bilgi Ağı, Adım Ödüllü / AR Görev Uygulaması, At Yarışı Analiz Programı, Celebrity Score / Public Pulse, Dilekçe Stüdyosu AI, Element Savaş Oyunu ve Matematik İşlem Bulmacası.
+
+- At Yarışı Analiz'de iki `tjk_turkish_only.db` metadata kaydı (77.615.104 B × 2) ve bir CSV metadata kaydı (7.766 B) belgelenmiştir; dosyalar erişilebilir değildir.
+- Dilekçe Stüdyosu AI'de HTML/source eki sohbet kaynağında anılır, fakat dosya adı ve binary mevcut değildir.
+- Antik Bilgi Ağı'nda bir ekten söz edilir; dosya kimliği/içeriği doğrulanamaz.
+- Element Savaş Oyunu'nun `Notes_261029_212803.txt` dosyası `sources/` içinde bulunan türetilmiş destekleyici not olarak ayrıştırılmış; harici ek sayılmamıştır.
+- Diğer dört projede manifest 0 doğrulanmış harici binary/doküman beyanıyla oluşturulmuştur.
+
+**Sonuç:** Sekiz manifest GitHub'a eklendi; At Yarışı ve Dilekçe README'leri manifestlere bağlandı. Eksik binary'ler yerine dosya üretilmedi ve teknik test iddiası eklenmedi.
