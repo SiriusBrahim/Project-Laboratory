@@ -2,8 +2,9 @@
 
 ## Kaynaklardan görülen durum
 
-- Sohbet arşivinde bu bağlamda 2 konuşma bulunmuştur.
-- Konuşmaların somut proje kararları ve raporlanan durumları ham sohbetlerde korunmuştur.
+- Doğrudan 13 Bulut projesi kaynağı: 2 Gemini sohbeti / 6 mesaj (2026-10-22).
+- 2026-03-20 tarihli ChatGPT `Sonsuz Merdiven` sohbeti aynı merdiven önermesini içerir; ancak bağımsız `Sonsuz Merdiven Düşünce Deneyi` projesinde tutulduğu için bu projenin doğrudan kaynak toplamına dahil değildir.
+- İki Gemini sohbetinde 13 Bulut 2. Bölüm Canvas kaydı ve ikinci bölümün düzenlenmesi/uzatılması talebi bulunur. ChatGPT düşünce deneyi yalnızca çapraz bağlamdır.
 
 ## Öne çıkan kullanıcı taleplerinden örnekler
 
