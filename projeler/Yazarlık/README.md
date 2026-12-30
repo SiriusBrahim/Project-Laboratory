@@ -1,8 +1,8 @@
 # Yazarlık
 
-Roman, kısa hikâye, senaryo, podcast ve diğer yazılı/içerik projeleri bu klasörde tutulur. Her proje kendi alt klasöründedir.
+Roman, kısa hikâye ve senaryo projeleri bu klasörde tutulur. Her proje kendi alt klasöründedir.
 
-**Kanonik proje sayısı: 21**
+**Kanonik proje sayısı: 19**
 
 ## Projeler
 - [ai-whispers](./ai-whispers/)
@@ -15,7 +15,6 @@ Roman, kısa hikâye, senaryo, podcast ve diğer yazılı/içerik projeleri bu k
 - [golge-han](./golge-han/)
 - [kotu-karakter-tasarimi](./kotu-karakter-tasarimi/)
 - [men-rabbuke](./men-rabbuke/)
-- [podcast-projesi](./podcast-projesi/)
 - [sari-romani-yayinlama](./sari-romani-yayinlama/)
 - [seytanin-gozyaslari](./seytanin-gozyaslari/)
 - [seytanin-laneti](./seytanin-laneti/)
@@ -25,7 +24,6 @@ Roman, kısa hikâye, senaryo, podcast ve diğer yazılı/içerik projeleri bu k
 - [sonsuz-merdiven](./sonsuz-merdiven/)
 - [sonsuz-merdiven-dusunce-deneyi](./sonsuz-merdiven-dusunce-deneyi/)
 - [yanki-odasi](./yanki-odasi/)
-- [youtube-film-tanitim-shorts](./youtube-film-tanitim-shorts/)
 
 ## Proje sınırları ve arşiv
 - [Proje sınırları ve tekrar denetimi](../PROJECT_BOUNDARY_AND_DUPLICATE_AUDIT_2026-12-29.md)
