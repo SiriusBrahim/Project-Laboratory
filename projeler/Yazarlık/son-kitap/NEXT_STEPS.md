@@ -1,26 +1,14 @@
-# Kitap Metinleri İçin Anlamsal Kataloglama / Kitap Yayıncılığı / Kitap Yayınlama / Sarı romanı - Sonraki Adımlar
+# Son Kitap — Sonraki Adımlar
 
-## Belge öncelikleri
+## Kaynakta açık kalan işler
 
-1. İlgili ham sohbetlerdeki somut görevleri kaynak bazında doğrula.
-2. Proje için yeni kararları ayrı bir kayıtla belgele.
-3. Tamamlanmış üretim, test ve dağıtım kanıtlarını kaynaklarla eşleştir.
+1. Dört mesajlık başlangıç fikrinden tam öykü geliştirilip geliştirilmeyeceğine karar ver.
+2. Geliştirilecekse Mira'nın amacı, arşivin keşfi, kitapların yasaklanma nedeni ve öykünün çatışması kullanıcı kararıyla netleştirilsin.
+3. Tam metin oluşturulursa sürümü ve kullanıcı onay durumu ayrı kaydedilsin.
+4. Yayın veya kitap dosyası üretimi gerçekleşirse somut dosya ve yayın kanıtı arşive eklensin.
 
-## Kabul ölçütü
+## Kanıt sınırı
 
-- Yeni adım yalnızca sohbet geçmişi veya bağımsız doğrulanmış kanıtla desteklenmelidir.
-- Riskler ve bilinmeyenler açıkça bırakılmalıdır.
-
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
-
-- Ham sohbet kaynakları: Gemini `4`, ChatGPT `2`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+- Bunlar kaynakta tamamlandığı gösterilmiş işler değil, açık geliştirme başlıklarıdır.
+- Mevcut doğrulanmış kaynak 2026-02-12 tarihli tek ChatGPT sohbeti / 4 mesajdır.
+- Sarı Romanı ve Kitap Parçaları Arşivi kaynakları bu proje için sonraki adım veya bağımlılık değildir.
