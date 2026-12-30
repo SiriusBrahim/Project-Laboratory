@@ -29,3 +29,13 @@
 ## 2026-12-31 — Kaynak sahipliği düzeltmesi
 
 10.11.2026 tarihli bilye/ritim sohbeti ayrı `mermer-ritim-oyunu` projesine aittir; Kromatik Sudoku kaynak toplamına dahil edilmez. Kanonik doğrudan kaynak sayımı Gemini 4/74 + ChatGPT 4/104 = 8 sohbet / 178 mesajdır.
+
+
+## 31.12.2026 — Script girdisi ve geometri kontrolü
+
+1. Doğru, numaralandırılmamış temel görseli belirle. 06.11.2026 sohbetinde ekli numarali_piramit_TAM_OTURAN.png zaten numaralandırılmıştır; boş şablon sayılmamalıdır.
+2. script2.py içindeki piramit_acinimi.png yolunu, yalnızca seçilen gerçek şablonun doğrulanmış konumuna göre güncelle.
+3. Merkez 9×9 karenin sınırlarını ve dört yüzün hücre merkezlerini görüntüden ölçerek hesapla; W*0.366 varsayımını kullanmadan önce yeniden türet.
+4. Kaynak görselin üzerine yazmadan yeni bir çıktı üret; merkez kare ve her üçgen yüzde 81'er hücre olmak üzere 405 benzersiz konumu test et.
+5. Sayıların hücre merkezine düşmesi, kesişme/taşma olmaması ve aynı hücreye iki sayı yazılmaması için görsel ve sayısal kontroller yap.
+6. Kullanıcıya ait şablon ve beklenen çıktı doğrulanmadan scripti tamamlandı olarak işaretleme.

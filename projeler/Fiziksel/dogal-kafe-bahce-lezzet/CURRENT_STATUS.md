@@ -27,3 +27,11 @@ Parselin tek ve yetkili ölçüsü/şekli, 6×9 ile 15×6 m havuz önerilerinden
 - Kaynaklar: `sources/external_sources/` altında tutulur.
 - Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
 - Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+
+## 31.12.2026 — Görsel varlık yeniden kontrolü
+
+- Yedi sohbet görseli pointer'ından üçü Library görsel envanterinde yeniden bulundu: 120837.jpg (264.705 B, 1536×1031 JPEG), 120827.png (144.337 B, 1536×823 JPEG kodlu) ve 123384.png (57.035 B, 1536×863 JPEG kodlu). Üç dosya materialize edildi, görsel olarak incelendi ve SHA-256 değerleri sources/images/IMAGE_ASSETS_PENDING.md içine kaydedildi.
+- Dört sohbet pointer'ının binary dosyası bulunamadı; kaynak metadata'sı dışında görsel içerik doğrulanmadı.
+- Ayrı Library render'ı Simetrik Bahçeli Modern Ev Planı.png (3.201.232 B, 1531×1027 PNG) ayrıca materialize edildi. Bu dosya yedi sohbet görselinden biri değildir.
+- Üç sohbet görseli ve ayrı Library render'ı GitHub'a yüklenmedi. Görsel inceleme mimari doğruluk, ölçülendirme veya uygulama onayı değildir.

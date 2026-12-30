@@ -33,3 +33,8 @@ Son tarihli kapsamlı kayıt, ZIP kaynak arşivindeki `chatgpt_2026-11-12_editor
 - Kaynaklar: `sources/external_sources/` altında tutulur.
 - Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
 - Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+
+## 31.12.2026 — Görsel pointer envanteri yeniden kontrolü
+
+Kaynak indeksinde 13.12.2025 ve 15.12.2025 sohbetlerine ait dört görsel pointer metadata kaydı vardır. 31.12.2026 tarihinde Library görsel envanteri ve Gölge Han/kapak araması tekrar kontrol edildi; dört pointer'ın gerçek binary karşılığı bulunamadı. Dosya adları veya içerikleri tahmin edilmedi. Bu dört görsel, GitHub'da bulunan beş PDF/EPUB dosyasından ayrıdır ve bekleyen varlık olarak kalır.

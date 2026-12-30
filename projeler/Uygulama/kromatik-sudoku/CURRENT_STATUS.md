@@ -18,3 +18,13 @@
 
 ## Kaynak sınırı
 10.11.2026 Gemini bilye-ritim sohbeti ve 08.11.2026 ChatGPT Triangle sohbeti ayrı projelere ayrılmıştır.
+
+
+## 31.12.2026 — Kod eki ve görsel girdi provenansı
+
+- 06.11.2026 tarihli Kod Hatası Düzeltme sohbetinin ChatGPT dışa aktarım metadata'sı iki eki gösterir: script2.py (3.699 B) ve numarali_piramit_TAM_OTURAN.png (200.264 B; 1014×1024).
+- Görsel eki Library'de bulundu. Aynı boyutlu binary, GitHub'daki sources/external_sources/numarali_piramit_TAM_OTURAN-b406d75bfa332fcd.png dosyasıyla eşleşir; yerel SHA-256 cc4a1ba81959ae7f4007daf34a0f045d3bb2957eb427c810b57be631bcc29652 ve manifest SHA-256 değeri aynıdır.
+- GitHub sources/script2.py sources/piramit_acinimi.png yolunu açıyor. Bu tam yol depoda yoktur; aynı kullanıcı mesajındaki gerçek görsel eki ise farklı adla external_sources/ altında bulunur. Ekli görsel zaten 1–405 numaralarını taşır; onu boş şablon olarak doğrudan kullanmak sayıların üst üste yazılmasına yol açabilir.
+- Kodda KARE_GENISLIK = W * 0.366 kullanılır. Görsel W=1014 iken kod 371,124 px kare varsayar ve kareyi (321,438; 326,438) noktasından başlatır. Görseldeki merkez 9×9 matrisin beyaz hücre sınırları yaklaşık x=357–656 ve y=405–704 aralığında (300×300 px) ölçülür. Kodun ölçek/konum varsayımı görselle uyuşmaz.
+- Sohbetteki script2.py attachment metadata boyutu 3.699 B, GitHub'daki sources/script2.py UTF-8 içerik boyutu 3.589 B'dir; iki binary'nin birebir aynı olduğu doğrulanmamıştır.
+- Doğru, numaralandırılmamış temel görsel kesinleşmediğinden script değiştirilmedi ve runtime testi yapılmadı. Library'de ilişkili başka piramit çizimleri vardır, ancak hiçbiri bu kodun kesin girdisi olarak kanıtlanmamıştır.

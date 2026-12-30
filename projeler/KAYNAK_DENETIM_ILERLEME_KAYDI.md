@@ -906,3 +906,14 @@ Bu işlem yalnızca kategori değişikliğidir; kaynak sohbet sayıları, proje 
 - Doğrulanmış/ayrı dosyalar da karışıklığı önlemek için kayda eklendi: Gölge Han'ın 5 PDF/EPUB dosyası tree'de mevcut; Kromatik Sudoku manifestindeki 7 kaynak dosyası mevcut; Yatırım Araştırma manifestindeki 7 dış dosya mevcut. Kromatik Sudoku'daki mevcut `numarali_piramit_acinimi...` dosyasının scriptin aradığı `sources/piramit_acinimi.png` girdisi olduğuna dair test yapılmadı.
 - Merkezi envanter, 58 proje için her attachment'ın baştan sona eksiksiz tarandığı iddiası değildir. Binary içeriği yoksa hash veya teknik doğrulama üretilmedi.
 - Ana `projeler/README.md` içine kayıt bağlantısı eklendi.
+
+
+### 2026-12-31 — Görsel varlıkların yeniden bulunması ve Kromatik Sudoku girdi yolu denetimi
+
+| Proje | Yeni doğrulama | Sonuç / karar |
+|---|---|---|
+| Doğal Kafe / Havuzlu Kafe | Library görsel envanterinde 120837.jpg, 120827.png ve 123384.png bulundu; üçü yeniden materialize edildi, açıldı ve SHA-256 hesaplandı. | 3/7 sohbet görseli erişilebilir; 4 pointer çözümlenemedi. Boyut, gerçek format ve SHA-256 değerleri sources/images/IMAGE_ASSETS_PENDING.md içine eklendi. Ayrı Simetrik Bahçeli Modern Ev Planı.png render'ı görsel olarak incelendi ve sohbet eklerinden ayrı tutuldu. Hiçbir görsel GitHub binary'si olarak yüklenmedi. README/CURRENT_STATUS ve aktarım kaydı düzeltildi. |
+| Gölge Han: 313 | Library görsel envanteri ve hedefli Gölge Han/kapak araması; kaynak indeksinde kayıtlı dört pointer ID/ölçü ile karşılaştırıldı. | Dört asset pointer'ın gerçek binary karşılığı bulunamadı; içerik/hash eklenmedi. Beş PDF/EPUB dosyası ayrı ve GitHub'da mevcut olmaya devam eder. |
+| Kromatik Sudoku | 06.11.2026 ChatGPT sohbeti attachment metadata'sı ve script2.py kaynak kodu; aynı mesajda eklenmiş numarali_piramit_TAM_OTURAN.png incelendi. | 200.264 B, 1014×1024 görsel GitHub external_sources kopyasıyla SHA-256 eşleşmesi gösterdi. script2.py ise depoda olmayan sources/piramit_acinimi.png yolunu açıyor. Ekli görsel zaten 1–405 numaralıdır; boş şablon olduğu kabul edilmedi. Kodun W*0.366 varsayımı 371,124 px merkez kare üretirken gerçek görselin 9×9 merkezi yaklaşık 300×300 px'dir. Attachment script2.py 3.699 B, GitHub kopyası 3.589 B; birebir eşitlik doğrulanmamıştır. | Dosya yolu ve geometri sorunu kaynak/şablon belirsizliğinden ayrıldı. Doğru numarasız şablon belirlenmeden script değiştirilmedi veya runtime testi yapılmadı. |
+
+**Grup sonucu:** Doğal Kafe'nin üç görseli yeniden erişilebilir ve hash'li duruma getirildi; dört görsel ve Gölge Han'ın dört pointer'ı beklemede. Kromatik Sudoku'da temel asset'in mevcut olduğu, ancak scriptin beklediği giriş yolunun ve ölçek varsayımının uyumsuz olduğu belgelendi. Binary görsel yüklemesi ve uygulama testi yapılmadı.

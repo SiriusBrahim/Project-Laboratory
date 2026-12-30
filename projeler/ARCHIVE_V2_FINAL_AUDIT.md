@@ -476,3 +476,13 @@ Yedi manifest 0 doğrulanmış harici binary/doküman kaydı içerir. Sirius Atl
 9. Yatırım Araştırma — altı sayfalık teknik makale kaynak ZIP'te bulunmuyor; manifestteki diğer 7 dosya GitHub tree'de mevcut.
 
 **Sonuç:** Merkezi bekleyen varlık kaydı oluşturuldu, ana indekse bağlandı ve bu denetim günlüğüne işlendi. Eksik binary/doküman dosyaları üretilmedi; erişilemeyen dosyalar için hash veya uygulama testi yapılmadı. Bu envanter bilinen açık kayıtları toplar, bütün 58 projedeki her attachment'ın yeniden tarandığı anlamına gelmez.
+
+
+## 41. 31.12.2026 — Görsel varlıkların yeniden bulunması ve Kromatik Sudoku girdi yolu
+
+- **Doğal Kafe:** Yedi sohbet görseli metadata'sından üçü Library'de yeniden bulundu ve materialize edildi: 120837.jpg (264.705 B; SHA-256 dda44f...), 120827.png (144.337 B; JPEG kodlu; SHA-256 4247aa...) ve 123384.png (57.035 B; JPEG kodlu; SHA-256 315f79...). Üçü görsel olarak incelendi; dördü çözümlenemedi. Ayrı Simetrik Bahçeli Modern Ev Planı.png Library render'ı (3.201.232 B, 1531×1027 PNG) sohbet attachment'ı değil ve ayrı kaydedildi. 0/7 sohbet görseli GitHub'a binary olarak yüklendi.
+- **Gölge Han: 313:** Dört görsel pointer metadata'sı kaynak indeksinde kalır. Library görsel envanteri ve hedefli arama bunların binary karşılığını vermedi. Beş PDF/EPUB dosyası ayrı olarak GitHub'da bulunur.
+- **Kromatik Sudoku:** 06.11.2026 sohbetinde script2.py (3.699 B) ve numarali_piramit_TAM_OTURAN.png (200.264 B; 1014×1024) birlikte eklenmiştir. Görsel, GitHub'daki sources/external_sources/numarali_piramit_TAM_OTURAN-b406d75bfa332fcd.png ile 200.264 B ve SHA-256 eşleşmesi gösterir. Fakat script2.py sources/piramit_acinimi.png ararken bu yol yoktur; mevcut ekli görsel zaten numaralandırılmıştır. Kodun W*0.366 formülü 371,124 px merkez kare varsayar; görüntüdeki merkez ızgara yaklaşık 300×300 px'dir. Doğru numarasız şablon kesinleşmeden kod değiştirilmedi ve çalıştırılmadı.
+- Kafe aktarım belgesi, proje README/CURRENT_STATUS, Kromatik CURRENT_STATUS/NEXT_STEPS, Gölge Han CURRENT_STATUS ve merkezi pending register bu bulgularla güncellendi.
+
+**Sonuç:** Kafe'nin üç sohbet görseli yeniden erişilebilir ve hash'li hâle getirildi; binary'ler GitHub'a aktarılmadı. Kromatik dosya sorunu eksik asset değil, script girdi yolu/şablon seçimi ve geometrik parametre uyumsuzluğu olarak yeniden sınıflandırıldı. Gölge Han'ın dört görseli hâlâ çözümlenmemiştir.

@@ -6,7 +6,7 @@
 
 ## Kaynak sınırı
 
-Bu klasörde konsept notları ve çizim istekleri bulunur; mimari uygulama projesi, ölçülmüş parsel, maliyet, ruhsat, mühendislik hesabı veya inşa edilmiş durum doğrulanmamıştır. Özellikle ekli görseller dışa aktarımda yalnızca referans olarak göründüğünden, plan geometrisi ve içerikleri bağımsız doğrulanamaz. Farklı tarihlerde havuzun işlevi/ölçüsü ve parsel şekli değişen taslaklar vardır; bunlar tek bir kesin projeymiş gibi birleştirilmemiştir.
+Bu klasörde konsept notları ve çizim istekleri bulunur; mimari uygulama projesi, ölçülmüş parsel, maliyet, ruhsat, mühendislik hesabı veya inşa edilmiş durum doğrulanmamıştır. Yedi sohbet görseli pointer'ının üçü 31.12.2026'da Library'den yeniden elde edilip görsel olarak incelendi; dört pointer hâlâ çözümlenemedi. Üç görselde parsel/yerleşim öğeleri görünse de ölçü, ölçek, aplikasyon ve mimari uygulama doğrulanmış değildir. Hiçbir sohbet görseli henüz GitHub'a binary olarak aktarılmamıştır. Farklı tarihlerde havuzun işlevi/ölçüsü ve parsel şekli değişen taslaklar vardır; bunlar tek bir kesin projeymiş gibi birleştirilmemiştir.
 
 ## Belgeler
 
