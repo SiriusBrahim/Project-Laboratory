@@ -1,24 +1,23 @@
-# Dinozor-UFO Romanı - Proje Geçmişi
+# Dünyanın Sonu — Proje Geçmişi
 
-## Sohbet kronolojisi
+## 2026-02-23 — Dinozor/UFO roman fikri (Gemini)
 
-- 2026-02-23 - 2026-02-23_geminin-aslinda-dunya.md - 4 mesaj
+- Kaynak dosyası: `2026-02-23_geminin-aslinda-dunya.md`
+- Mesaj sayısı: 4.
+- Kullanıcı, dinozorları yok eden göktaşının aslında UFO olması ve bu UFO ile insanların Dünya'ya gelmesi fikrini; bugünkü teknolojiye sahip olamayışımızın sırlı bölümlerle anlatılmasını önerdi.
 
-## Kaynak sınırı
+## 2026-03-02 — Dünyanın Sonu - Roman (ChatGPT)
 
-Bu kronoloji ham sohbet dosyalarının tarih ve mesaj metadata'sına dayanır.
-Bir konuşmada geçen bildirimler güncel canlı sistem durumu olarak kabul edilmemelidir.
+- Conversation ID: `69a4f805-f694-832d-a753-853686b64db2`
+- Mesaj sayısı: 21 (9 kullanıcı, 12 asistan).
+- Sohbet, dünyanın sonu temalı roman geliştirme hattıdır. Kaynak referansı, bu sohbeti önceki Dinozor/UFO anlatısıyla aynı proje bağlamında eşler; ayrıntılı olay örgüsü ve kararlar kaynak metne göre değerlendirilmelidir.
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+## 2026-12-22 — Ayrı sinematik video kaynak arşivi
 
-- Ham sohbet kaynakları: Gemini `1`, ChatGPT `1`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+- Proje içi kaynak raporu: `sources/2026-12-22-kaynak-sohbet-arsivi.md`.
+- Bu rapor, kıyamet temalı bir anlatının senaryolaştırılması, 19 görsel promptu ve seslendirme zamanlaması üzerine ayrı bir video üretim sürecini kaydeder.
+- Kaynak raporu, 2026-02/03 roman sohbetleriyle aynı hikâye/evren olduğunu kanıtlamaz. İki hat birleştirilmemiştir.
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+## Kaynak toplamı
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Dışa aktarım kaynakları: **2 sohbet / 25 mesaj** (Gemini 1 / 4; ChatGPT 1 / 21). 2026-12-22 kaynak arşivi bu sayıya dahil değildir.
