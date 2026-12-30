@@ -823,3 +823,20 @@ ChatGPT dışa aktarımının 173 sohbetlik sınıflandırması tamamlandığın
 - Belgeler sıfır harici kaynak olduğunu belirtse de `sources/EXTERNAL_SOURCES.md` manifesti GitHub proje ağacında bulunmuyor; bu, manifest eksikliği olarak kaydedildi. Dış kaynak dosyası uydurulmadı.
 
 **Yazarlık kategorisi sonucu:** 21 proje kökü içinde 1–5, 6–10, 11–15 ve 16–20 grupları ile 21. tek kök ayrı ayrı denetim kapsamına alındı. Bu tur, önceki denetim kayıtlarında atlandığı belirtilen 11–15 grubunu ve tek kalan 21. kökü işledi. Kategori kaynak/provenans denetimi tamamlandı; bu ifade edebî kalite, tam eser metni veya yayın onayı anlamına gelmez.
+
+
+### 2026-12-31 — Aşama 4: Fiziksel kategorisi dört proje kökü kaynak ve provenans denetimi
+
+**Denetlenen projeler:**
+1. `projeler/Fiziksel/antarktika-kesif-karakolu`
+2. `projeler/Fiziksel/dogal-kafe-bahce-lezzet`
+3. `projeler/Fiziksel/katlanabilir-buggy`
+4. `projeler/Fiziksel/soma-pentomino-bulmacasi`
+
+**Bulgular:**
+- **Antarktika Keşif Karakolu:** 1 Gemini / 6 mesaj + 1 ChatGPT / 17 mesaj = 2 sohbet / 23 mesaj. Kaynak indeksi, referans ve sentez sayımları uyumlu. 3–4 kişilik karakol, geçici ölçüler ve alt sistemler konsept düzeyindedir; CAD, mühendislik hesabı, uzman incelemesi veya saha testi yoktur.
+- **Doğal Kafe / Havuzlu Kafe:** Kaynak referansı ve zaman çizelgesi 2 Gemini / 15 mesaj + 4 ChatGPT / 16 mesaj = 6 sohbet / 31 mesaj gösteriyor. README ve proje tarihçesi 5 kaynak/1 Gemini diyordu; eksik 2026-09-23 Gemini sohbeti nedeniyle sayım 6/31'e çıkarıldı. README, PROJECT_HISTORY, CURRENT_STATUS, DECISIONS, NEXT_STEPS ve DETAILED_SOURCE_SYNTHESIS güncellendi. Senteze iki Gemini kaynağı eklendi. Yedi görsel attachment pointer'ından üçü materialize edilmiş olsa da hiçbiri GitHub'a yüklenmiş değil; dört pointer çözümlenememiş. Ayrı Library render'ı da GitHub'da değil. Kaynak ZIP README'sinin 5 dosya demesi ile referanstaki 6 dosyalık ham klasör sayımı arasındaki metadata farkı not edildi; 6 kayıtlık dosya listesi ve iki Gemini kaydı esas alındı.
+- **Katlanabilir Buggy:** 1 ChatGPT sohbeti / 8 mesaj. Kaynak indeksleri tutarlı; referans video/görsel export içinde yok. Mekanizma, geometri ve fizibilite doğrulanmamış; prototip kanıtı yok.
+- **Soma / Pentomino Fiziksel Bulmacası:** 1 ChatGPT sohbeti / 6 mesaj. Kaynak indeks ve proje belgeleri uyumlu. `2026-12-23-pentomino-soma-kupu-kaynak-sohbet-arsivi.md` ek bir proje arşiv dokümanıdır; ham sohbet veya yeni bir doğrudan kaynak sohbeti olarak sayılmadı. İçindeki öneriler/teknik notlar kullanıcı onayı ve geometrik test olmadan kesin tasarım değildir. CAD, STL, prototip ve çözüm doğrulaması yoktur.
+
+**Grup sonucu:** Dört fiziksel proje kökü incelendi; Doğal Kafe'nin altı proje belgesi kaynak sayımı ve provenans açısından güncellendi. Diğer üç projede kaynak kapsamı ve tamamlanma iddiaları tutarlı bulundu; mühendislik/üretim kanıtı olmadığı açık. Dört proje ağacında `sources/EXTERNAL_SOURCES.md` manifesti bulunmuyor; mevcut dış kaynak sayısı 0 beyanları korunmakla birlikte manifest eksikliği ayrı bulgu olarak kaydedildi. Bu denetim mühendislik onayı, CAD doğrulaması, saha testi veya ürün tamamlanması değildir.
