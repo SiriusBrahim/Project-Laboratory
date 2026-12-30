@@ -2,15 +2,14 @@
 
 ## Sohbet kronolojisi
 
-- 2026-06-05 - 2026-06-05_piramit-sudoku-full.md - 7 mesaj
-- 2026-08-14 - 2026-08-14_pyramid-with-game.md - 3 mesaj
-- 2026-08-31 - 2026-08-31_ucgen-piramit-hayir.md - 55 mesaj
-- 2026-09-25 - 2026-09-25_ucgen-kare-kucuk.md - 9 mesaj
-
-- 2026-06-05–06 - ChatGPT, `Kromatik Sudoku Tasarımı` — 37 mesaj.
-- 2026-08-15 - ChatGPT, `Kromatik Sudoku Projesi` — 15 mesaj.
-- 2026-09-25–10-22 - ChatGPT, `Piramit Şablonu Oluşturma` — 14 mesaj.
-- 2026-11-06–07 - ChatGPT, `Kod Hatası Düzeltme` — 38 mesaj.
+- 2026-06-05–06 — Gemini, `2026-06-05_piramit-sudoku-full.md` — 7 mesaj.
+- 2026-06-05–06 — ChatGPT, `Kromatik Sudoku Tasarımı` — 37 mesaj.
+- 2026-08-14 — Gemini, `2026-08-14_pyramid-with-game.md` — 3 mesaj.
+- 2026-08-15 — ChatGPT, `Kromatik Sudoku Projesi` — 15 mesaj.
+- 2026-08-31 — Gemini, `2026-08-31_ucgen-piramit-hayir.md` — 55 mesaj.
+- 2026-09-25 — Gemini, `2026-09-25_ucgen-kare-kucuk.md` — 9 mesaj.
+- 2026-09-25–10-22 — ChatGPT, `Piramit Şablonu Oluşturma` — 14 mesaj.
+- 2026-11-06–07 — ChatGPT, `Kod Hatası Düzeltme` — 38 mesaj.
 
 ## Kaynak sınırı
 
