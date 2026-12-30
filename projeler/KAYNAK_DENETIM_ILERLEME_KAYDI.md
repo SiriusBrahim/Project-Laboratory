@@ -334,3 +334,29 @@ Bu grup, 3. grubun son kaydından sonraki kronolojik sırada, mevcut proje kayna
 - Fotoğraf restorasyonu ve tekil görsel düzenlemeleri, yalnızca benzer araç kullanımı nedeniyle ortak bir projeye dönüştürülmedi.
 - Kanonik envanter değişmedi: 32 uygulama + 21 yazarlık + 4 fiziksel proje = 57.
 - Ham sohbet JSON/ZIP/transkript GitHub'a yüklenmedi.
+
+
+### 2026-12-30 — Artık-küme denetimi, 5. grup (10 sohbet)
+
+Önceki grubun son kaydı olan 2026-06-11 tarihli “Görsel Oluşturma Talebi” sonrasındaki kronolojik 10 sohbet incelendi. Ham dışa aktarım başlıkları, conversation_id değerleri, mesaj adetleri ve kullanıcı mesajları okundu; mevcut kaynak manifesti ve proje kaynak indeksleriyle çapraz kontrol edildi.
+
+| Sohbet | Conversation ID | Mesaj | Sınıflandırma / gerekçe |
+|---|---|---:|---|
+| Venom Temalı Görsel | `6a2fdc50-f00c-83eb-9f11-3eb95d66d6a3` | 3 (2 kullanıcı, 1 asistan) | Kullanıcının fotoğrafını Venom temalı atmosfere ve karakter dönüşümüne uyarlama. Tek seferlik kişisel görsel düzenleme; kalıcı eser/oyun projesi bağlantısı yok. |
+| Görsel Düzenleme Talebi | `6a304525-f0ac-83eb-9d48-cb529f3ebe3c` | 1 (1 kullanıcı, 0 asistan) | Kişisel fotoğrafı profesyonel portreye dönüştürme; saç/cilt, kıyafet, ayakkabı, arka plan ve ışık düzenlemesi. Tek seferlik portre düzenleme talebi. |
+| Kırmızı Dalí Bıyığı Joker | `6a39fcf5-ca48-83ed-8f5f-52c37771a1de` | 7 (4 kullanıcı, 3 asistan) | Kullanıcının kendi fotoğrafında Joker makyajı ve kırmızı Salvador Dalí bıyığı denemeleri; yüz kimliğinin korunması yönünde düzeltme istedi. Kişisel fotoğraf üzerinde tekil karakter dönüşümü; kalıcı karakter/oyun/yazarlık projesi değil. |
+| Karakalem Harf Tekniği | `6a3f0172-41ac-83eb-9b21-11114b1fee36` | 1 (1 kullanıcı, 0 asistan) | “İBRAHİM” harflerinin bir bilge figür portresine dönüştürüldüğü ayrıntılı karakalem kompozisyon tarifi. Tek seferlik tipografik görsel denemesi. |
+| Sirius Atlantis Antika Roman | `6a445af3-0fb8-83eb-9de0-0ac0b94da1c7` | 4 (2 kullanıcı, 2 asistan) | İsimlerden hareketle Sirius Atlantis ve Sirius Antika'yı bağlantılı fakat farklı sürüm/soylar olarak düşünen roman serisi fikri. Mevcut **Sirius Atlantis / Sirius Antika** yazarlık projesine ait olduğu açık; kaynak indeksi bu ID'yi ve 4 mesajı zaten içeriyor. Yeni kayıt veya proje açılmadı. |
+| Krallık Tasarımı İsteği | `6a53f37f-5804-83eb-b86a-74b567190c0c` | 1 (1 kullanıcı, 0 asistan) | Kullanıcıyı gizli bir krallığın hükümdarı olarak tasvir eden kişiselleştirilmiş sinematik poster talebi. Tek seferlik görsel üretimi; ayrı dünya/roman/oyun projesi başlatılmadı. |
+| Arka plan düzenlemesi | `6a63d099-fc1c-83eb-9753-c56089a0ce88` | 3 (3 kullanıcı, 0 asistan) | Kişisel fotoğraf arka planını sade, iki renkli monogram düzenine dönüştürme. Kalıcı marka kimliği veya tasarım sistemi kararı bulunmadığından tekil görsel düzenleme olarak tutuldu. |
+| Kromatik Sudoku Projesi | `6a7faced-88b0-83eb-9ae4-ab6a92103553` | 15 (5 kullanıcı, 10 asistan) | Mevcut **Kromatik Sudoku** oyun projesinin piramit Sudoku tahtası tasarımına yönelik devam çalışması. Kaynak indeksi bu sohbeti zaten içeriyor; proje bağlantısı doğrulandı ve tekrar eklenmedi. |
+| Soy Ağacı Görselleştirme | `6a9a9b36-612c-83eb-b937-ba0293894526` | 14 (4 kullanıcı, 10 asistan) | Aile soyağacını görselleştirme ve çevrimiçi nüfus kayıtlarına erişim araştırması. Mevcut manifestte kullanıcının bu aile soyağacı çalışmasını arşivden çıkardığı ve proje klasörüne dönüştürülmemesi gerektiği kayıtlı; bu karar korundu, yeni proje oluşturulmadı. |
+| 80ler Portresi | `6a9ef88c-75d0-83ed-bc3c-551b32f94c90` | 3 (3 kullanıcı, 0 asistan) | Kullanıcının fotoğrafını 1980'ler estetiğinde yeniden tasvir etmeye yönelik üç iterasyonlu tek seferlik portre dönüşümü. Kalıcı proje bağı yok. |
+
+#### Grup değerlendirmesi
+
+- İki sohbet mevcut projelerle eşleşti: “Sirius Atlantis Antika Roman” → Sirius Atlantis / Sirius Antika; “Kromatik Sudoku Projesi” → Kromatik Sudoku. İki sohbet de mevcut kaynak indekslerinde bulunduğu için indekslere mükerrer kayıt eklenmedi.
+- “Soy Ağacı Görselleştirme” için daha önce verilmiş arşivden çıkarma kararı aynen korundu; proje oluşturulmadı.
+- Diğer yedi sohbet tek seferlik kişisel görsel/portre talepleri olarak sınıflandırıldı.
+- Yeni proje kökü oluşturulmadı; kanonik envanter 32 uygulama + 21 yazarlık + 4 fiziksel proje = 57 olarak kaldı.
+- Ham sohbet JSON/ZIP/transkript GitHub'a yüklenmedi.
