@@ -1,4 +1,4 @@
-# Mermer Ritim Oyunu / Piramit Sudoku Oyunu - Proje Geçmişi
+# Kromatik Sudoku — Proje Geçmişi
 
 ## Sohbet kronolojisi
 
@@ -6,7 +6,6 @@
 - 2026-08-14 - 2026-08-14_pyramid-with-game.md - 3 mesaj
 - 2026-08-31 - 2026-08-31_ucgen-piramit-hayir.md - 55 mesaj
 - 2026-09-25 - 2026-09-25_ucgen-kare-kucuk.md - 9 mesaj
-- 2026-11-10 - 2026-11-10_oyun-midi-bilyenin.md - 1 mesaj
 
 ## Kaynak sınırı
 
@@ -15,7 +14,7 @@ Bir konuşmada geçen bildirimler güncel canlı sistem durumu olarak kabul edil
 
 ## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-- Ham sohbet kaynakları: Gemini `5`, ChatGPT `5`.
+- Doğrudan ham sohbet kaynakları: Gemini `4` sohbet / `74` mesaj, ChatGPT `4` sohbet / `104` mesaj; toplam `8 sohbet / 178 mesaj`.
 - Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
 - Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
 - Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
@@ -26,3 +25,8 @@ Bir konuşmada geçen bildirimler güncel canlı sistem durumu olarak kabul edil
 - Kaynaklar: `sources/external_sources/` altında tutulur.
 - Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
 - Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+
+## 2026-12-31 — Kaynak sahipliği düzeltmesi
+
+10.11.2026 tarihli `2026-11-10_oyun-midi-bilyenin.md` bilye/ritim sohbeti Kromatik Sudoku'nun doğrudan kaynağı değildir; ayrı `mermer-ritim-oyunu` projesine aittir. Bu nedenle proje kronolojisinden çıkarılmıştır. Kanonik kapsam Gemini 4/74 + ChatGPT 4/104 = 8 sohbet / 178 mesajdır.
