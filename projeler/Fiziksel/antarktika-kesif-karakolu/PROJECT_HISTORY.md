@@ -2,8 +2,8 @@
 
 ## Sohbet kronolojisi
 
-- 2026-01-08 — `tum_projeler_tam_export.zip içindeki ChatGPT kaydı: `chatgpt_2026-01-08_antarktika-arac-tasar-m.md` (ZIP yolu: `projeler/Utopik_Fiziksel_Isler/antarktika-kesif-karakolu/`)` — 17 mesaj (ChatGPT): 3–4 kişilik AKK konsepti, ölçü ve ön fizibilite/stres senaryoları.
-- 2026-01-08 — `tum_projeler_tam_export.zip içindeki Gemini kaydı: `2026-01-08_arac-enerji-antarktika.md` (ZIP yolu: `projeler/Utopik_Fiziksel_Isler/antarktika-kesif-karakolu/`)` — 6 mesaj (Gemini): Aynı tarihli AKK sistemi, mürettebat ve ölçek tartışması.
+- 2026-01-08 — `tum_projeler_tam_export.zip` → `projeler/Utopik_Fiziksel_Isler/antarktika-kesif-karakolu/chatgpt_2026-01-08_antarktika-arac-tasar-m.md` — 17 mesaj (ChatGPT): 3–4 kişilik AKK konsepti, ölçü ve ön fizibilite/stres senaryoları.
+- 2026-01-08 — `tum_projeler_tam_export.zip` → `projeler/Utopik_Fiziksel_Isler/antarktika-kesif-karakolu/2026-01-08_arac-enerji-antarktika.md` — 6 mesaj (Gemini): Aynı tarihli AKK sistemi, mürettebat ve ölçek tartışması.
 
 ## Kaynak sınırı
 
