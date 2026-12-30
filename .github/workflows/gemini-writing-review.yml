@@ -8,6 +8,7 @@ on:
       - '.github/workflows/gemini-writing-review.yml'
       - 'scripts/gemini_writing_review.py'
       - 'GEMINI.md'
+      - '.github/workflows/automation-health-check.yml'
   workflow_dispatch:
     inputs:
       dry_run:
