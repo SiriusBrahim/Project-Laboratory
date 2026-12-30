@@ -790,3 +790,24 @@ ChatGPT dışa aktarımının 173 sohbetlik sınıflandırması tamamlandığın
 - Dünyanın Sonu README/CURRENT_STATUS/DECISIONS içindeki yazılım projesi şablonundan kalmış “kaynak kod/derleme/canlı servis” ifadeleri roman ve video üretim kanıtı sınırlarıyla değiştirildi; iki anlatı hattının ayrılığı daha açık kaydedildi.
 - Kötü Karakter Tasarımı PROJECT_HISTORY'deki kaynak sayılarının “ham dosya frontmatter'ından” alındığı ifadesi, GitHub'da ham transkript bulunmadığı gerçeğine uygun olarak dışa aktarım envanteri ve kaynak indeksi referansına dönüştürüldü.
 - Beş proje kökünün her birinde altı kök standart belge ve bir ayrıntılı kaynak sentezi (7/7) ile ChatGPT kaynak indeksi bulunduğu tree üzerinden doğrulandı.
+
+
+### 2026-12-31 — Aşama 4: Yazarlık kategorisi üçüncü beşli (sıra düzeltme grubu)
+
+**Denetlenen proje kökleri:**
+1. `projeler/Yazarlık/podcast-projesi`
+2. `projeler/Yazarlık/sari-romani-yayinlama`
+3. `projeler/Yazarlık/seytanin-gozyaslari`
+4. `projeler/Yazarlık/seytanin-laneti`
+5. `projeler/Yazarlık/sirius-atlantis-antika`
+
+**Bulgular ve uygulanan düzeltmeler:**
+- **Podcast Projesi:** README kategorisi “İş Fikri” iken klasör Yazarlık altındadır; kategori/yol uyuşmazlığı çözümlenmeden bırakıldı, klasör taşınmadı. Kaynak referansı 1 Gemini sohbeti / 2 mesajı ZIP'teki `projeler/Is_Fikirleri/podcast-projesi/` konumuna bağlıyor. GitHub proje ağacında ham transkript veya `ham_sohbetler/` yok; kaynak sentezindeki ters yöndeki iddia düzeltildi ve zaman çizelgesinin kanıt sınırı açıklandı. `EXTERNAL_SOURCES.md` manifesti mevcut değil; belgelerde 0 dış kaynak ifadesi bulunsa da manifest varlığı doğrulanmadı.
+- **Sarı Romanı:** 3 Gemini sohbeti / 81 mesaj; README, tarihçe, durum, kararlar, sonraki adımlar, zaman çizelgesi ve sentezde kaynak kapsamı uyumlu. ChatGPT sohbeti olmadığı için ChatGPT indeksi eksikliği kaynak kaybı kanıtı sayılmadı. Nihai roman metni ve Google Books yayını doğrulanmış değil.
+- **Şeytanın Gözyaşları:** 1 ChatGPT sohbeti / 4 mesaj. Kaynak referansındaki ZIP klasör yolu yanlışlıkla `seytanin-laneti` idi; `seytanin-gozyaslari` olarak düzeltildi. Asistan taslakları kullanıcı kanonu sayılmadı.
+- **Şeytanın Laneti:** Kanonik doğrudan kaynak 1 ChatGPT sohbeti / 4 mesajdır. DECISIONS ve NEXT_STEPS içindeki 2026 Şeytanın Gözyaşları sohbeti yanlışlıkla bu projenin kaynak/karar kümesine karışmıştı; ayrı proje sınırına göre çıkarıldı. İki eserin birleştirildiğine dair kullanıcı kararı yoktur.
+- **Sirius Atlantis / Sirius Antika:** Güncel ChatGPT indeksi 7 sohbet / 40 mesaj, Gemini referansı 1 sohbet / 5 mesajdır. Doğru toplam 8 sohbet / 45 mesajdır. Başka projeye taşınmış 2026-03-20 “Geleceğin Medeniyet Senaryoları” kaydı README, PROJECT_HISTORY, CURRENT_STATUS, TIMELINE ve DETAILED_SOURCE_SYNTHESIS'ten doğrudan kaynak kapsamı olarak çıkarıldı; başka projeye atanma notu korundu. Teknik bilgi bankası bilimsel/teorik referans katmanı olarak kalır, roman kanonu değildir.
+
+**Grup sonucu:** Beş proje incelendi. 1 kaynak referansı, 1 kaynak sentezi, 1 zaman çizelgesi, 1 karar kaydı ve 5 Sirius kapsam belgesi güncellendi (toplam 9 proje belgesi). Podcast kategori/yol uyumsuzluğu ve eksik dış kaynak manifesti açık bulgu olarak bırakıldı; klasör taşınmadı ve kaynak dosyası uydurulmadı. Bu grup için build/test veya edebî kalite doğrulaması yapılmadı.
+
+**Sıradaki sıra:** Yazarlık kategorisinin üçüncü beşlisi (11–15) tamamlandı. Dördüncü beşli (16–20) daha önce incelenmiş; son kök `youtube-film-tanitim-shorts` ayrıca tek başına ele alınmalıdır. Önceki beşli sıralama notunda atlanan grup artık işlendi.
