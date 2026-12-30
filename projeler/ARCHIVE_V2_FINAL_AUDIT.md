@@ -8,8 +8,9 @@
 | Kategori | Proje sayısı |
 |---|---:|
 | Uygulama | 33 |
-| Yazarlık | 21 |
+| Yazarlık | 19 |
 | Fiziksel | 4 |
+| İş Fikirleri | 2 |
 | **Toplam** | **58** |
 
 Kategori indeksleri gerçek proje kökleriyle eşleşmelidir. Son kaynak ayrıştırmasında Mobil Lades'in aynı Gemini konuşmasındaki bağımsız kelime-grid fikri `Uygulama/kelime-labirenti` olarak ayrıldı.
