@@ -612,7 +612,7 @@ Bu on kaydın toplamı 339 mesajdır (61 kullanıcı, 278 asistan). Kaynakların
   - 2026-12-18 — KPSS Promptu Hazırlama (3) — `6b254616-0fd8-83ed-8617-177d3ad2ea18` — 52 mesaj.
 - Proje dışı / tekil kişisel çalışma: “Akışı Bozan Cümle” — `6b26dc18-015c-83ed-b0c8-1dca333c169e` — 25 mesaj.
 - Proje dışı / kişisel sohbet yanıtı: “Esprili Cevap Yazma” — `6b27ba25-00e4-83eb-8ef7-852f647a2ca9` — 30 mesaj.
-- CineTrack / Cinethos doğrudan kaynak: “Dalları Birleştirme” — `6b2934cd-f50c-83ed-bbea-28b850c74138` — 9 mesaj. Cinethos dal geçmişi/aktarımı ve güvenli silme adayları üzerine. Cinethos kaynak indeksine eklendi.
+- CineTrack / Cinethos doğrudan kaynak: “Dalları Birleştirme” — `6b2934cd-f50c-83ed-bbea-28b850c74138` — 9 mesaj. Cinethos dal geçmişi/aktarımı ve güvenli silme adayları üzerine. Cinethos kaynak indeksinde zaten kayıtlıydı; mükerrer kayıt oluşturulmadı.
 - Genel arşiv/otomasyon çapraz bağlamı: “Otomasyonları Hatırlama” — `6b298c02-3c00-83eb-a975-b456cc00063a` — 23 mesaj. Gemini Project Review ve Writing Review otomasyonlarının hatırlanması ile ChatGPT Projelerinin merkezi GitHub arşivine eşleştirilmesi talebini içerir. Yeni proje kökü değildir; asistanın önceki teknik durum özeti bağımsız doğrulanmış uygulama kanıtı sayılmaz.
 
 Bu son grubun toplamı 7 sohbet / 250 mesajdır (85 kullanıcı, 165 asistan). Üç KPSS sohbeti önceki kullanıcı kaldırma kararı nedeniyle aktif proje eşleşmesi değildir. Böylece kaynak JSON'lardaki 173 sohbetin kronolojik denetimi tamamlanmıştır. Ham JSON/ZIP/transkript GitHub'a kopyalanmamıştır.
