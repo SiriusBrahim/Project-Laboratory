@@ -1,12 +1,12 @@
 # Antik Bilgi Ağı
 
 - Kategori: Uygulama fikri
-- Ham sohbet: 3 dosya (1 Gemini, 2 ChatGPT)
+- Doğrudan kaynak: 3 sohbet (1 Gemini, 2 ChatGPT; toplam 10 mesaj)
 - Kapsam: Antik eserleri, yazıtları ve eski metinleri kaynaklarıyla ilişkilendiren araştırma/keşif fikri.
 
 ## Kaynak sınırı
 
-Bu arşivdeki notlar yalnızca `ham_sohbetler/` altındaki üç ham Markdown kaydına dayanır. Fikir ve asistan önerileri, uygulanmış ürün veya doğrulanmış bilimsel bulgu sayılmaz. Ek dosyanın içeriği dışa aktarımlarda görünmediği için içeriği varsayılmamıştır. Kod, veri kümesi, derleme veya canlı hizmet durumu doğrulanmamıştır.
+Bu arşivdeki notlar Gemini ve ChatGPT dışa aktarımlarındaki üç kaynak sohbete dayanır. Ham transkriptler GitHub proje klasörüne kopyalanmamıştır. Fikir ve asistan önerileri, uygulanmış ürün veya doğrulanmış bilimsel bulgu sayılmaz. Ek dosyanın içeriği dışa aktarımlarda görünmediği için içeriği varsayılmamıştır. Kod, veri kümesi, derleme veya canlı hizmet durumu doğrulanmamıştır.
 
 ## Belgeler
 
