@@ -1,8 +1,8 @@
 # Celebrity Score / Public Pulse — Arşiv
 
 - Kategori: Uygulama fikirleri ve teknik inceleme kayıtları
-- Ham sohbet: 4 dosya (3 Gemini, 1 ChatGPT)
-- İçerik: Telefon karşılaştırma fikri (2026-08-10), ünlü algısı puanlama (2026-10-11), PublicPulse kod/ürün konuşmaları (2026-10-17–19).
+- Doğrudan kaynak: **3 sohbet** (Gemini 2, ChatGPT 1). Eski kaynak kümesindeki 2026-08-10 telefon karşılaştırma sohbeti ayrı `telefon-karsilastirma-uygulamasi` projesine taşınmıştır.
+- İçerik: Ünlü algısı puanlama (2026-10-11) ve PublicPulse kod/ürün konuşmaları (2026-10-17–19). Telefon karşılaştırma fikri bu projenin doğrudan kapsamı değildir.
 
 ## Önemli kapsam notu
 
