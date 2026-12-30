@@ -3,7 +3,7 @@
 ## Kaynak kapsamı
 
 - Ham kaynak: 1 sohbet, 2 mesaj.
-- Ham metinler `ham_sohbetler/` altında korunur.
+- Ham transkript GitHub proje klasörüne kopyalanmamıştır; kaynak `conversations-000.json` içindeki conversation ID üzerinden izlenir.
 
 ## Doğrulanmış içerik
 
@@ -14,7 +14,7 @@
 
 ## Kaynaklar
 
-- ChatGPT: `ham_sohbetler/chatgpt_2025-03-13_matematik-bulmaca-tasar-m.md` — 2 mesaj — Puan, hata yönetimi ve ilerleme kuralları olan mobil dört işlem bulmacası istemi.
+- ChatGPT: `conversations-000.json` — `Matematik Bulmaca Tasarımı` — 2 mesaj — Puan, hata yönetimi ve ilerleme kuralları olan mobil dört işlem bulmacası istemi.
 
 ## Sınırlar
 
