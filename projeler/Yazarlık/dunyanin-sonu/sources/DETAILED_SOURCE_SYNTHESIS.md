@@ -1,28 +1,37 @@
-# Dinozor-UFO Romanı - Ayrıntılı Kaynak Sentezi
+# Dünyanın Sonu — Ayrıntılı Kaynak Sentezi
 
-## Kaynak kapsamı
+## 1. Dışa aktarım kaynak kapsamı
 
-- Bu sentezin kaynağı: 1 ham sohbet dosyası.
-- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
+- Toplam: **2 sohbet / 25 mesaj**.
+- Gemini: 1 sohbet / 4 mesaj — 2026-02-23, `2026-02-23_geminin-aslinda-dunya.md`.
+- ChatGPT: 1 sohbet / 21 mesaj — 2026-03-02, `Dünyanın Sonu - Roman`, conversation ID `69a4f805-f694-832d-a753-853686b64db2`.
+- Ham transkriptler GitHub'a kopyalanmamıştır; kaynak indeksleri ve referans belgeleri korunur.
 
-## Kaynaklanan kullanıcı taleplerinden örnekler
+## 2. 2026-02/03 roman hattı
 
-- Yeni hikaye konusu: dinozorları yok eden göktaşının ufo olduğu ve bu ufo ile insanlar dünyaya gelir. O günün teknolojine neden bugün sahip olamadığımız sırlı bölümlerle anlatılır.
+Gemini sohbetinde kullanıcı, dinozorları yok eden göktaşının aslında UFO olması ve insanların bu UFO ile Dünya'ya gelmesi fikrini sundu. Bu anlatıda, bugünkü insan teknolojisinin neden aynı seviyeye sahip olmadığına ilişkin sırların açığa çıkarılması hedefleniyordu.
 
-## Belirsizlikler
+ChatGPT'nin 2026-03-02 tarihli **Dünyanın Sonu - Roman** sohbeti, dışa aktarım eşlemesinde aynı roman hattının devamı olarak sınıflandırılmıştır. Bu sohbetin 21 mesajı vardır (9 kullanıcı, 12 asistan). Nihai kanon, olay örgüsü ve tüm karakter ayrıntıları kullanıcı tarafından açıkça onaylanmış kabul edilmemelidir; kararlar kaynak sohbetin ayrıntılı incelemesine dayanmalıdır.
 
-- Belirtilmemiş teknik gereksinimler, açık soru olarak tutulmuştur.
-- Tamamlanma iddiaları bağımsız kod veya test kanıtı olmadığı sürece doğrulanmış kabul edilmemiştir.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+## 3. 2026-12-22 ayrı sinematik video hattı
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+`sources/2026-12-22-kaynak-sohbet-arsivi.md`, dışa aktarım sohbetlerinden ayrı olarak bu proje klasöründe korunan bir kaynak devir raporudur. Raporun konusu, dünyanın sonunu kozmik bir anomali ve şehir yıkımı üzerinden anlatan sinematik video çalışmasıdır.
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Raporun öne çıkardığı öğeler:
+- Pencere önünde kahve içen anlatıcının gökyüzündeki kozmik değişimi fark etmesi.
+- Can ve Elif'in çatıda şehir yıkımına tanık olması.
+- Senaryonun üç perdeye ayrılması.
+- 19 görsel promptu ve seslendirme dosyasına göre sahne sürelerinin belirlenmesi.
+- Perde I için kullanıcının verdiği 158 saniyelik ölçüm; önceki asistan zaman çizelgesinin bağımsız ses analiziyle doğrulanmadığı notu.
 
-## Güncel Harici Kaynak Durumu
+Bu video hattı, 2026-02/03 tarihli Dinozor/UFO roman sohbetlerinden farklı bir yaratıcı çalışma olabilir. İki hattın aynı evren, aynı eser veya devam projesi olduğu kanıtlanmamıştır. Bu nedenle olay örgüleri, karakterler ve görsel tasarımlar otomatik olarak birleştirilmez.
 
-- Doğrulanmış harici kaynak sayısı: 0.
-- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
-- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.
+## 4. Yanlış eşleşme uyarısı
+
+Önceki sentezde PDF→EPUB projesine ait `Web Uygulaması Tavsiyeleri` sohbeti, `app.py`, `kitaptest.pdf` ve `deneme1.epub` ekleri yanlışlıkla bu projeye bağlanmıştı. Bunlar Dünyanın Sonu kaynakları değildir; bu sentezden çıkarılmıştır. PDF→EPUB projesinin kaynakları yalnızca `Uygulama/pdf-epub-donusturucu` altında tutulmalıdır.
+
+## 5. Açık sorular
+
+- Roman hattı ile video hattı aynı proje adı altında ayrı alt eserler olarak mı tutulmalı, yoksa ayrı proje köklerine mi ayrılmalı?
+- Romanın kanonik olay örgüsü ve video senaryosuyla herhangi bir ortak karakter/evren ilişkisi var mı?
+- Video seslendirmesinin gerçek zaman aralıkları hangi kaynak dosyadan tekrar doğrulanabilir?
