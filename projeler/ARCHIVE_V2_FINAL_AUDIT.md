@@ -222,3 +222,16 @@ Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç t
 | Antik Bilgi Ağı | 3 sohbet / 10 mesaj: Gemini 1, ChatGPT 2. | README'deki “ham_sohbetler/ altında üç Markdown dosyası” iddiası kaldırıldı; ham transkriptlerin GitHub'a kopyalanmadığı açıklandı. Örnekler araştırma sorusu/hipotezdir, doğrulanmış tarihsel bulgu değildir. |
 
 **Dördüncü beşli sonucu:** Son Kitap'taki iki ayrı proje kaynağı kümesi doğru projelere taşındı; PDF Bilgi Motoru doğrudan kaynak toplamı 2 sohbet / 10 mesaja tamamlandı. Ayna Hikâyesi'nin tematik kaynak sayımı ve Android/Antik kaynak yolu iddiaları düzeltildi. Triangle için kaynak ve gereksinim tutarlılığı doğrulandı. Hiçbir kaynak veya binary silinmedi.
+
+
+## 21. 30.12.2026 — Aşama 3 beşinci beşli çapraz kaynak doğrulaması
+
+| Proje | Kontrol sonucu | Düzeltme / karar |
+|---|---|---|
+| AR Destekli Görev Uygulaması | 1 ChatGPT sohbeti / 2 mesaj; Gemini kaynağı yok. | README ve sentezde GitHub'da bulunmayan `ham_sohbetler/` dosya yolu kaldırıldı; kaynak `conversations-000.json` kimliğiyle izleniyor. |
+| Celebrity Score / PublicPulse | Doğrudan kaynak 3 sohbet: Gemini 2, ChatGPT 1. | Eski birleşik kaynak kümesindeki 2026-08-10 telefon karşılaştırma sohbeti ayrı `telefon-karsilastirma-uygulamasi` projesine ayrıldı; README/CURRENT_STATUS/PROJECT_HISTORY doğrudan kaynak sayımını düzeltti. 17.10.2026 Gemini sohbetindeki CineTrack pasajları ayrı ürün bağlamı olarak kaldı. |
+| Element Savaş Oyunu | 2 sohbet / 4 mesaj: Gemini 1, ChatGPT 1; ayrıca ChatGPT mesajına bağlı 2.775 byte `Notes_261029_212803.txt` eki. | Ek, bağımsız sohbet veya doğrulanmış bilimsel kaynak değildir. Ham transkriptlerin GitHub'da bulunduğu izlenimi kaldırıldı; ZIP kaynak referansı korundu. |
+| İZ Game | 5 sohbet / 132 mesaj: Gemini 4/32, ChatGPT 1/100 (17 kullanıcı, 83 asistan; 51 metin taşıyan mesaj düğümü). | Kaynak indeksleri ve EXTERNAL_SOURCES manifesti tutarlı. 8 birebir içerik grubu duplicate raporuna işlendi; hash-suffixed dosyalar provenance korunarak bırakıldı. |
+| Kelime Labirenti | 1 Gemini sohbetinin 3 kullanıcı turu + 3 Gemini yanıtından oluşan segmenti. | Tam konuşma Mobil Lades ile ortak tek kaynak ZIP kaydıdır; Lades'in ilk 2 turu ile Kelime Labirenti'nin sonraki 3 turu ayrılır. Ham transkriptin GitHub'da bulunduğu izlenimi kaldırıldı; segment indeksi kaynak ZIP'i gösterir. |
+
+**Beşinci beşli sonucu:** Telefon karşılaştırma fikri Celebrity Score'dan ayrıldı; Mobil Lades–Kelime Labirenti tek Gemini kaynağının farklı mesaj segmentleri olarak korundu. İZ Game'in 8 içerik tekrar grubu provenance raporuna bağlandı. AR Görev ve Element Savaş kaynak yolları GitHub'da mevcut olmayan transkript klasörlerini işaret etmeyecek şekilde düzeltildi. Hiçbir kaynak veya binary silinmedi.
