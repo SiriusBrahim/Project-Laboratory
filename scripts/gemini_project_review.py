@@ -1,0 +1,435 @@
+#!/usr/bin/env python3
+"""Quota-conscious, single-request Gemini project review runner.
+
+Normal mode writes a validated report/state pair for the GitHub PR.
+--dry-run performs one real API request but writes only to dry-run-output/.
+--self-test runs deterministic tests and never contacts Gemini.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+from typing import Any
+
+MODEL_DEFAULT = "gemini-3.5-flash-lite"
+API_BASE = "https://generativelanguage.googleapis.com/v1beta/models"
+MAX_CONTEXT_BYTES = 100_000
+MAX_README_BYTES = 24_000
+MAX_REPORT_BYTES = 32_000
+MAX_GEMINI_MD_BYTES = 16_000
+MAX_DIFF_BYTES = 24_000
+MAX_OUTPUT_TOKENS = 8192
+REQUEST_TIMEOUT_SECONDS = 90
+REQUIRED_HEADINGS = [
+    "## 1. Teknik Mimari",
+    "## 2. Yeni Teknolojiler ve Kullanılabilecek Araçlar",
+    "## 3. Özellik Listesi ve Geliştirme Yol Haritası",
+    "## 4. Rakip Uygulamalar ve Benzer Projeler",
+    "## 5. Eksik Noktalar ve Potansiyel Sorunlar",
+    "## 6. Geliştirmeye Hazır mı? (Hazırlık Skoru)",
+]
+REPORT_INSTRUCTIONS = """Türkçe, kanıta dayalı ve ayrıntılı bir ürün/taslak proje incelemesi üret.
+Yalnızca aşağıda verilen seçili README, önceki Gemini raporu, sınırlı Git diff'i ve GEMINI.md kurallarını kullan.
+Kod/test incelemesi yaptığını iddia etme. Belgelenmiş gerçekleri, varsayımları ve önerileri ayır.
+Başka projeleri veya klasörleri inceleme. Güncel web araştırması yapılmadıysa rakiplerin güncel
+özellik/fiyat/pazar durumunu doğrulanmış gibi sunma. Kapsam kesilmişse bunu raporda açıkla.
+Rapor Markdown içeriği şu altı başlığı aynı adlarla ve eksiksiz içermeli:
+""" + "\n".join(REQUIRED_HEADINGS) + """
+1) Teknik mimari ve bileşen sorumlulukları, veri akışı, entegrasyonlar ve riskler.
+2) Kullanılabilecek teknolojiler; amaç, alternatif, lisans/maliyet-kota etkisi ve entegrasyon riski.
+3) MVP/sonraki/ileri faz yol haritası; teslimatlar, kabul kriterleri, bağımlılıklar ve test yaklaşımı.
+4) Benzer ürün/referanslar; doğrulanmamış rekabet iddiası kurma.
+5) Teknik, veri, lisans, gizlilik, güvenlik, maliyet, UX ve operasyon riskleri; olasılık/etki/azaltma.
+6) Tek karar (Hazır/Kısmen Hazır/Ön Araştırma Gerekli), 0-100 skor, gerekçe ve en küçük sonraki adım.
+Rapor başında tarih, proje slug'ı, kaynak README yolu, önceki baz commit ve incelenen bağlamı belirt.
+Önceki rapor varsa çözülen/devam eden maddeleri kısa ve doğru biçimde devral.
+Yalnızca JSON şemasına uygun çıktı ver; report_markdown alanında tam Markdown raporu yer alsın.
+"""
+
+SCHEMA = {
+    "type": "OBJECT",
+    "properties": {
+        "report_markdown": {"type": "STRING"},
+        "state_updates": {
+            "type": "OBJECT",
+            "properties": {
+                "readiness_score": {"type": "INTEGER"},
+                "decision": {"type": "STRING"},
+                "next_action": {"type": "STRING"},
+            },
+            "required": ["readiness_score", "decision", "next_action"],
+        },
+        "open_questions": {"type": "ARRAY", "items": {"type": "STRING"}},
+        "context_truncated": {"type": "BOOLEAN"},
+    },
+    "required": ["report_markdown", "state_updates", "open_questions", "context_truncated"],
+}
+
+def read_json(path: Path, default: Any) -> Any:
+    if not path.exists():
+        return default
+    return json.loads(path.read_text(encoding="utf-8"))
+
+def sha256_text(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+def git_text(root: Path, *args: str, check: bool = True) -> str:
+    result = subprocess.run(["git", *args], cwd=root, text=True, capture_output=True, check=False)
+    if check and result.returncode:
+        raise RuntimeError("Git komutu başarısız: " + " ".join(args[:2]))
+    return result.stdout.strip()
+
+def truncate_utf8(value: str, limit: int) -> tuple[str, bool]:
+    raw = value.encode("utf-8")
+    if len(raw) <= limit:
+        return value, False
+    clipped = raw[:limit]
+    while True:
+        try:
+            return clipped.decode("utf-8") + "\n[BAĞLAM KESİLDİ]", True
+        except UnicodeDecodeError:
+            clipped = clipped[:-1]
+
+def is_excluded(slug: str, path: str, inventory: dict, scope: dict) -> tuple[bool, str]:
+    works = inventory.get("works", []) if isinstance(inventory, dict) else []
+    for work in works:
+        if not isinstance(work, dict):
+            continue
+        work_slug = str(work.get("slug", "")).strip().lower()
+        work_path = str(work.get("path") or work.get("readme") or "").strip()
+        if work_slug == slug.lower() or work_path == path:
+            return True, "literary_inventory"
+    if slug in set(scope.get("excluded_slugs", [])):
+        return True, "scope_filter"
+    if any(slug.lower().startswith(str(prefix).lower()) for prefix in scope.get("excluded_slug_prefixes", [])):
+        return True, "scope_filter"
+    if any(path.startswith(prefix) for prefix in scope.get("excluded_path_prefixes", [])):
+        return True, "scope_filter"
+    return False, ""
+
+def has_excluded_marker(readme: str, scope: dict) -> bool:
+    lower = readme.casefold()
+    return any(str(marker).casefold() in lower for marker in scope.get("excluded_readme_markers", []))
+
+def project_changed(root: Path, slug: str, state: dict, readme_sha: str) -> bool:
+    baseline = str(state.get("last_reviewed_commit", "")).strip()
+    old_sha = str(state.get("source_readme_sha256", "")).strip()
+    if not baseline or not old_sha:
+        return True
+    if old_sha != readme_sha:
+        return True
+    exists = subprocess.run(["git", "cat-file", "-e", baseline + "^{commit}"], cwd=root,
+                            capture_output=True, check=False).returncode == 0
+    if not exists:
+        return True
+    changed = subprocess.run(
+        ["git", "diff", "--quiet", baseline, "HEAD", "--", "projeler/taslak/" + slug],
+        cwd=root, capture_output=True, check=False,
+    ).returncode
+    return changed != 0
+
+def select_project(root: Path, force_review: bool) -> dict | None:
+    inventory = read_json(root / "raporlar/yazarlik/eser-envanteri.json", {})
+    scope = read_json(root / "config/project-review-kapsam.json", {})
+    candidates = sorted((root / "projeler/taslak").glob("*/README.md"))
+    eligible = []
+    for readme_path in candidates:
+        slug = readme_path.parent.name
+        relative = readme_path.relative_to(root).as_posix()
+        excluded, reason = is_excluded(slug, relative, inventory, scope)
+        if excluded:
+            continue
+        readme, _ = truncate_utf8(readme_path.read_text(encoding="utf-8", errors="replace"), MAX_README_BYTES)
+        if has_excluded_marker(readme, scope):
+            continue
+        state_path = root / "raporlar/gemini/state" / (slug + ".json")
+        report_path = root / "raporlar/gemini/taslak" / (slug + ".md")
+        state = read_json(state_path, {})
+        digest = sha256_text(readme_path.read_text(encoding="utf-8", errors="replace"))
+        changed = project_changed(root, slug, state, digest)
+        if not force_review and not changed and report_path.is_file():
+            continue
+        priority = 0 if changed and state.get("last_reviewed_commit") else 1
+        eligible.append((priority, str(state.get("last_reviewed_at", "")), {
+            "slug": slug, "readme": relative, "readme_text": readme,
+            "readme_sha256": digest, "state": state,
+            "state_path": state_path, "report_path": report_path,
+        }))
+    if not eligible:
+        return None
+    eligible.sort(key=lambda item: (item[0], item[1]))
+    return eligible[0][2]
+
+def make_context(root: Path, project: dict) -> tuple[str, list[str], bool, str]:
+    gemini_path = root / "GEMINI.md"
+    gemini_md, cut_gemini = truncate_utf8(
+        gemini_path.read_text(encoding="utf-8", errors="replace") if gemini_path.exists() else "",
+        MAX_GEMINI_MD_BYTES,
+    )
+    previous = ""
+    if project["report_path"].is_file():
+        previous, cut_previous = truncate_utf8(
+            project["report_path"].read_text(encoding="utf-8", errors="replace"), MAX_REPORT_BYTES
+        )
+    else:
+        cut_previous = False
+    baseline = str(project["state"].get("last_reviewed_commit", "")).strip()
+    if baseline and subprocess.run(["git", "cat-file", "-e", baseline + "^{commit}"],
+                                   cwd=root, capture_output=True).returncode == 0:
+        proc = subprocess.run(
+            ["git", "diff", "--no-ext-diff", "--binary", baseline, "HEAD", "--",
+             "projeler/taslak/" + project["slug"],
+             ":!**/node_modules/**", ":!**/build/**", ":!**/dist/**",
+             ":!**/.gradle/**", ":!**/vendor/**", ":!**/generated/**", ":!**/*.lock"],
+            cwd=root, text=True, capture_output=True, check=False,
+        )
+        diff = proc.stdout
+    else:
+        diff = "İlk baz çizgisi incelemesi; önceki commit farkı mevcut değil."
+    diff, cut_diff = truncate_utf8(diff, MAX_DIFF_BYTES)
+    readme = project["readme_text"]
+    pieces = [
+        ("GEMINI.md KURALLARI", gemini_md),
+        ("SEÇİLİ PROJE README", readme),
+        ("ÖNCEKİ GEMINI RAPORU", previous or "Önceki rapor yok."),
+        ("SEÇİLİ PROJE GIT DIFF", diff),
+    ]
+    context = "\n\n".join("### " + title + "\n" + value for title, value in pieces)
+    was_cut = cut_gemini or cut_previous or cut_diff
+    if len(context.encode("utf-8")) > MAX_CONTEXT_BYTES:
+        # Keep the system rules and selected README intact; reduce previous report, then diff.
+        overflow = len(context.encode("utf-8")) - MAX_CONTEXT_BYTES
+        previous, _ = truncate_utf8(previous, max(0, MAX_REPORT_BYTES - overflow))
+        pieces[2] = ("ÖNCEKİ GEMINI RAPORU", previous or "Önceki rapor yok.")
+        context = "\n\n".join("### " + title + "\n" + value for title, value in pieces)
+        was_cut = True
+    used = [".github/workflows/gemini-project-review.yml", "GEMINI.md",
+            project["readme"], "raporlar/yazarlik/eser-envanteri.json",
+            "config/project-review-kapsam.json"]
+    if project["report_path"].is_file():
+        used.append(project["report_path"].relative_to(root).as_posix())
+    used.append("git diff: " + baseline + "..HEAD")
+    return context, used, was_cut, baseline
+
+def classify_error(error: Exception) -> str:
+    if isinstance(error, urllib.error.HTTPError):
+        if error.code == 429:
+            body = ""
+            try:
+                body = error.read().decode("utf-8", "replace").lower()
+            except Exception:
+                pass
+            if "requests_per_day" in body or "rpd" in body:
+                return "quota_exceeded_rpd"
+            if "tokens_per_minute" in body or "tpm" in body:
+                return "quota_exceeded_tpm"
+            if "requests_per_minute" in body or "rpm" in body:
+                return "quota_exceeded_rpm"
+            return "unknown_quota_error"
+        if error.code >= 500:
+            return "server_error"
+        return "api_error"
+    if isinstance(error, TimeoutError) or isinstance(error, urllib.error.URLError):
+        return "timeout_or_network_error"
+    return "error"
+
+def call_gemini(api_key: str, model: str, prompt: str) -> tuple[dict, float]:
+    url = f"{API_BASE}/{model}:generateContent"
+    body = {
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "responseMimeType": "application/json",
+            "responseSchema": SCHEMA,
+            "maxOutputTokens": MAX_OUTPUT_TOKENS,
+        },
+    }
+    request = urllib.request.Request(
+        url, data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
+        headers={"Content-Type": "application/json", "x-goog-api-key": api_key},
+        method="POST",
+    )
+    started = time.monotonic()
+    # Deliberately exactly one generateContent HTTP attempt; no SDK, agent loop or retry.
+    with urllib.request.urlopen(request, timeout=REQUEST_TIMEOUT_SECONDS) as response:
+        payload = json.loads(response.read().decode("utf-8"))
+    return payload, time.monotonic() - started
+
+def validate_payload(payload: dict) -> tuple[dict, str]:
+    candidates = payload.get("candidates") or []
+    if not candidates:
+        raise ValueError("Gemini yanıtında candidate yok.")
+    candidate = candidates[0]
+    finish = candidate.get("finishReason", "")
+    if finish != "STOP":
+        raise ValueError("Yanıt tamamlanmadı; finishReason=" + str(finish))
+    parts = candidate.get("content", {}).get("parts", [])
+    raw = "".join(str(part.get("text", "")) for part in parts if isinstance(part, dict))
+    result = json.loads(raw)
+    report = result.get("report_markdown", "")
+    state = result.get("state_updates", {})
+    if not isinstance(report, str) or not report.strip():
+        raise ValueError("report_markdown boş veya geçersiz.")
+    for heading in REQUIRED_HEADINGS:
+        if heading not in report:
+            raise ValueError("Zorunlu rapor başlığı eksik: " + heading)
+    score = state.get("readiness_score")
+    if not isinstance(score, int) or not 0 <= score <= 100:
+        raise ValueError("readiness_score 0-100 aralığında tam sayı olmalı.")
+    for key in ("decision", "next_action"):
+        if not isinstance(state.get(key), str) or not state[key].strip():
+            raise ValueError("state_updates." + key + " boş.")
+    if not isinstance(result.get("open_questions"), list):
+        raise ValueError("open_questions dizi olmalı.")
+    if not isinstance(result.get("context_truncated"), bool):
+        raise ValueError("context_truncated boolean olmalı.")
+    return result, finish
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--force-review", action="store_true")
+    parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--self-test", action="store_true")
+    args = parser.parse_args()
+    if args.self_test:
+        return run_self_tests()
+    root = Path.cwd()
+    api_key = os.environ.get("GEMINI_API_KEY", "")
+    model = os.environ.get("GEMINI_MODEL_ID", MODEL_DEFAULT)
+    if not api_key:
+        print("GEMINI_API_KEY tanımlı değil.", file=sys.stderr)
+        return 2
+    print("::add-mask::" + api_key)
+    project = select_project(root, args.force_review)
+    if project is None:
+        record = {"status": "no_change", "skipped_reason": "no_meaningful_change",
+                  "api_requests": 0, "model_id": model}
+        write_run_record(root, record, args.dry_run)
+        set_output("has_project", "false")
+        return 0
+    context, files_used, context_cut, baseline = make_context(root, project)
+    prompt = REPORT_INSTRUCTIONS + "\n\nPROJE SLUG: " + project["slug"] + \
+        "\nREADME YOLU: " + project["readme"] + "\nÖNCEKİ BAZ COMMIT: " + \
+        (baseline or "yok") + "\ncontext_truncated=" + str(context_cut).lower() + \
+        "\n\n" + context
+    started = time.monotonic()
+    try:
+        payload, api_duration = call_gemini(api_key, model, prompt)
+        result, finish = validate_payload(payload)
+    except Exception as exc:
+        status = classify_error(exc)
+        record = {"status": status, "error_type": type(exc).__name__,
+                  "api_requests": 1, "model_id": model,
+                  "duration_seconds": round(time.monotonic() - started, 3)}
+        write_run_record(root, record, args.dry_run)
+        print("Gemini incelemesi başarısız: " + status, file=sys.stderr)
+        return 1
+    usage = payload.get("usageMetadata", {})
+    report = result["report_markdown"]
+    effective_truncated = context_cut or result["context_truncated"]
+    if context_cut and not result["context_truncated"]:
+        print("Model context_truncated=false döndürdü ancak gerçek bağlam kesildi; rapor reddedildi.", file=sys.stderr)
+        write_run_record(root, {"status": "rejected", "api_requests": 1, "model_id": model}, args.dry_run)
+        return 1
+    state = dict(project["state"])
+    now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    state.update({
+        "provider": state.get("provider", "gemini"),
+        "project_slug": project["slug"],
+        "last_reviewed_commit": git_text(root, "rev-parse", "HEAD"),
+        "source_readme_sha256": project["readme_sha256"],
+        "last_reviewed_at": now,
+        "last_successful_run": now,
+        "last_run_id": os.environ.get("GITHUB_RUN_ID", "local-dry-run"),
+        "last_run_attempt": os.environ.get("GITHUB_RUN_ATTEMPT", "1"),
+        "last_status": "success",
+        "schema_version": 2,
+        "execution_mode": "dry_run" if args.dry_run else "workflow",
+        "model_id": model,
+        "output_mode": "responseSchema",
+        "api_requests": 1,
+        "input_tokens": usage.get("promptTokenCount"),
+        "output_tokens": usage.get("candidatesTokenCount"),
+        "thinking_tokens": usage.get("thoughtsTokenCount"),
+        "duration_seconds": round(api_duration, 3),
+        "context_truncated": effective_truncated,
+        "last_error": None,
+        "readiness_score": result["state_updates"]["readiness_score"],
+        "decision": result["state_updates"]["decision"],
+        "next_action": result["state_updates"]["next_action"],
+        "open_questions": result["open_questions"],
+    })
+    record = {
+        "status": "success", "project_slug": project["slug"], "model_id": model,
+        "api_requests": 1, "finishReason": finish,
+        "promptTokenCount": usage.get("promptTokenCount"),
+        "candidatesTokenCount": usage.get("candidatesTokenCount"),
+        "thoughtsTokenCount": usage.get("thoughtsTokenCount"),
+        "duration_seconds": round(api_duration, 3),
+        "context_truncated": effective_truncated, "output_mode": "responseSchema",
+        "files_used": files_used,
+    }
+    if args.dry_run:
+        out = root / "dry-run-output"
+        out.mkdir(parents=True, exist_ok=True)
+        (out / (project["slug"] + ".md")).write_text(report, encoding="utf-8")
+        (out / (project["slug"] + ".json")).write_text(
+            json.dumps({"state_preview": state, "metrics": record}, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8")
+    else:
+        project["report_path"].parent.mkdir(parents=True, exist_ok=True)
+        project["state_path"].parent.mkdir(parents=True, exist_ok=True)
+        project["report_path"].write_text(report.rstrip() + "\n", encoding="utf-8")
+        tmp = project["state_path"].with_suffix(".json.tmp")
+        tmp.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        tmp.replace(project["state_path"])
+    write_run_record(root, record, args.dry_run)
+    set_output("has_project", "true")
+    set_output("slug", project["slug"])
+    set_output("report", project["report_path"].relative_to(root).as_posix())
+    return 0
+
+def set_output(key: str, value: str) -> None:
+    output = os.environ.get("GITHUB_OUTPUT")
+    if output:
+        with open(output, "a", encoding="utf-8") as handle:
+            handle.write(f"{key}={value}\n")
+
+def write_run_record(root: Path, record: dict, dry_run: bool) -> None:
+    directory = root / "dry-run-output" if dry_run else root / ".automation-run"
+    directory.mkdir(parents=True, exist_ok=True)
+    (directory / "run.json").write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+def run_self_tests() -> int:
+    import unittest
+    class QuotaReviewTests(unittest.TestCase):
+        def test_inventory_slug_excluded(self):
+            self.assertEqual(is_excluded("golge-han-313", "projeler/taslak/golge-han-313/README.md",
+                {"works":[{"slug":"golge-han-313"}]}, {})[0], True)
+        def test_music_slug_excluded(self):
+            self.assertTrue(is_excluded("suno-deneme", "projeler/taslak/suno-deneme/README.md",
+                {}, {"excluded_slug_prefixes":["suno-"]})[0])
+        def test_music_readme_marker(self):
+            self.assertTrue(has_excluded_marker("Suno ile üretilen şarkı denemesi",
+                {"excluded_readme_markers":["suno ile üretilen şarkı"]}))
+        def test_truncation_is_utf8_safe(self):
+            value, cut = truncate_utf8("ç" * 100, 11)
+            self.assertTrue(cut)
+            self.assertTrue(value.startswith("ç"))
+        def test_schema_has_response_schema(self):
+            self.assertIn("type", SCHEMA)
+            self.assertIn("report_markdown", SCHEMA["properties"])
+    suite = unittest.defaultTestLoader.loadTestsFromTestCase(QuotaReviewTests)
+    result = unittest.TextTestRunner(verbosity=2).run(suite)
+    return 0 if result.wasSuccessful() else 1
+
+if __name__ == "__main__":
+    raise SystemExit(main())
