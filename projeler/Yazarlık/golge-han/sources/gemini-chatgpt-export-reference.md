@@ -3,7 +3,7 @@
 - Kaynak: `tum_projeler_tam_export.zip` → `projeler/Yazarlık/golge-han/`.
 - Toplam **11 sohbet / 417 mesaj**: Gemini 5, ChatGPT 6.
 - Tarih aralığı: 2025-06-14 – 2026-11-15.
-- Ham metinler bu commit'e kopyalanmadı; kaynak dosya adları ZIP'teki `ham_sohbetler/` içinden kaydedildi.
+- Ham metinler bu commit'e kopyalanmadı; kaynak dosya adları ZIP içindeki `ham_sohbetler/` yolundan kaydedildi. Bu yol GitHub proje klasöründe mevcut değildir.
 
 ## Gemini kaynak dosyaları
 - `2025-12-28_golge-bolum-yemek.md`
