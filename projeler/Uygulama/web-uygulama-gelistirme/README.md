@@ -23,3 +23,7 @@ TMDB ve film afişleri nedeniyle CineTrack/Cinethos ile konu yakınlığı vard�
 
 ## Arşiv klasörü eşleştirmesi
 29.12.2026 ZIP içe aktarmasında görülen `balikgozu-galeri` klasörü, aynı 03.07.2026 Gemini kaydı ve aynı 3 mesajı temsil ettiği için bu kanonik projeye eşleştirildi. Ayrı bir proje değildir; [proje sınırı denetimi](../../PROJECT_BOUNDARY_AND_DUPLICATE_AUDIT_2026-12-29.md) içinde açıklanır.
+
+## Referans video provenansı
+
+- [Ek/harici dosya manifesti](sources/EXTERNAL_SOURCES.md) — kaynak fikir bir referans videoya dayanır ancak video binary'si dışa aktarımda bulunmamaktadır.

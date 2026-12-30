@@ -943,3 +943,16 @@ Bu işlem yalnızca kategori değişikliğidir; kaynak sohbet sayıları, proje 
 | Onayla Beni / ApproveMe | 1 Gemini + 1 ChatGPT sohbeti; 15.07.2026 yürüyüş ödülü kaydı Adım Ödüllü Uygulama'ya taşınmış ve burada kaynak dışı olarak açıklanmış. | Doğrudan kaynakların dışında harici binary/uygulama eki kanıtı yok; manifest oluşturulmadı. Proje sınırı korunmuştur. |
 
 **Grup sonucu:** Beş proje kökü kontrol edildi. Matematik İşlem Bulmacası'nın mevcut 0 dosyalı manifesti korundu; diğer dört projede harici binary/eksik kod eki kanıtı bulunmadığından gereksiz boş manifest oluşturulmadı. Mobil Lades/Kelime Labirenti ortak transkriptinin tek kopya ilkesi korundu.
+
+
+### 2026-12-31 — Uygulama kaynak artefaktları: üçüncü beşli
+
+| Proje | Kaynak ve tree kontrolü | Sonuç / işlem |
+|---|---|---|
+| Second Brain AI | README ve kaynak sentezi, tek Gemini sohbetinde kişisel operasyon merkezi fikrini ve aynı sohbetin devamında ayrı Sirius Enterprise Nexus kapsamını tanımlar. Ayrı ek binary gösterilmedi. | Manifest gerektiren ek dosya kanıtı yok; boş manifest oluşturulmadı. Ortak sohbetin kapsam ayrımı korundu. |
+| Telefon Karşılaştırma | 1 Gemini sohbeti; README/sentez veri kaynağı veya harici ek dosya sunmuyor. | Harici binary veya eksik dosya referansı yok; manifest oluşturulmadı. |
+| Testmatik | 1 ChatGPT sohbeti / 6 mesaj. README ve sentez, taslak plan ekran görüntüsünün dışa aktarım JSON'unda olmadığını söylüyor. sources/Soru-sınav.txt (6.265 B) GitHub'da mevcut ve asistan üretimi örnek plan metnidir. | Eksik ekran görüntüsü ve mevcut asistan-üretimi metnin statüsünü ayıran manifest oluşturuldu; README bağlantısı eklendi. |
+| Triangle / Üçgen Oyunu | 1 ChatGPT sohbeti / 8 mesaj; kaynak sentezi koordinat hesabı ve geometri belirsizliğini kaydeder. Dosya eki veya binary kanıtı yok. | Ek dosya manifesti oluşturulmadı; geometrik hesap/test belirsizlikleri mevcut proje belgelerinde kalır. |
+| Etkileşimli Film Afişi Duvarı / Web Uygulama Geliştirme | 1 Gemini sohbeti / 3 mesaj. README ve sentez, referans videonun dışa aktarımda bulunmadığını açıkça belirtir. | Eksik referans videoyu kaydeden manifest oluşturuldu; README bağlantısı eklendi. |
+
+**Grup sonucu:** Testmatik ve Web Uygulama Geliştirme için iki manifest eklendi. Second Brain, Telefon Karşılaştırma ve Triangle projelerinde bu turda ayrı harici dosya eki kanıtı olmadığından boş manifest oluşturulmadı. Testmatik'teki Soru-sınav.txt kullanıcı eki/nihai gereksinim gibi sunulmadı.
