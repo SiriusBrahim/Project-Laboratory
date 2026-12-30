@@ -31,11 +31,11 @@
 10.11.2026 tarihli bilye/ritim sohbeti ayrı `mermer-ritim-oyunu` projesine aittir; Kromatik Sudoku kaynak toplamına dahil edilmez. Kanonik doğrudan kaynak sayımı Gemini 4/74 + ChatGPT 4/104 = 8 sohbet / 178 mesajdır.
 
 
-## 31.12.2026 — Script girdisi ve geometri kontrolü
+## 31.12.2026 — Script girdisi ve geometri kontrolü (Library bulgularıyla güncellendi)
 
-1. Doğru, numaralandırılmamış temel görseli belirle. 06.11.2026 sohbetinde ekli numarali_piramit_TAM_OTURAN.png zaten numaralandırılmıştır; boş şablon sayılmamalıdır.
-2. script2.py içindeki piramit_acinimi.png yolunu, yalnızca seçilen gerçek şablonun doğrulanmış konumuna göre güncelle.
-3. Merkez 9×9 karenin sınırlarını ve dört yüzün hücre merkezlerini görüntüden ölçerek hesapla; W*0.366 varsayımını kullanmadan önce yeniden türet.
-4. Kaynak görselin üzerine yazmadan yeni bir çıktı üret; merkez kare ve her üçgen yüzde 81'er hücre olmak üzere 405 benzersiz konumu test et.
-5. Sayıların hücre merkezine düşmesi, kesişme/taşma olmaması ve aynı hücreye iki sayı yazılmaması için görsel ve sayısal kontroller yap.
-6. Kullanıcıya ait şablon ve beklenen çıktı doğrulanmadan scripti tamamlandı olarak işaretleme.
+1. Library'de acilmis_piramit_uret.py adlı model-üretimi kaynak kodu ve onun ürettiği acilmis_piramit.png bulundu. Üretici, NUMARALARI_GOSTER=False ile ayrı bir çalışma kopyasında numarasız şablon oluşturabildi; bu dosya GitHub'a eklenmedi.
+2. Üreticinin geometrisi: 1.024×1.024 tuval, 300×300 px merkez 9×9 kare, yaklaşık 33,333 px kare hücre ve her üçgen yüzde 81 hücre. 405 sayının üretici tarafından yerleştirilmesi tek başına oyunun nihai hücre topolojisini doğrulamaz; özellikle “9 büyük üçgen × 9 küçük hücre” gruplaması ayrıca tanımlanmalıdır.
+3. Mevcut script2.py bu geometriyle uyumlu değildir. 1.024 px genişlikte W*0.366 374,784 px merkez kare üretir; şablondaki gerçek merkez kare 300×300 px'dir. sqrt(3)/2 tabanlı dikey aralık da üreticinin 33,333 px katman aralığıyla eşleşmez. Test çıktısı 405 sayı yazsa bile hücre merkezleri kaymıştır.
+4. Uygulama yolunu seç: üreticiyi kanonik geometri kaynağı yapıp hücre kodları/yerleşimini ona göre tanımla veya script2.py koordinatlarını gerçek şablonun hücre poligonlarından yeniden hesapla. İki yaklaşımı karıştırma.
+5. Kaynak görselin üzerine yazmadan yeni dosya üret. Kabul testleri: merkez karede 81, her yüzde 81 benzersiz hücre merkezi; toplam 405 benzersiz hücre; her sayı kendi hücre poligonu içinde; taşma/çakışma yok; 9 büyük üçgen × 9 küçük hücre topolojisi ayrıca kanıtlanmış.
+6. Son olarak Sudoku kısıtlarını, hücre komşuluklarını ve oynanabilirliği ayrı test et. Sadece terminalde “405” yazması veya görsel üretim kodunun hatasız çalışması uygulama başarısı sayılmaz.

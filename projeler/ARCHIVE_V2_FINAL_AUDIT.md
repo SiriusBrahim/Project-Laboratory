@@ -536,3 +536,14 @@ Kontrol edilen manifest bulunmayan kökler:
 **Karar:** 17 kökte boş manifest oluşturulmadı. Bu projelerin kaynakları sohbet/fikir metinleridir; gelecekteki veri havuzları, roman dosyaları veya prototip hedefleri mevcut dosya eki sayılmadı. Manifest gerektiren belirli dosya veya attachment bulunduğunda ilgili köke kayıt eklenmelidir.
 
 **Sonuç:** 41/58 proje kökünde manifest mevcut; kalan 17 kökün bu aşamadaki dosya kanıtı denetimi kapatıldı. Bu sonuç ürünlerin tamamlandığını, kodun test edildiğini veya sohbetlerde hayali olarak anılan gelecekteki girdilerin mevcut olduğunu göstermez.
+
+
+## 46. 31.12.2026 — Library envanteri ve Kromatik Sudoku geometri yeniden üretimi
+
+- Library'nin recursive envanteri aynı parametrelerle tüm sayfalarda tamamlandı: **249 kayıt / 3 sayfa / devam imleci yok**. Tam dosya adları ve hedefli başlık aramalarıyla PDF→EPUB, At Yarışı DB/CSV, Dilekçe HTML, İlham uygulama kodu, AI Agent Browser Studio plan/kodu ve diğer açık kayıtlar için doğrulanmış yeni bir ayrı binary bulunmadı. Bu, erişilebilir Library kayıtlarıyla sınırlıdır; bilinmeyen ad veya export içeriği hakkında kesin yokluk iddiası değildir.
+- **Kromatik Sudoku — kaynak kodu eşleşmesi:** Library script2.py 3.699 B ve 110 CRLF satır sonu içerir. CRLF→LF normalizasyonu 3.589 B üretir ve GitHub sources/script2.py blob SHA'sı c45a8b8fe2513b8d09f5ff1dceade424ae09ac61 ile eşleşir; içerik aynı, satır sonu biçimi farklıdır.
+- **Yardımcı üretici:** Library acilmis_piramit_uret.py (8.351 B) ve model-üretimi acilmis_piramit.png (303.281 B) bulundu. Üreticinin özgün ayarlarla yeniden oluşturduğu PNG, Library çıktısıyla SHA-256 düzeyinde birebir aynıdır (e382693b3d845e6d3fe01053278fb8aaa69ad8d9e43ea68b7fb0407be7e8c703). Yalnızca çalışma kopyasında NUMARALARI_GOSTER=False seçilerek üretilen numarasız test şablonu 1.024×1.024 / 66.367 B / SHA-256 ba075f0a86d7a8b9318476e35789ca237d87c123bc30ad88c4e375f0d383fac2; bu dosya repoya eklenmedi.
+- **Geometri deneyi:** script2.py numarasız test şablonunda çalıştı ve 405 sayı yazdığını bildirdi. Ancak 1.024 px tuvalde W*0.366=374,784 px merkez kare varsayımı, üreticinin 300×300 px kare tabanıyla uyuşmaz; dikey aralık varsayımı da farklıdır. Çıktı görsel olarak denetlendi ve sayıların hücre merkezlerinden kaydığı görüldü. 405 sayısı geometri doğruluğunun kanıtı değildir.
+- **Sınır:** Bu çalışma dosya üretimi/yerleşim denemesidir; nihai hücre topolojisini, 9 büyük üçgen × 9 küçük hücre gruplamasını, Sudoku kurallarını, uygulama entegrasyonunu veya oynanabilirliği doğrulamaz. Model-üretimi Library artefaktları Takeout eki gibi sınıflandırılmadı ve GitHub'a aktarılmadı.
+
+**Sonuç:** Erişilebilir Library'de daha önce görünür olmayan Kromatik yardımcı üretici bulundu ve numarasız geometri testi yeniden üretildi. script2.py kaynak içeriği GitHub ile eşleşti; fakat girdi koordinatları doğrulanmış üretici geometrisiyle uyumlu değildir. Diğer açık ek kayıtlarında yeni binary kanıtı bulunmadı.
