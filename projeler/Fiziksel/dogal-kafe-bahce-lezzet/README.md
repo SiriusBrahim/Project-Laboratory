@@ -1,7 +1,7 @@
 # Havuzlu Kafe Tasarımı
 
 - Kategori: İş Fikri
-- Ham sohbet: 5 dosya (1 Gemini, 4 ChatGPT)
+- Ham sohbet: 6 dosya (2 Gemini, 4 ChatGPT)
 - Kapsam: 1000 m² sınıfında havuz/kafe alanı için yerleşim ve görselleştirme talepleri.
 
 ## Kaynak sınırı
@@ -10,7 +10,7 @@ Bu klasörde konsept notları ve çizim istekleri bulunur; mimari uygulama proje
 
 ## Belgeler
 
-`CURRENT_STATUS.md`, `DECISIONS.md`, `NEXT_STEPS.md`, `PROJECT_HISTORY.md` ve `TIMELINE_VE_KARARLAR.md` ham sohbetlerle temellendirilmiştir. Kaynak sentezi bu güncellemede değiştirilmedi.
+`CURRENT_STATUS.md`, `DECISIONS.md`, `NEXT_STEPS.md`, `PROJECT_HISTORY.md` ve `TIMELINE_VE_KARARLAR.md` ham sohbetlerle temellendirilmiştir. Kaynak sentezi, kaynak sayısı ve transkript erişim sınırı açısından denetlendi.
 
 ## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
