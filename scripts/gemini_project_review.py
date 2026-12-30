@@ -120,7 +120,9 @@ def has_excluded_marker(readme: str, scope: dict) -> bool:
     lower = readme.casefold()
     return any(str(marker).casefold() in lower for marker in scope.get("excluded_readme_markers", []))
 
-def should_review(changed: bool, has_report: bool, force_review: bool) -> bool:
+def should_review(changed: bool, has_report: bool, force_review: bool,
+                  last_reviewed_at: str | None = None) -> bool:
+    # last_reviewed_at is retained for backward-compatible state reading only.
     # Age is deliberately not a review trigger: unchanged projects never consume quota.
     return force_review or changed or not has_report
 
@@ -458,9 +460,9 @@ def run_self_tests() -> int:
     from unittest.mock import patch, MagicMock
     class QuotaReviewTests(unittest.TestCase):
         def test_no_change_skips_even_after_seven_days(self):
-            self.assertFalse(should_review(False, True, False))
+            self.assertFalse(should_review(False, True, False, "2020-01-01T00:00:00Z"))
         def test_force_review_bypasses_no_change_skip(self):
-            self.assertTrue(should_review(False, True, True))
+            self.assertTrue(should_review(False, True, True, "2020-01-01T00:00:00Z"))
         def test_inventory_slug_excluded(self):
             self.assertEqual(is_excluded("golge-han-313", "projeler/taslak/golge-han-313/README.md",
                 {"works":[{"slug":"golge-han-313"}]}, {})[0], True)
