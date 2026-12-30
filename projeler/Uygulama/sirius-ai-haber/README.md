@@ -33,7 +33,7 @@ ChatGPT kaynak indeksinde 4 doğrudan ürün sohbeti / 166 mesaj kaydı bulunur.
 
 ## Dış Kaynak Güncellemesi (2026-12-26)
 
-- Dış kaynak dosyası sayısı: **40**.
+- Harici kaynak manifesti: **40 kayıt**; GitHub ağacında **37 dosya mevcut**, 3 adet 58.961.468 byte ZIP kaydı yalnızca manifestte bulunuyor ve GitHub'a yüklenmiş değil.
 - Kaynaklar: `sources/external_sources/` altında tutulur.
 - Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
 - Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
