@@ -157,9 +157,11 @@ def select_project(root: Path, force_review: bool) -> dict | None:
         if excluded:
             excluded_reasons.append(reason)
             continue
-        readme, readme_cut = truncate_utf8(readme_path.read_text(encoding="utf-8", errors="replace"), MAX_README_BYTES)
-        if has_excluded_marker(readme, scope):
+        readme_full = readme_path.read_text(encoding="utf-8", errors="replace")
+        if has_excluded_marker(readme_full, scope):
+            excluded_reasons.append("scope_filter")
             continue
+        readme, readme_cut = truncate_utf8(readme_full, MAX_README_BYTES)
         state_path = root / "raporlar/gemini/state" / (slug + ".json")
         report_path = root / "raporlar/gemini/taslak" / (slug + ".md")
         state = read_json(state_path, {})
@@ -225,7 +227,7 @@ def make_context(root: Path, project: dict) -> tuple[str, list[str], bool, str]:
         previous, extra_cut = truncate_utf8(previous, max(0, len(previous.encode("utf-8")) - overflow))
         pieces[2] = ("ÖNCEKİ GEMINI RAPORU", previous or "Önceki rapor yok.")
         context = "\n\n".join("### " + title + "\n" + value for title, value in pieces)
-        was_cut = True or extra_cut
+        was_cut = True
     if len(context.encode("utf-8")) > MAX_CONTEXT_BYTES:
         overflow = len(context.encode("utf-8")) - MAX_CONTEXT_BYTES
         diff, _ = truncate_utf8(diff, max(0, len(diff.encode("utf-8")) - overflow))
