@@ -4,6 +4,7 @@
 
 ### 2026-10-23 — İlk PDF metin arşivi fikri
 
+- Gemini kaydı: `2026-10-23_metin-metnin-teknik.md` — 2 mesaj.
 - ChatGPT sohbeti: **Uygulama Planı**
 - Conversation ID: `6adbcbee-3564-83ed-b981-e7223a50cb79`
 - Kaynak: `conversations-001.json`
@@ -23,6 +24,8 @@ Aynı sohbet içinde kullanıcı, “ilişki keşfi” fikrinin CineTrack'e uyar
 - Projenin Antik Bilgi Ağı'ndan bağımsız kalması; ileride ihtiyaç olursa ona alan-özel adaptör sağlaması kabul edildi.
 - TF-IDF, BM25, n-gram, sözlük/ontoloji, istatistiksel sınıflandırma ve grafik algoritmaları teknik adaylardır; kesin seçim değildir.
 - Bu güncel kullanıcı kararı, 2026-10-23 tarihli LLM/embedding önerilerinin yerine geçer.
+
+Doğrudan dışa aktarım kaynak toplamı: Gemini 1 sohbet / 2 mesaj; ChatGPT 1 sohbet / 8 mesaj; toplam **2 sohbet / 10 mesaj**.
 
 ## Proje olgunluk durumu
 
