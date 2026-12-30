@@ -196,3 +196,16 @@ Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç t
 | Yankı Odası | Kaynak kümesi 25 sohbet / 536 mesaj (Gemini 19/284, ChatGPT 6/252). ChatGPT tarafında 5 doğrudan sohbet /248 mesaj, 1 çapraz bağlam sohbeti /4 mesaj ayrıldı; doğrudan proje toplamı 24/532. | README, CURRENT_STATUS, PROJECT_HISTORY, synthesis, timeline ve kaynak referansı doğrudan/çapraz kaynak ayrımını gösterecek biçimde düzeltildi. |
 
 **İkinci beşli sonucu:** Dünyanın Sonu sentezindeki yanlış proje kaynağı çıkarıldı; Yankı Odası'nda çapraz sohbet doğrudan proje sayımından ayrıldı; Gölge Han'daki transkript yolu belirsizliği giderildi. PDF→EPUB ve Gece Yarısı için kaynak eşleşmesi doğrulandı. Hiçbir proje kökü, kaynak transkripti veya binary dosya silinmedi.
+
+
+## 19. 30.12.2026 — Aşama 3 üçüncü beşli çapraz kaynak doğrulaması
+
+| Proje | Kontrol sonucu | Düzeltme / karar |
+|---|---|---|
+| Yatırım Araştırma ve Algoritmik Ticaret Sistemi | Birleştirilmiş kanonik kaynak: 9 sohbet / 52 mesaj (Gemini 7/32, ChatGPT 2/20). TradingView screener ve algoritmik ticaret eski kolları modül olarak korunuyor. | TradingView ChatGPT ID'si `6a21c418-71e0-8387-9fdd-3600a1b90cab` kök ve modül indekslerinde tarihsel bağlamıyla yer alır; merkezi sayımda tek kaynaktır. ZIP içindeki eski ham transkript yolu güncel GitHub yolu gibi gösterilmemesi için açıklandı. |
+| Mobil Testmatik | 1 ChatGPT sohbeti / 6 mesaj (1 kullanıcı, 5 asistan); Gemini kaynağı yok. | `Soru-sınav.txt` asistanın hazırladığı plan ekidir; kullanıcı tarafından onaylanmış uygulama veya teknoloji kararı değildir. Kaynak indeksi ve sentez tutarlı. |
+| Mobil Lades | Kaynak kümesi 2 sohbet / 9 mesaj. Lades'e doğrudan ait kısım Gemini'nin aynı sohbetindeki ilk 2 tur + ChatGPT'nin 4 mesajı; sonraki 3 Gemini turu Kelime Labirenti'ne aittir. | README, CURRENT_STATUS ve birleşik referans doğrudan kaynak ile aynı Gemini konuşmasından ayrılan Kelime Labirenti segmentini ayıracak biçimde düzeltildi. |
+| Men Rabbüke | 1 ChatGPT sohbeti / 4 mesaj; Gemini kaynağı yok. | Kaynak indeksi, README ve birleşik referans eşleşiyor; tam senaryo/prodüksiyon dosyası veya yayın kanıtı yok. |
+| At Yarışı Analiz | 1 ChatGPT sohbeti; transcript metadata 125 mesaj, kaynak indeksi 122 metin mesajı gösteriyor. Gemini kaynağı yok. | Üç boş/ek taşıyıcı kayıt ile metin mesajı sayısı ayrımı korunuyor. DB ve CSV eklerinin baytları erişilebilir değil; aynı dosya adı/boyutu içerik eşitliği kanıtı değildir. Sentezde ZIP içindeki kaynak yolu açıklandı; transkript GitHub'da varmış gibi gösterilmiyor. |
+
+**Üçüncü beşli sonucu:** Yatırım projesinde eski modül sahipliği ve tekil kaynak sayımı doğrulandı; Mobil Lades–Kelime Labirenti segment sınırı açıklaştırıldı. Testmatik, Men Rabbüke ve At Yarışı kaynak kayıtları mevcut kanıt sınırlarıyla tutarlı bulundu. Hiçbir kaynak/ek dosya silinmedi.
