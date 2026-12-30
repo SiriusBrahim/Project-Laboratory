@@ -24,7 +24,7 @@ Ayrıntılı hedef mimari: `VISION.md`.
 
 ## Kaynak doğrulaması — 2026-12-30
 
-- İlk doğrudan kaynak: 2026-10-23 tarihli ChatGPT **Uygulama Planı**, ID `6adbcbee-3564-83ed-b981-e7223a50cb79`; 8 mesaj kaydı (2 kullanıcı, 6 asistan).
+- Doğrudan kaynaklar: Gemini 1 sohbet / 2 mesaj; ChatGPT 1 sohbet / 8 mesaj; toplam 2 sohbet / 10 mesaj.
 - Kaynak indeksi ve ayrıntılı sentez `sources/` altında oluşturuldu.
 - İlk sohbetin LLM/embedding önerileri tarihsel öneri olarak korunur; 2026-12-30 tarihinde kullanıcı tarafından onaylanan AI/LLM'siz genel amaçlı mimari geçerli yön olarak kaydedilmiştir.
 - Aynı sohbetteki CineTrack ilişki keşfi talebi ayrı ürün bağlamıdır; bu projenin kapsamına dahil değildir.
