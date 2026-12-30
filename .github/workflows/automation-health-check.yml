@@ -70,11 +70,11 @@ jobs:
           for item in problems:
               print("HATA: " + item)
           with open(__import__("os").environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
-              summary.write(f"## Gemini state kontrolü\\n\\n- Kontrol edilen dosya: {checked}\\n")
+              summary.write(f"## Gemini state kontrolü\n\n- Kontrol edilen dosya: {checked}\n")
               for item in warnings:
-                  summary.write("- Uyarı: " + item + "\\n")
+                  summary.write("- Uyarı: " + item + "\n")
               for item in problems:
-                  summary.write("- Hata: " + item + "\\n")
+                  summary.write("- Hata: " + item + "\n")
           if problems:
               raise SystemExit(1)
           PY
