@@ -3,7 +3,9 @@
 ## Ham sohbetlerden doğrulananlar
 
 - Kullanıcının birbirine bağlı fakat ayrı Sirius Atlantis / Sirius Antika roman adları etrafındaki fikri ile kullanıcı tarafından bu kurguya bağlanan astronomy/space-themed source chats. The chats are idea/reference material, not established science or story canon.
-- Kaynak toplamı: Gemini 1, ChatGPT 8; 9 sohbet / 47 mesaj.
+- Kaynak toplamı: Gemini 1, ChatGPT 7; 8 sohbet / 45 mesaj.
+
+2026-03-20 tarihli “Geleceğin Medeniyet Senaryoları” kaydı başka projeye (`Yazarlık/bilimkurgu-evreni-gelistirme`) atanmıştır ve bu toplamın dışındadır.
 
 ## Belirtilmemiş / açık sorular
 
