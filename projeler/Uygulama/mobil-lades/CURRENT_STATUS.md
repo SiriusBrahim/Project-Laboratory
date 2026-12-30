@@ -4,7 +4,7 @@
 
 - 19.03.2026'da kullanıcı iki kişilik, ödüllü/iddialı ve genellikle üç ladesle kazanılan fiziksel oyunun mobil uyarlamasını istedi.
 - Kullanıcı, iki ayrı öneriyi birleştirerek yeni bir tasarım önerisi oluşturulmasını istedi; ancak asenkron, senkron veya hibrit modellerden birini seçmedi.
-- Doğrudan kaynaklar: 1 Gemini konuşma segmenti (Lades'e ait 2 tur) ve 1 ChatGPT sohbeti (4 mesaj). Gemini'nin aynı konuşmasındaki 09.04.2026 tarihli sonraki 3 tur, ayrı Kelime Labirenti fikridir.
+- Doğrudan Lades kaynakları: 1 Gemini konuşmasının ilk 2 turu ve 1 ChatGPT sohbeti (4 mesaj). Gemini konuşmasının 09.04.2026 tarihli sonraki 3 turu Kelime Labirenti'ne aittir; bu üç tur Lades kapsamına dahil edilmez.
 
 ## Açık kalanlar
 
