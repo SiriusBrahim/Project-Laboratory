@@ -22,6 +22,7 @@ Sınıflandırma, arama ve ilişki keşfi yapay zekâ/LLM çağrısı olmadan; b
 - Zaman çizelgesi ve kararlar: `TIMELINE_VE_KARARLAR.md`
 - Ayrıntılı kaynak sentezi: `sources/DETAILED_SOURCE_SYNTHESIS.md`
 - ChatGPT kaynak indeksi: `sources/chatgpt-export-source-index.md`
+- Gemini/ChatGPT kaynak referansı: `sources/gemini-chatgpt-export-reference.md`
 - Sonraki adımlar: `NEXT_STEPS.md`
 
 ## Kaynak ve kanıt disiplini
