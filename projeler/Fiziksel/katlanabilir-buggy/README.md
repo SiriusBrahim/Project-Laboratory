@@ -10,7 +10,7 @@ Katlanabilir Buggy Konsepti için yalnızca ham sohbetlerde desteklenen içerik 
 
 ## Kaynaklar
 
-- ChatGPT: `Katlanabilir Araç Tasarımı` — 2026-09-09 — ID `6aa1c49a-c5f4-83eb-8c3a-915b4812646e` — `tum_projeler_tam_export.zip içindeki ChatGPT kaydı: `chatgpt_2026-09-09_katlanabilir-arac-tasar-m.md` (ZIP yolu: `projeler/Utopik_Fiziksel_Isler/katlanabilir-buggy/`)` — 8 mesaj kaydı (2 kullanıcı, 6 asistan); videodaki katlanabilir araç fikrinin fizibilitesi ve kullanıcının buggy tanımlaması.
+- ChatGPT: `Katlanabilir Araç Tasarımı` — 2026-09-09 — ID `6aa1c49a-c5f4-83eb-8c3a-915b4812646e` — `tum_projeler_tam_export.zip` → `projeler/Utopik_Fiziksel_Isler/katlanabilir-buggy/chatgpt_2026-09-09_katlanabilir-arac-tasar-m.md` — 8 mesaj kaydı (2 kullanıcı, 6 asistan); videodaki katlanabilir araç fikrinin fizibilitesi ve kullanıcının buggy tanımlaması.
 
 ## Kanıt sınırı
 
