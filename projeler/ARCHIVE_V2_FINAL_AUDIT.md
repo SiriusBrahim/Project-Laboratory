@@ -348,3 +348,16 @@ Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç t
 | Çocuklarla Barış Mümkün Mü? | 1 ChatGPT sohbeti; kaynak ID `68f42985-0c0c-8329-90b0-5ee52032ef06`. | Library'deki conversations-000.json kaydı bulundu; kullanıcı film önermesi ve ana barış sorusu senteze eklendi. Asistanın çözüm önerileri kanon/karar sayılmadı. |
 
 **Yazarlık ilk beşli sonucu:** Ayna Hikâyesi kaynak listesi ile 7/25 toplamı tutarlı hâle getirildi. Çocuklarla Barış sentezi mevcut kaynak kaydına göre genişletildi. Hiçbir hikâye unsuru kullanıcı onayı olmadan kanona yükseltilmedi.
+
+
+## 31. 31.12.2026 — Yazarlık kategorisi dördüncü beşli kaynak ve kapsam denetimi
+
+| Proje | Kaynak / kontrol sonucu | Düzeltme / karar |
+|---|---|---|
+| Son Kitap | 1 ChatGPT sohbeti / 4 mesaj; 2087 distopyasında Mira'nın gizli kitap arşivi. | DECISIONS ve NEXT_STEPS içindeki ilgisiz eski proje başlıkları ve Gemini 4 / ChatGPT 2 sayımı temizlendi. Sarı Romanı ve Kitap Parçaları Arşivi ayrı tutuldu. |
+| Son Mesaj | 1 ChatGPT sohbeti / 4 mesaj; 30 saniyelik AI video fikrinden kısa öykü/roman taslağına genişleyen istek. | Asistanın karakter ve final önerileri kullanıcı kanonu sayılmadı; belgeler arasında sayım çelişkisi saptanmadı. |
+| Sonsuz Merdiven / 13 Bulut | 2 Gemini sohbeti / 6 mesaj doğrudan kaynak. | 20.03.2026 ChatGPT merdiven düşünce deneyi ayrı projede tutulur ve burada yalnızca çapraz bağlam sayılır; 13 Bulut doğrudan kaynağı değildir. İlgili altı belge güncellendi. |
+| Sonsuz Merdiven Düşünce Deneyi | 1 ChatGPT sohbeti / 2 mesaj. | 13 Bulut ile aynı eser olduğu kanıtlanmadığından ayrı proje kararı korundu. Kaynak referansı mevcut; ayrı ChatGPT source-index dosyası bulunmuyor. |
+| Yankı Odası | 19 Gemini / 284 mesaj + 5 doğrudan ChatGPT / 248 mesaj = 24 doğrudan sohbet / 532 mesaj; ayrıca 1 çapraz bağlam ChatGPT / 4 mesaj. Toplam 25 / 536. | Dış kaynak manifestindeki 2 kayıt için 2 hedef dosya mevcut. Hash değerleri bu turda yeniden hesaplanmadı. |
+
+**Dördüncü beşli sonucu:** Beş proje denetlendi; Son Kitap'ta iki belge, Sonsuz Merdiven / 13 Bulut'ta altı belge düzeltildi. Diğer proje kayıtlarında kaynak kapsamı ve kullanıcı/asistan katkısı ayrımı korundu. İçerik/ek dosya denetimi, eserlerin tam metinlerinin tamamlandığını veya teknik/edebî kalite testinden geçtiğini göstermez.
