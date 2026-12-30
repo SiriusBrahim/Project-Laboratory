@@ -378,3 +378,6 @@ Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç t
 **Kapsam sırası notu:** 21 Yazarlık kökü içinde ilk beşli 1–5, bu grup 6–10, henüz denetlenmemiş üçüncü grup 11–15, daha önce denetlenmiş dördüncü grup 16–20'dir. 21. kök `youtube-film-tanitim-shorts` tek başına kalır; bu nedenle önceki “beşinci ve son beşli” ifadesi düzeltilmiştir. İkinci ve üçüncü grupların atlanmış olduğu bu denetim kaydına açıkça işlendi.
 
 **Grup sonucu:** Beş proje incelendi; Gece Yarısı TIMELINE, Kötü Karakter sentezi ve Gölge Han sentezi düzeltildi; dört eksik external-source manifesti eklendi. Bu inceleme build/test, yayın doğrulaması veya edebî kalite onayı değildir.
+
+
+**Ek belge tutarlılığı kontrolü:** Dünyanın Sonu README, CURRENT_STATUS ve DECISIONS içindeki yazılım/derleme şablonu kalıntıları roman/video üretim durumu ve açık kanon sorularına göre düzeltildi. Kötü Karakter Tasarımı PROJECT_HISTORY'deki kaynak metadata'sının konumu, GitHub'da ham transkript bulunduğu izlenimi vermeyecek şekilde güncellendi. Beş proje kökünün her birinde altı kök standart belge + bir ayrıntılı sentez (7/7) ve ChatGPT kaynak indeksi mevcuttur.
