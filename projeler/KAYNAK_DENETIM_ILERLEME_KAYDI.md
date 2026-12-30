@@ -548,3 +548,31 @@ ChatGPT dışa aktarımının 173 sohbetlik sınıflandırması tamamlandığın
 - İlk incelemede proje belgelerinde doğrudan çelişki bulunmadı; ancak dosya eki erişilebilirliği ve uygulama davranışı doğrulaması açık kaldı. Henüz proje belgesi değiştirilmedi.
 
 **Aşama 4 çalışma kuralı:** Projeler beşli gruplar hâlinde incelenecek. Her projede (1) standart belgelerin içerik tutarlılığı, (2) kaynak indeksleri ve kaynak sentezi, (3) ek dosya/provenans varlığı, (4) teknik iddiaların kanıt seviyesi, (5) çapraz proje bağlantıları kontrol edilecek. Yalnızca kanıtla desteklenen düzeltmeler uygulanacak; eksik ikili dosyalar veya çalıştırma kanıtı uydurulmayacak. Başarılı her grup sonrasında ilerleme ve denetim belgeleri güncellenecek; başarısız/açık işler tamamlandı olarak işaretlenmeyecek.
+
+
+### 2026-12-31 — Aşama 4 ikinci beşli: uygulama projeleri kaynak ve kanıt bütünlüğü
+
+**Denetlenen proje kökleri (beşli 2):**
+1. `projeler/Uygulama/pixelfang-snake-maze`
+2. `projeler/Uygulama/second-brain-ai`
+3. `projeler/Uygulama/sirius-ai-haber`
+4. `projeler/Uygulama/sirius-enterprise-nexus`
+5. `projeler/Uygulama/spotify-playlist-scraper`
+
+**Ortak kontrol:** Beş projenin yedi standart belgesi (README, PROJECT_HISTORY, CURRENT_STATUS, DECISIONS, NEXT_STEPS, TIMELINE_VE_KARARLAR, DETAILED_SOURCE_SYNTHESIS) GitHub ağacında mevcut. İçerik ve kaynak indeksleri ayrıca karşılaştırıldı; yalnızca dosya varlığı tamamlanma veya çalışan yazılım kanıtı sayılmadı.
+
+**Proje bulguları:**
+- **PixelFang:** Altı harici kaynak kaydı ve altı dosya GitHub ağacında eşleşiyor. ChatGPT kaynak indeksi üç Library binary'sini (iki tema görseli ve bir PDF denetim raporu) kayıt altına alıyor; bu binary'ler GitHub proje klasöründe değil. Kullanıcı tarafından bildirilen Modern tema kusurları ve Game Over donması açık; eski test/build iddiaları bağımsız CI/cihaz kanıtı olmadan çözüm kanıtı değildir.
+- **Second Brain AI:** 25–26.04.2026 tarihli 12 mesajlık Gemini kaynağından çıkan erken konsept. Kullanıcının fikri daha sonra ele alınmak üzere saklama isteği doğru yansıtılmış. Aynı sohbetin devamındaki Sirius Enterprise Nexus kurumsal mimarisinden ayrı tutulmuş. Kod, prototip, seçilmiş teknoloji veya onaylı MVP kanıtı yok.
+- **Sirius AI Haber:** Doğrudan ürün kapsamı 14 sohbet / 500 mesaj (Gemini 10/334, ChatGPT 4/166); 06.04.2026 logo sohbeti ayrıca marka bağlamı adayıdır. Harici kaynak manifestinde 40 kayıt, GitHub ağacında 37 dosya bulunur. Üç adet 58.961.468 byte ZIP aynı SHA-256 ile manifestte PENDING'dir ve GitHub'da yoktur. ChatGPT indeksinde 20.05.2026 görseli için 1.069.308 byte export pointer'ı ile 184.523 byte Library binary'si arasında boyut uyuşmazlığı; 07.05.2026 için dört çözümlenemeyen görsel pointer'ı vardır. Timeline tablosundaki başlık-sonrası boş satır giderildi ve manifest/gerçek dosya ayrımı proje timeline'ına eklendi.
+- **Sirius Enterprise Nexus:** İki Gemini marka/logo sohbeti ve bir ChatGPT kurumsal mimari sohbeti doğru ayrılmış. Second Brain AI ile aynı 25–26.04.2026 konuşmasının farklı kapsamları birbirine karıştırılmamış. Nihai logo onayı, gerçek sistem kurulumu veya deployment kanıtı yok.
+- **Spotify Playlist Scraper:** İki Gemini kaynağı (7 ve 63 mesaj) listelenmiş. 08.03.2026 tarihli kullanıcı talebi Spotify playlist verilerini çıkarıp bookmarks olarak saklayan uygulama fikridir. DECISIONS.md'ye bu talep, henüz kararlaştırılmamış teknik alanlar ve kanıt sınırı açıkça eklendi. Kod/build/deployment kanıtı yok.
+
+**Uygulanan düzeltmeler:**
+- Spotify Playlist Scraper `DECISIONS.md`: kaynakta açıkça görülen ilk kullanıcı talebi ve karar olmayan teknik ayrıntılar eklendi.
+- Sirius AI Haber `TIMELINE_VE_KARARLAR.md`: zaman çizelgesi tablosundaki Markdown boş satır düzeltildi; 40 manifest / 37 GitHub dosyası / 3 PENDING ZIP ayrımı ve görsel pointer uyuşmazlıkları eklendi.
+- Diğer üç projede kanıta dayalı içerik düzeltmesi gerektiren bir durum bulunmadı; dosyalar değiştirilmedi.
+
+**Açık kalanlar:** Eksik ZIP'ler yüklenmedi; çözümlenemeyen görsel pointer'ları ve boyut uyuşmazlığı çözülmedi; PixelFang'ın açık cihaz sorunları yeniden test edilmedi; hiçbir proje için bu turda build, CI veya canlı servis doğrulaması yapılmadı.
+
+**Grup sonucu:** Beş proje için belge ve kaynak eşlemesi denetlendi; iki dosyada sınırlı belge düzeltmesi yapıldı. Bu kayıt, uygulamaların çalıştığını veya tüm eklerin mevcut olduğunu iddia etmez.
