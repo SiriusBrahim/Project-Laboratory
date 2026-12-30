@@ -499,3 +499,15 @@ Adım Ödüllü Uygulama, AI Agent Browser Studio, İlham Uygulaması, Kelime La
 - **Kitap Parçaları Arşivi:** Yaklaşık 1.000 PDF parçası kullanıcı tarafından hedef koleksiyon olarak tarif edilmiş; bu turda gerçek corpus dosyaları sağlanmış/tespit edilmiş değildir.
 
 **Sonuç:** İki eksik artefakt manifesti eklendi ve README'lere bağlandı. Boş/kanıtsız üç manifest üretilmedi; ürün kodu veya corpus varlığı iddia edilmedi.
+
+
+## 43. 31.12.2026 — Uygulama kaynak artefaktları: ikinci beşli
+
+Kur'an Çeviri Uygulaması, Matematik İşlem Bulmacası, Mermer Ritim Oyunu, Mobil Lades ve Onayla Beni kaynak/proje ağacı açısından kontrol edildi.
+
+- Matematik İşlem Bulmacası'nın mevcut 0 doğrulanmış harici dosyalı manifesti yerinde ve tutarlı.
+- Kur'an Çeviri, Mermer Ritim ve Onayla Beni için ayrı harici binary veya kaynakta anılan eksik kod dosyası bulunmadı; bu projelere boş manifest eklenmedi.
+- Mobil Lades'in tam Gemini transkripti ZIP kaynak arşivinde tek kopyadır; Kelime Labirenti'nin 09.04.2026 segmenti aynı transkriptte ayrı kapsam olarak korunur. İkinci ham transkript kopyası oluşturulmadı.
+- Bu projelerde tasarım, sözlük, müzik, oyun veya uygulama fikirleri; hazır dosya, çalışan prototip ya da lisans/üretim kanıtı olarak sunulmadı.
+
+**Sonuç:** Beş kök kontrol edildi; mevcut proje sınırları ve kaynak tekilliği korundu. Gereksiz boş manifest oluşturulmadı.

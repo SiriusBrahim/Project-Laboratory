@@ -930,3 +930,16 @@ Bu işlem yalnızca kategori değişikliğidir; kaynak sohbet sayıları, proje 
 | Kitap Parçaları Arşivi | Kullanıcı yaklaşık 1.000 PDF metin parçasından oluşan bir arşiv hedefini tarif etmiştir; kaynak belgeleri bunu kullanıcı beyanı/ürün hedefi olarak ayırır. Mevcut proje ağacında bu koleksiyonun kendisi veya dosya eki doğrulanmadı. | Hedeflenen koleksiyon, yüklenmiş gerçek dosya envanteri gibi sunulmadı. Bu turda harici manifest eklenmedi; gerçek PDF corpus sağlandığında dosya seviyesinde envanter gerekir. |
 
 **Grup sonucu:** İki projede kaynakta anılan fakat arşivde bulunmayan kod/Canvas artefaktları için manifestler eklendi. Diğer üç projede bağımsız ek dosya eksikliği kanıtlanmadığından boş manifest üretilmedi; Kelime Labirenti'nin tam sohbeti kaynak arşivinde Mobil Lades klasöründe tek kopya olarak korunur.
+
+
+### 2026-12-31 — Uygulama kaynak artefaktları: ikinci beşli kapsam kontrolü
+
+| Proje | Kaynak ve tree kontrolü | Sonuç |
+|---|---|---|
+| Kur'an Çeviri Uygulaması | 1 Gemini sohbeti / 2 mesaj. README, sentez ve kaynak indeksleri incelendi; proje ağacında external_sources/ veya ek binary gösterilmedi. | Bu turda ayrı ek dosya/eksik kod eki kanıtı yok; manifest oluşturulmadı. Sözlük/veri seti/çeviri çıktısı ürünün ilerideki girdileridir, mevcut arşiv eki değildir. |
+| Matematik İşlem Bulmacası | README'de dış kaynak sayısı 0; sources/EXTERNAL_SOURCES.md zaten mevcut. | Mevcut manifest doğrulandı; tekrar dosya yazılmadı. |
+| Mermer Ritim Oyunu | 1 Gemini sohbeti; README ve sentezde fikir, teknik belirsizlik ve test eksikliği var; kaynak dosyası/ek binary kanıtı yok. | Bu turda ayrı ek dosya/eksik kod eki kanıtı yok; manifest oluşturulmadı. Müzik dosyası veya telif/lisans kanıtı varmış gibi varsayılmadı. |
+| Mobil Lades | Lades'in doğrudan kaynakları Gemini'nin aynı sohbetindeki ilk iki tur ve 1 ChatGPT sohbetidir. Tam Gemini transkripti kaynak ZIP'te Mobil Lades klasöründe tek kopyadır; Kelime Labirenti segmenti aynı transkriptte ayrı projeye aittir. | Transkript çoğaltılmadı. Ayrı external binary veya eksik uygulama eki kanıtı yok; manifest oluşturulmadı. |
+| Onayla Beni / ApproveMe | 1 Gemini + 1 ChatGPT sohbeti; 15.07.2026 yürüyüş ödülü kaydı Adım Ödüllü Uygulama'ya taşınmış ve burada kaynak dışı olarak açıklanmış. | Doğrudan kaynakların dışında harici binary/uygulama eki kanıtı yok; manifest oluşturulmadı. Proje sınırı korunmuştur. |
+
+**Grup sonucu:** Beş proje kökü kontrol edildi. Matematik İşlem Bulmacası'nın mevcut 0 dosyalı manifesti korundu; diğer dört projede harici binary/eksik kod eki kanıtı bulunmadığından gereksiz boş manifest oluşturulmadı. Mobil Lades/Kelime Labirenti ortak transkriptinin tek kopya ilkesi korundu.
