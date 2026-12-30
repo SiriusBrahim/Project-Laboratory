@@ -326,3 +326,13 @@ Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç t
 | Vortex Drift: 313 | 2 Gemini + 2 ChatGPT = 4 sohbet/24 mesaj; 5 manifest kaydı ve 5 dosya. | AKK kaydı Antarktika Keşif Karakolu'na taşınmıştır; eski snapshot aktif kaynak sayımına dahil değildir. |
 
 **Yedinci beşli sonucu:** Beş proje kaynak ve kapsam açısından tutarlı bulundu. Önceki grupta yapılan Kromatik Sudoku/Mobil Lades düzeltmeleri tekrar kontrol edildi; Vortex Drift 5/5 dosya eşleşmesi doğrulandı. Kod, build, ödeme veya canlı servis testi yapılmadı.
+
+
+## 29. 31.12.2026 — Aşama 4 Uygulama kategorisinin son iki proje kökü
+
+| Proje | Kontrol sonucu | Düzeltme / karar |
+|---|---|---|
+| Etkileşimli Film Afişi Duvarı | 1 Gemini sohbeti / 3 mesaj; interaktif poster duvarı ve mobil güncelleme fikri. | `balikgozu-galeri` aynı kaynak sohbet olduğundan mükerrer sayılmadı. Referans video yok; CineTrack/Cinethos ilişkisi belirsiz. |
+| Yatırım Araştırma ve Algoritmik Ticaret Sistemi | 9 sohbet / 52 mesaj (Gemini 7/32, ChatGPT 2/20); üç önceki proje tek kanonik kökte birleştirilmiş. | Eski modül belgeleri `modules/` altında korunur, kaynaklar benzersiz sayılır. Çalışan entegre uygulama, lisanslı veri/broker, backtest, paper-trading veya canlı işlem kanıtı yok; altı sayfalık teknik makale eksik. |
+
+**Uygulama kategorisi sonucu:** 33/33 proje kökü Aşama 4 kapsamında incelendi (PDF→EPUB ilk örnek inceleme dahil). Bu tamamlanma yalnızca Uygulama kategorisinin belge/kaynak denetimini ifade eder; Yazarlık kategorisindeki 21 ve Fiziksel kategorisindeki 4 proje kökü henüz bu aşamada incelenmemiştir.
