@@ -5,7 +5,7 @@
 - Gemini kaynakları: 22 sohbet.
 - ChatGPT kaynakları: 10 doğrudan sohbet / 361 mesaj kaydı; conversation_id değerleri dışa aktarım JSON'unda doğrulandı.
 - Birleşik kaynak envanteri: 32 sohbet / 741 mesaj (ZIP kaynak referansına göre).
-- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
+- Kaynak sohbetlerin ham Markdown dosyaları, kaynak ZIP içindeki `ham_sohbetler/` klasöründe korunmuştur; bu dosyalar GitHub proje klasörüne kopyalanmamıştır.
 
 ## Kaynaklanan kullanıcı taleplerinden örnekler
 
