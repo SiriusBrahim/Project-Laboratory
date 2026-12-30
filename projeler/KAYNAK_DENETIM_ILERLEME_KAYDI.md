@@ -649,3 +649,29 @@ ChatGPT dışa aktarımının 173 sohbetlik sınıflandırması tamamlandığın
 - Diğer üç projede kanıta dayalı düzeltme gerektiren bir çelişki bulunmadı.
 
 **Grup sonucu:** Beş proje denetlendi. İZ Game'in 54/54 harici kaynak dosyası eşleşti. Element Savaş ek notu GitHub'da mevcut; İlham'ın yerel kod eki mevcut değil. Hiçbir eksik kod veya ikili dosya tamamlandı sayılmadı; build/cihaz testleri yapılmadı.
+
+
+### 2026-12-31 — Aşama 4 altıncı beşli: uygulama/oyun kaynak ve proje sınırı denetimi
+
+**Denetlenen proje kökleri (beşli 6):**
+1. `projeler/Uygulama/kromatik-sudoku`
+2. `projeler/Uygulama/kuran-ceviri-uygulamasi`
+3. `projeler/Uygulama/matematik-islem-bulmacasi`
+4. `projeler/Uygulama/mermer-ritim-oyunu`
+5. `projeler/Uygulama/mobil-lades`
+
+**Proje bulguları:**
+- **Kromatik Sudoku:** 4 Gemini/74 + 4 ChatGPT/104 = 8 sohbet/178 mesaj. PROJECT_HISTORY ve NEXT_STEPS belgelerinde yanlış başlık (Mermer Ritim/Piramit Sudoku), hatalı 5+5 kaynak sayımı ve Kromatik Sudoku dışındaki 10.11 bilye/ritim sohbeti vardı. Başlık, kronoloji, doğrudan kaynak listesi ve sayımlar düzeltildi; dört ChatGPT kaydı tarih sırasıyla eklendi. External manifest 7 kayıt ve external_sources ağacı 7 dosya. Ayrıca `sources/Kromatik Sudoku_260605_193059.txt` ile external_sources altındaki kopya aynı Git blob kimliğine sahip. Manifest dışındaki `sources/script2.py` dosyası `piramit_acinimi.png` arıyor; bu tam yolda dosya yok, benzer isimli görsel başka klasör/isimde. Script çalıştırılmadı ve çalışır kabul edilmedi.
+- **Kur’an Çeviri Uygulaması:** 21.07.2026 tarihli 1 Gemini sohbeti/2 mesaj. Çok anlamlı Arapça kelime–Türkçe anlam sözlüğü, ayet bağlamı desteği ve onaylı çeviriyi sure dosyasına kaydetme isteği belgelerle tutarlı. AI modeli, morfoloji, sözlük veri kaynağı/lisansı, uzman doğrulaması ve teknik yığın seçilmemiş; kod/veri/test kanıtı yok.
+- **Matematik İşlem Bulmacası:** 13.03.2025 tarihli tek ChatGPT sohbeti/2 mesaj. Kolay-orta-zor, puanlama, yanlış cevap, renk ve kademe kuralları kaynakta var; işlem önceliği, bulmaca üretimi, sayı aralığı ve prototip kararlaştırılmamış.
+- **Mermer Ritim Oyunu:** 10.11.2026 tarihli tek Gemini sohbeti; bilye hareketi/ritim eşleşmesi ve farklı şarkılara uyarlama fikri. Kromatik Sudoku'dan ayrı proje. Beat/onset yöntemi, müzik lisansı, oyun döngüsü ve her şarkıya otomatik uyum kanıtı yok.
+- **Mobil Lades:** Gemini tek 5 mesajlık konuşma ve ChatGPT 4 mesajlık sohbet; toplam kaynak kümesi 2 sohbet/9 mesaj. Lades'e Gemini konuşmasının ilk iki turu ve ChatGPT sohbeti aittir; sonraki üç Gemini turu Kelime Labirenti'dir. README'deki kaynak kapsamı bu ayrımı ve toplamı açıkça ifade edecek biçimde düzeltildi.
+
+**Uygulanan düzeltmeler:**
+- Kromatik Sudoku `PROJECT_HISTORY.md`: yanlış başlık ve kaynak sayımı düzeltildi, 10.11 bilye/ritim kaydı çıkarıldı, 4 ChatGPT kaynağı kronolojiye eklendi.
+- Kromatik Sudoku `NEXT_STEPS.md`: başlık ve kaynak sayımı düzeltildi.
+- Kromatik Sudoku `DETAILED_SOURCE_SYNTHESIS.md`: aynı TXT dosyasının iki konumdaki kopyası, manifest dışı `script2.py` ve eksik girdi dosyası açıklandı.
+- Mobil Lades `README.md`: toplam 2 sohbet/9 mesaj ile Lades/Kelime Labirenti segment ayrımı netleştirildi.
+- Kur’an Çeviri, Matematik Bulmacası ve Mermer Ritim belgelerinde kaynakla çelişen içerik bulunmadı; değişiklik yapılmadı.
+
+**Grup sonucu:** Beş proje denetlendi. Kromatik Sudoku'da üç belge, Mobil Lades'te bir belge düzeltildi. Kromatik Sudoku manifesti 7/7 dosya eşleşmesi gösterdi; manifest dışındaki scriptin bağımlılığı eksik kaldı. Hiçbir kod çalıştırma veya uygulama testi yapılmadı.
