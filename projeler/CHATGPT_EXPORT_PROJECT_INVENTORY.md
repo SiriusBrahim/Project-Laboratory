@@ -11,6 +11,7 @@ Kaynaklar: `conversations-000.json` (100) ve `conversations-001.json` (73), topl
 - Gece Yarısı ve Neon Işıkları — 2025-12-26 Cheri cheri Lady - Roman
 - Şeytanın Laneti — 2025-02-10 Şeytanın Laneti - Roman
 ### Yeni klasörler
+- **Kitap Parçaları Arşivi / PDF Bilgi Motoru** — `Uygulama/kitap-parcalari-arsivi` (genel amaçlı, AI/LLM'siz belge işleme ve anlamsal bilgi keşfi; 2026-12-30 tarihinde bağımsız proje ve Antik Bilgi Ağı'na gelecekte adaptörle bağlanabilecek mimari vizyon onaylandı.)
 - **Şeytanın Gözyaşları** — `Yazarlık/seytanin-gozyaslari`
 - **Son Mesaj** — `Yazarlık/son-mesaj`
 - **Çocuklarla Barış Mümkün Mü?** — `Yazarlık/cocuklarla-baris-mumkun-mu`
