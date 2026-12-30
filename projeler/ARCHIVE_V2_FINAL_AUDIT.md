@@ -361,3 +361,20 @@ Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç t
 | Yankı Odası | 19 Gemini / 284 mesaj + 5 doğrudan ChatGPT / 248 mesaj = 24 doğrudan sohbet / 532 mesaj; ayrıca 1 çapraz bağlam ChatGPT / 4 mesaj. Toplam 25 / 536. | Dış kaynak manifestindeki 2 kayıt için 2 hedef dosya mevcut. Hash değerleri bu turda yeniden hesaplanmadı. |
 
 **Dördüncü beşli sonucu:** Beş proje denetlendi; Son Kitap'ta iki belge, Sonsuz Merdiven / 13 Bulut'ta altı belge düzeltildi. Diğer proje kayıtlarında kaynak kapsamı ve kullanıcı/asistan katkısı ayrımı korundu. İçerik/ek dosya denetimi, eserlerin tam metinlerinin tamamlandığını veya teknik/edebî kalite testinden geçtiğini göstermez.
+
+
+## 32. 31.12.2026 — Yazarlık kategorisi ikinci beşli içerik ve provenans denetimi
+
+**Denetlenen proje kökleri:** Dünyanın Sonu, Gece Yarısı ve Neon Işıkları, Gölge Han: 313, Kötü Karakter Tasarımı ve Men Rabbüke.
+
+| Proje | Kaynak / kontrol sonucu | Düzeltme / karar |
+|---|---|---|
+| Dünyanın Sonu | 2 doğrudan sohbet / 25 mesaj (Gemini 1/4, ChatGPT 1/21). 2026-12-22 tarihli ayrı sinematik video kaynak arşivi GitHub'da mevcut. | Dinozor/UFO romanı ile kıyamet videosu ayrı anlatı hatları olarak korunur. Video WAV/görsel dosyalarının GitHub'da bulunmadığı açık; 0 dosyalı external-source manifesti eklendi. |
+| Gece Yarısı ve Neon Işıkları | 1 ChatGPT sohbeti / 10 mesaj; kaynak arşivinde ilk tamamlanmış öykü taslağı kaydı var, nihai kullanıcı onayı yok. | TIMELINE'daki yanlış kaynak frontmatter'ı, hatalı karar satırı ve “AKTİF” etiketi düzeltildi. 0 dosyalı external-source manifesti eklendi. |
+| Gölge Han: 313 | 11 doğrudan sohbet / 417 mesaj (Gemini 5/25, ChatGPT 6/392). Beş binary manifest kaydı beş GitHub dosyasıyla eşleşir; boyutlar eşit. | Ayrıntılı kaynak sentezi genişletildi. SHA-256 değerleri yeniden hesaplanmadı. Dört görsel pointer'ı metadata düzeyinde; binary erişimi doğrulanmadı. |
+| Kötü Karakter Tasarımı | 1 ChatGPT sohbeti / 2 mesaj. | Sentezde GitHub'da bulunmayan `ham_sohbetler/` yolu iddiası kaldırıldı; yalnızca kaynak referanslarının bulunduğu açıklandı. 0 dosyalı external-source manifesti eklendi. |
+| Men Rabbüke | 1 ChatGPT sohbeti / 4 mesaj. | “Dünyanın Sonu Kısa Filmi” ZIP klasör adı ile Men Rabbüke içeriğinin eşlemesi korunur; “Dünyanın Sonu” romanından ayrı tutulur. Prodüksiyon kanıtı yoktur. 0 dosyalı external-source manifesti eklendi. |
+
+**Kapsam sırası notu:** 21 Yazarlık kökü içinde ilk beşli 1–5, bu grup 6–10, henüz denetlenmemiş üçüncü grup 11–15, daha önce denetlenmiş dördüncü grup 16–20'dir. 21. kök `youtube-film-tanitim-shorts` tek başına kalır; bu nedenle önceki “beşinci ve son beşli” ifadesi düzeltilmiştir. İkinci ve üçüncü grupların atlanmış olduğu bu denetim kaydına açıkça işlendi.
+
+**Grup sonucu:** Beş proje incelendi; Gece Yarısı TIMELINE, Kötü Karakter sentezi ve Gölge Han sentezi düzeltildi; dört eksik external-source manifesti eklendi. Bu inceleme build/test, yayın doğrulaması veya edebî kalite onayı değildir.
