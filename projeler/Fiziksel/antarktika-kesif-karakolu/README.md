@@ -10,8 +10,8 @@ Antarktika Keşif Karakolu (AKK) için yalnızca ham sohbetlerde desteklenen iç
 
 ## Kaynaklar
 
-- ChatGPT: `ham_sohbetler/chatgpt_2026-01-08_antarktika-arac-tasar-m.md` — 17 mesaj — 3–4 kişilik AKK konsepti, ölçü ve ön fizibilite/stres senaryoları.
-- Gemini: `ham_sohbetler/2026-01-08_arac-enerji-antarktika.md` — 6 mesaj — Aynı tarihli AKK sistemi, mürettebat ve ölçek tartışması.
+- ChatGPT: `tum_projeler_tam_export.zip içindeki ChatGPT kaydı: `chatgpt_2026-01-08_antarktika-arac-tasar-m.md` (ZIP yolu: `projeler/Utopik_Fiziksel_Isler/antarktika-kesif-karakolu/`)` — 17 mesaj — 3–4 kişilik AKK konsepti, ölçü ve ön fizibilite/stres senaryoları.
+- Gemini: `tum_projeler_tam_export.zip içindeki Gemini kaydı: `2026-01-08_arac-enerji-antarktika.md` (ZIP yolu: `projeler/Utopik_Fiziksel_Isler/antarktika-kesif-karakolu/`)` — 6 mesaj — Aynı tarihli AKK sistemi, mürettebat ve ölçek tartışması.
 
 ## Kanıt sınırı
 
