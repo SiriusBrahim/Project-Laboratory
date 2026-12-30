@@ -592,7 +592,7 @@ Ham dışa aktarımın 156–165. kronolojik kayıtları tam mesaj sayılarıyla
 
 - Pixelfang: Snake Maze — “Pixelfang geliştirme ve Android test kontrolü (10)” — `6b0c29bf-34c0-83ed-885a-f74dbf911c8f` — 24 mesaj; mevcut kaynak indeksinde kayıtlı.
 - Proje dışı / müzik: “Suno Ağıt Güçlendirme” — `6b0c3a65-37a0-83eb-849e-902a72ffa48a` — 2 mesaj; Suno/müzik dışlama kuralı.
-- Proje dışı / tekil bilgi sohbeti: “Kuranda Yaratılış Evreleri” — `6b0ca987-8440-83eb-b96f-8b5f7ffaf063` — 5 mesaj.
+- Ayna Hikâyesi için kullanıcı talebiyle arşivlenen tematik çapraz kaynak: “Kuranda Yaratılış Evreleri” — `6b0ca987-8440-83eb-b96f-8b5f7ffaf063` — 5 mesaj; doğrudan hikâye kanonu değildir.
 - Proje dışı / müzik: “Türkçe Şarkı Düzenleme” — `6b11bdcc-84d8-83eb-ab85-d25c3e2a82e1` — 10 mesaj; Suno/müzik dışlama kuralı.
 - CineTrack / Cinethos — “Android_Native (2)” — `6b1fc683-3690-83eb-8944-cf47994a9068` — 97 mesaj; mevcut kaynak indeksinde kayıtlı.
 - Genel arşiv talimatı / çapraz bağlam — “İki Eseri Yazımda Geliştir” — `6b203f99-c358-83eb-9c1a-1e13cd7ee68e` — 7 mesaj; yeni yazarlık eseri değildir.
