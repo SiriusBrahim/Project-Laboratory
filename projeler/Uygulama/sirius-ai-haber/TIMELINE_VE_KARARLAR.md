@@ -12,7 +12,6 @@ Bu dosya yalnızca `ham_sohbetler/` altındaki Gemini ve ChatGPT ham sohbet meti
 
 | Tarih | Kaynak | Sohbet Dosyası | Somut adım / karar |
 |---|---|---|---|
-
 | 2026-04-06 | ChatGPT | `chatgpt_2026-04-06_logo-degerlendirmesi.md` | SIRIUSAI markasının logo varyantları okunabilirlik, küçültülebilirlik ve ana/ikincil logo kullanımı açısından değerlendirildi. |
 | 2026-04-16 | Gemini | `2026-04-16_supabase-text-const.md` | Kullanıcı **Tarih:** 2026-04-16T18:00:22.903Z Türkiyedeki tüm haber akışını çeken bir uygulama yapmayı düşünüyorum. Sanırım RSS ile bu mümkün olur Gemini |
 | 2026-04-17 | Gemini | `2026-04-17_haber-github-veri.md` | Kullanıcı **Tarih:** 2026-04-17T15:13:14.366Z bir uygulama yapıyorum. benim için TRT Haber, AA, Hürriyet gibi kurumların RSS linklerini bir liste olarak tutacağız. bu türkiyedeki haber kurumlarının rss linklerini paylaşır mısın Gemini |
@@ -89,3 +88,11 @@ Bu dosya yalnızca `ham_sohbetler/` altındaki Gemini ve ChatGPT ham sohbet meti
 - Dışa aktarımda 9 mesaj kaydı (1 kullanıcı, 8 asistan) ve 10 mapping düğümü bulunur.
 - Kullanıcı, o aşamada yalnızca iş planı hazırladığını açıkça söyledi. Bu nedenle radyo özelliği uygulanmış veya kodlama kararı verilmiş gibi gösterilmemelidir.
 - Kullanıcının dört aşamalı taslağı ile asistanın teknik/ürün önerileri `DECISIONS.md` ve `sources/DETAILED_SOURCE_SYNTHESIS.md` içinde ayrı sınıflandırıldı.
+
+
+## 5. 31.12.2026 — Ek dosya provenansı denetim notu
+
+- `sources/EXTERNAL_SOURCES.md` manifestinde 40 kayıt bulunur. Güncel `archive_v2` recursive Git tree'sinde `sources/external_sources/` altında 37 dosya vardır.
+- Eksik üç kayıt, manifestte açıkça `PENDING` olarak işaretlenmiş `SiriusAIHaber-7f1fc0e1250c57fc.zip`, `SiriusAIHaber-d6e381a110d267a0.zip` ve `SiriusAIHaber-dcfdaa78bc7e95ae.zip` dosyalarıdır. Her biri 58.961.468 byte olarak kayıtlıdır ve aynı SHA-256 değerini taşır; ancak GitHub ağacında bulunmadıkları için mevcut ikili dosyalar olarak sayılamazlar.
+- Önceki dış kaynak listesi bölümündeki 40 toplamı manifest toplamıdır; o bölümün madde listesi tüm 40 kaydı tek tek sıralayan eksiksiz bir envanter değildir. Ayrıntılı ve esas alınacak envanter `sources/EXTERNAL_SOURCES.md` dosyasıdır.
+- ChatGPT kaynak indeksinde 20.05.2026 ekran görüntüsü için dışa aktarım pointer boyutu (1.069.308 byte) ile Library'de bulunan ikili dosya boyutu (184.523 byte) farklı kaydedilmiştir. Dört 07.05.2026 görsel pointer'ı çözümlenememiştir. Bu kayıtlar kanıt boşluğu olarak korunur; görseller yeniden oluşturulmuş veya birebir eşleşmiş sayılmaz.
