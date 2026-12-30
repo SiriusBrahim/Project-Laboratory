@@ -213,7 +213,7 @@ Beş kaydın hiçbiri mevcut Yazarlık/Uygulama proje klasörlerine alınmadı. 
 
 Dışa aktarım JSON'undan 10 sohbetin mesaj içerikleri incelendi; kalıcı Yazarlık/Uygulama projesi niteliği saptanmadı:
 - Gezegen X'nin varlığı belirsiz. — 2024-06-25: tek soruluk astronomi bilgisi.
-- Matrix Simülasyonu İpuçları — 2024-06-30: genel düşünsel soru.
+- Matrix Simülasyonu İpuçları — 2024-06-30: kullanıcı talebiyle Ayna Hikâyesi'ne tematik çapraz kaynak; hikâye kanonu değildir.
 - Film Türü Önerileri — 2024-07-26: kişisel film önerisi alışverişi.
 - Trend Videolarını Bulma — 2024-08-16: genel trend keşif yöntemleri.
 - Dyson Küresi Nedir — 2024-09-09: bilimsel açıklama ve tek seferlik görselleştirme talepleri.
