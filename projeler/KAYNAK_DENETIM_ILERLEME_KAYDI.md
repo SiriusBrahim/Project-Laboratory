@@ -526,3 +526,25 @@ GitHub `archive_v2` dalının recursive Git tree kaydı doğrudan sayıldı. REA
 - Merkezi ChatGPT proje envanterindeki 59 sayısı, eski ad/alias kayıtlarını ayrı proje gibi saydığı için yanlıştı; 58 benzersiz kök olarak düzeltildi.
 - Envanterdeki eski `Uygulama/fiziksel-tetris` yolu, kanonik `Fiziksel/soma-pentomino-bulmacasi` yoluna yönlendirildi.
 - Bu işlem proje klasörü açmadı/silmedi; yalnızca sayım ve eski yol referansını düzeltti.
+
+
+### 2026-12-30 — Aşama 4 başlangıcı: proje içerik, ek dosya ve teknik kanıt bütünlüğü
+
+ChatGPT dışa aktarımının 173 sohbetlik sınıflandırması tamamlandığından, aynı sohbetleri yeniden taramak yerine proje klasörlerinin kendi içerik bütünlüğüne geçildi.
+
+**Başlangıç yapısal ölçümü (archive_v2 recursive Git tree):**
+- Uygulama: 33 proje kökü.
+- Yazarlık: 21 proje kökü.
+- Fiziksel: 4 proje kökü.
+- Toplam: 58 proje kökü.
+- Standart belge seti (README, PROJECT_HISTORY, CURRENT_STATUS, DECISIONS, NEXT_STEPS, TIMELINE_VE_KARARLAR, sources/DETAILED_SOURCE_SYNTHESIS): 58/58 tam.
+- Bu ölçüm yalnızca dosyaların varlığını doğrular; içerik doğruluğu, kaynak eklerinin byte düzeyinde mevcudiyeti, uygulama/build veya teknik davranış doğrulaması değildir.
+
+**İlk örnek proje incelemesi — PDF–EPUB Dönüştürücü:**
+- README, CURRENT_STATUS, DECISIONS, NEXT_STEPS ve DETAILED_SOURCE_SYNTHESIS belgeleri birbiriyle karşılaştırıldı.
+- Kaynak sentezinde ChatGPT eki olarak iki sürüm app.py (40.540 ve 17.608 byte), kitaptest.pdf (283.360 byte; iki kayıtta), deneme1.epub (5.379 byte) listeleniyor.
+- Bu dosyaların GitHub proje klasöründe veya sources/external_sources/ altında bulunduğuna dair dosya kaydı yok; external_sources için belgelenen dış kaynak dosya sayısı 0. Ek metadata'sı, gerçek dosya baytlarının erişilebilir olduğunu veya kodun çalıştığını kanıtlamaz.
+- Bu nedenle OCR satır başı hatası, EPUB üretim kalitesi, kapak aktarımı, epub_builder.py taslağı ve çoklu PDF metadata davranışı kod üzerinde yeniden test edilemedi. Bunlar kullanıcı bildirimi, konuşma kararı veya açık soru olarak tutulmalı; tamamlanmış özellik sayılmamalı.
+- İlk incelemede proje belgelerinde doğrudan çelişki bulunmadı; ancak dosya eki erişilebilirliği ve uygulama davranışı doğrulaması açık kaldı. Henüz proje belgesi değiştirilmedi.
+
+**Aşama 4 çalışma kuralı:** Projeler beşli gruplar hâlinde incelenecek. Her projede (1) standart belgelerin içerik tutarlılığı, (2) kaynak indeksleri ve kaynak sentezi, (3) ek dosya/provenans varlığı, (4) teknik iddiaların kanıt seviyesi, (5) çapraz proje bağlantıları kontrol edilecek. Yalnızca kanıtla desteklenen düzeltmeler uygulanacak; eksik ikili dosyalar veya çalıştırma kanıtı uydurulmayacak. Başarılı her grup sonrasında ilerleme ve denetim belgeleri güncellenecek; başarısız/açık işler tamamlandı olarak işaretlenmeyecek.
