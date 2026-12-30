@@ -505,7 +505,7 @@ Ham dışa aktarımın son yedi kronolojik kaydı, başlık/UUID/mesaj sayılar�
 | KPSS Promptu Hazırlama (3) | `6b254616-0fd8-83ed-8617-177d3ad2ea18` | 52 (17 kullanıcı, 35 asistan) | Aynı kaldırılmış KPSS tercih analizi çalışmasının devamı; proje klasörüne geri alınmadı. |
 | Akışı Bozan Cümle | `6b26dc18-015c-83ed-b0c8-1dca333c169e` | 25 (11 kullanıcı, 14 asistan) | Bilgi değerlendirmesi/soru planı ve kişisel başarı takip tablosu üzerine tekil danışmanlık. KPSS tercih otomasyonundan ayrı; bağımsız ürün/proje kararı bulunmadığından proje dışı. |
 | Esprili Cevap Yazma | `6b27ba25-00e4-83eb-8ef7-852f647a2ca9` | 30 (13 kullanıcı, 17 asistan) | Kişisel sohbet için esprili ve hafif flörtöz mesaj taslakları; proje değil. |
-| Dalları Birleştirme | `6b2934cd-f50c-83ed-bbea-28b850c74138` | 9 (2 kullanıcı, 7 asistan) | Cinethos deposundaki dalların incelenmesi ve güvenli aktarım/silme adaylarının belirlenmesi. Mevcut **CineTrack / Cinethos** projesinin doğrudan kaynak sohbeti; kaynak indeksine eklendi. Sohbetin son yanıtı kesildiği için yalnızca görülebilen aktarım ve bekletme kararları kaydedildi; dal silme işlemi yapılmış gibi gösterilmedi. |
+| Dalları Birleştirme | `6b2934cd-f50c-83ed-bbea-28b850c74138` | 9 (2 kullanıcı, 7 asistan) | Cinethos deposundaki dalların incelenmesi ve güvenli aktarım/silme adaylarının belirlenmesi. Mevcut **CineTrack / Cinethos** projesinin doğrudan kaynak sohbeti; ilgili kaynak indeksinde zaten kayıtlı olduğundan mükerrer satır eklenmedi. Sohbetin son yanıtı kesildiği için yalnızca görülebilen aktarım ve bekletme kararları kaydedildi; dal silme işlemi yapılmış gibi gösterilmedi. |
 | Otomasyonları Hatırlama | `6b298c02-3c00-83eb-a975-b456cc00063a` | 23 (5 kullanıcı, 18 asistan) | Gemini Project Review / Writing Review otomasyonlarının hatırlanması ve ChatGPT Projelerindeki sohbetlerin merkezi GitHub arşiviyle eşleştirilmesi üzerine çapraz bağlam. Yeni bir ürün projesi değildir; otomasyonların teknik durumu bu sohbetin asistan hatırlatmasına dayanarak kesinleştirilmedi. Merkezi arşiv manifestinde ve Cinethos indeksinin çapraz bağlam bölümünde gösterildi. |
 
 #### Grup değerlendirmesi
@@ -513,6 +513,6 @@ Ham dışa aktarımın son yedi kronolojik kaydı, başlık/UUID/mesaj sayılar�
 - Yedi sohbetin toplamı **250 mesajdır** (85 kullanıcı, 165 asistan).
 - Üç KPSS sohbeti, kullanıcının 2026-12-24 tarihli kaldırma kararı nedeniyle proje klasörlerine/aktif envantere geri alınmadı.
 - “Akışı Bozan Cümle” ve “Esprili Cevap Yazma” proje dışı bırakıldı.
-- “Dalları Birleştirme” mevcut Cinethos projesine doğrudan kaynak olarak eklendi.
+- “Dalları Birleştirme” mevcut Cinethos projesinin doğrudan kaynağı olarak doğrulandı; ilgili indeks kaydı zaten bulunduğundan tekrar eklenmedi.
 - “Otomasyonları Hatırlama” merkezi arşiv ve otomasyon iş akışı çapraz bağlamıdır; yeni proje kökü açılmadı.
 - Bu grupla 173 sohbetlik dışa aktarımın tamamı kronolojik olarak incelendi. Ham JSON/ZIP/transkript GitHub'a yüklenmedi.
