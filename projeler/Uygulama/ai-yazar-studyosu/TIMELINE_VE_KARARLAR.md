@@ -6,7 +6,7 @@ guncelleme_tarihi: "2026-12-24"
 
 # ai-yazar-studyosu - Birleşik Zaman Çizelgesi ve Karar Takibi
 
-Bu dosya yalnızca `ham_sohbetler/` altındaki Gemini ve ChatGPT ham sohbet metinlerinden ve bağlantılı eşleme kanıtlarından üretilmiştir.
+Bu dosya Gemini/ChatGPT kaynak arşivindeki sohbetlerden ve eşleme kanıtlarından üretilmiştir. Ham transkriptler GitHub proje klasörüne kopyalanmamıştır.
 
 ## 1. Birleşik İlerleme Zaman Çizelgesi
 
