@@ -9,14 +9,6 @@ on:
       - 'scripts/gemini_writing_review.py'
       - 'GEMINI.md'
       - '.github/workflows/automation-health-check.yml'
-  push:
-    branches:
-      - test/gemini-writing-review-single-request
-    paths:
-      - '.github/workflows/gemini-writing-review.yml'
-      - 'scripts/gemini_writing_review.py'
-      - 'GEMINI.md'
-      - '.github/workflows/automation-health-check.yml'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -150,10 +142,7 @@ jobs:
               needs_review=true
               if (( priority > 2 )); then priority=2; fi
             fi
-            if [[ "${{ github.event_name }}" == "push" && "$GITHUB_REF_NAME" == "test/gemini-writing-review-single-request" ]]; then
-              needs_review=true
-              if (( priority > 2 )); then priority=2; fi
-            fi
+
 
             if [[ "$needs_review" == "true" ]]; then
               if [[ "$priority" -lt "$selected_priority" ]] || { [[ "$priority" -eq "$selected_priority" ]] && [[ "$last_reviewed_at" < "$selected_oldest" ]]; }; then
