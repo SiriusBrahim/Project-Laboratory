@@ -149,3 +149,8 @@ Bu turda kanıtlanmış belge düzeltmeleri Testmatik ve PDF→EPUB sentezinde y
 - 23.10.2026 tarihli ChatGPT **Uygulama Planı** sohbeti (`6adbcbee-3564-83ed-b981-e7223a50cb79`, 8 mesaj / 2 kullanıcı + 6 asistan) yaklaşık 1.000 PDF metin parçasının teknik ve anlamsal kimliğini oluşturma fikrinin doğrudan kaynağıdır.
 - Aynı sohbetteki CineTrack ilişki keşfi uyarlama talebi ayrı ürün bağlamıdır; PDF motoruna aktarılmamıştır.
 - 30.12.2026 tarihinde kullanıcı, projeyi AI/LLM'siz genel amaçlı belge işleme ve bilgi keşfi motoru olarak bağımsız sürdürmeyi onayladı. İlk sohbetteki LLM/embedding önerileri tarihsel asistan önerileri olarak kalır; güncel mimari kararı değildir.
+
+
+## 30.12.2026 — AI Yazar Stüdyosu kaynak indeksi düzeltmesi
+- 2026-03-01 — ChatGPT **Profesyonel Versiyon Mimari** — `69a4a820-70b4-832f-8e31-6653275358eb` — 14 mesaj. Bu doğrudan proje kaynağı zaman çizelgesinde bulunmasına rağmen ChatGPT kaynak indeksinde eksikti; indekse eklendi.
+- ChatGPT doğrudan kaynakları 7 sohbet / 261 mesajdır. Önceki birleşik referanstaki 260 mesaj ve 528 toplam, ChatGPT tarafında bir mesaj eksik sayılmıştır; Gemini tarafı 17 sohbet / 268 mesaj olarak referans belgesinden korunmuştur. Güncel birleşik toplam 24 sohbet / 529 mesajdır.
