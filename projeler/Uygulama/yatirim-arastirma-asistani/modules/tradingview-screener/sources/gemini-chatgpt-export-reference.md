@@ -9,7 +9,7 @@
 
 ## Kaynak konumu normalizasyonu
 
-Kaynak ZIP'in eski sınıflandırmasında bu iki ham sohbet `projeler/Uygulama/yatirim-arastirma-asistani/ham_sohbetler/` içinde `birlesik_tradingview-bot__` önekiyle bulunuyordu. Sınıflandırma/ownership denetiminden sonra canonical raw-source location `projeler/Uygulama/tradingview-bot/ham_sohbetler/` olarak düzeltildi. Aynı ChatGPT dosyasının `eslesmemis_7_sohbet/` altındaki byte-for-byte kopyası tekil kaynak sayımına dahil edilmez.
+Kaynak ZIP'in eski sınıflandırmasında bu iki ham sohbet `projeler/Uygulama/yatirim-arastirma-asistani/ham_sohbetler/` içinde `birlesik_tradingview-bot__` önekiyle bulunuyordu. Ownership denetimi, sohbetlerin TradingView screener modülüne ait olduğunu doğruladı. ZIP içindeki tarihsel kanonik kaynak yolu `projeler/Uygulama/tradingview-bot/ham_sohbetler/` olarak kaydedilmişti; bu ham transkript yolu güncel GitHub modül klasöründe bulunmaz ve dosyalar GitHub'a kopyalanmamıştır. Aynı ChatGPT dosyasının `eslesmemis_7_sohbet/` altındaki byte-for-byte kopyası tekil kaynak sayımına dahil edilmez.
 
 ## Kapsam
 
