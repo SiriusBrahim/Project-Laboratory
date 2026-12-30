@@ -2,8 +2,9 @@
 
 ## Kaynak kapsamı
 
-- Bu sentezin kaynağı: 25 ham sohbet dosyası (Gemini 19, ChatGPT 6; toplam 536 mesaj).
-- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
+- Kaynak kümesi toplam 25 sohbet / 536 mesajdır: Gemini 19 / 284; ChatGPT 6 / 252.
+- ChatGPT kaynak indeksinde 5 doğrudan proje sohbeti (248 mesaj) ve 1 çapraz bağlam sohbeti (4 mesaj) ayrılmıştır. Doğrudan proje toplamı 24 sohbet / 532 mesajdır.
+- Ham transkriptler GitHub proje klasörüne kopyalanmamıştır; kaynak adları ve kimlikleri indeks/referans belgelerinde korunur.
 
 ## Kaynaklanan kullanıcı taleplerinden örnekler
 
