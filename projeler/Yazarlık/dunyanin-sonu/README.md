@@ -2,11 +2,11 @@
 
 - Kategori: Yazarlik
 - Depo durumu: Mevcut
-- Ham sohbet sayısı: 1
+- Doğrudan dışa aktarım kaynağı: **2 sohbet / 25 mesaj** (Gemini 1 / 4; ChatGPT 1 / 21).
 
 ## Kapsam
 
-Bu klasör, Gemini sohbet geçmişinde Dinozor-UFO Romanı bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
+Bu klasör, Dinozor-UFO romanı hattına ait 2026-02-23 Gemini ve 2026-03-02 ChatGPT kaynaklarını içerir. Ayrıca 2026-12-22 tarihli ayrı bir kaynak sohbet arşivi, kıyamet temalı sinematik video çalışmasını belgeler. Eski roman hattı ile video çalışmasının aynı eser olup olmadığı kesinleşmediğinden iki hat birleştirilmiş sayılmaz.
 
 ## Sonuçların kapsam sınırı
 
