@@ -23,5 +23,8 @@
 ## Kaynak ilkesi
 Her proje klasöründeki README ve kaynak referansları proje kapsamını, tarihleri, kararları ve kanıt sınırlarını ayırır. Ham sohbet transkriptleri ve özel dışa aktarım dosyaları GitHub'a yüklenmez. Kaynak referansı, tam transkript yerine geçmez.
 
+## Bekleyen ek dosyalar
+- [Açık ek ve kaynak dosyaları envanteri](PENDING_ASSETS_REGISTER.md) — binary'si erişilemeyen ekler, çözümlenmemiş görsel pointer'ları ve eksik teknik belgeler.
+
 ## Proje ayrıştırma ilkesi
 Aynı kaynak sohbetinde birden fazla bağımsız kullanıcı hedefi bulunuyorsa, yalnızca ortak klasöre yerleştirilmiş olmaları onları aynı ürün yapmaz. Farklı ürün hedefleri ayrı projelere ayrılır; ilişkili iş akışları çapraz bağlantıyla gösterilir.

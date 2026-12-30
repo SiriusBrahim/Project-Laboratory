@@ -897,3 +897,12 @@ Bu işlem yalnızca kategori değişikliğidir; kaynak sohbet sayıları, proje 
 | Sonsuz Merdiven / 13 Bulut | README'de dış kaynak sayısı 0; kaynak sohbet metinleri harici ek değildir. | 0 doğrulanmış harici dosya manifesti eklendi. |
 
 **Grup sonucu:** İkinci sekiz eksik kök de manifestlendi. Sirius Atlantis'te arşivde bulunmadığı açıkça kaydedilmiş ek dosya yalnızca çözümlenmemiş referans olarak tutuldu. Bu güncelleme proje/kanon veya yayın durumunu değiştirmez.
+
+
+### 2026-12-31 — Merkezi bekleyen ek ve kaynak dosyaları envanteri
+
+- GitHub recursive tree ve mevcut proje kaynak belgeleri karşılaştırılarak bilinen açık ek/provenans sorunları tek bir `projeler/PENDING_ASSETS_REGISTER.md` kaydında toplandı.
+- Dokuz proje başlığı ayrı statülerle listelendi: PDF→EPUB (5 attachment metadata kaydı), At Yarışı Analiz (2 DB + 1 CSV metadata kaydı), Dilekçe Stüdyosu AI (kaynakta anılan HTML), Antik Bilgi Ağı (kimliği belirsiz ek), Sirius Atlantis (bulunamayan AI yanıt ekleri), Doğal Kafe (7 sohbet görsel pointer'ı + 1 Library render), Gölge Han (4 görsel pointer'ı), Kromatik Sudoku (script2.py'nin beklediği tam girdi yolu eksik), Yatırım Araştırma (ZIP'te bulunmayan altı sayfalık teknik makale).
+- Doğrulanmış/ayrı dosyalar da karışıklığı önlemek için kayda eklendi: Gölge Han'ın 5 PDF/EPUB dosyası tree'de mevcut; Kromatik Sudoku manifestindeki 7 kaynak dosyası mevcut; Yatırım Araştırma manifestindeki 7 dış dosya mevcut. Kromatik Sudoku'daki mevcut `numarali_piramit_acinimi...` dosyasının scriptin aradığı `sources/piramit_acinimi.png` girdisi olduğuna dair test yapılmadı.
+- Merkezi envanter, 58 proje için her attachment'ın baştan sona eksiksiz tarandığı iddiası değildir. Binary içeriği yoksa hash veya teknik doğrulama üretilmedi.
+- Ana `projeler/README.md` içine kayıt bağlantısı eklendi.

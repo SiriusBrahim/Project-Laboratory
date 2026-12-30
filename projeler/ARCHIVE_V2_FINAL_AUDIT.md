@@ -459,3 +459,20 @@ Sirius Enterprise Nexus, Spotify Playlist Scraper, AI Whispers, Ayna Hikâyesi, 
 Yedi manifest 0 doğrulanmış harici binary/doküman kaydı içerir. Sirius Atlantis manifesti, kaynak README'de anılan ancak arşivde bulunmayan ek yanıt dosyalarını çözümlenmemiş referans olarak ayırır; dosya kimliği, adı, boyutu veya içeriği uydurulmamıştır.
 
 **Sonuç:** İkinci sekiz manifest oluşturuldu. Bunlar harici dosya varlığı, eser tamamlanması, yayın veya teknik çalışma kanıtı değildir.
+
+
+## 40. 31.12.2026 — Merkezi bekleyen ek ve kaynak dosyaları envanteri
+
+`projeler/PENDING_ASSETS_REGISTER.md` oluşturuldu ve ana proje indeksi üzerinden bağlandı. Dokuz proje başlığı altında bilinen ek/doküman eksikleri ayrı kanıt statülerine göre toplandı:
+
+1. PDF → EPUB Dönüştürücü — 5 attachment metadata kaydı; binary yok.
+2. At Yarışı Analiz Programı — 2 DB + 1 CSV metadata kaydı; binary yok.
+3. Dilekçe Stüdyosu AI — kaynakta anılan HTML prototipi; dosya kimliği/binary yok.
+4. Antik Bilgi Ağı — kimliği belirsiz ek referansı.
+5. Sirius Atlantis / Sirius Antika — arşivde bulunamayan AI yanıt ekleri.
+6. Doğal Kafe — 7 sohbet görsel pointer'ı (3 materialize edilmiş fakat GitHub'a yüklenmemiş, 4 çözümlenememiş) ve ayrı 1 Library render.
+7. Gölge Han — 4 çözümlenemeyen görsel pointer'ı; 5 PDF/EPUB binary'si GitHub tree'de mevcut.
+8. Kromatik Sudoku — `script2.py` `sources/piramit_acinimi.png` arıyor; bu tam yol yok, benzer isimli görsel `external_sources/` altında mevcut; çalışma testi yapılmadı.
+9. Yatırım Araştırma — altı sayfalık teknik makale kaynak ZIP'te bulunmuyor; manifestteki diğer 7 dosya GitHub tree'de mevcut.
+
+**Sonuç:** Merkezi bekleyen varlık kaydı oluşturuldu, ana indekse bağlandı ve bu denetim günlüğüne işlendi. Eksik binary/doküman dosyaları üretilmedi; erişilemeyen dosyalar için hash veya uygulama testi yapılmadı. Bu envanter bilinen açık kayıtları toplar, bütün 58 projedeki her attachment'ın yeniden tarandığı anlamına gelmez.
