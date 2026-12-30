@@ -1,27 +1,36 @@
-# Kötü Karakter Tasarımı — Kaynak Sentezi
+# Kötü Karakter Tasarımı — Ayrıntılı Kaynak Sentezi
 
 ## Kaynak kapsamı
 
-- Ham kaynaklar: 1 sohbet / 2 mesaj (Gemini 0, ChatGPT 1).
-- Her ham sohbet dosyası olduğu gibi `ham_sohbetler/` altında saklanır.
+- Doğrudan kaynak: **1 ChatGPT sohbeti / 2 mesaj**.
+- Tarih: 2025-02-28.
+- Başlık: “Kötü Karakter Tasarımı”.
+- Kaynak dosya adı: `chatgpt_2025-02-28_kotu-karakter-tasar-m.md`.
+- Gemini kaynağı yoktur.
+- Ham sohbet transkripti bu GitHub proje klasöründe bulunmamaktadır. Dosya adı ve kaynak kimliği/konumu dışa aktarım kaynak referansında tutulur; `ham_sohbetler/` altında yerel transkript bulunduğu varsayılmamalıdır.
 
-## Kaynak listesi ve kapsam
+## Kullanıcı tarafından doğrulanan kapsam
 
-- 2025-02-28 [ChatGPT] `chatgpt_2025-02-28_kotu-karakter-tasar-m.md` — 2 mesaj — Kendine özgü bir kötü karakter yaratma fikri soruldu; tür, evren ve arka plan belirtilmedi.
+Kullanıcı, kendine özgü bir kötü karakter tasarlama fikrini sormuştur. Sohbetin bu kısa kaydında aşağıdakiler belirlenmemiştir:
 
-## Sınırlar
+- Karakterin yer alacağı tür veya hikâye evreni.
+- Karakterin geçmişi, motivasyonu ve hedefi.
+- Karakterin görünüşü, kişiliği veya yöntemleri.
+- Karakterin başka bir roman/oyun/projeyle ilişkisi.
+- Bir karakter dosyası, sahne, olay örgüsü veya tamamlanmış eser.
 
-Bu sentez sohbet başlıkları ve ilk kullanıcı taleplerinden çıkarılmıştır. Sohbetlerdeki ekler dışa aktarımda yoksa ek içeriği hakkında çıkarım yapılmamıştır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+## Asistan katkısı ve kanon sınırı
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+Sohbet yalnızca iki mesajdan oluştuğu için asistanın yanıtında bulunabilecek geliştirme fikirleri kullanıcı tarafından benimsenmiş kararlar olarak kabul edilmemelidir. Projenin arşivde ayrı klasör olarak bulunması, henüz tanımlanmamış bir karakterin veya eserin varlığını kanıtlamaz.
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Kaynak ve ek dosya durumu
 
-## Güncel Harici Kaynak Durumu
+- Kaynak indeksi: `chatgpt-export-source-index.md`.
+- Birleşik kaynak referansı: `gemini-chatgpt-export-reference.md`.
+- Harici dosya/asset kaydı: `EXTERNAL_SOURCES.md`.
+- Bu proje için doğrulanmış harici dosya sayısı: **0**.
+- GitHub proje ağacında ham sohbet transkripti veya karakter eki bulunmamaktadır.
 
-- Doğrulanmış harici kaynak sayısı: 0.
-- Dosya listesi ve SHA-256 değerleri: `EXTERNAL_SOURCES.md`.
-- Bu kaynaklar sadece ham sohbet bağlamıyla eşleşen veya dosya adıyla doğrulanabilir örnekler olarak eklenmiştir.
+## Açık sorular
+
+Karakterin türü, evreni, motivasyonu ve bağımsız bir eser kapsamında geliştirilip geliştirilmeyeceği kullanıcı kararı bekler. Bu sorular yanıtlanmadan yeni kanon veya proje kapsamı üretilmemelidir.
