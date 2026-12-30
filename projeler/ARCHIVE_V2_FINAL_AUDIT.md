@@ -313,3 +313,16 @@ Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç t
 | Mobil Lades | Gemini 1/5 + ChatGPT 1/4 = 2 sohbet/9 mesaj. | README, ilk iki Gemini turunun Lades'e, sonraki üç turun Kelime Labirenti'ne ait olduğunu açıkça belirtecek şekilde düzeltildi. |
 
 **Altıncı beşli sonucu:** Kromatik Sudoku'da üç, Mobil Lades'te bir belge güncellendi. Eksik script girdisi tamamlandı sayılmadı; hiçbir uygulama veya script bu turda çalıştırılmadı.
+
+
+## 28. 31.12.2026 — Aşama 4 yedinci beşli kaynak ve proje sınırı denetimi
+
+| Proje | Kontrol sonucu | Düzeltme / karar |
+|---|---|---|
+| Onayla Beni / ApproveMe | 1 Gemini + 1 ChatGPT; ChatGPT 12 mesaj kaydı / 13 mapping düğümü. | Kişiselleştirilmiş onay fikri ve mikro-ödeme hedefi korunur; yürüyüş ödülü ayrı Adım Ödüllü Uygulama'dır. Kod/ödeme/test kanıtı yok. |
+| Telefon Karşılaştırma | 1 Gemini sohbeti; benzer özellikli daha ucuz telefon alternatifleri fikri. | Celebrity Score'dan ayrı tutulur; veri kaynağı, fiyat ve algoritma kararı yok. |
+| Testmatik | 1 ChatGPT sohbeti / 6 mesaj. | Soru-sınav.txt asistanın örnek planıdır, kullanıcı kararı değildir. KPSS/LGS yalnızca sınav kategorisi örnekleridir; eski KPSS Tercih Analizi projesiyle birleştirilmez. |
+| Triangle / Üçgen Oyunu | 1 ChatGPT sohbeti / 8 mesaj. | İlk koordinat hatası sentezde açıklanmış; 32 birim uzaklık ve iç normal yönü kullanıcı teyidi bekler. |
+| Vortex Drift: 313 | 2 Gemini + 2 ChatGPT = 4 sohbet/24 mesaj; 5 manifest kaydı ve 5 dosya. | AKK kaydı Antarktika Keşif Karakolu'na taşınmıştır; eski snapshot aktif kaynak sayımına dahil değildir. |
+
+**Yedinci beşli sonucu:** Beş proje kaynak ve kapsam açısından tutarlı bulundu. Önceki grupta yapılan Kromatik Sudoku/Mobil Lades düzeltmeleri tekrar kontrol edildi; Vortex Drift 5/5 dosya eşleşmesi doğrulandı. Kod, build, ödeme veya canlı servis testi yapılmadı.
