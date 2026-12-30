@@ -1,0 +1,11 @@
+{
+  "provider": "gemini",
+  "project_slug": "ritim-ziplayan-top",
+  "last_reviewed_commit": "5b00613d44d9f0fe59118d7b7556e8a1b8490fcf",
+  "source_readme_sha256": "8dad6f2ff85160c646218289021f177cc6a8c44b4a08073b464b59a1561e6711",
+  "last_reviewed_at": "2026-12-22T13:37:14Z",
+  "last_successful_run": "2026-12-22T13:37:14Z",
+  "last_run_id": "51071213523",
+  "last_run_attempt": "1",
+  "last_status": "success"
+}

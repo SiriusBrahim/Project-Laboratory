@@ -1,0 +1,11 @@
+{
+  "provider": "gemini",
+  "project_slug": "etkilesimli-web-uygulama-mimarisi",
+  "last_reviewed_commit": "d7a919df7389d7c3bc7ae3468c91274445b95742",
+  "source_readme_sha256": "8949de700c7253aea17187c2641f5a451aaca2e2bd0a30de5ca4adc411fbd8dd",
+  "last_reviewed_at": "2026-12-16T00:01:26Z",
+  "last_successful_run": "2026-12-16T00:01:26Z",
+  "last_run_id": "49679291074",
+  "last_run_attempt": "1",
+  "last_status": "success"
+}

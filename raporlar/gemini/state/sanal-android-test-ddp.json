@@ -1,0 +1,11 @@
+{
+  "provider": "gemini",
+  "project_slug": "sanal-android-test-ddp",
+  "last_reviewed_commit": "5b00613d44d9f0fe59118d7b7556e8a1b8490fcf",
+  "source_readme_sha256": "a5fa458dd818932dd0783720910f4eeb7b2183cb9193ec35f12e200f3706757c",
+  "last_reviewed_at": "2026-12-23T13:14:02Z",
+  "last_successful_run": "2026-12-23T13:14:02Z",
+  "last_run_id": "51340873026",
+  "last_run_attempt": "1",
+  "last_status": "success"
+}

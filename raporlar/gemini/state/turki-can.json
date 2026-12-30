@@ -1,0 +1,11 @@
+{
+  "provider": "gemini",
+  "project_slug": "turki-can",
+  "last_reviewed_commit": "5b00613d44d9f0fe59118d7b7556e8a1b8490fcf",
+  "source_readme_sha256": "83864044342df70141da1655b7e8fd7df24c2e3beeab30e12d58c25dd3b6ef43",
+  "last_reviewed_at": "2026-12-30T13:47:46Z",
+  "last_successful_run": "2026-12-30T13:47:46Z",
+  "last_run_id": "52762788660",
+  "last_run_attempt": "1",
+  "last_status": "success"
+}
