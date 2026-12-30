@@ -389,7 +389,7 @@ def main() -> int:
             })
             tmp_state = state_path.with_suffix(".json.tmp")
             state_path.parent.mkdir(parents=True, exist_ok=True)
-            tmp_state.write_text(json.dumps(old_state, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+            tmp_state.write_text(json.dumps(old_state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             tmp_state.replace(state_path)
         write_run_record(root, record, args.dry_run)
         print("Gemini incelemesi başarısız: " + status, file=sys.stderr)
