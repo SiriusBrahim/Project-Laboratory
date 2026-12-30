@@ -6,7 +6,7 @@
 
 ## Kaynak sınırı
 
-Notlar `ham_sohbetler/` altındaki iki ham Markdown kaydından çıkarılmıştır. Bu kayıtlar konsept ve öneri düzeyindedir; çalışan oyun, seçilmiş platform, final oyun türü veya kimya doğruluğu doğrulanmamıştır. Gerçek maddelerin üretimine ilişkin talimatlar oyun tasarımı gereksinimi olarak yorumlanmamalıdır.
+Notlar kaynak ZIP'teki bir Gemini ve bir ChatGPT sohbetinden çıkarılmıştır; ham transkriptler GitHub proje klasörüne kopyalanmamıştır. Bu kayıtlar konsept ve öneri düzeyindedir; çalışan oyun, seçilmiş platform, final oyun türü veya kimya doğruluğu doğrulanmamıştır. Gerçek maddelerin üretimine ilişkin talimatlar oyun tasarımı gereksinimi olarak yorumlanmamalıdır.
 
 ## Belgeler
 
