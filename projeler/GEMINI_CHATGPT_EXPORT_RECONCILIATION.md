@@ -154,3 +154,11 @@ Bu turda kanıtlanmış belge düzeltmeleri Testmatik ve PDF→EPUB sentezinde y
 ## 30.12.2026 — AI Yazar Stüdyosu kaynak indeksi düzeltmesi
 - 2026-03-01 — ChatGPT **Profesyonel Versiyon Mimari** — `69a4a820-70b4-832f-8e31-6653275358eb` — 14 mesaj. Bu doğrudan proje kaynağı zaman çizelgesinde bulunmasına rağmen ChatGPT kaynak indeksinde eksikti; indekse eklendi.
 - ChatGPT doğrudan kaynakları 7 sohbet / 261 mesajdır. Önceki birleşik referanstaki 260 mesaj ve 528 toplam, ChatGPT tarafında bir mesaj eksik sayılmıştır; Gemini tarafı 17 sohbet / 268 mesaj olarak referans belgesinden korunmuştur. Güncel birleşik toplam 24 sohbet / 529 mesajdır.
+
+
+## 30.12.2026 — Son Kitap / Kitap Parçaları Arşivi kaynak sınırı düzeltmesi
+
+- 2026-10-23 Gemini `2026-10-23_metin-metnin-teknik.md` (2 mesaj) ve aynı günkü ChatGPT `Uygulama Planı` (ID `6adbcbee-3564-83ed-b981-e7223a50cb79`, 8 mesaj) **Kitap Parçaları Arşivi / PDF Bilgi Motoru** projesinin doğrudan kaynaklarıdır; toplam 2 sohbet / 10 mesaj.
+- Bu iki 2026-10-23 kaydı daha önce Son Kitap kaynak geçmişinde görünüyordu; Son Kitap'tan çıkarılarak PDF bilgi motoruna eşlendi.
+- Son Kitap'ın doğrudan kaynağı yalnızca 2026-02-12 ChatGPT `Distopik Kitap Arşivi` sohbetidir (ID `698db6ea-fd74-8332-84a9-98a7498a36a7`, 4 mesaj).
+- 2025-12/2026-01 tarihli üç Gemini kaydı Sarı Romanı / Google Books yayınlama projesinde kalır; Son Kitap'a dahil değildir.
