@@ -183,3 +183,16 @@ Kelime Labirenti için yedi standart belge oluşturuldu. Kaynak segmenti, orijin
 - İlk incelemede mevcut proje belgelerinde kanıt sınırı bakımından doğrudan çelişki bulunmadı; ikili eklerin erişilebilirliği ve uygulama testi açık kaldı. Hiçbir dosya silinmedi veya varsayımla tamamlandı işaretlenmedi.
 
 Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç tutarlılığı, kaynak indeksleri, ek dosya provenansı, teknik iddiaların kanıt seviyesi ve çapraz proje bağlantıları bakımından incelenecektir. Başarılı her grup sonrası ilerleme kaydı güncellenecektir.
+
+
+## 18. 30.12.2026 — Aşama 3 ikinci beşli çapraz kaynak doğrulaması
+
+| Proje | Kontrol sonucu | Düzeltme / karar |
+|---|---|---|
+| PDF→EPUB Dönüştürücü | Gemini 1 + ChatGPT 1; toplam 2 sohbet / 23 mesaj. ChatGPT kaydı 16 mesajdır; Gemini segmenti 7 mesajdır. | README, sentez, kaynak indeksi ve birleşik referans sayıları tutarlı; kod/EPUB ekleri yeniden çalıştırılarak test edilmedi. |
+| Dünyanın Sonu | 2026-02/03 dışa aktarımı 2 sohbet / 25 mesaj (Gemini 4, ChatGPT 21). 2026-12-22 tarihli sinematik video kaynak arşivi ayrı bir anlatı hattı. | Önceki sentezde PDF→EPUB projesine ait `Web Uygulaması Tavsiyeleri`, `app.py`, `kitaptest.pdf` ve `deneme1.epub` yanlış eşlenmişti; tamamen çıkarıldı. Proje geçmişi, timeline ve synthesis gerçek iki dışa aktarım kaynağına göre yeniden yazıldı. Roman hattı ile video hattı kullanıcı kararı olmadan birleştirilmiyor. |
+| Gece Yarısı ve Neon Işıkları | 1 ChatGPT sohbeti / 10 mesaj; Gemini kaynağı yok. | README, kaynak indeksi ve birleşik referans tutarlı; Suno/şarkı sözü denemeleriyle karıştırılmadı. |
+| Gölge Han: 313 | 11 doğrudan sohbet / 417 mesaj (Gemini 5, ChatGPT 6); 5 harici belge kaydı. | README, CURRENT_STATUS, timeline ve synthesis içinde GitHub'da bulunmayan `ham_sohbetler/` klasörüne yönelik yanıltıcı yerel yol ifadeleri kaldırıldı; kaynak ZIP referansı açıklandı. |
+| Yankı Odası | Kaynak kümesi 25 sohbet / 536 mesaj (Gemini 19/284, ChatGPT 6/252). ChatGPT tarafında 5 doğrudan sohbet /248 mesaj, 1 çapraz bağlam sohbeti /4 mesaj ayrıldı; doğrudan proje toplamı 24/532. | README, CURRENT_STATUS, PROJECT_HISTORY, synthesis, timeline ve kaynak referansı doğrudan/çapraz kaynak ayrımını gösterecek biçimde düzeltildi. |
+
+**İkinci beşli sonucu:** Dünyanın Sonu sentezindeki yanlış proje kaynağı çıkarıldı; Yankı Odası'nda çapraz sohbet doğrudan proje sayımından ayrıldı; Gölge Han'daki transkript yolu belirsizliği giderildi. PDF→EPUB ve Gece Yarısı için kaynak eşleşmesi doğrulandı. Hiçbir proje kökü, kaynak transkripti veya binary dosya silinmedi.
