@@ -37,7 +37,7 @@ Kaynaklar: `conversations-000.json` (100) ve `conversations-001.json` (73), topl
 - Sirius Atlantis / Sirius Antika — `Yazarlık/sirius-atlantis-antika`
 - Bir Günlüğüne İnsan Olsaydın? — `Yazarlık/bir-gunlugune-insan-olsaydin`
 - At Yarışı Analiz Programı — `Uygulama/at-yarisi-analiz`
-- AI Yazar Stüdyosu — `Uygulama/ai-yazar-studyosu`
+- AI Yazar Stüdyosu — `Uygulama/ai-yazar-studyosu` (24 doğrudan sohbet / 529 mesaj; Gemini 17/268, ChatGPT 7/261).
 - CineTrack / Cinethos — `Uygulama/cinethos`
 - Sirius AI Haber — `Uygulama/sirius-ai-haber`
 - Kromatik Sudoku — `Uygulama/kromatik-sudoku`
@@ -110,7 +110,7 @@ Kaynak önerileri kullanıcı kararlarından ayrıldı; repo/build/test kanıtı
 - Triangle / Üçgen Oyunu — Uygulama/triangle-oyunu (1 sohbet; koordinat geometrisi, 32 birim mesafe tanımı açık).
 - Pixelfang: Snake Maze — Uygulama/pixelfang-snake-maze (2 sohbet; 30 sayfalık teknik denetim PDF'i ve 2 tema görseli Library'de).
 - Gölge Han / 313 — Yazarlık/golge-han (6 doğrudan sohbet; 29 sayfalık GÖLGE HAN- 313.pdf snapshot).
-- Yankı Odası — Yazarlık/yanki-odasi (5 doğrudan sohbet + 1 çapraz editoryal sohbet).
+- Yankı Odası — Yazarlık/yanki-odasi (24 doğrudan sohbet kümesi / 532 mesaj; ayrıca 1 çapraz editoryal sohbet / 4 mesaj).
 - Son Kitap — Yazarlık/son-kitap (1 sohbet; 2087 distopya ilk taslağı).
 Library ikili dosyaları bu committe GitHub'a kopyalanmadı; kaynak indekslerinde kimlik ve kapsamları kaydedildi. Öneriler kullanıcı kararlarından ayrı tutuldu.
 
@@ -135,7 +135,7 @@ Bu grup için beş projeye DETAILED_SOURCE_SYNTHESIS.md eklendi. Çocuklarla Bar
 
 
 ## 2026-12-24 dokuzuncu grup — dört eksik yazarlık sentezi ve Vortex araç tasarımı
-- Dünyanın Sonu — Yazarlık/dunyanin-sonu (2026-03-02 ana sohbet indeksi; 2026-12-22 kaynak raporu; ses/görsel zamanlama kuralları).
+- Dünyanın Sonu — Yazarlık/dunyanin-sonu (2026-02/03 dışa aktarım: 2 sohbet / 25 mesaj; 2026-12-22 sinematik video kaynak raporu ayrı hat olarak korunur, aynı eser olduğu doğrulanmamıştır).
 - Gece Yarısı ve Neon Işıkları — Yazarlık/gece-yarisi-ve-neon-isiklari (2025-12-26; 1986 diskotek hikâyesi, ilk taslak ve karakter ilkeleri).
 - Şeytan'ın Laneti — Yazarlık/seytanin-laneti (2025-02-10; korku kitabı, balıklar, kedi, ölüm ilanı ve senaryo taslağı).
 - Sonsuz Merdiven — Yazarlık/sonsuz-merdiven (2026-03-20; kısa felsefi-psikolojik fikir).
