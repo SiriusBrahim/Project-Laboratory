@@ -1,17 +1,17 @@
-# Proje Geçmişi
+# Şeytanın Laneti — Proje Geçmişi
 
-2025-02-10’da korku kitabı çevresindeki olaylardan hikâye ve senaryo taslağı geliştirildi. 2026-10-17’de farklı görünen Şeytan imgesi için kısa cümle istendi; 2026-12-16’da hikâye taslağına genişletildi. Sohbetlerin aynı esere ait olduğuna dair kanıt yok. ChatGPT kaynakları: `chatgpt_2025-02-10_seytan-n-laneti-roman.md` (2025-02-10) ve `chatgpt_2026-10-17_seytan-n-gozyaslar-roman.md` (2026-10-17–2026-12-16). Gemini sohbeti yok. Ham transkriptler değiştirilmemiştir.
+## 2025-02-10 — İlk hikâye ve senaryo fikri
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+- ChatGPT sohbeti: **Şeytanın Laneti - Roman**
+- Conversation ID: `67a9e0b2-cbf8-8011-836f-fa8c3dd97cac`
+- Mesaj kaydı: 4.
+- Kullanıcı korku kitabı “Şeytan”ın denize atılması ve sonrasında ortaya çıkan tekinsiz olaylar üzerine hikâye istedi; ardından senaryo formatına uyarlanmasını talep etti.
+- Kullanıcı tarafından verilen çekirdek unsurlar: ıslatılmış kitap nüshası, tehdit yazısı, balıklar, siyah yavru kedi, yaşlı eski tiyatrocu kadın, sis ve bir ay sonrası tarihli ölüm ilanı.
 
-- Ham sohbet kaynakları: Gemini `0`, ChatGPT `2`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+## Proje sınırı
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+2026-10-17 tarihli **Şeytanın Gözyaşları - Roman** sohbeti ayrı bir fikir/eser olarak `Yazarlık/seytanin-gozyaslari` klasörüne eşlenmiştir. Bu sohbetin bu projeye ait olduğuna veya iki eserin birleştirilmesine dair kullanıcı kararı yoktur; dolayısıyla bu proje geçmişine doğrudan kaynak olarak dahil edilmez.
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+## Açık durum
+
+2025 sohbetindeki asistanın eklediği karakter adı, yaş ve final ayrıntılarının hangilerinin kabul edildiği belirtilmemiştir. Nihai metin/senaryo seçimi açık durumdadır.
