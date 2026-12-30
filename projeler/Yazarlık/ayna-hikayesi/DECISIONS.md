@@ -15,3 +15,8 @@
 - Kaynaklar: `sources/external_sources/` altında tutulur.
 - Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
 - Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+
+## Kaynak sayısı ile ilk gruplama arasındaki ayrım
+
+Kullanıcının ilk aşamada aynı yazarlık fikri altında topladığı dört çekirdek sohbet, daha sonra Matrix simülasyonu, Kur’an'daki yaratılış evreleri ve `Kurbanın Anlamı ve Değişimi` gibi tematik/araştırma kaynaklarıyla genişletilmiştir. Bu nedenle güncel toplam 7 sohbet / 25 mesajdır; bu toplam, yedi kaynağın tamamının tek hikâyenin kanonu olduğu anlamına gelmez.
