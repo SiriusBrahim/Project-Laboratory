@@ -21,11 +21,9 @@ Dışa aktarım JSON'unda kimlik bazında doğrulanan mesaj kaydı sayıları a�
 **Doğrudan ChatGPT kaynak toplamı: 10 sohbet / 361 mesaj.**
 
 ## Ortak/çapraz bağlam
-- 2026-12-21 — Otomasyonları Hatırlama — 6b298c02-3c00-83eb-a975-b456cc00063a (merkezi Project-Laboratory envanterine sohbetleri taşıma ve ChatGPT Projeler alanı ile GitHub klasörlerini ayırt etme üzerine genel arşiv/otomasyon sohbeti; Cinethos ürün kaynağı değildir.)
 - 2026-10-23 — Uygulama Planı — 6adbcbee-3564-83ed-b981-e7223a50cb79 (ana konusu PDF kitap parçalarının metadata/arşivlenmesi uygulamasıdır; kullanıcı yalnızca seçili “İlişki keşfi” bölümünün CineTrack'e uyarlanmasını istedi. Tam sohbet Cinethos kaynağı değildir; yalnızca seçili pasaj çapraz bağlamdır.)
 - 2026-12-14 — İki Eseri Yazımda Geliştir — 6b203f99-c358-83eb-9c1a-1e13cd7ee68e
 - 2026-12-16 — Ücretsiz görev limitleri (10) — 6b21d6a8-1844-83ed-b183-77b7fd1e8cd5
-- 2026-12-21 — Otomasyonları Hatırlama — 6b298c02-3c00-83eb-a975-b456cc00063a (Gemini Project Review / Writing Review otomasyonlarının hatırlanması ve ChatGPT Projelerinin Project-Laboratory ile eşleştirilmesi üzerine merkezi arşiv çapraz bağlamı; Cinethos ürün kaynağı değildir.)
 
 ## Kaynak notu
 2026-10-23 tarihli Uygulama Planı sohbetinin ana konusu PDF metin parçalarının anlamsal arşivlenmesidir. Kullanıcı yalnızca ilişki keşfi haritasının CineTrack'e uyarlanmasını istemiştir. Bu nedenle sohbet Kitap Parçaları Arşivi projesinin kaynağıdır; yalnızca seçili pasaj Cinethos ile çapraz bağlamdır. CineTrack'in ilk doğrudan ChatGPT gereksinim kaynağı 2025-10-30 tarihli Uygulama geliştirme sıralaması sohbetidir.
@@ -52,3 +50,8 @@ Beş ekran görüntüsü Library'den materialize edildi; gerçek boyut, format v
 - `Ekran görüntüsü 2026-10-27 183324.png` — 1444×883 PNG; 187,270 byte; SHA-256 `804b8e4c189448c01ab236f30415fef37fd7daa8003068ce3fb63734201a6a5f`; Library `libfile_57057302bd9881919190a9ddfe672a08`; GitHub Actions workflow run history.
 - `Ekran görüntüsü 2026-10-28 182842.png` — 687×682 PNG; 135,518 byte; SHA-256 `86513401ead04e97b6665d3b777422c2b1ac4da9f0e2d3e328dd372528952587`; Library `libfile_91ac1b355498819199463a882dc72892`; sync authorization failure and privacy configuration warning.
 - `Ekran görüntüsü 2026-10-28 194744.png` — 723×687 PNG; 130,781 byte; SHA-256 `291137162705ae1a826f4c0f0371f9ca80f604a3dcb3356e874ac1c8cd7a662b`; Library `libfile_17993529c51c81919c794e308f983751`; authentication failure and public/private sync permission explanation.
+
+
+## 2026-12-31 — Çapraz bağlam tekrar kaydı düzeltmesi
+
+`Otomasyonları Hatırlama` (6b298c02-3c00-83eb-a975-b456cc00063a) yalnızca bir kez, ortak/çapraz bağlam altında listelenir. Sohbet merkezi arşiv/otomasyon yönetimi hakkındadır; Cinethos ürün sohbeti değildir.
