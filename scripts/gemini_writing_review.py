@@ -182,9 +182,10 @@ def main():
                 self.assertEqual(old["last_status"] if "last_status" in old else None,None)
                 self.assertEqual(new["legacy"],"keep")
             def test_no_cli_agent_dependency(self):
-                import pathlib
-                source=pathlib.Path(__file__).read_text()
-                self.assertNotIn("run-gemini-cli",source)
+                import inspect
+                source=inspect.getsource(call).lower()
+                self.assertNotIn("gemini-cli",source)
+                self.assertNotIn("subprocess",source)
             def test_scope_slug_filter_available(self):
                 self.assertTrue(Path("raporlar/yazarlik/eser-envanteri.json").as_posix().startswith("raporlar/"))
             def test_context_budget(self): self.assertLessEqual(MAX_CONTEXT,100000)
