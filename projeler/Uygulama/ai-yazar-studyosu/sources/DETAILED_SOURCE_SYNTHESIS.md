@@ -2,8 +2,10 @@
 
 ## Kaynak kapsamı
 
-- Bu sentezin kaynağı: 23 ham sohbet dosyası.
-- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
+- Eski Gemini kaynak kümesi: 23 sohbet dosyası. Bunların 17'si AI Yazar Stüdyosu'na doğrudan eşlenmiş, 6'sı ayrı projelere yeniden atanmış veya genel keşif olarak kapsam dışında bırakılmıştır.
+- Doğrudan ChatGPT kaynakları: 7 sohbet / 261 mesaj.
+- Doğrudan toplam: 24 sohbet / 529 mesaj (Gemini 17 / 268; ChatGPT 7 / 261).
+- Ham transkriptler GitHub proje klasörüne kopyalanmamıştır; kaynak dosya adları ve eşlemeler indeks/referans belgelerinde korunur.
 
 ## Kaynaklanan kullanıcı taleplerinden örnekler
 
