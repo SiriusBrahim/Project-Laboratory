@@ -9,6 +9,14 @@ on:
       - 'scripts/gemini_project_review.py'
       - 'GEMINI.md'
       - 'config/project-review-kapsam.json'
+  push:
+    branches:
+      - test/gemini-project-review-single-request
+    paths:
+      - '.github/workflows/gemini-project-review.yml'
+      - 'scripts/gemini_project_review.py'
+      - 'GEMINI.md'
+      - 'config/project-review-kapsam.json'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -85,11 +93,14 @@ jobs:
           if [[ "$GITHUB_EVENT_NAME" == "workflow_dispatch" && "$DRY_RUN" == "true" ]]; then
             args+=(--dry-run --force-review)
           fi
+          if [[ "$GITHUB_EVENT_NAME" == "push" && "$GITHUB_REF_NAME" == "test/gemini-project-review-single-request" ]]; then
+            args+=(--dry-run --force-review)
+          fi
           python scripts/gemini_project_review.py "${args[@]}"
 
       - name: Create or update project review PR
         id: pr
-        if: github.event_name != 'pull_request' && inputs.dry_run != true && steps.review.outputs.has_project == 'true'
+        if: github.event_name != 'pull_request' && github.event_name != 'push' && inputs.dry_run != true && steps.review.outputs.has_project == 'true'
         uses: peter-evans/create-pull-request@v7
         with:
           token: ${{ github.token }}
@@ -150,7 +161,7 @@ jobs:
             elif [[ "$REVIEW_OUTCOME" == "success" && "$HAS_PROJECT" == "false" ]]; then
               echo "Değişiklik veya uygun proje bulunmadı; Gemini API çağrısı yapılmadı."
             elif [[ "$REVIEW_OUTCOME" == "success" ]]; then
-              if [[ "${{ inputs.dry_run || false }}" == "true" ]]; then
+              if [[ "${{ inputs.dry_run || false }}" == "true" || "$GITHUB_EVENT_NAME" == "push" ]]; then
                 echo "Gerçek API dry-run tamamlandı; rapor/state yazılmadı. Metrikler dry-run artifact'inde."
               else
                 echo "İnceleme tamamlandı. Normal başarılı akışta tek generateContent isteği kullanıldı."
