@@ -1,7 +1,7 @@
 # Ayna Hikâyesi / Tanrı ile Diyalog — Gemini + ChatGPT Kaynak Referansı
 
 - Kaynak arşivi: tum_projeler_tam_export.zip.
-- Toplam 6 benzersiz sohbet / 23 mesaj.
+- Toplam 7 benzersiz sohbet / 25 mesaj.
 - Gemini: 1 sohbet / 2 mesaj.
 - ChatGPT: 5 sohbet / 21 mesaj.
 
