@@ -1,7 +1,7 @@
 # Havuzlu Kafe Tasarımı
 
 - Kategori: İş Fikri
-- Ham sohbet: 6 dosya (2 Gemini, 4 ChatGPT)
+- Ham sohbet: 6 sohbet / 31 mesaj (Gemini 2 / 15 mesaj, ChatGPT 4 / 16 mesaj)
 - Kapsam: 1000 m² sınıfında havuz/kafe alanı için yerleşim ve görselleştirme talepleri.
 
 ## Kaynak sınırı
