@@ -6,8 +6,8 @@ Bu dosya yalnızca kaynak ZIP'teki sohbetlerden doğrulanabilen kullanıcı tale
 
 | Tarih | Kaynak | Sohbet dosyası | Somut talep / çalışma |
 |---|---|---|---|
-| 2026-01-08 | ChatGPT | `tum_projeler_tam_export.zip içindeki ChatGPT kaydı: `chatgpt_2026-01-08_antarktika-arac-tasar-m.md` (ZIP yolu: `projeler/Utopik_Fiziksel_Isler/antarktika-kesif-karakolu/`)` | 3–4 kişilik AKK konsepti, ölçü ve ön fizibilite/stres senaryoları. |
-| 2026-01-08 | Gemini | `tum_projeler_tam_export.zip içindeki Gemini kaydı: `2026-01-08_arac-enerji-antarktika.md` (ZIP yolu: `projeler/Utopik_Fiziksel_Isler/antarktika-kesif-karakolu/`)` | Aynı tarihli AKK sistemi, mürettebat ve ölçek tartışması. |
+| 2026-01-08 | ChatGPT | `tum_projeler_tam_export.zip` → `projeler/Utopik_Fiziksel_Isler/antarktika-kesif-karakolu/chatgpt_2026-01-08_antarktika-arac-tasar-m.md` | 3–4 kişilik AKK konsepti, ölçü ve ön fizibilite/stres senaryoları. |
+| 2026-01-08 | Gemini | `tum_projeler_tam_export.zip` → `projeler/Utopik_Fiziksel_Isler/antarktika-kesif-karakolu/2026-01-08_arac-enerji-antarktika.md` | Aynı tarihli AKK sistemi, mürettebat ve ölçek tartışması. |
 
 ## Kullanıcı kararları
 
