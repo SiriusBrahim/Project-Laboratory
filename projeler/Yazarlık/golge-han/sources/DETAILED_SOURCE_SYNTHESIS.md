@@ -2,8 +2,8 @@
 
 ## Kaynak kapsamı
 
-- Bu sentezin kaynağı: 5 ham sohbet dosyası.
-- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
+- Doğrudan kaynak toplamı: 11 sohbet / 417 mesaj (Gemini 5, ChatGPT 6).
+- Ham transkriptler GitHub proje klasörüne kopyalanmamıştır; dosya adları ve kaynak eşlemeleri referans/indeks belgelerinde tutulur.
 
 ## Kaynaklanan kullanıcı taleplerinden örnekler
 
