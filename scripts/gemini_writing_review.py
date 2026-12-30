@@ -110,7 +110,15 @@ def call(api_key, model, prompt):
         payload=json.loads(response.read().decode())
     return payload, round(time.monotonic()-started,3)
 
-def validate(payload, context_cut):
+def validate_report_metadata(report, expected_date, context_cut):
+    expected = f"- **İnceleme Tarihi:** {expected_date} (UTC)"
+    if expected not in report:
+        raise ValueError("Rapor tarihi geçerli çalışma tarihiyle eşleşmiyor: " + expected_date)
+    expected_context = "- **Bağlam Kesintisi:** " + ("Var" if context_cut else "Yok")
+    if expected_context not in report:
+        raise ValueError("Rapor bağlam kesintisi işaretini içermiyor: " + expected_context)
+
+def validate(payload, context_cut, expected_date=None):
     candidates=payload.get("candidates") or []
     if not candidates: raise ValueError("Candidate bulunamadı.")
     candidate=candidates[0]
@@ -122,6 +130,7 @@ def validate(payload, context_cut):
     if not isinstance(report,str) or not report.strip(): raise ValueError("Rapor boş.")
     for h in HEADINGS:
         if h not in report: raise ValueError("Eksik rapor başlığı: "+h)
+    if expected_date: validate_report_metadata(report,expected_date,context_cut)
     if not isinstance(data.get("status_entry"),str) or not data["status_entry"].strip():
         raise ValueError("status_entry boş.")
     updates=data.get("state_updates",{})
@@ -166,6 +175,10 @@ def main():
                 with self.assertRaises(json.JSONDecodeError): validate({"candidates":[{"finishReason":"STOP","content":{"parts":[{"text":"no"}]}}]},False)
             def test_max_tokens_rejected(self):
                 with self.assertRaises(ValueError): validate({"candidates":[{"finishReason":"MAX_TOKENS","content":{"parts":[{"text":"{}"}]}}]},False)
+            def test_report_date_rejects_stale_report(self):
+                validate_report_metadata("- **İnceleme Tarihi:** 2026-12-31 (UTC)\\n- **Bağlam Kesintisi:** Var","2026-12-31",True)
+                with self.assertRaises(ValueError):
+                    validate_report_metadata("- **İnceleme Tarihi:** 2026-12-18 (UTC)\\n- **Bağlam Kesintisi:** Var","2026-12-31",True)
             def test_one_generate_content_call(self):
                 from unittest.mock import patch, MagicMock
                 m=MagicMock(); m.__enter__.return_value.read.return_value=b'{"candidates":[]}'
@@ -207,6 +220,8 @@ def main():
     if not api_key: print("GEMINI_API_KEY eksik.",file=sys.stderr); return 2
     if os.environ.get("GITHUB_ACTIONS")=="true": print("::add-mask::"+api_key)
     context,context_cut=make_context(root,readme,report)
+    report_date=time.strftime("%Y-%m-%d",time.gmtime())
+    context_label="Var" if context_cut else "Yok"
     prompt=("Türkçe, dikkatli ve eleştirel edebiyat editörü olarak yalnızca seçili eseri incele. "
       "Kaynakta olmayan olay, karakter, tarih veya yazar kararı uydurma. Tam metin yoksa satır düzeyinde eleştiri yapma. "
       "ChatGPT ve Gemini dosya sahipliğini koru: yalnızca Gemini raporu, Gemini state ve gemini-durum.md yazılacak. "
@@ -214,11 +229,13 @@ def main():
       "Handoff yalnızca başarılı rapor yayımından sonra tüketilmiş sayılır. "
       "Altı başlığı eksiksiz üret: "+", ".join(HEADINGS)+
       f"\nEser slug: {slug}\nREADME: {readme}\nHedef rapor: {report}\nHandoff ID: {handoff}\n"
+      f"Çalışma tarihi (UTC): {report_date}. Raporda tam olarak `- **İnceleme Tarihi:** {report_date} (UTC)` satırını kullan; eski tarihi kopyalama.\n"
+      f"Raporda tam olarak `- **Bağlam Kesintisi:** {context_label}` satırını kullan; kesinti varsa kanıt sınırını açıkla.\n"
       f"context_truncated={str(context_cut).lower()}\n\n"+context)
     started=time.monotonic()
     try:
         payload,duration=call(api_key,model,prompt)
-        data=validate(payload,context_cut)
+        data=validate(payload,context_cut,report_date)
     except Exception as exc:
         status=classify(exc)
         record={"status":status,"last_status":status,"api_requests":1,"model_id":model,
