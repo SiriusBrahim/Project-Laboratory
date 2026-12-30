@@ -10,6 +10,6 @@
 ## Ek
 
 - `Notes_261029_212803.txt` — 2,775 byte; ChatGPT dışa aktarım JSON'unda aynı kullanıcı mesajına bağlı ek. Gemini'nin Simya/Kimya Savaşçısı öneri metnini içerir ve `sources/Notes_261029_212803.txt` altında korunur.
-- Bu ek bağımsız bir Gemini sohbeti değildir; Gemini sohbet kaydı ayrıca `ham_sohbetler/2026-10-29_element-oyun-text.md` dosyasındadır.
+- Bu ek bağımsız bir Gemini sohbeti değildir; Gemini sohbet kaydı ZIP içindeki `2026-10-29_element-oyun-text.md` dosyasında bulunur; ham transkript GitHub'a kopyalanmamıştır.
 
 Bu indeks ham transkript veya bilimsel doğrulama değildir.
