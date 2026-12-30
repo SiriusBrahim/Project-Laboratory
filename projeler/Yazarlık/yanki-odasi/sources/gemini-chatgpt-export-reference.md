@@ -1,9 +1,9 @@
 # Yankı Odası — Gemini + ChatGPT Kaynak Referansı
 
 - Kaynak: `tum_projeler_tam_export.zip` → `projeler/Yazarlık/yanki-odasi/`.
-- Toplam **25 sohbet / 536 mesaj**: Gemini 19, ChatGPT 6.
+- Kaynak kümesi toplam **25 sohbet / 536 mesaj**: Gemini 19 / 284, ChatGPT 6 / 252. ChatGPT'nin 5 sohbeti / 248 mesajı doğrudan proje kaynağıdır; 1 sohbet / 4 mesaj çapraz bağlamdır. Doğrudan proje toplamı **24 sohbet / 532 mesaj**.
 - Tarih aralığı: 2025-12-14 – 2026-08-21.
-- Ham metinler bu commit'e kopyalanmadı; kaynak adları ZIP'teki `ham_sohbetler/` içinden kaydedildi.
+- Ham metinler bu commit'e kopyalanmadı; kaynak adları ZIP içindeki `ham_sohbetler/` yolundan kaydedildi. Bu yol GitHub proje klasöründe mevcut değildir.
 
 ## Gemini kaynak dosyaları
 - `2025-12-14_ornek-yeni-amac.md`
