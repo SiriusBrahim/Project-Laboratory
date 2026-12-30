@@ -2,11 +2,11 @@
 
 - Kategori: Uygulama
 - Depo durumu: Mevcut
-- Ham sohbet sayısı: 23
+- Doğrudan kaynak: **24 sohbet / 529 mesaj** (Gemini 17 / 268; ChatGPT 7 / 261).
 
 ## Kapsam
 
-Bu klasör, Gemini sohbet geçmişinde AI Yazar Uygulaması / AI Yazar ve Anlatı Mimarisi Uygulaması / Dilekçe Stüdyosu AI / Kişisel Sohbet Botu / Kodlama İçin Yapay Zekâ Tarayıcısı / Literary OS - AI Yazar Stüdyosu / Ollama ve Yerel Yapay Zekâ bağlamında toplanan konuşmaları ve bunlardan çıkarılan yerel proje notlarını tutar.
+Bu klasörün kanonik ürünü AI Yazar Stüdyosu / Literary OS'tur. Eski birleşik kaynak grubunda Dilekçe Stüdyosu AI, kişisel sohbet botu, kodlama tarayıcısı ve Ollama araştırması gibi çapraz bağlamlar da bulunuyordu; ayrı projelere eşlenen veya kapsam dışı bırakılan bu sohbetler doğrudan kaynak toplamına dahil değildir.
 
 ## Sonuçların kapsam sınırı
 
@@ -24,7 +24,7 @@ Bu klasör, Gemini sohbet geçmişinde AI Yazar Uygulaması / AI Yazar ve Anlat�
 
 ## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-- Ham sohbet kaynakları: Gemini `23`, ChatGPT `7`.
+- Doğrudan ham sohbet kaynakları: Gemini `17`, ChatGPT `7`; toplam `24 sohbet / 529 mesaj`.
 - Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
 - Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
 - Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
