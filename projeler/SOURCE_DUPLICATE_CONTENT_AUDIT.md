@@ -60,3 +60,13 @@ Bu rapor, aynı içeriğin farklı dosya adları altında birden fazla kez sakla
 1. Her kopyanın EXTERNAL_SOURCES kaydındaki özgün relative path, kaynak dosya hash'i ve varsa tarih/snapshot bilgisi karşılaştırılmalı.
 2. Aynı SHA-1 grubundaki dosyaların farklı kaynak kayıtlarına ait olduğu doğrulanırsa kopyalar korunmalı ve bu durum açıkça belgelenmeli.
 3. Aynı kaynak kaydının kazara iki kez kopyalandığı kanıtlanırsa tek kanonik dosya seçilebilir; silme öncesi Git geçmişi korunmalı.
+
+
+## Manifest-only duplicate references — Sirius AI Haber
+
+The Sirius AI Haber `sources/EXTERNAL_SOURCES.md` lists three ZIP entries:
+- `SiriusAIHaber-7f1fc0e1250c57fc.zip`
+- `SiriusAIHaber-d6e381a110d267a0.zip`
+- `SiriusAIHaber-dcfdaa78bc7e95ae.zip`
+
+All three manifest rows report 58,961,468 bytes and the same SHA-256 `49a0b69ad5aaa962b9526495d01aa9cf9e219a4342c5857c8bc060d1423a348e`. However, none of the three destination files exists in the current GitHub tree; only the manifest rows exist. These are **not** part of the 14 byte-identical groups measured from committed Git blobs. Their Library/source availability was not independently re-fetched in this pass. The manifest now marks them as pending/unuploaded rather than present files.
