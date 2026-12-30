@@ -51,7 +51,6 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, yaratıcı üre
 | **Soru-Sınav Uygulaması** | Android eğitim / soru bankası | `projeler/taslak/soru-sinav-uygulamasi/` |
 | **Aritmetik Kutu Bulmacası** | Matematik / puan tabanlı oyun | `projeler/taslak/aritmetik-kutu-bulmaca/` |
 | **Android Icon Pack** | Launcher ikon paketi / tasarım aracı | `projeler/taslak/android-icon-pack/` |
-| **TÜRKÎ CAN** | Kültür / illüstrasyon / marka / beste | `projeler/taslak/turki-can/` |
 | **Bir Günlüğüne İnsan Olsaydın?** | Felsefi bilimkurgu öyküsü | `projeler/taslak/bir-gunlugune-insan-olsaydin/` |
 | **Dünyanın Sonu** | Görsel-sesli bilimkurgu anlatısı | `projeler/taslak/dunyanin-sonu/` |
 | **Cheri Cheri Lady** | 1986 tek mekân aşk üçgeni | `projeler/taslak/cheri-cheri-lady/` |
