@@ -2,7 +2,7 @@
 
 ## 1. Kaynak kapsamı
 
-- Doğrudan ChatGPT kaynağı: **1 sohbet / 8 mesaj kaydı**.
+- Doğrudan kaynaklar: **2 sohbet / 10 mesaj** (Gemini 1 / 2; ChatGPT 1 / 8).
 - Sohbet başlığı: **Uygulama Planı**.
 - Tarih: **2026-10-23**.
 - Conversation ID: `6adbcbee-3564-83ed-b981-e7223a50cb79`.
@@ -10,6 +10,10 @@
 - Mesaj dağılımı: 2 kullanıcı, 6 asistan.
 
 Kullanıcının 2026-10-23 tarihli ilk talebi, farklı kitaplardan e-posta yoluyla edinilmiş yaklaşık 1.000 kısa metin parçasının PDF arşivini düzenlemek ve bunların teknik/içerik kimliklerini otomatik çıkaran basit bir program geliştirmekti. Kullanıcı, temel dosya ayrıntılarından sonra özellikle anlamsal ve içeriksel kimlik tasarımının derinleştirilmesini istedi.
+
+### Gemini ilk kayıt — 2026-10-23
+
+`2026-10-23_metin-metnin-teknik.md` adlı 2 mesajlık Gemini kaydı, PDF metin parçalarının teknik ve içeriksel özelliklerini tanıma fikrini başlatır. Bu kaynak, ChatGPT `Uygulama Planı` sohbetiyle aynı proje hattına aittir.
 
 ## 2. İlk kullanıcı ihtiyacı
 
