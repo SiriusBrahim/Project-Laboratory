@@ -23,3 +23,10 @@ Kullanıcının `epub_builder.py` taslağına geçme onayı doğrudan bir sonrak
 ## Kanıt sınırı
 
 Sohbetler uygulama geliştirme ve hata ayıklama sürecini anlatır; güncel kod, başarılı dönüşüm, EPUB uyumluluk testi veya son kullanıcı kalite onayı kanıtı değildir. Eklerin metadata'sı transkriptteki varlıklarını gösterir, ancak burada gerçek dosya davranışı yeniden test edilmemiştir.
+
+
+## Ek dosya provenansı ve doğrulama (31.12.2026)
+
+ChatGPT dışa aktarımındaki ek metadata'sı beş attachment kaydı gösterir: iki `app.py` (40.540 B ve 17.608 B), iki `kitaptest.pdf` (her biri 283.360 B) ve bir `deneme1.epub` (5.379 B). Bu kimlikler ve durumlar `EXTERNAL_SOURCES.md` içinde kayıtlıdır.
+
+GitHub'ın `archive_v2` recursive ağacında bu üç dosya adına ait binary bulunmadı. Bu denetim oturumunda eklerin gerçek baytları da erişilebilir olmadığından içerik, hash, kod çalışması, PDF görünümü veya EPUB geçerliliği test edilmedi. Metadata kayıtları, uygulama veya dönüşümün doğrulanmış olduğu anlamına gelmez.

@@ -14,7 +14,7 @@ Bu notlar ham konuşmalara dayanır. Öneriler karar sayılmaz; kod, test ve can
 
 ## Dış Kaynak Güncellemesi (2026-12-26)
 
-- Dış kaynak dosyası sayısı: **0**.
+- GitHub proje ağacında byte düzeyinde doğrulanmış ek dosya sayısı: **0** (dışa aktarım metadata'sında beş ek kaydı listelenir; ayrıntı manifesttedir).
 - Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
+- Ek/harici dosya durumu: [sources/EXTERNAL_SOURCES.md](sources/EXTERNAL_SOURCES.md). Dosya baytları erişilebilir olmadığından hash kaydı henüz yoktur.
 - Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.

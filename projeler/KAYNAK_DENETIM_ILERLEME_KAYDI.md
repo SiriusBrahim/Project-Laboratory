@@ -854,3 +854,14 @@ Kullanıcı talimatı doğrultusunda iki proje `Yazarlık` kategorisinden yeni `
 Her iki projenin altı standart belgesi ve kaynak dosyaları yeni konuma kopyalandı; eski Yazarlık yollarındaki dosyalar kaldırıldı. README içindeki kategori bilgileri ve yeni kategori yolları güncellendi. `projeler/Is_Fikirleri/README.md` oluşturuldu; ana proje indeksi, Yazarlık kategori indeksi, ChatGPT eşleştirme envanteri ve bu ilerleme kaydı güncellendi. Proje sayısı artmadı: kanonik toplam 58 olarak kaldı; güncel dağılım Uygulama 33, Yazarlık 19, Fiziksel 4, İş Fikirleri 2.
 
 Bu işlem yalnızca kategori değişikliğidir; kaynak sohbet sayıları, proje kanıt sınırları ve yayın/uygulama durumu değişmedi. Podcast için Gemini kaynak referansı, YouTube projesi için ChatGPT kaynak indeksi korunmuştur. Eski tarihli denetim bölümleri tarihsel kayıt olarak bırakılmış; güncel sınıflandırma bu notla geçersiz kılınmıştır.
+
+
+### 2026-12-31 — Aşama 4 ek dosya provenansı ve eksik manifestlerin tamamlanması
+
+| Proje | Kontrol | Sonuç / işlem |
+|---|---|---|
+| PDF → EPUB Dönüştürücü | ChatGPT dışa aktarımındaki beş attachment metadata kaydı; GitHub recursive tree; mevcut erişilebilir Library araması | İki `app.py` (40.540 B / 17.608 B), iki `kitaptest.pdf` (283.360 B + 283.360 B) ve bir `deneme1.epub` (5.379 B) kaydı doğrulandı. GitHub ağacında bu dosya adlarıyla binary yok; eklerin baytları denetim oturumunda erişilebilir değildi. SHA-256, kod çalıştırma, PDF/EPUB içerik veya validasyon testi yapılmadı. `sources/EXTERNAL_SOURCES.md` metadata/binary ayrımını koruyacak şekilde oluşturuldu; README ve kaynak sentezi güncellendi. |
+| Podcast Projesi | Yeni İş Fikirleri yolunda manifest ve proje ağacı | Kaynak belgeleri dışında doğrulanmış harici binary/doküman bulunmadı. `sources/EXTERNAL_SOURCES.md` 0 doğrulanmış dosya beyanıyla oluşturuldu; README manifest bağlantısı eklendi. |
+| YouTube Film Tanıtım Shorts | Yeni İş Fikirleri yolunda manifest ve proje ağacı | Sohbet kaynağı dışında doğrulanmış video/görsel/ses/proje dosyası bulunmadı. `sources/EXTERNAL_SOURCES.md` 0 doğrulanmış dosya beyanıyla oluşturuldu; README manifest bağlantısı eklendi. |
+
+**Sonuç:** Üç eksik ek-kaynak manifesti tamamlandı. PDF→EPUB için beş ek metadata kaydı gerçek dosya içeriğiymiş gibi sunulmadı; hiçbir binary uydurulmadı veya oluşturulmadı. Bu güncelleme 58 proje sayısını ve 33/19/4/2 kategori dağılımını değiştirmez. Sonraki adım, kullanıcı bu beş attachment'ın gerçek dosyalarını yeniden sağladığında hash ve teknik testleri yapmaktır.

@@ -428,3 +428,12 @@ Kullanıcı isteğiyle Podcast Projesi ve YouTube Film Tanıtım Shorts, Yazarl�
 - `Is_Fikirleri/youtube-film-tanitim-shorts` — 1 ChatGPT sohbeti / 2 mesaj.
 
 İki projenin tüm belge ve kaynak dosyaları yeni konuma kopyalandı; eski `Yazarlık` dosya yolları kaldırıldı. Kategori README'leri ve ana indeks güncellendi. Güncel kanonik envanter: Uygulama 33 + Yazarlık 19 + Fiziksel 4 + İş Fikirleri 2 = **58 proje**. Proje toplamı değişmedi; yalnızca taksonomi güncellendi. Önceki 33–35 numaralı denetim notları o tarihteki durumu yansıtan tarihsel kayıtlardır; güncel kategori konumu bu bölümle güncellenmiştir.
+
+
+## 37. 31.12.2026 — Aşama 4 ek dosya provenansı ve manifest kapanışı
+
+- **PDF → EPUB Dönüştürücü:** Dışa aktarım metadata'sında beş ek kaydı bulundu (iki `app.py`, iki `kitaptest.pdf`, bir `deneme1.epub`). GitHub recursive tree'de bu adlarla binary yoktur; eklerin gerçek baytları bu denetimde erişilebilir değildir. Hash veya teknik test yapılmadı. `sources/EXTERNAL_SOURCES.md` beş metadata kaydını, 0 doğrulanmış binary kopyasını ve kanıt sınırını listeler. README ve ayrıntılı kaynak sentezi bu duruma göre güncellendi.
+- **Podcast Projesi:** `Is_Fikirleri/podcast-projesi/sources/EXTERNAL_SOURCES.md` oluşturuldu; 0 doğrulanmış harici binary/doküman. README manifest bağlantısı eklendi.
+- **YouTube Film Tanıtım Shorts:** `Is_Fikirleri/youtube-film-tanitim-shorts/sources/EXTERNAL_SOURCES.md` oluşturuldu; 0 doğrulanmış harici binary/doküman. README manifest bağlantısı eklendi.
+
+**Grup kapanışı:** Üç eksik manifest tamamlandı. Proje toplamı 58, dağılım Uygulama 33 + Yazarlık 19 + Fiziksel 4 + İş Fikirleri 2 olarak kalır. Bu kayıt PDF→EPUB uygulamasının çalıştığını, PDF'nin doğru işlendiğini veya EPUB'un geçerli/görsel olarak kaliteli olduğunu kanıtlamaz; yalnızca kaynak ve ek provenansını düzenler.
