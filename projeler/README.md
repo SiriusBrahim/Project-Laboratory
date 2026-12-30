@@ -1,13 +1,15 @@
 # Project-Laboratory — Proje Arşivi Girişi
 
-**Kanonik proje envanteri (29.12.2026): 58 proje**
+**Kanonik proje envanteri (31.12.2026): 58 proje**
 - Uygulama: 33
-- Yazarlık: 21
+- Yazarlık: 19
 - Fiziksel: 4
+- İş Fikirleri: 2
 
 ## Kategoriler
 - [Uygulama projeleri](Uygulama/README.md) — 33 proje
-- [Yazarlık projeleri](Yazarlık/README.md) — 21 proje
+- [Yazarlık projeleri](Yazarlık/README.md) — 19 proje
+- [İş Fikirleri](Is_Fikirleri/README.md) — 2 proje
 - [Fiziksel projeler](Fiziksel/README.md) — 4 proje
 
 ## Arşiv ve denetimler
