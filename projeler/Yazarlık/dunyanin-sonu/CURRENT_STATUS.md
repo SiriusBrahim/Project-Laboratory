@@ -2,12 +2,12 @@
 
 ## Kaynaklardan görülen durum
 
-- Sohbet arşivinde bu bağlamda 1 konuşma bulunmuştur.
+- Dışa aktarım kaynaklarında 2 doğrudan sohbet / 25 mesaj vardır: 2026-02-23 Gemini (4 mesaj) ve 2026-03-02 ChatGPT (21 mesaj). Ayrıca 2026-12-22 tarihli sinematik video kaynak raporu proje klasöründe korunur; bu raporun roman hattıyla aynı eser olduğu doğrulanmamıştır.
 - Konuşmaların somut proje kararları ve raporlanan durumları ham sohbetlerde korunmuştur.
 
 ## Öne çıkan kullanıcı taleplerinden örnekler
 
-- Yeni hikaye konusu: dinozorları yok eden göktaşının ufo olduğu ve bu ufo ile insanlar dünyaya gelir. O günün teknolojine neden bugün sahip olamadığımız sırlı bölümlerle anlatılır.
+- Roman hattındaki kullanıcı fikri: dinozorları yok eden göktaşının aslında UFO olması ve insanların bu UFO ile Dünya'ya gelmesi; bugünkü teknolojinin neden aynı seviyede olmadığına dair sırların anlatılması. 2026-12-22 tarihli ayrı video raporu ise kozmik anomali/şehir yıkımı ve Can-Elif sahneleri üzerine kuruludur.
 
 ## Belirtilmemiş / Açık soru
 
