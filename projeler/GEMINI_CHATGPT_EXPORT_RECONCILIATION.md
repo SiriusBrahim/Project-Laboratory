@@ -64,7 +64,7 @@ Ham sohbet Markdown, ZIP, `conversations-000.json`, `conversations-001.json` ve 
 - Son Kitap distopyası, Sarı Romanı/Google Books yayınlama projesinden ayrıldı.
 - Tanrı ile Diyalog, Ayna Hikâyesi'nin erken taslağı olarak tek kanonik kökte birleştirildi.
 - PixelFang başlangıç telefon bulmaca sorusu aynı 87 mesajlık oyun geliştirme sohbetinin keşif başlangıcı olarak sınıflandırıldı.
-- AI Yazar Stüdyosu grubundan Dilekçe Stüdyosu AI ve AI Kodlama Tarayıcısı ayrıldı; AI Debate Hub kaynakları birleştirildi. AI Yazar Stüdyosu doğrudan kapsamı 24 sohbet / 528 mesaj olarak güncellendi.
+- AI Yazar Stüdyosu grubundan Dilekçe Stüdyosu AI ve AI Kodlama Tarayıcısı ayrıldı; AI Debate Hub kaynakları birleştirildi. AI Yazar Stüdyosu doğrudan kapsamı, ChatGPT kaynak sayımı düzeltmesiyle 24 sohbet / 529 mesaj olarak güncellendi.
 - Sirius AI Haber 14 sohbet / 500 mesaj; Cinethos 32 sohbet / 741 mesaj; PDF → EPUB 2 sohbet / 23 mesaj olarak doğrulandı.
 
 ## 29.12.2026 — Finans kaynak denetimi ve kullanıcı kararıyla birleştirme
