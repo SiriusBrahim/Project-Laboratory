@@ -5,11 +5,11 @@ Tek sohbetlik erken bilim kurgu konsepti. Tam hikâye taslağı veya tamamlanmı
 
 ## Kaynakta doğrulanabilen çekirdek
 - Kaynak kaydı: 2025-10-18 tarihli **Çocuklarla Barış Mümkün Mü?** sohbeti.
-- Mevcut README ve kaynak sentezine göre fikir, uzaylı ırkların gelişi ve insanlarla çatışma/barış olasılığı etrafında şekilleniyor.
+- Kullanıcının kaynak mesajı, Dünya'ya gelen uzaylı kolonisi, iki uzaylı liderin ayrışması, insanlarla savaş, uyku kapsüllerindeki çocukların hayatta kalması ve bu çocuklarla insanların barış içinde birlikte yaşaması sorusunu ayrıntılı biçimde anlatır.
 - Kaynak başlığı çocukları öne çıkarsa da mevcut kayıt, çocukların ana karakter, arabulucu, hedef kitle veya yalnızca tematik unsur olduğunu doğrulamıyor.
 
 ## Bilgi eksikleri
-Tam mesaj metni bu proje klasöründeki kaynaklarda bulunmadığından esin kaynağı film, karakterler, çatışma nedeni, barış koşulları, bakış açısı, final ve kullanıcı/asistan katkılarının ayrımı bilinmiyor.
+Tam transkript GitHub proje klasöründe yoktur; ancak Library'deki `conversations-000.json` içinde kaynak Conversation ID ile bulunur. Esin kaynağı filmin adı, karakterlerin adları ve nihai hikâye formatı hâlâ bilinmiyor. Kullanıcı-premisi ile asistanın sunduğu barış/entegrasyon seçenekleri ayrı tutulmalıdır.
 
 ## Mevcut varlıklar
 README.md, sources/chatgpt-export-source-index.md ve kapsamı açıkça sınırlanmış sources/DETAILED_SOURCE_SYNTHESIS.md konsept kaydını içerir. Diğer standart proje belgeleri karar ve takip çerçevesidir.
