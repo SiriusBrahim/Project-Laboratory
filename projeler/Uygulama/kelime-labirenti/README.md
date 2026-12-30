@@ -13,7 +13,7 @@
 
 ## Kaynak sınırı
 
-Tam Gemini konuşması `../mobil-lades/ham_sohbetler/2026-03-19_oyuncu-lades-oyun.md` dosyasında tek kopya olarak saklanır. Bu proje klasöründe ham transkript kopyası oluşturulmamıştır; `sources/gemini-source-segment-index.md` ilgili üç turu kaynak kimliği ve tarih aralığıyla işaretler.
+Tam Gemini konuşması kaynak ZIP'teki `2026-03-19_oyuncu-lades-oyun.md` dosyasındadır; ham transkript GitHub'a kopyalanmamıştır. Bu proje klasöründe ham transkript kopyası oluşturulmamıştır; `sources/gemini-source-segment-index.md` ilgili üç turu kaynak kimliği ve tarih aralığıyla işaretler.
 
 ## Kanıt sınırı
 
