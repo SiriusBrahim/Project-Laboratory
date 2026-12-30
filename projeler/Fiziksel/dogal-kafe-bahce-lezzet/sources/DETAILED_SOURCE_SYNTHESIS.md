@@ -2,8 +2,8 @@
 
 ## Kaynak kapsamı
 
-- Bu sentezin kaynağı: 1 ham sohbet dosyası.
-- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
+- Bu sentez, 6 sohbetlik kaynak kümesini kapsar: Gemini 2 sohbet / 15 mesaj, ChatGPT 4 sohbet / 16 mesaj; toplam 6 sohbet / 31 mesaj.
+- Ham transkriptler kaynak ZIP ve orijinal ChatGPT dışa aktarımında korunur; GitHub proje ağacında ham_sohbetler/ altında tüm transkriptlerin birebir kopyası bulunduğu varsayılmamalıdır.
 
 ## Kaynaklanan kullanıcı taleplerinden örnekler
 
