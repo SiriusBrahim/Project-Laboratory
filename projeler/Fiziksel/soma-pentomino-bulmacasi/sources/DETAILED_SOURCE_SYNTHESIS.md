@@ -13,7 +13,7 @@
 
 ## Kaynaklar
 
-- ChatGPT: `tum_projeler_tam_export.zip içindeki ChatGPT kaydı: `chatgpt_2025-06-08_fiziksel-tetris-tasar-m.md` (ZIP yolu: `projeler/Fiziksel_Isler/soma-pentomino-bulmacasi/`)` — 6 mesaj — Fiziksel Tetris’in parça temizleme sorunu ardından Soma/Pentomino fikri.
+- ChatGPT: `tum_projeler_tam_export.zip` → `projeler/Fiziksel_Isler/soma-pentomino-bulmacasi/chatgpt_2025-06-08_fiziksel-tetris-tasar-m.md` — 6 mesaj — Fiziksel Tetris’in parça temizleme sorunu ardından Soma/Pentomino fikri.
 
 ## Sınırlar
 
