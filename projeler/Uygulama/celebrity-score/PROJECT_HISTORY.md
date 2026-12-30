@@ -11,7 +11,7 @@ Ayrıntılı aşamalar, kesin dosya adları ve karar etiketleri `TIMELINE_VE_KAR
 
 ## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-- Ham sohbet kaynakları: Gemini `3`, ChatGPT `1`.
+- Doğrudan ham sohbet kaynakları: Gemini `2`, ChatGPT `1` (toplam 3 sohbet).
 - Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
 - Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
 - Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
