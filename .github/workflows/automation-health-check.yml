@@ -20,6 +20,69 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Check out repository and restore Gemini-owned state
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Read quota and context state without calling Gemini
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --heads origin automation/gemini-project-review >/dev/null 2>&1; then
+            git fetch --no-tags origin refs/heads/automation/gemini-project-review:refs/remotes/origin/automation/gemini-project-review
+            if git cat-file -e origin/automation/gemini-project-review:raporlar/gemini/state 2>/dev/null; then
+              git checkout origin/automation/gemini-project-review -- raporlar/gemini/state
+            fi
+          fi
+          if git ls-remote --exit-code --heads origin automation/gemini-writing-review >/dev/null 2>&1; then
+            git fetch --no-tags origin refs/heads/automation/gemini-writing-review:refs/remotes/origin/automation/gemini-writing-review
+            if git cat-file -e origin/automation/gemini-writing-review:raporlar/gemini/yazarlik-state 2>/dev/null; then
+              git checkout origin/automation/gemini-writing-review -- raporlar/gemini/yazarlik-state
+            fi
+          fi
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          problems = []
+          warnings = []
+          checked = 0
+          for folder in (Path("raporlar/gemini/state"), Path("raporlar/gemini/yazarlik-state")):
+              if not folder.exists():
+                  continue
+              for path in folder.glob("*.json"):
+                  try:
+                      state = json.loads(path.read_text(encoding="utf-8"))
+                  except Exception as exc:
+                      problems.append(f"{path}: geçersiz JSON ({type(exc).__name__})")
+                      continue
+                  checked += 1
+                  status = state.get("last_status")
+                  if status == "quota_exceeded" or str(status).startswith("quota_exceeded_"):
+                      problems.append(f"{path}: kota sınırı ({state.get('last_error', status)})")
+                  if state.get("skipped_reason"):
+                      warnings.append(f"{path}: atlama nedeni={state.get('skipped_reason')}")
+                  if state.get("api_requests") is not None:
+                      print(f"{path}: api_requests={state.get('api_requests')}, model={state.get('model_id', 'unknown')}")
+                  if state.get("context_truncated") is True:
+                      warnings.append(f"{path}: bağlam kesilmiş")
+                  if state.get("output_mode") not in (None, "responseSchema"):
+                      warnings.append(f"{path}: output_mode={state.get('output_mode')}")
+          print(f"Gemini state dosyası kontrolü: {checked} dosya")
+          for item in warnings:
+              print("UYARI: " + item)
+          for item in problems:
+              print("HATA: " + item)
+          with open(__import__("os").environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+              summary.write(f"## Gemini state kontrolü\n\n- Kontrol edilen dosya: {checked}\n")
+              for item in warnings:
+                  summary.write("- Uyarı: " + item + "\n")
+              for item in problems:
+                  summary.write("- Hata: " + item + "\n")
+          if problems:
+              raise SystemExit(1)
+          PY
+
       - name: Check scheduled workflow health
         uses: actions/github-script@v7
         with:
