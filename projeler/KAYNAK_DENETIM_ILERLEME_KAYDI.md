@@ -459,3 +459,10 @@ Bu karar, fikrin ayrı uygulama projesi olarak geliştirilmesi yönünü onaylar
 - “Kod Hatası Düzeltme” sohbeti Kromatik Sudoku piramit geometrisiyle, “triangle üçgen oyunu taslak” ise ayrı Triangle oyunuyla ilişkilidir; iki geometri çalışması birbirine karıştırılmadı.
 - “Şarkı Sözlerini Güçlendir (1)” müzik denemeleriyle bağlantılıdır ancak bu sohbet tek başına yeni proje açma gerekçesi değildir.
 - Ham sohbet JSON/ZIP/transkript GitHub'a yüklenmedi. Bu grupta yeni proje kökü oluşturulmadı.
+
+
+### Kullanıcı sınıflandırma kuralı — müzik/Suno denemeleri (2026-12-30)
+
+Kullanıcının açık kararı: **Suno, şarkı, müzik, şarkı sözü ve benzeri müzik üretimi/deneme sohbetleri proje arşivinin dışında tutulacak; proje olarak değerlendirilmeyecek.** Bu kural geçmişe dönük ve sonraki tüm kaynak denetimlerinde geçerlidir. Bu sohbetler genel ham dışa aktarımda bulunabilir ancak proje envanterine, proje kaynak indekslerine veya yeni proje adaylarına alınmaz. Önceki gruplarda bu sınıfa yanlışlıkla proje ilişkisi verilmiş kayıtlar yeniden gözden geçirilecek.
+
+8. grup düzeltmesi: “Şarkı Sözlerini Güçlendir (1)” (`6afa37d1-408c-83ed-ad65-392aea32764e`, 3 mesaj) artık proje ilişkisiyle anılmayacaktır; **proje arşivi dışında / proje sınıflandırması yapılmaz** olarak kabul edilir.
