@@ -1,6 +1,6 @@
 # Katlanabilir Buggy Konsepti — Birleşik Zaman Çizelgesi ve Kararlar
 
-Bu dosya yalnızca ham sohbet kaynaklarıyla doğrulanabilen kullanıcı taleplerini kaydeder.
+Bu dosya yalnızca kaynak ZIP'teki sohbetlerden doğrulanabilen kullanıcı taleplerini kaydeder.
 
 ## Birleşik ilerleme zaman çizelgesi
 
