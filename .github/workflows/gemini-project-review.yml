@@ -1,8 +1,21 @@
 name: Gemini Project Review
 
 on:
+  pull_request:
+    branches:
+      - automation/gemini-project-review
+    paths:
+      - '.github/workflows/gemini-project-review.yml'
+      - 'scripts/gemini_project_review.py'
+      - 'GEMINI.md'
+      - 'config/project-review-kapsam.json'
   workflow_dispatch:
     inputs:
+      dry_run:
+        description: 'Tek gerçek Gemini API isteği gönder; rapor/state yerine artifact üret'
+        required: false
+        default: false
+        type: boolean
       force_review:
         description: 'Değişiklik olmasa da tek projeyi bir kez yeniden incele'
         required: false
@@ -33,6 +46,7 @@ jobs:
           fetch-depth: 0
 
       - name: Restore persistent Gemini reports and state
+        if: github.event_name != 'pull_request'
         shell: bash
         run: |
           set -euo pipefail
@@ -55,22 +69,27 @@ jobs:
 
       - name: Run one-request Gemini review
         id: review
+        if: github.event_name != 'pull_request'
         shell: bash
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL_ID: gemini-3.5-flash-lite
           FORCE_REVIEW: ${{ inputs.force_review || false }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
         run: |
           set -euo pipefail
           args=()
           if [[ "$GITHUB_EVENT_NAME" == "workflow_dispatch" && "$FORCE_REVIEW" == "true" ]]; then
             args+=(--force-review)
           fi
+          if [[ "$GITHUB_EVENT_NAME" == "workflow_dispatch" && "$DRY_RUN" == "true" ]]; then
+            args+=(--dry-run --force-review)
+          fi
           python scripts/gemini_project_review.py "${args[@]}"
 
       - name: Create or update project review PR
         id: pr
-        if: steps.review.outputs.has_project == 'true'
+        if: github.event_name != 'pull_request' && inputs.dry_run != true && steps.review.outputs.has_project == 'true'
         uses: peter-evans/create-pull-request@v7
         with:
           token: ${{ github.token }}
@@ -90,12 +109,21 @@ jobs:
             raporlar/gemini/taslak/
             raporlar/gemini/state/
 
-      - name: Upload run record
+      - name: Upload normal run record
         if: always() && hashFiles('.automation-run/run.json') != ''
         uses: actions/upload-artifact@v4
         with:
           name: gemini-project-run-${{ github.run_id }}-${{ github.run_attempt }}
           path: .automation-run/run.json
+          if-no-files-found: warn
+          retention-days: 90
+
+      - name: Upload dry-run output
+        if: always() && hashFiles('dry-run-output/**') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: gemini-project-dry-run-${{ github.run_id }}-${{ github.run_attempt }}
+          path: dry-run-output/
           if-no-files-found: warn
           retention-days: 90
 
@@ -117,10 +145,16 @@ jobs:
             echo "| Proje | ${PROJECT_SLUG:-seçilmedi} |"
             echo "| PR | ${PR_OUTCOME:-atlandı} |"
             echo
-            if [[ "$REVIEW_OUTCOME" == "success" && "$HAS_PROJECT" == "false" ]]; then
+            if [[ "$GITHUB_EVENT_NAME" == "pull_request" ]]; then
+              echo "PR CI modu: yalnızca deterministik mock testleri çalıştırıldı; Gemini API çağrısı yapılmadı."
+            elif [[ "$REVIEW_OUTCOME" == "success" && "$HAS_PROJECT" == "false" ]]; then
               echo "Değişiklik veya uygun proje bulunmadı; Gemini API çağrısı yapılmadı."
             elif [[ "$REVIEW_OUTCOME" == "success" ]]; then
-              echo "İnceleme tamamlandı. Normal başarılı akışta tek generateContent isteği kullanıldı."
+              if [[ "${{ inputs.dry_run || false }}" == "true" ]]; then
+                echo "Gerçek API dry-run tamamlandı; rapor/state yazılmadı. Metrikler dry-run artifact'inde."
+              else
+                echo "İnceleme tamamlandı. Normal başarılı akışta tek generateContent isteği kullanıldı."
+              fi
             else
               echo "İnceleme başarısız oldu. Hata sınıflandırması run artifact içinde bulunur; otomatik retry yapılmadı."
             fi
