@@ -300,3 +300,16 @@ Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç t
 | Kitap Parçaları Arşivi | 1 Gemini + 1 ChatGPT sohbeti / 10 mesaj; kullanıcı onaylı bağımsız AI/LLM'siz çekirdek vizyonu. | Sentezde embedding ifadesi AI/LLM'siz, açıklanabilir sözcüksel/istatistiksel arama sınırına göre düzeltildi. |
 
 **Beşinci beşli sonucu:** Kitap Parçaları Arşivi ve Kelime Labirenti'nde iki kaynak açıklığı giderildi. İZ Game 54/54 dosya eşleşmesiyle doğrulandı. İlham uygulamasının yerel kod eki eksik kaldı; Element Savaş not eki mevcut. Çalışan uygulama veya performans iddiası eklenmedi.
+
+
+## 27. 31.12.2026 — Aşama 4 altıncı beşli kaynak ve proje sınırı denetimi
+
+| Proje | Kontrol sonucu | Düzeltme / karar |
+|---|---|---|
+| Kromatik Sudoku | 4 Gemini/74 + 4 ChatGPT/104 = 8 sohbet/178 mesaj; external manifest 7 kayıt. | Project history ve next steps başlık/sayım hataları giderildi; 10.11 bilye/ritim kaydı ayrıldı. 7/7 manifest dosyası mevcut. Manifest dışı script2.py'nin beklediği görsel tam yolda bulunmuyor. |
+| Kur’an Çeviri Uygulaması | 1 Gemini sohbeti/2 mesaj; kişisel kullanım odaklı kelime/ayet çeviri aracı fikri. | Kullanıcı talepleri ile asistanın veri/teknoloji önerileri ayrılmış; kod, sözlük veya doğrulanmış çeviri yok. |
+| Matematik İşlem Bulmacası | 1 ChatGPT sohbeti/2 mesaj. | Puanlama, zorluk, renk ve ilerleme talepleri korunmuş; oyun üretim algoritması ve prototip yok. |
+| Mermer Ritim Oyunu | 1 Gemini sohbeti; bilye hareketiyle ritim ve şarkı uyarlama fikri. | Kromatik Sudoku'dan ayrı tutulmuş; otomatik her-şarkı uyumu ve lisans kanıtı yok. |
+| Mobil Lades | Gemini 1/5 + ChatGPT 1/4 = 2 sohbet/9 mesaj. | README, ilk iki Gemini turunun Lades'e, sonraki üç turun Kelime Labirenti'ne ait olduğunu açıkça belirtecek şekilde düzeltildi. |
+
+**Altıncı beşli sonucu:** Kromatik Sudoku'da üç, Mobil Lades'te bir belge güncellendi. Eksik script girdisi tamamlandı sayılmadı; hiçbir uygulama veya script bu turda çalıştırılmadı.
