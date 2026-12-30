@@ -2,13 +2,17 @@
 
 ## Kaynak kapsamı
 
-- Bu sentezin kaynağı: 2 ham sohbet dosyası.
-- Her dosya, hiçbir satırı değiştirilmeden ham_sohbetler/ altına kopyalanmıştır.
+- 13 Bulut projesinin doğrudan kaynakları: 2 Gemini sohbeti / 6 mesaj (2026-10-22).
+- 2026-03-20 tarihli ChatGPT `Sonsuz Merdiven` sohbeti aynı merdiven önermesini içerir; bağımsız `Sonsuz Merdiven Düşünce Deneyi` projesinin doğrudan kaynağıdır ve burada yalnızca çapraz bağlam olarak gösterilir.
 
 ## Kaynaklanan kullanıcı taleplerinden örnekler
 
 - 13 Bulut 2. Bölüm adlı Gemini Canvas oluşturuldu
 - Hikayeyi düzenleyip devam eder misin?
+
+## Proje sınırı
+
+ChatGPT düşünce deneyi sohbeti, aynı ana imgeyi paylaşması nedeniyle kaynak ilişkisinde görünür; ancak 13 Bulut hikâyesinin doğrudan kaynak toplamına eklenmez. İki proje aynı eser/evren olarak birleştirilmemiştir.
 
 ## Belirsizlikler
 
