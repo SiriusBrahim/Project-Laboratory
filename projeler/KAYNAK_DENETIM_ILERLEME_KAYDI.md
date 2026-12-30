@@ -811,3 +811,15 @@ ChatGPT dışa aktarımının 173 sohbetlik sınıflandırması tamamlandığın
 **Grup sonucu:** Beş proje incelendi. 1 kaynak referansı, 1 kaynak sentezi, 1 zaman çizelgesi, 1 karar kaydı ve 5 Sirius kapsam belgesi güncellendi (toplam 9 proje belgesi). Podcast kategori/yol uyumsuzluğu ve eksik dış kaynak manifesti açık bulgu olarak bırakıldı; klasör taşınmadı ve kaynak dosyası uydurulmadı. Bu grup için build/test veya edebî kalite doğrulaması yapılmadı.
 
 **Sıradaki sıra:** Yazarlık kategorisinin üçüncü beşlisi (11–15) tamamlandı. Dördüncü beşli (16–20) daha önce incelenmiş; son kök `youtube-film-tanitim-shorts` ayrıca tek başına ele alınmalıdır. Önceki beşli sıralama notunda atlanan grup artık işlendi.
+
+
+### 2026-12-31 — Aşama 4: Yazarlık kategorisi son tek proje kökü
+
+**Denetlenen proje:** `projeler/Yazarlık/youtube-film-tanitim-shorts`.
+
+- Kaynak kapsamı: 1 ChatGPT sohbeti / 2 mesaj; README, PROJECT_HISTORY, CURRENT_STATUS, DECISIONS, NEXT_STEPS, TIMELINE, kaynak indeksi ve Gemini/ChatGPT kaynak referansı birbiriyle uyumludur.
+- Proje, AI Whispers hikâye kanalından ayrı tutulmuştur; birleştirme kararı veya yayın kanıtı yoktur.
+- DETAILED_SOURCE_SYNTHESIS içindeki ham transkriptin `ham_sohbetler/` altında saklandığı iddiası yanlıştı. Transkript ZIP kaynak arşivinde referanslanır; GitHub proje ağacında birebir transkript bulunmadığı için sentez düzeltildi.
+- Belgeler sıfır harici kaynak olduğunu belirtse de `sources/EXTERNAL_SOURCES.md` manifesti GitHub proje ağacında bulunmuyor; bu, manifest eksikliği olarak kaydedildi. Dış kaynak dosyası uydurulmadı.
+
+**Yazarlık kategorisi sonucu:** 21 proje kökü içinde 1–5, 6–10, 11–15 ve 16–20 grupları ile 21. tek kök ayrı ayrı denetim kapsamına alındı. Bu tur, önceki denetim kayıtlarında atlandığı belirtilen 11–15 grubunu ve tek kalan 21. kökü işledi. Kategori kaynak/provenans denetimi tamamlandı; bu ifade edebî kalite, tam eser metni veya yayın onayı anlamına gelmez.
