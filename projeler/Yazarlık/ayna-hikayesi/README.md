@@ -20,6 +20,7 @@ Aynadaki Tanrı/Yaratıcı ile diyalog fikrinin yanına kullanıcı isteğiyle M
 - 2026-03-09 [ChatGPT] `chatgpt_2026-03-09_ayna-hikayesi.md` — 2 mesaj — Bir hikaye taslağı bu. Adam, kendini bulutların üzerinde bir dev ayna karşısında aynadaki yansıyan silüetine bakarken bulur. (Öncesini hatırlamaz, o ana nasıl geldiğini vs. Sanki hayata İlk kez gözlerini o ayna karşısında açmış gibidir). Ke
 - 2026-03-09 [Gemini] `2026-03-09_adam-tanri-senin.md` — 2 mesaj — Bir hikaye taslağı bu. Adam, kendini bulutların üzerinde bir dev ayna karşısında aynadaki yansıyan silüetine bakarken bulur. (Öncesini hatırlamaz, o ana nasıl geldiğini vs. Sanki hayata İlk kez gözlerini o ayna karşısında açmış gibidir). Ke
 - 2026-11-29 [ChatGPT] `chatgpt_2026-11-29_kuranda-yarat-l-s-evreleri.md` — 5 mesaj — Kullanıcı, Kur’an’daki altı gün/evre anlatısını kozmoloji ve Dünya tarihine eşleyen altı aşamalı taslağın değerlendirilmesini istedi.
+- [Tarih doğrulanmadı] [ChatGPT] `Kurbanın Anlamı ve Değişimi` — 2 mesaj — Fedakârlık, teslimiyet, değer ve vazgeçme iradesi üzerine kavramsal/felsefi arka plan; hikâye kanonu veya sahne kararı değildir.
 
 ## Kanıt sınırı
 
