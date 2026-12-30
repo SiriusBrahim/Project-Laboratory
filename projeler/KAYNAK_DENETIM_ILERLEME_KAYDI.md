@@ -625,3 +625,27 @@ ChatGPT dışa aktarımının 173 sohbetlik sınıflandırması tamamlandığın
 - Diğer iki projede kaynak/kanıt sınırları tutarlı bulundu; belge düzeltmesi yapılmadı.
 
 **Grup sonucu:** Beş proje denetlendi. Celebrity Score'da dört, Cinethos'ta dört belge güncellendi. Cinethos manifestindeki 25 harici dosyanın 25'i GitHub ağacında bulundu. At Yarışı DB/CSV ekleri ve Dilekçe HTML eki erişilemediği için içerikleri uydurulmadı; hiçbir eksik dosya tamamlandı sayılmadı.
+
+
+### 2026-12-31 — Aşama 4 beşinci beşli: uygulama/oyun kaynak ve mimari sınır denetimi
+
+**Denetlenen proje kökleri (beşli 5):**
+1. `projeler/Uygulama/element-savas-oyunu`
+2. `projeler/Uygulama/ilham-uygulamasi`
+3. `projeler/Uygulama/iz-game`
+4. `projeler/Uygulama/kelime-labirenti`
+5. `projeler/Uygulama/kitap-parcalari-arsivi`
+
+**Proje bulguları:**
+- **Element Savaş Oyunu:** Bir Gemini + bir ChatGPT sohbeti. Kullanıcının elementleri birleştirerek oyun içi savaş aracı üretme çekirdek fikri belgelenmiş; platform, oyun türü, bilimsel gerçekçilik ve kurallar seçilmemiştir. ChatGPT mesajına bağlı 2.775 byte `Notes_261029_212803.txt` eki GitHub'da bulunur; bağımsız sohbet veya doğrulanmış bilimsel kaynak değildir.
+- **İlham Uygulaması:** 11.10.2026 tarihli tek Gemini sohbeti / 2 mesaj. Kullanıcı mevcut GitHub uygulaması ve yerel dosyası için inceleme istemiştir. Yerel kod eki kaynak ZIP/GitHub proje klasöründe yoktur; Gemini'nin Tkinter/threading/PDF/JSON açıklamaları kaynak kodla bağımsız doğrulanamaz.
+- **İZ Game:** 4 Gemini sohbeti / 32 mesaj + 1 ChatGPT sohbeti / 100 mesaj = 5 sohbet / 132 mesaj. `EXTERNAL_SOURCES.md` manifestinde 54 kayıt ve GitHub ağacında 54 dosya vardır. Kullanıcının 2D + raycasting görseli, dört yön, manuel 48 harita, duvarsız mini map ve 3–4 koridorluk rota kuyruğu kararları belgelerde tutarlıdır. Bu kaynaklar güncel APK/build veya 48 haritanın test edildiğini kanıtlamaz.
+- **Kelime Labirenti:** Mobil Lades ile aynı Gemini transkriptinin sonraki 3 kullanıcı turu ve 3 yanıtından oluşur; bağımsız sohbet değildir. Kaynak dosyasının adı `2026-03-19_oyuncu-lades-oyun.md` iken bu segmente ait mesaj zamanları 09.04.2026 10:19–10:36 UTC'dir. Dosya adı ile segment tarihi arasındaki fark source index ve timeline'da açıklandı; Mobil Lades'in ilk iki turu 19.03.2026'dır.
+- **Kitap Parçaları Arşivi / PDF Bilgi Motoru:** 1 Gemini + 1 ChatGPT sohbeti / 10 mesaj. 30.12.2026 tarihli kullanıcı onayıyla genel amaçlı, Antik Bilgi Ağı'ndan bağımsız ve çekirdeğinde AI/LLM kullanmayan bilgi motoru vizyonu geçerlidir. İlk sohbetin LLM/embedding önerileri tarihsel öneridir; sentezde embedding kullanımıyla ilgili muğlak cümle AI/LLM'siz çekirdeğe uygun, açıklanabilir sözcüksel/istatistiksel arama olarak netleştirildi. VISION, DECISIONS, CURRENT_STATUS ve TIMELINE bu sınırla tutarlıdır.
+
+**Uygulanan düzeltmeler:**
+- Kitap Parçaları Arşivi `DETAILED_SOURCE_SYNTHESIS.md`: embedding/vektör yaklaşımına ilişkin muğlak ifade, AI/LLM'siz çekirdek kararıyla uyumlu biçimde netleştirildi.
+- Kelime Labirenti `gemini-source-segment-index.md` ve `TIMELINE_VE_KARARLAR.md`: kaynak dosya adı öneki ile 09.04.2026 segment zamanları arasındaki fark belgelendi.
+- Diğer üç projede kanıta dayalı düzeltme gerektiren bir çelişki bulunmadı.
+
+**Grup sonucu:** Beş proje denetlendi. İZ Game'in 54/54 harici kaynak dosyası eşleşti. Element Savaş ek notu GitHub'da mevcut; İlham'ın yerel kod eki mevcut değil. Hiçbir eksik kod veya ikili dosya tamamlandı sayılmadı; build/cihaz testleri yapılmadı.
