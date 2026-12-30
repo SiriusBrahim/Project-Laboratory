@@ -601,3 +601,27 @@ ChatGPT dışa aktarımının 173 sohbetlik sınıflandırması tamamlandığın
 - Dört dosya GitHub'dan tekrar okundu; PROJECT_HISTORY içindeki doğrudan Gemini satır sayısı 17 olarak doğrulandı.
 
 **Grup sonucu:** Beş proje incelendi; AI Yazar Stüdyosu'nda dört belge düzeltildi. Diğer dört projede kanıtla desteklenen içerik düzeltmesi gerektiren bir tutarsızlık bulunmadı. Bu turda uygulama build'i, canlı servis veya cihaz testi yapılmadı; fikir ve mimari notları çalışan ürün kanıtı sayılmadı.
+
+
+### 2026-12-31 — Aşama 4 dördüncü beşli: uygulama kaynak ve ek dosya denetimi
+
+**Denetlenen proje kökleri (beşli 4):**
+1. `projeler/Uygulama/ar-gorev-uygulamasi`
+2. `projeler/Uygulama/at-yarisi-analiz`
+3. `projeler/Uygulama/celebrity-score`
+4. `projeler/Uygulama/cinethos`
+5. `projeler/Uygulama/dilekce-studyosu-ai`
+
+**Proje bulguları:**
+- **AR Görev ve Yerel Ödül Uygulaması:** 29.01.2025 tarihli tek ChatGPT sohbeti / 2 mesaj. Yerel işletme indirimlerini görev tamamlamaya ve AR haritasındaki motivasyon noktalarına bağlama fikri doğru ayrıştırılmış. Hedef kullanıcı/şehir, ödül doğrulama, işletme katılımı, gizlilik, gelir ve teknoloji açık; kod/prototip kanıtı yok.
+- **At Yarışı Analiz:** Tek ChatGPT sohbeti. JSON transcript metadata 125 mesaj, kaynak indeksi 122 metin mesajı gösterir; bu fark ek taşıyıcı/boş kayıtlarla açıklanmıştır. İki `tjk_turkish_only.db` eki ve bir CSV metadata kaydı var, ancak dosya baytları erişilebilir değil. DB/CSV içeriği, SQL şeması, scraper ve tahmin modeli doğrulanamaz. Kullanıcının açık tercihi bahis/ROI optimizasyonu değil, tahmin odaklı sistemdir.
+- **Celebrity Score / Public Pulse:** Doğrudan kaynaklar 2 Gemini + 1 ChatGPT = 3 sohbet. 10.08.2026 telefon karşılaştırma sohbeti ayrı projeye aittir. Telefon kaydı PROJECT_HISTORY ve TIMELINE'dan çıkarıldı; DECISIONS ve NEXT_STEPS sayımları 2 Gemini + 1 ChatGPT olarak düzeltildi. 17.10 Gemini transkriptindeki CineTrack pasajları ayrı ürün bağlamıdır.
+- **Cinethos:** 22 Gemini + 10 ChatGPT = 32 doğrudan sohbet / 741 mesaj; ChatGPT kaynak indeksindeki 10 doğrudan sohbet 361 mesaj olarak doğrulanmıştır. Harici kaynak manifesti 25 kayıt ve GitHub ağacı 25 dosya olarak eşleşir. ChatGPT indeksindeki aynı `Otomasyonları Hatırlama` çapraz bağlam satırı bir kez bırakıldı. Kaynak sentezindeki ham sohbetlerin GitHub'a kopyalandığı izlenimi düzeltilerek, ZIP içindeki `ham_sohbetler/` klasörü ile GitHub proje klasörü ayrıştırıldı. DECISIONS ve NEXT_STEPS belgeleri kaynaklarda açıkça bulunan ürün tercihleri ve doğrulama öncelikleriyle genişletildi.
+- **Dilekçe Stüdyosu AI:** 10.03.2026 tarihli tek Gemini sohbeti / 5 mesaj. Tek operatörlü kişisel kullanım, önce olay anlatımı/AI analizi ve kısa taslak, taslak onayından sonra kimlik bilgileriyle kişiselleştirme, mevcut işlevleri koruma ve kısa/resmî üslup talepleri belgeler arasında tutarlı. Ekli HTML kaynak baytları mevcut değil; Gemini'nin API entegrasyonu iddiası kod veya çalışan entegrasyon kanıtı değildir.
+
+**Uygulanan düzeltmeler:**
+- Celebrity Score: PROJECT_HISTORY, TIMELINE, DECISIONS ve NEXT_STEPS kaynak sahipliği/sayım düzeltmesi.
+- Cinethos: DECISIONS ve NEXT_STEPS kaynak temelli karar/doğrulama bilgileriyle genişletildi; ChatGPT kaynak indeksindeki yinelenen çapraz bağlam satırı kaldırıldı; sentezde ham transkriptlerin konumu netleştirildi.
+- Diğer iki projede kaynak/kanıt sınırları tutarlı bulundu; belge düzeltmesi yapılmadı.
+
+**Grup sonucu:** Beş proje denetlendi. Celebrity Score'da dört, Cinethos'ta dört belge güncellendi. Cinethos manifestindeki 25 harici dosyanın 25'i GitHub ağacında bulundu. At Yarışı DB/CSV ekleri ve Dilekçe HTML eki erişilemediği için içerikleri uydurulmadı; hiçbir eksik dosya tamamlandı sayılmadı.
