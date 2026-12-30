@@ -602,3 +602,17 @@ Ham dışa aktarımın 156–165. kronolojik kayıtları tam mesaj sayılarıyla
 - Daha önce kaldırılmış KPSS projesiyle ilişkili devam sohbeti — “KPSS Promptu Hazırlama” — `6b244056-3e64-83ed-a1a4-7072e174cab7` — 162 mesaj. 2026-12-24 tarihli kullanıcı kaldırma kararı korunmuştur; bu kayıt proje envanterine geri eklenmemiştir.
 
 Bu on kaydın toplamı 339 mesajdır (61 kullanıcı, 278 asistan). Kaynakların ham JSON'daki varlığı korunur; proje dışı olarak sınıflandırılan sohbetler proje klasörlerine veya kaynak indekslerine eklenmez.
+
+
+## 2026-12-30 — Son grup kaynak denetimi (166–172. kayıtlar)
+
+- KPSS Tercih Analizi ve Excel Otomasyonu (kullanıcı talebiyle kaldırılmış; yeniden etkinleştirilmedi):
+  - 2026-12-18 — KPSS Promptu Hazırlama (1) — `6b2525aa-67dc-83eb-9618-9033737c9a07` — 57 mesaj.
+  - 2026-12-18 — KPSS Promptu Hazırlama (2) — `6b253339-c0b8-83eb-bd97-6fba1572dd76` — 54 mesaj.
+  - 2026-12-18 — KPSS Promptu Hazırlama (3) — `6b254616-0fd8-83ed-8617-177d3ad2ea18` — 52 mesaj.
+- Proje dışı / tekil kişisel çalışma: “Akışı Bozan Cümle” — `6b26dc18-015c-83ed-b0c8-1dca333c169e` — 25 mesaj.
+- Proje dışı / kişisel sohbet yanıtı: “Esprili Cevap Yazma” — `6b27ba25-00e4-83eb-8ef7-852f647a2ca9` — 30 mesaj.
+- CineTrack / Cinethos doğrudan kaynak: “Dalları Birleştirme” — `6b2934cd-f50c-83ed-bbea-28b850c74138` — 9 mesaj. Cinethos dal geçmişi/aktarımı ve güvenli silme adayları üzerine. Cinethos kaynak indeksine eklendi.
+- Genel arşiv/otomasyon çapraz bağlamı: “Otomasyonları Hatırlama” — `6b298c02-3c00-83eb-a975-b456cc00063a` — 23 mesaj. Gemini Project Review ve Writing Review otomasyonlarının hatırlanması ile ChatGPT Projelerinin merkezi GitHub arşivine eşleştirilmesi talebini içerir. Yeni proje kökü değildir; asistanın önceki teknik durum özeti bağımsız doğrulanmış uygulama kanıtı sayılmaz.
+
+Bu son grubun toplamı 7 sohbet / 250 mesajdır (85 kullanıcı, 165 asistan). Üç KPSS sohbeti önceki kullanıcı kaldırma kararı nedeniyle aktif proje eşleşmesi değildir. Böylece kaynak JSON'lardaki 173 sohbetin kronolojik denetimi tamamlanmıştır. Ham JSON/ZIP/transkript GitHub'a kopyalanmamıştır.
