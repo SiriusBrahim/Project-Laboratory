@@ -69,6 +69,7 @@ jobs:
           python scripts/gemini_project_review.py "${args[@]}"
 
       - name: Create or update project review PR
+        id: pr
         if: steps.review.outputs.has_project == 'true'
         uses: peter-evans/create-pull-request@v7
         with:
@@ -105,7 +106,7 @@ jobs:
           REVIEW_OUTCOME: ${{ steps.review.outcome }}
           HAS_PROJECT: ${{ steps.review.outputs.has_project }}
           PROJECT_SLUG: ${{ steps.review.outputs.slug }}
-          PR_OUTCOME: ${{ steps.create-pull-request.outcome }}
+          PR_OUTCOME: ${{ steps.pr.outcome }}
         run: |
           {
             echo "# Gemini proje incelemesi"
