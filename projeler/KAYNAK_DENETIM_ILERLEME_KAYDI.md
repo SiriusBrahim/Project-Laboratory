@@ -757,3 +757,30 @@ ChatGPT dışa aktarımının 173 sohbetlik sınıflandırması tamamlandığın
 - 13 Bulut / Sonsuz Merdiven: ChatGPT düşünce deneyi kaydı doğrudan kaynak toplamından çıkarılarak çapraz bağlam olarak işaretlendi; doğrudan kaynak sayımı 2 Gemini sohbeti / 6 mesaj olarak açıklandı.
 
 **Grup sonucu:** Beş proje denetlendi. İki projede belge kapsamı/sayımı düzeltildi. Yankı Odası ek dosya manifesti 2 kayıt / 2 hedef dosya düzeyinde yapısal olarak eşleşiyor; hash yeniden hesaplanmadı. Bu denetim, eserlerin tam metinlerinin editoryal veya edebî kalite onayı değildir.
+
+
+### 2026-12-31 — Yazarlık kategorisi ikinci beşli: içerik, kaynak ve provenans denetimi
+
+**Kapsam sırası uzlaştırması:** Git ağacındaki 21 Yazarlık proje kökü alfabetik olarak sıralandığında ilk beşli 1–5, bu bölümdeki ikinci beşli 6–10, henüz incelenmemiş üçüncü beşli 11–15, daha önce denetlenmiş dördüncü beşli 16–20 ve son tek kök 21. sıradadır. Önceki akışta dördüncü beşliye doğrudan geçildiği için 6–15 aralığındaki iki grup atlanmıştı. Önceki “beşinci ve son beşli kaldı” ifadesi kapsam hesabı açısından doğru değildi; 21. kök tek başına beşli değildir. Bu tur, eksik ikinci beşliyi tamamlar.
+
+**Denetlenen proje kökleri (Yazarlık beşli 2):**
+1. `projeler/Yazarlık/dunyanin-sonu`
+2. `projeler/Yazarlık/gece-yarisi-ve-neon-isiklari`
+3. `projeler/Yazarlık/golge-han`
+4. `projeler/Yazarlık/kotu-karakter-tasarimi`
+5. `projeler/Yazarlık/men-rabbuke`
+
+**Proje bulguları:**
+- **Dünyanın Sonu:** 1 Gemini + 1 ChatGPT = 2 doğrudan sohbet / 25 mesaj. 2026-12-22 tarihli 31.849 byte'lık `sources/2026-12-22-kaynak-sohbet-arsivi.md`, Dinozor/UFO roman hattından ayrı bir kıyamet temalı sinematik video çalışmasını belgeler. Ortak proje adı iki anlatının aynı eser/evren olduğunu kanıtlamaz; ayrım README, CURRENT_STATUS, PROJECT_HISTORY, TIMELINE ve synthesis içinde korunuyor. Dış binary dosya yoktur; video için WAV ve görseller kaynak arşivinde adı geçse de GitHub proje ağacında bulunmaz. Eksik `EXTERNAL_SOURCES.md` manifesti 0 dosya kaydıyla eklendi.
+- **Gece Yarısı ve Neon Işıkları:** 1 ChatGPT sohbeti / 10 mesaj; Gemini kaynağı yok. 2026-12-23 tarihli 34.328 byte'lık kaynak sohbet arşivi ilk tamamlanmış kısa hikâye taslağının varlığını bildirir; nihai kullanıcı kabulü görünmez. TIMELINE dosyasında yanlış “Gemini ve ChatGPT” frontmatter'ı, GitHub'da ham `ham_sohbetler/` varmış izlenimi, hatalı biçimlenmiş karar satırı ve kanıtlanmamış “AKTİF” etiketi düzeltildi. Kaynak arşivi ham transkript veya harici binary sayılmadı. Eksik `EXTERNAL_SOURCES.md` manifesti 0 dosya kaydıyla eklendi. Şarkılardan esinlenen öykü, Suno/şarkı üretimi projesi değildir.
+- **Gölge Han: 313:** 5 Gemini + 6 ChatGPT = 11 doğrudan sohbet / 417 mesaj. İki genel yazarlık/derleme sohbeti ChatGPT kaynak indeksinde çapraz bağlam olarak görünür ve doğrudan toplama dahil değildir. Ayrıntılı sentez, mevcut 11 kaynaklık tarihsel akışa, kullanıcı tercihleri/asistan önerisi ayrımına ve açık yayın/editoryal konulara göre genişletildi. `EXTERNAL_SOURCES.md` içindeki beş PDF/EPUB kaydının beş hedef dosyası Git ağacında mevcuttur; ağaçtaki byte boyutları manifest boyutlarıyla eşleşir. SHA-256 değerleri bu turda binary byte'larından yeniden hesaplanmadı. Dört görsel asset pointer'ı yalnızca metadata olarak kayıtlıdır; binary içerikleri çözümlenememiştir ve GitHub'a yüklenmemiştir.
+- **Kötü Karakter Tasarımı:** 1 ChatGPT sohbeti / 2 mesaj. Sentezde ham transkriptin proje içindeki `ham_sohbetler/` altında saklandığına ilişkin yanlış ifade kaldırıldı; GitHub'da transkript bulunmadığı, yalnızca kaynak indeks/referansının tutulduğu açıklandı. Karakter türü, evreni, motivasyonu ve eser kapsamı belirlenmemiştir; asistan önerileri kanon sayılmadı. Eksik `EXTERNAL_SOURCES.md` manifesti 0 dosya kaydıyla eklendi.
+- **Men Rabbüke:** 1 ChatGPT sohbeti / 4 mesaj. Siyah ekran, tekrarlanan “Men Rabbüke?” sorusu ve ses tasarımı merkezli kısa film fikri kaynakla tutarlıdır. ZIP'teki “Dünyanın Sonu Kısa Filmi” klasör adının bu projeye eşlenmesi, kıyamet temalı “Dünyanın Sonu” romanından ayrı tutulmuştur. Tam senaryo, storyboard/görsel, ses, kurgu veya yayın kanıtı GitHub proje klasöründe yoktur. Eksik `EXTERNAL_SOURCES.md` manifesti 0 dosya kaydıyla eklendi.
+
+**Uygulanan düzeltmeler:**
+- Gece Yarısı ve Neon Işıkları `TIMELINE_VE_KARARLAR.md`: kaynak türü ve mesaj sayısı, ham transkript erişim sınırı, karar yaşam döngüsü ve onay statüsü düzeltildi.
+- Kötü Karakter Tasarımı `sources/DETAILED_SOURCE_SYNTHESIS.md`: var olmayan yerel transkript yolu iddiası kaldırıldı; kullanıcı kapsamı ve kanıt sınırı netleştirildi.
+- Gölge Han `sources/DETAILED_SOURCE_SYNTHESIS.md`: kaynak akışı, yaratıcı kararlar, editoryal belirsizlikler ve ek dosya provenansı genişletildi.
+- Dünyanın Sonu, Gece Yarısı ve Neon Işıkları, Kötü Karakter Tasarımı ve Men Rabbüke için eksik `sources/EXTERNAL_SOURCES.md` manifestleri 0 doğrulanmış dosya kaydıyla oluşturuldu.
+
+**Grup sonucu:** Beş proje kökü incelendi. Üç içerik/provenans belgesi düzeltildi; dört eksik boş harici kaynak manifesti oluşturuldu. Gölge Han'daki beş binary hedef dosya ve byte boyutları yapısal olarak doğrulandı; hash'ler yeniden hesaplanmadı. Kaynak ZIP'inde veya dışa aktarımda adı geçen, fakat GitHub'da bulunmayan transkript, görsel, WAV, storyboard ve prodüksiyon dosyaları varmış gibi gösterilmedi. Build/test veya edebî kalite onayı yapılmadı.
