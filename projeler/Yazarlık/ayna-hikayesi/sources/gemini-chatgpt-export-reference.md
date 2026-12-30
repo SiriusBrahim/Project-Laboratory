@@ -9,6 +9,8 @@
 - 2026-03-09_adam-tanri-senin.md — 2 mesaj; 2025 Tanrı ile Diyalog sahnesinin 2026 Ayna taslak evrenindeki devamı.
 
 ## ChatGPT kaynakları
+
+- 2024-06-30 — Matrix Simülasyonu İpuçları — `9a69a869-f21d-4e94-9c2b-adb600905bb6` — 2 mesaj; kullanıcı talebiyle Ayna Hikâyesi'nin tematik referans arşivine alındı, ancak doğrudan hikâye kanonu değildir.
 - 2024-06-30 chatgpt_2024-06-30_matrix-simulasyonu-ipuclar.md.
 - 2025-06-04 chatgpt_2025-06-04_tanr-ile-diyalog.md.
 - 2025-06-04 chatgpt_2025-06-04_ozgurluk-ve-sorumluluk.md.
