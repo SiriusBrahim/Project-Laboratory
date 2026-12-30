@@ -341,3 +341,9 @@ Bu grup yeni proje kökü oluşturmaz. Kanonik proje klasörleri sayısı deği�
 - **Kullanıcı talebiyle kaldırılmış proje:** “KPSS Promptu Hazırlama (1)” (57 mesaj), “KPSS Promptu Hazırlama (2)” (54 mesaj) ve “KPSS Promptu Hazırlama (3)” (52 mesaj). Bunlar 2026-12-24 tarihinde kaldırılan KPSS Tercih Analizi ve Excel Otomasyonu'nun devam kaynaklarıdır; proje envanterine geri eklenmedi.
 
 Son grup 7 sohbet / 250 mesajdır. Bu grupla 173 sohbetlik dışa aktarımın kronolojik kaynak denetimi tamamlanmıştır. Kanonik proje kökü sayısı değişmemiştir.
+
+## İş Fikirleri kategorisine kullanıcı kararıyla atanan projeler (31.12.2026)
+- **Podcast Projesi** — `Is_Fikirleri/podcast-projesi` (1 Gemini sohbeti / 2 mesaj; ChatGPT dışa aktarımında doğrudan kaynak yok).
+- **YouTube Film Tanıtım Shorts** — `Is_Fikirleri/youtube-film-tanitim-shorts` (1 ChatGPT sohbeti / 2 mesaj).
+
+Bu iki kayıt yeni proje oluşturmaz; mevcut iki proje kökünün kategori konumu kullanıcı talimatıyla değiştirilmiştir.
