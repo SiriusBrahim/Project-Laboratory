@@ -381,3 +381,18 @@ Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç t
 
 
 **Ek belge tutarlılığı kontrolü:** Dünyanın Sonu README, CURRENT_STATUS ve DECISIONS içindeki yazılım/derleme şablonu kalıntıları roman/video üretim durumu ve açık kanon sorularına göre düzeltildi. Kötü Karakter Tasarımı PROJECT_HISTORY'deki kaynak metadata'sının konumu, GitHub'da ham transkript bulunduğu izlenimi vermeyecek şekilde güncellendi. Beş proje kökünün her birinde altı kök standart belge + bir ayrıntılı sentez (7/7) ve ChatGPT kaynak indeksi mevcuttur.
+
+
+## 33. 31.12.2026 — Aşama 4 Yazarlık kategorisi üçüncü beşli kaynak ve provenans denetimi
+
+**Denetlenenler:** Podcast Projesi, Sarı Romanı Yayınlama, Şeytanın Gözyaşları, Şeytanın Laneti, Sirius Atlantis / Sirius Antika.
+
+| Proje | Denetim sonucu | İşlem / açık durum |
+|---|---|---|
+| Podcast Projesi | 1 Gemini / 2 mesaj. Klasör Yazarlık altında, README kategorisi İş Fikri; ZIP referansı Is_Fikirleri yolunu gösteriyor. Ham transkript GitHub ağacında yok. | Sentezdeki ham transkriptin `ham_sohbetler/` içine kopyalandığı iddiası kaldırıldı; zaman çizelgesinin kaynak sınırı düzeltildi. Kategori/yol uyuşmazlığı ve EXTERNAL_SOURCES manifest eksikliği açık kaldı. |
+| Sarı Romanı | 3 Gemini / 81 mesaj. | Yedi temel belge arasında kaynak kapsamı uyumlu; ChatGPT indeksi bulunmaması, ChatGPT kaynağı olmadığı için kusur sayılmadı. Yayın ve tam metin doğrulanmadı. |
+| Şeytanın Gözyaşları | 1 ChatGPT / 4 mesaj. | Kaynak referansındaki yanlış ZIP klasör yolu doğru proje klasörüyle değiştirildi. |
+| Şeytanın Laneti | 1 ChatGPT / 4 mesaj. | Ayrı Şeytanın Gözyaşları sohbetinin DECISIONS/NEXT_STEPS'e kaynak gibi karışması temizlendi; iki proje ayrımı korundu. |
+| Sirius Atlantis / Sirius Antika | 1 Gemini / 5 mesaj + 7 ChatGPT / 40 mesaj = 8 sohbet / 45 mesaj. | Başka projeye taşınan 2026-03-20 sohbeti beş kapsam belgesinden çıkarıldı; çapraz proje notu eklendi. Teknik bilgi bankası kanon dışı referans olarak kalır. |
+
+**Grup sonucu:** Beş proje denetlendi; 9 proje belgesi güncellendi. Kayıtların kaynak kapsamı ve provenans sınırları düzeltildi. Podcast klasör kategorisi ile klasör yolu arasındaki uyuşmazlık kullanıcı kararı olmadan çözülmedi. Bu denetim tam metin, yayın, build veya teknik test onayı değildir.
