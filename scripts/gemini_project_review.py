@@ -226,12 +226,11 @@ def make_context(root: Path, project: dict) -> tuple[str, list[str], bool, str]:
         pieces[2] = ("ÖNCEKİ GEMINI RAPORU", previous or "Önceki rapor yok.")
         context = "\n\n".join("### " + title + "\n" + value for title, value in pieces)
         was_cut = True
-    used = [".github/workflows/gemini-project-review.yml", "GEMINI.md",
-            project["readme"], "raporlar/yazarlik/eser-envanteri.json",
-            "config/project-review-kapsam.json"]
+    used = ["GEMINI.md", project["readme"]]
     if project["report_path"].is_file():
         used.append(project["report_path"].relative_to(root).as_posix())
-    used.append("git diff: " + baseline + "..HEAD")
+    if baseline:
+        used.append("git diff: " + baseline + "..HEAD")
     return context, used, was_cut, baseline
 
 def classify_error(error: Exception) -> str:
@@ -307,6 +306,12 @@ def validate_payload(payload: dict) -> tuple[dict, str]:
         raise ValueError("context_truncated boolean olmalı.")
     return result, finish
 
+def merge_success_state(old_state: dict, updates: dict) -> dict:
+    # Preserve every legacy key; only add or replace explicitly supplied fields.
+    merged = dict(old_state)
+    merged.update(updates)
+    return merged
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--force-review", action="store_true")
@@ -357,9 +362,8 @@ def main() -> int:
         print("Model context_truncated=false döndürdü ancak gerçek bağlam kesildi; rapor reddedildi.", file=sys.stderr)
         write_run_record(root, {"status": "rejected", "api_requests": 1, "model_id": model}, args.dry_run)
         return 1
-    state = dict(project["state"])
     now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
-    state.update({
+    state = merge_success_state(project["state"], {
         "provider": state.get("provider", "gemini"),
         "project_slug": project["slug"],
         "last_reviewed_commit": git_text(root, "rev-parse", "HEAD"),
@@ -462,6 +466,26 @@ def run_self_tests() -> int:
             request = mocked.call_args.args[0]
             self.assertEqual(request.get_header("X-goog-api-key"), "test-key")
             self.assertNotIn("key=", request.full_url)
+        def test_rpm_tpm_rpd_429_classification(self):
+            from io import BytesIO
+            for metric, expected in [
+                ("requests_per_minute", "quota_exceeded_rpm"),
+                ("tokens_per_minute", "quota_exceeded_tpm"),
+                ("requests_per_day", "quota_exceeded_rpd"),
+            ]:
+                err = urllib.error.HTTPError("https://example.invalid", 429, "quota",
+                    {}, BytesIO(json.dumps({"error":{"message":metric}}).encode()))
+                self.assertEqual(classify_error(err), expected)
+        def test_server_error_classification(self):
+            err = urllib.error.HTTPError("https://example.invalid", 503, "unavailable", {}, None)
+            self.assertEqual(classify_error(err), "server_error")
+        def test_timeout_classification(self):
+            self.assertEqual(classify_error(TimeoutError("timeout")), "timeout_or_network_error")
+        def test_old_state_fields_are_preserved(self):
+            old = {"provider":"gemini","project_slug":"old","legacy_custom_field":"keep"}
+            merged = merge_success_state(old, {"last_status":"success","schema_version":2})
+            self.assertEqual(merged["legacy_custom_field"], "keep")
+            self.assertEqual(merged["project_slug"], "old")
         def test_max_tokens_is_rejected(self):
             payload = {"candidates":[{"finishReason":"MAX_TOKENS","content":{"parts":[{"text":"{}"}]}}]}
             with self.assertRaises(ValueError):
@@ -470,6 +494,10 @@ def run_self_tests() -> int:
             payload = {"candidates":[{"finishReason":"STOP","content":{"parts":[{"text":"not json"}]}}]}
             with self.assertRaises(json.JSONDecodeError):
                 validate_payload(payload)
+        def test_context_truncation_flag(self):
+            value, cut = truncate_utf8("x" * 100, 20)
+            self.assertTrue(cut)
+            self.assertIn("BAĞLAM KESİLDİ", value)
     suite = unittest.defaultTestLoader.loadTestsFromTestCase(QuotaReviewTests)
     result = unittest.TextTestRunner(verbosity=2).run(suite)
     return 0 if result.wasSuccessful() else 1
