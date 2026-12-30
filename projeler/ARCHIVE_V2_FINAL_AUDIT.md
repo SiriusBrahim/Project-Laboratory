@@ -415,3 +415,6 @@ Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç t
 | Soma / Pentomino | ChatGPT 1 / 6 mesaj | Kaynak tutarlı. 2026-12-23 tarihli kapsamlı devir/arşiv belgesi türetilmiş proje dokümanıdır; ek ham sohbet sayılmaz. Prototip/CAD/STL/çözüm testi yok. |
 
 **Grup sonucu:** Dört proje denetlendi; Doğal Kafe'de 6 belge düzeltildi. Dört projede de `sources/EXTERNAL_SOURCES.md` bulunmadığından, sıfır dış kaynak beyanı ile manifest yokluğu birbirinden ayrılarak kaydedildi. Bu bölüm mühendislik veya üretim onayı değildir.
+
+
+**Ek düzeltme:** Fiziksel kategorisinin dört projesi için eksik `sources/EXTERNAL_SOURCES.md` manifestleri oluşturuldu. Her manifestte 0 doğrulanmış harici binary/doküman dosyası kaydedildi; konuşma kaynakları ve görsel pointer metadata'sı harici binary dosya gibi gösterilmedi. Natural Kafe'nin yedi görsel eki ayrı pending kaydında tutulur.
