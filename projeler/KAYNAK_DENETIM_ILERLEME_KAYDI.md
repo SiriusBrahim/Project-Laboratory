@@ -881,3 +881,19 @@ Bu işlem yalnızca kategori değişikliğidir; kaynak sohbet sayıları, proje 
 | Matematik İşlem Bulmacası | README'de dış kaynak sayısı 0 olarak belirtilmişti; manifest yoktu. | 0 doğrulanmış harici dosyalı manifest oluşturuldu. |
 
 **Grup sonucu:** Sekiz eksik kök için manifest oluşturuldu. At Yarışı ve Dilekçe ekleri yalnızca kaynakta görülen metadata/beyan düzeyinde tutuldu; dosya içerikleri mevcut değil. Hiçbir hash, kod, veri veya prototip testi uydurulmadı.
+
+
+### 2026-12-31 — Aşama 4 ek dosya manifestleri: ikinci sekiz eksik kök
+
+| Proje | Kontrol / provenans | Yapılan işlem |
+|---|---|---|
+| Sirius Enterprise Nexus | README'de dış kaynak sayısı 0; GitHub ağacında harici ek yok. | 0 doğrulanmış harici dosya manifesti eklendi. |
+| Spotify Playlist Scraper | README'de dış kaynak sayısı 0; GitHub ağacında harici ek yok. | 0 doğrulanmış harici dosya manifesti eklendi. |
+| AI Whispers | README'de dış kaynak sayısı 0; doğrulanmış video/ses/görsel binary'si yok. | 0 doğrulanmış harici dosya manifesti eklendi. |
+| Ayna Hikâyesi | Kaynak metinleri ve birleşik alt klasör arşiv belgeleri var; harici binary doğrulanmadı. | 0 doğrulanmış harici dosya manifesti eklendi. |
+| Bir Günlüğüne İnsan Olsaydın | README'de dış kaynak sayısı 0; harici ek dosya gösterilmedi. | 0 doğrulanmış harici dosya manifesti eklendi. |
+| Sirius Atlantis / Sirius Antika | README, başka AI yanıtlarına ait ekin arşivde olmadığını belirtiyor; dosya adı/ID/boyut yok. | 0 doğrulanmış binary + çözümlenmemiş ek referansı manifestte ayrıldı. |
+| Son Mesaj | README'de dış kaynak sayısı 0; harici video/görsel/ses dosyası doğrulanmadı. | 0 doğrulanmış harici dosya manifesti eklendi. |
+| Sonsuz Merdiven / 13 Bulut | README'de dış kaynak sayısı 0; kaynak sohbet metinleri harici ek değildir. | 0 doğrulanmış harici dosya manifesti eklendi. |
+
+**Grup sonucu:** İkinci sekiz eksik kök de manifestlendi. Sirius Atlantis'te arşivde bulunmadığı açıkça kaydedilmiş ek dosya yalnızca çözümlenmemiş referans olarak tutuldu. Bu güncelleme proje/kanon veya yayın durumunu değiştirmez.

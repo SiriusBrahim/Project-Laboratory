@@ -450,3 +450,12 @@ Sekiz proje için eksik manifest eklendi: Android Icon Pack, Antik Bilgi Ağı, 
 - Diğer dört projede manifest 0 doğrulanmış harici binary/doküman beyanıyla oluşturulmuştur.
 
 **Sonuç:** Sekiz manifest GitHub'a eklendi; At Yarışı ve Dilekçe README'leri manifestlere bağlandı. Eksik binary'ler yerine dosya üretilmedi ve teknik test iddiası eklenmedi.
+
+
+## 39. 31.12.2026 — Aşama 4 ek dosya manifestleri: ikinci sekiz kök
+
+Sirius Enterprise Nexus, Spotify Playlist Scraper, AI Whispers, Ayna Hikâyesi, Bir Günlüğüne İnsan Olsaydın, Sirius Atlantis / Sirius Antika, Son Mesaj ve Sonsuz Merdiven / 13 Bulut için eksik `sources/EXTERNAL_SOURCES.md` dosyaları eklendi.
+
+Yedi manifest 0 doğrulanmış harici binary/doküman kaydı içerir. Sirius Atlantis manifesti, kaynak README'de anılan ancak arşivde bulunmayan ek yanıt dosyalarını çözümlenmemiş referans olarak ayırır; dosya kimliği, adı, boyutu veya içeriği uydurulmamıştır.
+
+**Sonuç:** İkinci sekiz manifest oluşturuldu. Bunlar harici dosya varlığı, eser tamamlanması, yayın veya teknik çalışma kanıtı değildir.
