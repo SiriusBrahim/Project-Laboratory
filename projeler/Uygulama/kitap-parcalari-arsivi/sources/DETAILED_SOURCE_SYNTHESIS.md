@@ -55,7 +55,7 @@ Güncel mimari sınırları:
 - **Sınıflandırma:** metin türü, konu, tema ve anlatım özellikleri için açıklanabilir etiketler ve güven düzeyleri.
 - **Kavram/varlık çıkarımı:** otomatik adayların insan tarafından doğrulanmış kayıtlardan ayrı tutulması.
 - **İlişki keşfi:** benzerlik, ortak varlık/kavram, bağlam ve karşıt fikir adayları; her ilişkinin gerekçesi ve pasaj kanıtı saklanmalı.
-- **Arama:** tam metin ve anlamsal arama birlikte değerlendirilebilir; embedding kullanımı güncel AI/LLM'siz çekirdek kararıyla uyumlu alternatifler üzerinden araştırılmalıdır.
+- **Arama:** tam metin, sözcüksel/istatistiksel özellikler, kontrollü sözlük ve ontoloji tabanlı açıklanabilir arama kullanılmalıdır. LLM veya embedding modeliyle üretilen vektörler AI/LLM'siz çekirdek kapsamında değildir; böyle bir yaklaşım ancak kullanıcı kararı değiştirilirse ayrıca ele alınabilir.
 - **Kalite ölçümü:** Precision, Recall, F1, Top-k, tutarlılık ve insan değerlendirmesi.
 
 TF-IDF, BM25, n-gram, sözlük/ontoloji, konu modelleme ve geleneksel istatistiksel sınıflandırma olası yöntemlerdir. Bunlardan hiçbiri henüz kullanıcı tarafından kesin teknoloji olarak seçilmemiştir.
