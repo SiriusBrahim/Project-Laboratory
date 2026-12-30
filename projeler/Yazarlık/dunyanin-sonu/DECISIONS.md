@@ -1,25 +1,16 @@
-# Dinozor-UFO Romanı - Kararlar
+# Dinozor-UFO Romanı — Kararlar
 
-## Doğrulanmış kararlar
+## Kaynakla desteklenen karar sınırı
 
-- Bu arşiv sohbetlerde açıkça ifade edilen kararları ve tercihleri kaydeder.
-- Belirsiz veya varsayıma dayalı bilgiler proje kararına dönüştürülmemiştir.
+- 2026-02-23 Gemini kaynağında kullanıcı Dinozor/UFO çıkış fikrini sundu.
+- 2026-03-02 ChatGPT sohbeti aynı roman hattının devamı olarak kaynak referansında eşleştirilmiştir.
+- 2026-12-22 tarihli kıyamet videosu aynı ad/tema yakınlığına rağmen ayrı kaynak hattı olarak tutulur. Aynı evren veya eser oldukları kanıtlanmadı; kullanıcı kararı olmadan birleştirilmez.
+- Asistan tarafından önerilmiş fakat kullanıcı tarafından açıkça benimsenmemiş olay örgüsü ayrıntıları nihai kanon değildir.
 
-## Belirtilmemiş / Açık soru
+## Belirtilmemiş / açık kararlar
 
-- Proje kapsamındaki açık kararlar, tamamlanmış bir karar olarak işaretlenmemiştir.
-- Kararların güncel ürün davranışına göre yeniden teyit edilmesi gerekir.
+- Dinozor/UFO romanının nihai olay örgüsü, karakterleri ve sonu.
+- 2026-12-22 video çalışmasının roman hattıyla olası evren bağlantısı.
+- Video için son görsel sırası, ses zamanlaması, kurgu ve yayın durumu.
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
-
-- Ham sohbet kaynakları: Gemini `1`, ChatGPT `1`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
-
-## Dış Kaynak Güncellemesi (2026-12-26)
-
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Kararların kaynak ve zaman çizelgesi: `TIMELINE_VE_KARARLAR.md`.
