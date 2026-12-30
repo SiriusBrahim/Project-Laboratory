@@ -9,6 +9,14 @@ on:
       - 'scripts/gemini_writing_review.py'
       - 'GEMINI.md'
       - '.github/workflows/automation-health-check.yml'
+  push:
+    branches:
+      - test/gemini-writing-review-single-request
+    paths:
+      - '.github/workflows/gemini-writing-review.yml'
+      - 'scripts/gemini_writing_review.py'
+      - 'GEMINI.md'
+      - '.github/workflows/automation-health-check.yml'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -142,6 +150,10 @@ jobs:
               needs_review=true
               if (( priority > 2 )); then priority=2; fi
             fi
+            if [[ "${{ github.event_name }}" == "push" && "$GITHUB_REF_NAME" == "test/gemini-writing-review-single-request" ]]; then
+              needs_review=true
+              if (( priority > 2 )); then priority=2; fi
+            fi
 
             if [[ "$needs_review" == "true" ]]; then
               if [[ "$priority" -lt "$selected_priority" ]] || { [[ "$priority" -eq "$selected_priority" ]] && [[ "$last_reviewed_at" < "$selected_oldest" ]]; }; then
@@ -201,11 +213,14 @@ jobs:
           if [[ "${{ github.event_name }}" == "workflow_dispatch" && "${{ inputs.dry_run }}" == "true" ]]; then
             args+=(--dry-run)
           fi
+          if [[ "${{ github.event_name }}" == "push" && "$GITHUB_REF_NAME" == "test/gemini-writing-review-single-request" ]]; then
+            args+=(--dry-run)
+          fi
           python scripts/gemini_writing_review.py "${args[@]}"
 
       - name: Create or update the single Gemini writing PR
         id: pr
-        if: github.event_name != 'pull_request' && steps.inventory.outputs.has_work == 'true' && steps.gemini.outcome == 'success' && inputs.dry_run != true
+        if: github.event_name != 'pull_request' && github.event_name != 'push' && steps.inventory.outputs.has_work == 'true' && steps.gemini.outcome == 'success' && inputs.dry_run != true
         uses: peter-evans/create-pull-request@v7
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
