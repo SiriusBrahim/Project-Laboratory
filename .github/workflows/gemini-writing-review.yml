@@ -3,7 +3,7 @@ name: Gemini Writing Review
 on:
   pull_request:
     branches:
-      - automation/gemini-writing-review
+      - main
     paths:
       - '.github/workflows/gemini-writing-review.yml'
       - 'scripts/gemini_writing_review.py'
