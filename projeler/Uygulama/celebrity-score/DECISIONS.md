@@ -18,7 +18,7 @@ Ham sohbetlerde önceki, kesinleşmiş bir ürün kararının sessizce kayboldu�
 
 ## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-- Ham sohbet kaynakları: Gemini `3`, ChatGPT `1`.
+- Doğrudan sohbet kaynakları: Gemini `2`, ChatGPT `1` (toplam 3 sohbet).
 - Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
 - Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
 - Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
@@ -36,3 +36,8 @@ Ham sohbetlerde önceki, kesinleşmiş bir ürün kararının sessizce kayboldu�
 - Doğrudan Celebrity Score kaynak kümesi 2 Gemini + 1 ChatGPT sohbetidir. ChatGPT sohbeti 6acbbb95-9b38-83eb-96d1-5cc33cb14d2e kimliğiyle conversations-001.json içinde doğrulandı; 8 mesaj düğümü vardır.
 - 17.10.2026 Gemini kaydındaki CineTrack pasajları ayrı ürün bağlamında tutulur; proje birleştirme kararı yoktur.
 - Kullanıcının 5 boyutlu ilk taslağı ile ChatGPT'nin daha sade MVP önerisi arasında seçim yapılmış değildir.
+
+
+## 2026-12-31 — Doğrudan kaynak sayımı
+
+10.08.2026 telefon karşılaştırma sohbeti ayrı `telefon-karsilastirma-uygulamasi` projesine aittir ve Celebrity Score'un doğrudan kaynak sayımına dahil edilmez. Doğrudan kaynak kapsamı 2 Gemini + 1 ChatGPT sohbetidir.
