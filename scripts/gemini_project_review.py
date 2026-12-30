@@ -244,6 +244,10 @@ def make_context(root: Path, project: dict) -> tuple[str, list[str], bool, str]:
     return context, used, was_cut, baseline
 
 def classify_error(error: Exception) -> str:
+    if isinstance(error, json.JSONDecodeError):
+        return "malformed_json"
+    if isinstance(error, ValueError):
+        return "invalid_output"
     if isinstance(error, urllib.error.HTTPError):
         if error.code == 429:
             body = ""
@@ -419,10 +423,13 @@ def main() -> int:
     else:
         project["report_path"].parent.mkdir(parents=True, exist_ok=True)
         project["state_path"].parent.mkdir(parents=True, exist_ok=True)
-        project["report_path"].write_text(report.rstrip() + "\n", encoding="utf-8")
-        tmp = project["state_path"].with_suffix(".json.tmp")
-        tmp.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        tmp.replace(project["state_path"])
+        report_tmp = project["report_path"].with_suffix(".md.tmp")
+        state_tmp = project["state_path"].with_suffix(".json.tmp")
+        report_tmp.write_text(report.rstrip() + "\n", encoding="utf-8")
+        state_tmp.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        # Both outputs are fully staged before either destination is replaced.
+        report_tmp.replace(project["report_path"])
+        state_tmp.replace(project["state_path"])
     write_run_record(root, record, args.dry_run)
     set_output("has_project", "true")
     set_output("slug", project["slug"])
