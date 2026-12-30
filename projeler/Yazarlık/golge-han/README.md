@@ -11,7 +11,7 @@
 - `NEXT_STEPS.md` — Henüz yanıtı veya doğrulaması olmayan işler.
 - `PROJECT_HISTORY.md` — Kaynak dosyaların kronolojik özeti.
 - `TIMELINE_VE_KARARLAR.md` — Kaynak/dosya bazlı zaman çizelgesi, karar yaşam döngüsü ve kaynaklar arası tutarlılık.
-- `ham_sohbetler/` — Ham kayıtlar; değiştirilmemiştir.
+- Ham sohbetlerin kaynak dosya adları `sources/gemini-chatgpt-export-reference.md` içinde listelenmiştir; ZIP içindeki `ham_sohbetler/` yolu GitHub proje klasöründe mevcut değildir.
 
 ## Kapsam notu
 
