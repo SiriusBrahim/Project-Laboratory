@@ -576,3 +576,28 @@ ChatGPT dışa aktarımının 173 sohbetlik sınıflandırması tamamlandığın
 **Açık kalanlar:** Eksik ZIP'ler yüklenmedi; çözümlenemeyen görsel pointer'ları ve boyut uyuşmazlığı çözülmedi; PixelFang'ın açık cihaz sorunları yeniden test edilmedi; hiçbir proje için bu turda build, CI veya canlı servis doğrulaması yapılmadı.
 
 **Grup sonucu:** Beş proje için belge ve kaynak eşlemesi denetlendi; iki dosyada sınırlı belge düzeltmesi yapıldı. Bu kayıt, uygulamaların çalıştığını veya tüm eklerin mevcut olduğunu iddia etmez.
+
+
+### 2026-12-31 — Aşama 4 üçüncü beşli: Uygulama proje içerik ve kaynak sahipliği denetimi
+
+**Denetlenen proje kökleri (beşli 3):**
+1. `projeler/Uygulama/adim-odullu-uygulama`
+2. `projeler/Uygulama/ai-kodlama-tarayicisi`
+3. `projeler/Uygulama/ai-yazar-studyosu`
+4. `projeler/Uygulama/android-icon-pack`
+5. `projeler/Uygulama/antik-bilgi-agi`
+
+**Proje bulguları:**
+- **Adım Ödüllü Uygulama:** Tek 15.07.2026 Gemini kaynağıyla erken fikir/iş modeli araştırması. “Yürüyüş Ödülü” aynı ürünün alternatif adı; ApproveMe ayrı projedir. Ödül fonlama, adım doğrulama, hile önleme, gelir modeli, platform ve pilot açık konulardır. Kod/pilot/yayın kanıtı yok.
+- **AI Agent Browser Studio:** Doğrudan kaynak indeksi 3 Gemini sohbeti / 9 mesajdır (AI Debate için iki sohbet, Coding Studio için bir sohbet). 03.10 ve 17.10 yerel/ücretsiz AI keşifleri doğrudan ürün gereksinimi değildir. Debate ve Coding Studio iki çalışma modu olarak aynı kanonik üründe tutulur; Electron/Tauri/DOM otomasyonu gibi öneriler kesinleşmiş teknoloji veya çalışan özellik değildir.
+- **AI Yazar Stüdyosu / Literary OS:** README, CURRENT_STATUS, synthesis ve kaynak referansı doğrudan Gemini 17/268 + ChatGPT 7/261 = 24 sohbet / 529 mesaj kapsamını gösteriyordu. Ancak PROJECT_HISTORY ve TIMELINE içinde eski Gemini kümesinden ayrılmış altı sohbet hâlâ doğrudan kronolojiye karışmıştı: 02-01 kişisel chatbot keşfi, 03-10 Dilekçe Stüdyosu, 10-03 ve 10-17 genel AI keşifleri, 10-21 AI Debate, 11-16 Coding Studio. Bu altı satır iki kronolojiden çıkarıldı; doğrudan kaynak sınırı DECISIONS ve NEXT_STEPS içinde de açıklandı. Project history'de doğrudan Gemini satır sayısı 17 olarak tekrar sayıldı.
+- **Android Icon Pack:** 02.01.2025 tarihli tek ChatGPT sohbeti / 2 mesaj. Sadece Android ikon paketi yapım yöntemini sormaktadır; ürün adı, tasarım, launcher uyumluluğu, kod veya yayın kararı yoktur.
+- **Antik Bilgi Ağı:** 24.10.2026 tarihli 1 Gemini + 2 ChatGPT sohbeti / 10 mesaj. Antik eser/yazıt/eski metinleri kaynaklarıyla ilişkilendiren erken ürün fikri. RAG, bilgi grafiği, keşif motoru ve bölgesel kapsam önerileri kullanıcı tarafından kesinleştirilmiş değildir. Oluşturulduğu söylenen ek dosyanın içeriği erişilebilir değil; bilimsel hipotezler kanıtlanmış bulgu olarak ele alınmamalıdır.
+
+**Uygulanan düzeltmeler — AI Yazar Stüdyosu:**
+- `PROJECT_HISTORY.md`: doğrudan olmayan altı Gemini kaydı kronolojiden çıkarıldı; 17 doğrudan Gemini kaydı kaldı.
+- `TIMELINE_VE_KARARLAR.md`: aynı altı kayıt doğrudan proje zaman çizelgesinden çıkarıldı; 24/529 kaynak kapsamı ve AI Agent Browser Studio ayrımı eklendi.
+- `DECISIONS.md` ve `NEXT_STEPS.md`: eski 23 Gemini sohbet sayımı, doğrudan 17/268 kaynak sayımıyla değiştirildi; kaynak sahipliği sınırı eklendi.
+- Dört dosya GitHub'dan tekrar okundu; PROJECT_HISTORY içindeki doğrudan Gemini satır sayısı 17 olarak doğrulandı.
+
+**Grup sonucu:** Beş proje incelendi; AI Yazar Stüdyosu'nda dört belge düzeltildi. Diğer dört projede kanıtla desteklenen içerik düzeltmesi gerektiren bir tutarsızlık bulunmadı. Bu turda uygulama build'i, canlı servis veya cihaz testi yapılmadı; fikir ve mimari notları çalışan ürün kanıtı sayılmadı.
