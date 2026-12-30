@@ -21,3 +21,8 @@ Kaynak kimliği `https://gemini.google.com/app/c2769a1be369d57a`. Orijinal konu�
 ## Karar durumu
 
 Grid yolu, harf bağlantıları ve soru sayısıyla artan seviye kullanıcı tarafından tarif edilmiştir. Harf yerleştirme yöntemi, sözlük, dallanma algoritması, yanlış cevap ve puanlama kuralları açık kalmıştır.
+
+
+## Kaynak dosyası tarih notu
+
+Tam Gemini transkripti kaynak ZIP'te `2026-03-19_oyuncu-lades-oyun.md` adıyla bulunur; ancak Kelime Labirenti'ne ait üç turun mesaj zamanları 09.04.2026 10:19–10:36 UTC'dir. Dosya adı öneki, bu segmentin konuşma tarihi değildir. Aynı transkriptin 19.03.2026 tarihli ilk iki turu Mobil Lades projesine aittir.
