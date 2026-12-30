@@ -316,7 +316,7 @@ Bu yedili grubun dört KPSS sohbeti kullanıcı talebiyle kaldırılan proje ola
 - **Sirius Atlantis / Sirius Antika:** 01.07.2026 tarihli kullanıcı sohbeti, Sirius Atlantis ve Sirius Antika adlarından yola çıkarak bağlantılı ama farklı sürümleri olan bir roman serisi geliştirme fikrini açıkça ortaya koyar. Diğer uzay/astronomi/Enok/komplo kayıtları referans malzemesi olarak kalır; otomatik olarak hikâye kanonu değildir.
 - **Gaia / Kaan / Aylin:** 20.03.2026 Gemini sohbetindeki AI felaketi ve zombi dışı biyolojik etki hattı, Bilimkurgu Evreni içinde alternatif hikâye adayı olarak işaretlendi. İsimler, “Sıfır Protokolü”, “Sinyal Paraziti” ve olay örgüsü Gemini önerisidir; kullanıcı tarafından kesinleştirilmemiştir.
 
-Bu düzeltmeler yeni kök proje oluşturmaz; kanonik proje sayısı **59** olarak kalır.
+Bu düzeltmeler yeni kök proje oluşturmaz. Güncel Git ağacında benzersiz kanonik kökler: **Uygulama 33 + Yazarlık 21 + Fiziksel 4 = 58 proje**. Eski proje adları/alias kayıtları ayrı kök olarak sayılmaz.
 
 
 ## 30.12.2026 — Proje sınıflandırması dışında tutulan içerik
