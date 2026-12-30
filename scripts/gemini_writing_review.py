@@ -223,6 +223,20 @@ def main():
         record={"status":status,"last_status":status,"api_requests":1,"model_id":model,
                 "duration_seconds":round(time.monotonic()-started,3),"work_slug":slug,
                 "last_error":str(exc)[:500]}
+        if not args.dry_run:
+            state_path=root/"raporlar/gemini/yazarlik-state"/(slug+".json")
+            old_state={}
+            if state_path.exists():
+                try: old_state=json.loads(state_path.read_text(encoding="utf-8"))
+                except Exception: old_state={}
+            old_state.update({
+                "last_status":"quota_exceeded" if status.startswith("quota_exceeded") else status,
+                "last_error":status,
+                "last_attempt_at":time.strftime("%Y-%m-%dT%H:%M:%SZ",time.gmtime()),
+                "model_id":model,"api_requests":1,
+                "duration_seconds":round(time.monotonic()-started,3)
+            })
+            atomic_write(state_path,json.dumps(old_state,ensure_ascii=False,indent=2)+"\n")
         out=root/("dry-run-output" if args.dry_run else ".automation-run")
         out.mkdir(parents=True,exist_ok=True)
         (out/"run.json").write_text(json.dumps(record,ensure_ascii=False,indent=2)+"\n")
