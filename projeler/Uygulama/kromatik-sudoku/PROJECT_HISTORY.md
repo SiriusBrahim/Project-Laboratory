@@ -7,6 +7,11 @@
 - 2026-08-31 - 2026-08-31_ucgen-piramit-hayir.md - 55 mesaj
 - 2026-09-25 - 2026-09-25_ucgen-kare-kucuk.md - 9 mesaj
 
+- 2026-06-05–06 - ChatGPT, `Kromatik Sudoku Tasarımı` — 37 mesaj.
+- 2026-08-15 - ChatGPT, `Kromatik Sudoku Projesi` — 15 mesaj.
+- 2026-09-25–10-22 - ChatGPT, `Piramit Şablonu Oluşturma` — 14 mesaj.
+- 2026-11-06–07 - ChatGPT, `Kod Hatası Düzeltme` — 38 mesaj.
+
 ## Kaynak sınırı
 
 Bu kronoloji ham sohbet dosyalarının tarih ve mesaj metadata'sına dayanır.
