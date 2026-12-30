@@ -675,3 +675,26 @@ ChatGPT dışa aktarımının 173 sohbetlik sınıflandırması tamamlandığın
 - Kur’an Çeviri, Matematik Bulmacası ve Mermer Ritim belgelerinde kaynakla çelişen içerik bulunmadı; değişiklik yapılmadı.
 
 **Grup sonucu:** Beş proje denetlendi. Kromatik Sudoku'da üç belge, Mobil Lades'te bir belge düzeltildi. Kromatik Sudoku manifesti 7/7 dosya eşleşmesi gösterdi; manifest dışındaki scriptin bağımlılığı eksik kaldı. Hiçbir kod çalıştırma veya uygulama testi yapılmadı.
+
+
+### 2026-12-31 — Aşama 4 yedinci beşli: uygulama kaynak ve proje sınırı denetimi
+
+**Denetlenen proje kökleri (beşli 7):**
+1. `projeler/Uygulama/onayla-beni`
+2. `projeler/Uygulama/telefon-karsilastirma-uygulamasi`
+3. `projeler/Uygulama/testmatik`
+4. `projeler/Uygulama/triangle-oyunu`
+5. `projeler/Uygulama/vortex-drift-313`
+
+**Proje bulguları:**
+- **Onayla Beni / ApproveMe:** 12.10.2026 tarihli 1 Gemini + 1 ChatGPT sohbeti. ChatGPT dışa aktarımında 12 mesaj kaydı (1 kullanıcı, 11 asistan) ve 13 mapping düğümü bulunur. Metin/ses olay anlatımı, kişiselleştirilmiş onay/sertifika, dört onay modu ve küçük ücretli işlem fikri tutarlıdır. 15.07 yürüyüş ödülü kaydı ayrı Adım Ödüllü Uygulama'ya aittir. Kod/ödeme/test kanıtı yok.
+- **Telefon Karşılaştırma:** 10.08.2026 tarihli tek Gemini sohbeti. Seçilen telefona benzer özellikte daha ucuz alternatif bulma fikri; Celebrity Score/PublicPulse'tan ayrı tutulmuştur. Telefon/fiyat kataloğu, mağaza API/lisansı, benzerlik algoritması ve prototip yok.
+- **Testmatik:** 24.05.2026 tarihli tek ChatGPT sohbeti/6 mesaj kaydı. Seviye profili, sınav/derse göre soru bankası, sınırsız pratik ve süre/soru limitli sınav modu kullanıcı tanımıdır. `Soru-sınav.txt` 6.265 byte asistanın ürettiği plan/tavsiye metnidir; tüm öneriler kullanıcı kararı değildir. Taslak ekran görüntüsü ve uygulama kodu yok. KPSS/LGS burada sınav kategorisi örneğidir; kaldırılmış KPSS Tercih Analizi projesiyle aynı proje değildir.
+- **Triangle / Üçgen Oyunu:** 08.11.2026 tarihli tek ChatGPT sohbeti/8 mesaj. Eşkenar üçgen kenarına paralel, içeri doğru kısalan çizgi için verilen ilk koordinat yanıtının orijinal kenar üzerinde kaldığı doğru şekilde tespit edilmiştir. Üçüncü köşe/yön ve “32 birim”in dik uzaklık olup olmadığı kullanıcı tarafından teyit edilmediğinden iki olası iç normal ayrı sunulur; nihai koordinat seçilmemiştir.
+- **Vortex Drift: 313:** 2 Gemini + 2 ChatGPT = 4 sohbet/24 mesaj. 5 dış kaynak manifest kaydı ve 5 GitHub dosyası eşleşir. 10.05 eski el konsolu araba oyunu fikri kullanıcının talimatıyla Vortex Drift'in ilk fikir parçası olarak bağlanmıştır. AKK kutup aracı sohbeti Antarktika Keşif Karakolu projesine taşınmış, Vortex aktif kaynak toplamından çıkarılmış; eski snapshot yalnızca tarihsel kayıt olarak kalmıştır. Kod/build/test kanıtı yok.
+
+**Önceki beşlinin düzeltmelerinin kontrolü:**
+- Kromatik Sudoku PROJECT_HISTORY başlığı ve kaynak sayımı Kromatik Sudoku olarak düzeltildi; 10.11 bilye/ritim sohbeti çıkarıldı, 4 ChatGPT kaynak satırı kronolojiye eklendi. NEXT_STEPS başlığı/sayımı düzeltildi. Manifest dışı `script2.py` bağımlılık açığı ve aynı TXT içeriğinin iki yoldaki kopyası kaynak sentezinde açıklandı.
+- Mobil Lades README, Gemini 5 mesaj + ChatGPT 4 mesajdan oluşan 2 sohbet/9 mesajlık kaynak kümesini ve Lades/Kelime Labirenti segment ayrımını netleştirdi.
+
+**Grup sonucu:** Beş proje denetlendi; önceki gruptan Kromatik Sudoku'da iki, Mobil Lades'te bir kaynak/başlık düzeltmesi doğrulandı. Vortex Drift manifesti 5/5 dosya eşleşmesi gösterdi. Bu gruptaki diğer beş projede kaynak sahipliği veya içerik çelişkisi görülmedi; build/test yapılmadı.
