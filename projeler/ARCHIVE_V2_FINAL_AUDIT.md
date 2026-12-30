@@ -235,3 +235,16 @@ Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç t
 | Kelime Labirenti | 1 Gemini sohbetinin 3 kullanıcı turu + 3 Gemini yanıtından oluşan segmenti. | Tam konuşma Mobil Lades ile ortak tek kaynak ZIP kaydıdır; Lades'in ilk 2 turu ile Kelime Labirenti'nin sonraki 3 turu ayrılır. Ham transkriptin GitHub'da bulunduğu izlenimi kaldırıldı; segment indeksi kaynak ZIP'i gösterir. |
 
 **Beşinci beşli sonucu:** Telefon karşılaştırma fikri Celebrity Score'dan ayrıldı; Mobil Lades–Kelime Labirenti tek Gemini kaynağının farklı mesaj segmentleri olarak korundu. İZ Game'in 8 içerik tekrar grubu provenance raporuna bağlandı. AR Görev ve Element Savaş kaynak yolları GitHub'da mevcut olmayan transkript klasörlerini işaret etmeyecek şekilde düzeltildi. Hiçbir kaynak veya binary silinmedi.
+
+
+## 22. 30.12.2026 — Aşama 3 altıncı beşli çapraz kaynak doğrulaması
+
+| Proje | Kontrol sonucu | Düzeltme / karar |
+|---|---|---|
+| Kitap Parçaları Arşivi / PDF Bilgi Motoru | 2 doğrudan kaynak / 10 mesaj: Gemini 1/2, ChatGPT 1/8. | 23.10.2026 Gemini `2026-10-23_metin-metnin-teknik.md` kaydı Son Kitap'tan ayrılıp bu projeye eklendi. Kullanıcının 30.12.2026 AI/LLM'siz mimari onayı geçerli yön; çalışan uygulama/performans kanıtı yok. |
+| Onayla Beni / ApproveMe | 2 kaynak sohbeti: Gemini 1, ChatGPT 1; ChatGPT 12 mesaj kaydı. | 15.07.2026 yürüyüş ödülü fikri Adım Ödüllü Uygulama'ya aittir; ApproveMe kapsamına dahil edilmedi. Kod/ödeme/canlı servis kanıtı yok. |
+| Sirius AI Haber | Doğrudan ürün kapsamı 14 sohbet / 500 mesaj (Gemini 10/334, ChatGPT 4/166); ayrıca 1 logo bağlamı adayı / 6 mesaj. | EXTERNAL_SOURCES manifestinde 40 kayıt bulunuyor; GitHub ağacında 37 dosya mevcut. Üç adet 58.961.468 byte ZIP kaydı aynı SHA-256 ile manifestte var ancak GitHub ağacında yok; PENDING olarak işaretlendi. İki committed duplicate grubu duplicate raporunda, üç ZIP alias'ı manifest-only bölümünde tutuluyor. |
+| Soma / Pentomino Fiziksel Bulmacası | 1 ChatGPT sohbeti / 6 mesaj; Gemini yok, dış kaynak dosyası yok. | Kaynak ZIP'teki Fiziksel Tetris sohbetinden çıkan Soma/Pentomino fikri; prototip veya fiziksel test kanıtı yok. |
+| Matematik İşlem Bulmacası | 1 ChatGPT sohbeti / 2 mesaj; Gemini yok, dış kaynak dosyası yok. | README ve sentezde GitHub'da bulunmayan `ham_sohbetler/` yolu kaldırıldı; kaynak JSON kimliğiyle izleniyor. Kod/prototip kanıtı yok. |
+
+**Altıncı beşli sonucu:** Kitap Parçaları Arşivi'nin Gemini kaynağı eklendi; Sirius AI Haber'de 40 manifest kaydı ile 37 mevcut binary arasındaki fark açıkça kaydedildi. Onayla Beni'nin yürüyüş ödülü fikri ve diğer projelerin kaynak sınırları korundu. Hiçbir kaynak veya binary silinmedi.
