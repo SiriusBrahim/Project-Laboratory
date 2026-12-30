@@ -30,3 +30,11 @@
 - 08.11.2026 ChatGPT Triangle / Üçgen Oyunu — 8 mesaj — eşkenar üçgende paralel çizgi/koordinat hesabı; ayrı `triangle-oyunu`.
 
 Bu iki kaynak Kromatik Sudoku'nun doğrudan kaynak sayısına dahil değildir. Aynı eski klasörde bulunmaları aynı ürün olduklarını kanıtlamaz. Ham sohbetlerde PDF, TXT, görsel ve Python eklerine referans vardır; tüm ekler GitHub'a kopyalanmamıştır.
+
+
+## 2026-12-31 — Ek dosya provenansı ve çalıştırılabilirlik notu
+
+- `sources/Kromatik Sudoku_260605_193059.txt` ile `sources/external_sources/Kromatik Sudoku_260605_193059-62c76e214876aab9.txt` GitHub'da aynı blob kimliğine sahiptir; içerikleri aynıdır. İki yol iki ayrı benzersiz ek olarak sayılmamalıdır.
+- `sources/script2.py` proje ağacında bulunur ancak `sources/EXTERNAL_SOURCES.md` manifestinde listelenmemiştir. Bu dosyanın kaynak sohbet/ek ile provenansı ayrıca açıklığa kavuşturulmalıdır.
+- `script2.py`, aynı dizinde `piramit_acinimi.png` dosyasını açmaya çalışır. Bu tam yolda dosya bulunmamaktadır; benzer isimli görsel `sources/external_sources/` altındadır ve farklı dosya adına sahiptir. Bu nedenle scriptin mevcut arşiv düzeninde çalıştığı varsayılamaz. Kod bu denetimde çalıştırılmamıştır.
+- Manifestteki yedi harici kaynak kaydı, `sources/external_sources/` altındaki yedi dosyayla eşleşir. Bu sayım, manifest dışındaki `script2.py` ve kök dizindeki yinelenen TXT kopyasını içermez.
