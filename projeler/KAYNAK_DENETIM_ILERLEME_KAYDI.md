@@ -360,3 +360,28 @@ Bu grup, 3. grubun son kaydından sonraki kronolojik sırada, mevcut proje kayna
 - Diğer yedi sohbet tek seferlik kişisel görsel/portre talepleri olarak sınıflandırıldı.
 - Yeni proje kökü oluşturulmadı; kanonik envanter 32 uygulama + 21 yazarlık + 4 fiziksel proje = 57 olarak kaldı.
 - Ham sohbet JSON/ZIP/transkript GitHub'a yüklenmedi.
+
+
+### 2026-12-30 — Artık-küme denetimi, 6. grup (10 sohbet)
+
+Önceki grubun son kaydı olan 2026-09-07 tarihli “80ler Portresi” sonrasındaki kronolojik 10 sohbet incelendi. Ham dışa aktarım üzerinden başlık, conversation_id ve mesaj adetleri doğrulandı; merkezi kaynak manifesti ve ilgili proje kaynak indeksleriyle çapraz kontrol yapıldı.
+
+| Sohbet | Conversation ID | Mesaj | Sınıflandırma / gerekçe |
+|---|---|---:|---|
+| Katlanabilir Araç Tasarımı | `6aa1c49a-c5f4-83eb-8c3a-915b4812646e` | 8 (2 kullanıcı, 6 asistan) | Referans videodaki buggy araca benzeyen, gerçek fizik ve mekanik kurallara uygun katlanabilir araç konsepti talebi. Sohbette uygulanabilir mekanik/kinematik tasarımın tamamlandığına dair kanıt yok; mevcut yazarlık/uygulama taksonomisi dışında kalan tekil fiziksel araç konsept araştırması olarak tutuldu. |
+| Fütüristik motosiklet tasarımı | `6aad9227-7220-83eb-a7e9-3aa4f726fdc7` | 1 (1 kullanıcı, 0 asistan) | Bir oyun için üstten görünüm fütüristik motosiklet görseli talebi. Mevcut **Vortex Drift 313** oyun projesiyle açık bağ kuruldu ve sohbet, ilgili kaynak senteziyle proje kaynak indeksinde zaten kayıtlı; mükerrer indeksleme yapılmadı. |
+| Kişiselleştirilmiş Kutu Tasarla | `6ab1848d-7ab0-83eb-b3cf-efce65aa45b3` | 1 (1 kullanıcı, 0 asistan) | Kutunun içini kullanıcıyı temsil eden öğelerle doldurma ve sevdiği renkle tasarlama talebi. Tek seferlik kişiselleştirilmiş ürün görseli; sürdürülen ürün/marka projesi kararı yok. |
+| Film Karakterine Dönüşüm | `6ab2d6e2-ed84-83eb-b098-633c41ac1458` | 1 (1 kullanıcı, 0 asistan) | Kullanıcının fotoğrafını seçilen bir film karakterine dönüştürme talebi. Tek seferlik kişisel görsel dönüşümü; mevcut film/oyun/yazarlık projesiyle açık bağ yok. |
+| Kafe Tasarımı | `6ab44650-f070-83eb-9e24-d5732eff31be` | 1 (1 kullanıcı, 0 asistan) | Kaynak kat planının mimari geometrisini koruyarak Doğal Kafe için fotogerçekçi peyzaj ve malzeme görselleştirmesi talebi. Mevcut **Doğal Kafe / Bahçe & Lezzet** fiziksel projesine ait; kaynak indeksi ve görsel eki durumu daha önce kaydedildi. |
+| Piramit Şablonu Oluşturma | `6ab6d05d-4458-83eb-9ed9-83fb2e8c11b7` | 14 (3 kullanıcı, 11 asistan) | Üçgen yüzleri ve kare tabanı hücrelere ayrılmış piramit açınımı, hücre kodları ve çizim aracı araştırması. Kullanıcının “bu oyundaki piramit” ifadesi ve mevcut kaynak dosyaları **Kromatik Sudoku** oyunundaki piramit Sudoku tahtası tasarımına bağlar; sohbet ilgili kaynak indeksinde zaten yer alıyor. |
+| YouTube Nişleri Sıralaması | `6ac4d125-bdfc-83eb-a2ab-bae5d1e0163f` | 7 (1 kullanıcı, 6 asistan) | Yüksek CPM, arama talebi, rekabet ve uzun vadeli kazanç ölçütleriyle faceless YouTube nişleri araştırması. Tekil içerik/iş modeli danışmanlığı; bağımsız kanal veya sürdürülen iş projesi başlatıldığına dair kanıt yok. |
+| Skorlama Tavsiyeleri | `6acbbb95-9b38-83eb-96d1-5cc33cb14d2e` | 8 (2 kullanıcı, 6 asistan) | Black Mirror / Nosedive esinli, ünlülerin sevilirlik, popülerlik, saygınlık ve gündem etkisini ölçen **Celebrity Score / Public Pulse** uygulama fikri ve kullanıcı tarafından verilen ayrıntılı ürün tarifi. Mevcut Celebrity Score projesinin doğrudan kaynak sohbeti; kaynak indeksi zaten mevcut. |
+| Onayla Beni - Uygulama | `6accbd9c-05f8-83eb-871e-32f30a16454d` | 12 (1 kullanıcı, 11 asistan) | ApproveMe / OnaylaBeni için kullanıcı tarafından sunulan ürün özeti, kullanıcı yolculuğu, kredi ekonomisi ve kişiselleştirilmiş onay/sertifika fikri. Mevcut **Onayla Beni / ApproveMe** uygulama projesinin doğrudan kaynağı; kaynak indeksinde zaten kayıtlı. |
+| Şeytanın Gözyaşları - Roman | `6ad32ee4-2c3c-83ed-9752-67e652d894bd` | 4 (2 kullanıcı, 2 asistan) | Şeytanın insana sarılıp ağlaması ve fısıldadığı cümle fikrinden psikolojik/felsefi karanlık kurgu taslağına geçiş. Mevcut **Şeytanın Gözyaşları** yazarlık projesinin doğrudan kaynak sohbeti; kaynak indeksi zaten mevcut. |
+
+#### Grup değerlendirmesi
+
+- Altı sohbet mevcut projelerle eşleşti: “Fütüristik motosiklet tasarımı” → Vortex Drift 313; “Kafe Tasarımı” → Doğal Kafe / Bahçe & Lezzet; “Piramit Şablonu Oluşturma” → Kromatik Sudoku; “Skorlama Tavsiyeleri” → Celebrity Score / Public Pulse; “Onayla Beni - Uygulama” → Onayla Beni / ApproveMe; “Şeytanın Gözyaşları - Roman” → Şeytanın Gözyaşları. Bu sohbetlerin kaynak indekslerinde mevcut kayıtlar doğrulandığından mükerrer satır eklenmedi.
+- “Katlanabilir Araç Tasarımı” fiziksel araç konsept talebi olarak, “Kişiselleştirilmiş Kutu Tasarla” ve “Film Karakterine Dönüşüm” tek seferlik görsel istekleri olarak, “YouTube Nişleri Sıralaması” tekil iş modeli/içerik araştırması olarak proje klasörü dışında tutuldu.
+- Yeni proje kökü oluşturulmadı; kanonik envanter 32 uygulama + 21 yazarlık + 4 fiziksel proje = 57 olarak kaldı.
+- Ham sohbet JSON/ZIP/transkript GitHub'a yüklenmedi.
