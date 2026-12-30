@@ -17,7 +17,7 @@ Asistanların bildirim, gizli tuzak, blöf, QR, rütbe, ödül ve mini oyun öne
 
 ## Kaynaklar
 
-- Gemini: `ham_sohbetler/2026-03-19_oyuncu-lades-oyun.md` — aynı Gemini konuşmasının yalnızca 19.03.2026 tarihli ilk iki turu bu projeye aittir.
-- ChatGPT: `ham_sohbetler/chatgpt_2026-03-19_mobil-lades-oyunu-tasar-m.md` — 4 mesaj.
+- Gemini: kaynak ZIP içindeki `2026-03-19_oyuncu-lades-oyun.md` — aynı Gemini konuşmasının yalnızca Lades'e ait ilk iki turu bu projeye aittir; ham transkript GitHub'a kopyalanmamıştır.
+- ChatGPT: `conversations-000.json` — `Mobil Lades Oyunu Tasarımı` — 4 mesaj.
 
-Gemini konuşmasının 09.04.2026 tarihli kelime-kare bulmacası bölümü ayrı proje kaydı olarak `../kelime-labirenti/` altında tutulur. Tam Gemini transkripti tek kopya olarak bu klasörde korunur; diğer proje klasöründeki kaynak segmenti yalnızca ilgili mesajların kapsamlı alıntısıdır.
+Gemini konuşmasının 09.04.2026 tarihli kelime-kare bulmacası bölümü ayrı proje kaydı olarak `../kelime-labirenti/` altında tutulur. Tam Gemini transkripti yalnızca kaynak ZIP'te korunur; iki proje klasöründe ham transkript kopyası bulunmaz.
