@@ -170,3 +170,16 @@ Kelime Labirenti için yedi standart belge oluşturuldu. Kaynak segmenti, orijin
 | Pixelfang: Snake Maze | Doğrudan kaynak 9 sohbet / 195 mesaj: Gemini 7, ChatGPT 2. | README, sentez, ChatGPT indeksi ve birleşik referans tutarlı; düzeltme gerekmedi. |
 
 **İlk beşli sonucu:** 2 kaynak sınırı/sayım düzeltmesi yapıldı (Şeytanın Laneti ve AI Yazar Stüdyosu); 3 proje için kaynak eşlemesi doğrulandı. Hiçbir kaynak dosyası veya binary silinmedi. Birebir içerik grupları [SOURCE_DUPLICATE_CONTENT_AUDIT.md](SOURCE_DUPLICATE_CONTENT_AUDIT.md) içinde provenance incelemesi için korunur.
+
+
+## 18. 30.12.2026 — Aşama 4 başlangıç ölçümü: proje içerik ve kanıt bütünlüğü
+
+173 sohbetlik ChatGPT kaynak sınıflandırması tamamlandıktan sonra denetim, aynı sohbetleri tekrar taramak yerine mevcut proje klasörlerinin içerik, ek dosya/provenans ve teknik kanıt bütünlüğüne yönlendirildi.
+
+- Recursive Git tree'de 58 kanonik proje kökü sayıldı: Uygulama 33, Yazarlık 21, Fiziksel 4.
+- Yedi standart belge seti dosya varlığı açısından 58/58 tamdır. Bu sonuç belge içeriklerinin doğru veya teknik uygulamaların çalışır olduğunu kanıtlamaz.
+- İlk örnek inceleme PDF–EPUB Dönüştürücü üzerinde yapıldı. Belgeler kaynak kapsamı ve kanıt seviyesi açısından uyumludur; ancak sentezde listelenen iki app.py sürümü (40.540 / 17.608 byte), kitaptest.pdf (283.360 byte) ve deneme1.epub (5.379 byte) GitHub proje klasöründe bulunmuyor. external_sources için belgelenen dosya sayısı 0'dır.
+- Bu nedenle OCR satır başı düzeltmesi, kapak aktarımı, EPUB kalitesi, epub_builder.py ve çoklu PDF davranışı uygulama kodu üzerinden doğrulanmış değildir. Kaynak ek metadata'sı dosya içeriğinin veya çalışan uygulamanın yerine geçmez.
+- İlk incelemede mevcut proje belgelerinde kanıt sınırı bakımından doğrudan çelişki bulunmadı; ikili eklerin erişilebilirliği ve uygulama testi açık kaldı. Hiçbir dosya silinmedi veya varsayımla tamamlandı işaretlenmedi.
+
+Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç tutarlılığı, kaynak indeksleri, ek dosya provenansı, teknik iddiaların kanıt seviyesi ve çapraz proje bağlantıları bakımından incelenecektir. Başarılı her grup sonrası ilerleme kaydı güncellenecektir.
