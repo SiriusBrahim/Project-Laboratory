@@ -2,7 +2,7 @@
 
 | Tarih | Kaynak | Arşiv dosyası | Mesaj | İçerik |
 |---|---|---|---:|---|
-| 2026-09-09 | ChatGPT | `ham_sohbetler/chatgpt_2026-09-09_katlanabilir-arac-tasar-m.md` | 7 | Katlanabilir buggy fizibilite sorusu. |<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+| 2026-09-09 | ChatGPT | `tum_projeler_tam_export.zip içindeki ChatGPT kaydı: `chatgpt_2026-09-09_katlanabilir-arac-tasar-m.md` (ZIP yolu: `projeler/Utopik_Fiziksel_Isler/katlanabilir-buggy/`)` | 8 (2 kullanıcı, 6 asistan) | Katlanabilir buggy fizibilite sorusu. |<!-- 2026-12-26 Dokuman guncelleme kaydı -->
 
 ## Dış Kaynak Güncellemesi (2026-12-26)
 
