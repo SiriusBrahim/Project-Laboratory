@@ -711,3 +711,26 @@ ChatGPT dışa aktarımının 173 sohbetlik sınıflandırması tamamlandığın
 - **Yatırım Araştırma ve Algoritmik Ticaret Sistemi:** Kullanıcının 29.12.2026 kararıyla Yatırım Araştırma Asistanı, TradingView Bot/Sirius AI Market Scanner ve Algoritmik Ticaret Araştırma Sistemi tek kanonik proje altında birleştirilmiştir. Kaynak toplamı 9 sohbet/52 mesaj (Gemini 7/32, ChatGPT 2/20). Önceki modül dokümanları `modules/` altında korunur; kaynak kimlikleri tek kez sayılır. Araştırma, screener ve strateji katmanları plan düzeyindedir; çalışan entegre uygulama, lisanslı veri/broker bağlantısı, backtest performansı, paper-trading veya canlı yürütme kanıtı yoktur. Algoritmik ticaret kaynağında atıf yapılan altı sayfalık teknik makale erişilebilir değildir.
 
 **Grup sonucu:** İki proje için kaynak sahipliği ve belge tutarlılığında düzeltme gerektiren bir çelişki bulunmadı. Referans video ve teknik makale gibi eksik kaynaklar tamamlandı sayılmadı. Bu grupla Uygulama kategorisindeki 33 proje kökünün tamamı Aşama 4 kapsamında taranmış oldu; bu, Yazarlık (21) ve Fiziksel (4) kategorilerinin denetlendiği anlamına gelmez.
+
+### 2026-12-31 — Yazarlık kategorisi ilk beşli: kaynak ve kanon sınırı denetimi
+
+**Denetlenen proje kökleri (Yazarlık beşli 1):**
+1. `projeler/Yazarlık/ai-whispers`
+2. `projeler/Yazarlık/ayna-hikayesi`
+3. `projeler/Yazarlık/bilimkurgu-evreni-gelistirme`
+4. `projeler/Yazarlık/bir-gunlugune-insan-olsaydin`
+5. `projeler/Yazarlık/cocuklarla-baris-mumkun-mu`
+
+**Proje bulguları:**
+- **AI Whispers:** 2 ChatGPT sohbeti / 19 mesaj. 17.06.2025 üç dakikalık AI hikâyeleri kanal konsepti/adı; 06.10.2026 niş araştırması. Belirli niş seçimi, hedef kitle, dil, yayın sıklığı ve nihai logo doğrulanmamış.
+- **Ayna Hikâyesi:** 1 Gemini + 6 ChatGPT = 7 sohbet / 25 mesaj. Kaynak indeksinde bulunan, tarihi doğrulanmamış 2 mesajlık `Kurbanın Anlamı ve Değişimi` kavramsal kaynağı README, PROJECT_HISTORY ve TIMELINE'da eksikti. Üç belgeye eklendi; kaynak tarihinin bilinmediği ve hikâye kanonu olmadığı açıklandı. İlk dört çekirdek sohbet ile daha sonra eklenen tematik kaynaklar arasındaki fark DECISIONS/README/CURRENT_STATUS'ta netleştirildi.
+- **Bilimkurgu Evreni Geliştirme:** 2 Gemini + 1 ChatGPT = 3 sohbet / 8 mesaj. Aynı günkü Gemini/ChatGPT teknolojik eşitsizlik soruları paralel kaynaklardır; AI kaynaklı kriz/biyolojik etki fikri alternatif hikâye koludur, ana evrenin kanonu değildir. Karakter, dünya ve final belirlenmemiştir.
+- **Bir Günlüğüne İnsan Olsaydın:** 4 ChatGPT sohbeti / 29 mesaj. 24 saatliğine insan olma fikrinin yanına iki tek seferlik felsefi/yaşam sohbeti ve açılış notu birleştirme çalışması kullanıcı yönlendirmesiyle arşivlenmiştir; bunların ana hikâyeye bağlandığı doğrulanmamıştır.
+- **Çocuklarla Barış Mümkün Mü?:** 18.10.2025 tarihli tek ChatGPT sohbeti. Tam kaynak Library'deki `conversations-000.json` dosyasında, Conversation ID `68f42985-0c0c-8329-90b0-5ee52032ef06` ile bulundu. Sentez artık kullanıcının anlattığı film önermesini ve ana dramatik soruyu özetler: yetişkinleri insanlarla savaşta ölen, geri dönecek gezegeni olmayan uzaylı çocukların insanlarla barış içinde yaşaması. Asistanın izolasyon, koruma, travma bakımı, eğitim, onarıcı adalet ve entegrasyon fikirleri kullanıcı kararı/kanon olarak sunulmaz. Film adı ve nihai hikâye biçimi bilinmiyor.
+
+**Uygulanan düzeltmeler:**
+- Ayna Hikâyesi README, PROJECT_HISTORY, TIMELINE, CURRENT_STATUS ve DECISIONS: Kurbanın Anlamı ve Değişimi kaydı eklendi; 7/25 toplamının kaynak listesiyle uyumu sağlandı; ilk dört kaynak grubu ile sonradan eklenen tematik kaynaklar ayrıldı.
+- Çocuklarla Barış Mümkün Mü? CURRENT_STATUS, DETAILED_SOURCE_SYNTHESIS ve NEXT_STEPS: kaynak JSON'un Library konumu kaydedildi; kullanıcı önermesi ve ana dramatik soru kaynakla genişletildi; asistan önerileri ayrı tutuldu.
+- AI Whispers, Bilimkurgu Evreni ve Bir Günlüğüne İnsan Olsaydın'da kanıtla desteklenen bir çelişki bulunmadı.
+
+**Grup sonucu:** Beş yazarlık projesi incelendi. Ayna Hikâyesi'nde eksik kaynak kaydı tamamlandı; Çocuklarla Barış'ta erişilebilir kaynak metninden proje sentezi genişletildi. Fikir/tematik kaynaklar kanon veya tamamlanmış eser sayılmadı.
