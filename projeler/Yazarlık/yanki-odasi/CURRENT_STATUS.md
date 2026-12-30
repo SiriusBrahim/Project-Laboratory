@@ -2,7 +2,7 @@
 
 ## Kaynaklardan görülen durum
 
-- Arşivde Gemini kaynaklı 19 ve ChatGPT kaynaklı 6 olmak üzere 25 sohbet / 536 mesaj bulunur.
+- Kaynak kümesi toplam 25 sohbet / 536 mesajdır: Gemini 19 / 284; ChatGPT 6 / 252. ChatGPT kayıtlarından 5 sohbet / 248 mesaj doğrudan projeye, 1 sohbet / 4 mesaj ise aynı eserle bağı kesin olmayan çapraz bağlama aittir. Doğrudan proje toplamı 24 sohbet / 532 mesajdır.
 - Konuşmaların somut proje kararları ve raporlanan durumları ham sohbetlerde korunmuştur.
 
 ## Öne çıkan kullanıcı taleplerinden örnekler
@@ -27,7 +27,7 @@
 
 ## Birleşik Sohbet Analizi (ChatGPT Eklendi)
 
-- Ham sohbet kaynakları: Gemini `19`, ChatGPT `6` (toplam 25 sohbet / 536 mesaj).
+- Doğrudan proje kaynakları: Gemini `19` / `284`, ChatGPT `5` / `248` (toplam 24 / 532); çapraz bağlam: ChatGPT 1 / 4.
 - Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
 - Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
 - Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
