@@ -3,7 +3,7 @@
 ## Kaynak kapsamı
 
 - Ham kaynak: 1 sohbet, 2 mesaj.
-- Ham metinler `ham_sohbetler/` altında korunur.
+- Ham transkript GitHub proje klasörüne kopyalanmamıştır; kaynak `conversations-000.json` içindeki conversation ID üzerinden izlenir.
 
 ## Doğrulanmış içerik
 
@@ -12,7 +12,7 @@
 
 ## Kaynaklar
 
-- ChatGPT: `ham_sohbetler/chatgpt_2025-01-29_ar-destekli-gorev-uygulamas.md` — 2 mesaj — Yerel işletme indirimlerini görev tamamlamaya ve AR haritasındaki motivasyon noktalarına bağlama fikri.
+- ChatGPT: `conversations-000.json` — 2025-01-29 `AR Destekli Görev Uygulaması` — 2 mesaj — Yerel işletme indirimlerini görev tamamlamaya ve AR haritasındaki motivasyon noktalarına bağlama fikri.
 
 ## Sınırlar
 
