@@ -2,7 +2,7 @@
 
 ## Kaynak kapsamı
 
-- Tek doğrudan kaynak: `ham_sohbetler/chatgpt_2026-02-12_at-yar-s-analiz-program.md`.
+- Tek doğrudan kaynak: ZIP içindeki `ham_sohbetler/chatgpt_2026-02-12_at-yar-s-analiz-program.md`; ham transkript GitHub proje klasörüne kopyalanmamıştır.
 - Kaynak: ChatGPT, conversation ID `698dc8e8-feb4-832f-ae94-5cf4ac78425c`.
 - Tarih: 12.02.2026–14.02.2026.
 - Transkript metadata'sı: 125 mesaj; kaynak indeksi 122 metin mesajı sayar.
