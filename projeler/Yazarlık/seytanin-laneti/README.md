@@ -1,21 +1,23 @@
 # Şeytanın Laneti
 
-Klasör başlığı “Şeytanın Laneti” altında iki ChatGPT fikri bulunuyor: (1) korku kitabı, deniz, balık, yavru kedi ve ölüm ilanı olaylı korku öyküsü/senaryosu (2025); (2) Şeytanın ağlayarak insana fısıldadığı cümleden hareketle “Şeytanın Gözyaşları” adlı psikolojik/felsefi taslak (2026). İki fikrin aynı eser olup olmadığı belirtilmemiştir.
+- Kategori: Yazarlık
+- Doğrudan kaynak: **1 ChatGPT sohbeti / 4 mesaj**
+- Kaynak sohbet: 2025-02-10 — `Şeytanın Laneti - Roman` — `67a9e0b2-cbf8-8011-836f-fa8c3dd97cac`.
 
-ChatGPT kaynakları: `chatgpt_2025-02-10_seytan-n-laneti-roman.md` (2025-02-10) ve `chatgpt_2026-10-17_seytan-n-gozyaslar-roman.md` (2026-10-17–2026-12-16). Gemini sohbeti yok. Ham transkriptler değiştirilmemiştir.
+## Proje kapsamı
 
-- [CURRENT_STATUS](CURRENT_STATUS.md) · [DECISIONS](DECISIONS.md) · [NEXT_STEPS](NEXT_STEPS.md) · [PROJECT_HISTORY](PROJECT_HISTORY.md) · [Synthesis](sources/DETAILED_SOURCE_SYNTHESIS.md) · [Source index](sources/chatgpt-export-source-index.md) · [Timeline](TIMELINE_VE_KARARLAR.md)
+Bu klasör yalnızca “Şeytan” adlı korku kitabı etrafında gelişen 2025 tarihli hikâye/senaryo fikrini kapsar: kitabın denize atılması, ıslatılmış nüsha ve tehdit notu, balıklar, siyah yavru kedi, yaşlı eski tiyatrocu, sis ve bir ay sonraya tarihli ölüm ilanı.
 
-## Birleşik Sohbet Analizi (ChatGPT Eklendi)
+2026 tarihli **Şeytanın Gözyaşları** fikri ayrı bir eserdir ve `Yazarlık/seytanin-gozyaslari` altında tutulur. İki eseri birleştirme kararı yoktur; bu ikinci sohbet bu projenin kaynak sayısına dahil değildir.
 
-- Ham sohbet kaynakları: Gemini `0`, ChatGPT `2`.
-- Güncel karar ve özelliklerin kanıtı: `TIMELINE_VE_KARARLAR.md`.
-- Bu bölüm, ham sohbet metninin tarihli ve dosya seviyesindeki kanıtına dayanır; bu dosya tek başına yeni bilgi üretmez.
-- Belirtilmemiş mimari, içerik veya yol haritası maddeleri uydurulmamalıdır.<!-- 2026-12-26 Dokuman guncelleme kaydı -->
+## Arşiv belgeleri
 
-## Dış Kaynak Güncellemesi (2026-12-26)
+- [Mevcut durum](CURRENT_STATUS.md)
+- [Kararlar](DECISIONS.md)
+- [Sonraki adımlar](NEXT_STEPS.md)
+- [Proje geçmişi](PROJECT_HISTORY.md)
+- [Ayrıntılı kaynak sentezi](sources/DETAILED_SOURCE_SYNTHESIS.md)
+- [ChatGPT kaynak indeksi](sources/chatgpt-export-source-index.md)
+- [Kaynak referansı](sources/gemini-chatgpt-export-reference.md)
 
-- Dış kaynak dosyası sayısı: **0**.
-- Kaynaklar: `sources/external_sources/` altında tutulur.
-- Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
-- Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+Ham transkript GitHub deposuna kopyalanmamıştır; kaynak kimliği ve kapsam kaynak indeksinde korunur.
