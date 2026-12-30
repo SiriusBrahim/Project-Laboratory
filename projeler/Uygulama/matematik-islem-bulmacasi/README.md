@@ -10,7 +10,7 @@ Dört İşlem Bulmaca Oyunu için yalnızca ham sohbetlerde desteklenen içerik 
 
 ## Kaynaklar
 
-- ChatGPT: `ham_sohbetler/chatgpt_2025-03-13_matematik-bulmaca-tasar-m.md` — 2 mesaj — Puan, hata yönetimi ve ilerleme kuralları olan mobil dört işlem bulmacası istemi.
+- ChatGPT: `conversations-000.json` — 2025-03-13 `Matematik Bulmaca Tasarımı` — 2 mesaj — Puan, hata yönetimi ve ilerleme kuralları olan mobil dört işlem bulmacası istemi.
 
 ## Kanıt sınırı
 
