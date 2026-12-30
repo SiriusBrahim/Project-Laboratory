@@ -256,7 +256,7 @@ jobs:
             --arg commit "$GITHUB_SHA" \
             --arg workflow "$GITHUB_WORKFLOW" \
             --arg created_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
-            '{status:$status,work_slug:$slug,steps:{inventory:$inventory,gemini:$review,validation:$validation,pull_request:$pull_request},github:{run_id:$run_id,run_attempt:$run_attempt,commit:$commit,workflow:$workflow},created_at:$created_at}' \
+            '{status:$status,work_slug:$slug,steps:{inventory:$inventory,gemini:$review,pull_request:$pull_request},github:{run_id:$run_id,run_attempt:$run_attempt,commit:$commit,workflow:$workflow},created_at:$created_at}' \
             > .automation-run/run.json
           test -s .automation-run/run.json
           jq . .automation-run/run.json
