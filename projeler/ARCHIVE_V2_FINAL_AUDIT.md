@@ -396,3 +396,10 @@ Aşama 4 devamında proje kökleri beşli gruplar hâlinde; standart belge iç t
 | Sirius Atlantis / Sirius Antika | 1 Gemini / 5 mesaj + 7 ChatGPT / 40 mesaj = 8 sohbet / 45 mesaj. | Başka projeye taşınan 2026-03-20 sohbeti beş kapsam belgesinden çıkarıldı; çapraz proje notu eklendi. Teknik bilgi bankası kanon dışı referans olarak kalır. |
 
 **Grup sonucu:** Beş proje denetlendi; 9 proje belgesi güncellendi. Kayıtların kaynak kapsamı ve provenans sınırları düzeltildi. Podcast klasör kategorisi ile klasör yolu arasındaki uyuşmazlık kullanıcı kararı olmadan çözülmedi. Bu denetim tam metin, yayın, build veya teknik test onayı değildir.
+
+
+## 34. 31.12.2026 — Aşama 4 Yazarlık kategorisi son tek proje kökü ve kategori kapanışı
+
+**Proje:** YouTube Film Tanıtım Shorts — 1 ChatGPT sohbeti / 2 mesaj. Temel belgeler ve kaynak indeksi tutarlı; AI Whispers'tan ayrı tutulur. Sentezde GitHub'da mevcut olmayan `ham_sohbetler/` transkript yolu iddiası kaldırıldı. `EXTERNAL_SOURCES.md` manifesti bulunmadığından eksik olarak kaydedildi; kaynak dosyası üretilmedi.
+
+**Kategori kapanışı:** Yazarlık altındaki 21 proje kökü için kapsam sıralaması tamamlandı: ilk beşli, ikinci beşli, atlanmış üçüncü beşli, daha önce incelenmiş dördüncü beşli ve 21. tek kök. Bu aşama yalnızca kaynak/provenans ve belge tutarlılığı denetimidir; tam eser, yayın, teknik test veya edebî kalite onayı değildir.
