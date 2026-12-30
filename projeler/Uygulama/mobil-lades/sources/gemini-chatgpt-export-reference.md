@@ -1,7 +1,7 @@
 # Mobil Lades / Kelime Oyunu — Gemini + ChatGPT Kaynak Referansı
 
 - Kaynak: `tum_projeler_tam_export.zip` → `projeler/Uygulama/mobil-lades/`.
-- Toplam **2 sohbet / 9 mesaj**: Gemini 1, ChatGPT 1.
+- Kaynak kümesi toplam **2 sohbet / 9 mesaj**: Gemini 1 (5 mesajlık tek konuşma), ChatGPT 1 (4 mesaj). Lades'e doğrudan ait kısım Gemini'nin ilk 2 turu + ChatGPT'nin 4 mesajıdır; Gemini'nin sonraki 3 turu ayrı Kelime Labirenti fikridir.
 - Kaynak dosyaları:
   - `2026-03-19_oyuncu-lades-oyun.md` (Gemini)
   - `chatgpt_2026-03-19_mobil-lades-oyunu-tasar-m.md`
