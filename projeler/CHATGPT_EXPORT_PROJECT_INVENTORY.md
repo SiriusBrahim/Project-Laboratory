@@ -317,3 +317,8 @@ Bu yedili grubun dört KPSS sohbeti kullanıcı talebiyle kaldırılan proje ola
 - **Gaia / Kaan / Aylin:** 20.03.2026 Gemini sohbetindeki AI felaketi ve zombi dışı biyolojik etki hattı, Bilimkurgu Evreni içinde alternatif hikâye adayı olarak işaretlendi. İsimler, “Sıfır Protokolü”, “Sinyal Paraziti” ve olay örgüsü Gemini önerisidir; kullanıcı tarafından kesinleştirilmemiştir.
 
 Bu düzeltmeler yeni kök proje oluşturmaz; kanonik proje sayısı **59** olarak kalır.
+
+
+## 30.12.2026 — Proje sınıflandırması dışında tutulan içerik
+
+Kullanıcı kararıyla Suno, şarkı, müzik, şarkı sözü ve benzeri müzik üretimi/denemesi sohbetleri proje envanteri kapsamı dışındadır. Bunlar proje veya proje adayı sayılmaz; proje kökü ve kaynak indeksi oluşturulmaz.
