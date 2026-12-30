@@ -5,7 +5,7 @@
 - Ham kaynak: 2 sohbet, 23 mesaj (Gemini 6; ChatGPT 17).
 - ChatGPT dışa aktarımında doğrulanan kayıt: `Antarktika Araç Tasarımı`, 2026-01-08, ID `695fc116-6ea0-8326-a4d6-e2f3accbf545`; 17 mesaj (9 kullanıcı, 8 asistan).
 - Gemini kaynağı: `2026-01-08_arac-enerji-antarktika.md` — 6 mesaj.
-- Ham metinler arşivde `ham_sohbetler/` altında korunur.
+- Tam sohbet metinleri `tum_projeler_tam_export.zip` kaynak arşivinde korunur; GitHub deposuna ham transkript kopyalanmamıştır.
 
 ## Doğrulanmış içerik
 
