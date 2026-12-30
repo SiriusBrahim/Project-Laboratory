@@ -7,10 +7,10 @@
 
 | Kategori | Proje sayısı |
 |---|---:|
-| Uygulama | 32 |
+| Uygulama | 33 |
 | Yazarlık | 21 |
 | Fiziksel | 4 |
-| **Toplam** | **57** |
+| **Toplam** | **58** |
 
 Kategori indeksleri gerçek proje kökleriyle eşleşmelidir. Son kaynak ayrıştırmasında Mobil Lades'in aynı Gemini konuşmasındaki bağımsız kelime-grid fikri `Uygulama/kelime-labirenti` olarak ayrıldı.
 
@@ -102,7 +102,7 @@ Kelime Labirenti için yedi standart belge oluşturuldu. Kaynak segmenti, orijin
 
 - Testmatik README, mevcut durum, geçmiş, sonraki adımlar, kaynak sentezi ve ChatGPT kaynak indeksi kaynak sayımı/kanıt sınırı açısından güncellendi.
 - Sirius AI Haber README, mevcut durum, kararlar, geçmiş, sonraki adımlar, zaman çizelgesi ve kaynak sentezi radyo planının doğru kapsamını gösterecek şekilde güncellendi. Mevcut ChatGPT kaynak indeksi zaten dört doğrudan sohbeti doğru saydığından değiştirilmedi.
-- Proje sınırları veya kanonik klasör sayısında değişiklik yoktur. Uygulama **32**, toplam proje **57** olarak kalır.
+- Proje sınırları veya kanonik klasör sayısında değişiklik yoktur. Uygulama **33**, toplam proje **58** olarak kalır.
 - Ham JSON, ZIP veya transkriptler GitHub'a eklenmedi.
 
 
@@ -140,3 +140,11 @@ Kelime Labirenti için yedi standart belge oluşturuldu. Kaynak segmenti, orijin
 - `triangle üçgen oyunu taslak` (`6af0c88e-10c8-83ed-885d-32ae4b9a1a23`): eşkenar üçgende içeri doğru paralel çizgi koordinatları üzerine teknik/matematiksel bir konuşmadır; `triangle-oyunu` ile konu bakımından ilişkilidir. Tek başına yeni proje veya kapsam genişlemesi kanıtı değildir.
 - `SEN Modüler Sistem Geliştirmesi` (`69ee7564-17e0-83eb-8e59-cbe2f246bc55`): Sirius Enterprise Nexus'un modüler kurumsal sistem mimarisini ele alır ve mevcut `sirius-enterprise-nexus` projesine aittir.
 - Bu turda kaynak denetimi ilerleme ve açık kontroller için `projeler/KAYNAK_DENETIM_ILERLEME_KAYDI.md` oluşturuldu. Kimlik bazında indeks doğrulamaları tamamlanmadan sohbet sayıları değiştirilmedi.
+
+
+## 15. 30.12.2026 — Fiziksel projelerin Aşama 2 belge tutarlılık denetimi
+
+- Antarktika Keşif Karakolu, Katlanabilir Buggy ve Soma / Pentomino Fiziksel Bulmacası'nın yedi standart belge seti ve kaynak referansları karşılaştırıldı.
+- Üç proje için bazı belgelerde `ham_sohbetler/` altındaki transkriptler depo içinde varmış gibi gösteriliyordu. Git ağacında bu dosyalar bulunmadı. Kaynak ZIP içindeki gerçek dosya adı ve ZIP yolu yazılarak bu yanlış yerel dosya izlenimi kaldırıldı; ham transkriptlerin GitHub'a kopyalanmadığı açıklandı.
+- Katlanabilir Buggy ChatGPT kaydı ham dışa aktarımda 8 mesaj kaydıdır (2 kullanıcı, 6 asistan). Kaynak indeksi ve ZIP referansındaki hatalı 7 sayısı düzeltildi.
+- Kanonik klasör sayısı güncel Git ağacına göre Uygulama 33, Yazarlık 21, Fiziksel 4; toplam 58 olarak güncellendi.
