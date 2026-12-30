@@ -1,12 +1,12 @@
 # Soma / Pentomino Fiziksel Bulmacası — Birleşik Zaman Çizelgesi ve Kararlar
 
-Bu dosya yalnızca `ham_sohbetler/` kaynaklarıyla doğrulanabilen kullanıcı taleplerini kaydeder.
+Bu dosya yalnızca kaynak ZIP'teki sohbetlerden doğrulanabilen kullanıcı taleplerini kaydeder.
 
 ## Birleşik ilerleme zaman çizelgesi
 
 | Tarih | Kaynak | Sohbet dosyası | Somut talep / çalışma |
 |---|---|---|---|
-| 2025-06-08 | ChatGPT | `ham_sohbetler/chatgpt_2025-06-08_fiziksel-tetris-tasar-m.md` | Fiziksel Tetris’in parça temizleme sorunu ardından Soma/Pentomino fikri. |
+| 2025-06-08 | ChatGPT | `tum_projeler_tam_export.zip içindeki ChatGPT kaydı: `chatgpt_2025-06-08_fiziksel-tetris-tasar-m.md` (ZIP yolu: `projeler/Fiziksel_Isler/soma-pentomino-bulmacasi/`)` | Fiziksel Tetris’in parça temizleme sorunu ardından Soma/Pentomino fikri. |
 
 ## Kullanıcı kararları
 
