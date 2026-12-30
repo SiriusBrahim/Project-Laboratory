@@ -616,3 +616,10 @@ Bu on kaydın toplamı 339 mesajdır (61 kullanıcı, 278 asistan). Kaynakların
 - Genel arşiv/otomasyon çapraz bağlamı: “Otomasyonları Hatırlama” — `6b298c02-3c00-83eb-a975-b456cc00063a` — 23 mesaj. Gemini Project Review ve Writing Review otomasyonlarının hatırlanması ile ChatGPT Projelerinin merkezi GitHub arşivine eşleştirilmesi talebini içerir. Yeni proje kökü değildir; asistanın önceki teknik durum özeti bağımsız doğrulanmış uygulama kanıtı sayılmaz.
 
 Bu son grubun toplamı 7 sohbet / 250 mesajdır (85 kullanıcı, 165 asistan). Üç KPSS sohbeti önceki kullanıcı kaldırma kararı nedeniyle aktif proje eşleşmesi değildir. Böylece kaynak JSON'lardaki 173 sohbetin kronolojik denetimi tamamlanmıştır. Ham JSON/ZIP/transkript GitHub'a kopyalanmamıştır.
+
+
+## 2026-12-30 — Kitap Parçaları Arşivi / PDF Bilgi Motoru kaynak eşleştirmesi
+
+- 2026-10-23 — **Uygulama Planı** — `6adbcbee-3564-83ed-b981-e7223a50cb79` — 8 mesaj kaydı (2 kullanıcı, 6 asistan) — yaklaşık 1.000 PDF metin parçasının teknik ve anlamsal kimliğini oluşturacak genel amaçlı arşiv fikri. Kaynak `conversations-001.json`; doğrudan proje kaynağı.
+- Aynı sohbetteki CineTrack ilişki keşfi uyarlama talebi, PDF projesinin kapsamı değildir; CineTrack/Cinethos için çapraz bağlam olarak ayrılmıştır.
+- 2026-12-30 tarihli kullanıcı onayıyla AI/LLM'siz, bağımsız genel amaçlı bilgi motoru vizyonu geçerli yön olarak kaydedilmiştir; eski LLM/embedding önerileri tarihsel öneri statüsündedir.
