@@ -6,8 +6,8 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 
 - `GEMINI.md` ve `AGENTS.md`: Her iki yapay zeka asistanının uyacağı ortak değerlendirme ve format kuralları.
 - `.github/workflows/gemini-project-review.yml`: Gemini CLI'ın haftalık olarak taslak projeleri inceleyip Pull Request açmasını sağlayan GitHub Actions iş akışı.
-- `projeler/aktif/`: Yapımına başlanmış, aktif geliştirilen veya tamamlanmış yazılım/ürün projeleri (**18 proje kaydı; 19 proje klasörü**).
-- `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**35 proje taslağı**).
+- `projeler/aktif/`: Yapımına başlanmış, aktif geliştirilen veya tamamlanmış yazılım/ürün projeleri (**19 proje kaydı**).
+- `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**34 proje taslağı**).
 - `projeler/Fiziksel/`: Fiziksel mekân, yapı, ürün ve mühendislik konseptleri (**4 proje**).
 - `projeler/Is_Fikirleri/`: İş ve içerik fikirleri (**3 proje şu an ana dala aktarıldı**).
 - [Yan dal birleştirme takibi](docs/ARCHIVE_V2_MAIN_MERGE_PROGRESS.md): `archive_v2` dalındaki 58 proje için ad bazlı durum listesi.
@@ -35,6 +35,7 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 | **Spotify & yt-dlp Arşivleme Pipeline** | Python / metadata / medya otomasyonu | Tamamlanmış kaydı | `projeler/aktif/spotify-ytdlp-arsiv/` |
 | **Sıçrayan Kuş (Terminal Flappy Bird)** | Python CLI | Tamamlanmış kaydı | `projeler/aktif/sicrayan-kus-cli/` |
 | **Monero Sistem Tanılama Kurulumu** | XMRig / HWMonitor / betikler | Kurulu kaydı | `projeler/aktif/xmr-sistem-kurulumu/` |
+| **Gölge Han: 313** | Kitap el yazması & AI yazarlık asistanı | Aktif / Yayına Hazırlık | `projeler/aktif/golge-han-313/` |
 
 ## 2. Henüz Yapımına Başlanmamış Taslak ve Fikirler
 
@@ -92,6 +93,7 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 | :--- | :--- | :--- |
 | **Podcast Projesi** | İçerik / iş fikri | `projeler/Is_Fikirleri/podcast-projesi/` |
 | **YouTube Film Tanıtım Shorts** | YouTube film tanıtım içerik fikri | `projeler/Is_Fikirleri/youtube-film-tanitim-shorts/` |
+| **AI Whispers / Yapay Zeka Fısıltıları** | Üç dakikalık AI hikâyeleri / YouTube içerik kanalı | `projeler/Is_Fikirleri/ai-whispers/` |
 
 ## Proje Detayları (Uygulama, Oyun, Sistem ve Yaratıcı Projeler)
 
@@ -246,7 +248,7 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 #### Kromatik Piramit Sudoku
 - **Tür:** 2D / 3D Geometrik Bulmaca Oyunu
 - **Özet:** Kare taban ve 4 üçgen yüzden oluşan açılmış piramit tahtasında renk ve Sudoku mantığını birleştiren oyun.
-- Her üçgen yüz 9 üçgensel hücreye bölünür.
+- Merkez kare ve dört üçgen yüzden oluşan beş yüzün her biri 9×9 hücre içerir; toplam geometri 405 hücredir. Sudoku ve renk kısıtları ayrıca kararlaştırılacaktır.
 - 1–27 sayı havuzu ve renk kısıt kurallarıyla özgün uzamsal bulmaca mekaniği.
 
 #### Kimya / Simya Savaşçısı Oyunu

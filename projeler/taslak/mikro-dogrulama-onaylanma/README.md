@@ -12,23 +12,23 @@ Mikro kademeli sosyal onay, akran değerlendirmesi ve yapılandırılmış geri 
 - Mikro etkileşimler, ücretli/kademeli onay mekanikleri ve geri bildirim ekonomisi.
 
 ## 1. Teknik Mimari
-- *Henüz değerlendirilmedi — AI incelemesi bekliyor.*
+- [Gemini inceleme raporu](../../../raporlar/gemini/taslak/mikro-dogrulama-onaylanma.md) mevcut; rapordaki öneriler kullanıcı onayı veya doğrulanmış uygulama değildir.
 
 ## 2. Yeni Teknolojiler ve Kullanılabilecek Araçlar
-- *Henüz değerlendirilmedi — AI incelemesi bekliyor.*
+- [Gemini inceleme raporu](../../../raporlar/gemini/taslak/mikro-dogrulama-onaylanma.md) mevcut; rapordaki öneriler kullanıcı onayı veya doğrulanmış uygulama değildir.
 
 ## 3. Özellik Listesi ve Geliştirme Yol Haritası
-- *Henüz değerlendirilmedi — AI incelemesi bekliyor.*
+- [Gemini inceleme raporu](../../../raporlar/gemini/taslak/mikro-dogrulama-onaylanma.md) mevcut; rapordaki öneriler kullanıcı onayı veya doğrulanmış uygulama değildir.
 
 ## 4. Rakip Uygulamalar ve Benzer Projeler
-- *Henüz değerlendirilmedi — AI incelemesi bekliyor.*
+- [Gemini inceleme raporu](../../../raporlar/gemini/taslak/mikro-dogrulama-onaylanma.md) mevcut; rapordaki öneriler kullanıcı onayı veya doğrulanmış uygulama değildir.
 
 ## 5. Eksik Noktalar ve Potansiyel Sorunlar
-- *Henüz değerlendirilmedi — AI incelemesi bekliyor.*
+- [Gemini inceleme raporu](../../../raporlar/gemini/taslak/mikro-dogrulama-onaylanma.md) mevcut; rapordaki öneriler kullanıcı onayı veya doğrulanmış uygulama değildir.
 
 ## 6. Geliştirmeye Hazır mı? (Hazırlık Değerlendirmesi)
 - **Durum:** Ön Araştırma Gerekli
-- **Sonraki Somut Adım:** İlk teknik mimari ve rakip araştırmasını başlat.
+- **Sonraki Somut Adım:** Gemini raporundaki önerileri kullanıcı kararlarından ayır ve ilk kapsam kararını belirle.
 
 ## Archive v2 kaynak kaydı — Onayla Beni
 
