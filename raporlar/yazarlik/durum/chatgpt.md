@@ -4,7 +4,7 @@
 > Kaynak eser metinleri kullanıcı açıkça izin vermedikçe değiştirilmez.
 
 ## Genel protokol
-- Her çalışmada bu dosyayı, `gemini-durum.md` dosyasını, ilgili eser README'sini ve ilgili en güncel Gemini raporunu oku.
+- Her çalışmada bu dosyayı, `raporlar/yazarlik/durum/gemini.md` dosyasını, ilgili eser README'sini ve ilgili en güncel Gemini raporunu oku.
 - Önceki ilerlemeyi devral; sıfırdan genel plan üretme ve değişmeyen bulguları tekrarlama.
 - Kesin yazar kararı, açık karar ve AI önerisini ayrı tut. Yeni kararları kullanıcı onayı olmadan kesinleştirme.
 - Tam metin yoksa metin varmış gibi değerlendirme; kullanıcıdan yalnızca gerekli bölümü iste.
@@ -12,9 +12,22 @@
 - Kaynak README/el yazmasını kullanıcı açıkça istemedikçe değiştirme. PR'ları birleştirme veya kapatma.
 - Gemini raporunu mutlaka oku; yararlı yeni bulguları değerlendir, görüş ayrılıklarını açıkça belirt.
 
+
+## Güncel kaynak, sahiplik ve PR protokolü — 2026-12-31
+
+- Aktif yazarlık kapsamı, doğrudan `projeler/yazarlik/*/README.md` altında bulunan klasörlerden dinamik keşfedilir. Yardımcı katalog `raporlar/yazarlik/envanter.json` eksik veya eski olabilir; tam liste/whitelist değildir. Yeni doğrudan yazarlık klasörleri bu katalogda olmasa da keşif kapsamına girer.
+- `projeler/uygulamalar/` yazılım ve ürün alanıdır; yazarlık görevi tarafından taranmaz. `arsiv/kapsam-disi/`, iç içe tarihî kopyalar ve Suno/BandLab/müzik/şarkı sözü denemeleri kapsam dışıdır.
+- ChatGPT sahiplik dosyası `raporlar/yazarlik/durum/chatgpt.md` (bu dosya); Gemini sahiplik dosyası `raporlar/yazarlik/durum/gemini.md` olup yalnızca okunur. ChatGPT Gemini'nin durumunu, raporlarını veya state JSON'larını değiştirmez.
+- ChatGPT eser raporlarının kanonik yolu `raporlar/yazarlik/eserler/<slug>/chatgpt/denetim.md`; Gemini rapor/state yolu `raporlar/yazarlik/eserler/<slug>/gemini/rapor.md` ve `state.json` şeklindedir.
+- Kaynak README'ler ve el yazmaları kullanıcı açıkça istemedikçe değiştirilmez. Tam metin erişilemiyorsa yalnızca README/erişilebilir alıntı kapsamında değerlendirme yapılır.
+- ChatGPT yazarlık PR #14 2026-12-31 tarihinde birleştirilmiştir. `automation/chatgpt-writing-review` dalının varlığı, açık bir PR bulunduğu anlamına gelmez; şu anda açık ChatGPT yazarlık PR'ı yoktur. Yeni branch veya PR yalnızca kullanıcı önceden açıkça onaylarsa oluşturulabilir. PR #51 ayrı bir rapor-düzeni PR'ıdır; bu dosya otomatik olarak herhangi bir yeni PR hedefine dönüşmez.
+- Eser başına sayısal `<!-- GEMINI_HANDOFF_ID: <slug> = N -->` kimliği korunur. Kimlik yalnızca anlamlı yeni inceleme gerektiğinde ve ChatGPT sahipliğindeki durum/rapor değişikliği yetkili mevcut PR'a başarıyla kaydedildikten sonra artırılır. Açık/yetkili yazma hedefi yoksa artırılmaz.
+- Aşağıdaki eski çalışma kayıtları kendi tarihleri itibarıyla tarihsel kanıttır; içlerindeki eski branch, PR, manifest ve kaynak yolları güncel durum olarak yorumlanmamalıdır.
+
+
 ## Eser 1 — Gölge Han: 313
 
-**Kaynak:** `projeler/aktif/golge-han-313/README.md`
+**Kaynak:** `projeler/yazarlik/golge-han-313/README.md`
 **Gemini raporu:** `raporlar/yazarlik/eserler/golge-han-313/gemini/rapor.md`
 
 ### Kesinleşmiş yazar tercihleri ve süreklilik
@@ -38,7 +51,7 @@
 
 ## Eser 2 — Bir Günlüğüne İnsan Olsaydın?
 
-**Kaynak:** `projeler/taslak/bir-gunlugune-insan-olsaydin/README.md`
+**Kaynak:** `projeler/yazarlik/bir-gunlugune-insan-olsaydin/README.md`
 **Gemini raporu:** `raporlar/yazarlik/eserler/bir-gunlugune-insan-olsaydin/gemini/rapor.md`
 
 ### Kesinleşmiş yazar tercihleri ve süreklilik
@@ -63,7 +76,7 @@
 
 ## Eser 3 — Dünyanın Sonu
 
-**Kaynak:** `projeler/taslak/dunyanin-sonu/README.md`
+**Kaynak:** `projeler/yazarlik/dunyanin-sonu/README.md`
 **Gemini değerlendirmesi:** Henüz yok. Bu kayıt için Gemini'ye devir oluşturulmadı.
 
 ### Doğrulanmış süreklilik ve üretim notları
@@ -81,7 +94,7 @@
 
 ## Eser 4 — Cheri Cheri Lady
 
-**Kaynak:** `projeler/taslak/cheri-cheri-lady/README.md`
+**Kaynak:** `projeler/yazarlik/cheri-cheri-lady/README.md`
 **Gemini değerlendirmesi:** Henüz yok. Bu kayıt için Gemini'ye devir oluşturulmadı.
 
 ### Doğrulanmış süreklilik
@@ -98,7 +111,7 @@
 
 ## Eser 5 — Şeytanın Laneti
 
-**Kaynak:** `projeler/taslak/seytanin-laneti/README.md`
+**Kaynak:** `projeler/yazarlik/seytanin-laneti/README.md`
 **Gemini değerlendirmesi:** Henüz yok. Bu kayıt için Gemini'ye devir oluşturulmadı.
 
 ### Doğrulanmış süreklilik
@@ -153,7 +166,7 @@
 
 ## Eser 6 — Yankı Odası: Altın Saat
 
-**Kaynak:** `eserler/aktif/yanki-odasi/README.md`
+**Kaynak:** `projeler/yazarlik/yanki-odasi/README.md`
 **Kaynak kökeni:** Gemini aktarımı. Bu bilgi ChatGPT dosya sahipliğini değiştirmez.
 **Gemini raporu:** PR #3 / `automation/gemini-writing-review` dalında henüz bulunamadı.
 
@@ -183,7 +196,7 @@
 
 ## Eser 7 — Dinozorları Yok Eden Uzay Gemisi
 
-**Kaynak:** `eserler/taslak/dinozorlari-yok-eden-uzay-gemisi/README.md`
+**Kaynak:** `**Kanonik kaynak:** 2026-12-31 tarihinde `projeler/yazarlik/` altında bulunamadı. Bu tarihî eser kaydı, kaynak klasörü geri yüklenene kadar güncel otomatik keşif kapsamının dışındadır.`
 **Kaynak kökeni:** Gemini aktarımı. Bu bilgi ChatGPT dosya sahipliğini değiştirmez.
 **Gemini raporu:** PR #3 / `automation/gemini-writing-review` dalında henüz bulunamadı.
 
@@ -211,7 +224,7 @@
 
 ## Eser 8 — Tanrıyı Kim Yarattı?
 
-**Kaynak:** `eserler/taslak/tanriyi-kim-yaratti/README.md`
+**Kaynak:** `projeler/yazarlik/tanriyi-kim-yaratti/README.md`
 **Kaynak kökeni:** Gemini aktarımı. Bu bilgi ChatGPT dosya sahipliğini değiştirmez.
 **Gemini raporu:** PR #3 / `automation/gemini-writing-review` dalında henüz bulunamadı.
 
@@ -239,7 +252,7 @@
 
 ## Eser 9 — Yansıma ve Yaratıcı
 
-**Kaynak:** `eserler/taslak/yansima-ve-yaratici/README.md`
+**Kaynak:** `projeler/yazarlik/yansima-ve-yaratici/README.md`
 **Kaynak kökeni:** Gemini aktarımı. Bu bilgi ChatGPT dosya sahipliğini değiştirmez.
 **Gemini raporu:** PR #3 / `automation/gemini-writing-review` dalında henüz bulunamadı.
 
