@@ -85,12 +85,40 @@ jobs:
           fi
 
           test -s raporlar/yazarlik/eser-envanteri.json
+          python - <<'PY' > .gemini-writing-context/works.tsv
+          import json
+          from pathlib import Path
+
+          manifest = json.loads(Path("raporlar/yazarlik/eser-envanteri.json").read_text(encoding="utf-8"))
+          works = []
+          seen = set()
+          for item in manifest.get("works", []):
+              slug = str(item.get("slug", "")).strip()
+              readme = str(item.get("readme") or item.get("path") or "").strip()
+              if slug and readme and slug not in seen:
+                  works.append((slug, readme))
+                  seen.add(slug)
+
+          # Eser klasörleri otomatik keşfedilir; yalnızca doğrudan eser klasörleri
+          # taranır, archive_v2/birlesik_kaynaklar gibi tarihî kopyalar taranmaz.
+          for base in (Path("eserler/aktif"), Path("eserler/taslak")):
+              if not base.is_dir():
+                  continue
+              for readme in sorted(base.glob("*/README.md")):
+                  slug = readme.parent.name
+                  if slug not in seen:
+                      works.append((slug, readme.as_posix()))
+                      seen.add(slug)
+
+          for slug, readme in works:
+              print(slug + chr(9) + readme)
+          PY
           declare -a slugs=()
           declare -a paths=()
           while IFS="$(printf '\t')" read -r slug readme; do
             slugs+=("$slug")
             paths+=("$readme")
-          done < <(jq -r '.works[] | [.slug, .readme] | @tsv' raporlar/yazarlik/eser-envanteri.json)
+          done < .gemini-writing-context/works.tsv
           selected=""
           selected_slug=""
           selected_report=""
