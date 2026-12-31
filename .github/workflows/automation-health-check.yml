@@ -10,6 +10,7 @@ on:
       - '.github/workflows/gemini-writing-review.yml'
       - 'scripts/gemini_project_review.py'
       - 'scripts/gemini_writing_review.py'
+      - 'scripts/validate_gemini_state.py'
   workflow_dispatch:
   schedule:
     # 07:00 UTC = 10:00 Türkiye saati
@@ -18,7 +19,6 @@ on:
 permissions:
   actions: read
   contents: read
-  issues: write
 
 concurrency:
   group: automation-health-check
@@ -34,7 +34,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Read quota and context state without calling Gemini
+      - name: Restore Gemini-owned state for validation
         shell: bash
         run: |
           set -euo pipefail
@@ -50,47 +50,75 @@ jobs:
               git checkout origin/automation/gemini-writing-review -- raporlar/gemini/yazarlik-state
             fi
           fi
-          python - <<'PY'
-          import json
-          from pathlib import Path
-          problems = []
-          warnings = []
-          checked = 0
-          for folder in (Path("raporlar/gemini/state"), Path("raporlar/gemini/yazarlik-state")):
-              if not folder.exists():
-                  continue
-              for path in folder.glob("*.json"):
-                  try:
-                      state = json.loads(path.read_text(encoding="utf-8"))
-                  except Exception as exc:
-                      problems.append(f"{path}: geçersiz JSON ({type(exc).__name__})")
-                      continue
-                  checked += 1
-                  status = state.get("last_status")
-                  if status == "quota_exceeded" or str(status).startswith("quota_exceeded_"):
-                      problems.append(f"{path}: kota sınırı ({state.get('last_error', status)})")
-                  if state.get("skipped_reason"):
-                      warnings.append(f"{path}: atlama nedeni={state.get('skipped_reason')}")
-                  if state.get("api_requests") is not None:
-                      print(f"{path}: api_requests={state.get('api_requests')}, model={state.get('model_id', 'unknown')}")
-                  if state.get("context_truncated") is True:
-                      warnings.append(f"{path}: bağlam kesilmiş")
-                  if state.get("output_mode") not in (None, "responseSchema"):
-                      warnings.append(f"{path}: output_mode={state.get('output_mode')}")
-          print(f"Gemini state dosyası kontrolü: {checked} dosya")
-          for item in warnings:
-              print("UYARI: " + item)
-          for item in problems:
-              print("HATA: " + item)
-          with open(__import__("os").environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
-              summary.write(f"## Gemini state kontrolü\n\n- Kontrol edilen dosya: {checked}\n")
-              for item in warnings:
-                  summary.write("- Uyarı: " + item + "\n")
-              for item in problems:
-                  summary.write("- Hata: " + item + "\n")
-          if problems:
-              raise SystemExit(1)
-          PY
+
+      - name: Run deterministic state-validator tests
+        shell: bash
+        run: python scripts/validate_gemini_state.py --self-test
+
+      - name: Validate preserved Gemini state
+        shell: bash
+        run: python scripts/validate_gemini_state.py
+
+      - name: Locate latest Gemini run artifacts
+        id: latest-runs
+        if: github.event_name != 'pull_request'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const targets = [
+              { id: "gemini-project-review.yml", key: "project", prefixes: ["gemini-project-run", "gemini-project-dry-run"] },
+              { id: "gemini-writing-review.yml", key: "writing", prefixes: ["gemini-writing-run", "gemini-writing-dry-run"] },
+            ];
+            for (const target of targets) {
+              const response = await github.rest.actions.listWorkflowRuns({
+                owner: context.repo.owner, repo: context.repo.repo,
+                workflow_id: target.id, per_page: 20
+              });
+              const latest = response.data.workflow_runs.find(run => run.event !== "pull_request");
+              if (!latest) {
+                core.setFailed(target.id + ": pull_request dışı workflow çalışması bulunamadı.");
+                continue;
+              }
+              const artifactResponse = await github.rest.actions.listWorkflowRunArtifacts({
+                owner: context.repo.owner, repo: context.repo.repo, run_id: latest.id
+              });
+              const expected = target.prefixes.map(prefix => prefix + "-" + latest.id + "-" + latest.run_attempt);
+              const artifact = artifactResponse.data.artifacts.find(item => !item.expired && expected.includes(item.name));
+              if (!artifact) {
+                core.setFailed(target.id + ": son gerçek çalışmanın run artifact'i bulunamadı.");
+                continue;
+              }
+              core.setOutput(target.key + "_run_id", String(latest.id));
+              core.setOutput(target.key + "_artifact", artifact.name);
+              core.summary.addTable([
+                [{data: target.id, header: true}, {data: "Event", header: true}, {data: "Run ID", header: true}, {data: "Artifact", header: true}],
+                [target.id, latest.event, String(latest.id), artifact.name]
+              ]);
+            }
+            await core.summary.write();
+
+      - name: Download latest Gemini project run record
+        if: github.event_name != 'pull_request' && steps.latest-runs.outputs.project_artifact != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ steps.latest-runs.outputs.project_artifact }}
+          path: .health-artifacts/project
+          run-id: ${{ steps.latest-runs.outputs.project_run_id }}
+          github-token: ${{ github.token }}
+
+      - name: Download latest Gemini writing run record
+        if: github.event_name != 'pull_request' && steps.latest-runs.outputs.writing_artifact != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ steps.latest-runs.outputs.writing_artifact }}
+          path: .health-artifacts/writing
+          run-id: ${{ steps.latest-runs.outputs.writing_run_id }}
+          github-token: ${{ github.token }}
+
+      - name: Validate latest Gemini run records
+        if: github.event_name != 'pull_request'
+        shell: bash
+        run: python scripts/validate_gemini_state.py --artifacts-root .health-artifacts
 
       - name: Check scheduled workflow health
         if: github.event_name != 'pull_request'
@@ -105,7 +133,7 @@ jobs:
             const problems = [];
             for (const target of targets) {
               const response = await github.rest.actions.listWorkflowRuns({ owner: context.repo.owner, repo: context.repo.repo, workflow_id: target.id, per_page: 5 });
-              const runs = response.data.workflow_runs;
+              const runs = response.data.workflow_runs.filter(run => run.event !== "pull_request");
               const latest = runs[0];
               const ageHours = latest ? (now - Date.parse(latest.created_at)) / 3600000 : Infinity;
               const failed = runs.slice(0, 2).length === 2 && runs.slice(0, 2).every(run => ["failure", "timed_out", "action_required"].includes(run.conclusion));
@@ -114,12 +142,12 @@ jobs:
               core.summary.addTable([[{data: target.label, header: true}, {data: "Son çalışma", header: true}, {data: "Sonuç", header: true}], [target.id, latest ? latest.created_at : "Yok", latest ? String(latest.conclusion || latest.status) : "Kayıt yok"]]);
             }
             if (problems.length) {
-              const title = "[Automation Health] Gemini workflow kontrolü";
-              const body = ["Otomatik sağlık kontrolü aşağıdaki sorunları buldu:", "", ...problems.map(item => "- **" + item.workflow + ":** " + item.reason), "", "Kontrol zamanı: " + new Date(now).toISOString(), "", "Bu kayıt otomatik tanı koymaz. İlgili Actions run ve job logları incelenmelidir. Başarılı bir sonraki çalışmadan sonra issue manuel olarak kapatılabilir."].join("\n");
-              const existing = await github.rest.issues.listForRepo({ owner: context.repo.owner, repo: context.repo.repo, state: "open", per_page: 100 });
-              const issue = existing.data.find(item => !item.pull_request && item.title === title);
-              if (issue) await github.rest.issues.update({ owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number, body });
-              else await github.rest.issues.create({ owner: context.repo.owner, repo: context.repo.repo, title, body });
+              core.summary.addHeading("Sağlık kontrolü sorunları", 3);
+              for (const item of problems) {
+                core.summary.addRaw("- **" + item.workflow + ":** " + item.reason + "\n");
+              }
               core.setFailed("Gemini otomasyon sağlığında müdahale gerektiren durum bulundu.");
-            } else core.summary.addRaw("**Sonuç:** İzlenen Gemini workflow'larında yakın tarihli çalışma kaydı var; son iki çalışma ardışık başarısız değil.");
+            } else {
+              core.summary.addRaw("**Sonuç:** Son gerçek Gemini çalışmaları ve run artifact kayıtları mevcut; ardışık başarısızlık bulunmadı.");
+            }
             await core.summary.write();
