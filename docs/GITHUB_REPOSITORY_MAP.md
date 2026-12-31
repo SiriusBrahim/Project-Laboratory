@@ -24,7 +24,7 @@ Bu belge, proje envanterini bağlı GitHub hesabında görülen depolarla eşle�
 | **Multi-Agent AI Browser Studio** | [SiriusBrahim/Sirius-AI](https://github.com/SiriusBrahim/Sirius-AI) | React/Vite web yüzeyi ve Electron masaüstü katmanı. Electron main/preload, WebContentsView, IPC, proje dosyası/yedekleme ve ajan etkileşim kodları depoda bulunur; tüm uçtan uca akışlar test edilmeden tamamlanmış sayılmamalı. |
 | **Bir Yudum / Hikâye İlham Motoru** | [SiriusBrahim/ilham](https://github.com/SiriusBrahim/ilham) | Python + web dashboard kaynak deposu. **Private** görünürlük korunmalı; e-posta/PDF arşivleri ve kişisel kaynak verileri ayrıca korunmalı. |
 | **AI Yazar Stüdyosu / LiteraryOS** | [SiriusBrahim/literaryos](https://github.com/SiriusBrahim/literaryos) | Electron + Express tabanlı masaüstü/yazım uygulaması. |
-| AI Yazar Unified | Henüz eşleştirilmedi | Python + PyQt6 yerel uygulama hattı. LiteraryOS ile ilişkili ama ayrı kod tabanıdır; otomatik birleştirme yapılmamalı. Merkezi proje kaydı `projeler/ai-yazar-unified/README.md`. |
+| AI Yazar Unified | Henüz eşleştirilmedi | Python + PyQt6 yerel uygulama hattı. LiteraryOS ile ilişkili ama ayrı kod tabanıdır; otomatik birleştirme yapılmamalı. Merkezi proje kaydı `projeler/uygulamalar/ai-yazar-unified/README.md`. |
 | **Proje Hub** | [SiriusBrahim/Project-Laboratory](https://github.com/SiriusBrahim/Project-Laboratory) | Proje/eser envanteri, teknik brief'ler, kaynak notları ve otomasyonlar. Uygulamaların runtime kaynak kodu yerine geçmez. |
 
 ## 2. Merkezi envanterde dokümantasyonu bulunan, ayrı kaynak deposu eşleştirilemeyen işler
@@ -50,7 +50,7 @@ Bu kayıtlar GitHub'a **proje spesifikasyonu** olarak yüklenebilir durumdadır;
 
 ## 3. Yazılı eserler
 
-Yazılı eserlerin tüm proje kayıtları `Project-Laboratory` içindeki `projeler/<slug>/` altında tutulur ve `raporlar/yazarlik/eser-envanteri.json` manifestinde sınıflandırılır. Bu depoda bulunan README/continuity kayıtları tam roman veya senaryo metni değildir. Tam el yazmaları, ses dosyaları ve kişisel arşivler ayrıca mevcut ve doğrulanmış dosyalar olmadan yeniden oluşturulmamalı veya varsayılmamalıdır.
+Uygulama kayıtları `projeler/uygulamalar/<slug>/`, yazılı eser kayıtları `projeler/yazarlik/<slug>/` altında tutulur. Klasör konumu sınıflandırmanın tek kaynağıdır; `raporlar/yazarlik/envanter.json` yardımcı katalogdur. Bu depoda bulunan README/continuity kayıtları tam roman veya senaryo metni değildir. Tam el yazmaları, ses dosyaları ve kişisel arşivler ayrıca mevcut ve doğrulanmış dosyalar olmadan yeniden oluşturulmamalı veya varsayılmamalıdır.
 
 ## 4. Yayınlama ve güvenlik kuralları
 

@@ -8,6 +8,7 @@ on:
     paths:
       - '.github/workflows/gemini-project-review.yml'
       - 'scripts/gemini_project_review.py'
+      - 'projeler/uygulamalar/**'
       - 'GEMINI.md'
       - 'config/project-review-kapsam.json'
   workflow_dispatch:
@@ -53,11 +54,38 @@ jobs:
           set -euo pipefail
           git fetch --no-tags origin \
             refs/heads/automation/gemini-project-review:refs/remotes/origin/automation/gemini-project-review
-          for path in raporlar/gemini/taslak raporlar/gemini/state; do
-            if git cat-file -e "origin/automation/gemini-project-review:$path" 2>/dev/null; then
-              git checkout origin/automation/gemini-project-review -- "$path"
-            fi
-          done
+          legacy_ref="origin/automation/gemini-project-review"
+          while IFS= read -r legacy_path; do
+            case "$legacy_path" in
+              raporlar/gemini/taslak/*.md)
+                slug="$(basename "$legacy_path" .md)"
+                source_readme="projeler/uygulamalar/$slug/README.md"
+                [[ -s "$source_readme" ]] || continue
+                target="raporlar/projeler/$slug/gemini/rapor.md"
+                ;;
+              raporlar/gemini/state/*.json)
+                slug="$(basename "$legacy_path" .json)"
+                source_readme="projeler/uygulamalar/$slug/README.md"
+                [[ -s "$source_readme" ]] || continue
+                target="raporlar/projeler/$slug/gemini/state.json"
+                ;;
+              *) continue ;;
+            esac
+            mkdir -p "$(dirname "$target")"
+            git show "$legacy_ref:$legacy_path" > "$target"
+          done < <(git ls-tree -r --name-only "$legacy_ref" -- raporlar/gemini/taslak raporlar/gemini/state)
+          while IFS= read -r current_path; do
+            case "$current_path" in
+              raporlar/projeler/*/gemini/rapor.md|raporlar/projeler/*/gemini/state.json)
+                slug="${current_path#raporlar/projeler/}"
+                slug="${slug%%/*}"
+                [[ -s "projeler/uygulamalar/$slug/README.md" ]] || continue
+                ;;
+              *) continue ;;
+            esac
+            mkdir -p "$(dirname "$current_path")"
+            git show "$legacy_ref:$current_path" > "$current_path"
+          done < <(git ls-tree -r --name-only "$legacy_ref" -- raporlar/projeler raporlar/yazarlik/eserler)
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -105,28 +133,27 @@ jobs:
             - Normal başarılı inceleme başına tek generateContent isteği.
             - Agent loop ve otomatik retry yoktur.
             - Değişiklik yoksa, inceleme yaşı ne olursa olsun API çağrısı yapılmaz.
-            - Yalnızca `projeler/*/README.md` doğrudan proje klasörleri taranır; `arsiv/kapsam-disi/` kapsam dışındadır.
-            - Edebî eserler ve müzik/şarkı projeleri kapsam dışıdır; arşiv alt klasörleri yeni proje sayılmaz.
+            - Yalnızca `projeler/uygulamalar/*/README.md` taranır; `projeler/yazarlik/` ve `arsiv/kapsam-disi/` bu workflow'un kaynak kapsamı dışındadır.
+            - Klasör konumu sınıflandırmanın tek kaynağıdır; müzik/Suno kapsam filtreleri ayrıca uygulanır.
             - Rapor ve state yalnızca doğrulama başarılı olduktan sonra güncellenir.
           add-paths: |
-            raporlar/gemini/taslak/
-            raporlar/gemini/state/
+            raporlar/projeler/*/gemini/
 
       - name: Upload normal run record
-        if: always() && hashFiles('.automation-run/run.json') != ''
+        if: always() && hashFiles('raporlar/otomasyon/gemini-proje/run.json') != ''
         uses: actions/upload-artifact@v4
         with:
           name: gemini-project-run-${{ github.run_id }}-${{ github.run_attempt }}
-          path: .automation-run/run.json
+          path: raporlar/otomasyon/gemini-proje/run.json
           if-no-files-found: warn
           retention-days: 90
 
       - name: Upload dry-run output
-        if: always() && hashFiles('dry-run-output/**') != ''
+        if: always() && hashFiles('raporlar/otomasyon/gemini-proje/dry-run/**') != ''
         uses: actions/upload-artifact@v4
         with:
           name: gemini-project-dry-run-${{ github.run_id }}-${{ github.run_attempt }}
-          path: dry-run-output/
+          path: raporlar/otomasyon/gemini-proje/dry-run/
           if-no-files-found: warn
           retention-days: 90
 

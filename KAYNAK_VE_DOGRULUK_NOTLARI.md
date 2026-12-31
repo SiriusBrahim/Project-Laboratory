@@ -12,8 +12,8 @@ Bu depo, Projeler alanındaki uygulama, oyun, otomasyon, yaratıcı üretim ve y
 
 ## Klasör ve Durum Modeli
 
-- `projeler/<slug>/`: Yazılım/ürün projeleri ve yazılı eserler için ortak fiziksel kök. Aktif/taslak durumu proje README'sindeki metaveriden okunur.
-- Yazılı eserler yazılım projelerinden ayrı sınıflandırılır; tek kaynak `raporlar/yazarlik/eser-envanteri.json` manifestidir.
+- `projeler/uygulamalar/<slug>/`: Yazılım, ürün, oyun, otomasyon ve sistem projeleri.
+- `projeler/yazarlik/<slug>/`: Roman, hikâye, senaryo ve diğer edebî eser projeleri. Klasör konumu sınıflandırmanın tek kaynağıdır; envanter JSON'u yalnızca yardımcı katalog/metaveri olarak tutulur.
 - `arsiv/kapsam-disi/`: Otomatik proje ve yazarlık keşfine dahil edilmeyen fiziksel proje ve iş fikri kayıtları.
 - Bir proje klasörünün `aktif` altında bulunması, tüm özelliklerinin tamamlandığı anlamına gelmez. README içindeki durum açıklaması ve kanıt seviyesi esas alınmalıdır.
 
@@ -33,8 +33,7 @@ Kromatik Piramit Sudoku için önceki taslakta 1–27 sayı havuzu ve üçgensel
 
 ## 16 Aralık 2026 Kapsam Güncellemesi
 
-- `projeler/` altında 68 doğrudan proje klasörü ve her birinde bir `README.md` bulunur.
-- Bu klasörlerin 20'si yazılı eserdir ve merkezi yazarlık manifestinde kayıtlıdır; kalan 48 kayıt yazılım, ürün, oyun veya sistem projeleridir.
+- `projeler/uygulamalar/` altında 48 uygulama/sistem klasörü ve `projeler/yazarlik/` altında 20 yazılı eser klasörü bulunur; her klasörde bir `README.md` vardır.
 - 4 fiziksel proje ve 3 iş fikri `arsiv/kapsam-disi/` altında korunur.
 - Sirius AI Haber radyo özelliği ana projeden ayrı bir alt proje spesifikasyonuyla kaydedilmiştir.
 - AR görev/yerel keşif, soru-sınav, aritmetik kutu bulmacası ve Android icon pack gibi önceki proje sohbetlerinde bulunan ancak envanterde eksik kalan fikirler ayrı taslak klasörlerine eklenmiştir.

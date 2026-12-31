@@ -2,7 +2,7 @@
 """Quota-conscious, single-request Gemini project review runner.
 
 Normal mode writes a validated report/state pair for the GitHub PR.
---dry-run performs one real API request but writes only to dry-run-output/.
+--dry-run performs one real API request but writes only to raporlar/otomasyon/gemini-proje/dry-run/.
 --self-test runs deterministic tests and never contacts Gemini.
 """
 from __future__ import annotations
@@ -99,15 +99,8 @@ def truncate_utf8(value: str, limit: int) -> tuple[str, bool]:
         except UnicodeDecodeError:
             clipped = clipped[:-1]
 
-def is_excluded(slug: str, path: str, inventory: dict, scope: dict) -> tuple[bool, str]:
-    works = inventory.get("works", []) if isinstance(inventory, dict) else []
-    for work in works:
-        if not isinstance(work, dict):
-            continue
-        work_slug = str(work.get("slug", "")).strip().lower()
-        work_path = str(work.get("path") or work.get("readme") or "").strip()
-        if work_slug == slug.lower() or work_path == path:
-            return True, "literary_inventory"
+def is_excluded(slug: str, path: str, scope: dict) -> tuple[bool, str]:
+    # Classification is enforced by the application-only discovery root.
     if slug in set(scope.get("excluded_slugs", [])):
         return True, "scope_filter"
     if any(slug.lower().startswith(str(prefix).lower()) for prefix in scope.get("excluded_slug_prefixes", [])):
@@ -126,10 +119,19 @@ def should_review(changed: bool, has_report: bool, force_review: bool,
     # Age is deliberately not a review trigger: unchanged projects never consume quota.
     return force_review or changed or not has_report
 
+def project_output_paths(root: Path, slug: str) -> tuple[Path, Path]:
+    directory = root / "raporlar/projeler" / slug / "gemini"
+    return directory / "rapor.md", directory / "state.json"
+
+
+def project_handoff_path(root: Path, slug: str) -> Path:
+    return root / "raporlar/projeler" / slug / "ortak-hafiza" / "durum.json"
+
+
 def project_changed(root: Path, slug: str, state: dict, readme_sha: str,
                     project_dir: str | None = None) -> bool:
     # A fresh ChatGPT handoff is an independent review trigger, even when source files are unchanged.
-    handoff_path = root / "raporlar/ortak-hafiza" / slug / "durum.json"
+    handoff_path = project_handoff_path(root, slug)
     handoff = read_json(handoff_path, {})
     current_handoff = str(handoff.get("PROJECT_HANDOFF_ID", "")).strip()
     consumed_handoff = str(state.get("consumed_project_handoff_id", "")).strip()
@@ -147,27 +149,29 @@ def project_changed(root: Path, slug: str, state: dict, readme_sha: str,
         return True
     changed = subprocess.run(
         ["git", "diff", "--quiet", baseline, "HEAD", "--",
-         project_dir or ("projeler/" + slug)],
+         project_dir or ("projeler/uygulamalar/" + slug)],
         cwd=root, capture_output=True, check=False,
     ).returncode
     return changed != 0
 
 SELECTION_SKIP_REASON = "no_meaningful_change"
 
+APPLICATION_PROJECT_ROOT = "projeler/uygulamalar"
+
+
 def discover_project_readmes(root: Path, scope: dict) -> list[Path]:
-    """Find only direct project folders; never recurse into archive/source subfolders."""
-    configured_roots = scope.get("project_roots") or ["projeler"]
-    candidates: set[Path] = set()
-    for relative_root in configured_roots:
-        base = root / str(relative_root)
-        if base.is_dir():
-            candidates.update(path for path in base.glob("*/README.md") if path.is_file())
-    return sorted(candidates)
+    """Discover direct application project READMEs and reject any broader root."""
+    configured_roots = scope.get("project_roots") or [APPLICATION_PROJECT_ROOT]
+    if configured_roots != [APPLICATION_PROJECT_ROOT]:
+        raise ValueError("Gemini Project Review yalnızca projeler/uygulamalar kökünü tarayabilir.")
+    base = root / APPLICATION_PROJECT_ROOT
+    if not base.is_dir():
+        return []
+    return sorted(path for path in base.glob("*/README.md") if path.is_file())
 
 
 def select_project(root: Path, force_review: bool) -> dict | None:
     global SELECTION_SKIP_REASON
-    inventory = read_json(root / "raporlar/yazarlik/eser-envanteri.json", {})
     excluded_reasons = []
     scope = read_json(root / "config/project-review-kapsam.json", {})
     candidates = discover_project_readmes(root, scope)
@@ -175,7 +179,7 @@ def select_project(root: Path, force_review: bool) -> dict | None:
     for readme_path in candidates:
         slug = readme_path.parent.name
         relative = readme_path.relative_to(root).as_posix()
-        excluded, reason = is_excluded(slug, relative, inventory, scope)
+        excluded, reason = is_excluded(slug, relative, scope)
         if excluded:
             excluded_reasons.append(reason)
             continue
@@ -184,8 +188,7 @@ def select_project(root: Path, force_review: bool) -> dict | None:
             excluded_reasons.append("scope_filter")
             continue
         readme, readme_cut = truncate_utf8(readme_full, MAX_README_BYTES)
-        state_path = root / "raporlar/gemini/state" / (slug + ".json")
-        report_path = root / "raporlar/gemini/taslak" / (slug + ".md")
+        report_path, state_path = project_output_paths(root, slug)
         state = read_json(state_path, {})
         digest = sha256_text(readme_path.read_text(encoding="utf-8", errors="replace"))
         project_dir = readme_path.parent.relative_to(root).as_posix()
@@ -201,7 +204,7 @@ def select_project(root: Path, force_review: bool) -> dict | None:
         }))
     if not eligible:
         SELECTION_SKIP_REASON = ("scope_filter" if "scope_filter" in excluded_reasons
-                                 else "literary_inventory" if excluded_reasons
+                                 else "scope_filter" if excluded_reasons
                                  else "no_meaningful_change")
         return None
     SELECTION_SKIP_REASON = ""
@@ -227,7 +230,7 @@ def make_context(root: Path, project: dict) -> tuple[str, list[str], bool, str]:
                                    cwd=root, capture_output=True).returncode == 0:
         proc = subprocess.run(
             ["git", "diff", "--no-ext-diff", baseline, "HEAD", "--",
-             project.get("project_dir", "projeler/" + project["slug"]),
+             project.get("project_dir", "projeler/uygulamalar/" + project["slug"]),
              ":!**/node_modules/**", ":!**/build/**", ":!**/dist/**",
              ":!**/.gradle/**", ":!**/vendor/**", ":!**/generated/**",
              ":!**/*snapshot*", ":!**/*.lock", ":!**/*.min.js", ":!**/*.min.css",
@@ -242,7 +245,7 @@ def make_context(root: Path, project: dict) -> tuple[str, list[str], bool, str]:
         diff = "İlk baz çizgisi incelemesi; önceki commit farkı mevcut değil."
     diff, cut_diff = truncate_utf8(diff, MAX_DIFF_BYTES)
     readme = project["readme_text"]
-    handoff_path = root / "raporlar/ortak-hafiza" / project["slug"] / "durum.json"
+    handoff_path = project_handoff_path(root, project["slug"])
     handoff_text = handoff_path.read_text(encoding="utf-8", errors="replace") if handoff_path.is_file() else "ChatGPT proje devri henüz yok."
     handoff_text, cut_handoff = truncate_utf8(handoff_text, 8000)
     pieces = [
@@ -385,7 +388,7 @@ def main() -> int:
     if project is None:
         reason = SELECTION_SKIP_REASON
         record = {"status": "skipped", "api_requests": 0, "model_id": model}
-        if reason == "scope_filter" or reason == "literary_inventory":
+        if reason == "scope_filter":
             record["excluded_by"] = reason
         else:
             record["skipped_reason"] = "no_meaningful_change"
@@ -449,7 +452,7 @@ def main() -> int:
         "project_slug": project["slug"],
         "last_reviewed_commit": git_text(root, "rev-parse", "HEAD"),
         "source_readme_sha256": project["readme_sha256"],
-        "consumed_project_handoff_id": str(read_json(root / "raporlar/ortak-hafiza" / project["slug"] / "durum.json", {}).get("PROJECT_HANDOFF_ID", "")),
+        "consumed_project_handoff_id": str(read_json(project_handoff_path(root, project["slug"]), {}).get("PROJECT_HANDOFF_ID", "")),
         "last_reviewed_at": now,
         "last_successful_run": now,
         "last_run_id": os.environ.get("GITHUB_RUN_ID", "local-dry-run"),
@@ -473,7 +476,7 @@ def main() -> int:
     })
     record = {
         "status": "success", "project_slug": project["slug"],
-        "project_handoff_id": str(read_json(root / "raporlar/ortak-hafiza" / project["slug"] / "durum.json", {}).get("PROJECT_HANDOFF_ID", "")),
+        "project_handoff_id": str(read_json(project_handoff_path(root, project["slug"]), {}).get("PROJECT_HANDOFF_ID", "")),
         "model_id": model,
         "api_requests": 1, "finishReason": finish,
         "promptTokenCount": usage.get("promptTokenCount"),
@@ -484,7 +487,7 @@ def main() -> int:
         "files_used": files_used,
     }
     if args.dry_run:
-        out = root / "dry-run-output"
+        out = root / "raporlar/otomasyon/gemini-proje/dry-run"
         out.mkdir(parents=True, exist_ok=True)
         (out / (project["slug"] + ".md")).write_text(report, encoding="utf-8")
         (out / (project["slug"] + ".json")).write_text(
@@ -513,7 +516,7 @@ def set_output(key: str, value: str) -> None:
             handle.write(f"{key}={value}\n")
 
 def write_run_record(root: Path, record: dict, dry_run: bool) -> None:
-    directory = root / "dry-run-output" if dry_run else root / ".automation-run"
+    directory = root / "raporlar/otomasyon/gemini-proje/dry-run" if dry_run else root / "raporlar/otomasyon/gemini-proje"
     directory.mkdir(parents=True, exist_ok=True)
     (directory / "run.json").write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
@@ -529,7 +532,7 @@ def run_self_tests() -> int:
             import tempfile
             with tempfile.TemporaryDirectory() as tmp:
                 root = Path(tmp)
-                handoff = root / "raporlar/ortak-hafiza/demo/durum.json"
+                handoff = root / "raporlar/projeler/demo/ortak-hafiza/durum.json"
                 handoff.parent.mkdir(parents=True)
                 handoff.write_text(json.dumps({"PROJECT_HANDOFF_ID":"2026-12-31T11:00:00Z-demo"}))
                 state = {"consumed_project_handoff_id":"old","last_reviewed_commit":"same","source_readme_sha256":"same"}
@@ -540,7 +543,7 @@ def run_self_tests() -> int:
                 root = Path(tmp)
                 expected = []
                 for slug in ("demo-active", "demo-draft"):
-                    readme = root / "projeler" / slug / "README.md"
+                    readme = root / "projeler" / "uygulamalar" / slug / "README.md"
                     readme.parent.mkdir(parents=True)
                     readme.write_text("# Demo", encoding="utf-8")
                     expected.append(readme)
@@ -550,24 +553,49 @@ def run_self_tests() -> int:
                 excluded = root / "arsiv/kapsam-disi/hidden/README.md"
                 excluded.parent.mkdir(parents=True)
                 excluded.write_text("# Excluded", encoding="utf-8")
-                found = discover_project_readmes(root, {"project_roots": ["projeler"]})
+                found = discover_project_readmes(root, {"project_roots": ["projeler/uygulamalar"]})
                 self.assertEqual(found, sorted(expected))
+        def test_standard_project_output_paths(self):
+            import tempfile
+            with tempfile.TemporaryDirectory() as tmp:
+                report, state = project_output_paths(Path(tmp), "demo")
+                self.assertEqual(report, Path(tmp) / "raporlar/projeler/demo/gemini/rapor.md")
+                self.assertEqual(state, Path(tmp) / "raporlar/projeler/demo/gemini/state.json")
         def test_project_without_state_is_selectable_from_unified_root(self):
             import tempfile
             with tempfile.TemporaryDirectory() as tmp:
                 root = Path(tmp)
-                readme = root / "projeler/new-project/README.md"
+                readme = root / "projeler/uygulamalar/new-project/README.md"
                 readme.parent.mkdir(parents=True)
                 readme.write_text("# New project", encoding="utf-8")
                 selected = select_project(root, False)
                 self.assertIsNotNone(selected)
-                self.assertEqual(selected["readme"], "projeler/new-project/README.md")
-        def test_inventory_slug_excluded(self):
-            self.assertEqual(is_excluded("golge-han-313", "projeler/golge-han-313/README.md",
-                {"works":[{"slug":"golge-han-313"}]}, {})[0], True)
+                self.assertEqual(selected["readme"], "projeler/uygulamalar/new-project/README.md")
+        def test_writing_root_is_not_an_application_discovery_root(self):
+            import tempfile
+            with tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                app = root / "projeler/uygulamalar/demo/README.md"
+                work = root / "projeler/yazarlik/work/README.md"
+                app.parent.mkdir(parents=True)
+                work.parent.mkdir(parents=True)
+                app.write_text("# app", encoding="utf-8")
+                work.write_text("# work", encoding="utf-8")
+                found = discover_project_readmes(root, {"project_roots": ["projeler/uygulamalar"]})
+                self.assertEqual(found, [app])
+        def test_project_discovery_rejects_non_application_roots(self):
+            import tempfile
+            with tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                (root / "projeler/yazarlik/work").mkdir(parents=True)
+                (root / "projeler/yazarlik/work/README.md").write_text("# work", encoding="utf-8")
+                with self.assertRaises(ValueError):
+                    discover_project_readmes(root, {"project_roots": ["projeler/yazarlik"]})
+                with self.assertRaises(ValueError):
+                    discover_project_readmes(root, {"project_roots": ["projeler/uygulamalar", "projeler/yazarlik"]})
         def test_music_slug_excluded(self):
-            self.assertTrue(is_excluded("suno-deneme", "projeler/suno-deneme/README.md",
-                {}, {"excluded_slug_prefixes":["suno-"]})[0])
+            self.assertTrue(is_excluded("suno-deneme", "projeler/uygulamalar/suno-deneme/README.md",
+                {"excluded_slug_prefixes":["suno-"]})[0])
         def test_music_readme_marker(self):
             self.assertTrue(has_excluded_marker("Suno ile üretilen şarkı denemesi",
                 {"excluded_readme_markers":["suno ile üretilen şarkı"]}))

@@ -19,15 +19,16 @@ This repository is the planning, documentation, and coordination hub for project
 - If no project meets these conditions, do not code. Report the blocker and request the missing authorization/decision.
 
 ## Project review rules
-- All software and literary project folders live directly under `projeler/<slug>/`. Classify software projects as active or draft from their README/status metadata; do not infer status from a parent directory.
-- For software projects, inspect available source code and tests when actually present and accessible; distinguish static review from executed verification. For concept-only projects, assess architecture, requirements, feasibility, dependencies, risks, roadmap, and acceptance criteria without describing absent source code as a code defect.
-- Literary projects are identified exclusively by `raporlar/yazarlik/eser-envanteri.json`; exclude those slugs from software review. Folders under `arsiv/kapsam-disi/` are never discovered.
-- Literary works are excluded from software review and coding. They are handled only by the writing workflow.
+- Application and software project folders live only under `projeler/uygulamalar/<slug>/`; literary work folders live only under `projeler/yazarlik/<slug>/`.
+- Gemini Project Review discovers only direct `projeler/uygulamalar/*/README.md` files. Gemini Writing Review discovers only direct `projeler/yazarlik/*/README.md` files.
+- Folder location is the authoritative classifier. Do not use the literary inventory to decide whether a folder is an application or a literary work. Folders under `arsiv/kapsam-disi/` are never discovered.
+- For applications, inspect available source code and tests when actually present and accessible; distinguish static review from executed verification. For concept-only projects, assess architecture, requirements, feasibility, dependencies, risks, roadmap, and acceptance criteria without describing absent source code as a code defect.
+- Literary works are excluded from application review and coding. They are handled only by the writing workflow.
 - Keep project-specific reports and review state separate. Avoid broad repeated scans; prioritize changed commits, unfinished work, critical blockers, and oldest review dates.
 
 ## Writing workflow ownership
-- Gemini owns `raporlar/yazarlik/gemini-durum.md`, its own literary reports, and its own review-state JSON.
-- ChatGPT owns `raporlar/yazarlik/chatgpt-durum.md` and its own reports.
+- Gemini owns `raporlar/yazarlik/durum/gemini.md`, its own literary reports, and its own review-state JSON.
+- ChatGPT owns `raporlar/yazarlik/durum/chatgpt.md` and its own reports.
 - Each agent may read the other's status file but must never edit it.
 - ChatGPT signals a handoff by incrementing the work-specific handoff ID in its own file. Gemini records the consumed ID in its own JSON state; Gemini must not clear or edit ChatGPT's handoff.
 - Never edit literary source text or project README files without explicit user authorization.

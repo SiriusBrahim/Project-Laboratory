@@ -5,7 +5,7 @@ import argparse, json, os, sys, tempfile, unittest
 from pathlib import Path
 
 MODEL = "gemini-3.5-flash-lite"
-STATE_DIRS = (Path("raporlar/gemini/state"), Path("raporlar/gemini/yazarlik-state"))
+STATE_ROOTS = (Path("raporlar/projeler"), Path("raporlar/yazarlik/eserler"))
 SKIPS = {"skipped", "no_change", "no_meaningful_change"}
 
 def check_state(label, data):
@@ -84,12 +84,12 @@ def check_run(label, data):
 
 def scan_states(root):
     total, errors, warnings, found = 0, [], [], False
-    for rel in STATE_DIRS:
+    for rel in STATE_ROOTS:
         folder = root / rel
         if not folder.is_dir():
             continue
-        found = True
-        for path in sorted(folder.glob("*.json")):
+        for path in sorted(folder.glob("*/gemini/state.json")):
+            found = True
             try:
                 data = json.loads(path.read_text(encoding="utf-8"))
             except (OSError, UnicodeError, json.JSONDecodeError) as exc:
@@ -187,9 +187,17 @@ class Tests(unittest.TestCase):
             for name in ("project", "writing"):
                 data = json.loads((Path(tmp) / name / "run.json").read_text())
                 self.assertNotIn("api_requests", data)
+    def test_state_files_follow_project_and_writing_layout(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            paths = [Path(tmp) / "raporlar/projeler/demo/gemini/state.json",
+                     Path(tmp) / "raporlar/yazarlik/eserler/work/gemini/state.json"]
+            for path in paths:
+                path.parent.mkdir(parents=True)
+                path.write_text(json.dumps({"last_status":"success","api_requests":1,"model_id":MODEL}))
+            self.assertEqual(scan_states(Path(tmp))[0], 2)
     def test_state_tree_corruption_and_empty_fail(self):
         with tempfile.TemporaryDirectory() as tmp:
-            d=Path(tmp)/STATE_DIRS[0]; d.mkdir(parents=True); (d/"x.json").write_text("{")
+            d=Path(tmp)/STATE_ROOTS[0]/"demo/gemini"; d.mkdir(parents=True); (d/"state.json").write_text("{")
             self.assertTrue(scan_states(Path(tmp))[1])
         with tempfile.TemporaryDirectory() as tmp:
             self.assertTrue(scan_states(Path(tmp))[1])

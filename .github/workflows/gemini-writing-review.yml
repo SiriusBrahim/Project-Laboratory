@@ -8,7 +8,7 @@ on:
     paths:
       - '.github/workflows/gemini-writing-review.yml'
       - 'scripts/gemini_writing_review.py'
-      - 'raporlar/yazarlik/eser-envanteri.json'
+      - 'projeler/yazarlik/**'
       - 'GEMINI.md'
       - '.github/workflows/automation-health-check.yml'
   workflow_dispatch:
@@ -61,50 +61,75 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p raporlar/gemini/yazarlik raporlar/gemini/yazarlik-state raporlar/yazarlik .gemini-writing-context
+          mkdir -p raporlar/yazarlik/eserler raporlar/yazarlik/durum .gemini-writing-context
           if git ls-remote --exit-code --heads origin automation/gemini-writing-review >/dev/null 2>&1; then
             git fetch --no-tags origin refs/heads/automation/gemini-writing-review:refs/remotes/origin/automation/gemini-writing-review
-            # PR henüz main'e alınmamış olsa bile Gemini'nin kendi rapor ve durum geçmişini koru.
-            for path in raporlar/gemini/yazarlik raporlar/gemini/yazarlik-state raporlar/yazarlik/gemini-durum.md; do
-              if git cat-file -e "origin/automation/gemini-writing-review:$path" 2>/dev/null; then
-                git checkout origin/automation/gemini-writing-review -- "$path"
-              fi
-            done
+            legacy_ref="origin/automation/gemini-writing-review"
+            while IFS= read -r legacy_path; do
+              case "$legacy_path" in
+                raporlar/gemini/yazarlik/*.md)
+                  slug="$(basename "$legacy_path" .md)"
+                  if [[ "$slug" == "gemini-durum" ]]; then
+                    target="raporlar/yazarlik/durum/gemini.md"
+                  else
+                    [[ -s "projeler/yazarlik/$slug/README.md" ]] || continue
+                    target="raporlar/yazarlik/eserler/$slug/gemini/rapor.md"
+                  fi
+                  ;;
+                raporlar/gemini/yazarlik-state/*.json)
+                  slug="$(basename "$legacy_path" .json)"
+                  [[ -s "projeler/yazarlik/$slug/README.md" ]] || continue
+                  target="raporlar/yazarlik/eserler/$slug/gemini/state.json"
+                  ;;
+                raporlar/yazarlik/durum/gemini.md)
+                  target="raporlar/yazarlik/durum/gemini.md"
+                  ;;
+                *) continue ;;
+              esac
+              mkdir -p "$(dirname "$target")"
+              git show "$legacy_ref:$legacy_path" > "$target"
+            done < <(git ls-tree -r --name-only "$legacy_ref" -- raporlar/gemini/yazarlik raporlar/gemini/yazarlik-state raporlar/yazarlik/durum/gemini.md)
+            while IFS= read -r current_path; do
+              case "$current_path" in
+                raporlar/yazarlik/eserler/*/gemini/rapor.md|raporlar/yazarlik/eserler/*/gemini/state.json)
+                  slug="${current_path#raporlar/yazarlik/eserler/}"
+                  slug="${slug%%/*}"
+                  [[ -s "projeler/yazarlik/$slug/README.md" ]] || continue
+                  ;;
+                raporlar/yazarlik/durum/gemini.md) ;;
+                *) continue ;;
+              esac
+              mkdir -p "$(dirname "$current_path")"
+              git show "$legacy_ref:$current_path" > "$current_path"
+            done < <(git ls-tree -r --name-only "$legacy_ref" -- raporlar/yazarlik/eserler raporlar/yazarlik/durum/gemini.md)
           fi
 
-          test -s raporlar/yazarlik/gemini-durum.md
-          test -s raporlar/yazarlik/chatgpt-durum.md
+          test -s raporlar/yazarlik/durum/gemini.md
+          test -s raporlar/yazarlik/durum/chatgpt.md
 
           if git ls-remote --exit-code --heads origin automation/chatgpt-writing-review >/dev/null 2>&1; then
             git fetch --no-tags origin refs/heads/automation/chatgpt-writing-review:refs/remotes/origin/automation/chatgpt-writing-review
-            if git cat-file -e "origin/automation/chatgpt-writing-review:raporlar/yazarlik/chatgpt-durum.md" 2>/dev/null; then
+            if git cat-file -e "origin/automation/chatgpt-writing-review:raporlar/yazarlik/durum/chatgpt.md" 2>/dev/null; then
+              git show "origin/automation/chatgpt-writing-review:raporlar/yazarlik/durum/chatgpt.md" > .gemini-writing-context/chatgpt-durum.md
+            elif git cat-file -e "origin/automation/chatgpt-writing-review:raporlar/yazarlik/chatgpt-durum.md" 2>/dev/null; then
               git show "origin/automation/chatgpt-writing-review:raporlar/yazarlik/chatgpt-durum.md" > .gemini-writing-context/chatgpt-durum.md
             fi
           fi
           if [[ ! -s .gemini-writing-context/chatgpt-durum.md ]]; then
-            cp raporlar/yazarlik/chatgpt-durum.md .gemini-writing-context/chatgpt-durum.md
+            cp raporlar/yazarlik/durum/chatgpt.md .gemini-writing-context/chatgpt-durum.md
           fi
 
-          test -s raporlar/yazarlik/eser-envanteri.json
+          test -d projeler/yazarlik
           python - <<'PY' > .gemini-writing-context/works.tsv
-          import json
+          import sys
           from pathlib import Path
 
-          manifest = json.loads(Path("raporlar/yazarlik/eser-envanteri.json").read_text(encoding="utf-8"))
-          works = []
-          seen = set()
-          for item in manifest.get("works", []):
-              slug = str(item.get("slug", "")).strip()
-              readme = str(item.get("readme") or item.get("path") or "").strip()
-              if slug and readme and slug not in seen:
-                  works.append((slug, readme))
-                  seen.add(slug)
+          sys.path.insert(0, "scripts")
+          from gemini_writing_review import discover_writing_readmes
 
-          # Edebî eser sınıflandırmasının tek kaynağı manifesttir.
-          # Yazılım projeleriyle aynı fiziksel kökte tutulmaları onları yazarlık akışına sokmaz.
-
-          for slug, readme in works:
-              print(slug + chr(9) + readme)
+          # Use the same tested discovery helper as the writing runner.
+          for readme in discover_writing_readmes(Path.cwd()):
+              print(readme.parent.name + chr(9) + readme.relative_to(Path.cwd()).as_posix())
           PY
           declare -a slugs=()
           declare -a paths=()
@@ -126,8 +151,8 @@ jobs:
               echo "Kaynak henüz main dalında yok; atlanıyor: $slug ($readme)"
               continue
             fi
-            report="raporlar/gemini/yazarlik/$slug.md"
-            state="raporlar/gemini/yazarlik-state/$slug.json"
+            report="raporlar/yazarlik/eserler/$slug/gemini/rapor.md"
+            state="raporlar/yazarlik/eserler/$slug/gemini/state.json"
             last_commit=""
             consumed_id="0"
             last_reviewed_at="1970-01-01T00:00:00Z"
@@ -152,7 +177,11 @@ jobs:
             if [[ -z "$last_commit" || "$report_exists" != "true" ]]; then
               needs_review=true
               priority=1
-            elif git cat-file -e "${last_commit}^{commit}" 2>/dev/null && ! git diff --quiet "$last_commit" HEAD -- "$(dirname "$readme")"; then
+            elif ! git cat-file -e "${last_commit}^{commit}" 2>/dev/null; then
+              # A missing historical baseline must not silently block future reviews.
+              needs_review=true
+              priority=1
+            elif ! git diff --quiet "$last_commit" HEAD -- "$(dirname "$readme")"; then
               needs_review=true
               priority=0
             elif (( handoff_id > consumed_id )); then
@@ -185,7 +214,7 @@ jobs:
           fi
 
           project_dir="$(dirname "$selected")"
-          state="raporlar/gemini/yazarlik-state/$selected_slug.json"
+          state="raporlar/yazarlik/eserler/$selected_slug/gemini/state.json"
           last_commit=""
           if [[ -s "$state" ]]; then
             last_commit="$(jq -r '.last_reviewed_commit // empty' "$state")"
@@ -240,15 +269,15 @@ jobs:
           delete-branch: false
           title: "Gemini yazarlık değerlendirmesi"
           body: |-
-            Gemini'nin merkezi eser envanterindeki edebî eserler için hazırladığı artımlı editoryal değerlendirmeler.
+            Gemini'nin yalnızca `projeler/yazarlik/*/README.md` altındaki edebî eserler için hazırladığı artımlı editoryal değerlendirmeler.
             - Yalnızca Gemini sahipliğindeki durum dosyası ve raporlar değiştirilir.
             - ChatGPT durum dosyasına yazılmaz.
             - Kaynak eser metinleri değiştirilmez.
+            - Kaynak keşfi envanterden bağımsızdır; klasör konumu sınıflandırmayı belirler.
             - Her çalıştırmada en fazla bir eser incelenir.
           add-paths: |
-            raporlar/gemini/yazarlik/
-            raporlar/gemini/yazarlik-state/
-            raporlar/yazarlik/gemini-durum.md
+            raporlar/yazarlik/eserler/*/gemini/
+            raporlar/yazarlik/durum/gemini.md
 
       - name: Record automation run health
         if: always()
@@ -261,7 +290,7 @@ jobs:
           PR_OUTCOME: ${{ steps.pr.outcome }}
         run: |
           set -euo pipefail
-          mkdir -p .automation-run
+          mkdir -p raporlar/otomasyon/gemini-yazarlik
           if [[ "$INVENTORY_OUTCOME" == "failure" || "$REVIEW_OUTCOME" == "failure" ]]; then
             status="failed"
           elif [[ "$PR_OUTCOME" == "failure" ]]; then
@@ -271,12 +300,12 @@ jobs:
           else
             status="no_change"
           fi
-          run_file=".automation-run/run.json"
-          if [[ ! -s "$run_file" && -s "dry-run-output/run.json" ]]; then
-            cp "dry-run-output/run.json" "$run_file"
+          run_file="raporlar/otomasyon/gemini-yazarlik/run.json"
+          if [[ ! -s "$run_file" && -s "raporlar/otomasyon/gemini-yazarlik/dry-run/run.json" ]]; then
+            cp "raporlar/otomasyon/gemini-yazarlik/dry-run/run.json" "$run_file"
           fi
           if [[ -s "$run_file" ]]; then
-            tmp_file=".automation-run/run.merged.json"
+            tmp_file="raporlar/otomasyon/gemini-yazarlik/run.merged.json"
             jq \
               --arg workflow_status "$status" \
               --arg slug "${{ steps.inventory.outputs.slug }}" \
@@ -313,20 +342,20 @@ jobs:
           cat "$run_file" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload dry-run output
-        if: always() && hashFiles('dry-run-output/**') != ''
+        if: always() && hashFiles('raporlar/otomasyon/gemini-yazarlik/dry-run/**') != ''
         uses: actions/upload-artifact@v4
         with:
           name: gemini-writing-dry-run-${{ github.run_id }}-${{ github.run_attempt }}
-          path: dry-run-output/
+          path: raporlar/otomasyon/gemini-yazarlik/dry-run/
           if-no-files-found: warn
           retention-days: 90
 
       - name: Upload automation run record
-        if: always() && hashFiles('.automation-run/run.json') != ''
+        if: always() && hashFiles('raporlar/otomasyon/gemini-yazarlik/run.json') != ''
         uses: actions/upload-artifact@v4
         with:
           name: gemini-writing-run-${{ github.run_id }}-${{ github.run_attempt }}
-          path: .automation-run/run.json
+          path: raporlar/otomasyon/gemini-yazarlik/run.json
           if-no-files-found: warn
           retention-days: 90
 
