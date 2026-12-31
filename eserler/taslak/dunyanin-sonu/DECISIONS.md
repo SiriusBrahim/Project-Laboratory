@@ -1,22 +1,26 @@
-# Dünyanın Sonu — Kararlar
+# Dinozor-UFO Romanı — Kararlar
 
-## Kullanıcı tarafından belirlenen kararlar
+## Kaynakla desteklenen karar sınırı
 
-- Dinozor-UFO roman fikri ile Dünyanın Sonu kıyamet anlatısı aynı yazarlık projesidir.
-- Projenin ana adı **Dünyanın Sonu** olacaktır.
-- Kıyamet anlatısı, Dinozor-UFO eserinin ilerleyen bölümlerine bağlanacaktır; bu karar ileride değişebilir.
-- Kaynak sohbet arşivleri ve kaynak sentezleri diğer edebî projelerdeki gibi `sources/` klasöründe tutulacaktır.
+- 2026-02-23 Gemini kaynağında kullanıcı Dinozor/UFO çıkış fikrini sundu.
+- 2026-03-02 ChatGPT sohbeti aynı roman hattının devamı olarak kaynak referansında eşleştirilmiştir.
+- 2026-12-22 tarihli kıyamet videosu aynı ad/tema yakınlığına rağmen ayrı kaynak hattı olarak tutulur. Aynı evren veya eser oldukları kanıtlanmadı; kullanıcı kararı olmadan birleştirilmez.
+- Asistan tarafından önerilmiş fakat kullanıcı tarafından açıkça benimsenmemiş olay örgüsü ayrıntıları nihai kanon değildir.
 
-## Kaynaklardan gelen kavramsal çerçeve
+## Belirtilmemiş / açık kararlar
 
-- Dinozorları yok eden göktaşının aslında UFO / antik uzay gemisi olması.
-- İnsanların bu uzay gemisiyle Dünya'ya gelişi ve günümüz teknolojisiyle arasındaki gizemli fark.
-- Enoch Kitabı'ndaki Gözcüler (Watchers) mitosu ve insanlık öncesi miras teması.
-- Kıyamet anlatısındaki kozmik anomali, şehir yıkımı, Can ve Elif sahneleri ve video üretim planı.
+- Dinozor/UFO romanının nihai olay örgüsü, karakterleri ve sonu.
+- 2026-12-22 video çalışmasının roman hattıyla olası evren bağlantısı.
+- Video için son görsel sırası, ses zamanlaması, kurgu ve yayın durumu.
 
-## Henüz kesinleşmemiş ayrıntılar
+Kararların kaynak ve zaman çizelgesi: `TIMELINE_VE_KARARLAR.md`.
 
-- İki anlatı hattının ayrıntılı birleşme noktası ve nedensellik zinciri.
-- Karakterlerin, olayların ve mitolojik açıklamaların nihai kanonu.
-- Kıyamet anlatısının romandaki sahne sırası ve video üretiminden bağımsız son biçimi.
-- Kullanıcı tarafından onaylanmamış asistan önerileri kanon kabul edilmemelidir.
+
+## Güncel kullanıcı kararı — 2026-12-31
+
+- Dinozor-UFO roman hattı ile Dünyanın Sonu kıyamet anlatısı aynı yazarlık projesidir.
+- Projenin adı **Dünyanın Sonu** olarak kullanılacaktır.
+- Kıyamet anlatısı, Dinozor-UFO eserinin ilerleyen bölümlerine bağlanacaktır; kullanıcı yazım kararını ileride değiştirebilir.
+- Kaynak sohbet ve sentez belgeleri `sources/` altında tutulur.
+
+Bu güncel karar, yukarıdaki önceki açık soruların yerini alır.

@@ -1,28 +1,29 @@
 # Dünyanın Sonu — Zaman Çizelgesi ve Kararlar
 
-## Kaynak kronolojisi
+Bu dosya, dışa aktarım kaynaklarını ve 2026-12-22 tarihli ayrı kaynak arşivini birbirinden ayırır. Ham transkriptler GitHub'a kopyalanmamıştır.
+
+## Dışa aktarım kaynakları
 
 | Tarih | Kaynak | Kimlik / dosya | Mesaj | İçerik |
 |---|---|---|---:|---|
 | 2026-02-23 | Gemini | `2026-02-23_geminin-aslinda-dunya.md` | 4 | Dinozorları yok eden göktaşının UFO olması ve insanların bu UFO ile Dünya'ya gelişi üzerine roman fikri. |
-| 2026-03-02 | ChatGPT | `69a4f805-f694-832d-a753-853686b64db2` | 21 | Dünyanın Sonu - Roman; Dinozor/UFO roman hattıyla eşleştirilmiş sohbet. |
-| 2026-12-22 | ChatGPT kaynak arşivi | `sources/2026-12-22-kaynak-sohbet-arsivi.md` | — | Kıyamet anlatısı, sinematik senaryo, 19 görsel promptu ve seslendirme zamanlaması üzerine devir belgesi. |
+| 2026-03-02 | ChatGPT | `69a4f805-f694-832d-a753-853686b64db2` | 21 | Dünyanın Sonu - Roman; kaynak referansında önceki Dinozor/UFO anlatı hattıyla eşleştirilmiştir. |
 
-## Güncel anlatı kararı
+**Dışa aktarım toplamı:** 2 sohbet / 25 mesaj.
 
-- Dinozor-UFO köken anlatısı ile kıyamet anlatısı aynı **Dünyanın Sonu** eserinin parçalarıdır.
-- Kıyamet anlatısı, Dinozor-UFO eserinin ilerleyen bölümlerine bağlanacaktır; bu yazım kararı ileride değişebilir.
-- İki anlatının birleşme noktası, karakterleri ve nedensellik zinciri henüz ayrıntılandırılmamıştır.
+## Ayrı kaynak arşivi — 2026-12-22
 
-## Video/ses üretim notları
+`sources/2026-12-22-kaynak-sohbet-arsivi.md`, kozmik felaket ve şehir yıkımı temalı sinematik video üretim sürecini kaydeder: senaryo, 19 görsel promptu, Can/Elif sahneleri ve seslendirme zamanlaması.
 
-- 2026-12-22 kaynak arşivi; kozmik felaket, şehir yıkımı, Can ve Elif sahneleri, görsel promptları ve seslendirme planlamasını belgeler.
-- Kullanıcının verdiği ilk perde süresi 2 dakika 38 saniyedir.
-- Önceki asistanın sahne zaman çizelgesi bağımsız ses analiziyle doğrulanmış kabul edilmemelidir.
-- Romanın olay örgüsüyle video üretim planı ilişkili olsa da üretim aşaması tamamlanmış varsayılmamalıdır.
+Bu video çalışmasının 2026-02/03 roman kaynaklarıyla aynı eser olduğu doğrulanmamıştır. Ortak “Dünyanın Sonu” adı tek başına aynı hikâye/evren olduklarını kanıtlamaz. Kullanıcı kararı olmadan iki hat birleştirilmez.
 
 ## Açık kararlar
 
-- Kıyamet anlatısının romanda hangi bölümde ve hangi olay üzerinden başlayacağı.
-- Dinozor-UFO geçmişiyle kıyamet olayları arasındaki nedensellik.
-- Karakterlerin ve mitolojik açıklamaların nihai kanonu.
+- Dinozor/UFO roman hattı ile 2026-12-22 kıyamet videosu aynı evrene mi ait, yoksa ayrı eserler mi?
+- 2026-03-02 roman sohbetindeki olay örgüsü ve 2026-02-23 Gemini fikrinin hangi ayrıntıları kanonik?
+- Video çalışmasındaki 19 görsel ve seslendirme zaman çizelgesinin son sürümü nedir?
+
+
+## 2026-12-31 — Güncel kullanıcı kararı
+
+Dinozor-UFO köken anlatısı ile kıyamet anlatısı tek **Dünyanın Sonu** eserinin parçalarıdır. Kıyamet anlatısı, Dinozor-UFO eserinin ilerleyen bölümlerine bağlanacaktır; ayrıntılı birleşme noktası ve nedensellik zinciri henüz geliştirilmemiştir. Bu karar, dosyanın önceki bölümlerindeki tarihsel belirsizlik notlarının güncel karşılığıdır.

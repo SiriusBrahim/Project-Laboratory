@@ -1,24 +1,30 @@
-# Dünyanın Sonu — Mevcut Durum
-
-## Proje tanımı
-
-Dünyanın Sonu, Dinozor-UFO köken anlatısı ile kıyamet anlatısını tek eser çatısı altında birleştiren spekülatif bilimkurgu projesidir. Kıyamet anlatısının Dinozor-UFO eserinin ilerleyen bölümlerine bağlanması kullanıcının mevcut yazım kararıdır; uygulama ayrıntıları henüz geliştirilmemiştir.
+# Dinozor-UFO Romanı — Mevcut Durum
 
 ## Kaynaklardan görülen durum
 
-- Dinozor-UFO roman fikri: 2026-02-23 Gemini kaynağı, 4 mesaj.
-- Aynı roman hattının devamı olarak eşleştirilen 2026-03-02 ChatGPT sohbeti: 21 mesaj.
-- Kıyamet anlatısı/video üretimi: 2026-12-22 tarihli kaynak sohbet arşivi; senaryo, görsel promptları ve seslendirme/sahne zamanlaması üzerine çalışma kaydı.
-- Kıyamet anlatısının ilerleyen bölümlerde Dinozor-UFO hikâyesine bağlanması kullanıcı tarafından belirtilmiştir.
+- Dışa aktarım kaynaklarında 2 doğrudan sohbet / 25 mesaj vardır: 2026-02-23 Gemini (4 mesaj) ve 2026-03-02 ChatGPT (21 mesaj). Ayrıca 2026-12-22 tarihli sinematik video kaynak raporu proje klasöründe korunur; bu raporun roman hattıyla aynı eser olduğu doğrulanmamıştır.
+- Roman hattındaki kullanıcı fikri, dinozorları yok eden göktaşının aslında UFO olması ve insanların bu UFO ile Dünya'ya gelmesi; bugünkü teknolojinin neden aynı seviyede olmadığına dair sırların anlatılmasıdır.
+- Ayrı video raporu kozmik anomali/şehir yıkımı ve Can-Elif sahneleri üzerine kuruludur.
 
-## Açık kalan noktalar
+## Belirtilmemiş / Açık soru
 
-- Romanın tam olay örgüsü, karakter kanonu ve finali henüz kesinleşmiş değildir.
-- İki anlatı hattının hangi karakterler, olaylar ve nedensellik zinciri üzerinden birleşeceği geliştirilmelidir.
-- Video çalışmasının son görsel sırası, ses zamanlaması ve üretim/yayın durumu bağımsız olarak doğrulanmış değildir.
-- Önceki asistanın verdiği ses zaman çizelgesi, kaynak dosyadan doğrulanmış analiz çıktısı olarak kabul edilmemelidir.
+- Romanın nihai olay örgüsü, karakter kanonu ve tamamlanmış metin durumu bağımsız olarak doğrulanmamıştır.
+- 2026-12-22 video çalışmasının ses/görsel/kurgu üretiminin tamamlanmış veya yayımlanmış olduğu doğrulanmamıştır.
+- Roman hattı ile video hattının aynı evrene ait olduğu kanıtlanmamıştır; ayrı tutulurlar.
+- Sohbetlerde tamamlandı olarak belirtilmeyen işler doğrulanmış tamamlanmış iş sayılmamıştır.
 
-## Kaynaklar
+## Birleşik Sohbet Analizi
 
-- Sohbet indeksleri ve kaynak sentezleri `sources/` altındadır.
-- Ham dışa aktarım transkriptleri GitHub proje klasöründe bulunmaz.
+- Ham sohbet kaynakları: Gemini `1`, ChatGPT `1`.
+- Güncel karar ve içerik sınırı: `TIMELINE_VE_KARARLAR.md`.
+- 2026-12-22 video kaynak arşivi dışa aktarım sohbet toplamına dahil değildir.
+
+## Dış Kaynaklar
+
+- Doğrulanmış harici binary dosya sayısı: **0**.
+- Manifest: `sources/EXTERNAL_SOURCES.md`.
+
+
+## Güncel kullanıcı kararı — 2026-12-31
+
+Önceki kaynak değerlendirmesinde roman hattı ile kıyamet/video hattının aynı eser olup olmadığı kesinleşmemişti. Kullanıcının güncel kararıyla bunlar tek **Dünyanın Sonu** projesidir. Kıyamet anlatısı, Dinozor-UFO eserinin ilerleyen bölümlerine bağlanacaktır; ayrıntılı bağlantı henüz geliştirilmelidir. Bu bölüm, yukarıdaki tarihsel durum notlarını güncel kararla tamamlar.
