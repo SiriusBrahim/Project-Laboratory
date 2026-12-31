@@ -23,7 +23,7 @@ Aşağıdaki CI kayıtları GitHub'da görünen son çalışma sonuçlarıdır; 
 - **18/19** proje kartında ayrı bir `Tür` alanı var. AI Yazar Stüdyosu: Çift Yazar Sistemi kartında ayrı Tür satırı bulunmuyor.
 - **12/19** kartta aynı genel açık iş maddesi yer alıyor: "Güncel kod/durum taraması yap ve öncelikli açık maddeleri güncelle."
 - Katalogdan kaynak deposuna açıkça izlenebilen **5 ana ürün/proje hattı** var: Cinethos, PixelFang, Multi-Agent AI Browser Studio, LiteraryOS ve Public Pulse. Cinethos ile ilişkili CineBabylonTower ayrı kaynak deposu olarak ayrıca eşlenmiş.
-- Diğer **13 proje kartı** için bu denetimde doğrulanabilir bir kaynak kod deposu eşleşmesi bulunamadı. Bu, kaynak kodun hiç olmadığı anlamına gelmez; envanterdeki bağlantı/kanıt eksikliğidir.
+- Diğer **14 proje kartı** için bu denetimde doğrulanabilir bir kaynak kod deposu eşleşmesi bulunamadı. Bu, kaynak kodun hiç olmadığı anlamına gelmez; envanterdeki bağlantı/kanıt eksikliğidir.
 
 ## 3. Kaynak deposu eşleşmeleri ve güncel kanıtlar
 
@@ -43,7 +43,7 @@ Aşağıdaki CI kayıtları GitHub'da görünen son çalışma sonuçlarıdır; 
 - **CineBabylonTower:** Son görünen CI başarılı; ancak son görünen CI tarihi, son push tarihinden önce.
 - **LiteraryOS, Public Pulse ve Sirius-AI:** API üzerinden alınan son Actions listesinde çalışma yok. Bu nedenle "CI başarılı" veya "CI başarısız" sonucu çıkarılamaz.
 
-## 4. Kaynak eşleşmesi bulunamayan 13 proje kartı
+## 4. Kaynak eşleşmesi bulunamayan 14 proje kartı
 
 Aşağıdaki kartlarda bu denetimde proje README'si/ana katalog üzerinden doğrulanabilir ayrı kaynak deposu URL'si bulunamadı:
 
@@ -84,7 +84,7 @@ Aşağıdaki kartlarda bu denetimde proje README'si/ana katalog üzerinden doğr
 2. PixelFang'da başarısız genel CI iş akışlarının nedenini kaynak repo sahibi/ayrı yetkili incelemeli; bu denetim kaynak depoda değişiklik yapmaz.
 3. Sirius AI Haber için Android istemci, backend repo ve canlı dağıtım URL'sini birbirinden ayrı eşleştir.
 4. "Tamamlanmış" veya "Yayında" statüsü bulunan fakat kaynak/test kanıtı olmayan kartları doğrudan yeniden etiketlemek yerine, önce tarihsel beyan ile doğrulanmış durum ayrımını netleştir.
-5. Kaynak deposu bulunmayan 13 kartta yalnızca kaynak repo, Drive klasörü veya yerel kaynak konumu kullanıcı tarafından sağlanırsa doğrulama derinleştirilsin.
+5. Kaynak deposu bulunmayan 14 kartta yalnızca kaynak repo, Drive klasörü veya yerel kaynak konumu kullanıcı tarafından sağlanırsa doğrulama derinleştirilsin.
 
 ## 7. Değişiklik ve test özeti
 
