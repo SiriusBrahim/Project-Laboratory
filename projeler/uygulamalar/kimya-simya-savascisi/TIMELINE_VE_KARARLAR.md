@@ -10,8 +10,8 @@ guncelleme_tarihi: "2026-12-31"
 |---|---|---|
 | 2026-10-29 18:18 | Gemini | Kullanıcı elementleri birleştirerek savaş silahı üretme fikrini tarif etti; Gemini temel oyun döngüsü ve tür seçenekleri önerdi. |
 | 2026-10-29 18:28 | ChatGPT | Kullanıcı aynı çekirdek fikri tekrar anlattı ve ekli Gemini tavsiyesine atıf yaptı; ChatGPT tasarım seçenekleri sundu. |
-| 2026-12-31 | Kullanıcı kararı | Kullanıcı, “Element Savaş Oyunu” ile “Kimya / Simya Savaşçısı” adlarının aynı oyun fikrini ifade ettiğini; oyun tarzı kesinleşmediği için ilerleme kayıtlarının farklı kalabileceğini doğruladı. |
 | 2026-10-29 18:28 | ChatGPT eki | `Notes_261029_212803.txt` adlı 2,775 byte ek, dışa aktarım JSON metadata'sında doğrulandı ve proje `sources/` altında korunuyor. |
+| 2026-12-31 | Kullanıcı kararı | Kullanıcı, “Element Savaş Oyunu” ile “Kimya / Simya Savaşçısı” adlarının aynı oyun fikrini ifade ettiğini; oyun tarzı kesinleşmediği için ilerleme kayıtlarının farklı kalabileceğini doğruladı. |
 
 ## Kullanıcı kararı
 
