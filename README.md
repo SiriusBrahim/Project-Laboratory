@@ -5,7 +5,7 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 ## Klasör Yapısı
 
 - `GEMINI.md` ve `AGENTS.md`: Her iki yapay zeka asistanının uyacağı ortak değerlendirme ve format kuralları.
-- `.github/workflows/gemini-project-review.yml`: Gemini CLI'ın haftalık olarak taslak projeleri inceleyip Pull Request açmasını sağlayan GitHub Actions iş akışı.
+- `.github/workflows/gemini-project-review.yml`: Gemini API üzerinden günlük tek-proje incelemesi yapıp Pull Request açan GitHub Actions iş akışı.
 - `projeler/aktif/`: Yapımına başlanmış, aktif geliştirilen veya tamamlanmış yazılım/ürün projeleri (**19 proje kaydı**).
 - `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**33 proje taslağı**).
 - `projeler/Fiziksel/`: Fiziksel mekân, yapı, ürün ve mühendislik konseptleri (**4 proje**).
