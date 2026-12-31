@@ -15,6 +15,6 @@
 - **Semboller:** `04:17` zaman çapası, duvar saatinin metronomik tik takları, renklerin akması ve duyusal izolasyon.
 
 
-## archive_v2 tarihsel kaynakları
+## Tarihsel kaynaklar
 
-Önceki editoryal çalışma, sohbet sentezleri ve ek kaynak belgeleri `archive_v2/` altında korunur. Bu arşiv, mevcut **Yankı Odası: Altın Saat** aktif yazım taslağının ve Google Drive taslak bağlantılarının yerine geçmez.
+Proje durumu, kararlar, sonraki adımlar ve tarihçe bu klasörün kök belgelerinde tutulur. Sohbet sentezleri ve ek kaynaklar [`sources/`](./sources/) altında korunur; tarihsel kaynak indeksi [`sources/ARCHIVE_README.md`](./sources/ARCHIVE_README.md) dosyasındadır.

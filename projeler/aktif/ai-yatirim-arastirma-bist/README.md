@@ -19,4 +19,4 @@ Borsa İstanbul (BIST) hisseleri için yapay zeka destekli araştırma ve raporl
 
 ## Tarihsel proje arşivi
 
-[archive_v2 yatırım araştırma, screener ve algoritmik ticaret kaynakları](./archive_v2/README.md). Bu kaynaklar mevcut ana dal proje durumunu geçersiz kılmaz; tarihsel kapsamı ve önceki modül kayıtlarını korur.
+Tarihsel sohbet sentezleri ve ek dosyalar [`sources/`](./sources/) altında; algoritmik ticaret ve TradingView screener alt projeleri [`modules/`](./modules/) altında; önceki yatırım araştırma bileşenleri [`birlesik_kaynaklar/`](./birlesik_kaynaklar/) altında korunur. Bu kayıtlar mevcut uygulama durumunun doğrulanmış kanıtı değildir.

@@ -36,4 +36,4 @@ Bu alanlar planlanan veri sözleşmesidir; mevcut LiteraryOS sürümünde çalı
 
 ## Archive v2 kaynak kaydı
 
-Önceki birleşik AI Yazar Stüdyosu kaynak grubu [archive_v2/README.md](./archive_v2/README.md) altında, kendi kaynak indeksi ve dış dosyalarıyla korunur. Bu eski paket Dilekçe Stüdyosu, kodlama tarayıcısı ve yerel AI araştırmaları gibi yeniden ayrıştırılmış bağlamlar da içerir; güncel LiteraryOS / AI Yazar Unified kapsamının yerine geçmez.
+Önceki birleşik AI Yazar Stüdyosu kaynak grubu ve dış dosyaları [`sources/`](./sources/) altında, tarihsel kaynak indeksi [`sources/ARCHIVE_README.md`](./sources/ARCHIVE_README.md) dosyasında korunur. Bu kaynak paketi Dilekçe Stüdyosu, kodlama tarayıcısı ve yerel AI araştırmaları gibi yeniden ayrıştırılmış bağlamlar da içerir; güncel LiteraryOS / AI Yazar Unified kapsamının yerine geçmez.
