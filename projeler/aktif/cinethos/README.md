@@ -2,7 +2,7 @@
 
 - **Tür:** Mobil Uygulama & Web Önizleme (Kotlin, Jetpack Compose, TypeScript/React, TMDB API)
 - **Durum:** Aktif Geliştirme
-- **Depo / Paket:** `6yildiz9-maker/cinetrack`, `SiriusBrahim/CineBabylonTower`
+- **Depo / Paket:** `SiriusBrahim/Cinethos` (ana kaynak), `SiriusBrahim/CineBabylonTower` (bağımsız 3D bileşen prototipi)
 
 ## Özet
 
@@ -43,3 +43,16 @@ Film ve dizi takip, keşif ve zevk profilleme platformu.
 ### Çalışma ilkeleri
 - Modülerlik ve performans iyileştirmeleri tercih edilir; kullanıcı açıkça istemedikçe gereksiz ağ/kimlik doğrulama refaktörlerinden kaçınılmalıdır.
 - Görsel tasarım çalışması için kullanıcı ayrıca yalnızca boş uygulama ve görünüm odaklı tasarım istediğini belirtmiştir; bu aşamada mevcut özelliklerin tümünü uygulamaya dönüştürmek yerine ekran mimarisi ve görsel dil ele alınmalıdır.
+
+
+## Kaynak Depo ve Güncel Teknik Durum — 21 Aralık 2026
+
+- **Ana kaynak deposu:** [SiriusBrahim/Cinethos](https://github.com/SiriusBrahim/Cinethos). Eski `6yildiz9-maker/cinetrack` adresi güncel ana kaynak olarak kullanılmamalıdır.
+- **Web/ana hat:** `master` dalı. 21 Aralık itibarıyla son doğrulanan commit: `196d493`; dal birleştirme denetim raporu ve geliştirme remediasyon planı master'a alınmıştır.
+- **Android Native:** `ANDROID_NATIVE` dalı. 21 Aralık itibarıyla son doğrulanan commit: `efaa36d`.
+- **TMDB proxy altyapısı:** Android Native dalında `tmdb-proxy-service/` altında bağımsız API-only Vercel servis iskeleti bulunur (`api/`, `src/`, `package.json`, `vercel.json`). Bu servis, uygulamanın içine henüz bağlanmış kabul edilmemelidir.
+- **Proxy ortam değişkeni:** Vercel Preview ortamında `TMDB_API_KEY` değişkeninin Sensitive olarak tanımlandığı bildirilmiştir. Anahtarın kendisi hiçbir dokümana veya depoya yazılmamalıdır.
+- **Dağıtım doğrulaması:** `efaa36d` sonrası Vercel dağıtımının son bilinen durumu `BUILDING` idi. Bu kayıt, dağıtımın başarıyla tamamlandığını kanıtlamaz; canlı endpoint ve gerçek TMDB yanıtı ayrıca doğrulanmalıdır.
+- **Dal temizliği:** 21 Aralık'ta remediasyon dokümanları `master` dalına alındı. Dal kararlarının ayrıntısı kaynak depodaki `docs/audits/BRANCH_CONSOLIDATION_REPORT.md` ve `docs/DEVELOPMENT_REMEDIATION_PLAN.md` dosyalarındadır.
+
+> Bu bölüm depo/commit ve konuşmada bildirilen işlem durumunu kaydeder. Proxy'nin canlı çalıştığı, Android uygulamasına bağlandığı veya tüm TMDB isteklerinin proxy üzerinden geçtiği anlamına gelmez.

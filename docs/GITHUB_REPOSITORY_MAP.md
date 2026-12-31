@@ -1,4 +1,4 @@
-# GitHub Repository Map — 16 Aralık 2026
+# GitHub Repository Map — 21 Aralık 2026
 
 Bu belge, proje envanterini bağlı GitHub hesabında görülen depolarla eşleştirir. **Kaynak kod deposu**, **merkezi proje dokümantasyonu**, **veri deposu** ve **yardımcı/deneysel depo** birbirinden ayrılır. Aynı ürün ailesindeki depolar otomatik olarak birleştirilmemelidir.
 
@@ -60,3 +60,18 @@ Yazılı eserlerin kayıtları `Project-Laboratory` içindeki `eserler/` ve mevc
 4. Uygulama kodu ile fikir/brief dokümantasyonu birbirine karıştırılmaz.
 5. Her repo için README, kurulum, test, lisans, `.gitignore`, CI ve secret taraması ayrı kabul ölçütleridir.
 6. Bu eşleştirme, 16 Aralık 2026 tarihinde bağlı GitHub hesabında görülen 17 depoya dayanır; başka GitHub hesaplarında veya erişilemeyen özel depolarda ek kaynak bulunabilir.
+
+
+## 5. Güncel kaynak eşleştirmeleri — 21 Aralık 2026
+
+### Cinethos kaynak deposu güncellemesi
+- Ana depo adı/adresi: [SiriusBrahim/Cinethos](https://github.com/SiriusBrahim/Cinethos). Eski `6yildiz9-maker/cinetrack` adresi güncel kaynak depo olarak gösterilmemelidir.
+- `master` dalı 21 Aralık'ta `196d493` commit'ine ulaştı; dal konsolidasyon raporu ve remediasyon planı bu dala eklendi.
+- `ANDROID_NATIVE` dalı 21 Aralık'ta `efaa36d` commit'ine ulaştı.
+- `tmdb-proxy-service/`, Android Native dalı içinde ayrı API-only Vercel servis köküdür; ayrı GitHub deposu değildir. Uygulama entegrasyonu tamamlanmış kabul edilmez.
+- Vercel Preview ortamında `TMDB_API_KEY` Sensitive değişkeninin tanımlandığı bildirildi. Secret değeri bu envantere alınmaz.
+- Son bilinen dağıtım denemesi `efaa36d` sonrasında `BUILDING` durumundaydı; başarılı canlı dağıtım ve endpoint doğrulaması henüz bu kayıtla kanıtlanmıyor.
+- 21 Aralık dal temizliği ve kalan dalların kararları için Cinethos deposundaki `docs/audits/BRANCH_CONSOLIDATION_REPORT.md` ile `docs/DEVELOPMENT_REMEDIATION_PLAN.md` esas alınmalıdır.
+
+### Senkronizasyon sınırı
+Bu merkezi depo proje envanteri ve kaynak eşleştirmesi tutar. Kaynak uygulama kodu, kendi ana deposunda ve doğru dalında güncellenir; burada eski bir kopya oluşturulmaz. Konuşma/rapor özeti ile canlı kod doğrulaması birbirinden ayrı işaretlenir.
