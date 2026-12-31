@@ -53,6 +53,7 @@ def check_run(label, data):
     if not has_count and not has_model:
         if status == "success" or status in SKIPS:
             warnings.append(label + ": legacy run artifact has no api_requests/model_id metrics")
+            errors.append(label + ": latest run artifact is legacy; one-request contract cannot be verified")
             return errors, warnings
         errors.append(label + ": failed/unknown legacy run status=" + (status or "missing"))
         return errors, warnings
@@ -169,11 +170,11 @@ class Tests(unittest.TestCase):
         record={"status":"success","api_requests":1,"model_id":MODEL,"context_truncated":False,"output_mode":"responseSchema"}
         self.assertEqual(check_run("x", record)[0], [])
         self.assertTrue(check_run("x", {"status":"success","api_requests":1,"model_id":MODEL})[0])
-    def test_legacy_run_artifacts_warn_without_failing(self):
+    def test_legacy_run_artifacts_block_latest_verification(self):
         errors, warnings = check_run("old-run", {"status":"success","project_slug":"old-project"})
-        self.assertEqual(errors, [])
+        self.assertTrue(any("one-request contract cannot be verified" in item for item in errors))
         self.assertTrue(warnings)
-    def test_legacy_run_artifact_scan_warns_without_failing(self):
+    def test_legacy_latest_artifact_scan_fails_without_rewriting_history(self):
         with tempfile.TemporaryDirectory() as tmp:
             for name in ("project", "writing"):
                 d = Path(tmp) / name
@@ -181,8 +182,11 @@ class Tests(unittest.TestCase):
                 (d / "run.json").write_text(json.dumps({"status":"success","created_at":"2026-12-29T14:40:29Z"}))
             count, errors, warnings = scan_artifacts(Path(tmp))
             self.assertEqual(count, 2)
-            self.assertEqual(errors, [])
+            self.assertEqual(len(errors), 2)
             self.assertEqual(len(warnings), 2)
+            for name in ("project", "writing"):
+                data = json.loads((Path(tmp) / name / "run.json").read_text())
+                self.assertNotIn("api_requests", data)
     def test_state_tree_corruption_and_empty_fail(self):
         with tempfile.TemporaryDirectory() as tmp:
             d=Path(tmp)/STATE_DIRS[0]; d.mkdir(parents=True); (d/"x.json").write_text("{")
