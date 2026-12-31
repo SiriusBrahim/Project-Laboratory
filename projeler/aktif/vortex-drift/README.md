@@ -19,4 +19,4 @@
 
 ## Tarihsel proje arşivi
 
-[archive_v2 kaynak belgeleri ve proje geçmişi](./archive_v2/README.md). Ana dalda yer alan güncel ürün durumu bu arşivden ayrı tutulur.
+Tarihsel kaynak belgeleri ve proje geçmişi [`sources/`](./sources/) altında; varsa ilişkili alt proje kayıtları kendi klasörlerinde korunur. Ana dalda yer alan güncel ürün durumu bu tarihsel kayıtlardan ayrı tutulur.

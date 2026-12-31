@@ -34,4 +34,4 @@ Android cihazlarda kullanılabilecek, tutarlı bir ikon ailesi tasarlamak ve bun
 
 ## Archive v2 kaynak kaydı
 
-Önceki tek sohbetlik proje özeti ve kaynak referansı [archive_v2/README.md](./archive_v2/README.md) altında korunur. Bu kayıt güncel ikon ailesi üretim taslağını veya PR #2 Gemini değerlendirmesini değiştirmez.
+Önceki tek sohbetlik proje özeti ve kaynak referansı [`sources/`](./sources/) altında; tarihsel kaynak indeksi [`sources/ARCHIVE_README.md`](./sources/ARCHIVE_README.md) dosyasında korunur. Bu kayıt güncel ikon ailesi üretim taslağını veya PR #2 Gemini değerlendirmesini değiştirmez.
