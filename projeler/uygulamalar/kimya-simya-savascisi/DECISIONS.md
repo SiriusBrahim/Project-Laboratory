@@ -9,6 +9,13 @@
 - Platform, ana oyun türü, bilimsel gerçekçilik düzeyi, formül/kurallar ve ilk içerik seti seçilmemiştir; ChatGPT bunları soru olarak sunar.
 - Asistanın verdiği ilave düşman, reaksiyon ve bölüm önerileri kullanıcı tarafından ayrıca onaylanmamıştır.
 
+## Birleşik proje kimliği kararı (2026-12-31)
+
+- Kullanıcı, `Element Savaş Oyunu` ile `Kimya / Simya Savaşçısı` adlarının aynı oyun fikrine dayandığını doğruladı.
+- Tek proje kaydı `kimya-simya-savascisi` altında sürdürülür; `Element Savaş Oyunu` önceki/alternatif ad olarak tarihsel sohbet ve kaynak kayıtlarında korunur.
+- Oyun tarzı henüz kesinleşmediği için tarihsel belgelerdeki ilerleme durumları farklı olabilir. Bu kayıtlar tek bir duruma zorlanmamalı veya sırf farklılık gösteriyor diye birbirinin üzerine yazılmamalıdır.
+- Bu kimlik kararı; platform, ana oyun türü, oyun modu, kimyasal gerçekçilik düzeyi, mekanikler veya teknoloji seçimi anlamına gelmez. Bunlar açık karar olarak kalır.
+
 ## Gözden Geçirilmesi Gereken Eski Kararlar
 
 Önceden alınmış ve daha sonra sessizce kaybolduğu ham kayıtlardan kanıtlanabilen bir karar yoktur. Bu nedenle `SESSİZ KAYIP / KONTROL ET` etiketi kullanılmadı.
