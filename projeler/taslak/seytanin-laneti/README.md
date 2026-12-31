@@ -34,3 +34,8 @@ Bu olay dizisi, kitabın kendisi ve onu okuyan kişiler etrafında gelişen kork
 ## Sonraki Adım
 
 Kaynak fikri kısa film veya uzun metraj senaryo yapısına dönüştürmeden önce kitabın korku mekanizmasını, karakterleri ve finaldeki açıklama düzeyini belirlemek.
+
+
+## archive_v2 tarihsel kaynakları
+
+Bu klasördeki `archive_v2/` dizini, aynı başlıkla arşivlenen 2025 tarihli kaynak sohbet ve proje belgelerini korur. Mevcut ana proje kaydı ve özgün kapsamı korunmuştur. 2026 tarihli **Şeytanın Gözyaşları** ayrı bir eserdir; bu klasörle birleştirilmemiştir.

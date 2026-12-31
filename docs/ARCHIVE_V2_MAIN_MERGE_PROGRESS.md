@@ -50,11 +50,11 @@
 - [x] Kötü Karakter Tasarımı
 - [x] Men Rabbüke
 - [x] Sarı Romanı
-- [ ] Şeytanın Gözyaşları
-- [ ] Şeytanın Laneti
-- [ ] Sirius Atlantis / Sirius Antika
-- [ ] Son Kitap
-- [ ] Son Mesaj
+- [x] Şeytanın Gözyaşları
+- [x] Şeytanın Laneti
+- [x] Sirius Atlantis / Sirius Antika
+- [x] Son Kitap
+- [x] Son Mesaj
 - [ ] Sonsuz Merdiven Düşünce Deneyi
 - [ ] 13 Bulut Hikâyesi
 - [ ] Yankı Odası
