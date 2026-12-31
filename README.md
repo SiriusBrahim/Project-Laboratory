@@ -7,11 +7,12 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 - `GEMINI.md` ve `AGENTS.md`: Her iki yapay zeka asistanının uyacağı ortak değerlendirme ve format kuralları.
 - `.github/workflows/gemini-project-review.yml`: Gemini CLI'ın haftalık olarak taslak projeleri inceleyip Pull Request açmasını sağlayan GitHub Actions iş akışı.
 - `projeler/aktif/`: Yapımına başlanmış, aktif geliştirilen veya tamamlanmış yazılım/ürün projeleri (**19 proje kaydı**).
-- `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**34 proje taslağı**).
+- `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**33 proje taslağı**).
 - `projeler/Fiziksel/`: Fiziksel mekân, yapı, ürün ve mühendislik konseptleri (**4 proje**).
 - `projeler/Is_Fikirleri/`: İş ve içerik fikirleri (**3 proje şu an ana dala aktarıldı**).
 - [Yan dal birleştirme takibi](docs/ARCHIVE_V2_MAIN_MERGE_PROGRESS.md): `archive_v2` dalındaki 58 proje için ad bazlı durum listesi.
 - `eserler/aktif/` ve `eserler/taslak/`: Roman, kısa hikâye, senaryo ve diğer yazılı eserlerin ayrı proje kayıtları.
+- **Dünyanın Sonu:** Dinozor-UFO köken anlatısı ile kıyamet anlatısını koşullu biçimde birleştiren tek yazılı eser kaydı: `eserler/taslak/dunyanin-sonu/`.
 
 ## 1. Yapımına Başlanmış / Aktif ve Tamamlanmış Projeler
 
@@ -58,7 +59,7 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 | **Aritmetik Kutu Bulmacası** | Matematik / puan tabanlı oyun | `projeler/taslak/aritmetik-kutu-bulmaca/` |
 | **Android Icon Pack** | Launcher ikon paketi / tasarım aracı | `projeler/taslak/android-icon-pack/` |
 | **Bir Günlüğüne İnsan Olsaydın?** | Felsefi bilimkurgu öyküsü | `projeler/taslak/bir-gunlugune-insan-olsaydin/` |
-| **Dünyanın Sonu** | Görsel-sesli bilimkurgu anlatısı | `projeler/taslak/dunyanin-sonu/` |
+
 | **Cheri Cheri Lady** | 1986 tek mekân aşk üçgeni | `projeler/taslak/cheri-cheri-lady/` |
 | **Şeytanın Laneti** | Korku öyküsü / senaryo | `projeler/taslak/seytanin-laneti/` |
 | **Etkileşimli Web Uygulama Mimarisi** | Web ürün mimarisi | `projeler/taslak/etkilesimli-web-uygulama-mimarisi/` |
@@ -287,7 +288,7 @@ Bu eserler uygulama/oyun portföyünden ayrı bir yazılı eser koleksiyonudur; 
 
 - **Gölge Han: 313** — `projeler/aktif/golge-han-313/README.md`. Kitap metni ve yazarlık asistanı kapsamı ayrı takip edilir.
 - **Bir Günlüğüne İnsan Olsaydın?** — `projeler/taslak/bir-gunlugune-insan-olsaydin/README.md`.
-- **Dünyanın Sonu** — `projeler/taslak/dunyanin-sonu/README.md`. Perde/sahne temelli görsel-sesli anlatı planı.
+- **Dünyanın Sonu** — `eserler/taslak/dunyanin-sonu/README.md`. Dinozor-UFO köken anlatısı ile kıyamet anlatısını, yazım kararı değişmediği takdirde ilerleyen bölümlerde birleştirmeyi hedefleyen tek eser kaydı.
 - **Cheri Cheri Lady** — `projeler/taslak/cheri-cheri-lady/README.md`. 1986'da geçen Louie–Lara–Elias aşk üçgeni.
 - **Şeytanın Laneti** — `projeler/taslak/seytanin-laneti/README.md`. Korku hikâyesi ve senaryo uyarlaması.
 - **Yankı Odası: Altın Saat** — `eserler/aktif/yanki-odasi/README.md`. Kerem, Elif ve 04:17 zaman çapası.
