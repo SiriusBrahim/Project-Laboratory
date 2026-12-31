@@ -46,4 +46,4 @@ Soru metinleri, görseller ve sınav materyalleri için kaynak/lisans bilgisi sa
 
 ## Archive v2 kaynak kaydı — Testmatik
 
-[archive_v2/README.md](./archive_v2/README.md) altında 24.05.2026 tarihli altı mesajlık Testmatik sohbeti bulunur. Bu kaynak, ana proje taslağındaki genel soru bankası fikrine ilişkili dar bir kullanıcı gereksinimi sağlar. `Soru-sınav.txt` asistan tarafından üretilmiş örnek plandır; kullanıcı onaylı gereksinim değildir ve atıf yapılan ekran görüntüsü dışa aktarımda yoktur.
+[`sources/ARCHIVE_README.md`](./sources/ARCHIVE_README.md) ve aynı `sources/` klasöründeki kaynak dosyalarında 24.05.2026 tarihli altı mesajlık Testmatik sohbeti bulunur. Bu kaynak, ana proje taslağındaki genel soru bankası fikrine ilişkili dar bir kullanıcı gereksinimi sağlar. `Soru-sınav.txt` asistan tarafından üretilmiş örnek plandır; kullanıcı onaylı gereksinim değildir ve atıf yapılan ekran görüntüsü dışa aktarımda yoktur.
