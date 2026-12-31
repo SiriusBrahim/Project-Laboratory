@@ -55,12 +55,22 @@ GitHub Actions workflow'ları çalışma özeti ve 90 gün saklanan automation-r
 
 - ChatGPT yalnızca raporlar/yazarlik/chatgpt-durum.md dosyasını ve kendi raporlarını yazar.
 - Gemini yalnızca raporlar/yazarlik/gemini-durum.md, kendi raporlarını ve raporlar/gemini/yazarlik-state/ JSON kayıtlarını yazar.
-- Eser envanteri `raporlar/yazarlik/eser-envanteri.json` dosyasında tutulur; mevcut envanter 9 edebî eserdir. Yeni eser ekleme/çıkarma bu manifest üzerinden yapılır.
+- Yazarlık otomasyonu, `eserler/aktif/*/README.md` ve `eserler/taslak/*/README.md` dosyalarını her çalıştırmada otomatik keşfeder; `archive_v2` ve daha derin kaynak klasörlerini yeni eser saymaz.
+- `raporlar/yazarlik/eser-envanteri.json` manifesti, `projeler/` altında tutulan edebî eserleri ve özel başlık/origin metaverisini yönetir. Yeni bir edebî eser `projeler/` içine eklenirse manifestte kaydı gerekir.
+- Manifestteki kayıtlarla otomatik keşfedilen eserler slug üzerinden tekilleştirilir; kaynak README main dalında yoksa atlanır.
 - Her eser ayrı handoff kimliği kullanır; slug manifestte tanımlanır. Sabit iki eser varsayımı yapılmaz.
 - ChatGPT yeni ve anlamlı Gemini işi olduğunda ilgili handoff sayısını artırır. Değişiklik yoksa artırmaz.
 - Gemini tükettiği handoff kimliğini kendi JSON durumuna last_chatgpt_handoff_id olarak yazar.
 - Gemini workflow'u ChatGPT'nin automation/chatgpt-writing-review dalı varsa güncel ChatGPT durum dosyasını yalnızca okuma bağlamı olarak alır; bu dosyayı kendi PR'ına eklemez.
 - Kaynak eser README/el yazmaları kullanıcı açıkça istemedikçe değiştirilmez.
+
+
+## 5.1 Proje keşif kapsamı
+
+- Gemini proje değerlendirmesi `config/project-review-kapsam.json` içindeki `project_roots` alanını kullanır: `projeler/aktif`, `projeler/taslak`, `projeler/Fiziksel` ve `projeler/Is_Fikirleri`.
+- Her kök altında yalnızca doğrudan proje klasörlerindeki `*/README.md` dosyaları keşfedilir. `archive_v2`, `birlesik_kaynaklar` ve diğer iç içe tarihî kaynak kopyaları ayrı proje sayılmaz.
+- Edebî eser envanterinde bulunan slug/path kayıtları proje değerlendirmesinden çıkarılır ve yazarlık akışına bırakılır. Müzik/Suno/şarkı üretim denemeleri merkezi kapsam filtreleriyle dışarıda tutulur.
+- Her çalıştırmada en fazla bir uygun proje seçilir; tüm kapsamın taranması ardışık günlük/manuel çalıştırmalarla gerçekleşir. Yeni klasörler bir sonraki çalıştırmada otomatik keşfedilir.
 
 ## 6. PR, branch ve onay kuralları
 
@@ -125,3 +135,4 @@ Kodlama otomasyonu ayrıca main dalında onayli-planlar/<project-slug>.json kayd
 - 1.2 — 2026-12-15: Yazarlık envanteri merkezi JSON manifestine taşındı; Gemini workflow sabit iki eser yerine manifesti tarayacak şekilde genişletildi.
 - 1.3 — 2026-12-31: Tek-istek API metriği, legacy state koruması, run artifact doğrulaması ve salt okunur Health Check sözleşmesi belgelendi.
 - 1.4 — 2026-12-31: Tarihî state kayıtları uyarı düzeyinde korunurken, güncel Health Check'in en son gerçek run artifact'inde eksik tek-istek metriğinin doğrulama hatası sayılması netleştirildi.
+- 1.5 — 2026-12-31: Proje incelemesi aktif/taslak/fiziksel/iş fikri köklerine genişletildi; yazarlık akışı eserler aktif/taslak klasörlerini otomatik keşfedecek şekilde belgelendi. Arşiv kopyaları ve müzik denemeleri kapsam dışında tutuldu.
