@@ -126,7 +126,8 @@ def should_review(changed: bool, has_report: bool, force_review: bool,
     # Age is deliberately not a review trigger: unchanged projects never consume quota.
     return force_review or changed or not has_report
 
-def project_changed(root: Path, slug: str, state: dict, readme_sha: str) -> bool:
+def project_changed(root: Path, slug: str, state: dict, readme_sha: str,
+                    project_dir: str | None = None) -> bool:
     # A fresh ChatGPT handoff is an independent review trigger, even when source files are unchanged.
     handoff_path = root / "raporlar/ortak-hafiza" / slug / "durum.json"
     handoff = read_json(handoff_path, {})
@@ -145,19 +146,33 @@ def project_changed(root: Path, slug: str, state: dict, readme_sha: str) -> bool
     if not exists:
         return True
     changed = subprocess.run(
-        ["git", "diff", "--quiet", baseline, "HEAD", "--", "projeler/taslak/" + slug],
+        ["git", "diff", "--quiet", baseline, "HEAD", "--",
+         project_dir or ("projeler/taslak/" + slug)],
         cwd=root, capture_output=True, check=False,
     ).returncode
     return changed != 0
 
 SELECTION_SKIP_REASON = "no_meaningful_change"
 
+def discover_project_readmes(root: Path, scope: dict) -> list[Path]:
+    """Find only direct project folders; never recurse into archive/source subfolders."""
+    configured_roots = scope.get("project_roots") or [
+        "projeler/aktif", "projeler/taslak", "projeler/Fiziksel", "projeler/Is_Fikirleri"
+    ]
+    candidates: set[Path] = set()
+    for relative_root in configured_roots:
+        base = root / str(relative_root)
+        if base.is_dir():
+            candidates.update(path for path in base.glob("*/README.md") if path.is_file())
+    return sorted(candidates)
+
+
 def select_project(root: Path, force_review: bool) -> dict | None:
     global SELECTION_SKIP_REASON
     inventory = read_json(root / "raporlar/yazarlik/eser-envanteri.json", {})
     excluded_reasons = []
     scope = read_json(root / "config/project-review-kapsam.json", {})
-    candidates = sorted((root / "projeler/taslak").glob("*/README.md"))
+    candidates = discover_project_readmes(root, scope)
     eligible = []
     for readme_path in candidates:
         slug = readme_path.parent.name
@@ -175,12 +190,14 @@ def select_project(root: Path, force_review: bool) -> dict | None:
         report_path = root / "raporlar/gemini/taslak" / (slug + ".md")
         state = read_json(state_path, {})
         digest = sha256_text(readme_path.read_text(encoding="utf-8", errors="replace"))
-        changed = project_changed(root, slug, state, digest)
+        project_dir = readme_path.parent.relative_to(root).as_posix()
+        changed = project_changed(root, slug, state, digest, project_dir)
         if not should_review(changed, report_path.is_file(), force_review):
             continue
         priority = 0 if changed and state.get("last_reviewed_commit") else 1
         eligible.append((priority, str(state.get("last_reviewed_at", "")), {
-            "slug": slug, "readme": relative, "readme_text": readme,
+            "slug": slug, "readme": relative, "project_dir": project_dir,
+            "readme_text": readme,
             "readme_sha256": digest, "readme_truncated": readme_cut, "state": state,
             "state_path": state_path, "report_path": report_path,
         }))
@@ -212,7 +229,7 @@ def make_context(root: Path, project: dict) -> tuple[str, list[str], bool, str]:
                                    cwd=root, capture_output=True).returncode == 0:
         proc = subprocess.run(
             ["git", "diff", "--no-ext-diff", baseline, "HEAD", "--",
-             "projeler/taslak/" + project["slug"],
+             project.get("project_dir", "projeler/taslak/" + project["slug"]),
              ":!**/node_modules/**", ":!**/build/**", ":!**/dist/**",
              ":!**/.gradle/**", ":!**/vendor/**", ":!**/generated/**",
              ":!**/*snapshot*", ":!**/*.lock", ":!**/*.min.js", ":!**/*.min.css",
@@ -519,6 +536,32 @@ def run_self_tests() -> int:
                 handoff.write_text(json.dumps({"PROJECT_HANDOFF_ID":"2026-12-31T11:00:00Z-demo"}))
                 state = {"consumed_project_handoff_id":"old","last_reviewed_commit":"same","source_readme_sha256":"same"}
                 self.assertTrue(project_changed(root,"demo",state,"same"))
+        def test_discovery_covers_all_configured_project_roots_without_archives(self):
+            import tempfile
+            with tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                roots = ["projeler/aktif", "projeler/taslak", "projeler/Fiziksel", "projeler/Is_Fikirleri"]
+                expected = []
+                for index, folder in enumerate(roots):
+                    readme = root / folder / ("demo-" + str(index)) / "README.md"
+                    readme.parent.mkdir(parents=True)
+                    readme.write_text("# Demo", encoding="utf-8")
+                    expected.append(readme)
+                    archived = readme.parent / "archive_v2" / "README.md"
+                    archived.parent.mkdir()
+                    archived.write_text("# Archived", encoding="utf-8")
+                found = discover_project_readmes(root, {"project_roots": roots})
+                self.assertEqual(found, sorted(expected))
+        def test_active_project_is_selectable(self):
+            import tempfile
+            with tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                readme = root / "projeler/aktif/new-project/README.md"
+                readme.parent.mkdir(parents=True)
+                readme.write_text("# New project", encoding="utf-8")
+                selected = select_project(root, False)
+                self.assertIsNotNone(selected)
+                self.assertEqual(selected["readme"], "projeler/aktif/new-project/README.md")
         def test_inventory_slug_excluded(self):
             self.assertEqual(is_excluded("golge-han-313", "projeler/taslak/golge-han-313/README.md",
                 {"works":[{"slug":"golge-han-313"}]}, {})[0], True)
