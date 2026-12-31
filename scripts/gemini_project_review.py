@@ -561,6 +561,7 @@ def run_self_tests() -> int:
                 found = discover_project_readmes(root, {"project_roots": ["projeler"]})
                 self.assertEqual(found, sorted(expected))
         def test_standard_project_output_paths(self):
+            import tempfile
             with tempfile.TemporaryDirectory() as tmp:
                 report, state = project_output_paths(Path(tmp), "demo")
                 self.assertEqual(report, Path(tmp) / "raporlar/projeler/demo/gemini/rapor.md")
