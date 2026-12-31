@@ -1,0 +1,866 @@
+Evet, geliştirilir. Mevcut örneğin iyi bir prototip ama **üretim kalitesinde TradingView kontrol botu** için eksikleri var: LLM çıktısı doğrudan Selenium aksiyonuna çevriliyor, filtre adları doğrulanmıyor, UI selector’ları kırılgan, TradingView arayüzü değişirse bot kolay bozulur, işlem geçmişi/log/plan doğrulama katmanı yok. Dosyandaki mevcut yaklaşım doğal dil → filtre → Selenium → CSV akışını kuruyor; bunu daha modüler ve güvenli hale getirmek gerekir. 
+
+Ayrıca önemli not: TradingView tarafında market verisinin yeniden dağıtımı, ticari kullanım ve API kullanımı konusunda kısıtlar var; TradingView politikalarında, ayrı anlaşma olmadıkça servis/API’lerin ticari kullanımına izin verilmediği ve market verilerinin dağıtımı konusunda veri sağlayıcı kısıtları olduğu belirtiliyor. Bu yüzden botu kişisel analiz/asistan aracı gibi tasarlamak, agresif scraping, CAPTCHA/anti-bot aşma veya veri yeniden satışı yapmamak gerekir. TradingView ayrıca yatırım kararlarının risk içerdiğini ve bilgilerin kesintisiz/doğru olacağını garanti etmediğini söylüyor. ([TradingView][1])
+
+Aşağıdaki yapı daha doğru olur:
+
+```text
+Kullanıcı Komutu
+   ↓
+AI Komut Yorumlayıcı
+   ↓
+Doğrulanmış ScreenerPlan
+   ↓
+Tarayıcı Kontrol Katmanı
+   ↓
+Sonuç Okuma + Kontrol
+   ↓
+CSV / JSON / Rapor
+```
+
+## Mevcut kodun ana eksikleri
+
+1. **LLM çıktısı güvenilir değil**
+   Model yanlış filtre adı, yanlış koşul veya eksik değer döndürebilir. Örneğin `"ucuz hisseleri getir"` gibi muğlak komutlar doğrudan filtreye çevrilmemeli; önce plan validasyonu yapılmalı.
+
+2. **TradingView selector’ları kırılgan**
+   `//div[contains(text(), 'RSI')]` gibi seçimler dil, tema, class adı veya layout değişince bozulur. Selenium yerine Playwright daha sağlam olur çünkü `role`, `placeholder`, `text`, `locator` kombinasyonları daha kontrollüdür.
+
+3. **Filtre sözlüğü yok**
+   Bot “RSI”, “hacim”, “volume”, “işlem hacmi”, “market cap”, “piyasa değeri” gibi eş anlamlıları merkezi bir manifest üzerinden tanımalı.
+
+4. **Plan ile aksiyon ayrılmamış**
+   LLM “ne yapılacak?” kararını vermeli; tarayıcı katmanı sadece doğrulanmış planı uygulamalı.
+
+5. **Sonuç doğrulama yok**
+   Bot filtre uyguladığını sanabilir ama sayfa uygulanmamış olabilir. Sonuç tablosunda filtrelerin gerçekten yansıyıp yansımadığı kontrol edilmeli.
+
+6. **Login/session yönetimi yok**
+   TradingView bazı ekranlarda login, cookie, pop-up, bölgesel ayar veya dil farkı çıkarabilir. Profil klasörüyle kalıcı oturum kullanılmalı.
+
+7. **Riskli otomasyon sınırı yok**
+   Bu bot sadece arama/filtreleme/analiz yapmalı. Al-sat emri, broker bağlantısı veya otomatik işlem ayrı bir onay katmanı olmadan eklenmemeli.
+
+---
+
+# Daha sağlam geliştirilmiş sürüm
+
+Aşağıdaki sürüm Selenium yerine **Playwright** kullanır. Mantık şu:
+
+* Kullanıcı komutu alınır.
+* Komut önce `ScreenerPlan` nesnesine çevrilir.
+* Filtreler whitelist/manifest ile doğrulanır.
+* Tarayıcı sadece doğrulanmış planı uygular.
+* Sonuçlar CSV/JSON olarak kaydedilir.
+* Anti-bot aşma, CAPTCHA bypass veya gizlenme taktiği içermez.
+
+## Kurulum
+
+```bash
+pip install playwright pydantic python-dotenv
+playwright install chromium
+```
+
+---
+
+## `filter_manifest.py`
+
+```python
+from dataclasses import dataclass
+from typing import Dict, List
+
+
+@dataclass(frozen=True)
+class FilterDefinition:
+    canonical_name: str
+    aliases: List[str]
+    value_type: str  # number, text, percent, money
+    allowed_conditions: List[str]
+
+
+FILTERS: Dict[str, FilterDefinition] = {
+    "rsi": FilterDefinition(
+        canonical_name="Relative Strength Index",
+        aliases=["rsi", "relative strength index", "göreceli güç endeksi"],
+        value_type="number",
+        allowed_conditions=["less", "greater", "between", "equal"]
+    ),
+    "volume": FilterDefinition(
+        canonical_name="Volume",
+        aliases=["volume", "hacim", "işlem hacmi"],
+        value_type="number",
+        allowed_conditions=["less", "greater", "between"]
+    ),
+    "change": FilterDefinition(
+        canonical_name="Change %",
+        aliases=["change", "değişim", "yüzde değişim", "son değişim"],
+        value_type="percent",
+        allowed_conditions=["less", "greater", "between"]
+    ),
+    "market_cap": FilterDefinition(
+        canonical_name="Market Capitalization",
+        aliases=["market cap", "market capitalization", "piyasa değeri"],
+        value_type="money",
+        allowed_conditions=["less", "greater", "between"]
+    ),
+    "price": FilterDefinition(
+        canonical_name="Price",
+        aliases=["price", "fiyat", "hisse fiyatı"],
+        value_type="number",
+        allowed_conditions=["less", "greater", "between"]
+    ),
+    "sector": FilterDefinition(
+        canonical_name="Sector",
+        aliases=["sector", "sektör"],
+        value_type="text",
+        allowed_conditions=["equal", "contains"]
+    )
+}
+
+
+def normalize_filter_name(raw_name: str) -> str | None:
+    text = raw_name.strip().lower()
+
+    for key, definition in FILTERS.items():
+        if text == key:
+            return key
+
+        if text in [alias.lower() for alias in definition.aliases]:
+            return key
+
+    return None
+```
+
+---
+
+## `models.py`
+
+```python
+from typing import Any, List, Optional
+from pydantic import BaseModel, Field, field_validator
+
+
+class ScreenerFilter(BaseModel):
+    name: str
+    condition: str
+    value: Any
+    value2: Optional[Any] = None
+    timeframe: str = "1D"
+
+
+class ScreenerPlan(BaseModel):
+    market: str = Field(default="stocks")
+    exchange: Optional[str] = None
+    query_symbol: Optional[str] = None
+    filters: List[ScreenerFilter] = Field(default_factory=list)
+    columns: List[str] = Field(default_factory=lambda: ["Ticker", "Price", "Change %", "Volume"])
+    limit: int = 50
+    export_format: str = "csv"
+
+    @field_validator("limit")
+    @classmethod
+    def validate_limit(cls, value: int) -> int:
+        if value < 1:
+            return 1
+        if value > 500:
+            return 500
+        return value
+```
+
+---
+
+## `nl_parser.py`
+
+Bu katman LLM kullanabilir ama LLM cevabı **doğrudan çalıştırılmaz**. Önce doğrulanır.
+
+```python
+import json
+import re
+from typing import List
+
+from models import ScreenerPlan, ScreenerFilter
+from filter_manifest import FILTERS, normalize_filter_name
+
+
+CONDITION_ALIASES = {
+    "altı": "less",
+    "küçük": "less",
+    "az": "less",
+    "under": "less",
+    "below": "less",
+
+    "üstü": "greater",
+    "büyük": "greater",
+    "fazla": "greater",
+    "above": "greater",
+    "over": "greater",
+
+    "arası": "between",
+    "between": "between",
+
+    "eşit": "equal",
+    "equal": "equal"
+}
+
+
+def parse_number_with_suffix(text: str) -> float:
+    text = text.lower().replace(",", ".").strip()
+
+    multiplier = 1
+    if "milyar" in text or "billion" in text or text.endswith("b"):
+        multiplier = 1_000_000_000
+    elif "milyon" in text or "million" in text or text.endswith("m"):
+        multiplier = 1_000_000
+    elif "bin" in text or text.endswith("k"):
+        multiplier = 1_000
+
+    number_match = re.search(r"(\d+(?:\.\d+)?)", text)
+    if not number_match:
+        raise ValueError(f"Sayı okunamadı: {text}")
+
+    return float(number_match.group(1)) * multiplier
+
+
+def infer_condition(text: str) -> str:
+    lowered = text.lower()
+    for word, condition in CONDITION_ALIASES.items():
+        if word in lowered:
+            return condition
+    return "greater"
+
+
+def rule_based_parse(user_text: str) -> ScreenerPlan:
+    """
+    LLM yoksa çalışan temel Türkçe/İngilizce parser.
+    İleride bunu OpenAI/Gemini/yerel LLM ile değiştirebilirsin.
+    """
+    text = user_text.lower()
+    filters: List[ScreenerFilter] = []
+
+    # RSI
+    if "rsi" in text:
+        match = re.search(r"rsi\s*(\d+(?:[.,]\d+)?)", text)
+        value = float(match.group(1).replace(",", ".")) if match else 30
+        filters.append(
+            ScreenerFilter(
+                name="rsi",
+                condition=infer_condition(text),
+                value=value
+            )
+        )
+
+    # Hacim / Volume
+    if "hacim" in text or "volume" in text:
+        match = re.search(
+            r"(hacim|volume)[^\d]*(\d+(?:[.,]\d+)?\s*(milyar|milyon|bin|billion|million|k|m|b)?)",
+            text
+        )
+        value = parse_number_with_suffix(match.group(2)) if match else 1_000_000
+        filters.append(
+            ScreenerFilter(
+                name="volume",
+                condition=infer_condition(text),
+                value=value
+            )
+        )
+
+    # Fiyat aralığı
+    if "fiyat" in text or "price" in text:
+        between_match = re.search(r"(\d+(?:[.,]\d+)?)\s*(?:ile|-)\s*(\d+(?:[.,]\d+)?)", text)
+        if between_match:
+            filters.append(
+                ScreenerFilter(
+                    name="price",
+                    condition="between",
+                    value=float(between_match.group(1).replace(",", ".")),
+                    value2=float(between_match.group(2).replace(",", "."))
+                )
+            )
+
+    # Değişim yüzdesi
+    if "değişim" in text or "change" in text or "%" in text:
+        match = re.search(r"%?\s*(-?\d+(?:[.,]\d+)?)", text)
+        if match:
+            filters.append(
+                ScreenerFilter(
+                    name="change",
+                    condition=infer_condition(text),
+                    value=float(match.group(1).replace(",", "."))
+                )
+            )
+
+    return validate_plan(
+        ScreenerPlan(
+            market="stocks",
+            filters=filters,
+            limit=50,
+            export_format="csv"
+        )
+    )
+
+
+def validate_plan(plan: ScreenerPlan) -> ScreenerPlan:
+    valid_filters: List[ScreenerFilter] = []
+
+    for f in plan.filters:
+        key = normalize_filter_name(f.name)
+
+        if not key:
+            continue
+
+        definition = FILTERS[key]
+
+        if f.condition not in definition.allowed_conditions:
+            continue
+
+        f.name = key
+        valid_filters.append(f)
+
+    plan.filters = valid_filters
+    return plan
+
+
+def parse_user_command(user_text: str) -> ScreenerPlan:
+    return rule_based_parse(user_text)
+```
+
+---
+
+## `browser_agent.py`
+
+```python
+import csv
+import json
+import time
+from pathlib import Path
+from typing import Dict, List
+
+from playwright.sync_api import sync_playwright, Page, TimeoutError as PlaywrightTimeoutError
+
+from models import ScreenerPlan, ScreenerFilter
+from filter_manifest import FILTERS
+
+
+TRADINGVIEW_SCREENER_URL = "https://www.tradingview.com/screener/"
+
+
+class TradingViewBrowserAgent:
+    def __init__(
+        self,
+        headless: bool = False,
+        user_data_dir: str = "browser_profile",
+        slow_mo: int = 100
+    ):
+        self.headless = headless
+        self.user_data_dir = user_data_dir
+        self.slow_mo = slow_mo
+        self.playwright = None
+        self.context = None
+        self.page: Page | None = None
+
+    def start(self):
+        self.playwright = sync_playwright().start()
+
+        self.context = self.playwright.chromium.launch_persistent_context(
+            user_data_dir=self.user_data_dir,
+            headless=self.headless,
+            slow_mo=self.slow_mo,
+            viewport={"width": 1600, "height": 1000}
+        )
+
+        self.page = self.context.pages[0] if self.context.pages else self.context.new_page()
+
+    def close(self):
+        if self.context:
+            self.context.close()
+        if self.playwright:
+            self.playwright.stop()
+
+    def open_screener(self):
+        assert self.page is not None
+
+        self.page.goto(TRADINGVIEW_SCREENER_URL, wait_until="domcontentloaded", timeout=60000)
+        self.dismiss_popups()
+        self.page.wait_for_timeout(3000)
+
+    def dismiss_popups(self):
+        assert self.page is not None
+
+        possible_buttons = [
+            "Accept all",
+            "Accept",
+            "I agree",
+            "Kabul et",
+            "Tümünü kabul et",
+            "Close",
+            "Kapat"
+        ]
+
+        for text in possible_buttons:
+            try:
+                btn = self.page.get_by_role("button", name=text)
+                if btn.count() > 0:
+                    btn.first.click(timeout=1500)
+                    self.page.wait_for_timeout(500)
+            except Exception:
+                pass
+
+    def search_symbol(self, symbol: str):
+        """
+        Tek hisse arama için.
+        TradingView arayüzü değişebileceği için birden fazla strateji denenir.
+        """
+        assert self.page is not None
+
+        candidates = [
+            self.page.get_by_placeholder("Search"),
+            self.page.get_by_placeholder("Ara"),
+            self.page.locator("input[type='search']"),
+            self.page.locator("input")
+        ]
+
+        for candidate in candidates:
+            try:
+                if candidate.count() > 0:
+                    candidate.first.fill(symbol, timeout=3000)
+                    self.page.keyboard.press("Enter")
+                    self.page.wait_for_timeout(2500)
+                    return True
+            except Exception:
+                continue
+
+        return False
+
+    def open_filter_panel(self) -> bool:
+        assert self.page is not None
+
+        possible_names = ["Filters", "Filter", "Filtreler", "Filtre"]
+
+        for name in possible_names:
+            try:
+                btn = self.page.get_by_role("button", name=name)
+                if btn.count() > 0:
+                    btn.first.click(timeout=5000)
+                    self.page.wait_for_timeout(1000)
+                    return True
+            except Exception:
+                continue
+
+        # Son çare: text locator
+        try:
+            self.page.get_by_text("Filters").first.click(timeout=3000)
+            return True
+        except Exception:
+            return False
+
+    def apply_filter(self, filter_item: ScreenerFilter) -> bool:
+        """
+        TradingView UI değişken olduğu için bu fonksiyon defansif yazıldı.
+        Her filtrede başarı garanti edilmez; başarısız filtre loglanır.
+        """
+        assert self.page is not None
+
+        definition = FILTERS[filter_item.name]
+        visible_name = definition.canonical_name
+
+        if not self.open_filter_panel():
+            print(f"Filtre paneli açılamadı: {visible_name}")
+            return False
+
+        # Filtre arama kutusunu bul
+        search_candidates = [
+            self.page.get_by_placeholder("Search"),
+            self.page.get_by_placeholder("Ara"),
+            self.page.locator("input[type='search']"),
+            self.page.locator("input")
+        ]
+
+        search_box = None
+
+        for candidate in search_candidates:
+            try:
+                if candidate.count() > 0:
+                    search_box = candidate.first
+                    break
+            except Exception:
+                continue
+
+        if not search_box:
+            print(f"Filtre arama kutusu bulunamadı: {visible_name}")
+            return False
+
+        try:
+            search_box.fill(visible_name, timeout=5000)
+            self.page.wait_for_timeout(1200)
+        except Exception:
+            print(f"Filtre adı yazılamadı: {visible_name}")
+            return False
+
+        # Filtre seç
+        try:
+            self.page.get_by_text(visible_name, exact=False).first.click(timeout=5000)
+            self.page.wait_for_timeout(800)
+        except Exception:
+            print(f"Filtre listede bulunamadı: {visible_name}")
+            return False
+
+        # Koşul seçimi
+        condition_text = self.map_condition_to_ui_text(filter_item.condition)
+
+        try:
+            self.page.get_by_text(condition_text, exact=False).first.click(timeout=3000)
+            self.page.wait_for_timeout(500)
+        except Exception:
+            # Bazı arayüzlerde koşul varsayılan gelebilir.
+            pass
+
+        # Değer girişi
+        try:
+            inputs = self.page.locator("input")
+            input_count = inputs.count()
+
+            if input_count == 0:
+                print(f"Değer inputu bulunamadı: {visible_name}")
+                return False
+
+            inputs.nth(input_count - 1).fill(str(filter_item.value), timeout=3000)
+
+            if filter_item.condition == "between" and filter_item.value2 is not None and input_count >= 2:
+                inputs.nth(input_count - 2).fill(str(filter_item.value), timeout=3000)
+                inputs.nth(input_count - 1).fill(str(filter_item.value2), timeout=3000)
+
+        except Exception as exc:
+            print(f"Filtre değeri girilemedi: {visible_name} / {exc}")
+            return False
+
+        # Apply/Add
+        for btn_name in ["Apply", "Add", "Ekle", "Uygula"]:
+            try:
+                btn = self.page.get_by_role("button", name=btn_name)
+                if btn.count() > 0:
+                    btn.first.click(timeout=3000)
+                    self.page.wait_for_timeout(1500)
+                    return True
+            except Exception:
+                continue
+
+        print(f"Uygula/Ekle butonu bulunamadı: {visible_name}")
+        return False
+
+    @staticmethod
+    def map_condition_to_ui_text(condition: str) -> str:
+        mapping = {
+            "greater": "Greater",
+            "less": "Less",
+            "between": "Between",
+            "equal": "Equal",
+            "contains": "Contains"
+        }
+        return mapping.get(condition, condition)
+
+    def apply_plan(self, plan: ScreenerPlan) -> Dict:
+        if plan.query_symbol:
+            self.search_symbol(plan.query_symbol)
+
+        applied = []
+        failed = []
+
+        for f in plan.filters:
+            ok = self.apply_filter(f)
+            if ok:
+                applied.append(f.model_dump())
+            else:
+                failed.append(f.model_dump())
+
+        self.wait_for_table()
+
+        rows = self.read_table(limit=plan.limit)
+
+        return {
+            "applied_filters": applied,
+            "failed_filters": failed,
+            "rows": rows
+        }
+
+    def wait_for_table(self):
+        assert self.page is not None
+
+        try:
+            self.page.locator("table").first.wait_for(timeout=15000)
+        except PlaywrightTimeoutError:
+            pass
+
+        self.page.wait_for_timeout(2000)
+
+    def read_table(self, limit: int = 50) -> List[Dict]:
+        assert self.page is not None
+
+        rows: List[Dict] = []
+
+        try:
+            table_rows = self.page.locator("table tbody tr")
+            count = min(table_rows.count(), limit)
+
+            headers = []
+            header_cells = self.page.locator("table thead th")
+            for i in range(header_cells.count()):
+                header = header_cells.nth(i).inner_text().strip()
+                headers.append(header or f"col_{i}")
+
+            for row_index in range(count):
+                row = table_rows.nth(row_index)
+                cells = row.locator("td")
+
+                row_data = {}
+                for cell_index in range(cells.count()):
+                    key = headers[cell_index] if cell_index < len(headers) else f"col_{cell_index}"
+                    value = cells.nth(cell_index).inner_text().strip()
+                    row_data[key] = value
+
+                if row_data:
+                    rows.append(row_data)
+
+        except Exception as exc:
+            print(f"Tablo okuma hatası: {exc}")
+
+        return rows
+
+    @staticmethod
+    def export_result(result: Dict, output_dir: str = "exports") -> Path:
+        Path(output_dir).mkdir(parents=True, exist_ok=True)
+
+        timestamp = int(time.time())
+        json_path = Path(output_dir) / f"tradingview_result_{timestamp}.json"
+        csv_path = Path(output_dir) / f"tradingview_result_{timestamp}.csv"
+
+        with open(json_path, "w", encoding="utf-8") as f:
+            json.dump(result, f, ensure_ascii=False, indent=2)
+
+        rows = result.get("rows", [])
+
+        if rows:
+            fieldnames = list(rows[0].keys())
+            with open(csv_path, "w", encoding="utf-8", newline="") as f:
+                writer = csv.DictWriter(f, fieldnames=fieldnames)
+                writer.writeheader()
+                writer.writerows(rows)
+
+            return csv_path
+
+        return json_path
+```
+
+---
+
+## `main.py`
+
+```python
+from nl_parser import parse_user_command
+from browser_agent import TradingViewBrowserAgent
+
+
+def print_plan(plan):
+    print("\nOluşturulan Plan")
+    print("----------------")
+    print(f"Pazar: {plan.market}")
+    print(f"Borsa: {plan.exchange}")
+    print(f"Limit: {plan.limit}")
+    print("Filtreler:")
+
+    if not plan.filters:
+        print("  Filtre bulunamadı.")
+    else:
+        for f in plan.filters:
+            if f.condition == "between":
+                print(f"  - {f.name}: {f.value} ile {f.value2} arası")
+            else:
+                print(f"  - {f.name}: {f.condition} {f.value}")
+
+
+def main():
+    print("TradingView AI Screener Bot")
+    print("Örnek: RSI 30 altı, hacim 2 milyon üstü, fiyat 10 ile 50 arası")
+    print("Çıkış: exit\n")
+
+    agent = TradingViewBrowserAgent(
+        headless=False,
+        user_data_dir="browser_profile"
+    )
+
+    try:
+        agent.start()
+        agent.open_screener()
+
+        while True:
+            command = input("\nKomut: ").strip()
+
+            if command.lower() in ["exit", "quit", "çık"]:
+                break
+
+            if not command:
+                continue
+
+            plan = parse_user_command(command)
+            print_plan(plan)
+
+            if not plan.filters and not plan.query_symbol:
+                print("Komut geçerli bir filtreye çevrilemedi.")
+                continue
+
+            result = agent.apply_plan(plan)
+
+            print("\nSonuç")
+            print("-----")
+            print(f"Uygulanan filtre: {len(result['applied_filters'])}")
+            print(f"Başarısız filtre: {len(result['failed_filters'])}")
+            print(f"Okunan satır: {len(result['rows'])}")
+
+            for row in result["rows"][:10]:
+                print(row)
+
+            output_path = agent.export_result(result)
+            print(f"\nDışa aktarıldı: {output_path}")
+
+    finally:
+        agent.close()
+
+
+if __name__ == "__main__":
+    main()
+```
+
+---
+
+# Bu sürümde ne gelişti?
+
+Bu yapıdaki en önemli fark şu: Bot artık **“AI söyledi, hemen tıkla”** mantığıyla çalışmıyor. Önce plan çıkarıyor, sonra planı doğruluyor, sonra TradingView üzerinde uyguluyor.
+
+Örneğin kullanıcı şunu yazarsa:
+
+```text
+RSI 30 altı, hacim 2 milyon üstü, fiyat 10 ile 50 arası hisseleri getir
+```
+
+Bot bunu yaklaşık şu plana çevirir:
+
+```json
+{
+  "market": "stocks",
+  "filters": [
+    {
+      "name": "rsi",
+      "condition": "less",
+      "value": 30
+    },
+    {
+      "name": "volume",
+      "condition": "greater",
+      "value": 2000000
+    },
+    {
+      "name": "price",
+      "condition": "between",
+      "value": 10,
+      "value2": 50
+    }
+  ],
+  "limit": 50
+}
+```
+
+Bu mimari sayesinde ileride şunları kolayca ekleyebilirsin:
+
+```text
+1. BIST / ABD / Kripto / Forex pazar seçimi
+2. Sektör filtresi
+3. Watchlist oluşturma
+4. CSV/JSON rapor
+5. Telegram bildirimi
+6. Saatlik tarama
+7. Alarm sistemi
+8. Backtest modülü
+9. Teknik analiz puanı
+10. AI yorum raporu
+```
+
+---
+
+# AI entegrasyonunu daha profesyonel yapmak için önerim
+
+Doğrudan “LLM bana JSON versin” yaklaşımı yerine şu sistemi kur:
+
+```text
+Kullanıcı:
+"RSI 35 altı, hacmi artan, son 1 haftada düşmüş ama bilançosu iyi hisseleri bul"
+
+AI görevi:
+1. Net filtreleri çıkar
+2. Muğlak ifadeleri işaretle
+3. Eksik bilgileri varsayılan kurallarla tamamla
+4. JSON plan üret
+```
+
+Örnek çıktı:
+
+```json
+{
+  "filters": [
+    {
+      "name": "rsi",
+      "condition": "less",
+      "value": 35
+    },
+    {
+      "name": "volume",
+      "condition": "greater",
+      "value": "20_day_average"
+    },
+    {
+      "name": "performance_1w",
+      "condition": "less",
+      "value": 0
+    }
+  ],
+  "ambiguous_terms": [
+    "bilançosu iyi"
+  ],
+  "suggested_extra_filters": [
+    "positive_eps_growth",
+    "low_debt_to_equity",
+    "positive_revenue_growth"
+  ]
+}
+```
+
+Böylece bot “bilançosu iyi” gibi yoruma açık ifadeleri kafasına göre uygulamaz; önce bunu ölçülebilir metriklere çevirir.
+
+---
+
+# En doğru nihai mimari
+
+Bence bu botu üç seviyeye ayırmalısın:
+
+```text
+V1 - Tarayıcı Asistanı
+- TradingView açar
+- Hisse arar
+- Basit filtre uygular
+- CSV çıkarır
+
+V2 - AI Screener Agent
+- Doğal dili filtre planına çevirir
+- Sektör, RSI, hacim, fiyat, performans gibi alanları anlar
+- Başarısız filtreleri raporlar
+- Kullanıcıya özet verir
+
+V3 - Araştırma Terminali
+- TradingView + başka veri kaynakları
+- Finansal oran analizi
+- Teknik analiz skoru
+- Haber/sentiment analizi
+- Watchlist ve alarm sistemi
+```
+
+Benim önerim: **TradingView’i sadece görsel kontrol ve hızlı tarama katmanı olarak kullan**, asıl veriyi mümkünse lisanslı/uyumlu API kaynaklarından çek. Böylece bot daha stabil, daha yasal ve daha profesyonel olur.
+
+[1]: https://www.tradingview.com/policies/ "Terms of Service and Company Policy — TradingView"
