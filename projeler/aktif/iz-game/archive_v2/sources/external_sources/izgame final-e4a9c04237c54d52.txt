@@ -1,0 +1,1010 @@
+🎮 IZ: Labirentin İçinde
+Tam Kapsamlı Oyun Tasarım Belgesi
+
+“Başlangıçta duvarları görürsün ama yolu bilmezsin.
+Finalde yolu hissedersin ama duvarları göremezsin.”
+
+1. Oyun Kimliği
+Başlık	Karar
+Oyun Adı	IZ: Labirentin İçinde
+Tür	2.5D birinci şahıs labirent / algı ve yön bulma bulmacası
+Platform	Android öncelikli mobil oyun
+Görsel Teknik	2D labirent düzlemi üzerinde sahte-3D raycasting görünümü
+Kamera	Oyuncunun göz hizasında birinci şahıs perspektif
+Ana Mekanik	Görülebilen veya kademeli biçimde kaybolan duvarların içinde, kısa rota izi veren mini map yardımıyla yön bulma
+Oyun Yapısı	Tasarlanmış ana hikâye bölümleri + tekrar oynanabilir meydan okuma modları
+Ton	Minimal, gizemli, geometrik, hafif tekinsiz fakat anlaşılır
+Gelir Modeli	Reklamsız premium oyun veya ilk bölüm ücretsiz/tam oyun satın alma
+2. Oyunun Ana Fikri
+
+Oyuncu, soyut ve büyük bir labirent sisteminin içinde ilerler. Labirentin duvarları gerçekçi taş veya beton yüzeyler değildir; temiz, düz renkli, geometrik engellerdir. Oyuncu bu duvarları karşısında ve yanlarında perspektifli biçimde görür.
+
+Oyuncunun yanında geleneksel bir harita yoktur. Sağ üst köşede bulunan mini map:
+
+duvarları göstermez,
+çıkışı göstermez,
+kapıları göstermez,
+tüm gezilen alanı kaydetmez,
+yalnızca oyuncunun mevcut yönünü ve son birkaç saniyelik hareket izini gösterir.
+
+Oyun ilk başta okunabilir bir labirent deneyimi sunar. Oyuncu gördüğü koridorlarda yürür, dönüşleri öğrenir ve kısa mini map izini kullanır. İlerledikçe labirentin güvenilirliği bozulur:
+
+bazı duvarlar yer değiştirir,
+bazı geçitler renk düğmeleriyle açılıp kapanır,
+bazı duvarlar uzaktan görünmez olur,
+bazı alanlarda mini map kuyruğu bozulur,
+son bölümlerde bazı duvarlar tamamen kaybolur.
+
+Böylece oyuncu, oyunun başında görüşüne güvenirken finalde hareket hafızası, ses, titreşim ve kısa iz bilgisini birlikte kullanmak zorunda kalır.
+
+3. Vazgeçilmez Tasarım Kuralları
+
+Bu kurallar oyunun kimliğini korumak için değişmemelidir.
+
+3.1 Oyuncu labirenti içinden görür
+
+Oyun ekranı hiçbir zaman ana oynanış sırasında üstten labirent görünümüne dönüşmez. Oyuncu koridorların içindedir.
+
+Ana ekranda görülebilecekler:
+
+ön duvarlar,
+sağ ve sol duvar yüzeyleri,
+koridor boşlukları,
+kapılar,
+hareketli bloklar,
+düğmeler,
+tehlikeler,
+çıkış geçitleri,
+özel zemin alanları.
+3.2 Duvarlar başlangıçta görünürdür
+
+İlk bölümlerde oyuncu labirenti öğrenebilmek için duvarları açıkça görmelidir.
+
+Görünmez duvar sistemi:
+
+oyunun başlangıç kuralı değildir,
+ileri seviyelere ait bir zorluk unsurudur,
+oyuncuya önceden öğretilmiş kurallarla kullanılmalıdır.
+3.3 Mini map asla gerçek haritaya dönüşmez
+
+Mini map’in amacı yön bulmayı kolaylaştırmak değil, oyuncunun kısa süreli hareket hafızasını desteklemektir.
+
+Mini map üzerinde asla gösterilmeyecekler:
+
+duvar çizgileri,
+labirent sınırları,
+oda planları,
+kapıların konumu,
+tüm geçmiş rota,
+çıkış noktası,
+düşmanların tam konumu.
+3.4 Yan kayma yoktur
+
+Oyuncu:
+
+ileri yürür,
+geri yürür,
+sola döner,
+sağa döner,
+çevreyle etkileşir.
+
+Oyuncu yana doğru kayamaz. Bu karar, labirent içinde yön hissini ve mini map kuyruğunun anlamını korur.
+
+3.5 Zorluk, sadece labirenti büyütmekle artırılmaz
+
+Daha büyük labirentler tek başına yeterli değildir. İlerleyen seviyelerde oyuncunun aldığı bilgi değişmelidir:
+
+duvar görünürlüğü azalır,
+duvarlar hareket eder,
+mini map kuyruğu kısalır,
+çevresel sesler önem kazanır,
+güvenilir rota ile yanıltıcı rota birbirine yaklaşır.
+4. Oyuncu Perspektifi ve Sahte-3D Sunum
+4.1 Dünya Yapısı
+
+Oyun dünyası gerçekte üstten tanımlanmış bir 2D labirenttir:
+
+her hücre zemin, duvar, kapı veya özel mekanizma olabilir,
+oyuncunun konumu bu düzlemde takip edilir,
+görüntü ise oyuncunun bakış açısından perspektifli koridor biçiminde sunulur.
+
+Oyuncu bu teknik yapıyı hissetmemelidir. Ekranda gördüğü şey, kendi içinde tutarlı bir birinci şahıs labirent deneyimi olmalıdır.
+
+4.2 Duvarların Görsel Dili
+
+Duvarlar gerçekçi kaplama taşımayacak. Tasarımın gücü sadeliğinden gelecek.
+
+Temel Duvar Özellikleri
+Özellik	Tasarım
+Şekil	Düz, yüksek, geometrik yüzey
+Doku	Kaplamasız veya çok hafif yüzey tonu
+Renk	Bölgeye göre sınırlı ana renk
+Yakın Duvar	Büyük, güçlü kontrastlı
+Uzak Duvar	Daha ince, sisle karışan
+Köşeler	Temiz, kolay okunabilir
+Hareketli Duvar	Işık veya titreşimle önceden sezdirilen
+4.3 Derinlik Hissi Veren Görsel Unsurlar
+
+Gerçek 3D kullanılmadan üç boyut hissi şu yöntemlerle güçlendirilir:
+
+yakın duvarların ekranda büyümesi,
+uzak duvarların daralması,
+sağ ve sol yüzeylerde farklı aydınlık tonları,
+koridor sonunda perspektif sıkışması,
+hafif zemin gradyanı,
+kontrollü mesafe sisi,
+dönüşlerde duvar kenarının akıcı biçimde ortaya çıkması,
+kapı ve blokların mesafeye göre ölçeklenmesi,
+çok hafif kamera salınımı.
+Tasarım Sınırı
+
+Efektler oyuncunun görüşünü gereksiz biçimde bulandırmamalıdır. Oyun zor olabilir; fakat okunamaz olmamalıdır.
+
+5. Mobil Kontrol Sistemi
+5.1 Ana Kontroller
+Kontrol	İşlev
+Sol alt yukarı basılı tutma	İleri hareket
+Sol alt aşağı basılı tutma	Geri hareket
+Sağ ekranı sola sürükleme	Sola bakma / dönme
+Sağ ekranı sağa sürükleme	Sağa bakma / dönme
+Etkileşim butonu	Düğme, kapı, cihaz veya özel nesneyle etkileşim
+Çift dokunma	Hızlı 180 derece dönüş; ayarlardan kapatılabilir
+5.2 Hareket Hissi
+Davranış	Karar
+İleri hareket	Akıcı, kontrollü hız
+Geri hareket	İleri hareketten daha yavaş
+Dönüş	Yumuşak; ani savrulma oluşturmaz
+Yan kayma	Yok
+Koşma	Ana oyun boyunca sürekli kullanılmaz; yalnızca özel koşullarda veya isteğe bağlı erişilebilirlik ayarı olarak değerlendirilebilir
+Çarpışma	Duvara yaslanma değil, kısa ve net durdurma geri bildirimi
+5.3 Neden Bu Kontrol Yapısı?
+
+Oyuncu duvarların içinde yönünü kaybetmelidir; fakat kontrolle mücadele etmemelidir. Bu nedenle:
+
+hareket sade,
+dönüş anlaşılır,
+yan kayma kapalı,
+etkileşim tek butonlu,
+ana dikkat labirent okumaya yönlendirilmiş
+
+olacaktır.
+
+6. Mini Map ve Kısa Kuyruk İzi
+6.1 Mini Map’in Amacı
+
+Mini map, oyuncuya “neredeyim?” sorusunun cevabını vermez.
+Yalnızca “az önce nasıl yürüdüm?” sorusunun cevabını verir.
+
+6.2 Konum ve Görünüm
+Ekranın sağ üst köşesinde yer alır.
+Küçük ve yarı saydamdır.
+Ana görüş alanını kaplamaz.
+Dairesel veya yumuşak köşeli kare biçiminde olabilir.
+Arka planı bölüm paletine göre uyum sağlar.
+6.3 Mini Map Üzerinde Görünenler
+Unsur	Gösterim
+Oyuncu	Ortaya yakın küçük üçgen
+Bakış yönü	Üçgenin yönü
+Yakın geçmiş rota	Solan çizgi veya nokta kuyruğu
+Kuyruğun yeni kısmı	Daha koyu ve net
+Kuyruğun eski kısmı	Soluk ve ince
+6.4 Görünmeyenler
+Unsur	Durum
+Duvarlar	Gösterilmez
+Kapılar	Gösterilmez
+Düğmeler	Gösterilmez
+Tehlikeler	Gösterilmez
+Çıkış	Gösterilmez
+Tüm geçmiş yol	Kalıcı tutulmaz
+Grid çizgileri	Gösterilmez
+6.5 Kuyruk İzinin Davranışı
+
+Mini map kuyruğu, zorluk artışının en hassas araçlarından biridir.
+
+Bölge Durumu	Kuyruk Davranışı
+Başlangıç bölümleri	Uzun, net, kolay okunur
+Mekanik labirentler	Orta uzunlukta, dönüşleri takip etmeye yeterli
+Görüş bozulması alanları	Daha kısa ve hafif soluk
+Yarı kör alanlar	Kesik veya titreşimli
+Kör alanlar	Çok kısa fakat kritik
+Final	Bazı odalarda normal, bazılarında ciddi biçimde kısıtlı
+Önemli Karar
+
+Kuyruk hiçbir aşamada “gezilen haritayı biriktiren kayıt sistemi” olmamalıdır. Aksi halde oyuncu, görsel labirent bulmacasını çözmek yerine harita doldurmaya başlar.
+
+7. Ana Oynanış Döngüsü
+
+Oyuncunun sürekli yaşayacağı temel döngü şöyledir:
+
+Koridora gir
+   ↓
+Duvarları ve geçitleri göz hizasından oku
+   ↓
+İleri / geri ilerle, doğru yöne dön
+   ↓
+Mini map kuyruğuyla son dönüşlerini kontrol et
+   ↓
+Kapı, düğme veya hareketli duvar kuralını fark et
+   ↓
+Labirentin durumunu değiştir
+   ↓
+Eski rotanın hâlâ geçerli olup olmadığını değerlendir
+   ↓
+Çıkışa veya bölüm hedef noktasına ulaş
+
+Oyun yalnızca “çıkışı bul” döngüsü değildir. Oyuncu ilerledikçe:
+
+hangi geçidin kalıcı olduğunu,
+hangi kapının durum değiştirdiğini,
+hangi duvarın görünürlüğüne güvenilemeyeceğini,
+mini map izinin ne kadar bilgi sunduğunu
+
+okuyarak karar verir.
+
+8. Tam Oyun Yapısı
+
+Ana oyun, 6 bölge ve toplam 48 tasarlanmış bölümden oluşur. Her bölge kendi görsel kimliğini, labirent kurallarını ve algısal zorluğunu taşır.
+
+Bu, geliştirme fazı değildir; tamamlanmış oyunun içerik yapısıdır.
+
+9. Bölge 1 — Giriş Kompleksi
+Bölümler
+
+1-8
+
+Ana Duygu
+
+Merak, keşif, ilk yön kaybı.
+
+Görsel Kimlik
+Açık gri veya beyaz zemin.
+Mat koyu gri duvarlar.
+Çok temiz ve okunabilir koridorlar.
+Az sayıda renkli etkileşim yüzeyi.
+Sessiz, boş, steril atmosfer.
+Duvar Görünürlüğü
+Tam görünür.
+Hareket etmeyen veya çok basit biçimde açılan duvarlar.
+Oyuncunun Öğrendiği Sistemler
+Birinci şahıs koridor hareketi.
+İleri ve geri yürüme.
+Sağ ve sol dönüş.
+Mini map kısa iz kuyruğu.
+Basit düğme ve kapı etkileşimi.
+Çıkış kapısına ulaşma.
+Bölüm Tasarım Örnekleri
+Bölüm 1: İlk Koridor
+Çok basit tek yönlü labirent.
+Oyuncu kontrol ve perspektifi öğrenir.
+Mini map kuyruğu ilk kez görünür.
+Bölüm 3: İlk Döngü
+Oyuncu aynı kavşağa ikinci kez dönebilir.
+Mini map kuyruğunda kendi son dönüşünü görerek döngüyü fark eder.
+Bölüm 6: İlk Kapı
+Bir düğmeye basınca uzaktaki renkli kapı açılır.
+Oyuncu geri dönüş yolunu kısa iz kuyruğuyla okumaya başlar.
+Bölüm 8: Giriş Sınavı
+Görünür duvarlı, birkaç kavşaklı, iki düğmeli ilk tam ölçekli labirent.
+10. Bölge 2 — Renk Devreleri
+Bölümler
+
+9-16
+
+Ana Duygu
+
+Dünyayı değiştirebildiğini fark etme.
+
+Görsel Kimlik
+Daha koyu nötr zemin.
+Siyah veya lacivert ana duvarlar.
+Mavi, turuncu ve beyaz enerji çizgileri.
+Kapılarda temiz renk işaretleri.
+Duvar Görünürlüğü
+Tam görünür.
+Ancak bazı duvarlar ve kapılar durum değiştirir.
+Yeni Mekanikler
+Renk Anahtarları
+
+Oyuncu bir renk terminaline bastığında:
+
+aynı renkteki geçitler açılır,
+karşı renkli bazı geçitler kapanır,
+rota yeniden kurulmak zorunda kalır.
+Tek Yönlü Kapılar
+
+Oyuncu geçtikten sonra kapanır. Geri dönüş her zaman mümkün değildir.
+
+Durum Değiştiren Koridorlar
+
+Aynı koridor, farklı terminal durumlarında farklı çıkışlara açılır.
+
+Oynanış İlkesi
+
+Duvarları görüyorsun; fakat gördüğün yol kalıcı olmayabilir.
+
+Bölge Sonu Deneyimi
+
+Oyuncu üç renk sistemini kullanarak çıkış yolunu adım adım kurar. Mini map hâlâ duvar göstermediği için daha önce hangi yönden geldiğini aklında tutması gerekir.
+
+11. Bölge 3 — Kayan Bloklar
+Bölümler
+
+17-24
+
+Ana Duygu
+
+Güven kaybı ve zamanlama baskısı.
+
+Görsel Kimlik
+Endüstriyel geometrik alan.
+Büyük blok duvarlar.
+Zeminde hafif yön çizgileri.
+Sarı veya turuncu hareket uyarıları.
+Duvar Görünürlüğü
+Ana duvarlar görünür.
+Bazı uzak duvarlar sise karışır.
+Hareket eden bloklar belirli anlarda koridor biçimini değiştirir.
+Yeni Mekanikler
+Kayar Duvar
+
+Belirli iki konum arasında hareket eder. Oyuncu:
+
+hareket öncesi ışık sinyalini görür,
+doğru zamanda geçer,
+geriye döndüğünde aynı yolun kapandığını fark edebilir.
+Döner Koridor
+
+Bir mekanizma aktive edildiğinde koridorun çıkış yönü değişir.
+
+Basınç Zemini
+
+Oyuncu üzerinde durduğu sürece bir geçidi açık tutar. Bazı bölümlerde geçiş için başka hareketli nesneler kullanılır.
+
+Soluk Duvar
+
+Uzak mesafede arka plana yaklaşır; yakınlaşıldığında netleşir.
+
+Oynanış İlkesi
+
+Daha önce yürüdüğün rota, geri dönüş rotan olmayabilir.
+
+Bölge Sonu Deneyimi
+
+Oyuncu hareketli duvarlarla sürekli değişen büyük bir merkez alandan geçer. Mini map kuyruğu geçmiş yönünü gösterir; fakat ortam değiştiği için tek başına yeterli olmaz.
+
+12. Bölge 4 — Parazit Alanı
+Bölümler
+
+25-32
+
+Ana Duygu
+
+Algının bozulması.
+
+Görsel Kimlik
+Beyaza yaklaşan boşluk hissi.
+Duvarlarda düşük kontrast.
+Zaman zaman titreşen kenarlar.
+Soğuk beyaz ve çok soluk mavi tonlar.
+Duvar Görünürlüğü
+Bazı duvarlar yalnızca yakından görünür.
+Bazıları düzenli aralıklarla yanıp söner.
+Bazıları yalnızca kenar çizgisi biçiminde algılanır.
+Yeni Mekanikler
+Yanıp Sönen Duvar
+
+Duvar fiziksel olarak sürekli vardır; ancak belirli ritimlerle görünür.
+
+Oyuncu:
+
+görünür anlarda koridor planını hızlıca okur,
+görünmez anda hafızasıyla hareket eder.
+Sis Koridoru
+
+Uzak görüşü azaltır. Dönüş noktaları ancak yaklaşıldığında görülür.
+
+Parazit Alanı
+
+Bu zemine girildiğinde mini map kuyruğu:
+
+titreşir,
+biraz kısalır,
+en eski kısmını daha hızlı kaybeder.
+Tarama Darbesi
+
+Oyuncunun elde ettiği ilk özel aktif araçtır.
+
+İşlevi:
+
+yakın çevredeki görünürlüğü düşük duvarları kısa süreliğine tek renk siluet olarak ortaya çıkarır,
+mini map’e duvar çizmez,
+sınırlı enerji veya bekleme süresiyle kullanılır.
+Oynanış İlkesi
+
+Duvarın varlığını biliyorsun; fakat onu her zaman göremiyorsun.
+
+13. Bölge 5 — Kör Hat
+Bölümler
+
+33-40
+
+Ana Duygu
+
+Hafıza, gerilim ve dikkat.
+
+Görsel Kimlik
+Beyaz veya çok açık boşluk.
+Çok sınırlı kontrast.
+Görünür duvarların artık nadirleşmesi.
+Özel mekanizmaların ışıkla işaretlenmesi.
+Duvar Görünürlüğü
+Bazı odalarda %20-40 görünürlük.
+Bazı özel geçitlerde duvarlar tamamen görünmez.
+Görünmez duvarlar çarpma veya tarama anında kısa süreli görünür hale gelir.
+Yeni Mekanikler
+Görünmez Duvar Alanı
+
+Oyuncu boş gibi görünen koridorda ilerler. Duvara yaklaşırken:
+
+çok hafif ses değişimi olur,
+titreşim mesafeye göre artar,
+çarpışma durumunda duvar kısa süreli parlak yüzey olarak görünür.
+Sessiz Oda
+
+Görsel bilginin çok az olduğu, yalnızca adım sesi ve titreşim davranışının yön verdiği küçük bölümler.
+
+İz Bozucu
+
+Oyuncuya doğrudan saldırmayan bir tehdit. Yaklaştığında:
+
+mini map kuyruğunun eski kısmını siler,
+bazı kısa süreli iz noktalarını bozar,
+oyuncuyu yeniden rota kurmaya zorlar.
+
+Bu tehdit ana karakter veya can sistemi oluşturmaz; navigasyon zorluğu oluşturur.
+
+Sahte Açıklık
+
+Duvar olmadığı sanılan geçidin yakınlaşınca kapanmasıdır. Her zaman önceden bir işaret taşır:
+
+farklı ses,
+zemin tonunda değişim,
+mini map kuyruğunda kısa parazit.
+Oynanış İlkesi
+
+Görmediğin duvarlar vardır; fakat oyun seni kandırmadan önce ipucu verir.
+
+14. Bölge 6 — Merkez Labirent
+Bölümler
+
+41-48
+
+Ana Duygu
+
+Ustalık, baskı ve tamamlanma.
+
+Görsel Kimlik
+Önceki bütün bölgelerin renk ve mekanik izleri birleşir.
+Koyu bloklar, beyaz kör alanlar ve renk devreleri aynı yapıda kullanılır.
+Duvarların görünürlük durumu oda oda değişir.
+Merkez çekirdek uzaktan zaman zaman görülebilen tek güçlü ışık kaynağıdır.
+Kullanılan Sistemler
+Görünür sabit duvarlar.
+Renk anahtarlı kapılar.
+Kayar bloklar.
+Döner koridorlar.
+Soluk duvarlar.
+Yanıp sönen duvarlar.
+Görünmez duvar geçitleri.
+Mini map parazit alanları.
+Tarama darbesi.
+İz Bozucu tehditleri.
+Ses ve titreşim yönlendirmesi.
+Final Bölümünün Yapısı
+
+Final bölümünde oyuncu tek bir labirentten çıkmaya çalışmaz. Çıkışı kendisi oluşturur.
+
+Final Akışı
+Oyuncu görünür duvarlarla çevrili dış halkaya girer.
+Üç renk terminalinden uygun sırayla ikisini aktive eder.
+Bu seçim, merkezdeki bazı geçitleri açarken bazılarını görünmez hale getirir.
+Oyuncu yarı görünür alandan geçerek döner koridor mekanizmasına ulaşır.
+Döner koridoru hizalayarak kör geçide erişir.
+Son kör geçitte mini map kuyruğu çok kısadır; yön bulma ses ve titreşimle desteklenir.
+Oyuncu merkez çekirdeğe ulaşır.
+Çekirdek aktive edilince tüm duvarlar birkaç saniyeliğine görünür hale gelir.
+Oyuncu, oyunun tamamında geçtiği sistemin büyüklüğünü ilk kez algılar.
+Çıkış kapısı açılır.
+Final Hissi
+
+Oyuncunun ödülü bir metin ekranı değil, oyunun başından beri hiçbir zaman göremediği bütünsel yapının çok kısa süreliğine görünmesidir.
+
+Bu, oyunun temel fikrine çok uygundur:
+
+Tüm oyun boyunca yalnızca önündeki duvarı ve son izini gördün.
+Finalde, içinde yürüdüğün yapıyı ilk kez bütünüyle hissedersin.
+
+15. Labirent Tasarım Sistemi
+15.1 Labirentler Rastgele Değil, Tasarlanmış Olmalı
+
+Ana oyun bölümleri tamamen rastgele üretilmemelidir. Çünkü:
+
+mekaniklerin doğru sırayla öğretilmesi gerekir,
+görünmez duvarların adil yerleştirilmesi gerekir,
+oyuncunun kaybolma ve çözüm bulma dengesi dikkatle ayarlanmalıdır,
+final için hatırlanabilir bölüm yapıları gerekir.
+
+Ana hikâye boyunca her bölüm elle tasarlanmış olmalıdır.
+
+15.2 Bölüm Yapısı
+
+Her bölüm şu bileşenlerden oluşur:
+
+Bileşen	İşlev
+Başlangıç Alanı	Oyuncuya bölümün ana görsel kuralını sezdirir
+İlk Karar Noktası	Basit bir dönüş veya düğme seçimi sunar
+Ana Labirent Gövdesi	Bölümün temel yön bulma zorluğunu oluşturur
+Mekanik Düğüm	Kapı, hareketli duvar veya görünürlük değişimi sağlar
+Yeniden Yorumlama Alanı	Oyuncu geldiği yolu yeni durum altında tekrar değerlendirmek zorunda kalır
+Çıkış Koridoru	Çözümü doğrulayan kısa final geçidi
+Tamamlama Kapısı	Bölümün bittiğini net biçimde gösterir
+16. Duvar Türleri
+Duvar Türü	Görünüm	İşlev
+Sabit Duvar	Tam görünür tek renk yüzey	Temel labirent sınırı
+Kapı Duvarı	Renkli ince şeritli panel	Terminal veya düğmeyle açılır
+Renk Duvarı	Mavi/turuncu/beyaz işaretli	Renk devresine göre açılır veya kapanır
+Kayar Duvar	Ağır geometrik blok	Koridoru zaman içinde değiştirir
+Döner Duvar	Köşe veya koridor segmenti	Labirent yönünü yeniden biçimlendirir
+Soluk Duvar	Uzaktan düşük kontrast	Yaklaşana kadar güveni azaltır
+Yanıp Sönen Duvar	Ritmik görünür/kaybolur	Oyuncunun görsel hafızasını test eder
+Sis Duvarı	Görüş mesafesiyle saklanır	Uzak planlamayı sınırlar
+Görünmez Duvar	Normalde algılanmaz	Tarama, ses, titreşim veya çarpma ile fark edilir
+Son Duvar	Finalde kısa süre tüm haliyle görünür	Oyuncuya tamamlanma hissi verir
+17. Etkileşimli Nesneler ve Bulmacalar
+17.1 Basit Düğme
+Yakındaki tek bir kapıyı açar.
+İlk bölümlerde kullanılır.
+Oyuncuya etkileşim dilini öğretir.
+17.2 Renk Terminali
+Aynı renkteki kapıları açar.
+Karşı renkli kapıları kapatabilir.
+Birden fazla olası rota üretir.
+17.3 Zamanlı Kapı
+Aktivasyondan sonra sınırlı süre açık kalır.
+Oyuncuya hız değil, önceden rota kurma gereksinimi getirir.
+17.4 Döndürme Konsolu
+Belirli bir koridor parçasını yön değiştirir.
+Eski rota bilgisini geçersiz hale getirebilir.
+17.5 Basınç Zemini
+Oyuncu üzerinde durduğu sürece bir sistemi aktive eder.
+İleri bölümlerde hareketli bir blok veya tehdit bu yüzeye yönlendirilebilir.
+17.6 Görünürlük Vericisi
+Belirli bir alandaki soluk/görünmez duvarları kısa süreli görünür yapar.
+Oyuncu o kısa süre içinde yapıyı okuyup ilerlemelidir.
+17.7 Tarama Şarjı
+Tarama darbesinin kullanımını yeniler.
+Kör alanlarda stratejik noktalara yerleştirilir.
+18. Tehdit Sistemi
+
+Oyunun ana düşmanı savaşılacak yaratıklar olmamalıdır. Tehditler, oyuncunun navigasyon düzenini bozmalıdır.
+
+18.1 İz Bozucu
+Görevi
+
+Mini map kuyruğunu geçici olarak azaltır veya bozar.
+
+Görünümü
+Ana ekranda tam bir yaratık gibi görünmez.
+Uzakta kayan geometrik parazit veya ışık bozulması biçiminde algılanır.
+Yaklaştığında çevresindeki duvarların kontrastı değişebilir.
+Davranışı
+Oyuncunun yanına yaklaşırsa son iz kuyruğunun bir kısmı silinir.
+Oyuncuyu yakaladığında öldürmek yerine onu son güvenli kapıya geri yollar.
+Kullanımı seyrek olmalıdır.
+18.2 Kapı Gözcüsü
+Görevi
+
+Belirli koridorlarda dolaşan ve bazı kapıların durumunu değiştiren hareketli engeldir.
+
+Görünümü
+Parlak, basit geometrik form.
+Gerçekçi düşman tasarımı yoktur.
+Davranışı
+Oyuncuyu görürse hızlanır.
+Temas halinde oyuncuyu bölüm başına değil, yakın kontrol noktasına gönderir.
+Bazı bulmacalarda oyuncunun onu bir düğmeye yönlendirmesi gerekebilir.
+18.3 Kullanılmaması Gereken Tehditler
+silahlı düşmanlar,
+yakın dövüş,
+can barı,
+mühimmat,
+boss dövüşü,
+sürekli kovalamaca sekansları.
+
+Bu unsurlar oyunu özgün labirent deneyiminden çıkarıp sıradan aksiyon oyununa dönüştürür.
+
+19. Oyuncu Araçları
+
+Oyuncunun yetenekleri güç fantezisi oluşturmak için değil, navigasyon seçeneklerini geliştirmek için kullanılmalıdır.
+
+19.1 Etkileşim
+
+Başlangıçtan itibaren vardır.
+
+Kullanım:
+
+düğmeye basma,
+terminal aktive etme,
+kapı açma,
+görünürlük vericisi kullanma.
+19.2 Tarama Darbesi
+
+Bölge 4 itibarıyla devreye girer.
+
+İşlev
+Yakındaki düşük görünürlüklü veya görünmez duvarları kısa süreli siluet biçiminde gösterir.
+Mini map üzerine duvar çizmez.
+Oyuncunun yalnızca baktığı alanda etkili olur.
+Tasarım Sınırı
+
+Tarama sınırsız ve sürekli açık olmamalıdır. Aksi halde görünmez duvar mekaniği etkisini kaybeder.
+
+19.3 Kısa Geri Bakış
+
+Oyuncunun arkasına hızla bakmasını sağlar.
+
+Kullanım
+Bir önceki dönüşün güvenli olup olmadığını kontrol etme.
+Yaklaşan İz Bozucu’yu fark etme.
+Zamanlı geçitlerde karar verme.
+Sınır
+
+Oyuncunun yön kaybı hissini yok etmemek için bu hareket akıcı fakat çok sık spam yapılmasını teşvik etmeyecek biçimde tasarlanmalıdır.
+
+19.4 Ses Odağı
+
+İleri bölümlerde oyuncu bir butona basılı tutarak çevresel yön sesini daha net duyabilir.
+
+Bedeli
+Hareket hızı düşer.
+Mini map kuyruğu aynı sürede silinmeye devam eder.
+
+Bu, oyuncuya “durup dinlemek mi, ilerlemek mi?” kararı verir.
+
+20. Ses Tasarımı
+
+Ses, bu oyunda atmosfer kadar oynanış bilgisidir.
+
+20.1 Temel Ses Katmanları
+Olay	Ses Yaklaşımı
+Normal yürüyüş	Yumuşak, ritmik, yüzeye göre değişmeyen minimal adım sesi
+Duvara yaklaşma	Çok hafif tonal yoğunlaşma; yalnızca görünmez duvar alanlarında
+Duvara çarpma	Kısa, kuru geometrik darbe sesi
+Kapı açılması	Temiz mekanik kayma sesi
+Renk terminali	Her renge özgü tek nota veya kısa ton
+Kayar duvar	Ağır fakat abartısız sürtünme tonu
+Tarama darbesi	Genişleyen kısa elektronik dalga
+İz Bozucu yaklaşması	Ortam sesinde bozulma veya ani seyrelme
+Çıkışa yaklaşma	Çok hafif, yönlü ve giderek temizleşen ses teması
+20.2 Sesin Adil Kullanımı
+
+Çıkış sesi oyuncuya doğrudan “şuraya git” cevabını vermemelidir. Şu amaçlarla kullanılmalıdır:
+
+doğru bölgede olup olmadığını sezdirme,
+kör alanda yön kararını destekleme,
+özel mekanik yaklaştığını hissettirme.
+21. Titreşim Geri Bildirimi
+
+Android platformunda titreşim, özellikle görüşün azaldığı bölümlerde güçlü bir araçtır.
+
+Durum	Titreşim Deseni
+Normal etkileşim	Çok hafif tek dokunuş
+Kapı aktive edilmesi	İki kısa yumuşak titreşim
+Sabit görünür duvara çarpma	Kısa net darbe
+Görünmez duvara yaklaşma	Mesafeye göre güçlenen çok hafif titreşim
+Görünmez duvara çarpma	Daha belirgin tek darbe
+Tarama darbesi	Kısa yayılan çift titreşim
+İz Bozucu yaklaşması	Seyrek başlayan, yaklaştıkça hızlanan ritim
+Bölüm tamamlanması	Tek uzun ve yumuşak tamamlanma titreşimi
+Erişilebilirlik Notu
+
+Titreşim kapatılabilir olmalıdır. Titreşim kapalıysa aynı bilgiler:
+
+ekran kenarında hafif parlama,
+ses,
+duvar kontrastındaki geçici değişim
+
+ile desteklenmelidir.
+
+22. Görsel Stil ve Bölge Paletleri
+22.1 Genel Stil
+
+Oyunun görsel dili şu bileşimde olmalıdır:
+
+minimal,
+geometrik,
+modern,
+okunabilir,
+sınırlı renk kullanan,
+derinlik hissi güçlü,
+gerçekçi dokulardan uzak.
+22.2 Bölge Renkleri
+Bölge	Zemin / Boşluk	Duvarlar	Mekanik Renk
+Giriş Kompleksi	Kırık beyaz	Koyu gri	Beyaz ışık
+Renk Devreleri	Koyu gri-mavi	Siyah/lacivert	Mavi ve turuncu
+Kayan Bloklar	Endüstriyel gri	Kömür siyahı	Sarı uyarı
+Parazit Alanı	Soğuk beyaz	Soluk gri	Soluk mavi
+Kör Hat	Neredeyse saf beyaz	Görünürlüğü değişen gri	Kırmızımsı uyarı
+Merkez Labirent	Değişken, kontrastlı	Siyah-beyaz karışımı	Tüm sistem renkleri
+22.3 Renk Kullanım Kuralı
+
+Renkler yalnızca dekoratif olmamalıdır. Her güçlü renk bir bilgi taşımalıdır:
+
+mavi: bir devre durumu,
+turuncu: alternatif devre durumu,
+sarı: hareket uyarısı,
+kırmızı: tehlike/parazit,
+beyaz: güvenli veya temel sistem,
+siyah: fiziksel sınır/duvar.
+23. Arayüz Tasarımı
+23.1 Oyun İçi HUD
+
+Ekranda mümkün olduğunca az öğe bulunur.
+
+Sürekli Görünenler
+sağ üstte mini map,
+gerekliyse çok küçük etkileşim simgesi,
+tarama darbesi mevcutsa sade kullanım göstergesi.
+Gösterilmeyecekler
+can barı,
+cephane,
+para,
+büyük görev yazısı,
+sürekli yön oku,
+tam harita,
+gereksiz başarı rozetleri.
+23.2 Mini Map Görsel Tasarımı
+Unsur	Tasarım
+Arka plan	Yarı saydam, bölüm tonuna uyumlu
+Kenarlık	İnce, dikkat dağıtmayan
+Oyuncu işareti	Küçük yön üçgeni
+Kuyruk	İnce, giderek solan çizgi
+Parazit durumu	Çizginin titreşmesi veya kopması
+Kör alan durumu	Mini map kararması değil, yalnızca kuyruğun kısalması
+
+Mini map üzerinde “DUVAR: %20” gibi teknik metinler bulunmamalıdır. Oyuncu oyun sisteminin parametresini değil, dünyanın davranışını hissetmelidir.
+
+24. Ana Menü ve Bölüm Akışı
+24.1 Ana Menü
+
+Görsel:
+
+sade arka plan,
+ortada IZ logosu,
+arka planda yavaş ilerleyen tek bir koridor perspektifi,
+zaman zaman çok kısa görünen bir rota izi.
+
+Menü seçenekleri:
+
+Oyuna Başla / Devam Et
+Bölüm Seçimi
+Meydan Okuma Modu
+Ayarlar
+Erişilebilirlik
+Krediler
+24.2 Bölüm Seçimi
+
+Tamamlanmış bölgeler geometrik düğümler olarak gösterilebilir. Ancak bu ekran da tam labirent haritası gibi çizilmemelidir.
+
+Her bölüm için:
+
+tamamlanma durumu,
+en iyi süre,
+kullanılan tarama sayısı,
+parazit teması sayısı
+
+gösterilebilir.
+
+24.3 Kayıt Sistemi
+Her bölüm başında otomatik kayıt.
+Kritik mekanik geçiş noktalarında kontrol kapısı.
+Uygulama kapanırsa son kontrol kapısından devam etme.
+Oyuncunun uzun mobil oturumlara mecbur kalmaması.
+25. Hikâye ve Atmosfer
+
+Bu oyunun hikâyesi, oynanışın üzerinde ağır bir yük olmamalıdır. Labirentin anlamını merak ettirmeli; fakat oyuncuyu uzun metinlerle durdurmamalıdır.
+
+25.1 Temel Kurgu
+
+Oyuncu, amacını bilmediği geometrik bir labirent sisteminde uyanır. Başlangıçta sistem temiz ve düzenlidir. İlerledikçe labirentin yalnızca bir yapı değil, kullanıcıların yön bulma, hafıza ve karar verme yeteneklerini ölçen eski bir test altyapısı olduğu anlaşılır.
+
+Ancak sistem bozulmuştur:
+
+bazı duvarlar kararsız hale gelmiştir,
+eski test rotaları üst üste binmiştir,
+yön bulma desteği sınırlanmıştır,
+merkez çekirdek kapalıdır.
+
+Oyuncunun amacı, altı ana bölgeyi geçerek merkez çekirdeği aktive etmek ve labirentin gerçek durumunu ortaya çıkarmaktır.
+
+25.2 Hikâye Anlatım Yöntemi
+
+Hikâye şu yollarla verilir:
+
+bölüm girişlerinde tek cümlelik sistem mesajları,
+duvar üzerinde kısa semboller,
+ses kayıtlarına benzeyen çok kısa bozulmuş cümleler,
+çevresel değişimler,
+finalde bütün yapının kısa süreliğine görünmesi.
+25.3 Örnek Sistem Mesajları
+Konum	Mesaj
+İlk bölüm	“Yön kaydı başlatıldı.”
+İlk döngü	“Aynı noktaya dönmek, aynı yolu bildiğin anlamına gelmez.”
+İlk hareketli duvar	“Yapı sabit değildir.”
+İlk soluk duvar	“Görünürlük doğruluk değildir.”
+İlk kör alan	“İz kaybolursa hareketini hatırla.”
+Final kapısı	“Harita hiçbir zaman senden ayrı değildi.”
+26. Tamamlanmış Oyunda Bulunacak Oyun Modları
+26.1 Ana Oyun
+6 bölge.
+48 tasarlanmış seviye.
+Mekaniklerin kontrollü ilerleyişi.
+Merkez labirent finali.
+26.2 Zaman Meydan Okuması
+
+Tamamlanan bölümler için açılır.
+
+Kurallar:
+
+oyuncu aynı bölümü en kısa sürede tamamlamaya çalışır,
+mini map kuyruğu standart kalır,
+puan süre ve hata sayısıyla belirlenir.
+26.3 Kör Ustalık Modu
+
+Ana oyun tamamlandıktan sonra açılır.
+
+Kurallar:
+
+erken seviyelerin bazıları azaltılmış duvar görünürlüğüyle yeniden oynanır,
+mini map kuyruğu daha kısadır,
+tarama kullanımı sınırlıdır.
+26.4 Sonsuz Labirent
+
+Ana hikâyeden ayrı, tekrar oynanabilir mod.
+
+Kurallar:
+
+önceden tanımlanmış kurallarla oluşturulan değişken labirent odaları,
+ilerledikçe azalan görünürlük,
+skor; ulaşılan oda, geçen süre ve kullanılan yardımcı araç sayısına bağlıdır.
+Kritik Karar
+
+Sonsuz mod, ana hikâye seviyelerinin yerine geçmez. Ana oyun mutlaka kontrollü ve elle tasarlanmış bölümlerden oluşur.
+
+27. Skor ve Başarı Ölçümü
+
+Ana oyun sırasında oyuncuyu ekranda sürekli skorla baskılamak gereksizdir. Ancak bölüm sonunda performans bilgisi verilebilir.
+
+Ölçüm	Açıklama
+Tamamlama Süresi	Bölümün bitirilme süresi
+Yanlış Koridor Sayısı	Çıkmaza veya geri dönüşe neden olan rota sayısı
+Duvar Çarpması	Özellikle görünmez alanlarda yapılan hatalar
+Tarama Kullanımı	Oyuncunun ne kadar yardım kullandığı
+Parazit Teması	İz Bozucu tarafından kaç kez etkilendiği
+Temiz Çözüm	Minimum hata ile tamamlama başarısı
+Derecelendirme
+
+Bölüm sonunda oyuncuya sade bir derecelendirme verilebilir:
+
+Net İz
+Kararlı Rota
+Kayıp İz
+Kör Ustalık
+
+Bu ifadeler oyunun temasına uygundur ve sıradan yıldız sistemi gibi görünmez.
+
+28. Erişilebilirlik ve Oyuncu Konforu
+
+Görünürlüğü ve yön duygusunu zorlayan bir oyunda erişilebilirlik zorunludur.
+
+Ayarlar
+Ayar	İşlev
+Dönüş hassasiyeti	Swipe dönüş hızını düzenler
+180 derece dönüş	Açık/kapalı
+Titreşim	Açık/kapalı/seviye seçimi
+Yön sesi seviyesi	Navigasyon sesini artırır
+Yüksek kontrast duvar modu	Soluk duvarları daha okunabilir yapar
+Renk körlüğü desteği	Renk kapılarını yalnızca renkle değil sembolle de ayırt eder
+Mini map boyutu	Küçük/orta/büyük
+Kuyruk kontrastı	Standart/yüksek
+Hareket salınımı	Açık/azaltılmış/kapalı
+Parıltı ve titreşim efektleri	Hassasiyet durumlarına göre azaltılır
+Adalet İlkesi
+
+Erişilebilirlik seçenekleri oyunun özünü yok etmeden yardımcı olmalıdır. Örneğin yüksek kontrast modu:
+
+duvarları mini map’e çizmez,
+görünmez duvarları sürekli açığa çıkarmaz,
+yalnızca mevcut görsel bilginin okunabilirliğini artırır.
+29. Gelir Modeli
+
+Bu oyun atmosfer ve odak isteyen bir deneyimdir. Bu nedenle aşağıdaki unsurlar kullanılmamalıdır:
+
+reklam arası,
+enerji bekleme sistemi,
+para ile yardımcı satın alma,
+bölüm içinde satış ekranı,
+güçlendirme paketi,
+rastgele ödül sandığı.
+Önerilen Model
+Seçenek A: Premium Tek Satın Alma
+
+Oyuncu oyunu satın alır ve tüm içeriklere erişir.
+
+Seçenek B: Ücretsiz Başlangıç + Tam Oyun Açma
+Giriş Kompleksi’nin ilk birkaç bölümü ücretsiz oynanır.
+Oyuncu kontrolü ve atmosferi deneyimler.
+Tek satın alma ile tüm ana oyun ve ek modlar açılır.
+
+Bu oyun için en uygun model ikinci seçenektir: oyuncu fikri deneyimler, ardından reklamsız tam oyuna geçer.
+
+30. Teknik Tasarım İlkeleri
+
+Bu belge kodlama planı değildir; ancak tasarımın doğru uygulanabilmesi için teknik sınırlar net olmalıdır.
+
+Temel Teknik Yapı
+Başlık	Karar
+Dünya Modeli	2D grid tabanlı labirent
+Görüntü	Birinci şahıs sahte-3D raycasting
+Duvarlar	Hücre ve durum tabanlı geometrik yüzeyler
+Kapılar	Grid üzerinde açılır/kapanır geçit nesneleri
+Hareketli Duvarlar	Önceden tanımlanmış konumlar arasında hareket eden bloklar
+Mini Map	Oyuncu koordinatı ve kısa geçmiş rota verisi; duvar render edilmez
+Görünürlük	Her oda veya duvar tipi için ayrı görünürlük davranışı
+Ses	Yön ve mekanik durum bilgisini destekleyen konumsal ses sistemi
+Titreşim	Android cihaz geri bildirimi; oyuncu tarafından kapatılabilir
+Kayıt	Bölüm ve kontrol kapısı temelli otomatik kayıt
+Teknik Karar Notu
+
+Planlardaki “Web Audio API” yaklaşımı, yalnızca oyun web tabanlı/hibrid yapılacaksa anlamlıdır. Native Android veya oyun motoru tabanlı bir uygulamada ses sistemi seçilen altyapının kendi ses araçlarıyla kurulmalıdır. Bu nedenle nihai tasarım, belirli bir ses API’sine bağımlı değildir.
+
+31. Oyunda Özellikle Olmaması Gerekenler
+Unsur	Neden Kullanılmamalı
+Sürekli kuşbakışı harita	Ana yön bulma fikrini yok eder
+Mini map üzerinde duvarlar	Oyunu sıradan haritalı labirente dönüştürür
+Yan kayma	Koridor içinde dönerek yön bulma hissini zayıflatır
+Rastgele görünmez duvar cezaları	Haksız ve yorucu hissettirir
+Ağır hikâye metinleri	Oynanışı durdurur
+Silah ve savaş sistemi	Oyun kimliğini aksiyona çevirir
+Can barı	Navigasyon gerilimini hayatta kalma mekaniğine indirger
+Sürekli kovalamaca	Düşünerek ilerleme ritmini bozar
+Ana oyunda tamamen rastgele labirentler	Öğretim ve adalet dengesini bozar
+Teknik bilgi veren HUD metinleri	Atmosferi kırar
+Reklam ve enerji sistemi	Oyuncu deneyimini böler
+32. Nihai Oyun Tanımı
+IZ: Labirentin İçinde
+
+Oyuncu, gerçek 3D olmayan fakat perspektifli raycasting görüntüsüyle üç boyut hissi veren soyut bir labirentin içinde yürür. Duvarları karşısında ve yanında yüksek geometrik yüzeyler olarak görür. Hareket sistemi yalnızca ileri, geri ve sağa-sola dönüş üzerine kuruludur; yan kayma yoktur.
+
+Sağ üstte bulunan mini map, labirentin haritasını göstermez. Duvarlar, kapılar, çıkışlar ve tehditler mini map üzerinde yer almaz. Oyuncu yalnızca kendi yönünü ve birkaç saniyelik hareket kuyruğunu görebilir.
+
+İlk bölümlerde duvarlar net ve güvenilirdir. Sonraki bölgelerde kapılar durum değiştirir, bloklar kayar, koridorlar döner, duvarlar solmaya başlar ve mini map izi bozulur. İleri seviyelerde bazı duvarlar tamamen görünmez hâle gelir; oyuncu kısa rota izi, tarama darbesi, ses ve titreşim yardımıyla ilerler.
+
+Finalde oyuncu bütün öğrendiği kuralları tek bir büyük merkez labirentte kullanır. Çekirdeğe ulaştığında oyun boyunca hiçbir zaman tam olarak göremediği yapının tamamı birkaç saniyeliğine açığa çıkar.
+
+33. Bu Tasarımın En Güçlü Yönü
+
+Bu oyun yalnızca “labirentten çıkma” üzerine kurulu değildir.
+
+Başlangıçta oyuncuya şu güven verilir:
+
+“Duvarları görüyorum; çözebilirim.”
+
+Oyun ilerledikçe bu güven adım adım geri alınır:
+
+“Duvarları görsem bile yapı değişebilir.”
+“Duvarlar artık tam görünmüyor.”
+“Mini map yalnızca kısa geçmişimi gösteriyor.”
+“Artık gördüğümden çok hatırladığıma güvenmeliyim.”
+
+Böylece oyunun zorluğu yapay biçimde artmaz; oyuncunun algısı ve öğrendiği beceriler üzerinden gelişir.

@@ -1,0 +1,339 @@
+# 🎮 **IZ: Sıfır Noktası** — Android Mobil Oyun Planı
+
+> *"You only exist where you remember."*
+
+| | |
+|---|---|
+| **Tür** | 2.5D Raycast Labirent / Hafıza Navigasyonu |
+| **Platform** | **Android** (öncelikli ve tek) |
+| **Teknik** | 2D grid + sahte-3D raycasting |
+| **Görsel** | Duvarlar var (perspektifli), minimap (sadece kuyruk) |
+| **Kontrol** | Dokunmatik (joystick + swipe) |
+
+---
+
+## 1. ANDROID SPESİFİK TASARIM KARARLARI
+
+### Neden Sadece Android?
+
+| Sebep | Açıklama |
+|-------|----------|
+| **Kısa seanslar** | 2-5 dakikalık oturumlar, otobüste, beklerken |
+| **Kulaklık deneyimi** | Ses navigasyonu mobilde daha etkileyici |
+| **Dokunmatik kontrol** | Raycast + joystick doğal uyum |
+| **Premium indie boşluğu** | Play Store'da bu tür oyun az |
+| **Performans** | Raycast eski cihazlarda bile 60fps |
+
+### Android Ekran Optimizasyonu
+
+| Parametre | Değer | Neden |
+|-----------|-------|-------|
+| **Hedef çözünürlük** | 1080×2400 (FHD+) | Modern Android standart |
+| **Canvas boyutu** | Dinamik (`window.innerWidth/Height`) | Tüm cihazlara uyum |
+| **Ray sayısı** | 200 (PC'de 320) | GPU tasarrufu |
+| **FPS hedefi** | 60 | Akıcı his |
+| **Pil optimizasyonu** | 30fps seçeneği | Uzun seanslar için |
+
+---
+
+## 2. DOKUNMATİK KONTROL SİSTEMİ
+
+### Ekran Bölümü
+
+```
+┌─────────────────────────────┐
+│  HUD      │    ACTION       │
+│  (info)   │    (boş)        │
+│───────────┼─────────────────│
+│           │                 │
+│           │                 │
+│   3D      │      3D         │
+│  GÖRÜNÜM  │    GÖRÜNÜM       │
+│           │                 │
+│           │                 │
+│───────────┼─────────────────│
+│  MOVE     │    LOOK         │
+│ (Joystick)│   (Swipe)       │
+│  %40 h    │    %40 h        │
+│  %40 w    │    %40 w        │
+└─────────────────────────────┘
+```
+
+### Sol Alt — Hareket Joysticki
+
+| Hareket | Etki |
+|---------|------|
+| **Yukarı sürükle** | İleri git |
+| **Aşağı sürükle** | Geri git |
+| **Sağa/sola sürükle** | Hafif dönüş |
+| **Bırak** | Dur |
+
+**Strafe YOK.** Joystick X ekseni sadece dönüş için. Y ekseni ileri/geri. Bu, izlerin anlamlı kalmasını sağlar.
+
+### Sağ Alt — Bakış Swipe'ı
+
+| Hareket | Etki |
+|---------|------|
+| **Sağa swipe** | Sağa dön |
+| **Sola swipe** | Sola dön |
+| **Çift dokunma** | Arkaya bak (180° döndür) |
+
+### Görsel Geri Bildirim
+
+| Element | Görünüm |
+|---------|---------|
+| **Joystick tabanı** | Yarı saydam daire (80px) |
+| **Joystick topu** | Beyaz daire (36px), sürüklemeyle hareket eder |
+| **Bakış göstergesi** | Hafif daire, dokunma anında belirir |
+| **Maksimum sürükleme** | 35px (joystick sınırı) |
+
+---
+
+## 3. SEVİYE SİSTEMİ (Duvar Görünürlüğü Geçişi)
+
+### Seviye 1 — "Görünür Labirent"
+
+| Parametre | Değer |
+|-----------|-------|
+| Duvar görünürlüğü | %100 |
+| İz uzunluğu | 60 nokta |
+| İz solma hızı | Yavaş (0.25) |
+| Labirent | 12×12, basit |
+| Hedef | "Duvarlar var, izler yardımcı" |
+
+**Oyuncu hissi:** "Bu klasik bir labirent oyunu. Duvarları görüyorum, çıkışı bulacağım."
+
+### Seviye 2 — "Solan Duvarlar"
+
+| Parametre | Değer |
+|-----------|-------|
+| Duvar görünürlüğü | %55 |
+| İz uzunluğu | 50 nokta |
+| İz solma hızı | Orta (0.45) |
+| Labirent | 14×14, döngüsel |
+| Hedef | "Duvarlar soluyor, izlere bakmaya başlıyorum" |
+
+**Oyuncu hissi:** "Duvarlar griye dönüyor... Nerede duvar var emin değilim. Minimap'teki kuyruğuma bakıyorum."
+
+### Seviye 3 — "Hafıza Navigasyonu"
+
+| Parametre | Değer |
+|-----------|-------|
+| Duvar görünürlüğü | %20 |
+| İz uzunluğu | 35 nokta |
+| İz solma hızı | Hızlı (0.75) |
+| Labirent | 16×16, karmaşık |
+| Hedef | "Duvarlar neredeyse yok, sadece izlerim var" |
+
+**Oyuncu hissi:** "Beyaz bir boşlukta yürüyorum. Tek rehberim minimap'teki siyah kuyruk. Kayboluyorum."
+
+### Seviye 4+ Tasarım (Gelecek)
+
+| Parametre | Değer |
+|-----------|-------|
+| Duvar görünürlüğü | %0-10 |
+| İz uzunluğu | 25-30 |
+| İz solma | Çok hızlı |
+| Labirent | Procedural veya önceden tanımlanmış |
+
+---
+
+## 4. DUVAR RENDER SİSTEMİ (Raycasting)
+
+### Teknik Akış
+
+```
+Her frame:
+1. 200 adet ışın fırlat (FOV: 60°)
+2. DDA algoritması: Dikey + Yatay duvar çarpışması
+3. En yakın çarpışma = duvar mesafesi
+4. Balıkgözü düzeltmesi (perspektif bozulmasını önler)
+5. Duvar yüksekliği = (64 × 400) / mesafe
+6. Ekrana dikey şerit olarak çiz
+```
+
+### Duvar Görünümü
+
+| Mesafe | Renk | Yükseklik | Algı |
+|--------|------|-----------|------|
+| 0-100px | Açık gri `#d0d0d0` | Tam | Yakın duvar |
+| 100-300px | Orta gri `#a0a0a0` | Normal | Orta mesafe |
+| 300-600px | Koyu gri `#707070` | Küçülür | Uzak duvar |
+| 600px+ | Çok koyu `#404040` | Ufak | Ufuk |
+
+**Yatay/Dikey Ayrımı:** Yatay duvarlar (zemin/tavan) %15 daha koyu. Oyuncu bilinçsizce "bu duvar yatay mı" algılar.
+
+### Görünürlük Formülü
+
+```javascript
+// Seviye 1: wallVisibility = 1.0
+// Seviye 3: wallVisibility = 0.2
+
+brightness = 30 + (orijinal_brightness - 30) × wallVisibility
+```
+
+Seviye 3'te duvarlar neredeyse beyaz arka plana karışır.
+
+---
+
+## 5. İZ SİSTEMİ (Kuyruk / Trail)
+
+### Mekanik
+
+| Parametre | Değer | Açıklama |
+|-----------|-------|----------|
+| Bırakma mesafesi | 12 piksel | Her adımda değil |
+| Maksimum uzunluk | Seviyeye göre (60→35) | Kısa = daha fazla kaybolma |
+| Solma hızı | Seviyeye göre (0.25→0.75) | Hızlı = daha az güven |
+| Opaklık | `1 - (yaş / maxUzunluk)` | Yeni = siyah, Eski = soluk |
+
+### 3D'de İz Görünümü
+
+| Mesafe | Görünüm | Opaklık |
+|--------|---------|---------|
+| 0-100px | Siyah sütun | %90 |
+| 100-250px | Gri sütun | %60 |
+| 250-400px | Soluk çizgi | %30 |
+| 400px+ | Neredeyse yok | %10 |
+
+### Raycasting İçinde İz Tespiti
+
+```javascript
+// Her ışın için tüm iz noktalarını kontrol et
+// İz açısı ışın açısına yakınsa (±0.018 rad)
+// VE iz mesafesi duvar mesafesinden azsa
+// → İz render edilir (siyah, mesafeye göre opaklık)
+```
+
+---
+
+## 6. MINIMAP (Sağ Üst — Sadece Kuyruk)
+
+### Tasarım
+
+```
+┌─────────────────┐
+│                 │
+│    ·  ·         │  ← Yeni iz (siyah, büyük)
+│      ·    ·     │
+│        ·  ·  ·  │
+│    ·     ·      │  ← Eski iz (soluk, küçük)
+│  ● →            │  ← Oyuncu (kırmızı + yön oku)
+│                 │
+│  [Duvarlar YOK] │
+│  DUVAR: %20     │  ← Görünürlük göstergesi
+└─────────────────┘
+```
+
+### Görünür Elementler
+
+| Element | Renk | Boyut | Açıklama |
+|---------|------|-------|----------|
+| Arka plan | Beyaz, yarı saydam | 140×140 | Ekranı kaplamaz |
+| Çerçeve | Gri | 1.5px | Sınırları belli |
+| **Kuyruk çizgisi** | Siyah, opaklık değişken | 2px | Bağlantı |
+| **Kuyruk noktaları** | Siyah, opaklık değişken | 1.2-3px | Yaşa göre |
+| Oyuncu | Kırmızı `#c83232` | 3.5px | Pozisyon |
+| Yön oku | Kırmızı | 12px | Bakış yönü |
+| Görünürlük metni | Siyah | 9px | `DUVAR: %20` |
+
+### GörünMEZ (Bilerek)
+
+| Element | Neden Yok |
+|---------|-----------|
+| **Duvarlar** | Oyuncu haritayı ezberleyemesin |
+| **Grid** | Teknik his vermesin |
+| **Çıkış işareti** | Keşif |
+| **Labirent sınırları** | Sonsuzluk hissi |
+
+---
+
+## 7. GÖRSEL EFEKTLER
+
+| Efekt | Amaç | Yoğunluk |
+|-------|------|----------|
+| **Distance fog** | Sonsuzluk | Her zaman |
+| **Horizon sis** | Derinlik | Her zaman |
+| **Vignette** | Merkeze odaklanma | Her zaman |
+| **Duvar solması** | Seviye ilerledikçe | Seviye parametresi |
+| **İz ghosting** | Hafıza teması | İz solarken |
+| **Ekran titremesi** | Gerilim | Düzeltici yakınında |
+
+---
+
+## 8. SES TASARIMI (Android Özel)
+
+### Navigasyon Sesi (Kritik)
+
+| Durum | Ses | Anlamı |
+|-------|-----|--------|
+| Doğru yol | Düşük hum (80Hz) | Çıkış yakın |
+| Yanlış yol | Yüksek noise | Uzaklaşıyorsun |
+| Adım | Hafif "tık" | Hareket |
+| İz bırakma | Derin "hum" | Yol kaydedildi |
+| İz kaybolma | Ters "hum" | Hafıza siliniyor |
+| Duvara çarpma | Cam çatırtısı | Engel |
+| Düzeltici | Ses kesilmesi | TEHLİKE |
+
+### Android Ses Optimizasyonu
+
+| Özellik | Amaç |
+|---------|------|
+| **Kulaklık uyarısı** | Başlangıçta: "Ses, hatırlamanın bir parçasıdır. Kulaklık önerilir." |
+| **Stereo** | Yön sesi sola/sağa kayar |
+| **Haptic feedback** | Adımda hafif titreşim, çarpma da güçlü titreşim |
+| **Sessiz mod uyumu** | Ses kapalıyken görsel titreşim göstergesi |
+
+---
+
+## 9. GELİŞTİRME YOL HARİTASI (Android)
+
+| Sprint | Görev | Süre |
+|--------|-------|------|
+| 1 | Raycasting motor + duvar render | 1 hafta |
+| 2 | Dokunmatik kontroller (joystick + swipe) | 1 hafta |
+| 3 | İz sistemi + kuyruk + minimap | 1 hafta |
+| 4 | Seviye sistemi + duvar görünürlüğü | 1 hafta |
+| 5 | Ses + haptic feedback | 1 hafta |
+| 6 | Android build (APK) + optimize | 1 hafta |
+| 7 | Test + polish + Play Store hazırlık | 1 hafta |
+
+**Toplam:** ~7 hafta (1.5-2 ay)
+
+---
+
+## 10. GELİR MODELİ
+
+| Model | Açıklama |
+|-------|----------|
+| **Premium tek satın alma** | 4.99$ veya yerel para birimi |
+| **Reklam** | Yok |
+| **Enerji sistemi** | Yok |
+| **IAP** | Yok (hikaye/mekanik ayrı satılmaz) |
+
+**Alternatif:** İlk seviye ücretsiz deneme, sonrası satın alma.
+
+---
+
+## 11. PROTOTİP
+
+Çalışan Android prototipini oluşturdum:
+
+**[IZ: Sıfır Noktası - Android Prototipi](sandbox:///mnt/agents/output/iz_android_prototype.html)**
+
+### Özellikler:
+- ✅ **Raycasting motor** — DDA, 200 ışın
+- ✅ **Perspektifli duvarlar** — Mesafeye göre tonlanan
+- ✅ **İz sistemi** — Kuyruk, solan, yaşlanan
+- ✅ **Minimap** — Sağ üst, sadece kuyruk, duvarlar YOK
+- ✅ **Seviye sistemi** — 3 seviye, duvar görünürlüğü değişken
+- ✅ **Dokunmatik kontroller** — Joystick (sol) + Swipe (sağ)
+- ✅ **Çift dokunma** — Arkaya bakış
+- ✅ **Sis + vignette** — Atmosfer
+
+### Test:
+- Tarayıcıda açın
+- Mobil modda test edin (Chrome DevTools → Device Toolbar)
+- Veya telefona yükleyip açın
+
+---

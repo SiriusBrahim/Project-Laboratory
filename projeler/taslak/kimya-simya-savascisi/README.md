@@ -29,3 +29,7 @@ Fiziksel ve kimyasal özellikleri birleştirerek yetenekler ve karşı-element s
 ## 6. Geliştirmeye Hazır mı? (Hazırlık Değerlendirmesi)
 - **Durum:** Ön Araştırma Gerekli
 - **Sonraki Somut Adım:** İlk teknik mimari ve rakip araştırmasını başlat.
+
+## Archive v2 kaynak kaydı
+
+“Element Savaş Oyunu” adıyla kaydedilmiş iki sohbetlik fikir arşivi [archive_v2/README.md](./archive_v2/README.md) altında korunur. Bu kayıt, element birleştirme ve karşı-element savaşı fikrinin tarihsel konuşma bağlamını taşır; mevcut Kimya/Simya Savaşçısı taslağının teknik olarak uygulanmış veya kararlaştırılmış olduğu anlamına gelmez.

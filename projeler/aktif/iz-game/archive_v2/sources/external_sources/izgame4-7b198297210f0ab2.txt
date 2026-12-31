@@ -1,0 +1,602 @@
+# Evet, doğru oyun modeli şimdi netleşti
+
+Önceki yorumlarda iki nokta yanlış yöne kaymıştı: labirenti mini map/üstten görünüm merkezli ele aldım ve görünmez duvar fikrini oyunun başlangıç kuralı gibi düşündüm. Senin tarif ettiğin yapı ise daha doğru şekilde şöyle:
+
+> Oyuncu labirentin **içindedir**. Önündeki duvarları perspektifli biçimde görür; duvarların yüksekliğini ve genişliğini algılar. Dünya teknik olarak 2D olabilir, ancak ekranda eski raycasting oyunlarındaki gibi 3D koridor hissi verir. Mini map yalnızca yakın geçmişte gidilen yönü kısa bir kuyruk iziyle gösterir. İlerleyen seviyelerde duvar görünürlüğü azaltılarak önceki “izle yön bulma” mantığı oyuna dahil edilir.
+
+Bu yapı, ilk tasarımdaki sahte-3D/raycast fikrini koruyor; fakat görünmez duvarları başlangıç zorunluluğu olmaktan çıkarıp oyunun ilerleyen aşamalarındaki zorluk sistemi haline getiriyor.  
+
+---
+
+# 1. Oyunun Temel Görünümü
+
+## Oyuncunun gördüğü ekran
+
+Oyuncu labirenti yukarıdan görmeyecek. Kamera, labirentin içinde oyuncunun göz hizasında olacak.
+
+```text
+┌──────────────────────────────────────────────┐
+│                               ┌────────────┐ │
+│                               │   ···▲     │ │  ← Mini map
+│                               │            │ │
+│                               └────────────┘ │
+│                                              │
+│      ████████                    ████████    │
+│      █      █                    █      █    │
+│      █      █                    █      █    │
+│      █      █                    █      █    │
+│      █      └────────────────────┘      █    │
+│      █                                  █    │
+│      █          KORİDOR                 █    │
+│      █__________________________________█    │
+│                                              │
+│      [İLERİ] [GERİ]        [SOL] [SAĞ]      │
+└──────────────────────────────────────────────┘
+```
+
+Ana görüntüde:
+
+* duvarların ön yüzü görünür,
+* yan duvarların derinliği algılanır,
+* koridorun genişliği anlaşılır,
+* kavşaklar ve dönüşler perspektifle okunur,
+* kapılar ve engeller oyuncunun karşısında fiziksel nesne gibi durur.
+
+Ancak bu nesneler gerçek 3D model değildir. Düz renk yüzeyler ve perspektif ölçeklendirme ile oluşturulmuş sahte-3D görüntüler olabilir.
+
+---
+
+# 2. Oyuncu Hareket Sistemi
+
+Buradaki kontrol mantığı, oyunun kimliği için kritik.
+
+## Oyuncu yapabilecekleri
+
+| Kontrol   | İşlev                                           |
+| --------- | ----------------------------------------------- |
+| İleri     | Baktığı yöne doğru yürür                        |
+| Geri      | Baktığı yönün tersine doğru geri gider          |
+| Sola dön  | Oyuncunun baktığı yönü sola çevirir             |
+| Sağa dön  | Oyuncunun baktığı yönü sağa çevirir             |
+| Etkileşim | Kapı, düğme, özel nesne veya işaretle etkileşir |
+
+## Oyuncu yapamayacağı şey
+
+| Yasak Hareket      | Neden                                          |
+| ------------------ | ---------------------------------------------- |
+| Yan kayma / strafe | Koridor hissini ve yön bulma zorluğunu azaltır |
+
+Yani oyuncu:
+
+* ileri yürür,
+* geri yürür,
+* olduğu yerde veya yürürken sağa-sola dönebilir,
+* fakat bir FPS oyunundaki gibi yana doğru kayamaz.
+
+Bu sistem hem mobil kontrolü sadeleştirir hem de oyuncunun gerçekten koridor içinde ilerlediği duygusunu güçlendirir.
+
+---
+
+# 3. Kontrol Hissi: Tam Serbest Değil, Ağır ve Okunabilir
+
+Oyunun hareketi hızlı aksiyon oyunu gibi olmamalı. Oyuncu labirenti okumalı, dönüş kararlarını hissetmeli.
+
+## Önerilen hareket karakteri
+
+* İleri hareket: akıcı fakat kontrollü.
+* Geri hareket: ileri harekete göre daha yavaş.
+* Sağ/sol dönüş: yumuşak, ancak çok hızlı olmayan kamera dönüşü.
+* Koşma: yalnızca bazı bölümlerde veya özel tehdit durumlarında açılabilir.
+* Ani 180 derece dönüş: özel bir dokunma hareketiyle yapılabilir, fakat standart kontrol olmamalı.
+
+## Mobil Kontrol Düzeni
+
+```text
+┌────────────────────────────────────┐
+│                                    │
+│                        [Mini Map]  │
+│                                    │
+│            OYUN GÖRÜNTÜSÜ          │
+│                                    │
+│                                    │
+│   ┌─────────┐          ┌─────────┐ │
+│   │   ▲     │          │  ↺  ↻   │ │
+│   │   ▼     │          │ ETKİLEŞ │ │
+│   └─────────┘          └─────────┘ │
+└────────────────────────────────────┘
+```
+
+### Sol kontrol alanı
+
+* Yukarı basılı tut: ileri yürü.
+* Aşağı basılı tut: geri yürü.
+
+### Sağ kontrol alanı
+
+* Sola sürükle veya sol dönüş butonu: sola bak.
+* Sağa sürükle veya sağ dönüş butonu: sağa bak.
+* Ortadaki küçük buton: etkileşim.
+
+Bu kontrol yapısında oyuncunun yanlışlıkla yan kayması mümkün olmaz.
+
+---
+
+# 4. Duvar Görünümü
+
+Duvarların gerçekçi görünmesi gerekmiyor. Hatta oyunun ayırt edici kimliği için soyut ve sade olmaları daha doğru olur.
+
+## Başlangıç seviyelerinde duvarlar
+
+* Tamamen görünür.
+* Tek renklidir.
+* Koridorların sınırını açık şekilde gösterir.
+* Uzaklaştıkça daha soluk veya daha koyu görünür.
+* Yakın mesafede ekranı güçlü biçimde doldurur.
+
+## Örnek başlangıç stili
+
+| Unsur          | Görünüm                               |
+| -------------- | ------------------------------------- |
+| Zemin          | Açık gri düz yüzey                    |
+| Tavan / boşluk | Beyaz veya çok açık gri               |
+| Duvarlar       | Mat siyah ya da koyu gri bloklar      |
+| Kapılar        | İnce renkli ışık şeritli engeller     |
+| Çıkış          | Uzakta hafif parlayan dikey açıklık   |
+| Mini map izi   | Beyaz zemin üzerinde siyah kısa çizgi |
+
+## Duvarların 3D hissi nasıl verilecek?
+
+Gerçek 3D yapılmadan şu görüntü hileleri kullanılabilir:
+
+* yakın duvarlar ekranda daha yüksek ve daha geniş görünür,
+* uzak duvarlar daralır,
+* koridor sonlarında perspektif küçülmesi olur,
+* sağ ve sol duvarlarda ton farkı kullanılır,
+* dönüşlerde duvar kenarları kademeli ortaya çıkar,
+* zemin üzerinde çok hafif perspektif çizgileri bulunur,
+* kapılar uzaklığa göre ölçeklenir.
+
+Bu şekilde oyuncu teknik olarak 2D bir haritada dolaşır; ama algısal olarak dar bir 3D labirentin içinde hisseder.
+
+---
+
+# 5. Mini Map’in Kesin Tanımı
+
+Mini map, oyunun çok önemli fakat sınırlı bilgi veren navigasyon aracıdır.
+
+## Mini map sağ üstte bulunur
+
+Görüntü:
+
+```text
+┌────────────┐
+│            │
+│      ·     │
+│    ···     │
+│    · ▲     │
+│            │
+└────────────┘
+```
+
+## Mini map üzerinde görünenler
+
+| Unsur                   |                     Görünürlük |
+| ----------------------- | -----------------------------: |
+| Oyuncunun mevcut konumu |                        Görünür |
+| Oyuncunun baktığı yön   |                        Görünür |
+| Son yürüdüğü rota       | Kısa kuyruk izi olarak görünür |
+| Duvarlar                |                       Görünmez |
+| Koridor sınırları       |                       Görünmez |
+| Kapılar                 |                       Görünmez |
+| Engeller                |                       Görünmez |
+| Çıkış                   |              Normalde görünmez |
+| Tehlikeler              |              Normalde görünmez |
+
+## Kuyruk İzinin Mantığı
+
+Oyuncu ilerledikçe mini map üzerindeki izi oluşur. Ancak bu iz tam bir harita üretmez.
+
+### Başlangıç seviyelerinde
+
+* Son 12-15 saniyelik yol görünür.
+* İz net ve kesintisizdir.
+* Oyuncu dönüşlerini rahatlıkla okuyabilir.
+
+### Orta seviyelerde
+
+* Son 8-10 saniyelik yol görünür.
+* Bazı alanlarda iz daha hızlı silinir.
+* Labirentte döngü yapıldığında oyuncu bunu kısa süreli fark edebilir.
+
+### İleri seviyelerde
+
+* Son 4-6 saniyelik yol görünür.
+* İz bazı tehlike alanlarında kesilebilir.
+* Görünmez duvar seviyelerinde bu iz temel navigasyon aracı haline gelir.
+
+---
+
+# 6. Oyunun Doğru İlerleme Mantığı
+
+Senin önerdiğin en güçlü fikir şu:
+
+> Oyun başlangıçta oyuncuya duvarları göstererek sistemi öğretir. Seviye yükseldikçe duvar görünürlüğünü azaltır ve sonunda oyuncuyu daha fazla mini map izi, hafıza ve çevresel işaretlerle yön bulmaya zorlar.
+
+Bu, zorluk artışını yalnızca daha karmaşık labirentlerle değil, **algılanabilir bilginin azalmasıyla** sağlar.
+
+---
+
+# 7. Tam Seviye İlerleme Sistemi
+
+## EVRE 1 — Görünen Labirent
+
+### Bölümler: 1-8
+
+## Oyuncu Deneyimi
+
+Oyuncu standart sahte-3D koridorlarda ilerler. Tüm duvarlar görünürdür. Mini map üzerinde yalnızca kısa yol izi bulunur.
+
+## Görsel Yapı
+
+* Açık arka plan.
+* Koyu tek renk duvarlar.
+* Temiz ve sakin koridorlar.
+* Basit kapılar ve kavşaklar.
+
+## Mekanikler
+
+* İleri/geri yürüme.
+* Sağa/sola dönme.
+* Mini map kısa kuyruk izi.
+* Basit çıkış bulma.
+* Sabit kapılar.
+* İlk yön değiştirme düğmeleri.
+
+## Amaç
+
+Oyuncu şu temel prensibi öğrenir:
+
+> Ana ekranda yakını görebilirsin; genel yolunu ise yalnızca kendi hareketinden çıkarırsın.
+
+---
+
+## EVRE 2 — Mekanik Labirent
+
+### Bölümler: 9-16
+
+## Oyuncu Deneyimi
+
+Duvarlar hâlâ tamamen görünürdür. Ancak labirent artık sabit değildir.
+
+## Yeni Unsurlar
+
+* Açılıp kapanan kapılar.
+* Renk kontrollü engeller.
+* Dönen duvar parçaları.
+* Tek yönlü geçitler.
+* Hareketli blok engeller.
+
+## Örnek Bulmaca
+
+Oyuncu mavi bir düğmeye basar:
+
+* karşıdaki mavi duvar kaybolur,
+* daha önce açık olan turuncu geçit kapanır.
+
+Mini map duvarları göstermediği için oyuncu yalnızca geçtiği son rotayı ve gördüğü çevreyi kullanarak karar verir.
+
+## Amaç
+
+Oyuncuya şu his verilir:
+
+> Gördüğün dünya güvenilir; fakat sabit değil.
+
+---
+
+## EVRE 3 — Görüş Bozulması
+
+### Bölümler: 17-24
+
+## Oyuncu Deneyimi
+
+Duvarlar hâlâ vardır, ancak bazı alanlarda net görünmez.
+
+## Yeni Duvar Türleri
+
+### Soluk Duvar
+
+* Uzakta görünmez.
+* Oyuncu yaklaştıkça siluet olarak belirir.
+
+### Yanıp Sönen Duvar
+
+* Belirli ritimlerle görünür ve kaybolur.
+* Fiziksel olarak her zaman vardır.
+
+### Sis Duvarı
+
+* Oyuncu koridorun sonunu net göremez.
+* Duvar ancak yakına gelince algılanır.
+
+## Mini Map Değişimi
+
+* Kuyruk izi biraz kısalır.
+* Bazı bölgelere girince iz soluklaşır.
+* Oyuncunun geçmiş hareketlerini takip etmesi zorlaşır.
+
+## Amaç
+
+Oyuncu görünür duvarlara mutlak biçimde güvenememeye başlar.
+
+> Önündeki yapı var, fakat onu geç fark ediyorsun.
+
+---
+
+## EVRE 4 — Yarı Görünmez Labirent
+
+### Bölümler: 25-32
+
+## Oyuncu Deneyimi
+
+Bazı koridorlarda duvarların yalnızca bir kısmı görünür.
+
+## Görsel Kural
+
+Duvarlar şu şekillerde algılanabilir:
+
+* yalnızca alt kenarı görünür,
+* yalnızca oyuncuya çok yaklaştığında belirir,
+* üzerine ışık vurduğunda kısa süre görünür,
+* oyuncu duvara çarptığında dalga şeklinde ortaya çıkar.
+
+## Yeni Oyuncu Aracı: Tarama Darbesi
+
+Oyuncu sınırlı kullanım hakkı olan bir görüş darbesi gönderebilir.
+
+Tarama darbesi:
+
+* yakınındaki duvarları 1-2 saniyeliğine tek renk siluet olarak gösterir,
+* mini map üzerinde duvar çizmez,
+* yanlış kullanıldığında oyuncuyu rehbersiz bırakabilir.
+
+## Amaç
+
+Oyun, eski görünmez duvar/izle yön bulma mantığına kontrollü biçimde yaklaşır.
+
+---
+
+## EVRE 5 — Kör Labirent
+
+### Bölümler: 33-40
+
+## Oyuncu Deneyimi
+
+Artık bazı tam bölümlerde duvarlar görünmezdir.
+
+Ancak bu durum oyunun başındaki gibi rastgele veya açıklamasız değildir. Oyuncu bu seviyeye kadar:
+
+* hareket kontrolünü öğrenmiştir,
+* mini map kuyruğunu kullanmayı öğrenmiştir,
+* koridor mantığını kavramıştır,
+* görünürlüğü azalan duvarlara alışmıştır,
+* tarama aracını kullanmayı öğrenmiştir.
+
+## Görünmez Duvar Etkileşimi
+
+Oyuncu görünmez duvara yaklaştığında:
+
+* çok hafif ses değişimi olur,
+* yaklaşma mesafesine göre telefon kısa titreşim verir,
+* çarpınca duvarın yüzeyi 0.5 saniyeliğine düz renk olarak görünür,
+* mini map üzerinde yalnızca oyuncunun o yöne gidip geri döndüğü iz anlaşılır.
+
+## Amaç
+
+Oyuncu artık sadece gördükleriyle değil:
+
+* kısa hareket iziyle,
+* sesle,
+* titreşimle,
+* hafızayla,
+* kontrollü taramayla
+
+ilerler.
+
+---
+
+## EVRE 6 — Usta Labirent / Final Katmanı
+
+### Bölümler: 41-48
+
+## Oyuncu Deneyimi
+
+Tüm önceki sistemler birleşir:
+
+* bazı duvarlar tamamen görünür,
+* bazıları yaklaşınca görünür,
+* bazıları hareketlidir,
+* bazıları görünmezdir,
+* renk kapıları vardır,
+* mini map izi kısadır,
+* tarama kullanımı sınırlıdır.
+
+## Final Zorluğu
+
+Oyuncu bir labirentten yalnızca çıkmaz; labirentin durumunu değiştirerek çıkış yolunu kendisi oluşturur.
+
+Örneğin:
+
+1. Görünür koridordan enerji düğümüne ulaşır.
+2. Düğmeye basınca başka bir koridorun duvarları görünmez hale gelir.
+3. Mini map kuyruğuna ve tarama darbelerine güvenerek gizli alandan ilerler.
+4. Dönen duvar mekanizmasını aktive eder.
+5. Önceden kapalı olan merkez koridor açılır.
+6. Son geçitte hem görünür hem görünmez duvar sistemi birlikte kullanılır.
+
+---
+
+# 8. Duvar Görünürlüğü Seviyeleri
+
+Bunu oyunun zorluk sisteminin temel ölçeği olarak kullanabiliriz.
+
+| Seviye Türü        |                Duvar Görünürlüğü | Oyuncunun Kullandığı Bilgi |
+| ------------------ | -------------------------------: | -------------------------- |
+| Eğitim / Başlangıç |                     %100 görünür | Görüş + kısa mini map izi  |
+| Normal             |  %100 görünür, labirent karmaşık | Görüş + yön hafızası       |
+| Mekanik            | %100 görünür, duvarlar hareketli | Görüş + zamanlama + iz     |
+| Bozulmuş           |                   %60-80 görünür | Yakın görüş + iz + ses     |
+| Yarı Kör           |                   %30-50 görünür | İz + tarama + titreşim     |
+| Kör                |                    %0-20 görünür | İz + ses + tarama + hafıza |
+| Final              |            Bölgeye göre değişken | Tüm öğrenilen sistemler    |
+
+Bu sistem, oyunun başlangıçtan finale doğal biçimde zorlaşmasını sağlar.
+
+---
+
+# 9. Mini Map Gelişim Sistemi
+
+Oyuncunun mini map’i, karakter gelişiminin bir parçası olabilir. Ancak hiçbir zaman gerçek duvarları çizmemelidir.
+
+## Başlangıç Mini Map’i
+
+* Oyuncu oku.
+* 12 saniyelik rota kuyruğu.
+
+## Açılabilir Yardımlar
+
+| Geliştirme       | Etki                                                              |
+| ---------------- | ----------------------------------------------------------------- |
+| Uzun Hafıza      | Kuyruk izi daha uzun süre kalır                                   |
+| Çift Ton İz      | Gidiş ve geri dönüş rotaları farklı parlaklıkta görünür           |
+| Kavşak İşareti   | Oyuncunun geçtiği son kavşakta kısa süreli nokta kalır            |
+| Darbe Kaydı      | Tarama kullanılan yer mini map üzerinde kısa titreşim izi bırakır |
+| Çıkış Yankısı    | Çıkış yakınındayken mini map oku hafifçe parlar                   |
+| Tehlike Paraziti | Hareketli engel yakındaysa izde kısa bozulma görülür              |
+
+## Kesin Sınır
+
+Mini map hiçbir geliştirme ile:
+
+* duvarları,
+* tam labirent planını,
+* bütün kapıları,
+* kalıcı açık haritayı
+
+göstermemeli.
+
+Çünkü bu yapılırsa oyunun temel özelliği kaybolur.
+
+---
+
+# 10. Duvar ve Engel Tasarımları
+
+## Sabit Blok Duvar
+
+İlk seviyelerde kullanılan temel duvar.
+
+Görsel:
+
+* tek renk,
+* yüksek ve düz yüzey,
+* yakınken geniş, uzakken dar görünür.
+
+---
+
+## Kapı Duvarı
+
+Belirli bir mekanizma ile açılır.
+
+Görsel:
+
+* standart duvardan farklı bir renk şeridi,
+* açılırken yukarı çıkmak yerine yana doğru kayabilir,
+* raycast görünümünde temiz ve okunabilir olur.
+
+---
+
+## Kayar Duvar
+
+Koridorun yönünü değiştirir.
+
+Görsel:
+
+* ağır geometrik blok,
+* hareket öncesi zeminde veya duvar yüzeyinde kısa uyarı ışığı.
+
+---
+
+## Soluk Duvar
+
+Oyuncuya yaklaşana kadar görünürlüğü düşüktür.
+
+Görsel:
+
+* uzakta zemine karışır,
+* yakınlaştıkça kontrast kazanır.
+
+---
+
+## Görünmez Duvar
+
+İleri seviyelerin ana zorluk unsuru.
+
+Görsel:
+
+* normalde görünmez,
+* çarpışma veya tarama sonrası çok kısa süre tek renk yüzey olarak parlar.
+
+---
+
+## Sahte Açıklık
+
+Oyuncu koridor açık sanır, fakat yaklaştığında duvar belirir.
+
+Kullanım:
+
+* sınırlı sayıda,
+* özellikle geç oyun bölümlerinde,
+* haksız hissettirmemek için ses veya zemin işaretiyle önceden sezdirilebilir.
+
+---
+
+# 11. Bölüm Tasarımında Kritik Kural
+
+Görünmez duvarlar rastgele zorluk olarak kullanılmamalı.
+
+Her seviyede oyuncuya önceden öğrenebileceği bir kural verilmelidir.
+
+## Doğru Tasarım Örneği
+
+* Bölüm başında duvarlar görünür.
+* Oyuncu mavi alanlarda duvarların kaybolduğunu fark eder.
+* Sonraki odada mavi zeminli karmaşık bir labirent vardır.
+* Oyuncu artık o bölgeye girdiğinde duvarların görünmeyeceğini bilir.
+
+Bu adil bir zorluktur.
+
+## Yanlış Tasarım Örneği
+
+* Oyuncu normal koridorda yürürken sebepsiz yere görünmez duvara çarpar.
+* Her alan farklı rastgele davranır.
+* Oyuncu başarısızlığının nedenini anlayamaz.
+
+Bu, atmosfer yaratmaz; yalnızca sinir bozucu olur.
+
+---
+
+# 12. Yenilenmiş Oyun Konsepti
+
+## Çalışma Adı: **IZ: Labirentin İçinde**
+
+Oyuncu, sahte-3D perspektifle sunulan soyut bir labirentin koridorlarında ilerler. Labirent teknik olarak 2D düzlem üzerinde çalışır; ancak oyuncu duvarları karşıdan ve yanlardan, yüksekliği ve genişliğiyle birlikte görür. Kontrol sistemi yalnızca ileri, geri ve sağa-sola dönüş üzerine kuruludur; yan kayma yoktur.
+
+Sağ üstte bulunan mini map, labirentin duvarlarını veya planını göstermez. Yalnızca oyuncunun mevcut yönünü ve kısa süre önce yürüdüğü rotayı bir kuyruk izi halinde gösterir.
+
+Oyunun ilk seviyelerinde bütün duvarlar görünürdür. Oyuncu hareketi, dönüşleri, mini map kuyruğunu ve mekanik engelleri öğrenir. İlerleyen seviyelerde duvarlar solmaya, yanıp sönmeye, hareket etmeye ve belirli bölgelerde tamamen görünmez hale gelmeye başlar. Böylece oyun doğal biçimde, görülen bir labirentte gezinmekten; iz, ses, titreşim ve hafızayla yön bulunan ileri seviye labirentlere dönüşür.
+
+## Oyunun Ana Cümlesi
+
+> Başlangıçta yolu görürsün ama haritayı bilmezsin.
+> Finalde haritayı hissedersin ama duvarları göremezsin.
+
+Bu, senin tarif ettiğin oyun yapısı için çok sağlam bir ana tasarım omurgasıdır.

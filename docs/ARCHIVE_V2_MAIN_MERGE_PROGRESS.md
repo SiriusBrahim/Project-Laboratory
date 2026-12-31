@@ -16,11 +16,11 @@
 - [x] Celebrity Score / Public Pulse
 - [x] Cinethos (CineTrack)
 - [x] Dilekçe Stüdyosu AI
-- [ ] Element Savaş Oyunu
-- [ ] İlham Uygulaması
-- [ ] İZ Game
-- [ ] Kelime Labirenti
-- [ ] Kitap Parçaları Arşivi
+- [x] Element Savaş Oyunu
+- [x] İlham Uygulaması
+- [x] İZ Game
+- [x] Kelime Labirenti
+- [x] Kitap Parçaları Arşivi
 - [ ] Kromatik Sudoku
 - [ ] Kur’an Çeviri Uygulaması
 - [ ] Dört İşlem Bulmaca Oyunu
