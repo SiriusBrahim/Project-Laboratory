@@ -77,7 +77,7 @@ jobs:
           done < <(git ls-tree -r --name-only "$legacy_ref" -- raporlar/gemini/taslak raporlar/gemini/state)
           while IFS= read -r current_path; do
             case "$current_path" in
-              raporlar/projeler/*/gemini/*) ;;
+              raporlar/projeler/*/gemini/rapor.md|raporlar/projeler/*/gemini/state.json) ;;
               *) continue ;;
             esac
             mkdir -p "$(dirname "$current_path")"
