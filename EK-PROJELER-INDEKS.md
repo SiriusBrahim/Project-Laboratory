@@ -32,3 +32,12 @@ Aşağıdaki sabitlenmiş sohbetler `Project-Laboratory` deposunda halihazırda 
 - [Kötü Karakter Tasarımı](eserler/taslak/kotu-karakter-tasarimi/README.md) — Tek sohbetlik özgün kötü karakter tasarımı fikri; evren ve tür henüz belirlenmemiştir.
 - [Men Rabbüke](eserler/taslak/men-rabbuke/README.md) — Siyah ekran, tekrarlanan “Men Rabbüke?” sorusu ve ses tasarımı üzerinden kurulan kısa film.
 - [Sarı Romanı](eserler/aktif/sari-romani/README.md) — Roman yazımı, editoryal çalışma ve yayınlama araştırması.
+
+
+## archive_v2 ile eklenen yazılı eserler (11. tur)
+- [Şeytanın Gözyaşları](eserler/taslak/seytanin-gozyaslari/README.md) — “Şeytan bana sarılıp ağladı...” açılış fikrinden geliştirilecek, türü ve olay örgüsü henüz kesinleşmemiş hikâye.
+- [Sirius Atlantis / Sirius Antika](eserler/taslak/sirius-atlantis-antika/README.md) — Bağlantılı fakat ayrı roman adları/sürümleri etrafında geliştirilen kurgu; bilimsel sohbetler yalnızca referans niteliğinde.
+- [Son Kitap](eserler/taslak/son-kitap/README.md) — 2087 yılında kitapların yasaklandığı distopik dünyada Mira'nın gizli kitap arşivini keşfetmesini anlatan kısa öykü.
+- [Son Mesaj](eserler/taslak/son-mesaj/README.md) — Gelecekteki kendisinden mesaj alan kişi üzerine psikolojik gerilim/bilimkurgu kısa öykü veya roman taslağı.
+
+Mevcut [Şeytanın Laneti](../projeler/taslak/seytanin-laneti/README.md) kaydı korunmuş, 11. tur kaynakları `archive_v2/` altına alınmıştır. Bu eser ile Şeytanın Gözyaşları ayrı tutulmuştur.
