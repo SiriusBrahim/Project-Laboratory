@@ -38,4 +38,4 @@ Kaynak fikri kısa film veya uzun metraj senaryo yapısına dönüştürmeden ö
 
 ## archive_v2 tarihsel kaynakları
 
-Bu klasördeki `archive_v2/` dizini, aynı başlıkla arşivlenen 2025 tarihli kaynak sohbet ve proje belgelerini korur. Mevcut ana proje kaydı ve özgün kapsamı korunmuştur. 2026 tarihli **Şeytanın Gözyaşları** ayrı bir eserdir; bu klasörle birleştirilmemiştir.
+2025 tarihli kaynak sohbet ve proje belgeleri [`sources/`](./sources/) altında; tarihsel kaynak indeksi [`sources/ARCHIVE_README.md`](./sources/ARCHIVE_README.md) dosyasında korunur. Mevcut ana proje kaydı ve özgün kapsamı korunmuştur. 2026 tarihli **Şeytanın Gözyaşları** ayrı bir eserdir; bu klasörle birleştirilmemiştir.

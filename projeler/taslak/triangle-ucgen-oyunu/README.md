@@ -15,4 +15,4 @@
 
 ## Archive v2 — Erken üçgen koordinat fikri
 
-[archive_v2/README.md](./archive_v2/README.md) altında 08.11.2026 tarihli tek sohbetin eşkenar üçgende kenara paralel iç çizgi koordinatları fikri korunur. Bu, ana taslaktaki tetrahedron/piramit açınımı ve 9×9 üçgen hücre geometrisiyle aynı tamamlanmış mekanik olarak kabul edilmemiştir. İki geometri fikri ayrı tutulmalı; birleştirme ancak kaynaklar ve hücre topolojisi ayrıntılı denetlendikten sonra yapılmalıdır.
+[`sources/ARCHIVE_README.md`](./sources/ARCHIVE_README.md) ve aynı `sources/` klasöründeki kaynak dosyalarında 08.11.2026 tarihli tek sohbetin eşkenar üçgende kenara paralel iç çizgi koordinatları fikri korunur. Bu, ana taslaktaki tetrahedron/piramit açınımı ve 9×9 üçgen hücre geometrisiyle aynı tamamlanmış mekanik olarak kabul edilmemiştir. İki geometri fikri ayrı tutulmalı; birleştirme ancak kaynaklar ve hücre topolojisi ayrıntılı denetlendikten sonra yapılmalıdır.
