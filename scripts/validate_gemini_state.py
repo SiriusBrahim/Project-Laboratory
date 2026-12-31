@@ -42,11 +42,22 @@ def check_state(label, data):
     return errors, warnings
 
 def check_run(label, data):
-    errors = []
+    errors, warnings = [], []
     if not isinstance(data, dict):
-        return [label + ": run.json must contain an object"]
+        return [label + ": run.json must contain an object"], warnings
     status = str(data.get("status", "")).strip().lower()
+    has_count, has_model = "api_requests" in data, "model_id" in data
     count = data.get("api_requests")
+    # Historical workflow artifacts predate the single-request record contract.
+    # Preserve them as auditable legacy evidence; never invent retroactive metrics.
+    if not has_count and not has_model:
+        if status == "success" or status in SKIPS:
+            warnings.append(label + ": legacy run artifact has no api_requests/model_id metrics")
+            return errors, warnings
+        errors.append(label + ": failed/unknown legacy run status=" + (status or "missing"))
+        return errors, warnings
+    if has_count != has_model:
+        errors.append(label + ": api_requests and model_id must be present together")
     if data.get("model_id") != MODEL:
         errors.append(label + ": run model_id missing or unexpected")
     if isinstance(count, bool) or not isinstance(count, int) or count not in (0, 1):
@@ -68,7 +79,7 @@ def check_run(label, data):
     wf = data.get("workflow_status")
     if wf and wf not in {"success", "no_change"}:
         errors.append(label + ": workflow_status=" + repr(wf))
-    return errors
+    return errors, warnings
 
 def scan_states(root):
     total, errors, warnings, found = 0, [], [], False
@@ -91,7 +102,7 @@ def scan_states(root):
     return total, errors, warnings
 
 def scan_artifacts(root):
-    total, errors = 0, []
+    total, errors, warnings = 0, [], []
     for name in ("project", "writing"):
         folder = root / name
         files = sorted(folder.rglob("run.json")) if folder.is_dir() else []
@@ -104,8 +115,10 @@ def scan_artifacts(root):
             errors.append(name + ": unreadable run.json (" + type(exc).__name__ + ")")
             continue
         total += 1
-        errors.extend(check_run(name, record))
-    return total, errors
+        item_errors, item_warnings = check_run(name, record)
+        errors.extend(item_errors)
+        warnings.extend(item_warnings)
+    return total, errors, warnings
 
 def main():
     parser=argparse.ArgumentParser()
@@ -119,8 +132,9 @@ def main():
     count, errors, warnings=scan_states(args.root.resolve())
     artifact_count=0
     if args.artifacts_root:
-        artifact_count, artifact_errors=scan_artifacts(args.artifacts_root.resolve())
+        artifact_count, artifact_errors, artifact_warnings=scan_artifacts(args.artifacts_root.resolve())
         errors.extend(artifact_errors)
+        warnings.extend(artifact_warnings)
     print("Gemini state JSON checked:",count,"; run artifacts checked:",artifact_count)
     for item in warnings: print("WARNING:",item)
     for item in errors: print("ERROR:",item,file=sys.stderr)
@@ -149,12 +163,16 @@ class Tests(unittest.TestCase):
         self.assertTrue(check_state("x", {"last_status":"success","api_requests":1})[0])
         self.assertTrue(check_state("x", {"last_status":"success","api_requests":True,"model_id":MODEL})[0])
     def test_skip_requires_zero_and_reason(self):
-        self.assertEqual(check_run("x", {"status":"no_change","api_requests":0,"model_id":MODEL,"skipped_reason":"none"}), [])
-        self.assertTrue(check_run("x", {"status":"skipped","api_requests":0,"model_id":MODEL}))
+        self.assertEqual(check_run("x", {"status":"no_change","api_requests":0,"model_id":MODEL,"skipped_reason":"none"})[0], [])
+        self.assertTrue(check_run("x", {"status":"skipped","api_requests":0,"model_id":MODEL})[0])
     def test_run_success_schema_and_context(self):
         record={"status":"success","api_requests":1,"model_id":MODEL,"context_truncated":False,"output_mode":"responseSchema"}
-        self.assertEqual(check_run("x", record), [])
-        self.assertTrue(check_run("x", {"status":"success","api_requests":1,"model_id":MODEL}))
+        self.assertEqual(check_run("x", record)[0], [])
+        self.assertTrue(check_run("x", {"status":"success","api_requests":1,"model_id":MODEL})[0])
+    def test_legacy_run_artifacts_warn_without_failing(self):
+        errors, warnings = check_run("old-run", {"status":"success","project_slug":"old-project"})
+        self.assertEqual(errors, [])
+        self.assertTrue(warnings)
     def test_state_tree_corruption_and_empty_fail(self):
         with tempfile.TemporaryDirectory() as tmp:
             d=Path(tmp)/STATE_DIRS[0]; d.mkdir(parents=True); (d/"x.json").write_text("{")
@@ -168,7 +186,7 @@ class Tests(unittest.TestCase):
                 d=Path(tmp)/name; d.mkdir()
                 record={"status":"success","api_requests":1,"model_id":MODEL,"context_truncated":False,"output_mode":"responseSchema"}
                 (d/"run.json").write_text(json.dumps(record))
-            self.assertEqual(scan_artifacts(Path(tmp)), (2, []))
+            self.assertEqual(scan_artifacts(Path(tmp)), (2, [], []))
 
 if __name__=="__main__":
     raise SystemExit(main())
