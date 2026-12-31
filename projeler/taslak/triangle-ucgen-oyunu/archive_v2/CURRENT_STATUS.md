@@ -1,0 +1,3 @@
+# Triangle / Üçgen Oyunu — Mevcut Durum
+
+Tek sohbetlik geometri taslağı. Verilen kenar uçları A=(0,0) ve B=(144.5,250.3) px; kenar uzunluğu yaklaşık 289.016 px ve yönü yaklaşık 60°'dir. Kullanıcı 32 birimlik iç paralel çizgi aralığı istemiştir. Önceki yanıtta verilen (18.48,32) ve (126.02,218.3) noktaları orijinal AB doğrusu üzerinde kaldığından 32 px dik uzaklıklı yeni paralel çizgi değildir. Eşkenar üçgenin üçüncü köşesinin hangi tarafta olduğu kaynakta verilmediği için iç normal yönü kesinleşmemiştir. İki olası yön için doğru kesişim koordinatları sentez belgesinde gösterilmiştir. Kod/build/test yok veya doğrulanmadı.

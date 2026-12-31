@@ -43,3 +43,7 @@ Soru metinleri, görseller ve sınav materyalleri için kaynak/lisans bilgisi sa
 2. Soru tipleri ve cevap doğrulama sözleşmesini tanımla.
 3. Room şemasını ve offline davranışı belirle.
 4. Sentetik soru fixture'larıyla puanlama ve istatistik testlerini kur.
+
+## Archive v2 kaynak kaydı — Testmatik
+
+[archive_v2/README.md](./archive_v2/README.md) altında 24.05.2026 tarihli altı mesajlık Testmatik sohbeti bulunur. Bu kaynak, ana proje taslağındaki genel soru bankası fikrine ilişkili dar bir kullanıcı gereksinimi sağlar. `Soru-sınav.txt` asistan tarafından üretilmiş örnek plandır; kullanıcı onaylı gereksinim değildir ve atıf yapılan ekran görüntüsü dışa aktarımda yoktur.
