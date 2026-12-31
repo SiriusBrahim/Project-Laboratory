@@ -33,3 +33,7 @@ Kaynak kodu bu proje klasörüne aktarılmadığı için kurulum komutu ve test 
 2. İndirme/metadata akışını ayrı modüllere böl.
 3. Telif ve platform politikası kontrolünü README'de açık tut.
 4. Dry-run modu, checksum ve idempotency testleri ekle.
+
+## İlişkili tarihsel kaynak — Spotify Playlist Scraper
+
+İki Gemini sohbetindeki “Spotify çalma listesini tarayıp verilerini çıkaracak bookmarks uygulaması” fikri [archive_v2/README.md](./archive_v2/README.md) altında tutulur. Bu tarihsel fikir, mevcut Spotify & yt-dlp medya arşivleme pipeline'ıyla ilişkilidir; aynı ürün, aynı kod tabanı veya tamamlanmış scraper oldukları doğrulanmamıştır. İki kapsam otomatik olarak birleştirilmemiştir.

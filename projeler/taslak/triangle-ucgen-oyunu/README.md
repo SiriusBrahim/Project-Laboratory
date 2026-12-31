@@ -12,3 +12,7 @@
 ## Görsel ve Üretim Standardı
 - **Canva Prototipleme:** 9 katmanlı ana üçgen yüzlerde taban-yükseklik oranının senkronize edilmesi (15 birim yükseklik standardı).
 - **Python (`matplotlib`) Çizim Hiyerarşisi:** Oynanabilirliği ve görsel ayrımı korumak için ana yüz/mini piramit sınırlarında kalın, iç üçgen hücre çizgilerinde ince çizgi ağırlığı kullanan otomatik şablon üretimi.
+
+## Archive v2 — Erken üçgen koordinat fikri
+
+[archive_v2/README.md](./archive_v2/README.md) altında 08.11.2026 tarihli tek sohbetin eşkenar üçgende kenara paralel iç çizgi koordinatları fikri korunur. Bu, ana taslaktaki tetrahedron/piramit açınımı ve 9×9 üçgen hücre geometrisiyle aynı tamamlanmış mekanik olarak kabul edilmemiştir. İki geometri fikri ayrı tutulmalı; birleştirme ancak kaynaklar ve hücre topolojisi ayrıntılı denetlendikten sonra yapılmalıdır.

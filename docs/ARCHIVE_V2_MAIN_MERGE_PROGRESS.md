@@ -31,11 +31,11 @@
 - [x] PixelFang: Snake Maze
 - [x] Second Brain AI
 - [x] Sirius AI Haber
-- [ ] Sirius Enterprise Nexus
-- [ ] Spotify Playlist Scraper
-- [ ] Telefon Karşılaştırma
-- [ ] Testmatik
-- [ ] Triangle / Üçgen Oyunu
+- [x] Sirius Enterprise Nexus
+- [x] Spotify Playlist Scraper
+- [x] Telefon Karşılaştırma
+- [x] Testmatik
+- [x] Triangle / Üçgen Oyunu
 - [ ] Vortex Drift: 313
 - [ ] Etkileşimli Film Afişi Duvarı
 - [ ] Yatırım Araştırma ve Algoritmik Ticaret Sistemi
