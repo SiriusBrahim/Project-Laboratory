@@ -8,7 +8,7 @@
 ## Kaynak dosyaları
 
 - Gemini: `2026-02-23_geminin-aslinda-dunya.md`.
-- ChatGPT: `chatgpt_2026-03-02_dunyann-sonu-roman.md`.
+- ChatGPT: `chatgpt_2026-03-02_dunyan-n-sonu-roman.md`.
 
 ## Güncel proje bağlantısı
 
