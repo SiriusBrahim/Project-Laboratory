@@ -13,3 +13,8 @@
 - **Önerme:** Kusursuz ve matematiksel bir düzenle işleyen bir Pazar sabahı rutiniyle açılan anlatı, zaman ve gerçeklikteki küçük kırılmalarla birlikte karakterin kendi zihninde kurduğu bir **yankı odası / savunma illüzyonuna** dönüşür.
 - **Altın Saat ve Kırılma:** Zihinsel perde "Altın Saat" eşiğinde yırtılır ve Kerem'in gerçekte bir deprem enkazının altında sıkışmış olduğu fiziksel gerçekliğiyle yüzleşilir.
 - **Semboller:** `04:17` zaman çapası, duvar saatinin metronomik tik takları, renklerin akması ve duyusal izolasyon.
+
+
+## archive_v2 tarihsel kaynakları
+
+Önceki editoryal çalışma, sohbet sentezleri ve ek kaynak belgeleri `archive_v2/` altında korunur. Bu arşiv, mevcut **Yankı Odası: Altın Saat** aktif yazım taslağının ve Google Drive taslak bağlantılarının yerine geçmez.
