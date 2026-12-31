@@ -173,6 +173,16 @@ class Tests(unittest.TestCase):
         errors, warnings = check_run("old-run", {"status":"success","project_slug":"old-project"})
         self.assertEqual(errors, [])
         self.assertTrue(warnings)
+    def test_legacy_run_artifact_scan_warns_without_failing(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for name in ("project", "writing"):
+                d = Path(tmp) / name
+                d.mkdir()
+                (d / "run.json").write_text(json.dumps({"status":"success","created_at":"2026-12-29T14:40:29Z"}))
+            count, errors, warnings = scan_artifacts(Path(tmp))
+            self.assertEqual(count, 2)
+            self.assertEqual(errors, [])
+            self.assertEqual(len(warnings), 2)
     def test_state_tree_corruption_and_empty_fail(self):
         with tempfile.TemporaryDirectory() as tmp:
             d=Path(tmp)/STATE_DIRS[0]; d.mkdir(parents=True); (d/"x.json").write_text("{")
