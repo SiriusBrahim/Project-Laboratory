@@ -1,7 +1,7 @@
 # OTOMASYON_REHBERI.md
 
-> Sürüm: 1.0  
-> Güncelleme: 2026-12-13  
+> Sürüm: 1.7  
+> Güncelleme: 2026-12-31  
 > Kapsam: Project-Laboratory içindeki Gemini GitHub Actions ve ChatGPT görev otomasyonları.
 
 ## 1. Amaç ve mimari
@@ -18,15 +18,26 @@ Bir AI'nın diğer AI'yı onaylaması kullanıcı onayı değildir.
 
 | Otomasyon | Platform | Çalışma | Durum / yetki |
 |---|---|---|---|
-| Gemini proje değerlendirmesi | GitHub Actions | Günlük 09.00 Türkiye saati; README değişiminde ek tetikleme | Workflow takvimli; gerçek çalışma ayrıca doğrulanır |
-| Gemini yazarlık değerlendirmesi | GitHub Actions | İki günlük döngü, 21.00 Türkiye saati | Workflow takvimli; gerçek çalışma ayrıca doğrulanır |
-| İki Eseri Yazımda Geliştir | ChatGPT | Hafta içi, 22.00 hedefi | Aktif; sonraki çalışma 2026-12-14 22.00; esnek zamanlama |
-| Gemini Raporunu Denetle ve Güncelle | ChatGPT | Salı ve cuma, 07.00 hedefi | Duraklatılmış; kullanıcı izni olmadan açılmaz |
-| Hazır Projeleri Kodla | ChatGPT | Koşullu görev | Duraklatılmış; kullanıcı izni ve READY koşulları olmadan açılmaz |
+| Gemini proje değerlendirmesi | GitHub Actions | Günlük 09.00 Türkiye saati; README/workflow değişiminde PR tetiklemesi | Aktif workflow; API çağrısı yalnızca uygun yeni proje/değişiklik varsa |
+| Gemini yazarlık değerlendirmesi | GitHub Actions | Günlük 23.30 Türkiye saati scheduler; uygun değişiklik veya tüketilmemiş devir varsa tek eser | Aktif workflow; no-change çalışmasında API çağrısı yapılmaz |
+| Eserleri Yazımda Geliştir | ChatGPT | Hafta içi 22.00 hedefi; esnek zamanlama | Aktif; kaynak keşfi projeler/yazarlik/*/README.md |
+| Gemini Raporunu Denetle ve Güncelle | ChatGPT | Günlük 11.00 hedefi; esnek zamanlama | Aktif; yalnızca uygulama projeleri, derin incelemede tek proje |
+| Hazır Projeleri Kodla | ChatGPT | Günlük 19.00 hedefi; koşullu | Duraklatılmış; kullanıcı onayı + geçerli plan + güncel handoff olmadan kodlama yapmaz |
+| Project-Laboratory Devir Merkezi | ChatGPT | Günlük 08.00 hedefi | Duraklatılmış; salt okunur devir kontrolü için ayrıca etkinleştirme gerekir |
 | Haftalık CineTrack kod denetimi | ChatGPT | Haftalık | Duraklatılmış |
-| Pixelfang geliştirme ve Android test kontrolü | ChatGPT | Haftalık | Duraklatılmış |
+| Pixelfang geliştirme ve Android test kontrolü | ChatGPT | Çarşamba haftalık | Duraklatılmış |
 
 Takvim kaydı, otomasyonun çalıştığını veya çıktı ürettiğini tek başına kanıtlamaz.
+
+
+## 2.1 ChatGPT otomasyonlarının güncel görev sözleşmesi
+
+ChatGPT tarafındaki görevler GitHub Actions workflow'u değildir; ChatGPT zamanlanmış görevleri olarak yönetilir. Görev promptları 2026-12-31 tarihinde mevcut depo yapısı ve sahiplik kurallarıyla uyumlu olacak şekilde güncellenmiştir. Prompt güncellemesi görevlerin etkinlik durumunu veya zamanlamasını değiştirmez.
+
+- **Proje denetimi:** Yalnızca `projeler/uygulamalar/*/README.md` keşfeder. ChatGPT denetimi `raporlar/projeler/<slug>/chatgpt/denetim.md`, ortak hafıza `raporlar/projeler/<slug>/ortak-hafiza/` altındadır. Gemini rapor/state dosyaları salt okunur girdidir.
+- **Yazarlık:** Yalnızca `projeler/yazarlik/*/README.md` keşfeder. `raporlar/yazarlik/envanter.json` yardımcı katalogdur; keşfi sınırlamaz. ChatGPT `raporlar/yazarlik/durum/chatgpt.md` ve eser bazlı `raporlar/yazarlik/eserler/<slug>/chatgpt/denetim.md` alanına yazar. Gemini'nin `durum/gemini.md` ve `gemini/` alanları değiştirilemez.
+- **Kodlama:** `projeler/uygulamalar/` kapsamındadır ve duraklatılmıştır. Yalnızca kullanıcı onaylı, sürümü ve handoff'u eşleşen `onayli-planlar/<slug>.json` kaydıyla etkinleştirilebilir.
+- **Devir Merkezi:** Duraklatılmıştır; eski otomasyonları veya dosya ilerlemelerini kendiliğinden devralmaz, görevleri kapatmaz ve yeni otomasyon oluşturmaz.
 
 ## 3. Çalışma sağlığı durumları
 
@@ -74,9 +85,10 @@ GitHub Actions workflow'ları çalışma özeti ve 90 gün saklanan automation-r
 
 ## 6. PR, branch ve onay kuralları
 
-- Her otomasyon kendi sabit branch/PR alanında çalışır; mevcut açık PR varsa aynı PR devam ettirilir.
-- Gemini PR #2 ve #3 korunur. Bu iyileştirme PR'ı bu PR'ları değiştirmez.
-- PR birleştirme veya kapatma otomasyon yetkisi değildir.
+- Branch veya PR oluşturmak için önceden açık kullanıcı onayı zorunludur; promptta eski bir branch/PR talimatının bulunması tek başına yetki vermez.
+- Önceden yetkilendirilmiş, ChatGPT sahipliğinde açık bir PR varsa yalnızca aynı branch/PR devam ettirilir. Açık PR yoksa GitHub'a yazılmaz; yeni PR/branch için kullanıcı onayı beklenir.
+- 2026-12-31 itibarıyla ChatGPT yazarlık PR #14 ve proje denetim PR #18 birleştirilmiştir; bunların güncel açık devam PR'ı yoktur. PR #51 ayrı bir rapor-düzeni PR'ıdır; ChatGPT görevlerinin otomatik hedefi değildir.
+- Gemini PR'ları ve Gemini sahipli branch'leri ChatGPT tarafından değiştirilmez. PR birleştirme veya kapatma hiçbir otomasyonun yetkisi değildir.
 - PR'daki öneri main'e alınmış karar sayılmaz.
 - Kodlama için planın main'e alınması tek başına yeterli değildir: kullanıcı onayı, kapsam, depo/uygulama konumu, mimari, ilk iş dilimi ve kabul kriterleri açıkça doğrulanmalıdır.
 - CineTrack, Cinethos ve Pixelfang gibi ayrı depolara otomatik erişim/yazma izni verilmez.
@@ -117,7 +129,7 @@ Git SHA depo baz çizgisini; SHA-256 incelenen kaynak içeriğini tanımlar. Bun
 
 Bir görev yalnızca kullanıcı açıkça istediğinde etkinleştirilir. Açmadan önce son çalışma, açık PR farkları, prompt, sahiplik kuralları, bağlantı ve yetkiler kontrol edilir.
 
-Kodlama otomasyonu ayrıca main dalında onayli-planlar/<project-slug>.json kaydı ve açık depo yetkisi gerektirir. Kayıtta project_slug, approval_status=approved, user_approval_ref, approved_at, repository_full_name, target_path, approved_scope, architecture_ref, first_work_item ve acceptance_criteria alanları bulunmalıdır. CineTrack/Pixelfang görevleri de bu belgeyle kendiliğinden etkinleşmez.
+Kodlama otomasyonu duraklatılmıştır. Yeniden etkinleştirilmesi ve her iş için main dalında `onayli-planlar/<project-slug>.json` kaydı gerekir. Kayıtta `project_slug`, `approval_status=approved`, `plan_version`, `source_handoff_id`, `user_approval_ref`, `approved_at`, `repository_full_name`, `target_path`, `approved_scope`, `architecture_ref`, `first_work_item` ve `acceptance_criteria` alanları bulunmalıdır. `source_handoff_id`, ilgili `raporlar/projeler/<slug>/ortak-hafiza/durum.json` içindeki güncel `PROJECT_HANDOFF_ID` ile eşleşmelidir. CineTrack/Pixelfang görevleri de bu belgeyle kendiliğinden etkinleşmez.
 
 ## 10. Maliyet ve kota
 
@@ -137,3 +149,4 @@ Kodlama otomasyonu ayrıca main dalında onayli-planlar/<project-slug>.json kayd
 - 1.4 — 2026-12-31: Tarihî state kayıtları uyarı düzeyinde korunurken, güncel Health Check'in en son gerçek run artifact'inde eksik tek-istek metriğinin doğrulama hatası sayılması netleştirildi.
 - 1.5 — 2026-12-31: Proje incelemesi aktif/taslak/fiziksel/iş fikri köklerine genişletildi; yazarlık akışı eserler aktif/taslak klasörlerini otomatik keşfedecek şekilde belgelendi. Arşiv kopyaları ve müzik denemeleri kapsam dışında tutuldu.
 - 1.6 — 2026-12-31: Proje kaynakları `projeler/uygulamalar/` ve `projeler/yazarlik/` olarak ayrıldı; Gemini otomasyonlarının keşfi yalnızca kendi kaynak köklerinden yapılacak şekilde değiştirildi. Yazarlık envanteri sınıflandırma kaynağı olmaktan çıkarılıp yardımcı katalog olarak korundu.
+- 1.7 — 2026-12-31: ChatGPT görev otomasyonlarının görev kökleri, canonical rapor/hafıza yolları ve güncel zamanlama/etkinlik durumları belgelendi; PR #14/#18 birleşmeleri, yeni branch/PR için ön onay kuralı ve kodlama için plan_version + source_handoff_id kapısı eklendi.
