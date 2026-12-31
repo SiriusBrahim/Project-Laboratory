@@ -249,7 +249,7 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 - **Tür:** 2D / 3D Geometrik Bulmaca Oyunu
 - **Özet:** Kare taban ve 4 üçgen yüzden oluşan açılmış piramit tahtasında renk ve Sudoku mantığını birleştiren oyun.
 - Merkez kare ve dört üçgen yüzden oluşan beş yüzün her biri 9×9 hücre içerir; toplam geometri 405 hücredir. Sudoku ve renk kısıtları ayrıca kararlaştırılacaktır.
-- 1–27 sayı havuzu ve renk kısıt kurallarıyla özgün uzamsal bulmaca mekaniği.
+- Önceki taslaktaki 1–27 sayı havuzu güncel 405 hücreli geometriyle uyumlu değildir; sayı ve renk kısıtları henüz kararlaştırılmamıştır.
 
 #### Kimya / Simya Savaşçısı Oyunu
 - **Tür:** Taktik & Savaş Oyunu
