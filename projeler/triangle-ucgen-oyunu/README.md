@@ -2,7 +2,7 @@
 
 - **Durum:** Taslak / Tasarım & Geometri Prototipi
 - **Kaynak Sohbet:** `proje - triangle üçgen oyunu`
-- **İlişkili Proje:** `projeler/taslak/kromatik-piramit-sudoku/`
+- **İlişkili Proje:** `projeler/kromatik-piramit-sudoku/`
 - **Kategori:** Bulmaca / Geometrik Oyun
 
 ## Oyun ve Geometri Mantığı

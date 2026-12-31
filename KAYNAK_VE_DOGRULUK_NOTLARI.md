@@ -12,9 +12,9 @@ Bu depo, Projeler alanındaki uygulama, oyun, otomasyon, yaratıcı üretim ve y
 
 ## Klasör ve Durum Modeli
 
-- `projeler/aktif/`: Geliştirilmeye başlanmış, çalışan prototipi/kaynak deposu bulunan, tamamlanmış veya aktif yaratıcı üretim olarak kaydedilmiş projeler.
-- `projeler/taslak/`: Ürün fikri, teknik plan, oyun konsepti veya yazım projesi; uygulama/üretim tamamlanmış olarak sunulmaz.
-- `eserler/aktif/` ve `eserler/taslak/`: Yazılı eserlerin ayrı koleksiyonu. Bu kayıtlar yazılım projesi değildir ancak Project-Laboratory kataloğunda kendi README dosyasına sahiptir.
+- `projeler/<slug>/`: Yazılım/ürün projeleri ve yazılı eserler için ortak fiziksel kök. Aktif/taslak durumu proje README'sindeki metaveriden okunur.
+- Yazılı eserler yazılım projelerinden ayrı sınıflandırılır; tek kaynak `raporlar/yazarlik/eser-envanteri.json` manifestidir.
+- `arsiv/kapsam-disi/`: Otomatik proje ve yazarlık keşfine dahil edilmeyen fiziksel proje ve iş fikri kayıtları.
 - Bir proje klasörünün `aktif` altında bulunması, tüm özelliklerinin tamamlandığı anlamına gelmez. README içindeki durum açıklaması ve kanıt seviyesi esas alınmalıdır.
 
 ## Doğruluk Kuralları
@@ -33,9 +33,9 @@ Kromatik Piramit Sudoku için önceki taslakta 1–27 sayı havuzu ve üçgensel
 
 ## 16 Aralık 2026 Kapsam Güncellemesi
 
-- `projeler/aktif/` altında 20 proje klasörü ve bunların her birinde README kaydı bulunur. Bunlardan Gölge Han yazılı eser/yardımcı yazarlık projesidir; diğer aktif kayıtlar uygulama, oyun, sistem veya yaratıcı üretim projeleridir.
-- `projeler/taslak/` altında 22 proje taslağı vardır.
-- `eserler/` altında 4 ayrı yazılı eser README kaydı vardır.
+- `projeler/` altında 68 doğrudan proje klasörü ve her birinde bir `README.md` bulunur.
+- Bu klasörlerin 20'si yazılı eserdir ve merkezi yazarlık manifestinde kayıtlıdır; kalan 48 kayıt yazılım, ürün, oyun veya sistem projeleridir.
+- 4 fiziksel proje ve 3 iş fikri `arsiv/kapsam-disi/` altında korunur.
 - Sirius AI Haber radyo özelliği ana projeden ayrı bir alt proje spesifikasyonuyla kaydedilmiştir.
 - AR görev/yerel keşif, soru-sınav, aritmetik kutu bulmacası ve Android icon pack gibi önceki proje sohbetlerinde bulunan ancak envanterde eksik kalan fikirler ayrı taslak klasörlerine eklenmiştir.
 - Spotify/yt-dlp arşivleme, Sıçrayan Kuş, müzik prodüksiyonu ve XMR sistem kurulumu gibi eski envanter kayıtları için de ayrı README dosyaları oluşturulmuştur.

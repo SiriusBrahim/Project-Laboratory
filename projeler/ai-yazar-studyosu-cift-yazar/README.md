@@ -2,7 +2,7 @@
 
 - **Durum:** Aktif / Geliştirme ve Mimari Evrimi
 - **Kaynak Sohbetler:** `proje - ai yazar studio 1`, `proje - ai yazar studio 2`, `proje - AI Yazar Stüdyosu: Çift Yazar Sis...`
-- **İlişkili Proje:** `projeler/aktif/narrative-studio-pro/`
+- **İlişkili Proje:** `projeler/narrative-studio-pro/`
 - **Google Drive Kaynakları:**
   - [LiteraryOS Klasörü](https://drive.google.com/drive/folders/1rmQb0nMjlk1jrdog8mtqaKIC1sFDdkT_)
   - [LITERARY OS SINGULARITY MASTER v13](https://docs.google.com/document/d/1lbbMfKhbKukunEFDvU28bECzmLqiZl10OOif2l_HJ6E/edit?usp=drivesdk&ouid=112994991724438787769)

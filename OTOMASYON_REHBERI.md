@@ -55,9 +55,9 @@ GitHub Actions workflow'ları çalışma özeti ve 90 gün saklanan automation-r
 
 - ChatGPT yalnızca raporlar/yazarlik/chatgpt-durum.md dosyasını ve kendi raporlarını yazar.
 - Gemini yalnızca raporlar/yazarlik/gemini-durum.md, kendi raporlarını ve raporlar/gemini/yazarlik-state/ JSON kayıtlarını yazar.
-- Yazarlık otomasyonu, `eserler/aktif/*/README.md` ve `eserler/taslak/*/README.md` dosyalarını her çalıştırmada otomatik keşfeder; `archive_v2` ve daha derin kaynak klasörlerini yeni eser saymaz.
-- `raporlar/yazarlik/eser-envanteri.json` manifesti, `projeler/` altında tutulan edebî eserleri ve özel başlık/origin metaverisini yönetir. Yeni bir edebî eser `projeler/` içine eklenirse manifestte kaydı gerekir.
-- Manifestteki kayıtlarla otomatik keşfedilen eserler slug üzerinden tekilleştirilir; kaynak README main dalında yoksa atlanır.
+- Yazarlık otomasyonu yalnızca `raporlar/yazarlik/eser-envanteri.json` manifestini okur; proje kökündeki diğer klasörleri yazılı eser olarak varsaymaz.
+- Tüm yazılı eserler fiziksel olarak `projeler/<slug>/` altında tutulur. Yeni bir yazılı eser eklenirse manifestte slug ve README yolu kaydı zorunludur.
+- Manifestteki her README yolu `projeler/<slug>/README.md` biçiminde olmalı ve main dalında bulunmalıdır; eksik kaynak atlanır.
 - Her eser ayrı handoff kimliği kullanır; slug manifestte tanımlanır. Sabit iki eser varsayımı yapılmaz.
 - ChatGPT yeni ve anlamlı Gemini işi olduğunda ilgili handoff sayısını artırır. Değişiklik yoksa artırmaz.
 - Gemini tükettiği handoff kimliğini kendi JSON durumuna last_chatgpt_handoff_id olarak yazar.
@@ -67,7 +67,7 @@ GitHub Actions workflow'ları çalışma özeti ve 90 gün saklanan automation-r
 
 ## 5.1 Proje keşif kapsamı
 
-- Gemini proje değerlendirmesi `config/project-review-kapsam.json` içindeki `project_roots` alanını kullanır: `projeler/aktif`, `projeler/taslak`, `projeler/Fiziksel` ve `projeler/Is_Fikirleri`.
+- Gemini proje değerlendirmesi `config/project-review-kapsam.json` içindeki tek `project_roots` kökü olan `projeler` alanını kullanır. Yalnızca doğrudan `projeler/*/README.md` dosyaları keşfedilir; `arsiv/kapsam-disi/` bu kökün dışındadır.
 - Her kök altında yalnızca doğrudan proje klasörlerindeki `*/README.md` dosyaları keşfedilir. `archive_v2`, `birlesik_kaynaklar` ve diğer iç içe tarihî kaynak kopyaları ayrı proje sayılmaz.
 - Edebî eser envanterinde bulunan slug/path kayıtları proje değerlendirmesinden çıkarılır ve yazarlık akışına bırakılır. Müzik/Suno/şarkı üretim denemeleri merkezi kapsam filtreleriyle dışarıda tutulur.
 - Her çalıştırmada en fazla bir uygun proje seçilir; tüm kapsamın taranması ardışık günlük/manuel çalıştırmalarla gerçekleşir. Yeni klasörler bir sonraki çalıştırmada otomatik keşfedilir.

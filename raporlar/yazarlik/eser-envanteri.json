@@ -3,57 +3,111 @@
   "description": "Merkezi edebî eser envanteri. Yalnızca eser/roman/senaryo projeleri; yazılım ürünleri dahil değildir.",
   "works": [
     {
-      "slug": "golge-han-313",
-      "title": "Gölge Han: 313",
-      "readme": "projeler/aktif/golge-han-313/README.md",
-      "origin": "chatgpt"
+      "slug": "13-bulut-hikayesi",
+      "title": "13 Bulut Hikâyesi",
+      "readme": "projeler/13-bulut-hikayesi/README.md"
+    },
+    {
+      "slug": "ayna-hikayesi",
+      "title": "Ayna Hikâyesi",
+      "readme": "projeler/ayna-hikayesi/README.md"
+    },
+    {
+      "slug": "bilimkurgu-evreni-gelistirme",
+      "title": "Bilimkurgu Evreni Geliştirme",
+      "readme": "projeler/bilimkurgu-evreni-gelistirme/README.md"
     },
     {
       "slug": "bir-gunlugune-insan-olsaydin",
       "title": "Bir Günlüğüne İnsan Olsaydın?",
-      "readme": "projeler/taslak/bir-gunlugune-insan-olsaydin/README.md",
-      "origin": "chatgpt"
-    },
-    {
-      "slug": "dunyanin-sonu",
-      "title": "Dünyanın Sonu",
-      "readme": "projeler/taslak/dunyanin-sonu/README.md",
+      "readme": "projeler/bir-gunlugune-insan-olsaydin/README.md",
       "origin": "chatgpt"
     },
     {
       "slug": "cheri-cheri-lady",
       "title": "Cheri Cheri Lady",
-      "readme": "projeler/taslak/cheri-cheri-lady/README.md",
+      "readme": "projeler/cheri-cheri-lady/README.md",
       "origin": "chatgpt"
+    },
+    {
+      "slug": "cocuklarla-baris-mumkun-mu",
+      "title": "Çocuklarla Barış Mümkün Mü?",
+      "readme": "projeler/cocuklarla-baris-mumkun-mu/README.md"
+    },
+    {
+      "slug": "dunyanin-sonu",
+      "title": "Dünyanın Sonu",
+      "readme": "projeler/dunyanin-sonu/README.md",
+      "origin": "chatgpt"
+    },
+    {
+      "slug": "golge-han-313",
+      "title": "Gölge Han: 313",
+      "readme": "projeler/golge-han-313/README.md",
+      "origin": "chatgpt"
+    },
+    {
+      "slug": "kotu-karakter-tasarimi",
+      "title": "Kötü Karakter Tasarımı",
+      "readme": "projeler/kotu-karakter-tasarimi/README.md"
+    },
+    {
+      "slug": "men-rabbuke",
+      "title": "Men Rabbüke",
+      "readme": "projeler/men-rabbuke/README.md"
+    },
+    {
+      "slug": "sari-romani",
+      "title": "Sarı Romanı — Yazım ve Yayınlama Arşivi",
+      "readme": "projeler/sari-romani/README.md"
+    },
+    {
+      "slug": "seytanin-gozyaslari",
+      "title": "Şeytanın Gözyaşları",
+      "readme": "projeler/seytanin-gozyaslari/README.md"
     },
     {
       "slug": "seytanin-laneti",
       "title": "Şeytanın Laneti",
-      "readme": "projeler/taslak/seytanin-laneti/README.md",
+      "readme": "projeler/seytanin-laneti/README.md",
       "origin": "chatgpt"
     },
     {
-      "slug": "yanki-odasi",
-      "title": "Yankı Odası: Altın Saat",
-      "readme": "eserler/aktif/yanki-odasi/README.md",
-      "origin": "gemini"
+      "slug": "sirius-atlantis-antika",
+      "title": "Sirius Atlantis / Sirius Antika",
+      "readme": "projeler/sirius-atlantis-antika/README.md"
     },
     {
-      "slug": "dinozorlari-yok-eden-uzay-gemisi",
-      "title": "Dinozorları Yok Eden Uzay Gemisi",
-      "readme": "eserler/taslak/dinozorlari-yok-eden-uzay-gemisi/README.md",
-      "origin": "gemini"
+      "slug": "son-kitap",
+      "title": "Son Kitap",
+      "readme": "projeler/son-kitap/README.md"
+    },
+    {
+      "slug": "son-mesaj",
+      "title": "Son Mesaj",
+      "readme": "projeler/son-mesaj/README.md"
+    },
+    {
+      "slug": "sonsuz-merdiven-dusunce-deneyi",
+      "title": "Sonsuz Merdiven Düşünce Deneyi",
+      "readme": "projeler/sonsuz-merdiven-dusunce-deneyi/README.md"
     },
     {
       "slug": "tanriyi-kim-yaratti",
       "title": "Tanrıyı Kim Yarattı?",
-      "readme": "eserler/taslak/tanriyi-kim-yaratti/README.md",
+      "readme": "projeler/tanriyi-kim-yaratti/README.md",
+      "origin": "gemini"
+    },
+    {
+      "slug": "yanki-odasi",
+      "title": "Yankı Odası: Altın Saat",
+      "readme": "projeler/yanki-odasi/README.md",
       "origin": "gemini"
     },
     {
       "slug": "yansima-ve-yaratici",
       "title": "Yansıma ve Yaratıcı",
-      "readme": "eserler/taslak/yansima-ve-yaratici/README.md",
+      "readme": "projeler/yansima-ve-yaratici/README.md",
       "origin": "gemini"
     }
   ]

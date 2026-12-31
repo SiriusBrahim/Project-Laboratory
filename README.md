@@ -5,96 +5,97 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 ## Klasör Yapısı
 
 - `GEMINI.md` ve `AGENTS.md`: Her iki yapay zeka asistanının uyacağı ortak değerlendirme ve format kuralları.
-- `.github/workflows/gemini-project-review.yml`: Gemini CLI'ın haftalık olarak taslak projeleri inceleyip Pull Request açmasını sağlayan GitHub Actions iş akışı.
-- `projeler/aktif/`: Yapımına başlanmış, aktif geliştirilen veya tamamlanmış yazılım/ürün projeleri (**19 proje kaydı**).
-- `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**33 proje taslağı**).
-- `projeler/Fiziksel/`: Fiziksel mekân, yapı, ürün ve mühendislik konseptleri (**4 proje**).
-- `projeler/Is_Fikirleri/`: İş ve içerik fikirleri (**3 proje şu an ana dala aktarıldı**).
+- `.github/workflows/gemini-project-review.yml`: Gemini API üzerinden günlük tek-proje incelemesi yapıp Pull Request açan GitHub Actions iş akışı.
+- `projeler/<slug>/`: Yazılım, ürün, oyun ve yazılı eser projelerinin tek fiziksel kökü (**68 doğrudan proje klasörü**).
+- Yazılı eserler de aynı kökte kendi klasörlerinde tutulur; yazarlık otomasyonunun kapsamı yalnızca `raporlar/yazarlik/eser-envanteri.json` manifestiyle belirlenir (**20 eser**).
+- Gemini proje incelemesi yalnızca `projeler/*/README.md` dosyalarını tarar; manifestteki yazılı eserleri yazılım incelemesinden çıkarır.
+- `arsiv/kapsam-disi/Fiziksel/`: Fiziksel mekân, yapı, ürün ve mühendislik konseptleri (**4 proje**); otomatik keşif dışında.
+- `arsiv/kapsam-disi/Is_Fikirleri/`: İş ve içerik fikirleri (**3 proje**); otomatik keşif dışında.
+- Yeni projeler doğrudan `projeler/<slug>/README.md` olarak eklenir. Otomasyon kapsamı dışında tutulacak klasörler `arsiv/kapsam-disi/` altında saklanır.
 - [Yan dal birleştirme takibi](docs/ARCHIVE_V2_MAIN_MERGE_PROGRESS.md): `archive_v2` dalındaki 58 proje için ad bazlı durum listesi.
-- `eserler/aktif/` ve `eserler/taslak/`: Roman, kısa hikâye, senaryo ve diğer yazılı eserlerin ayrı proje kayıtları.
-- **Dünyanın Sonu:** Dinozor-UFO köken anlatısı ile kıyamet anlatısını koşullu biçimde birleştiren tek yazılı eser kaydı: `eserler/taslak/dunyanin-sonu/`.
+- **Dünyanın Sonu:** Dinozor-UFO köken anlatısı ile kıyamet anlatısını birleştiren tek yazılı eser kaydı: `projeler/dunyanin-sonu/`.
 
 ## 1. Yapımına Başlanmış / Aktif ve Tamamlanmış Projeler
 
 | Proje | Tür / Teknoloji | Durum | Klasör |
 | :--- | :--- | :--- | :--- |
-| **Cinethos (eski adıyla CineTrack) & CineBabylonTower** | Android / Web / TMDB / TypeScript / Kotlin | Aktif Geliştirme | `projeler/aktif/cinethos/` |
-| **PixelFang: Snake Maze** | Android / TypeScript / Canvas | Aktif Geliştirme | `projeler/aktif/pixelfang-snake-maze/` |
-| **Vortex Drift: 313** | Android / Java, ayrıca Godot portu | Tamamlanmış / Port ayrı | `projeler/aktif/vortex-drift/` |
-| **İZ: Labirentin İçinde** | Android / Java, raycasting | Tamamlanmış | `projeler/aktif/iz-game/` |
-| **Sirius AI Haber** | Android + haber/radyo backend planı | Aktif | `projeler/aktif/sirius-ai-haber/` |
-| **AI Yatırım Araştırma Asistanı (BIST)** | Python masaüstü finansal analiz | Aktif | `projeler/aktif/ai-yatirim-arastirma-bist/` |
-| **Multi-Agent AI Browser Studio** | Electron / React / Vite | Aktif Prototip | `projeler/aktif/multi-agent-ai-browser-studio/` |
-| **Bir Yudum / Hikâye İlham Motoru** | Python IMAP / Dashboard | Aktif / Tamamlanmış | `projeler/aktif/hikaye-ilham-motoru/` |
-| **Quillo** | Belge okuma / TTS / podcast | Aktif Prototip | `projeler/aktif/quillo/` |
-| **Narrative Studio Pro & AI Yazar Pipeline** | Çok ajanlı yazarlık sistemi | Aktif Geliştirme | `projeler/aktif/narrative-studio-pro/` |
-| **LiteraryOS / AI Yazar Stüdyosu** | Electron / React | Aktif | `projeler/aktif/ai-yazar-studyosu-cift-yazar/` |
-| **AI Yazar Unified** | Python / PyQt6 | İskelet-öncelikli geliştirme | `projeler/aktif/ai-yazar-unified/` |
-| **Public Pulse** | Android / Kotlin / Compose / Room | Aktif Prototip | `projeler/aktif/public-pulse/` |
-| **Geometrik Bulmaca Konsept Üreticileri** | Python / matplotlib / Canva | Aktif / Tamamlanmış | `projeler/aktif/geometrik-bulmaca-ureticisi/` |
-| **SiriusAi Marka ve UI Tasarım Sistemi** | Marka / SVG / UI tokens | Aktif | `projeler/aktif/siriusai-tasarim-sistemi/` |
-| **Spotify & yt-dlp Arşivleme Pipeline** | Python / metadata / medya otomasyonu | Tamamlanmış kaydı | `projeler/aktif/spotify-ytdlp-arsiv/` |
-| **Sıçrayan Kuş (Terminal Flappy Bird)** | Python CLI | Tamamlanmış kaydı | `projeler/aktif/sicrayan-kus-cli/` |
-| **Monero Sistem Tanılama Kurulumu** | XMRig / HWMonitor / betikler | Kurulu kaydı | `projeler/aktif/xmr-sistem-kurulumu/` |
-| **Gölge Han: 313** | Kitap el yazması & AI yazarlık asistanı | Aktif / Yayına Hazırlık | `projeler/aktif/golge-han-313/` |
+| **Cinethos (eski adıyla CineTrack) & CineBabylonTower** | Android / Web / TMDB / TypeScript / Kotlin | Aktif Geliştirme | `projeler/cinethos/` |
+| **PixelFang: Snake Maze** | Android / TypeScript / Canvas | Aktif Geliştirme | `projeler/pixelfang-snake-maze/` |
+| **Vortex Drift: 313** | Android / Java, ayrıca Godot portu | Tamamlanmış / Port ayrı | `projeler/vortex-drift/` |
+| **İZ: Labirentin İçinde** | Android / Java, raycasting | Tamamlanmış | `projeler/iz-game/` |
+| **Sirius AI Haber** | Android + haber/radyo backend planı | Aktif | `projeler/sirius-ai-haber/` |
+| **AI Yatırım Araştırma Asistanı (BIST)** | Python masaüstü finansal analiz | Aktif | `projeler/ai-yatirim-arastirma-bist/` |
+| **Multi-Agent AI Browser Studio** | Electron / React / Vite | Aktif Prototip | `projeler/multi-agent-ai-browser-studio/` |
+| **Bir Yudum / Hikâye İlham Motoru** | Python IMAP / Dashboard | Aktif / Tamamlanmış | `projeler/hikaye-ilham-motoru/` |
+| **Quillo** | Belge okuma / TTS / podcast | Aktif Prototip | `projeler/quillo/` |
+| **Narrative Studio Pro & AI Yazar Pipeline** | Çok ajanlı yazarlık sistemi | Aktif Geliştirme | `projeler/narrative-studio-pro/` |
+| **LiteraryOS / AI Yazar Stüdyosu** | Electron / React | Aktif | `projeler/ai-yazar-studyosu-cift-yazar/` |
+| **AI Yazar Unified** | Python / PyQt6 | İskelet-öncelikli geliştirme | `projeler/ai-yazar-unified/` |
+| **Public Pulse** | Android / Kotlin / Compose / Room | Aktif Prototip | `projeler/public-pulse/` |
+| **Geometrik Bulmaca Konsept Üreticileri** | Python / matplotlib / Canva | Aktif / Tamamlanmış | `projeler/geometrik-bulmaca-ureticisi/` |
+| **SiriusAi Marka ve UI Tasarım Sistemi** | Marka / SVG / UI tokens | Aktif | `projeler/siriusai-tasarim-sistemi/` |
+| **Spotify & yt-dlp Arşivleme Pipeline** | Python / metadata / medya otomasyonu | Tamamlanmış kaydı | `projeler/spotify-ytdlp-arsiv/` |
+| **Sıçrayan Kuş (Terminal Flappy Bird)** | Python CLI | Tamamlanmış kaydı | `projeler/sicrayan-kus-cli/` |
+| **Monero Sistem Tanılama Kurulumu** | XMRig / HWMonitor / betikler | Kurulu kaydı | `projeler/xmr-sistem-kurulumu/` |
+| **Gölge Han: 313** | Kitap el yazması & AI yazarlık asistanı | Aktif / Yayına Hazırlık | `projeler/golge-han-313/` |
 
 ## 2. Henüz Yapımına Başlanmamış Taslak ve Fikirler
 
 | Proje | Tür / Alan | Klasör |
 | :--- | :--- | :--- |
-| **Antik Bağlam Ağı (GraphRAG)** | Araştırma / bilgi grafiği | `projeler/taslak/antik-baglam-agi/` |
-| **Antik Bilgi Ağı** | Antik eser/yazıt kaynak keşif fikri; Antik Bağlam Ağı ile ilişkili, ayrı kaynak kaydı | `projeler/taslak/antik-bilgi-agi/` |
-| **Ücretli Mikro-Doğrulama** | Sosyal psikoloji / mikro-etkileşim | `projeler/taslak/mikro-dogrulama-onaylanma/` |
-| **Multi-Agent Telegram Kripto İzleme** | Kripto piyasa otomasyonu | `projeler/taslak/telegram-kripto-izleme/` |
-| **Hibrit ASO İstihbarat Platformu** | Uygulama market analitiği | `projeler/taslak/hibrit-aso-istihbarat/` |
-| **Split-Screen AI Konsolu** | Çoklu LLM / tarayıcı konsolu | `projeler/taslak/split-screen-ai-konsolu/` |
-| **Kromatik Piramit Sudoku** | 405 hücreli geometrik bulmaca | `projeler/taslak/kromatik-piramit-sudoku/` |
-| **Kimya / Simya Savaşçısı** | Taktik / element tabanlı oyun | `projeler/taslak/kimya-simya-savascisi/` |
-| **İlham Uygulaması** | PDF/metin arşivinden ilham keşfi; mevcut kod doğrulanmadı | `projeler/taslak/ilham-uygulamasi/` |
-| **Ritim-Zıplayan Top** | Fizik tabanlı müzik oyuncağı | `projeler/taslak/ritim-ziplayan-top/` |
-| **Sanal Android Test İş Akışları** | Bulut mobil test / DevOps | `projeler/taslak/sanal-android-test-ddp/` |
-| **AR Görev ve Yerel Keşif** | AR / konum / yerel işletme ödülleri | `projeler/taslak/ar-gorev-ve-yerel-kesif/` |
-| **At Yarışı Analiz Programı** | Yarış performans analizi / tahmin sistemi | `projeler/taslak/at-yarisi-analiz/` |
-| **Soru-Sınav Uygulaması** | Android eğitim / soru bankası | `projeler/taslak/soru-sinav-uygulamasi/` |
-| **Aritmetik Kutu Bulmacası** | Matematik / puan tabanlı oyun | `projeler/taslak/aritmetik-kutu-bulmaca/` |
-| **Android Icon Pack** | Launcher ikon paketi / tasarım aracı | `projeler/taslak/android-icon-pack/` |
-| **Bir Günlüğüne İnsan Olsaydın?** | Felsefi bilimkurgu öyküsü | `projeler/taslak/bir-gunlugune-insan-olsaydin/` |
+| **Antik Bağlam Ağı (GraphRAG)** | Araştırma / bilgi grafiği | `projeler/antik-baglam-agi/` |
+| **Antik Bilgi Ağı** | Antik eser/yazıt kaynak keşif fikri; Antik Bağlam Ağı ile ilişkili, ayrı kaynak kaydı | `projeler/antik-bilgi-agi/` |
+| **Ücretli Mikro-Doğrulama** | Sosyal psikoloji / mikro-etkileşim | `projeler/mikro-dogrulama-onaylanma/` |
+| **Multi-Agent Telegram Kripto İzleme** | Kripto piyasa otomasyonu | `projeler/telegram-kripto-izleme/` |
+| **Hibrit ASO İstihbarat Platformu** | Uygulama market analitiği | `projeler/hibrit-aso-istihbarat/` |
+| **Split-Screen AI Konsolu** | Çoklu LLM / tarayıcı konsolu | `projeler/split-screen-ai-konsolu/` |
+| **Kromatik Piramit Sudoku** | 405 hücreli geometrik bulmaca | `projeler/kromatik-piramit-sudoku/` |
+| **Kimya / Simya Savaşçısı** | Taktik / element tabanlı oyun | `projeler/kimya-simya-savascisi/` |
+| **İlham Uygulaması** | PDF/metin arşivinden ilham keşfi; mevcut kod doğrulanmadı | `projeler/ilham-uygulamasi/` |
+| **Ritim-Zıplayan Top** | Fizik tabanlı müzik oyuncağı | `projeler/ritim-ziplayan-top/` |
+| **Sanal Android Test İş Akışları** | Bulut mobil test / DevOps | `projeler/sanal-android-test-ddp/` |
+| **AR Görev ve Yerel Keşif** | AR / konum / yerel işletme ödülleri | `projeler/ar-gorev-ve-yerel-kesif/` |
+| **At Yarışı Analiz Programı** | Yarış performans analizi / tahmin sistemi | `projeler/at-yarisi-analiz/` |
+| **Soru-Sınav Uygulaması** | Android eğitim / soru bankası | `projeler/soru-sinav-uygulamasi/` |
+| **Aritmetik Kutu Bulmacası** | Matematik / puan tabanlı oyun | `projeler/aritmetik-kutu-bulmaca/` |
+| **Android Icon Pack** | Launcher ikon paketi / tasarım aracı | `projeler/android-icon-pack/` |
+| **Bir Günlüğüne İnsan Olsaydın?** | Felsefi bilimkurgu öyküsü | `projeler/bir-gunlugune-insan-olsaydin/` |
 
-| **Cheri Cheri Lady** | 1986 tek mekân aşk üçgeni | `projeler/taslak/cheri-cheri-lady/` |
-| **Şeytanın Laneti** | Korku öyküsü / senaryo | `projeler/taslak/seytanin-laneti/` |
-| **Etkileşimli Web Uygulama Mimarisi** | Web ürün mimarisi | `projeler/taslak/etkilesimli-web-uygulama-mimarisi/` |
-| **Etkileşimli Film Afişi Duvarı** | Film afişleri için interaktif web/mobil keşif ürünü | `projeler/taslak/etkilesimli-film-afisi-duvari/` |
-| **Sürdürülebilir Yürüyüş Uygulaması** | Sağlıklı yaşam / alışkanlık uygulaması | `projeler/taslak/surdurulebilir-yuruyus-uygulamasi/` |
-| **Kelime Labirenti** | İpucu ve harf bağlantılı 2D grid kelime bulmacası | `projeler/taslak/kelime-labirenti/` |
-| **Kitap Parçaları Arşivi** | LLM kullanmayan genel amaçlı PDF bilgi motoru | `projeler/taslak/kitap-parcalari-arsivi/` |
-| **Adım Ödüllü Uygulama (Yürüyüş Ödülü)** | Adıma bağlı ödül / iş modeli fikri | `projeler/taslak/adim-odullu-uygulama/` |
-| **Dilekçe Stüdyosu AI** | Yapay zekâ destekli dilekçe taslağı oluşturma | `projeler/taslak/dilekce-studyosu-ai/` |
-| **Kuran Çeviri Uygulaması** | Metin / çeviri / okuma uygulaması | `projeler/taslak/kuran-ceviri-uygulamasi/` |
-| **Mobil Lades** | İki kişilik geleneksel lades oyununun mobil uyarlaması | `projeler/taslak/mobil-lades/` |
-| **Triangle Üçgen Oyunu** | Geometrik / mantık oyunu | `projeler/taslak/triangle-ucgen-oyunu/`
+| **Cheri Cheri Lady** | 1986 tek mekân aşk üçgeni | `projeler/cheri-cheri-lady/` |
+| **Şeytanın Laneti** | Korku öyküsü / senaryo | `projeler/seytanin-laneti/` |
+| **Etkileşimli Web Uygulama Mimarisi** | Web ürün mimarisi | `projeler/etkilesimli-web-uygulama-mimarisi/` |
+| **Etkileşimli Film Afişi Duvarı** | Film afişleri için interaktif web/mobil keşif ürünü | `projeler/etkilesimli-film-afisi-duvari/` |
+| **Sürdürülebilir Yürüyüş Uygulaması** | Sağlıklı yaşam / alışkanlık uygulaması | `projeler/surdurulebilir-yuruyus-uygulamasi/` |
+| **Kelime Labirenti** | İpucu ve harf bağlantılı 2D grid kelime bulmacası | `projeler/kelime-labirenti/` |
+| **Kitap Parçaları Arşivi** | LLM kullanmayan genel amaçlı PDF bilgi motoru | `projeler/kitap-parcalari-arsivi/` |
+| **Adım Ödüllü Uygulama (Yürüyüş Ödülü)** | Adıma bağlı ödül / iş modeli fikri | `projeler/adim-odullu-uygulama/` |
+| **Dilekçe Stüdyosu AI** | Yapay zekâ destekli dilekçe taslağı oluşturma | `projeler/dilekce-studyosu-ai/` |
+| **Kuran Çeviri Uygulaması** | Metin / çeviri / okuma uygulaması | `projeler/kuran-ceviri-uygulamasi/` |
+| **Mobil Lades** | İki kişilik geleneksel lades oyununun mobil uyarlaması | `projeler/mobil-lades/` |
+| **Triangle Üçgen Oyunu** | Geometrik / mantık oyunu | `projeler/triangle-ucgen-oyunu/`
 
-| **PDF → EPUB Dönüştürücü** | PDF/OCR/EPUB dönüştürme aracı | `projeler/taslak/pdf-epub-donusturucu/` |
-| **Second Brain AI** | Kişisel operasyon merkezi / görev, haber ve takip sistemi fikri | `projeler/taslak/second-brain-ai/` |
+| **PDF → EPUB Dönüştürücü** | PDF/OCR/EPUB dönüştürme aracı | `projeler/pdf-epub-donusturucu/` |
+| **Second Brain AI** | Kişisel operasyon merkezi / görev, haber ve takip sistemi fikri | `projeler/second-brain-ai/` |
 
-| **Sirius Enterprise Nexus** | Kurumsal modüler sistem / entegrasyon mimarisi konsepti | `projeler/taslak/sirius-enterprise-nexus/` |
-| **Telefon Karşılaştırma** | Teknik özellik ve uygun fiyatlı alternatif keşfi | `projeler/taslak/telefon-karsilastirma-uygulamasi/` |
+| **Sirius Enterprise Nexus** | Kurumsal modüler sistem / entegrasyon mimarisi konsepti | `projeler/sirius-enterprise-nexus/` |
+| **Telefon Karşılaştırma** | Teknik özellik ve uygun fiyatlı alternatif keşfi | `projeler/telefon-karsilastirma-uygulamasi/` |
 
 ## 3. Fiziksel Projeler
 
 | Proje | Tür / Alan | Klasör |
 | :--- | :--- | :--- |
-| **Antarktika Keşif Karakolu (AKK)** | Fiziksel araştırma / yaşam altyapısı konsepti | `projeler/Fiziksel/antarktika-kesif-karakolu/` |
-| **Havuzlu Kafe Tasarımı** | Fiziksel mekân / yerleşim konsepti | `projeler/Fiziksel/dogal-kafe-bahce-lezzet/` |
-| **Katlanabilir Buggy Konsepti** | Fiziksel araç konsepti | `projeler/Fiziksel/katlanabilir-buggy/` |
-| **Soma / Pentomino Fiziksel Bulmacası** | Fiziksel bulmaca / ürün fikri | `projeler/Fiziksel/soma-pentomino-bulmacasi/` |
+| **Antarktika Keşif Karakolu (AKK)** | Fiziksel araştırma / yaşam altyapısı konsepti | `arsiv/kapsam-disi/Fiziksel/antarktika-kesif-karakolu/` |
+| **Havuzlu Kafe Tasarımı** | Fiziksel mekân / yerleşim konsepti | `arsiv/kapsam-disi/Fiziksel/dogal-kafe-bahce-lezzet/` |
+| **Katlanabilir Buggy Konsepti** | Fiziksel araç konsepti | `arsiv/kapsam-disi/Fiziksel/katlanabilir-buggy/` |
+| **Soma / Pentomino Fiziksel Bulmacası** | Fiziksel bulmaca / ürün fikri | `arsiv/kapsam-disi/Fiziksel/soma-pentomino-bulmacasi/` |
 
 ## 4. İş Fikirleri
 
 | Proje | Tür / Alan | Klasör |
 | :--- | :--- | :--- |
-| **Podcast Projesi** | İçerik / iş fikri | `projeler/Is_Fikirleri/podcast-projesi/` |
-| **YouTube Film Tanıtım Shorts** | YouTube film tanıtım içerik fikri | `projeler/Is_Fikirleri/youtube-film-tanitim-shorts/` |
-| **AI Whispers / Yapay Zeka Fısıltıları** | Üç dakikalık AI hikâyeleri / YouTube içerik kanalı | `projeler/Is_Fikirleri/ai-whispers/` |
+| **Podcast Projesi** | İçerik / iş fikri | `arsiv/kapsam-disi/Is_Fikirleri/podcast-projesi/` |
+| **YouTube Film Tanıtım Shorts** | YouTube film tanıtım içerik fikri | `arsiv/kapsam-disi/Is_Fikirleri/youtube-film-tanitim-shorts/` |
+| **AI Whispers / Yapay Zeka Fısıltıları** | Üç dakikalık AI hikâyeleri / YouTube içerik kanalı | `arsiv/kapsam-disi/Is_Fikirleri/ai-whispers/` |
 
 ## Proje Detayları (Uygulama, Oyun, Sistem ve Yaratıcı Projeler)
 
@@ -192,7 +193,7 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 - **Tür:** AI destekli masaüstü yazarlık ve editoryal çalışma alanı.
 - **Durum:** Aktif; iki ayrı uygulama hattı vardır.
 - **LiteraryOS:** Electron/React uygulaması, [SiriusBrahim/literaryos](https://github.com/SiriusBrahim/literaryos) deposunda.
-- **AI Yazar Unified:** Python + PyQt6 yerel uygulaması; skeleton-first mimari, JSON/JSONL autosave, history/undo, fixture 01–09 ve fixture başına sağlayıcı seçimi. Ayrıntı: [ai-yazar-unified](./projeler/aktif/ai-yazar-unified/README.md).
+- **AI Yazar Unified:** Python + PyQt6 yerel uygulaması; skeleton-first mimari, JSON/JSONL autosave, history/undo, fixture 01–09 ve fixture başına sağlayıcı seçimi. Ayrıntı: [ai-yazar-unified](./projeler/ai-yazar-unified/README.md).
 - Gelecekteki TTS için Voice Passport veri sözleşmesi: `voice_provider_id`, `speaker/voice_id` veya `seed_hash`, SSML/prosody ve `notes`. Bu, mevcut TTS entegrasyonunun tamamlandığı anlamına gelmez.
 
 #### Geometrik Bulmaca Konsept Üreticileri
@@ -278,23 +279,23 @@ Bağlı hesaptaki 17 deponun proje bazında rolü, gizlilik sınırları ve hen�
 ChatGPT konuşmalarından gelen ek proje kararları ilgili proje README dosyalarına ayrı başlıklarla eklenmiştir. Kaynakların kapsamı, belirsizlikler ve çelişkilerin nasıl korunduğu için [`KAYNAK_VE_DOGRULUK_NOTLARI.md`](KAYNAK_VE_DOGRULUK_NOTLARI.md) dosyasına bakın. Bu depo public olduğundan gizli anahtar veya özel kişisel veri eklemeyin.
 
 
-## Ayrı Yazım Çalışmaları
+## Yazılı Eser Projeleri
 
-- **Ayna Hikâyesi** — `eserler/taslak/ayna-hikayesi/README.md`. Aynadaki Tanrı/Yaratıcı diyaloğu; `Yansıma ve Yaratıcı` ile ilişkili fakat ayrı kanonik proje.
-- **Bilimkurgu Evreni Geliştirme** — `eserler/taslak/bilimkurgu-evreni-gelistirme/README.md`. Aynı gelecekte farklı teknolojik düzeylerdeki iki toplum üzerine kurgu fikri.
-- **Çocuklarla Barış Mümkün Mü?** — `eserler/taslak/cocuklarla-baris-mumkun-mu/README.md`. Uzaylılarla çatışma ve çocuklar üzerinden barış olasılığına odaklanan erken konsept.
+- **Ayna Hikâyesi** — `projeler/ayna-hikayesi/README.md`. Aynadaki Tanrı/Yaratıcı diyaloğu; `Yansıma ve Yaratıcı` ile ilişkili fakat ayrı kanonik proje.
+- **Bilimkurgu Evreni Geliştirme** — `projeler/bilimkurgu-evreni-gelistirme/README.md`. Aynı gelecekte farklı teknolojik düzeylerdeki iki toplum üzerine kurgu fikri.
+- **Çocuklarla Barış Mümkün Mü?** — `projeler/cocuklarla-baris-mumkun-mu/README.md`. Uzaylılarla çatışma ve çocuklar üzerinden barış olasılığına odaklanan erken konsept.
 
 Bu eserler uygulama/oyun portföyünden ayrı bir yazılı eser koleksiyonudur; yine de her biri bu depoda proje kaydı olarak tutulur. Ayrı yazarlık envanteri `raporlar/yazarlik/eser-envanteri.json` içinde tutulur. Aşağıdaki kayıtlar proje/özet/süreklilik dokümantasyonudur; tam el yazması veya senaryo metinlerinin depoda bulunduğu anlamına gelmez.
 
-- **Gölge Han: 313** — `projeler/aktif/golge-han-313/README.md`. Kitap metni ve yazarlık asistanı kapsamı ayrı takip edilir.
-- **Bir Günlüğüne İnsan Olsaydın?** — `projeler/taslak/bir-gunlugune-insan-olsaydin/README.md`.
-- **Dünyanın Sonu** — `eserler/taslak/dunyanin-sonu/README.md`. Dinozor-UFO köken anlatısı ile kıyamet anlatısını, yazım kararı değişmediği takdirde ilerleyen bölümlerde birleştirmeyi hedefleyen tek eser kaydı.
-- **Cheri Cheri Lady** — `projeler/taslak/cheri-cheri-lady/README.md`. 1986'da geçen Louie–Lara–Elias aşk üçgeni.
-- **Şeytanın Laneti** — `projeler/taslak/seytanin-laneti/README.md`. Korku hikâyesi ve senaryo uyarlaması.
-- **Yankı Odası: Altın Saat** — `eserler/aktif/yanki-odasi/README.md`. Kerem, Elif ve 04:17 zaman çapası.
-- **Yansıma ve Yaratıcı** — `eserler/taslak/yansima-ve-yaratici/README.md`. Felsefi kurgu/inceleme taslağı.
-- **Tanrıyı Kim Yarattı?** — `eserler/taslak/tanriyi-kim-yaratti/README.md`. Nedensellik ve döngüsel varoluş üzerine spekülatif çalışma.
-- **Dinozorları Yok Eden Uzay Gemisi** — `eserler/taslak/dinozorlari-yok-eden-uzay-gemisi/README.md`. Antik gemi/Watchers mitosuyla ilişkili bilimkurgu taslağı.
+- **Gölge Han: 313** — `projeler/golge-han-313/README.md`. Kitap metni ve yazarlık asistanı kapsamı ayrı takip edilir.
+- **Bir Günlüğüne İnsan Olsaydın?** — `projeler/bir-gunlugune-insan-olsaydin/README.md`.
+- **Dünyanın Sonu** — `projeler/dunyanin-sonu/README.md`. Dinozor-UFO köken anlatısı ile kıyamet anlatısını, yazım kararı değişmediği takdirde ilerleyen bölümlerde birleştirmeyi hedefleyen tek eser kaydı.
+- **Cheri Cheri Lady** — `projeler/cheri-cheri-lady/README.md`. 1986'da geçen Louie–Lara–Elias aşk üçgeni.
+- **Şeytanın Laneti** — `projeler/seytanin-laneti/README.md`. Korku hikâyesi ve senaryo uyarlaması.
+- **Yankı Odası: Altın Saat** — `projeler/yanki-odasi/README.md`. Kerem, Elif ve 04:17 zaman çapası.
+- **Yansıma ve Yaratıcı** — `projeler/yansima-ve-yaratici/README.md`. Felsefi kurgu/inceleme taslağı.
+- **Tanrıyı Kim Yarattı?** — `projeler/tanriyi-kim-yaratti/README.md`. Nedensellik ve döngüsel varoluş üzerine spekülatif çalışma.
+
 
 Vortex Drift ve İz Game tamamlanmış oyunlar olarak mevcut proje klasörlerinde korunur; yazılı eser koleksiyonuna taşınmaz.
 
