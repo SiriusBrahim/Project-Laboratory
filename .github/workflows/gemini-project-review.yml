@@ -105,7 +105,7 @@ jobs:
             - Normal başarılı inceleme başına tek generateContent isteği.
             - Agent loop ve otomatik retry yoktur.
             - Değişiklik yoksa, inceleme yaşı ne olursa olsun API çağrısı yapılmaz.
-            - projeler/aktif, projeler/taslak, projeler/Fiziksel ve projeler/Is_Fikirleri doğrudan proje klasörleri taranır.
+            - Yalnızca `projeler/*/README.md` doğrudan proje klasörleri taranır; `arsiv/kapsam-disi/` kapsam dışındadır.
             - Edebî eserler ve müzik/şarkı projeleri kapsam dışıdır; arşiv alt klasörleri yeni proje sayılmaz.
             - Rapor ve state yalnızca doğrulama başarılı olduktan sonra güncellenir.
           add-paths: |
