@@ -21,11 +21,11 @@
 - [x] İZ Game
 - [x] Kelime Labirenti
 - [x] Kitap Parçaları Arşivi
-- [ ] Kromatik Sudoku
-- [ ] Kur’an Çeviri Uygulaması
-- [ ] Dört İşlem Bulmaca Oyunu
-- [ ] Mermer Ritim Oyunu
-- [ ] Mobil Lades
+- [x] Kromatik Sudoku
+- [x] Kur’an Çeviri Uygulaması
+- [x] Dört İşlem Bulmaca Oyunu
+- [x] Mermer Ritim Oyunu
+- [x] Mobil Lades
 - [ ] Onayla Beni / ApproveMe
 - [ ] PDF–EPUB Dönüştürücü
 - [ ] PixelFang: Snake Maze

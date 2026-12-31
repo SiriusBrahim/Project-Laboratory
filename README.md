@@ -7,7 +7,7 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 - `GEMINI.md` ve `AGENTS.md`: Her iki yapay zeka asistanının uyacağı ortak değerlendirme ve format kuralları.
 - `.github/workflows/gemini-project-review.yml`: Gemini CLI'ın haftalık olarak taslak projeleri inceleyip Pull Request açmasını sağlayan GitHub Actions iş akışı.
 - `projeler/aktif/`: Yapımına başlanmış, aktif geliştirilen veya tamamlanmış yazılım/ürün projeleri (**18 proje kaydı; 19 proje klasörü**).
-- `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**28 proje taslağı**).
+- `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**29 proje taslağı**).
 - `projeler/Fiziksel/`: Fiziksel mekân, yapı, ürün ve mühendislik konseptleri (**4 proje**).
 - `projeler/Is_Fikirleri/`: İş ve içerik fikirleri (**2 proje şu an ana dala aktarıldı**).
 - [Yan dal birleştirme takibi](docs/ARCHIVE_V2_MAIN_MERGE_PROGRESS.md): `archive_v2` dalındaki 58 proje için ad bazlı durum listesi.
@@ -66,6 +66,7 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 | **Adım Ödüllü Uygulama (Yürüyüş Ödülü)** | Adıma bağlı ödül / iş modeli fikri | `projeler/taslak/adim-odullu-uygulama/` |
 | **Dilekçe Stüdyosu AI** | Yapay zekâ destekli dilekçe taslağı oluşturma | `projeler/taslak/dilekce-studyosu-ai/` |
 | **Kuran Çeviri Uygulaması** | Metin / çeviri / okuma uygulaması | `projeler/taslak/kuran-ceviri-uygulamasi/` |
+| **Mobil Lades** | İki kişilik geleneksel lades oyununun mobil uyarlaması | `projeler/taslak/mobil-lades/` |
 | **Triangle Üçgen Oyunu** | Geometrik / mantık oyunu | `projeler/taslak/triangle-ucgen-oyunu/`
 
 ## 3. Fiziksel Projeler

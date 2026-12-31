@@ -33,3 +33,7 @@ Cevap `EDITING` durumundayken her tuş girişi biriktirilir; değerlendirme yaln
 - Yanlış cevaptan sonra kilit kuralının tutarlı çalışması.
 - Puanın negatif sınırı ve seri bonuslarının test edilmesi.
 - Aynı sorunun tekrar üretilmesi ve cevap anahtarı tutarlılığı.
+
+## İlgili tarihsel kaynak — Dört İşlem Bulmaca Oyunu
+
+2025-03-13 tarihli iki mesajlık “Dört İşlem Bulmaca Oyunu” konuşma kaydı [archive_v2/README.md](./archive_v2/README.md) altında korunur. Her iki fikir dört işlem etrafında olsa da kaynaklar ayrı sohbetlere aittir; arşivdeki puan/kademe istekleri mevcut Aritmetik Kutu'nun doğrulanmış gereksinimlerine otomatik olarak eklenmemiştir.

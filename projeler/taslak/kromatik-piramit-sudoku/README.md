@@ -65,3 +65,7 @@ Geometri modeli ile çizim/renderer katmanı ayrılmalıdır. Python terminal ç
 - Her hücre zorunlu veri sözleşmesi alanlarını taşımalı.
 - Aynı girdiden aynı geometri ve aynı hücre sıralaması üretilmeli.
 - Geometri testi, renderer veya PNG üretimine ihtiyaç duymadan çalışmalı.
+
+## Archive v2 kaynak kaydı
+
+Sekiz sohbet / 178 mesajlık Gemini ve ChatGPT tasarım geçmişi [archive_v2/README.md](./archive_v2/README.md) altında korunur. Bu kayıt, mevcut 405 hücreli geometri spesifikasyonunun, açık Sudoku kural kararlarının veya oynanabilirliğin yerine geçmez.
