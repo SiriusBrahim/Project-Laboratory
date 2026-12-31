@@ -36,6 +36,6 @@ Bu olay dizisi, kitabın kendisi ve onu okuyan kişiler etrafında gelişen kork
 Kaynak fikri kısa film veya uzun metraj senaryo yapısına dönüştürmeden önce kitabın korku mekanizmasını, karakterleri ve finaldeki açıklama düzeyini belirlemek.
 
 
-## archive_v2 tarihsel kaynakları
+## Tarihsel kaynaklar
 
 2025 tarihli kaynak sohbet ve proje belgeleri [`sources/`](./sources/) altında; tarihsel kaynak indeksi [`sources/ARCHIVE_README.md`](./sources/ARCHIVE_README.md) dosyasında korunur. Mevcut ana proje kaydı ve özgün kapsamı korunmuştur. 2026 tarihli **Şeytanın Gözyaşları** ayrı bir eserdir; bu klasörle birleştirilmemiştir.
