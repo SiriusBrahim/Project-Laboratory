@@ -338,3 +338,39 @@
 - **PR sonucu:** Yalnızca `raporlar/yazarlik/chatgpt-durum.md` bu ChatGPT PR dalında güncellendi. Gemini dosyaları/raporları, kaynak README'ler ve diğer PR'lar değiştirilmedi. PR #12 açık bırakıldı.
 - **Sıradaki adım:** Gemini PR #3'te bekleyen devirlerin state ile tüketilmesini ve üç eksik esere ilişkin raporların oluşmasını bekle; metin bazlı inceleme için ilgili güncel bölüm metni erişilebilir olmalı.
 - **Durum:** `waiting` — yeni metin yok; Gemini tarafında bazı handoff'lar tüketilmiş, bazıları doğrulanamamış veya beklemede.
+
+
+## Çalışma kaydı — 2026-12-29
+
+- **Run ID:** `20261229-2212-literary-check-10`
+- **İncelenen kapsam:** Main manifestinde kayıtlı 9 eserin tamamı; main, `automation/chatgpt-writing-review` ve `automation/gemini-writing-review` dalları ayrı değerlendirildi.
+- **Envanter:** Main commit `5b00613d44d9f0fe59118d7b7556e8a1b8490fcf`; `raporlar/yazarlik/eser-envanteri.json` Git blob SHA `229f19bcd24f3020f00946c4c39ef186c0f02bc2`. Dokuz eser doğrulandı; yeni kayıt yok.
+- **Sahiplik dosyaları:** Main ChatGPT dosyası blob `db67fcbd68cbeb6fd82b482d8baeccfce4824090`; Gemini main dosyası blob `f29bff53094598372273119e904c04c9586a029b`. ChatGPT dalındaki dosya blob'u main ile aynı. Gemini PR dalındaki Gemini sahiplik dosyası blob'u `542214a4acf0c4f1e090f2c9e9a4eb4fb9779c63`; main'den farklı ve yalnızca PR kanıtı olarak değerlendirildi.
+- **Dal/PR sağlığı:** `automation/chatgpt-writing-review` main'e göre 4 commit ileride, 2 commit geride (diverged); bu dala bağlı açık ChatGPT PR bulunamadı. `automation/gemini-writing-review` main'e göre 1 commit ileride, 0 geride; Gemini yazarlık PR #3 açık ve birleştirilmemiştir. PR #3'ün son güncellemesi 2026-12-26'dır. Bu çalışma PR #3'ü değiştirmedi.
+- **Kaynak README Git blob SHA'ları (main):**
+  - Gölge Han: `4f31a6ef2351d05bf462f877591a1d3e035b2fd6`
+  - Bir Günlüğüne İnsan: `7291a2e285836f10f093aa7e6bf7bfcab5800adb`
+  - Dünyanın Sonu: `d9f1f6a39dd3b1da8b5aa8aae3344e5e712286ca`
+  - Cheri Cheri Lady: `6edb12bcbcbdf880f0af3ecbb67f5050e2375c0e`
+  - Şeytanın Laneti: `af32a3b86ba01607d28fba564390c49676c77f6e`
+  - Yankı Odası: `3501b774b9c16a9458b95df920943a71ddaf423e`
+  - Dinozorları Yok Eden Uzay Gemisi: `f2db3b2b2d04520e28b7b35dd06e82bfec089915`
+  - Tanrıyı Kim Yarattı?: `a7c955c3a715c9dfd2bb4047c6769969eac3cf11`
+  - Yansıma ve Yaratıcı: `8928266f78bb1d6309d570b83448ef372714c65f`
+- **İçerik SHA-256:** Bu çalışmada README baytları için bağımsız SHA-256 yeniden hesaplanmadı. Yukarıdaki değerler Git blob SHA'larıdır; dosya SHA-256 özeti olarak sunulmaz. Gemini state JSON'larında bulunan `source_readme_sha256` alanları kaynak sistem beyanıdır, burada bağımsız doğrulanmış değildir.
+- **Gemini rapor/state kanıtı (yalnızca PR #3 dalı):**
+  - Gölge Han raporu 2026-12-13 tarihli; state dosyasında `last_chatgpt_handoff_id` alanı yok. Handoff 1 tüketimi doğrulanamıyor.
+  - Bir Günlüğüne İnsan raporu 2026-12-15; state `last_chatgpt_handoff_id: 1`. Handoff 1 tüketilmiş.
+  - Dünyanın Sonu raporu 2026-12-16; state değeri 0. ChatGPT handoff tüketimi yok.
+  - Cheri Cheri Lady raporu 2026-12-16; state değeri 0. ChatGPT handoff tüketimi yok.
+  - Şeytanın Laneti raporu 2026-12-18; state değeri 1. Handoff 1 tüketilmiş.
+  - Yankı Odası raporu 2026-12-20; state değeri 1. Handoff 1 tüketilmiş.
+  - Dinozorları Yok Eden Uzay Gemisi raporu 2026-12-22; state değeri 1. Handoff 1 tüketilmiş.
+  - Tanrıyı Kim Yarattı? raporu 2026-12-24; state değeri 1. Handoff 1 tüketilmiş.
+  - Yansıma ve Yaratıcı raporu 2026-12-26; state değeri 1. Handoff 1 tüketilmiş.
+- **Gemini sahiplik dosyası tutarsızlığı:** PR #3 dalındaki `gemini-durum.md` günlüğü yalnızca ilk dört eseri (Gölge Han, Bir Günlüğüne İnsan, Dünyanın Sonu, Cheri Cheri Lady) ayrıntılı biçimde içeriyor. Buna karşın aynı PR dalında diğer beş eser için rapor/state dosyaları mevcut. Bu beş eserin rapor ve state kayıtları ayrı kanıttır; Gemini sahiplik günlüğü dokuz eserin tamamını henüz yansıtmıyor. ChatGPT bu dosyayı değiştirmeyecek.
+- **Devir kararı:** Yeni handoff artırılmadı. Handoff 1 tüketimi Bir Günlüğüne İnsan, Şeytanın Laneti, Yankı Odası, Dinozorları Yok Eden Uzay Gemisi, Tanrıyı Kim Yarattı? ve Yansıma ve Yaratıcı için doğrulandı. Gölge Han için tüketim doğrulanamadı; Dünyanın Sonu ve Cheri Cheri Lady state değerleri 0. Önceki tüketim doğrulaması eksik eserlerde yeni devir açılmadı.
+- **Editoryal kapsam:** Dokuz README incelendi; tam el yazmaları/bölüm metinleri bu depoda doğrulanmadı. Bu nedenle sahne, cümle, anlatıcı sesi veya tempo hakkında yeni metin bazlı eleştiri üretilmedi. Önceki kaynak-sınırlı öneriler korundu; yeni anlatı kanonu veya olay örgüsü kararı alınmadı.
+- **PR sonucu:** Bu kayıt yalnızca ChatGPT sahiplik dosyasına eklendi; Gemini dosyası/raporları, kaynak README'ler ve diğer PR'lar değiştirilmedi. ChatGPT devam PR'ı bu commit sonrasında açılacak; PR birleştirilmedi.
+- **Sıradaki adım:** Gölge Han state dosyasında handoff tüketiminin doğrulanmasını bekle; Gemini PR #3'te sahiplik günlüğünün dokuz esere uyumunu takip et. Metin bazlı editoryal inceleme için ilgili eserin güncel bölüm metni gereklidir.
+- **Durum:** `partial` — dokuz eser ve dal/state sağlığı kontrol edildi; tam metinler yok, Gölge Han devir tüketimi belirsiz ve Gemini sahiplik günlüğü eksik.
