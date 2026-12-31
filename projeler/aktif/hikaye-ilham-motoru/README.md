@@ -15,3 +15,7 @@
 ## Açık İşler ve Sonraki Adımlar
 
 - [ ] Güncel kod/durum taraması yap ve öncelikli açık maddeleri güncelle.
+
+## Ayrı proje sınırı — İlham Uygulaması
+
+[İlham Uygulaması](../../taslak/ilham-uygulamasi/README.md), 11.10.2026 tarihli ayrı bir Gemini sohbetinde mevcut bir yerel uygulamanın kod/mimari incelemesi talebi olarak geçer. Mevcut “Bir Yudum E-Mail Archiver & Hikâye İlham Motoru” ile isim/tema yakınlığı vardır; aynı ürün, aynı kod deposu veya aynı uygulama oldukları kaynaklarda doğrulanmadığından ayrı taslak kaydı olarak tutulur.

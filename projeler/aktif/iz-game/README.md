@@ -15,3 +15,7 @@
 ## Açık İşler ve Sonraki Adımlar
 
 - [ ] Güncel kod/durum taraması yap ve öncelikli açık maddeleri güncelle.
+
+## Archive v2 kaynak kaydı
+
+İZ Game'in 5 sohbet / 132 mesajlık tasarım geçmişi, kaynak indeksleri ve erişilebilir Java/ek dosya kopyaları [archive_v2/README.md](./archive_v2/README.md) altında korunur. Bu tarihsel arşiv, mevcut tamamlanmış oyunun güncel APK, derleme veya test durumunu tek başına doğrulamaz.

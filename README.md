@@ -7,7 +7,7 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 - `GEMINI.md` ve `AGENTS.md`: Her iki yapay zeka asistanının uyacağı ortak değerlendirme ve format kuralları.
 - `.github/workflows/gemini-project-review.yml`: Gemini CLI'ın haftalık olarak taslak projeleri inceleyip Pull Request açmasını sağlayan GitHub Actions iş akışı.
 - `projeler/aktif/`: Yapımına başlanmış, aktif geliştirilen veya tamamlanmış yazılım/ürün projeleri (**18 proje kaydı; 19 proje klasörü**).
-- `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**25 proje taslağı**).
+- `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**28 proje taslağı**).
 - `projeler/Fiziksel/`: Fiziksel mekân, yapı, ürün ve mühendislik konseptleri (**4 proje**).
 - `projeler/Is_Fikirleri/`: İş ve içerik fikirleri (**2 proje şu an ana dala aktarıldı**).
 - [Yan dal birleştirme takibi](docs/ARCHIVE_V2_MAIN_MERGE_PROGRESS.md): `archive_v2` dalındaki 58 proje için ad bazlı durum listesi.
@@ -47,6 +47,7 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 | **Split-Screen AI Konsolu** | Çoklu LLM / tarayıcı konsolu | `projeler/taslak/split-screen-ai-konsolu/` |
 | **Kromatik Piramit Sudoku** | 405 hücreli geometrik bulmaca | `projeler/taslak/kromatik-piramit-sudoku/` |
 | **Kimya / Simya Savaşçısı** | Taktik / element tabanlı oyun | `projeler/taslak/kimya-simya-savascisi/` |
+| **İlham Uygulaması** | PDF/metin arşivinden ilham keşfi; mevcut kod doğrulanmadı | `projeler/taslak/ilham-uygulamasi/` |
 | **Ritim-Zıplayan Top** | Fizik tabanlı müzik oyuncağı | `projeler/taslak/ritim-ziplayan-top/` |
 | **Sanal Android Test İş Akışları** | Bulut mobil test / DevOps | `projeler/taslak/sanal-android-test-ddp/` |
 | **AR Görev ve Yerel Keşif** | AR / konum / yerel işletme ödülleri | `projeler/taslak/ar-gorev-ve-yerel-kesif/` |
@@ -60,6 +61,8 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 | **Şeytanın Laneti** | Korku öyküsü / senaryo | `projeler/taslak/seytanin-laneti/` |
 | **Etkileşimli Web Uygulama Mimarisi** | Web ürün mimarisi | `projeler/taslak/etkilesimli-web-uygulama-mimarisi/` |
 | **Sürdürülebilir Yürüyüş Uygulaması** | Sağlıklı yaşam / alışkanlık uygulaması | `projeler/taslak/surdurulebilir-yuruyus-uygulamasi/` |
+| **Kelime Labirenti** | İpucu ve harf bağlantılı 2D grid kelime bulmacası | `projeler/taslak/kelime-labirenti/` |
+| **Kitap Parçaları Arşivi** | LLM kullanmayan genel amaçlı PDF bilgi motoru | `projeler/taslak/kitap-parcalari-arsivi/` |
 | **Adım Ödüllü Uygulama (Yürüyüş Ödülü)** | Adıma bağlı ödül / iş modeli fikri | `projeler/taslak/adim-odullu-uygulama/` |
 | **Dilekçe Stüdyosu AI** | Yapay zekâ destekli dilekçe taslağı oluşturma | `projeler/taslak/dilekce-studyosu-ai/` |
 | **Kuran Çeviri Uygulaması** | Metin / çeviri / okuma uygulaması | `projeler/taslak/kuran-ceviri-uygulamasi/` |
