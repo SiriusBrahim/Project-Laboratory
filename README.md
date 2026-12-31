@@ -1,13 +1,16 @@
 # Proje Hub — Tüm Projeler ve Taslaklar Envanteri
 
-Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, yaratıcı üretim ve yazılı eser çalışmalarının merkezi envanteridir. Her proje kendi klasöründe bağımsız bir README/spec kaydıyla temsil edilir. Kaynak kodu başka GitHub depolarında bulunan projeler de burada proje kartına sahip olur; bu depo proje kataloğu ve karar hafızasıdır.
+Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konseptler, iş fikirleri ve yazılı eser çalışmalarının merkezi envanteridir. Her proje kendi klasöründe bağımsız bir README/spec kaydıyla temsil edilir. Kaynak kodu başka GitHub depolarında bulunan projeler de burada proje kartına sahip olur; bu depo proje kataloğu ve karar hafızasıdır.
 
 ## Klasör Yapısı
 
 - `GEMINI.md` ve `AGENTS.md`: Her iki yapay zeka asistanının uyacağı ortak değerlendirme ve format kuralları.
 - `.github/workflows/gemini-project-review.yml`: Gemini CLI'ın haftalık olarak taslak projeleri inceleyip Pull Request açmasını sağlayan GitHub Actions iş akışı.
-- `projeler/aktif/`: Yapımına başlanmış, aktif geliştirilen veya tamamlanmış yazılım/ürün projeleri (**19 proje kaydı; 20 proje klasörü**).
+- `projeler/aktif/`: Yapımına başlanmış, aktif geliştirilen veya tamamlanmış yazılım/ürün projeleri (**18 proje kaydı; 19 proje klasörü**).
 - `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**22 proje taslağı**).
+- `projeler/Fiziksel/`: Fiziksel mekân, yapı, ürün ve mühendislik konseptleri (**4 proje**).
+- `projeler/Is_Fikirleri/`: İş ve içerik fikirleri (**1 proje şu an ana dala aktarıldı**).
+- [Yan dal birleştirme takibi](docs/ARCHIVE_V2_MAIN_MERGE_PROGRESS.md): `archive_v2` dalındaki 58 proje için ad bazlı durum listesi.
 - `eserler/aktif/` ve `eserler/taslak/`: Roman, kısa hikâye, senaryo ve diğer yazılı eserlerin ayrı proje kayıtları.
 
 ## 1. Yapımına Başlanmış / Aktif ve Tamamlanmış Projeler
@@ -31,7 +34,6 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, yaratıcı üre
 | **SiriusAi Marka ve UI Tasarım Sistemi** | Marka / SVG / UI tokens | Aktif | `projeler/aktif/siriusai-tasarim-sistemi/` |
 | **Spotify & yt-dlp Arşivleme Pipeline** | Python / metadata / medya otomasyonu | Tamamlanmış kaydı | `projeler/aktif/spotify-ytdlp-arsiv/` |
 | **Sıçrayan Kuş (Terminal Flappy Bird)** | Python CLI | Tamamlanmış kaydı | `projeler/aktif/sicrayan-kus-cli/` |
-| **Yolların Tozu & Bozkır Gırtlak Müziği** | Suno / BandLab / ses üretimi | Aktif Üretim | `projeler/aktif/muzik-produksiyon/` |
 | **Monero Sistem Tanılama Kurulumu** | XMRig / HWMonitor / betikler | Kurulu kaydı | `projeler/aktif/xmr-sistem-kurulumu/` |
 
 ## 2. Henüz Yapımına Başlanmamış Taslak ve Fikirler
@@ -59,6 +61,21 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, yaratıcı üre
 | **Sürdürülebilir Yürüyüş Uygulaması** | Sağlıklı yaşam / alışkanlık uygulaması | `projeler/taslak/surdurulebilir-yuruyus-uygulamasi/` |
 | **Kuran Çeviri Uygulaması** | Metin / çeviri / okuma uygulaması | `projeler/taslak/kuran-ceviri-uygulamasi/` |
 | **Triangle Üçgen Oyunu** | Geometrik / mantık oyunu | `projeler/taslak/triangle-ucgen-oyunu/`
+
+## 3. Fiziksel Projeler
+
+| Proje | Tür / Alan | Klasör |
+| :--- | :--- | :--- |
+| **Antarktika Keşif Karakolu (AKK)** | Fiziksel araştırma / yaşam altyapısı konsepti | `projeler/Fiziksel/antarktika-kesif-karakolu/` |
+| **Havuzlu Kafe Tasarımı** | Fiziksel mekân / yerleşim konsepti | `projeler/Fiziksel/dogal-kafe-bahce-lezzet/` |
+| **Katlanabilir Buggy Konsepti** | Fiziksel araç konsepti | `projeler/Fiziksel/katlanabilir-buggy/` |
+| **Soma / Pentomino Fiziksel Bulmacası** | Fiziksel bulmaca / ürün fikri | `projeler/Fiziksel/soma-pentomino-bulmacasi/` |
+
+## 4. İş Fikirleri
+
+| Proje | Tür / Alan | Klasör |
+| :--- | :--- | :--- |
+| **Podcast Projesi** | İçerik / iş fikri | `projeler/Is_Fikirleri/podcast-projesi/` |
 
 ## Proje Detayları (Uygulama, Oyun, Sistem ve Yaratıcı Projeler)
 

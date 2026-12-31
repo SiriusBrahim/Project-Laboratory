@@ -1,0 +1,60 @@
+# archive_v2 → main
+
+- [x] Antarktika Keşif Karakolu (AKK)
+- [x] Havuzlu Kafe Tasarımı
+- [x] Katlanabilir Buggy Konsepti
+- [x] Soma / Pentomino Fiziksel Bulmacası
+- [x] Podcast Projesi
+- [ ] YouTube Film Tanıtım Shorts
+- [ ] Adım Ödüllü Uygulama (Yürüyüş Ödülü)
+- [ ] AI Agent Browser Studio
+- [ ] AI Yazar Stüdyosu
+- [ ] Android Icon Pack
+- [ ] Antik Bilgi Ağı
+- [ ] AR Görev ve Yerel Ödül Uygulaması
+- [ ] At Yarışı Analiz Programı
+- [ ] Celebrity Score / Public Pulse
+- [ ] Cinethos (CineTrack)
+- [ ] Dilekçe Stüdyosu AI
+- [ ] Element Savaş Oyunu
+- [ ] İlham Uygulaması
+- [ ] İZ Game
+- [ ] Kelime Labirenti
+- [ ] Kitap Parçaları Arşivi
+- [ ] Kromatik Sudoku
+- [ ] Kur’an Çeviri Uygulaması
+- [ ] Dört İşlem Bulmaca Oyunu
+- [ ] Mermer Ritim Oyunu
+- [ ] Mobil Lades
+- [ ] Onayla Beni / ApproveMe
+- [ ] PDF–EPUB Dönüştürücü
+- [ ] PixelFang: Snake Maze
+- [ ] Second Brain AI
+- [ ] Sirius AI Haber
+- [ ] Sirius Enterprise Nexus
+- [ ] Spotify Playlist Scraper
+- [ ] Telefon Karşılaştırma
+- [ ] Testmatik
+- [ ] Triangle / Üçgen Oyunu
+- [ ] Vortex Drift: 313
+- [ ] Etkileşimli Film Afişi Duvarı
+- [ ] Yatırım Araştırma ve Algoritmik Ticaret Sistemi
+- [ ] AI Whispers
+- [ ] Ayna Hikâyesi
+- [ ] Bilimkurgu Evreni Geliştirme
+- [ ] Bir Günlüğüne İnsan Olsaydın
+- [ ] Çocuklarla Barış Mümkün Mü?
+- [ ] Dinozor-UFO Romanı (Dünyanın Sonu)
+- [ ] Gece Yarısı ve Neon Işıkları
+- [ ] Gölge Han: 313
+- [ ] Kötü Karakter Tasarımı
+- [ ] Men Rabbüke
+- [ ] Sarı Romanı
+- [ ] Şeytanın Gözyaşları
+- [ ] Şeytanın Laneti
+- [ ] Sirius Atlantis / Sirius Antika
+- [ ] Son Kitap
+- [ ] Son Mesaj
+- [ ] Sonsuz Merdiven Düşünce Deneyi
+- [ ] 13 Bulut Hikâyesi
+- [ ] Yankı Odası

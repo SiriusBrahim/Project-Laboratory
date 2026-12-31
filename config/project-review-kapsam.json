@@ -1,7 +1,8 @@
 {
   "schema_version": 1,
   "excluded_slugs": [
-    "cheri-cheri-lady"
+    "cheri-cheri-lady",
+    "muzik-produksiyon"
   ],
   "excluded_slug_prefixes": [
     "suno-",
@@ -17,7 +18,10 @@
     "projeler/taslak/music/",
     "projeler/taslak/muzik/",
     "projeler/taslak/sarki/",
-    "projeler/taslak/şarkı/"
+    "projeler/taslak/şarkı/",
+    "projeler/aktif/muzik-produksiyon/",
+    "projeler/Fiziksel/",
+    "projeler/Is_Fikirleri/"
   ],
   "excluded_readme_markers": [
     "suno ile üretilen şarkı",
