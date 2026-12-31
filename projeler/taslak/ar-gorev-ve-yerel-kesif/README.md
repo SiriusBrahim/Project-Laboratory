@@ -51,4 +51,4 @@ Konum verisi yalnızca görev deneyimi için gerekli olduğu ölçüde ve açık
 
 ## Archive v2 kaynak kaydı
 
-AR Görev ve Yerel Ödül Uygulaması fikrinin özgün sohbet/karar arşivi [archive_v2/README.md](./archive_v2/README.md) altında korunur. Bu arşiv mevcut ana dal ürün taslağının yerine geçmez.
+AR Görev ve Yerel Ödül Uygulaması fikrinin özgün sohbet/karar arşivi [`sources/`](./sources/) altında; tarihsel kaynak indeksi [`sources/ARCHIVE_README.md`](./sources/ARCHIVE_README.md) dosyasında korunur. Bu arşiv mevcut ana dal ürün taslağının yerine geçmez.

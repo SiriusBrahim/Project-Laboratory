@@ -34,6 +34,6 @@ Bir yapay zekânın bir günlüğüne insan olma deneyimini ele alan felsefi bir
 07:00–ertesi gün 07:00 aralığı için 24 saatlik sahne iskeleti çıkarmak; her saat için tek bir temel insanlık deneyimi ve dramatik işlev belirlemek.
 
 
-## archive_v2 Kaynak Arşivi
+## Tarihsel kaynaklar
 
-Bu proje için önceki dalda tutulan kaynak belgeler, mevcut proje kartı korunarak [`archive_v2/`](archive_v2/) altında saklanır.
+Bu proje için önceki dalda tutulan kaynak belgeler, mevcut proje kartı korunarak [`sources/`](./sources/) altında; tarihsel kaynak indeksi [`sources/ARCHIVE_README.md`](./sources/ARCHIVE_README.md) dosyasında saklanır.
