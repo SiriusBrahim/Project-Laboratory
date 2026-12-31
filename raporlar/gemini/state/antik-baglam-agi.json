@@ -1,5 +1,30 @@
 {
   "project_slug": "antik-baglam-agi",
-  "last_reviewed_commit": "fd1023822c3e2c09bb9b71a18e491d0376672fcc",
-  "last_reviewed_at": "2026-12-13T11:03:14Z"
+  "last_reviewed_commit": "24982fef1842f55af960e1ac3f39326d8583814c",
+  "last_reviewed_at": "2026-12-31T13:58:16Z",
+  "provider": "gemini",
+  "source_readme_sha256": "0b9d101f770e1828f67cb23f63daa1469c1125dc4fc9b754b16d5ab005aa7a71",
+  "consumed_project_handoff_id": "",
+  "last_successful_run": "2026-12-31T13:58:16Z",
+  "last_run_id": "52977346197",
+  "last_run_attempt": "1",
+  "last_status": "success",
+  "schema_version": 2,
+  "execution_mode": "workflow",
+  "model_id": "gemini-3.5-flash-lite",
+  "output_mode": "responseSchema",
+  "api_requests": 1,
+  "input_tokens": 7331,
+  "output_tokens": 1440,
+  "thinking_tokens": null,
+  "duration_seconds": 3.966,
+  "context_truncated": false,
+  "last_error": null,
+  "readiness_score": 35,
+  "decision": "Ön Araştırma Gerekli",
+  "next_action": "Gemini raporundaki önerileri kullanıcı kararlarından ayır ve ilk kapsam kararını belirle.",
+  "open_questions": [
+    "Google Drive'daki birleştirilmiş ana plan PDF dokümanının içeriği nedir?",
+    "Hedef kullanıcı kitlesi önceliklendirmesi nasıl yapılandırılacaktır?"
+  ]
 }
