@@ -1,0 +1,357 @@
+# CineTrack — İlişki Keşif Motoru öncesi mevcut mimari incelemesi
+
+İncelemeyi tamamladım. GitHub'daki güncel kaynakları ve önceki CineTrack geliştirme kararlarımızı karşılaştırdım. Bu aşamada hiçbir kodu değiştirmedim; mevcut işlevleri yeniden yazmadım ve yeni modülü uygulamaya başlamadım.
+
+Temel sonucum şu: CineTrack, İlişki Keşif Motoru için kullanılabilecek önemli bir altyapıya sahip. Ancak mevcut “Sana Özel” algoritması, aday havuzu ve Zevk Haritası arasına yeni bir özellik eklemekle, iki film arasındaki ilişkiyi açıklayan ayrı bir ilişki grafiği oluşturmak aynı şey değil. İlişki türlerini ve sonuçlarını saklayan bağımsız bir veri modeli şu anda mevcut kodda görünmüyor.
+
+İncelediğim ana kaynaklar: [`cinetrack-core.ts`](https://github.com/6yildiz9-maker/cinetrack/blob/master/src/core/cinetrack-core.ts?utm_source=chatgpt.com), [`App.tsx`](https://github.com/6yildiz9-maker/cinetrack/blob/master/src/App.tsx?utm_source=chatgpt.com), [`ActorRecommendationsSection.tsx`](https://github.com/6yildiz9-maker/cinetrack/blob/master/src/components/ActorRecommendationsSection.tsx?utm_source=chatgpt.com), [`api.ts`](https://github.com/6yildiz9-maker/cinetrack/blob/master/src/services/api.ts?utm_source=chatgpt.com), [`server.ts`](https://github.com/6yildiz9-maker/cinetrack/blob/master/server.ts?utm_source=chatgpt.com) ve [`core.test.mjs`](https://github.com/6yildiz9-maker/cinetrack/blob/master/tests/core.test.mjs?utm_source=chatgpt.com). Bu bir kaynak kod incelemesidir; bu turda uygulamayı çalıştırıp testleri fiilen yürütmedim.
+
+## 1. Mevcut mimarinin genel durumu
+
+## CineTrack'in şu anki veri ve öneri akışı
+
+Mevcut koddan çıkarılan mimari görünüm
+
+TMDB API
+
+Discover, popular, top rated, similar, kişi kredileri ve detaylar
+
+Film havuzu
+
+## 500
+
+Ayrı, kalıcı yerel havuz
+
+Dizi havuzu
+
+## 500
+
+Ayrı, kalıcı yerel havuz
+
+Sana Özel v3
+
+15 sinyal, kullanıcı geçmişi, kalite, tür, metin, oyuncu ve kaynak bilgileri
+
+Kalıcı Zevk Haritası
+
+Eşleşme puanları, halkalar ve gösterim geçmişi
+
+Buradaki temel ayrım şu: mevcut motor “Bu yapım kullanıcıya ne kadar uygun?” sorusunu cevaplıyor. Yeni motor ise “Bu iki yapım arasında hangi ilişki var ve bu ilişkinin kanıtı ne?” sorusunu cevaplamalı.
+
+Mevcut `App.tsx` içinde `TasteMapView` ve `ActorRecommendationsSection` gibi modüller var; ancak uygulama girişinde veya çekirdek kodda bağımsız bir `RelationshipExplorer` modülü ya da ilişki kenarlarını saklayan bir model bulamadım.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://raw.githubusercontent.com\&sz=32)
+
+GitHub
+
++3
+
+
+
+## 2. Veri modelleri: hangi bilgilere sahibiz?
+
+### A. Kayıtlı film ve dizi modeli
+
+Çekirdek dosyadaki `SavedItem`, bir film veya dizi için şu temel alanları taşıyabiliyor:
+
+| Alan grubu            | Mevcut bilgiler                                         |
+| --------------------- | ------------------------------------------------------- |
+| Kimlik                | `id`, `media_type`                                      |
+| Metin                 | `title`, `overview`, özgün başlık alanları              |
+| Tür ve tarih          | `genre_ids`, `genres`, `release_date`, `first_air_date` |
+| Kalite ve popülerlik  | `vote_average`, `vote_count`, `popularity`              |
+| Görseller             | `poster_path`, `backdrop_path`, `poster_url`            |
+| Ayrıntılar            | `runtime`, sezon/bölüm bilgileri                        |
+| Kişiler               | Varsa `cast` ve `crew`                                  |
+| Kullanıcı durumu      | `completed`, `watchlist`, `watching`                    |
+| Kişisel değerlendirme | `personal_rating`, eklenme ve güncellenme tarihleri     |
+
+`Profile` ayrıca kullanıcı tercihlerini, kayıtlı içerikleri ve isteğe bağlı `favoriteActors` listesini tutuyor. `Preferences` içinde `disliked` ve `hidden` ayrı diziler olarak bulunuyor.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://raw.githubusercontent.com\&sz=32)
+
+GitHub
+
++1
+
+
+
+Bu yapı ilişki motoruna başlangıç için yeterli kimlik, tür, özet, tarih, kişi ve kişisel durum bilgilerini sağlıyor. Ancak bütün yapımlar için aynı ayrıntı seviyesini garanti etmiyor: `cast`, `crew` ve koleksiyon bilgileri isteğe bağlı.
+
+### B. İlişki motoru açısından eksik alanlar
+
+Yeni modül için özellikle şu ayrımı yapmamız gerekiyor:
+
+| İlişki türü             | Mevcut verinin yeterliliği                                                                                    |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------- |
+| Anlamsal benzerlik      | Özet ve tür alanları mevcut; gelişmiş anlamsal vektörler yok.                                                 |
+| Atmosfer ve üslup       | Özet kelimeleri var; karanlık, melankolik, felsefi gibi doğrulanmış atmosfer etiketleri yok.                  |
+| Kavramsal ilişkiler     | Özet metni kullanılabilir; bilinç, özgürlük, gerçeklik gibi kavramlar için ayrı bir etiket/kavram modeli yok. |
+| Karşıt fikirler         | Aynı temayı farklı perspektiflerden ele aldığını kanıtlayan ilişki modeli yok.                                |
+| Kişi bağlantıları       | Oyuncu ve yaratıcı bilgileri mevcut olabilir; bütün havuzda eksiksiz kadro bilgisi yok.                       |
+| Seri ve evren           | Film koleksiyonu bilgisi destekleniyor; bütün adaylarda eksiksiz bulunmuyor.                                  |
+| Kişisel zevk bağlantısı | Mevcut kullanıcı profili ve Zevk Haritası kullanılabilir; ilişki puanından ayrı gösterilmeli.                 |
+
+Özellikle TMDB anahtar kelimeleri konusunda bir kısıt var. Mevcut motor `extractOverviewTokens` ile özet metninden sözcükler çıkarıyor. Bu, kelime örtüşmesi üzerinden bir eşleşme sinyali sağlar; resmî TMDB `keywords` kayıtlarıyla aynı şey değildir. Ayrıca mevcut sunucu proxy izin listesindeki uç noktalar arasında ayrı bir film/dizi anahtar kelimeleri endpoint'i bulunmuyor.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://raw.githubusercontent.com\&sz=32)
+
+GitHub
+
++3
+
+
+
+Bu nedenle ilk sürümde “felsefi benzerlik” veya “karşıt fikir” gibi güçlü iddiaları yalnızca iki özetin bazı kelimeleri ortak diye üretmemeliyiz. Bu tür ilişkiler için daha güvenilir özellikler ve açıklanabilir kanıtlar gerekiyor.
+
+## 3. Mevcut kişiselleştirilmiş öneri algoritması
+
+`src/core/cinetrack-core.ts` içinde `buildTasteProfileV3` ve `scoreCandidatesV3` kullanılıyor. Çekirdek modelde kullanıcı zevki şu başlıkları içeriyor:
+
+- Tür tercihleri
+- Oyunculara ve yönetmenlere ilişkin kişisel sinyaller
+- Özetlerden çıkarılan kelime tercihleri
+- Film/dizi geçmişinin dağılımı
+- Beğenilen yapımların kimlikleri
+- Film koleksiyonu ve yapım şirketi bağlantıları
+- Bazı oyuncu çiftlerinin birlikte görülme bilgisi
+
+Kişisel puan, içerik durumu ve zamanla azalan sinyal ağırlıkları da profil hesabını etkiliyor. Örneğin tamamlanan ve yüksek puan verilmiş içerikler, yalnızca izlenecek listesine eklenenlere göre daha güçlü sinyal oluşturabiliyor.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://raw.githubusercontent.com\&sz=32)
+
+GitHub
+
++3
+
+
+
+Mevcut `RECOMMENDATION_WEIGHTS_V3` ağırlıkları şunlar:
+
+| Sinyal                      | Ağırlık |
+| --------------------------- | ------- |
+| Tür                         | 0,16    |
+| Medya türü                  | 0,03    |
+| Özet kelimeleri             | 0,12    |
+| Hikâye benzerliği           | 0,11    |
+| Sevilen yapımlarla bağlantı | 0,09    |
+| Oyuncu tercihi              | 0,12    |
+| Tür × oyuncu uyumu          | 0,08    |
+| Kadro uyumu                 | 0,04    |
+| Yönetmen / yaratıcı         | 0,04    |
+| Kalite                      | 0,08    |
+| Kontrollü keşif             | 0,04    |
+| Popülerlik                  | 0,03    |
+| Bağlam                      | 0,03    |
+| Koleksiyon / franchise      | 0,01    |
+| Kaynak sinyali              | 0,02    |
+
+[image](https://www.google.com/s2/favicons?domain=https://raw.githubusercontent.com\&sz=32)
+
+GitHub
+
++3
+
+### Bu algoritma ilişki motoruna nasıl yardımcı olabilir?
+
+Mevcut algoritmadaki tür, özet metni, oyuncu, yönetmen ve franchise hesaplamaları yeniden yazılmadan kullanılabilir. Ancak mevcut puan doğrudan ilişki puanına dönüştürülmemeli.
+
+Örneğin, iki filmin türleri, özet temaları ve oyuncuları benzer olabilir. Bu iki film arasında ilişki bulunduğuna işaret eder; fakat kullanıcının ikisini de seveceği anlamına gelmez. Kullanıcı bir türü veya oyuncuyu genel olarak sevmiyor olabilir.
+
+Dolayısıyla iki ayrı değer gerekir:
+
+- İlişki puanı: Kaynak yapımla hedef yapımın birbirine ne ölçüde ve hangi gerekçeyle bağlı olduğu.
+- Kişisel uyum puanı: Hedef yapımın mevcut CineTrack kullanıcı profiliyle ne kadar uyuştuğu.
+
+Mevcut `scoreCandidatesV3`, ikinci soruyu cevaplamak için uygundur. İlk soru için ayrı bir hesaplama ve sonuç modeli gerekiyor.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://raw.githubusercontent.com\&sz=32)
+
+GitHub
+
++1
+
+
+
+## 4. Favori oyuncuların mevcut sistemdeki rolü
+
+Favori oyuncu altyapısı mevcut ve kullanılabilir durumda.
+
+`FavoriteActorInfo` modeli oyuncu kimliği, adı, görsel yolu ve diğer isteğe bağlı alanları taşıyor. `ActorRecommendationsSection` ise favori oyuncuların `combined_credits` verilerini yüklüyor, aynı yapımda birden fazla favori oyuncu eşleşirse bunları bir araya getiriyor ve rol/kadro sırasını da hesaba katan puanlamayla öneriler oluşturuyor. İstek yönetiminde sınırlı eşzamanlılık ve aynı sorgular için paylaşım da mevcut.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://raw.githubusercontent.com\&sz=32)
+
+GitHub
+
++3
+
+
+
+Aday havuzu da `favoriteActors` alabiliyor ve `person_credits` kaynak türünü kullanıyor. Bu sayede favori oyuncular yeni film/dizi adayları bulmaya yardımcı oluyor.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://raw.githubusercontent.com\&sz=32)
+
+GitHub
+
++1
+
+
+
+Ancak önemli bir nüans var: favori oyuncuların aday bulmaya ve ayrı oyuncu önerilerine katkıda bulunması, `Sana Özel` genel puanında otomatik olarak doğrudan bir “favori oyuncu bonusu” uygulandığı anlamına gelmiyor. `buildTasteProfileV3` ve `scoreCandidatesV3` imzalarında favori oyuncu listesi doğrudan puanlama girdisi değil. Genel profil, kayıtlı içeriklerden öğrenilen oyuncu tercihlerini kullanıyor; favori oyuncular ise havuz kaynaklarında ayrıca etkili.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://raw.githubusercontent.com\&sz=32)
+
+GitHub
+
++2
+
+
+
+İlişki motoru için bu ayrımı korumalıyız. Favori bir oyuncunun iki yapımda bulunması, kişiler üzerinden güçlü bir ilişki kanıtı olabilir; fakat bu tek başına kişisel zevk puanının yerine geçmemeli.
+
+## 5. Yerel TMDB aday havuzu
+
+Bu kısım, yeni motor için en kullanışlı mevcut altyapılardan biri.
+
+Çekirdek kodda şu kapasite sabitleri bulunuyor:
+
+- `POOL_TARGET_CAPACITY = 500`
+- `POOL_LOW_WATERMARK = 250`
+- `POOL_REPLENISH_MIN_NEW = 250`
+
+Film ve dizi havuzları birbirinden bağımsız. Kalıcı kayıtlar profil ve medya türü bazında tarayıcı `localStorage` alanına yazılıyor:
+
+`cinetrack_pool_movie_<profileId>`
+
+`cinetrack_pool_tv_<profileId>`
+
+Havuzla beraber güncellenen kaynak imleçleri de kaydediliyor; popüler, yüksek puanlı, yeni/yayında, tür keşfi, benzer içerikler, favori kişi kredileri ve keşif kaynakları bulunuyor.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://raw.githubusercontent.com\&sz=32)
+
+GitHub
+
++2
+
+
+
+### Havuzda hangi bilgiler saklanıyor?
+
+`PoolCandidateItem` temel olarak şu bilgileri tutuyor:
+
+- Kimlik ve medya türü
+- Başlık ve özet
+- Tür kimlikleri ve tarih
+- TMDB puanı, oy sayısı ve popülerlik
+- Afiş ve arka plan görsel yolu
+- Kaynak türü, kaynak gerekçesi ve kaç kaynaktan bulunduğu
+- Dönem ve popülerlik sınıfı
+- Varsa oyuncu kadrosu, yönetmen/yaratıcı, koleksiyon ve yapım şirketi verileri
+- Varsa mevcut kişisel eşleşme puanı, halkası ve gösterim geçmişi
+
+[image](https://www.google.com/s2/favicons?domain=https://raw.githubusercontent.com\&sz=32)
+
+GitHub
+
++2
+
+Buradaki kritik sınırlama, modelin bir alanı desteklemesi ile o alanın her adayda dolu olması arasındaki farktır. Normalleştirme kodu kadro, yaratıcı ve koleksiyon alanlarını alabiliyor; fakat standart keşif yanıtlarında bu ayrıntılar her zaman bulunmuyor. Şu an `App.tsx` içindeki ayrıntılı veri zenginleştirme akışı, üst sıraya gelen adayların detaylarını ve kredilerini yükleyebiliyor. Dolayısıyla 1.000 adayın tamamı için aynı derinlikte veri bulunduğunu varsayamayız.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://raw.githubusercontent.com\&sz=32)
+
+GitHub
+
++2
+
+
+
+Bu, ilişki motorunda toplu olarak her filmin tüm kadrosunu tekrar indirmememiz gerektiğini gösteriyor. Eldeki verilerle bulunan ilişkileri kullanabilir; eksik kişi veya koleksiyon verisi gerektiğinde ilgili yapımı seçici şekilde zenginleştirebiliriz.
+
+Bir başka ayrım: bu aday havuzu tarayıcıda saklanıyor. `DataDocument` ve sunucu veri dosyasıyla aynı depolama alanı değil. İlişki hesaplarının önbelleği de bu mevcut kullanıcı verisi ve aday havuzundan bağımsız tasarlanabilir; böylece kullanıcı listelerini veya sunucu senkronizasyonunu gereksiz yere değiştirmek zorunda kalmayız.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://raw.githubusercontent.com\&sz=32)
+
+GitHub
+
++2
+
+
+
+## 6. Kullanıcı durumları ve tür filtresi
+
+İlişki motorunun var olan seçim kurallarıyla uyumlu olması için mevcut filtre davranışını aynen kullanması gerekiyor.
+
+`isCandidateEligibleInPool` şu durumları dışlayabiliyor:
+
+- `completed` — izlendi
+- `watchlist` — izleyeceğim
+- `watching` — izliyorum
+- `Preferences.disliked` — ilgilenmiyorum
+- `Preferences.hidden` — gizle
+
+İlk üçü kayıtlı öğenin `status` alanında, diğer ikisi tercihlerde tutuluyor. Bunları ilişki adaylarının kişisel sıralamasına bağlamak mümkün; ancak özellikle karşıt fikir ilişkilerinde ilişkinin kendisi olumsuz bir öneri olarak yorumlanmamalı. Bir içerik kullanıcı tarafından gizlenmişse normal öneri ekranında tekrar sunulmaması da korunmalı.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://raw.githubusercontent.com\&sz=32)
+
+GitHub
+
++1
+
+
+
+Film ve dizi ayrımı da mevcut akışta destekleniyor. `App.tsx`, `targetType` üzerinden film/dizi geçmişini filtreliyor ve havuzları ayrı yükleyebiliyor. Yeni modül bu tür filtresini son ekranda uygulanan bir tercih değil, aday seçiminin başında kesin kapsam kuralı olarak kullanmalı.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://raw.githubusercontent.com\&sz=32)
+
+GitHub
+
++2
+
+
+
+## 7. İlişki Keşif Motoru açısından mevcut durum
+
+| İstenen kabiliyet         | Bugünkü durum                        | Mevcut koddan yararlanma                                         |
+| ------------------------- | ------------------------------------ | ---------------------------------------------------------------- |
+| Anlamsal benzerlik        | Kısmen destekleniyor                 | Özet token'ları, türler ve benzer içerik kaynağı                 |
+| Atmosfer / üslup          | Ayrı ilişki türü yok                 | Özet kullanılabilir; atmosfer etiketleme eksik                   |
+| Kavramsal ilişkiler       | Ayrı kavram modeli yok               | Metin özellikleri başlangıç sağlayabilir                         |
+| Karşıt fikirler           | Tespit mekanizması yok               | Ayrı kavram/ilişki kanıtı gerekiyor                              |
+| Kişi bağlantıları         | Kısmen destekleniyor                 | Kadro/yaratıcı ve oyuncu kredileri                               |
+| Seri / evren bağlantıları | Kısmen destekleniyor                 | Film koleksiyonu bilgisi, TMDB benzer/recommendations kaynakları |
+| Kişisel zevk bağlantısı   | Mevcut profil hazır                  | İlişki puanından ayrı kişisel sıralama                           |
+| İlişki gerekçesi          | Ayrı veri modeli yok                 | Kaynağa dayalı ilişki kanıtı şeması gerekiyor                    |
+| İlişki güven düzeyi       | Ayrı veri modeli yok                 | Veri kapsaması ve kanıt gücüne göre hesaplanmalı                 |
+| İlişki önbelleği          | Havuz ve Zevk Haritası önbelleği var | İlişki kenarları için ayrı önbellek gerekir                      |
+
+TMDB'nin `similar` ve `recommendations` uç noktaları mevcut sunucu proxy izin listesinde bulunuyor. Bunları ilk adayları bulmak için kullanabiliriz; ancak TMDB'nin bir içeriği benzer göstermesi, CineTrack'in ürettiği her ilişki türüne otomatik olarak kanıt sayılmamalı. Özellikle karşıt fikir ve felsefi/atmosferik ilişkiler ayrı gerekçeler gerektirir.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://raw.githubusercontent.com\&sz=32)
+
+GitHub
+
++2
+
+
+
+### En önemli tasarım kararı
+
+İlişki motoru `scoreCandidatesV3` fonksiyonunun içine eklenmemeli. Bu fonksiyon kişisel öneri puanını hesaplayan mevcut işlev olarak kalmalı.
+
+Yeni modülün görevi şu olmalı:
+
+1. Kaynak yapım için havuzdan veya seçici TMDB zenginleştirmesinden ilişki adayları bulmak.
+2. Aday çiftler arasında mevcut metaveriyle desteklenen ilişki türlerini hesaplamak.
+3. Her ilişki için tür, puan, güven, gerekçe ve kullanılan kanıtları kaydetmek.
+4. İlişki sonuçlarını bağımsız olarak önbelleğe almak.
+5. İlişki ekranında ilgili adayları mevcut kullanıcı tercihleri ve kesin medya türü filtresinden geçirerek sıralamak.
+
+Bu yaklaşım, mevcut öneri algoritmasını bozmadan ilişki katmanını eklemeyi sağlar. Aynı zamanda kullanıcı bir yapımı izleme listesine eklediğinde ilişkinin kendisini silmek yerine, yalnızca kişisel gösterim ve sıralama sonucunu güncellememize imkân verir.
+
+## 8. İnceleme sonucunda ulaştığım karar
+
+Mevcut mimaride İlişki Keşif Motoru için temel altyapı hazır: türler, özetler, kişisel geçmiş, kullanıcı durumları, bazı kişi/koleksiyon bilgileri, ayrı film/dizi havuzları ve önbellek mekanizması var.
+
+Eksik olan kısım, bu verileri iki yapım arasında açıklanabilir ve türü belli bir ilişki kaydı hâline getiren bağımsız katman. Ayrıca atmosfer, kavramsal ilişki ve karşıt fikir gibi daha derin türler için mevcut özet-token sisteminden daha fazlasına ihtiyacımız var.
+
+Bir sonraki adımda kod değiştirmeden önce ilişki kayıt şeması, ilişki puanı ile kişisel uyum puanının sınırları ve veri kapsamı/güven kuralları kesinleştirilmeli. Sonra küçük bir film-dizi kümesinde ilişkilerin doğruluğu test edilmeli; ancak bundan sonra ayrı ilişki modülünün uygulanmasına geçmek doğru olur.

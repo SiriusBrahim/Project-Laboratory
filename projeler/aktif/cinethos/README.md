@@ -56,3 +56,7 @@ Film ve dizi takip, keşif ve zevk profilleme platformu.
 - **Dal temizliği:** 21 Aralık'ta remediasyon dokümanları `master` dalına alındı. Dal kararlarının ayrıntısı kaynak depodaki `docs/audits/BRANCH_CONSOLIDATION_REPORT.md` ve `docs/DEVELOPMENT_REMEDIATION_PLAN.md` dosyalarındadır.
 
 > Bu bölüm depo/commit ve konuşmada bildirilen işlem durumunu kaydeder. Proxy'nin canlı çalıştığı, Android uygulamasına bağlandığı veya tüm TMDB isteklerinin proxy üzerinden geçtiği anlamına gelmez.
+
+## Archive v2 kaynak kaydı
+
+CineTrack/Cinethos sohbet sentezleri, tarihsel kod/HTML/PDF ekleri ve kaynak eşlemesi [archive_v2/README.md](./archive_v2/README.md) altında korunur. Arşiv, mevcut [SiriusBrahim/Cinethos](https://github.com/SiriusBrahim/Cinethos) deposundaki kodun güncel derlenebilirliği veya dağıtım durumunun kanıtı değildir.

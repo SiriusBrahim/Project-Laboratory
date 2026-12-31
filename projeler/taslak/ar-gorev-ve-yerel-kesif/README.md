@@ -48,3 +48,7 @@ Konum verisi yalnızca görev deneyimi için gerekli olduğu ölçüde ve açık
 - Ödül finansmanı ve işletme komisyon modeli.
 - Konum doğrulama ve kötüye kullanım risk modeli.
 - AR altyapısı ve cihaz uyumluluğu.
+
+## Archive v2 kaynak kaydı
+
+AR Görev ve Yerel Ödül Uygulaması fikrinin özgün sohbet/karar arşivi [archive_v2/README.md](./archive_v2/README.md) altında korunur. Bu arşiv mevcut ana dal ürün taslağının yerine geçmez.

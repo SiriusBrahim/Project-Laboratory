@@ -11,11 +11,11 @@
 - [x] AI Yazar Stüdyosu
 - [x] Android Icon Pack
 - [ ] Antik Bilgi Ağı
-- [ ] AR Görev ve Yerel Ödül Uygulaması
-- [ ] At Yarışı Analiz Programı
-- [ ] Celebrity Score / Public Pulse
-- [ ] Cinethos (CineTrack)
-- [ ] Dilekçe Stüdyosu AI
+- [x] AR Görev ve Yerel Ödül Uygulaması
+- [x] At Yarışı Analiz Programı
+- [x] Celebrity Score / Public Pulse
+- [x] Cinethos (CineTrack)
+- [x] Dilekçe Stüdyosu AI
 - [ ] Element Savaş Oyunu
 - [ ] İlham Uygulaması
 - [ ] İZ Game
