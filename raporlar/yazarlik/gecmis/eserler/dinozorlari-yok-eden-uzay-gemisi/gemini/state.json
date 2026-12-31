@@ -1,0 +1,12 @@
+{
+  "provider": "gemini",
+  "work_slug": "dinozorlari-yok-eden-uzay-gemisi",
+  "last_reviewed_commit": "5b00613d44d9f0fe59118d7b7556e8a1b8490fcf",
+  "source_readme_sha256": "fc402233413595ce701c051b16fc89ae38055b868cd338c3ed557aaf358c2352",
+  "last_reviewed_at": "2026-12-22T22:39:47Z",
+  "last_successful_run": "2026-12-22T22:39:47Z",
+  "last_chatgpt_handoff_id": 1,
+  "last_run_id": "51188111994",
+  "last_run_attempt": "1",
+  "last_status": "success"
+}
