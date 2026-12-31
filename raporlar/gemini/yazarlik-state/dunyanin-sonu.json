@@ -1,0 +1,12 @@
+{
+  "provider": "gemini",
+  "work_slug": "dunyanin-sonu",
+  "last_reviewed_commit": "fa18d6cd7ab328390a35de01d008a081a6628834",
+  "source_readme_sha256": "4a037ead1bbc387c5251fe0c78779dafba4e1398bdb4b08fe3c6d1c781aa2145",
+  "last_reviewed_at": "2026-12-16T00:12:44Z",
+  "last_successful_run": "2026-12-16T00:12:44Z",
+  "last_chatgpt_handoff_id": 0,
+  "last_run_id": "49680920785",
+  "last_run_attempt": "1",
+  "last_status": "success"
+}
