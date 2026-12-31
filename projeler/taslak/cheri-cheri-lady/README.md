@@ -41,4 +41,4 @@ Kullanıcı, Louie, Lara ve Elias arasındaki aşk üçgenini içeren, yaklaşı
 
 ## archive_v2 tarihsel kaynakları
 
-Bu projenin Gece Yarısı ve Neon Işıkları adıyla arşivlenmiş kaynak kayıtları `archive_v2/` altında korunur; mevcut ana proje kartı ve kapsamı değiştirilmemiştir.
+Bu projenin Gece Yarısı ve Neon Işıkları adıyla arşivlenmiş kaynak kayıtları [`sources/`](./sources/) altında, tarihsel kaynak indeksi [`sources/ARCHIVE_README.md`](./sources/ARCHIVE_README.md) dosyasında korunur; mevcut ana proje kartı ve kapsamı değiştirilmemiştir.

@@ -19,4 +19,4 @@ TMDB ve film afişleri nedeniyle Cinethos ile konu yakınlığı vardır; ancak 
 
 ## Kaynak arşivi
 
-[archive_v2 proje belgeleri](./archive_v2/README.md)
+[Tarihsel kaynak paketi](./sources/ARCHIVE_README.md) — proje durumu, kararlar ve tarihçe bu klasörün kök belgelerindedir.
