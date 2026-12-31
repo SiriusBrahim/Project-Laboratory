@@ -1,0 +1,1914 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0a0b0e">
+<title>CineTrack — Birleşik Derin Sinema Tasarımı</title>
+<style>
+    /* ============ TASARIM SİSTEMİ (İKİ DOSYANIN BİRLEŞİMİ) ============ */
+    :root {
+        /* Sofistike palet: antrasit zemin, füme yüzeyler, yumuşak altın & turkuaz */
+        --bg: #0a0b0e;
+        --panel: rgba(22, 24, 29, 0.62);
+        --panel-solid: #13151a;
+        --line: rgba(255, 255, 255, 0.07);
+        --line-strong: rgba(255, 255, 255, 0.14);
+        --text: #eef0f2;
+        --dim: #8b9099;
+        --dimmer: #676c75;
+        --amber: #d3b579;  /* yumuşak altın (eski adı korundu) */
+        --cyan: #63b8ab;  /* turkuaz */
+        --red: #e0645e;
+        --green: #6fbf8a;
+        --purple: #a58fd0;
+        --radius: 14px;
+        --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        --font-body: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, sans-serif;
+        --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace;
+        --noise: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/></filter><rect width='160' height='160' filter='url(%23n)' opacity='0.55'/></svg>");
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+        margin: 0;
+        background-color: var(--bg);
+        color: var(--text);
+        font-family: var(--font-body);
+        background-image:
+            radial-gradient(circle at 12% 45%, rgba(99, 184, 171, 0.05) 0%, transparent 30%),
+            radial-gradient(circle at 88% 18%, rgba(211, 181, 121, 0.05) 0%, transparent 28%),
+            radial-gradient(circle at 60% 100%, rgba(165, 143, 208, 0.035) 0%, transparent 36%);
+        background-attachment: fixed;
+    }
+
+    /* Film greni — tüm sayfaya sinematik doku */
+    body::after {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background-image: var(--noise);
+        opacity: 0.035;
+        pointer-events: none;
+        z-index: 9999;
+    }
+
+    .font-display { font-family: var(--font-display); }
+    .font-mono { font-family: var(--font-mono); }
+
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+    .icon { width: 1.2em; height: 1.2em; display: inline-block; vertical-align: middle; flex-shrink: 0; }
+
+    .sr-only {
+        position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+        overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+    }
+
+    /* ============ NAVBAR (dosya 1 estetiği + dosya 2 menüsü) ============ */
+    .navbar {
+        background: rgba(10, 11, 14, 0.78);
+        backdrop-filter: blur(18px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        position: sticky; top: 0; z-index: 100;
+        padding: 11px 0;
+    }
+    .nav-container {
+        max-width: 1200px; margin: 0 auto; padding: 0 20px;
+        display: flex; justify-content: space-between; align-items: center; gap: 16px;
+    }
+    .logo {
+        font-family: var(--font-display);
+        font-size: 1.28rem; font-weight: 700; color: var(--text);
+        text-decoration: none; display: flex; align-items: center; gap: 9px; white-space: nowrap;
+        letter-spacing: 0.01em;
+    }
+    .logo .cine { color: var(--text); }
+    .logo .track {
+        background: linear-gradient(90deg, var(--amber), var(--cyan));
+        -webkit-background-clip: text; background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+    .nav-links { display: flex; gap: 24px; }
+    .nav-links a {
+        position: relative; color: var(--dim); text-decoration: none;
+        font-size: 0.85rem; font-weight: 500; letter-spacing: 0.01em;
+        transition: color 0.25s ease;
+    }
+    .nav-links a::after {
+        content: ""; position: absolute; left: 0; right: 100%; bottom: -6px; height: 1px;
+        background: var(--amber); opacity: 0.7;
+        transition: right 0.28s ease;
+    }
+    .nav-links a:hover { color: var(--text); }
+    .nav-links a:hover::after { right: 0; }
+    @media (max-width: 860px) { .nav-links { display: none; } }
+
+    .streak-chip {
+        display: inline-flex; align-items: center; gap: 6px;
+        font-family: var(--font-mono); font-size: 0.66rem; font-weight: 600;
+        color: var(--amber); letter-spacing: 0.05em;
+        background: rgba(211, 181, 121, 0.07);
+        border: 1px solid rgba(211, 181, 121, 0.18);
+        padding: 4px 10px; border-radius: 20px; white-space: nowrap;
+    }
+    @media (max-width: 560px) { .streak-chip { display: none; } }
+
+    .search-box { position: relative; display: flex; align-items: center; }
+    .search-icon { position: absolute; left: 12px; color: var(--dim); pointer-events: none; }
+    .search-input {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid var(--line);
+        border-radius: 20px; padding: 8px 16px 8px 36px;
+        color: var(--text); width: 210px; outline: none; font-size: 0.85rem;
+        font-family: var(--font-body);
+        transition: all 0.3s ease;
+    }
+    .search-input::placeholder { color: var(--dimmer); }
+    .search-input:focus { width: 280px; border-color: var(--amber); background: rgba(255,255,255,0.1); }
+    @media (max-width: 560px) { .search-input { width: 130px; } .search-input:focus { width: 170px; } }
+
+    /* ============ ARAMA AÇILIR SONUÇLARI ============ */
+    .search-dropdown {
+        position: absolute; top: calc(100% + 9px); right: 0; z-index: 300;
+        width: 350px; max-width: 86vw; padding: 8px;
+        background: rgba(19, 21, 26, 0.97); backdrop-filter: blur(20px);
+        border: 1px solid var(--line-strong); border-radius: 14px;
+        box-shadow: 0 18px 44px rgba(0, 0, 0, 0.72);
+        max-height: 430px; overflow-y: auto;
+        opacity: 0; pointer-events: none; transform: translateY(-6px) scale(0.98);
+        transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+    .search-box.open .search-dropdown { opacity: 1; pointer-events: auto; transform: none; }
+    .sr-head {
+        font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.09em;
+        color: var(--dimmer); padding: 6px 10px 8px 10px;
+        display: flex; align-items: center; gap: 6px;
+    }
+    .sr-row {
+        display: flex; align-items: center; gap: 11px; padding: 8px 10px;
+        border-radius: 10px; cursor: pointer; transition: background 0.15s ease;
+    }
+    .sr-row:hover, .sr-row.hl { background: rgba(255, 255, 255, 0.06); }
+    .sr-row.hl { box-shadow: inset 3px 0 0 var(--amber); }
+    .sr-row .sr-meta { flex: 1; min-width: 0; }
+    .sr-row .sr-title { font-size: 0.85rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .sr-row .sr-sub { font-family: var(--font-mono); font-size: 0.62rem; color: var(--dim); margin-top: 2px; }
+    .sr-row .sr-go { color: var(--dimmer); transition: color 0.15s ease; }
+    .sr-row:hover .sr-go, .sr-row.hl .sr-go { color: var(--amber); }
+    .sr-empty { padding: 26px 14px; text-align: center; color: var(--dim); font-size: 0.82rem; line-height: 1.6; }
+
+    .avatar {
+        width: 32px; height: 32px; border-radius: 50%;
+        background: linear-gradient(135deg, #e2c68f, #b58c4f);
+        color: #050507; display: flex; align-items: center; justify-content: center;
+        cursor: pointer; transition: transform 0.2s ease; border: none;
+    }
+    .avatar:hover { transform: scale(1.06); }
+
+    /* ============ KULLANICI ALANI AÇILIR MENÜSÜ ============ */
+    .user-menu-wrap { position: relative; }
+    .user-menu {
+        position: absolute; top: calc(100% + 12px); right: 0; z-index: 200;
+        width: 232px; padding: 8px;
+        background: rgba(19, 21, 26, 0.96); backdrop-filter: blur(20px);
+        border: 1px solid var(--line-strong); border-radius: 14px;
+        box-shadow: 0 18px 44px rgba(0, 0, 0, 0.7);
+        opacity: 0; pointer-events: none;
+        transform: translateY(-6px) scale(0.97);
+        transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+    .user-menu-wrap.open .user-menu { opacity: 1; pointer-events: auto; transform: none; }
+    .user-menu-head { padding: 10px 12px 11px 12px; border-bottom: 1px solid var(--line); margin-bottom: 6px; }
+    .user-menu-head .name { font-size: 0.98rem; color: var(--text); }
+    .user-menu-head .sub { font-size: 0.64rem; letter-spacing: 0.06em; color: var(--amber); margin-top: 3px; }
+    .menu-item {
+        display: flex; align-items: center; gap: 10px; width: 100%;
+        padding: 9px 12px; border: none; background: transparent;
+        color: #c9c9ce; font-family: var(--font-body); font-size: 0.82rem;
+        border-radius: 9px; cursor: pointer; text-align: left;
+        transition: background 0.18s ease, color 0.18s ease;
+    }
+    .menu-item .icon { color: var(--amber); }
+    .menu-item:hover { background: rgba(255, 255, 255, 0.06); color: var(--text); }
+    .menu-item.danger {
+        color: var(--red); margin-top: 6px; padding-top: 11px;
+        border-top: 1px solid var(--line); border-radius: 9px;
+    }
+    .menu-item.danger .icon { color: var(--red); }
+    .menu-item.danger:hover { background: rgba(255, 69, 58, 0.1); color: var(--red); }
+
+    /* ============ KULLANICI PANELİ (menü öğelerinin açtığı ekranlar) ============ */
+    .user-panel {
+        background: var(--panel-solid); border: 1px solid var(--line-strong);
+        border-radius: 16px; width: 100%; max-width: 560px; max-height: 88vh;
+        overflow-y: auto; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.8);
+        transform: scale(0.95); transition: transform 0.28s ease;
+        display: flex; flex-direction: column;
+    }
+    .modal-overlay.active .user-panel { transform: scale(1); }
+    .user-panel-head {
+        display: flex; align-items: center; gap: 13px; padding: 20px 22px 15px 22px;
+        border-bottom: 1px solid var(--line);
+        position: sticky; top: 0; background: rgba(19, 21, 26, 0.97); z-index: 2;
+    }
+    .up-avatar {
+        width: 46px; height: 46px; border-radius: 50%; flex-shrink: 0;
+        background: linear-gradient(135deg, #e2c68f, #b58c4f); color: #10120f;
+        display: flex; align-items: center; justify-content: center;
+    }
+    .up-back {
+        background: transparent; border: 1px solid var(--line-strong); color: var(--dim);
+        width: 32px; height: 32px; border-radius: 50%; cursor: pointer; flex-shrink: 0;
+        display: flex; align-items: center; justify-content: center;
+        transition: all 0.2s ease; padding: 0;
+    }
+    .up-back:hover { border-color: var(--amber); color: var(--amber); background: rgba(255,179,0,0.08); }
+    .up-pane { display: none; padding: 20px 22px 26px 22px; }
+    .up-pane.active { display: block; }
+    .pane-title {
+        font-family: var(--font-display); font-size: 1.02rem; margin: 0 0 16px 0;
+        display: flex; align-items: center; gap: 9px; color: var(--text);
+    }
+    .pane-title .icon { color: var(--amber); }
+
+    .stat-tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .stat-tile {
+        background: rgba(255,255,255,0.03); border: 1px solid var(--line);
+        border-radius: 12px; padding: 14px; text-align: center;
+    }
+    .stat-tile .st-num { font-family: var(--font-mono); font-size: 1.35rem; font-weight: 700; color: var(--amber); }
+    .stat-tile .st-label { font-size: 0.7rem; color: var(--dim); margin-top: 3px; }
+
+    .list-group { margin-bottom: 18px; }
+    .list-group:last-child { margin-bottom: 0; }
+    .list-group-title {
+        display: flex; align-items: center; gap: 8px; font-family: var(--font-display);
+        font-size: 0.95rem; color: var(--text); margin-bottom: 10px;
+    }
+    .list-row {
+        display: flex; align-items: center; gap: 12px; padding: 9px 11px;
+        background: rgba(255,255,255,0.03); border: 1px solid var(--line);
+        border-radius: 10px; margin-bottom: 7px; cursor: pointer;
+        transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .list-row:hover { border-color: var(--line-strong); transform: translateX(3px); }
+    .list-row .lr-title { font-size: 0.85rem; font-weight: 600; }
+    .list-row .lr-meta { font-family: var(--font-mono); font-size: 0.66rem; color: var(--dim); margin-top: 2px; }
+
+    .badge-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+    .badge-tile {
+        display: flex; flex-direction: column; align-items: center; gap: 8px;
+        padding: 16px 10px; border-radius: 12px; text-align: center;
+        background: rgba(255,255,255,0.03); border: 1px solid var(--line);
+        transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+    .badge-tile:hover { transform: translateY(-3px); border-color: rgba(211, 181, 121, 0.4); }
+    .badge-tile .rozet-icon {
+        width: 38px; height: 38px; border-radius: 50%;
+        display: flex; align-items: center; justify-content: center;
+        background: linear-gradient(135deg, #dfc084, #b58c4f); color: #10120f;
+    }
+    .badge-tile .bt-name { font-size: 0.8rem; font-weight: 700; }
+    .badge-tile .bt-desc { font-size: 0.68rem; color: var(--dim); line-height: 1.45; }
+    .badge-tile.locked { opacity: 0.45; }
+    .badge-tile.locked .rozet-icon { background: rgba(255,255,255,0.08); color: var(--dim); }
+    .badge-tile .lock-note { font-family: var(--font-mono); font-size: 0.6rem; color: var(--dimmer); letter-spacing: 0.05em; }
+
+    .mood-row { margin-bottom: 14px; }
+    .mood-row .mr-top { display: flex; justify-content: space-between; font-size: 0.8rem; margin-bottom: 6px; }
+    .mood-row .mr-val { font-family: var(--font-mono); color: var(--amber); font-weight: 700; }
+    .mood-row .mr-title { font-size: 0.8rem; display: block; margin-bottom: 10px; }
+
+    /* Mini bar grafiği (analiz detayı) */
+    .bars { display: flex; align-items: flex-end; gap: 9px; height: 92px; }
+    .bar {
+        background: linear-gradient(180deg, var(--amber), rgba(255, 179, 0, 0.2));
+        border-radius: 4px 4px 0 0; min-height: 4px;
+        transition: filter 0.2s ease;
+    }
+    .bar:hover { filter: brightness(1.2); }
+    .bar-label { font-family: var(--font-mono); font-size: 0.58rem; color: var(--dimmer); text-align: center; margin-top: 6px; }
+    .reason { font-size: 0.72rem; color: var(--dim); line-height: 1.45; margin-top: 2px; }
+
+    .setting-row {
+        display: flex; justify-content: space-between; align-items: center; gap: 14px;
+        padding: 13px 2px; border-bottom: 1px solid var(--line);
+    }
+    .setting-row:last-of-type { border-bottom: none; }
+    .setting-row .sr-name { font-size: 0.85rem; font-weight: 600; }
+    .setting-row .sr-desc { font-size: 0.7rem; color: var(--dim); margin-top: 2px; }
+    .toggle {
+        width: 42px; height: 23px; border-radius: 99px; flex-shrink: 0; cursor: pointer;
+        background: rgba(255,255,255,0.12); position: relative;
+        border: 1px solid var(--line-strong); transition: background 0.2s ease;
+    }
+    .toggle::after {
+        content: ""; position: absolute; top: 2px; left: 2px; width: 17px; height: 17px;
+        border-radius: 50%; background: #86868b; transition: all 0.2s ease;
+    }
+    .toggle.on { background: rgba(211,179,0,0.3); border-color: var(--amber); }
+    .toggle.on::after { left: 21px; background: var(--amber); }
+
+    /* İçgörü paneli: mini poster grid */
+    .mini-grid { grid-template-columns: repeat(3, 1fr); }
+    @media (max-width: 560px) { .mini-grid { grid-template-columns: 1fr; } }
+
+    /* ============ MOBİL UYUM ============ */
+    @media (max-width: 700px) {
+        .container { padding: 0 16px; }
+        .section { margin-top: 34px; }
+        .section-title { font-size: 1.18rem; }
+        .featured-info { padding: 22px 20px; }
+        .featured-info h2 { font-size: 1.55rem; }
+        .featured-desc { font-size: 0.84rem; }
+        .featured-actions .btn { flex: 1; justify-content: center; }
+        .discover-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+        .watched-grid { grid-template-columns: 1fr; }
+        .genre-panel { grid-template-columns: 1fr; text-align: center; }
+        .doughnut { width: 140px; height: 140px; }
+        .sitemap { padding: 22px; margin-top: 42px; }
+        .filter-bar { gap: 8px; }
+        .filter-bar .f-select { flex: 1; min-width: 130px; }
+        .result-count { display: none; }
+        .user-menu { width: 212px; }
+        .modal-poster { min-height: 210px; }
+        .rating-options { grid-template-columns: 1fr; }
+        .user-panel { max-height: 92vh; }
+        .up-pane, #insightBody { padding: 16px 16px 22px 16px; }
+        .bars { height: 72px; }
+    }
+    @media (max-width: 460px) {
+        .tab-btn .hint, .section-title .hint { display: none; }
+        .main-tabs .tab-btn { font-size: 0.95rem; padding: 6px 10px; }
+        .sub-tab-btn { font-size: 0.7rem; padding: 5px 11px; }
+        .user-panel-head { padding: 14px 16px; }
+    }
+
+    /* ============ BÖLÜM BAŞLIKLARI (gradient-text: dosya 2) ============ */
+    .section-title {
+        font-family: var(--font-display);
+        font-size: 1.5rem; margin: 0 0 18px 0;
+        display: flex; align-items: center; gap: 10px;
+        background: linear-gradient(90deg, #eceef1, #d3b579);
+        -webkit-background-clip: text; background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+    .section-title .icon { -webkit-text-fill-color: var(--amber); color: var(--amber); }
+    .section-title .hint {
+        font-family: var(--font-body); font-size: 0.78rem; font-weight: 400;
+        color: var(--dim); -webkit-text-fill-color: var(--dim);
+    }
+    .section { margin-top: 46px; }
+
+    /* ============ PANEL / KART ============ */
+    .panel {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        backdrop-filter: blur(12px);
+    }
+    .panel-pad { padding: 22px; }
+
+    .badge {
+        display: inline-flex; align-items: center; gap: 5px;
+        padding: 3px 9px; border-radius: 12px;
+        font-family: var(--font-mono); font-size: 0.68rem; font-weight: 600;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        color: var(--dim);
+    }
+    .badge-amber { color: var(--amber); border-color: rgba(255,179,0,0.3); background: rgba(255,179,0,0.08); }
+    .badge-cyan  { color: var(--cyan); border-color: rgba(0,229,255,0.3); background: rgba(0,229,255,0.08); }
+    .badge-purple { color: var(--purple); border-color: rgba(191,90,242,0.3); background: rgba(191,90,242,0.08); }
+    .badge-red { color: var(--red); border-color: rgba(255,69,58,0.3); background: rgba(255,69,58,0.08); }
+
+    .btn {
+        display: inline-flex; align-items: center; gap: 7px;
+        background: var(--amber); color: #050507;
+        font-family: var(--font-body); font-weight: 700; font-size: 0.82rem;
+        padding: 9px 16px; border-radius: 8px; cursor: pointer;
+        border: none; text-decoration: none; transition: all 0.25s ease;
+    }
+    .btn:hover { background: #e2c68f; box-shadow: 0 0 18px rgba(211, 181, 121, 0.28); transform: translateY(-1px); }
+    .btn-ghost {
+        background: transparent; color: var(--text);
+        border: 1px solid var(--line-strong);
+    }
+    .btn-ghost:hover { border-color: var(--cyan); color: var(--cyan); box-shadow: 0 0 18px rgba(0,229,255,0.2); background: rgba(0,229,255,0.06); }
+    .btn-danger-ghost { background: transparent; border: 1px solid var(--red); color: var(--red); }
+    .btn-danger-ghost:hover { background: rgba(255,69,58,0.12); box-shadow: 0 0 14px rgba(255,69,58,0.25); }
+    .btn-link {
+        background: transparent; color: var(--cyan); border: none; padding: 4px 0;
+        font-size: 0.82rem; font-weight: 600; cursor: pointer;
+        display: inline-flex; align-items: center; gap: 6px;
+    }
+    .btn-link:hover { filter: brightness(1.25); }
+
+    /* ============ 1. ÖNE ÇIKAN (dosya 2 hero kartı) ============ */
+    .featured {
+        position: relative;
+        display: grid; grid-template-columns: 300px 1fr; gap: 0;
+        background:
+            radial-gradient(90% 130% at 92% 0%, rgba(211, 181, 121, 0.07), transparent 55%),
+            linear-gradient(120deg, rgba(19, 21, 26, 0.94), rgba(27, 30, 37, 0.6));
+        border: 1px solid var(--line); border-radius: 20px;
+        overflow: hidden; margin-top: 26px;
+        box-shadow: 0 30px 70px rgba(0, 0, 0, 0.6);
+    }
+    /* Sinematik üst ışık çizgisi (altın → turkuaz) */
+    .featured::before {
+        content: ""; position: absolute; top: 0; left: 0; right: 0; height: 1px; z-index: 3;
+        background: linear-gradient(90deg, transparent, rgba(211, 181, 121, 0.55) 30%, rgba(99, 184, 171, 0.5) 70%, transparent);
+    }
+    @media (max-width: 700px) { .featured { grid-template-columns: 1fr; } }
+    .featured-info { padding: 32px 34px; display: flex; flex-direction: column; gap: 12px; }
+    .featured-info h2 { font-family: var(--font-display); font-size: 2.15rem; margin: 0; line-height: 1.08; letter-spacing: 0.01em; }
+    .featured-meta { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 0.82rem; color: var(--dim); letter-spacing: 0.03em; }
+    .featured-meta > span + span::before { content: "•"; margin: 0 10px 0 0; color: var(--dimmer); font-size: 0.65rem; }
+    .featured-desc { color: #a8adb5; font-size: 0.9rem; line-height: 1.7; margin: 0; max-width: 560px; }
+    .featured-actions { display: flex; gap: 12px; margin-top: 10px; flex-wrap: wrap; }
+
+    /* ============ ÜRETİLEN POSTER SANATI (yenilik: TMDB görseli yerine palet tabanlı tipografik poster) ============ */
+    .poster-art {
+        position: relative; width: 100%; aspect-ratio: 2/3;
+        display: flex; flex-direction: column; justify-content: flex-end;
+        padding: 14px; overflow: hidden; background: #16161c;
+    }
+    .poster-art::before {
+        content: ""; position: absolute; inset: 0;
+        background: radial-gradient(circle at 70% 15%, rgba(255,255,255,0.28), transparent 55%),
+                    linear-gradient(to top, rgba(5,5,7,0.85) 0%, transparent 55%);
+    }
+    .poster-art::after {
+        content: ""; position: absolute; inset: 0;
+        background-image: var(--noise); opacity: 0.14; mix-blend-mode: overlay;
+    }
+    .poster-art-title {
+        position: relative; z-index: 2;
+        font-family: var(--font-display); font-weight: 700;
+        font-size: 1.05rem; line-height: 1.15; color: #fff;
+        text-shadow: 0 2px 10px rgba(0,0,0,0.55);
+        letter-spacing: 0.01em;
+    }
+    .poster-art-year {
+        position: relative; z-index: 2;
+        font-family: var(--font-mono); font-size: 0.68rem;
+        color: rgba(255,255,255,0.75); margin-top: 3px;
+    }
+    .featured .poster-art { aspect-ratio: auto; min-height: 100%; height: 100%; border-radius: 0; box-shadow: inset -46px 0 80px -46px rgba(10, 11, 14, 0.9); }
+    @media (max-width: 700px) { .featured .poster-art { aspect-ratio: 16/9; height: auto; } }
+    .thumb-art { width: 50px; height: 75px; border-radius: 6px; flex-shrink: 0; padding: 6px; border: 1px solid var(--line); }
+    .thumb-art .poster-art-title { font-size: 0.52rem; line-height: 1.1; }
+    .thumb-art .poster-art-year { display: none; }
+
+    /* ============ 2. ZEVK ANALİZİ (dosya 1 kart düzeni + dosya 2 rozet/grafik) ============ */
+    .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+
+    /* Mobil: kartları yatay kaydırmalı carousel'a çevir */
+    @media (max-width: 900px) {
+        .stats-grid {
+            display: flex;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            gap: 14px;
+            padding-bottom: 6px;
+            scrollbar-width: none;
+        }
+        .stats-grid::-webkit-scrollbar { display: none; }
+        .stat-card { flex: 0 0 84%; scroll-snap-align: center; }
+        .stats-nav { display: inline-flex; gap: 8px; margin-left: auto; }
+    }
+    .stats-nav { display: none; }
+    .scroll-arrow {
+        width: 34px; height: 34px; border-radius: 50%;
+        background: rgba(255, 255, 255, 0.04); border: 1px solid var(--line-strong);
+        color: var(--text); display: flex; align-items: center; justify-content: center;
+        cursor: pointer; padding: 0; transition: all 0.2s ease;
+    }
+    .scroll-arrow:hover {
+        border-color: var(--amber); color: var(--amber);
+        background: rgba(211, 181, 121, 0.08); transform: scale(1.06);
+    }
+    .scroll-arrow:disabled { opacity: 0.35; cursor: default; transform: none; }
+    .stat-card {
+        position: relative; display: flex; flex-direction: column; gap: 9px;
+        transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    /* Kart üstü renk aksan çizgisi */
+    .stat-card::before {
+        content: ""; position: absolute; top: 0; left: 20px; right: 20px; height: 2px;
+        border-radius: 99px; opacity: 0.5;
+        background: linear-gradient(90deg, var(--amber), transparent);
+    }
+    .stat-card.card-cyan::before { background: linear-gradient(90deg, var(--cyan), transparent); }
+    .stat-card.card-red::before { background: linear-gradient(90deg, var(--red), transparent); }
+    .stat-card:hover { transform: translateY(-3px); border-color: var(--line-strong); box-shadow: 0 16px 36px rgba(0, 0, 0, 0.38); }
+    .stat-card h4 { font-family: var(--font-display); font-size: 1.08rem; margin: 1px 0 0 0; letter-spacing: 0.01em; }
+    .stat-card p { color: var(--dim); font-size: 0.8rem; line-height: 1.5; margin: 0; }
+    .metric-value { font-family: var(--font-mono); font-size: 1.5rem; font-weight: 700; color: var(--cyan); }
+    .stat-card .btn, .stat-card .btn-link { align-self: flex-start; margin-top: auto; }
+
+    .rozetler { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+    .rozet {
+        display: inline-flex; align-items: center; gap: 5px;
+        background: linear-gradient(135deg, #dfc084, #b58c4f);
+        color: #10120f; padding: 3px 9px; border-radius: 12px;
+        font-size: 0.68rem; font-weight: 700;
+    }
+
+    /* Radar (yenilik: Chart.js yerine saf SVG) */
+    .radar-wrap { margin-top: auto; display: flex; justify-content: center; }
+
+    /* Meydan okuma */
+    .challenge {
+        background: rgba(255,255,255,0.03); border: 1px solid var(--line);
+        border-radius: 10px; padding: 14px; margin-top: auto;
+    }
+    .challenge h5 { margin: 0 0 4px 0; font-size: 0.85rem; color: var(--amber); }
+    .challenge p { margin: 0 0 10px 0; }
+    .progress-track { width: 100%; height: 8px; background: rgba(255,255,255,0.07); border-radius: 99px; overflow: hidden; }
+    .progress-fill { height: 100%; width: 33%; border-radius: 99px; background: linear-gradient(90deg, var(--amber), var(--cyan)); }
+    .progress-label { font-family: var(--font-mono); font-size: 0.66rem; color: var(--dim); text-align: right; margin-top: 6px; }
+
+    /* Tür dağılımı (yenilik: saf CSS doughnut) */
+    .genre-panel { display: grid; grid-template-columns: 190px 1fr; gap: 26px; align-items: center; margin-top: 14px; }
+    @media (max-width: 620px) { .genre-panel { grid-template-columns: 1fr; } }
+    .doughnut {
+        width: 170px; height: 170px; border-radius: 50%; margin: 0 auto; position: relative;
+        background: conic-gradient(var(--amber) 0 40%, var(--cyan) 40% 65%, var(--red) 65% 80%, var(--purple) 80% 90%, var(--green) 90% 100%);
+        mask: radial-gradient(circle, transparent 44%, #000 45%);
+        -webkit-mask: radial-gradient(circle, transparent 44%, #000 45%);
+    }
+    .doughnut-center {
+        position: absolute; inset: 0; display: flex; flex-direction: column;
+        align-items: center; justify-content: center;
+        font-family: var(--font-mono); font-size: 0.7rem; color: var(--dim);
+    }
+    .genre-legend { display: flex; flex-direction: column; gap: 10px; }
+    .legend-row { display: grid; grid-template-columns: 12px 1fr auto; align-items: center; gap: 10px; font-size: 0.83rem; color: #c9c9ce; }
+    .legend-dot { width: 12px; height: 12px; border-radius: 4px; }
+    .legend-pct { font-family: var(--font-mono); font-size: 0.78rem; color: var(--dim); }
+
+    .add-form { display: flex; gap: 10px; flex-wrap: wrap; }
+    .add-form input {
+        flex: 1; min-width: 220px; background: rgba(255,255,255,0.05);
+        border: 1px solid var(--line-strong); border-radius: 9px;
+        padding: 11px 14px; color: var(--text); font-size: 0.9rem;
+        outline: none; font-family: var(--font-body);
+    }
+    .add-form input::placeholder { color: var(--dimmer); }
+    .add-form input:focus { border-color: var(--amber); }
+
+    /* ============ 4. SON İZLEDİKLERİM (dosya 1 kompakt kartları) ============ */
+    .watched-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(225px, 1fr)); gap: 13px; }
+    .watched-card {
+        display: flex; align-items: center; gap: 12px; padding: 11px 13px;
+        background: linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+        border: 1px solid var(--line); border-radius: 12px;
+        cursor: pointer; transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .watched-card:hover { transform: translateY(-2px); border-color: rgba(255,255,255,0.22); }
+    .watched-card-content { display: flex; flex-direction: column; gap: 4px; flex: 1; min-width: 0; }
+    .watched-card-header { display: flex; justify-content: space-between; align-items: center; }
+    .watched-title {
+        font-family: var(--font-display); font-size: 0.95rem; margin: 0;
+        white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .watched-date { font-size: 0.72rem; color: var(--dim); margin: 0; display: flex; align-items: center; gap: 5px; }
+    .delete-btn {
+        background: transparent; border: none; color: var(--red); cursor: pointer;
+        padding: 2px; display: flex; align-items: center; border-radius: 4px; transition: background 0.2s;
+    }
+    .delete-btn:hover { background: rgba(255,69,58,0.15); }
+
+    /* ============ 5. KEŞFET & SANA ÖZEL ============ */
+    .main-tabs { display: flex; gap: 10px; margin-bottom: 18px; border-bottom: 1px solid var(--line); padding-bottom: 10px; flex-wrap: wrap; }
+    .tab-btn {
+        background: transparent; border: none; color: var(--dim);
+        font-family: var(--font-display); font-size: 1.1rem; font-weight: 600;
+        cursor: pointer; padding: 8px 16px; border-radius: 9px;
+        display: flex; align-items: center; gap: 8px; transition: all 0.25s ease;
+    }
+    .tab-btn:hover { color: var(--text); background: rgba(255,255,255,0.05); }
+    .tab-btn.active { color: var(--amber); background: rgba(255,179,0,0.1); }
+    .tab-btn .hint { font-family: var(--font-body); font-size: 0.72rem; color: var(--dim); font-weight: 400; }
+
+    .sub-tabs { display: flex; gap: 8px; margin-bottom: 18px; flex-wrap: wrap; }
+    .sub-tab-btn {
+        background: rgba(255,255,255,0.04); border: 1px solid var(--line);
+        color: #a1a1a6; font-family: var(--font-mono); font-size: 0.75rem;
+        padding: 6px 14px; border-radius: 20px; cursor: pointer; transition: all 0.2s ease;
+        display: inline-flex; align-items: center; gap: 6px;
+    }
+    .sub-tab-btn:hover { color: var(--text); border-color: var(--line-strong); }
+    .sub-tab-btn.active { color: #050507; background: var(--amber); border-color: var(--amber); font-weight: 700; }
+
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    /* Önemli: .discover-grid (display:grid) altta tanımlandığı için
+       alt sekme gizleme kuralı daha yüksek özgüllükle yazılmalı */
+    .discover-grid.sub-pane { display: none; }
+    .discover-grid.sub-pane.active { display: grid; }
+
+    /* ============ FİLTRE BARI (yenilik) ============ */
+    .filter-bar {
+        display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+        padding: 12px 14px; margin-bottom: 16px;
+        background: rgba(255,255,255,0.03); border: 1px solid var(--line);
+        border-radius: 12px;
+    }
+    .seg {
+        display: inline-flex; gap: 2px; padding: 3px;
+        background: rgba(255,255,255,0.05); border: 1px solid var(--line);
+        border-radius: 20px;
+    }
+    .seg-btn {
+        background: transparent; border: none; color: var(--dim); cursor: pointer;
+        font-family: var(--font-body); font-size: 0.78rem; font-weight: 600;
+        padding: 5px 14px; border-radius: 16px; transition: all 0.2s ease;
+    }
+    .seg-btn:hover { color: var(--text); }
+    .seg-btn.active { background: var(--amber); color: #050507; }
+    .f-select {
+        background: rgba(255,255,255,0.05); border: 1px solid var(--line-strong);
+        color: var(--text); border-radius: 8px; padding: 7px 12px;
+        font-family: var(--font-body); font-size: 0.8rem;
+        outline: none; cursor: pointer; transition: border-color 0.2s ease;
+    }
+    .f-select option { background: var(--panel-solid); color: var(--text); }
+    .f-select:focus { border-color: var(--amber); }
+    .result-count { margin-left: auto; font-size: 0.68rem; color: var(--dim); }
+    .empty-state {
+        grid-column: 1 / -1; text-align: center; padding: 54px 20px;
+        color: var(--dim); font-size: 0.88rem; line-height: 1.6;
+        border: 1px dashed var(--line-strong); border-radius: 12px;
+    }
+
+    .discover-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(172px, 1fr)); gap: 18px; }
+
+    .poster-card {
+        background: var(--panel); border-radius: 12px; overflow: hidden;
+        border: 1px solid var(--line); cursor: pointer; position: relative;
+        transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+    .poster-card:hover {
+        transform: translateY(-6px);
+        border-color: rgba(211, 181, 121, 0.55);
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(211, 181, 121, 0.12);
+    }
+    .poster-card .poster-art { border-radius: 0; }
+
+    .poster-match {
+        position: absolute; top: 8px; left: 8px; z-index: 6;
+        background: rgba(5,5,7,0.82); backdrop-filter: blur(8px);
+        border: 1px solid rgba(0,229,255,0.4); color: var(--cyan);
+        padding: 3px 7px; border-radius: 6px;
+        font-family: var(--font-mono); font-size: 0.66rem; font-weight: 700;
+    }
+    .poster-type {
+        position: absolute; bottom: 8px; right: 8px; z-index: 6;
+        background: rgba(5,5,7,0.82); backdrop-filter: blur(8px);
+        border: 1px solid rgba(255,255,255,0.18); color: #d1d1d6;
+        padding: 2px 7px; border-radius: 6px;
+        font-family: var(--font-mono); font-size: 0.62rem; font-weight: 700;
+    }
+
+    .poster-actions {
+        position: absolute; top: 8px; right: 8px; z-index: 6;
+        display: flex; flex-direction: column; gap: 5px;
+        opacity: 0; transform: translateX(6px);
+        transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+    .poster-card:hover .poster-actions, .poster-actions:focus-within { opacity: 1; transform: translateX(0); }
+    .action-btn {
+        width: 28px; height: 28px; border-radius: 50%;
+        background: rgba(5,5,7,0.85); backdrop-filter: blur(8px);
+        border: 1px solid rgba(255,255,255,0.18); color: #d1d1d6;
+        display: flex; align-items: center; justify-content: center;
+        cursor: pointer; padding: 0; transition: all 0.2s ease;
+    }
+    .action-btn:hover { transform: scale(1.15); color: #fff; }
+    .action-btn.act-plus:hover { border-color: var(--amber); color: var(--amber); background: rgba(255,179,0,0.22); }
+    .action-btn.act-eye:hover { border-color: var(--cyan); color: var(--cyan); background: rgba(0,229,255,0.22); }
+    .action-btn.act-check:hover { border-color: var(--green); color: var(--green); background: rgba(48,209,88,0.22); }
+    .action-btn.act-no:hover { border-color: var(--red); color: var(--red); background: rgba(255,69,58,0.22); }
+    .action-btn.on-plus { background: var(--amber); color: #050507; border-color: var(--amber); }
+    .action-btn.on-eye { background: var(--cyan); color: #050507; border-color: var(--cyan); }
+    .action-btn.on-check { background: var(--green); color: #050507; border-color: var(--green); }
+    .action-btn.on-no { background: var(--red); color: #fff; border-color: var(--red); }
+
+    .poster-info { padding: 11px 12px 13px; }
+    .poster-info h5 { margin: 0 0 6px; font-family: var(--font-display); font-size: 0.88rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .poster-info-footer { display: flex; justify-content: space-between; align-items: center; }
+    .tmdb-rating { font-family: var(--font-mono); font-size: 0.73rem; color: var(--amber); font-weight: 600; display: inline-flex; align-items: center; gap: 4px; }
+    .poster-year { font-family: var(--font-mono); font-size: 0.72rem; color: var(--dim); }
+
+    /* ============ SITEMAP (dosya 1) ============ */
+    .sitemap { margin-top: 60px; padding: 30px; border-radius: 16px; }
+    .sitemap-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 26px; }
+    .sitemap-col-title {
+        font-family: var(--font-display); font-size: 0.95rem; color: var(--amber);
+        margin: 0 0 12px 0; padding-bottom: 7px;
+        border-bottom: 1px solid rgba(255,179,0,0.2);
+        display: flex; align-items: center; gap: 7px;
+    }
+    .sitemap-col-title.cy { color: var(--cyan); border-color: rgba(0,229,255,0.2); }
+    .sitemap-col-title.pu { color: var(--purple); border-color: rgba(191,90,242,0.2); }
+    .sitemap-col-title.gr { color: var(--green); border-color: rgba(48,209,88,0.2); }
+    .sitemap-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+    .sitemap-list a {
+        color: #a1a1a6; text-decoration: none; font-size: 0.8rem;
+        display: inline-flex; align-items: center; gap: 7px;
+        transition: color 0.2s ease, transform 0.2s ease;
+    }
+    .sitemap-list a:hover { color: var(--text); transform: translateX(3px); }
+    .footer-copyright {
+        text-align: center; font-family: var(--font-mono); font-size: 0.72rem; color: var(--dimmer);
+        margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--line);
+        display: flex; align-items: center; justify-content: center; gap: 7px;
+    }
+
+    /* ============ MODAL (iki dosyanın birleşimi: detay + değerlendirme) ============ */
+    .modal-overlay {
+        position: fixed; inset: 0; z-index: 1000;
+        background: rgba(6, 7, 10, 0.85); backdrop-filter: blur(12px);
+        display: flex; align-items: center; justify-content: center;
+        opacity: 0; pointer-events: none; transition: opacity 0.3s ease; padding: 20px;
+    }
+    .modal-overlay.active { opacity: 1; pointer-events: auto; }
+    .modal-content {
+        background: var(--panel-solid); border: 1px solid var(--line-strong);
+        border-radius: 16px; width: 100%; max-width: 640px; max-height: 88vh;
+        overflow-y: auto; position: relative;
+        box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+        transform: scale(0.93); transition: transform 0.3s ease;
+        display: grid; grid-template-columns: 210px 1fr;
+    }
+    .modal-overlay.active .modal-content { transform: scale(1); }
+    @media (max-width: 600px) { .modal-content { grid-template-columns: 1fr; } .modal-poster { height: 230px; } }
+    .modal-poster { width: 100%; height: 100%; min-height: 330px; object-fit: cover; display: block; }
+    .modal-body { padding: 24px; display: flex; flex-direction: column; gap: 10px; }
+    .modal-close {
+        position: absolute; top: 12px; right: 12px; z-index: 10;
+        background: rgba(0,0,0,0.6); border: 1px solid var(--line-strong);
+        color: var(--text); width: 32px; height: 32px; border-radius: 50%;
+        cursor: pointer; display: flex; align-items: center; justify-content: center;
+        transition: all 0.2s;
+    }
+    .modal-close:hover { background: var(--red); border-color: var(--red); color: #fff; }
+    .modal-meta { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 0.82rem; }
+    .modal-title { font-family: var(--font-display); font-size: 1.55rem; margin: 2px 0 0 0; }
+    .modal-director { margin: 0; font-size: 0.8rem; color: var(--dim); }
+    .modal-overview { font-size: 0.86rem; color: #a1a1a6; line-height: 1.65; margin: 4px 0 0 0; }
+    .rating-block { border-top: 1px solid var(--line); margin-top: 10px; padding-top: 16px; }
+    .rating-block h4 { font-size: 0.95rem; color: var(--cyan); margin: 0 0 12px 0; }
+    .rating-options { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .rating-option {
+        display: flex; flex-direction: column; align-items: center; gap: 7px;
+        padding: 14px 8px; border-radius: 12px; background: rgba(255,255,255,0.04);
+        border: 2px solid transparent; cursor: pointer; transition: all 0.2s ease;
+        font-family: var(--font-body); font-size: 0.78rem; font-weight: 600; color: #c9c9ce;
+    }
+    .rating-option:hover { background: rgba(255,255,255,0.08); }
+    .rating-option.sel-like { background: rgba(48,209,88,0.14); border-color: var(--green); color: var(--green); }
+    .rating-option.sel-neutral { background: rgba(255,179,0,0.14); border-color: var(--amber); color: var(--amber); }
+    .rating-option.sel-dislike { background: rgba(255,69,58,0.14); border-color: var(--red); color: var(--red); }
+    .rating-feedback { text-align: center; font-size: 0.78rem; color: var(--dim); margin: 10px 0 0 0; min-height: 1em; }
+</style>
+</head>
+<body>
+
+<!-- ============ SVG İKON SPRITE (dosya 1) ============ -->
+<svg xmlns="http://www.w3.org/2000/svg" class="sr-only" aria-hidden="true">
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 4v4m5-4v4m5-4v4M7 16v4m5-4v4m5-4v4M3 9h18M3 15h18" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.7 6.3.9-4.55 4.43 1.08 6.27L12 17.14l-5.63 2.96 1.08-6.27L2.9 9.4l6.3-.9L12 2.8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 12 7-12 7V5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="2.7" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-fire" viewBox="0 0 24 24"><path d="M13.5 2.5c.7 4-2.9 4.5-1.8 7.8 1.8-1.1 3-2.7 3.2-4.2 3.3 2.4 5.1 5.4 4.1 9.1-.9 3.5-3.7 6-7.3 6-4.5 0-7.7-3.1-7.7-7.4 0-3.1 1.9-5.6 4.7-7.7-.2 3.1.6 4.4 1.7 5.1.1-3.2 2-5.1 3.1-8.7Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-library" viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5v-17ZM4 5v16m4-15h8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-trailer" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m10 9 5 3-5 3V9Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 21a8 8 0 0 1 16 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-thumbs-down" viewBox="0 0 24 24"><path d="M10 3H5.5a2 2 0 0 0-1.9 1.4l-1.3 4A2 2 0 0 0 4.2 11H9l-1 6.1A2.5 2.5 0 0 0 10.5 20L16 13h3V4h-3l-2-1h-4ZM19 4h3v9h-3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-thumbs-up" viewBox="0 0 24 24"><path d="M14 21h4.5a2 2 0 0 0 1.9-1.4l1.3-4A2 2 0 0 0 19.8 13H15l1-6.1A2.5 2.5 0 0 0 13.5 4L8 11H5v9h3l2 1h4ZM5 20H2v-9h3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-neutral" viewBox="0 0 24 24"><path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.86 9.86 0 0 1-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="6" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.3 10.9 15.7 7.1M8.3 13.1l7.4 3.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8.1 8.1 0 0 0-15.5-2m-.5-4v4h4M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 3v4M8 3v4M3 10h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-dna" viewBox="0 0 24 24"><path d="M7 3c0 5 10 5 10 9s-10 4-10 9M17 3c0 5-10 5-10 9s10 4 10 9M8.5 6h7M8.5 18h7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="#" class="logo">
+            <svg class="icon" style="color: var(--amber);"><use href="#i-film"/></svg>
+            <span><span class="cine">Cine</span><span class="track">Track</span></span>
+        </a>
+        <div class="nav-links">
+            <a href="#">Keşfet</a>
+            <a href="#">Analiz</a>
+            <a href="#">Profilim</a>
+            <a href="#">Topluluk</a>
+        </div>
+        <div class="search-box" id="searchBox">
+            <svg class="icon search-icon"><use href="#i-search"/></svg>
+            <input type="text" id="navSearch" placeholder="Film, yönetmen veya tür ara..." class="search-input" autocomplete="off">
+            <div class="search-dropdown" id="searchDropdown"></div>
+        </div>
+        <span class="streak-chip"><svg class="icon" style="width:1em;height:1em;"><use href="#i-fire"/></svg> 12 GÜN SERİ</span>
+        <div class="user-menu-wrap" id="userMenuWrap">
+            <button class="avatar" id="avatarBtn" title="Kullanıcı Alanı" aria-haspopup="true" aria-expanded="false">
+                <svg class="icon"><use href="#i-user"/></svg>
+            </button>
+            <div class="user-menu" role="menu">
+                <div class="user-menu-head">
+                    <div class="name font-display">İbrahim Yıldız</div>
+                    <div class="sub font-mono">SİNEFİL • 12 GÜN SERİ</div>
+                </div>
+                <button class="menu-item" data-view="profilim" role="menuitem"><svg class="icon"><use href="#i-user"/></svg> Profilim</button>
+                <button class="menu-item" data-view="listeler" role="menuitem"><svg class="icon"><use href="#i-bookmark"/></svg> İzleme Listelerim</button>
+                <button class="menu-item" data-view="rozetler" role="menuitem"><svg class="icon"><use href="#i-star"/></svg> Rozetlerim</button>
+                <button class="menu-item" data-view="zevk" role="menuitem"><svg class="icon"><use href="#i-dna"/></svg> Zevk Profilim</button>
+                <button class="menu-item" data-view="ayarlar" role="menuitem"><svg class="icon"><use href="#i-refresh"/></svg> Ayarlar</button>
+                <button class="menu-item danger" role="menuitem"><svg class="icon"><use href="#i-close"/></svg> Oturumu Kapat</button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<main class="container">
+
+    <!-- ============ 1. ÖNE ÇIKAN İÇERİK ============ -->
+    <div class="featured" id="featuredCard">
+        <div class="poster-art" id="featuredPoster"></div>
+        <div class="featured-info">
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="badge badge-amber font-mono"><svg class="icon" style="width:1em;height:1em;"><use href="#i-fire"/></svg> GÜNÜN SEÇİMİ</span>
+                <span class="badge font-mono" id="featuredType">FİLM</span>
+            </div>
+            <h2 id="featuredTitle">Blade Runner 2049</h2>
+            <div class="featured-meta font-mono">
+                <span style="color: var(--amber); font-weight:700;"><svg class="icon" style="width:1em;height:1em;"><use href="#i-star"/></svg> <span id="featuredRating">8.0</span></span>
+                <span id="featuredYear">2017</span>
+                <span id="featuredDirector">Denis Villeneuve</span>
+            </div>
+            <p class="featured-desc" id="featuredOverview">Genç bir Blade Runner olan Memur K, toplumdan geriye kalanı kaosa sürükleme potansiyeline sahip uzun süredir gömülü bir sırrı ortaya çıkarır.</p>
+            <div class="featured-actions">
+                <button class="btn"><svg class="icon"><use href="#i-bookmark"/></svg> İzleme Listeme Ekle</button>
+                <button class="btn btn-ghost"><svg class="icon"><use href="#i-trailer"/></svg> Fragman İzle</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ 2. ZEVK ANALİZİ & İSTATİSTİKLER ============ -->
+    <div class="section">
+        <h3 class="section-title">
+            <svg class="icon"><use href="#i-dna"/></svg>
+            Zevk Analizi &amp; İstatistikler
+            <span class="stats-nav">
+                <button class="scroll-arrow" id="statPrev" aria-label="Önceki kart"><svg class="icon"><use href="#i-left"/></svg></button>
+                <button class="scroll-arrow" id="statNext" aria-label="Sonraki kart"><svg class="icon"><use href="#i-right"/></svg></button>
+            </span>
+        </h3>
+        <div class="stats-grid" id="statsGrid">
+            <div class="panel panel-pad stat-card">
+                <span class="badge badge-amber font-mono"><svg class="icon" style="width:1em;height:1em;"><use href="#i-fire"/></svg> GENEL PROFİL</span>
+                <h4 class="font-display">Distopya İlgin</h4>
+                <p>Son 6 ayda distopik temalara ilgin <strong style="color: var(--amber);">%40</strong> arttı.</p>
+                <div class="rozetler">
+                    <span class="rozet"><svg class="icon" style="width:0.95em;height:0.95em;"><use href="#i-star"/></svg> Sinefil</span>
+                    <span class="rozet"><svg class="icon" style="width:0.95em;height:0.95em;"><use href="#i-check"/></svg> 100 Film</span>
+                    <span class="rozet"><svg class="icon" style="width:0.95em;height:0.95em;"><use href="#i-network"/></svg> Kaşif</span>
+                </div>
+                <button class="btn-link" data-insight="profil">Detay Gör <span style="font-family: var(--font-mono);">→</span></button>
+            </div>
+
+            <div class="panel panel-pad stat-card card-cyan">
+                <span class="badge badge-cyan font-mono"><svg class="icon" style="width:1em;height:1em;"><use href="#i-star"/></svg> ATMOSFER &amp; DUYGU</span>
+                <h4 class="font-display">Melankolik <span class="metric-value" style="font-size:1rem;">+72</span></h4>
+                <p>Hüzünlü ama derinlikli atmosferleri tercih ediyorsun.</p>
+                <div class="radar-wrap">
+                    <svg width="220" height="215" viewBox="0 0 220 215" style="max-width:100%;">
+                        <g stroke="rgba(255,255,255,0.1)" fill="none">
+                            <polygon points="110,30 186.1,85.3 157,174.7 63,174.7 33.9,85.3"/>
+                            <polygon points="110,56.7 160.7,93.5 141.3,153.2 78.7,153.2 59.3,93.5"/>
+                            <polygon points="110,83.3 135.3,104.6 125.7,126.6 94.3,126.6 84.7,104.6"/>
+                            <path d="M110 110 L110 30 M110 110 L186.1 85.3 M110 110 L157 174.7 M110 110 L63 174.7 M110 110 L33.9 85.3"/>
+                        </g>
+                        <polygon points="110,42 155.6,95.2 124.1,129.4 74.7,158.5 41.5,87.8"
+                                 fill="rgba(99, 184, 171, 0.15)" stroke="#63b8ab" stroke-width="1.6"/>
+                        <g fill="#d3b579" stroke="#f2f4f6" stroke-width="1">
+                            <circle cx="110" cy="42" r="2.6"/><circle cx="155.6" cy="95.2" r="2.6"/>
+                            <circle cx="124.1" cy="129.4" r="2.6"/><circle cx="74.7" cy="158.5" r="2.6"/>
+                            <circle cx="41.5" cy="87.8" r="2.6"/>
+                        </g>
+                        <g font-family="ui-monospace, Consolas, monospace" font-size="9.5" fill="#86868b">
+                            <text x="110" y="18" text-anchor="middle">Melankolik 85</text>
+                            <text x="192" y="80" text-anchor="start">Gerilim 60</text>
+                            <text x="163" y="192" text-anchor="start">Neşeli 30</text>
+                            <text x="57" y="192" text-anchor="end">Epik 75</text>
+                            <text x="28" y="80" text-anchor="end">Deneysel 90</text>
+                        </g>
+                    </svg>
+                </div>
+                <button class="btn-link" data-insight="kanit">Kanıt Listesi <span style="font-family: var(--font-mono);">→</span></button>
+            </div>
+
+            <div class="panel panel-pad stat-card card-red">
+                <span class="badge badge-red font-mono"><svg class="icon" style="width:1em;height:1em;"><use href="#i-clock"/></svg> KÖR NOKTA &amp; MEYDAN OKUMA</span>
+                <h4 class="font-display">Tarkovsky <span class="metric-value" style="font-size:1rem; color: var(--red);">0</span></h4>
+                <p>Varoluşsal bilim kurgu seviyorsun ama henüz izlemedin.</p>
+                <div class="challenge">
+                    <h5 class="font-display">Haftalık Meydan Okuma</h5>
+                    <p class="font-mono" style="font-size:0.68rem; color: var(--dim);">BU HAFTA 3 FARKLI ÜLKEDEN FİLM İZLE</p>
+                    <div class="progress-track"><div class="progress-fill"></div></div>
+                    <div class="progress-label">1/3 TAMAMLANDI</div>
+                </div>
+                <button class="btn btn-danger-ghost" data-insight="kor"><svg class="icon"><use href="#i-play"/></svg> Keşfet</button>
+            </div>
+        </div>
+
+        <!-- Tür dağılımı: saf CSS doughnut (yenilik) -->
+        <div class="panel panel-pad" style="margin-top: 14px;">
+            <span class="badge badge-purple font-mono"><svg class="icon" style="width:1em;height:1em;"><use href="#i-library"/></svg> TÜR DAĞILIMI</span>
+            <div class="genre-panel">
+                <div>
+                    <div class="doughnut"></div>
+                    <div style="text-align:center; margin-top:10px; font-family: var(--font-mono); font-size:0.7rem; color: var(--dim);">SON 6 AY • 100 İÇERİK</div>
+                </div>
+                <div class="genre-legend">
+                    <div class="legend-row"><span class="legend-dot" style="background:#d3b579;"></span> Bilim Kurgu <span class="legend-pct">%40</span></div>
+                    <div class="legend-row"><span class="legend-dot" style="background:#63b8ab;"></span> Dram <span class="legend-pct">%25</span></div>
+                    <div class="legend-row"><span class="legend-dot" style="background:#e0645e;"></span> Gerilim <span class="legend-pct">%15</span></div>
+                    <div class="legend-row"><span class="legend-dot" style="background:#a58fd0;"></span> Arthouse <span class="legend-pct">%10</span></div>
+                    <div class="legend-row"><span class="legend-dot" style="background:#6fbf8a;"></span> Aksiyon <span class="legend-pct">%10</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ 3. BUGÜN NE İZLEDİN? ============ -->
+    <div class="section">
+        <h3 class="section-title">
+            <svg class="icon"><use href="#i-fire"/></svg>
+            Bugün Ne İzledin? <span class="hint">İzlediğin filmi/diziyi kaydet, analizine anında eklensin.</span>
+        </h3>
+        <div class="panel panel-pad">
+            <form class="add-form" id="addForm">
+                <input type="text" id="movieInput" placeholder="Film veya dizi adı girin (Örn: Interstellar) — tür TMDB'den otomatik gelir" required>
+                <button type="submit" class="btn"><svg class="icon"><use href="#i-search"/></svg> Ara &amp; Listeye Ekle</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ============ 4. SON İZLEDİKLERİM ============ -->
+    <div class="section">
+        <h3 class="section-title">
+            <svg class="icon"><use href="#i-clock"/></svg>
+            Son İzlediklerim <span class="hint">(Son 5 İçerik)</span>
+        </h3>
+        <div class="watched-grid" id="watchedList"></div>
+    </div>
+
+    <!-- ============ 5. KEŞFET & SANA ÖZEL ============ -->
+    <div class="section">
+        <div class="main-tabs">
+            <button class="tab-btn active font-display" id="tabBtn-kesfet" onclick="switchTab('kesfet')">
+                <svg class="icon" style="color: var(--amber);"><use href="#i-eye"/></svg>
+                Keşfet <span class="hint">(TMDB Önerileri)</span>
+            </button>
+            <button class="tab-btn font-display" id="tabBtn-sanaozel" onclick="switchTab('sanaozel')">
+                <svg class="icon" style="color: var(--cyan);"><use href="#i-star"/></svg>
+                Sana Özel <span class="hint">(Algoritma Seçimleri)</span>
+            </button>
+        </div>
+
+        <!-- KEŞFET -->
+        <div class="tab-pane active" id="pane-kesfet">
+            <div class="filter-bar" data-tab="kesfet">
+                <div class="seg" data-filter="type">
+                    <button type="button" class="seg-btn active" data-val="all">Tümü</button>
+                    <button type="button" class="seg-btn" data-val="FİLM">Film</button>
+                    <button type="button" class="seg-btn" data-val="DİZİ">Dizi</button>
+                </div>
+                <select class="f-select" data-filter="genre">
+                    <option value="all">Tüm Türler</option>
+                    <option value="Bilim Kurgu">Bilim Kurgu</option>
+                    <option value="Dram">Dram</option>
+                    <option value="Gerilim">Gerilim</option>
+                    <option value="Aksiyon">Aksiyon</option>
+                    <option value="Arthouse">Arthouse</option>
+                    <option value="Suç">Suç</option>
+                    <option value="Gizem">Gizem</option>
+                    <option value="Tarih">Tarih</option>
+                </select>
+                <select class="f-select" data-filter="sort">
+                    <option value="default">Sıralama: Önerilen</option>
+                    <option value="match">Uyum Yüzdesi (Yüksek)</option>
+                    <option value="rating">TMDB Puanı (Yüksek)</option>
+                    <option value="year">Yıl (Yeniden Eskiye)</option>
+                    <option value="az">İsim (A-Z)</option>
+                </select>
+                <span class="result-count" data-count>—</span>
+            </div>
+            <div class="sub-tabs">
+                <button class="sub-tab-btn active" id="subBtn-gundem" onclick="switchSub('gundem')"><svg class="icon" style="width:1em;height:1em;"><use href="#i-fire"/></svg> Gündemdekiler</button>
+                <button class="sub-tab-btn" id="subBtn-yuksek" onclick="switchSub('yuksek')"><svg class="icon" style="width:1em;height:1em;"><use href="#i-star"/></svg> Yüksek Puanlılar</button>
+                <button class="sub-tab-btn" id="subBtn-yakinda" onclick="switchSub('yakinda')"><svg class="icon" style="width:1em;height:1em;"><use href="#i-calendar"/></svg> Yakında Vizyonda</button>
+                <button class="sub-tab-btn" id="subBtn-cevher" onclick="switchSub('cevher')"><svg class="icon" style="width:1em;height:1em;"><use href="#i-dna"/></svg> Gizli Cevherler</button>
+            </div>
+            <div class="discover-grid sub-pane active" id="subPane-gundem"></div>
+            <div class="discover-grid sub-pane" id="subPane-yuksek"></div>
+            <div class="discover-grid sub-pane" id="subPane-yakinda"></div>
+            <div class="discover-grid sub-pane" id="subPane-cevher"></div>
+        </div>
+
+        <!-- SANA ÖZEL -->
+        <div class="tab-pane" id="pane-sanaozel">
+            <div class="panel panel-pad" style="margin-bottom:18px; display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+                <span class="badge badge-cyan font-mono"><svg class="icon" style="width:1em;height:1em;"><use href="#i-dna"/></svg> SİNYAL</span>
+                <p style="margin:0; font-size:0.82rem; color:#a1a1a6;">Bu seçimler; melankolik atmosfer, varoluşsal bilim kurgu ve yavaş sinema sinyallerine göre hesaplandı.</p>
+            </div>
+            <div class="filter-bar" data-tab="sanaozel">
+                <div class="seg" data-filter="type">
+                    <button type="button" class="seg-btn active" data-val="all">Tümü</button>
+                    <button type="button" class="seg-btn" data-val="FİLM">Film</button>
+                    <button type="button" class="seg-btn" data-val="DİZİ">Dizi</button>
+                </div>
+                <select class="f-select" data-filter="genre">
+                    <option value="all">Tüm Türler</option>
+                    <option value="Bilim Kurgu">Bilim Kurgu</option>
+                    <option value="Dram">Dram</option>
+                    <option value="Gerilim">Gerilim</option>
+                    <option value="Aksiyon">Aksiyon</option>
+                    <option value="Arthouse">Arthouse</option>
+                    <option value="Suç">Suç</option>
+                    <option value="Gizem">Gizem</option>
+                    <option value="Tarih">Tarih</option>
+                </select>
+                <select class="f-select" data-filter="sort">
+                    <option value="default">Sıralama: Önerilen</option>
+                    <option value="match">Uyum Yüzdesi (Yüksek)</option>
+                    <option value="rating">TMDB Puanı (Yüksek)</option>
+                    <option value="year">Yıl (Yeniden Eskiye)</option>
+                    <option value="az">İsim (A-Z)</option>
+                </select>
+                <span class="result-count" data-count>—</span>
+            </div>
+            <div class="discover-grid" id="sanaozelGrid"></div>
+        </div>
+    </div>
+
+    <!-- ============ SİTE HARİTASI ============ -->
+    <div class="panel sitemap">
+        <div class="sitemap-grid">
+            <div>
+                <h4 class="sitemap-col-title"><svg class="icon"><use href="#i-film"/></svg> Keşfet &amp; İçerik</h4>
+                <ul class="sitemap-list">
+                    <li><a href="#"><svg class="icon" style="width:1em;height:1em;"><use href="#i-fire"/></svg> Gündemdekiler</a></li>
+                    <li><a href="#"><svg class="icon" style="width:1em;height:1em;"><use href="#i-star"/></svg> Yüksek Puanlılar</a></li>
+                    <li><a href="#"><svg class="icon" style="width:1em;height:1em;"><use href="#i-calendar"/></svg> Yakında Vizyonda</a></li>
+                    <li><a href="#"><svg class="icon" style="width:1em;height:1em;"><use href="#i-dna"/></svg> Gizli Cevherler</a></li>
+                    <li><a href="#"><svg class="icon" style="width:1em;height:1em;"><use href="#i-search"/></svg> Gelişmiş Arama</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="sitemap-col-title cy"><svg class="icon"><use href="#i-dna"/></svg> Analiz &amp; İstatistik</h4>
+                <ul class="sitemap-list">
+                    <li><a href="#"><svg class="icon" style="width:1em;height:1em;"><use href="#i-dna"/></svg> Zevk Profili</a></li>
+                    <li><a href="#"><svg class="icon" style="width:1em;height:1em;"><use href="#i-star"/></svg> Atmosfer Haritası</a></li>
+                    <li><a href="#"><svg class="icon" style="width:1em;height:1em;"><use href="#i-clock"/></svg> Kör Noktalar</a></li>
+                    <li><a href="#"><svg class="icon" style="width:1em;height:1em;"><use href="#i-library"/></svg> Yıl Özeti</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="sitemap-col-title pu"><svg class="icon"><use href="#i-user"/></svg> Kullanıcı Alanı</h4>
+                <ul class="sitemap-list">
+                    <li><a href="#"><svg class="icon" style="width:1em;height:1em;"><use href="#i-user"/></svg> Profilim</a></li>
+                    <li><a href="#"><svg class="icon" style="width:1em;height:1em;"><use href="#i-bookmark"/></svg> İzleme Listeleri</a></li>
+                    <li><a href="#"><svg class="icon" style="width:1em;height:1em;"><use href="#i-star"/></svg> Rozetler</a></li>
+                    <li><a href="#"><svg class="icon" style="width:1em;height:1em;"><use href="#i-refresh"/></svg> Ayarlar</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="sitemap-col-title gr"><svg class="icon"><use href="#i-network"/></svg> Topluluk</h4>
+                <ul class="sitemap-list">
+                    <li><a href="#"><svg class="icon" style="width:1em;height:1em;"><use href="#i-library"/></svg> Film İncelemeleri</a></li>
+                    <li><a href="#"><svg class="icon" style="width:1em;height:1em;"><use href="#i-film"/></svg> Sinefil Tartışmaları</a></li>
+                    <li><a href="#"><svg class="icon" style="width:1em;height:1em;"><use href="#i-network"/></svg> Listeni Paylaş</a></li>
+                    <li><a href="#"><svg class="icon" style="width:1em;height:1em;"><use href="#i-refresh"/></svg> Öneri Algoritması</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="sitemap-col-title"><svg class="icon"><use href="#i-library"/></svg> Kurumsal &amp; Destek</h4>
+                <ul class="sitemap-list">
+                    <li><a href="#"><svg class="icon" style="width:1em;height:1em;"><use href="#i-film"/></svg> CineTrack Hakkında</a></li>
+                    <li><a href="#"><svg class="icon" style="width:1em;height:1em;"><use href="#i-network"/></svg> TMDB API Hakkında</a></li>
+                    <li><a href="#"><svg class="icon" style="width:1em;height:1em;"><use href="#i-library"/></svg> SSS</a></li>
+                    <li><a href="#"><svg class="icon" style="width:1em;height:1em;"><use href="#i-user"/></svg> İletişim</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <svg class="icon" style="color: var(--amber);"><use href="#i-film"/></svg>
+            © 2026 CineTrack — Sinema Tutkunları İçin Derin Analiz Platformu.
+        </div>
+    </div>
+</main>
+
+<!-- ============ DETAY + DEĞERLENDİRME MODALI ============ -->
+<div class="modal-overlay" id="modal">
+    <div class="modal-content">
+        <button class="modal-close" id="modalClose"><svg class="icon"><use href="#i-close"/></svg></button>
+        <div class="poster-art" id="modalPoster" style="min-height:330px;"></div>
+        <div class="modal-body">
+            <div class="modal-meta font-mono">
+                <span class="badge badge-amber" id="modalGenre"><svg class="icon" style="width:1em;height:1em;"><use href="#i-film"/></svg> Bilim Kurgu</span>
+                <span style="color: var(--amber); font-weight:700;" id="modalRating"><svg class="icon" style="width:1em;height:1em;"><use href="#i-star"/></svg> 8.7</span>
+                <span style="color: var(--dim);" id="modalYear"><svg class="icon" style="width:1em;height:1em;"><use href="#i-calendar"/></svg> 2014</span>
+            </div>
+            <h3 class="modal-title" id="modalTitle">Interstellar</h3>
+            <p class="modal-director" id="modalDirector">Yönetmen: Christopher Nolan</p>
+            <p class="modal-overview" id="modalOverview">Film özeti burada yer alacak.</p>
+            <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:6px;">
+                <button class="btn"><svg class="icon"><use href="#i-bookmark"/></svg> İzleme Listeme Ekle</button>
+                <button class="btn btn-ghost"><svg class="icon"><use href="#i-trailer"/></svg> Fragman İzle</button>
+            </div>
+            <div class="rating-block">
+                <h4>Bu içeriği nasıl buldun?</h4>
+                <div class="rating-options">
+                    <div class="rating-option" data-rate="like" onclick="rateMovie('like')">
+                        <svg class="icon" style="width:1.6em;height:1.6em;color: var(--green);"><use href="#i-thumbs-up"/></svg>
+                        Beğendim
+                    </div>
+                    <div class="rating-option" data-rate="neutral" onclick="rateMovie('neutral')">
+                        <svg class="icon" style="width:1.6em;height:1.6em;color: var(--amber);"><use href="#i-neutral"/></svg>
+                        Kararsızım
+                    </div>
+                    <div class="rating-option" data-rate="dislike" onclick="rateMovie('dislike')">
+                        <svg class="icon" style="width:1.6em;height:1.6em;color: var(--red);"><use href="#i-thumbs-down"/></svg>
+                        Beğenmedim
+                    </div>
+                </div>
+                <p class="rating-feedback" id="ratingFeedback"></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ============ KULLANICI ALANI PANELİ (menü öğelerinin hedefleri) ============ -->
+<div class="modal-overlay" id="userPanel">
+    <div class="user-panel">
+        <div class="user-panel-head">
+            <button class="up-back" id="userPanelBack" title="Menüye Dön"><svg class="icon" style="transform: rotate(180deg);"><use href="#i-play"/></svg></button>
+            <div class="up-avatar"><svg class="icon" style="width:1.3em;height:1.3em;"><use href="#i-user"/></svg></div>
+            <div style="flex:1;">
+                <div class="name font-display" style="font-size:1.1rem;">İbrahim Yıldız</div>
+                <div class="font-mono" style="font-size:0.64rem; color: var(--amber); letter-spacing:0.06em; margin-top:2px;">SİNEFİL • 12 GÜN SERİ</div>
+            </div>
+            <button class="modal-close" id="userPanelClose" style="position: static;"><svg class="icon"><use href="#i-close"/></svg></button>
+        </div>
+
+        <!-- PROFİLİM -->
+        <div class="up-pane active" id="up-profilim">
+            <h4 class="pane-title"><svg class="icon"><use href="#i-user"/></svg> Profilim</h4>
+            <div class="stat-tiles">
+                <div class="stat-tile"><div class="st-num">128</div><div class="st-label">İzlenen İçerik</div></div>
+                <div class="stat-tile"><div class="st-num">12</div><div class="st-label">Kazanılan Rozet</div></div>
+                <div class="stat-tile"><div class="st-num">4</div><div class="st-label">Aktif Liste</div></div>
+                <div class="stat-tile"><div class="st-num" style="color: var(--cyan);">1120<small style="font-size:0.7rem;"> SA</small></div><div class="st-label">Toplam İzleme Süresi</div></div>
+            </div>
+            <p style="font-size:0.8rem; color:#a1a1a6; line-height:1.6; margin:16px 0 0 0;">
+                CineTrack'a 2024'te katıldın. Son 6 ayda distopik bilim kurgu ve yavaş sinema eğilimin öne çıkıyor.
+                Haftalık meydan okumalarda %78 başarı oranın var.
+            </p>
+        </div>
+
+        <!-- LİSTELERİM -->
+        <div class="up-pane" id="up-listeler">
+            <h4 class="pane-title"><svg class="icon"><use href="#i-bookmark"/></svg> İzleme Listelerim</h4>
+            <div class="list-group">
+                <div class="list-group-title"><svg class="icon" style="color: var(--amber);"><use href="#i-bookmark"/></svg> İzlenecekler <span class="badge badge-amber font-mono" id="cnt-izlenecek"></span></div>
+                <div id="rows-izlenecek"></div>
+            </div>
+            <div class="list-group">
+                <div class="list-group-title"><svg class="icon" style="color: var(--cyan);"><use href="#i-eye"/></svg> Şu An İzliyorum <span class="badge badge-cyan font-mono" id="cnt-izliyorum"></span></div>
+                <div id="rows-izliyorum"></div>
+            </div>
+            <div class="list-group">
+                <div class="list-group-title"><svg class="icon" style="color: var(--green);"><use href="#i-check"/></svg> Bu Ay İzledim <span class="badge font-mono" id="cnt-izledim" style="color: var(--green);"></span></div>
+                <div id="rows-izledim"></div>
+            </div>
+        </div>
+
+        <!-- ROZETLERİM -->
+        <div class="up-pane" id="up-rozetler">
+            <h4 class="pane-title"><svg class="icon"><use href="#i-star"/></svg> Rozetlerim</h4>
+            <div class="badge-grid">
+                <div class="badge-tile">
+                    <div class="rozet-icon"><svg class="icon"><use href="#i-star"/></svg></div>
+                    <span class="bt-name">Sinefil</span>
+                    <span class="bt-desc">50+ film incelemesi yazdı</span>
+                </div>
+                <div class="badge-tile">
+                    <div class="rozet-icon"><svg class="icon"><use href="#i-check"/></svg></div>
+                    <span class="bt-name">100 Film</span>
+                    <span class="bt-desc">100 içerik izlendi</span>
+                </div>
+                <div class="badge-tile">
+                    <div class="rozet-icon"><svg class="icon"><use href="#i-network"/></svg></div>
+                    <span class="bt-name">Kaşif</span>
+                    <span class="bt-desc">10 farklı ülke sineması</span>
+                </div>
+                <div class="badge-tile">
+                    <div class="rozet-icon"><svg class="icon"><use href="#i-dna"/></svg></div>
+                    <span class="bt-name">Distopya Ustası</span>
+                    <span class="bt-desc">20 distopik içerik</span>
+                </div>
+                <div class="badge-tile locked">
+                    <div class="rozet-icon"><svg class="icon"><use href="#i-clock"/></svg></div>
+                    <span class="bt-name">Gece Kuşu</span>
+                    <span class="bt-desc">30 gece 02:00 sonrası izleme</span>
+                    <span class="lock-note">18/30</span>
+                </div>
+                <div class="badge-tile locked">
+                    <div class="rozet-icon"><svg class="icon"><use href="#i-library"/></svg></div>
+                    <span class="bt-name">Klasikler Konuşur</span>
+                    <span class="bt-desc">Öncesi 1980 — 25 film</span>
+                    <span class="lock-note">17/25</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ZEVK PROFİLİM -->
+        <div class="up-pane" id="up-zevk">
+            <h4 class="pane-title"><svg class="icon"><use href="#i-dna"/></svg> Zevk Profilim</h4>
+            <div class="mood-row">
+                <div class="mr-top"><span>Distopya İlgi Artışı</span><span class="mr-val">+%40</span></div>
+                <div class="progress-track"><div class="progress-fill" style="width:70%;"></div></div>
+            </div>
+            <div class="mood-row">
+                <div class="mr-top"><span>Melankolik Atmosfer</span><span class="mr-val" style="color: var(--cyan);">+72</span></div>
+                <div class="progress-track"><div class="progress-fill" style="width:72%;"></div></div>
+            </div>
+            <div class="mood-row">
+                <div class="mr-top"><span>Deneysel / Yavaş Sinema</span><span class="mr-val" style="color: var(--purple);">+90</span></div>
+                <div class="progress-track"><div class="progress-fill" style="width:90%;"></div></div>
+            </div>
+            <div class="challenge" style="margin-top:18px;">
+                <h5 class="font-display">Aktif Kör Nokta: Tarkovsky</h5>
+                <p style="font-size:0.75rem; color: var(--dim); margin:0;">Varoluşsal bilim kurgu sinyallerine göre 3 Tarkovsky filmi listenin başında bekliyor.</p>
+            </div>
+        </div>
+
+        <!-- AYARLAR -->
+        <div class="up-pane" id="up-ayarlar">
+            <h4 class="pane-title"><svg class="icon"><use href="#i-refresh"/></svg> Ayarlar</h4>
+            <div class="setting-row">
+                <div><div class="sr-name">Koyu Tema</div><div class="sr-desc">Sinematik karanlık arayüz</div></div>
+                <div class="toggle on" data-setting="tema"></div>
+            </div>
+            <div class="setting-row">
+                <div><div class="sr-name">E-posta Bildirimleri</div><div class="sr-desc">Haftalık özet ve meydan okuma hatırlatmaları</div></div>
+                <div class="toggle on" data-setting="eposta"></div>
+            </div>
+            <div class="setting-row">
+                <div><div class="sr-name">Listemi Herkese Aç</div><div class="sr-desc">Topluluk incelemelerin görünür olur</div></div>
+                <div class="toggle" data-setting="gizlilik"></div>
+            </div>
+            <div class="setting-row">
+                <div><div class="sr-name">Spoiler Koruması</div><div class="sr-desc">İzlemediklerin için özet ve yorumları gizle</div></div>
+                <div class="toggle on" data-setting="spoiler"></div>
+            </div>
+            <div class="setting-row">
+                <div><div class="sr-name">Otomatik Fragman Oynatma</div><div class="sr-desc">Detay ekranlarında ses kapalı önizleme</div></div>
+                <div class="toggle" data-setting="fragman"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ============ ZEVK ANALİZİ İÇGÖRÜ PANELİ (kart butonlarının hedefi) ============ -->
+<div class="modal-overlay" id="insightPanel">
+    <div class="user-panel">
+        <div class="user-panel-head">
+            <div class="up-avatar" id="insightIcon"><svg class="icon" style="width:1.3em;height:1.3em;"><use href="#i-dna"/></svg></div>
+            <div style="flex:1;">
+                <div class="name font-display" id="insightTitle" style="font-size:1.05rem;"></div>
+                <div class="font-mono" id="insightSub" style="font-size:0.64rem; color: var(--amber); letter-spacing:0.06em; margin-top:2px;"></div>
+            </div>
+            <button class="modal-close" id="insightClose" style="position: static;"><svg class="icon"><use href="#i-close"/></svg></button>
+        </div>
+        <div id="insightBody" style="padding: 20px 22px 26px 22px;"></div>
+    </div>
+</div>
+
+<script>
+/* ============ SAHNE ARKASI: GÖRSEL DEMO VERİSİ (canlı veri yok) ============ */
+const DB = {
+    "Blade Runner 2049": { y: 2017, d: "Denis Villeneuve", g: "Bilim Kurgu / Gizem", r: "8.0", t: "FİLM", m: 90, c: ["#ff8c42", "#12384b"],
+        ov: "Genç bir Blade Runner olan Memur K, toplumdan geriye kalanı kaosa sürükleme potansiyeline sahip uzun süredir gömülü bir sırrı ortaya çıkarır." },
+    "Stalker": { y: 1979, d: "Andrei Tarkovsky", g: "Sanat / Arthouse", r: "8.1", t: "FİLM", m: 88, c: ["#6e7a47", "#241f14"],
+        ov: "Oda'nın gizemli gücüne inanan iki adam, rehberleri Stalker'la birlikte umutlarının ve arzularının gerçekleşebileceği yasak bölgeye doğru bir yolculuğa çıkar." },
+    "Solaris": { y: 1972, d: "Andrei Tarkovsky", g: "Bilim Kurgu / Dram", r: "8.0", t: "FİLM", m: 89, c: ["#4db6ac", "#0a1e26"],
+        ov: "Dünya yörüngesindeki gizemli bir okyanus, bilim insanlarının bastırılmış anılarını ve vicdan azabını fiziksel gerçekliğe dönüştürür." },
+    "Mirror": { y: 1974, d: "Andrei Tarkovsky", g: "Sanat / Arthouse", r: "8.1", t: "FİLM", m: 91, c: ["#8d6e63", "#1a1410"],
+        ov: "Bir şairin anıları, rüyaları ve ailesinin tarihine dokunarak insan hatıralarının ve zamanın doğasının şiirsel bir keşfine dönüşür." },
+    "Nostalghia": { y: 1983, d: "Andrei Tarkovsky", g: "Sanat / Arthouse", r: "8.2", t: "FİLM", m: 87, c: ["#9e9d24", "#181407"],
+        ov: "İtalya'da araştırma yapan bir Rus yazar, vatan hasreti ve yabancı bir kadının çılgın ricası arasında anlam arayışına sürüklenir." },
+    "The Matrix": { y: 1999, d: "Wachowski Kardeşler", g: "Bilim Kurgu", r: "8.7", t: "FİLM", m: 93, c: ["#1f6b46", "#04120b"],
+        ov: "Bilgisayar korsanı Neo, yaşadığı dünyanın gerçek olmadığını keşfeder ve insanlığı kurtarmak için makinelere karşı mücadeleye katılır." },
+    "Oppenheimer": { y: 2023, d: "Christopher Nolan", g: "Biyografi / Dram", r: "8.1", t: "FİLM", m: 85, c: ["#a3271b", "#260d09"],
+        ov: "Amerikalı bilim insanı J. Robert Oppenheimer'ın II. Dünya Savaşı sırasında atom bombasını geliştirme sürecindeki rolü ve sonrasında yaşadıkları anlatılıyor." },
+    "Se7en": { y: 1995, d: "David Fincher", g: "Gerilim", r: "8.6", t: "FİLM", m: 84, c: ["#454b52", "#101317"],
+        ov: "İki dedektif, yedi ölümcül günahı temel alan cinayetler işleyen bir seri katilin peşine düşer." },
+    "Dune: Part Two": { y: 2024, d: "Denis Villeneuve", g: "Bilim Kurgu / Aksiyon", r: "8.5", t: "FİLM", m: 92, c: ["#e0a458", "#5c3f1c"],
+        ov: "Paul Atreides, ailesini yok eden komplo kurucularına karşı intikam mücadelesi verirken Chani ve Fremen'ler ile birleşir." },
+    "Severance": { y: 2022, d: "Dan Erickson / Ben Stiller", g: "Dizi / Bilim Kurgu", r: "8.7", t: "DİZİ", m: 94, c: ["#00b8d4", "#07223a"],
+        ov: "Lumon Industries çalışanlarının iş ve kişisel anılarını tıbbi bir prosedürle birbirinden ayıran deneysel bir çalışma ortamında yaşanan gizemli olaylar." },
+    "Interstellar": { y: 2014, d: "Christopher Nolan", g: "Bilim Kurgu / Dram", r: "8.7", t: "FİLM", m: 96, c: ["#3f51b5", "#0a0d2a"],
+        ov: "İnsanlığın sonu yaklaşırken, bir grup kâşif insan neslinin devamını sağlamak adına solucan deliğinden geçerek galaksiler arası bilinmez bir yolculuğa çıkar." },
+    "The Dark Knight": { y: 2008, d: "Christopher Nolan", g: "Aksiyon / Suç", r: "9.0", t: "FİLM", m: 97, c: ["#4a5560", "#080a0d"],
+        ov: "Batman, Teğmen Gordon ve Savcı Harvey Dent, Gotham'ı organize suçtan temizlemeye çalışırken Joker adında kaotik bir suç dehasıyla yüzleşir." },
+    "Fight Club": { y: 1999, d: "David Fincher", g: "Dram / Psikolojik", r: "8.8", t: "FİLM", m: 91, c: ["#c2185b", "#1c0a12"],
+        ov: "Uykusuzluk çeken bir büro çalışanı ve karizmatik bir sabun satıcısı, kısa sürede yeraltı dövüş kulübüne dönüşen gizli bir organizasyon kurar." },
+    "Gladiator II": { y: 2024, d: "Ridley Scott", g: "Aksiyon / Epik", r: "Bekleniyor", t: "FİLM", m: 82, c: ["#c98a2e", "#31220e"],
+        ov: "Lucius, Maximus'un kahramanca ölümünden yıllar sonra Roma İmparatorluğu'nun kaderini değiştirmek için arenaya adım atar." },
+    "Joker: Folie à Deux": { y: 2024, d: "Todd Phillips", g: "Suç / Müzikal", r: "Bekleniyor", t: "FİLM", m: 76, c: ["#8e24aa", "#1b0f21"],
+        ov: "Arthur Fleck, Arkham Tımarhanesi'nde geçirdiği günlerde Harley Quinn ile tanışır ve suç ortaklığı müzikal bir çılgınlığa dönüşür." },
+    "Mickey 17": { y: 2025, d: "Bong Joon-ho", g: "Bilim Kurgu", r: "Bekleniyor", t: "FİLM", m: 81, c: ["#26a69a", "#0b2226"],
+        ov: "Tükenmez bir uzay kolonisinde tekrar tekrar klonlanan ve her ölümünde hatıralarıyla yeniden dirilen bir sömürge işçisinin hikayesi." },
+    "Coherence": { y: 2013, d: "James Ward Byrkit", g: "Bilim Kurgu / Gizem", r: "7.2", t: "FİLM", m: 95, c: ["#42a5f5", "#0d1530"],
+        ov: "Bir kuyruklu yıldızın Dünya'ya yakın geçtiği gece akşam yemeğinde buluşan sekiz arkadaş, paralel gerçekliklerin çakışmasıyla akıl almaz bir kaosa sürüklenir." },
+    "Primer": { y: 2004, d: "Shane Carruth", g: "Bilim Kurgu", r: "6.8", t: "FİLM", m: 98, c: ["#8d6e63", "#171110"],
+        ov: "Garajlarında yanlışlıkla zaman yolculuğu yapabilen bir cihaz icat eden iki mühendisin kontrolünü kaybettikleri karmaşık süreci konu alır." },
+    "Moon": { y: 2009, d: "Duncan Jones", g: "Bilim Kurgu / Gizem", r: "7.8", t: "FİLM", m: 94, c: ["#b0bec5", "#16222e"],
+        ov: "Ay'daki maden istasyonunda üç yıllık tek kişilik görevini tamamlamak üzere olan bir astronotun akıl sağlığı ile gerçeklik arasındaki sınır kaybolur." },
+    "Taxi Driver": { y: 1976, d: "Martin Scorsese", g: "Dram / Suç", r: "8.3", t: "FİLM", m: 86, c: ["#b71c1c", "#0f0f0f"],
+        ov: "New York'ta gece taksiciliği yapan akıl sağlığı bozulmuş bir Vietnam savaşı gazisinin şehirdeki yozlaşmaya karşı verdiği tek kişilik mücadele." },
+    "Chernobyl": { y: 2019, d: "Craig Mazin / Johan Renck", g: "Dizi / Dram / Tarih", r: "9.4", t: "DİZİ", m: 89, c: ["#9e9d24", "#16190a"],
+        ov: "1986 yılında Çernobil nükleer santralinde meydana gelen insanlık tarihinin en büyük felaketlerinden birinin perde arkası ve fedakarlık hikayeleri." },
+    "Arrival": { y: 2016, d: "Denis Villeneuve", g: "Bilim Kurgu / Dram", r: "7.9", t: "FİLM", m: 97, c: ["#7986cb", "#0a0e2b"],
+        ov: "Dünyaya inen gizemli uzay gemileriyle iletişim kurmak amacıyla görevlendirilen bir dilbilimcinin insanlığın kaderini değiştirecek keşfi." },
+    "True Detective": { y: 2014, d: "Nic Pizzolatto", g: "Dizi / Suç", r: "8.9", t: "DİZİ", m: 87, c: ["#bf8f30", "#12140c"],
+        ov: "Louisiana'da 17 yıl boyunca çözülemeyen seri cinayetlerin izini süren iki dedektifin karanlık ve felsefi mücadelesi." }
+};
+
+const WATCHED = [
+    { title: "Blade Runner 2049", date: "Bugün", badge: "Bilim Kurgu", cls: "badge-amber" },
+    { title: "Stalker", date: "Dün", badge: "Arthouse", cls: "badge-cyan" },
+    { title: "The Matrix", date: "3 gün önce", badge: "Bilim Kurgu", cls: "badge-amber" },
+    { title: "Oppenheimer", date: "5 gün önce", badge: "Dram", cls: "badge-purple" },
+    { title: "Se7en", date: "Geçen hafta", badge: "Gerilim", cls: "badge-red" }
+];
+
+const SECTIONS = {
+    gundem: ["Dune: Part Two", "Severance", "Oppenheimer"],
+    yuksek: ["Interstellar", "The Dark Knight", "Fight Club"],
+    yakinda: ["Gladiator II", "Joker: Folie à Deux", "Mickey 17"],
+    cevher: ["Coherence", "Primer", "Moon", "Taxi Driver"],
+    sanaozel: ["Chernobyl", "Arrival", "True Detective", "Severance"]
+};
+
+/* ============ POSTER ÜRETİCİ ============ */
+function posterArt(title, extraClass) {
+    const m = DB[title];
+    return `<div class="poster-art ${extraClass || ''}" style="background: linear-gradient(165deg, ${m.c[0]} 0%, ${m.c[1]} 78%);">
+        <span class="poster-art-title">${title}</span>
+        <span class="poster-art-year">${m.y}</span>
+    </div>`;
+}
+
+function actionButtons() {
+    return `<div class="poster-actions">
+        <button class="action-btn act-plus" title="İzleme Listesine Ekle (+)"><svg class="icon"><use href="#i-plus"/></svg></button>
+        <button class="action-btn act-eye" title="Şu An İzliyorum (o)"><svg class="icon"><use href="#i-eye"/></svg></button>
+        <button class="action-btn act-check" title="İzledim (✓)"><svg class="icon"><use href="#i-check"/></svg></button>
+        <button class="action-btn act-no" title="İlgilenmiyorum"><svg class="icon"><use href="#i-thumbs-down"/></svg></button>
+    </div>`;
+}
+
+function posterCard(title) {
+    const m = DB[title];
+    return `<div class="poster-card" data-title="${title}">
+        <div class="poster-match">%${m.m} UYUM</div>
+        ${actionButtons()}
+        ${posterArt(title)}
+        <span class="poster-type">${m.t}</span>
+        <div class="poster-info">
+            <h5>${title}</h5>
+            <div class="poster-info-footer">
+                <span class="tmdb-rating"><svg class="icon" style="width:1em;height:1em;"><use href="#i-star"/></svg> ${m.r}</span>
+                <span class="poster-year">${m.y}</span>
+            </div>
+        </div>
+    </div>`;
+}
+
+/* ============ RENDER ============ */
+function render() {
+    // Öne çıkan
+    const f = DB["Blade Runner 2049"];
+    const fp = document.getElementById('featuredPoster');
+    fp.style.background = `linear-gradient(165deg, ${f.c[0]} 0%, ${f.c[1]} 78%)`;
+    fp.innerHTML = `<span class="poster-art-title" style="font-size:1.5rem;">Blade Runner 2049</span><span class="poster-art-year">2017</span>`;
+
+    // Son izlenenler
+    document.getElementById('watchedList').innerHTML = WATCHED.map(w => `
+        <div class="watched-card" data-title="${w.title}">
+            ${posterArt(w.title, 'thumb-art')}
+            <div class="watched-card-content">
+                <div class="watched-card-header">
+                    <span class="badge font-mono ${w.cls}">${w.badge}</span>
+                    <button class="delete-btn" title="Sil"><svg class="icon"><use href="#i-close"/></svg></button>
+                </div>
+                <h4 class="watched-title">${w.title}</h4>
+                <p class="watched-date font-mono"><svg class="icon" style="width:1em;height:1em;"><use href="#i-calendar"/></svg> İzlendi: ${w.date}</p>
+            </div>
+        </div>`).join('');
+
+    // Keşfet alt sekmeleri + Sana Özel (filtreler uygulanarak)
+    Object.keys(SECTIONS).forEach(key => renderSection(key));
+}
+
+/* ============ FİLTRE & SIRALAMA MEKANİĞİ (görsel demo) ============ */
+const FILTERS = {
+    kesfet:   { type: 'all', genre: 'all', sort: 'default' },
+    sanaozel: { type: 'all', genre: 'all', sort: 'default' }
+};
+const SUB_KEYS = ['gundem', 'yuksek', 'yakinda', 'cevher'];
+
+function activeSubOfKesfet() {
+    return SUB_KEYS.find(k => document.getElementById('subBtn-' + k).classList.contains('active')) || 'gundem';
+}
+
+function filteredList(list, tab) {
+    const f = FILTERS[tab];
+    let out = list.filter(t => {
+        const m = DB[t];
+        if (f.type !== 'all' && m.t !== f.type) return false;
+        if (f.genre !== 'all' && !m.g.includes(f.genre)) return false;
+        return true;
+    });
+    const rating = t => parseFloat(DB[t].r) || -1;
+    if (f.sort === 'rating')      out = [...out].sort((a, b) => rating(b) - rating(a));
+    else if (f.sort === 'match')  out = [...out].sort((a, b) => DB[b].m - DB[a].m);
+    else if (f.sort === 'year')   out = [...out].sort((a, b) => DB[b].y - DB[a].y);
+    else if (f.sort === 'az')     out = [...out].sort((a, b) => a.localeCompare(b, 'tr'));
+    return out;
+}
+
+function renderSection(key) {
+    const tab = key === 'sanaozel' ? 'sanaozel' : 'kesfet';
+    const target = key === 'sanaozel' ? document.getElementById('sanaozelGrid')
+                                      : document.getElementById('subPane-' + key);
+    const list = filteredList(SECTIONS[key], tab);
+    target.innerHTML = list.length
+        ? list.map(posterCard).join('')
+        : `<div class="empty-state">Bu filtrelerle eşleşen içerik bulunamadı.<br><span class="font-mono" style="font-size:0.72rem;">Filtreleri gevşetmeyi dene.</span></div>`;
+    updateCount(tab);
+}
+
+function updateCount(tab) {
+    const key = tab === 'sanaozel' ? 'sanaozel' : activeSubOfKesfet();
+    const n = filteredList(SECTIONS[key], tab).length;
+    const bar = document.querySelector(`.filter-bar[data-tab="${tab}"] [data-count]`);
+    if (bar) bar.textContent = n + ' SONUÇ';
+}
+
+function refreshTab(tab) {
+    if (tab === 'sanaozel') renderSection('sanaozel');
+    else SUB_KEYS.forEach(renderSection);
+}
+
+// Filtre barı olayları
+document.querySelectorAll('.filter-bar').forEach(bar => {
+    const tab = bar.dataset.tab;
+    bar.addEventListener('click', e => {
+        const btn = e.target.closest('.seg-btn');
+        if (!btn) return;
+        bar.querySelectorAll('.seg-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        FILTERS[tab].type = btn.dataset.val;
+        refreshTab(tab);
+    });
+    bar.addEventListener('change', e => {
+        const sel = e.target.closest('.f-select');
+        if (!sel) return;
+        FILTERS[tab][sel.dataset.filter] = sel.value;
+        refreshTab(tab);
+    });
+});
+
+// Filtre durumları hazır; ilk çizim
+render();
+
+/* ============ SEKME MEKANİĞİ ============ */
+function switchTab(name) {
+    document.getElementById('tabBtn-kesfet').classList.toggle('active', name === 'kesfet');
+    document.getElementById('tabBtn-sanaozel').classList.toggle('active', name === 'sanaozel');
+    document.getElementById('pane-kesfet').classList.toggle('active', name === 'kesfet');
+    document.getElementById('pane-sanaozel').classList.toggle('active', name === 'sanaozel');
+}
+function switchSub(name) {
+    ['gundem', 'yuksek', 'yakinda', 'cevher'].forEach(k => {
+        document.getElementById('subBtn-' + k).classList.toggle('active', k === name);
+        document.getElementById('subPane-' + k).classList.toggle('active', k === name);
+    });
+    updateCount('kesfet');
+}
+
+/* ============ MODAL ============ */
+const modal = document.getElementById('modal');
+function openModal(title) {
+    const m = DB[title]; if (!m) return;
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalDirector').textContent = 'Yönetmen: ' + m.d;
+    document.getElementById('modalOverview').textContent = m.ov;
+    document.getElementById('modalRating').innerHTML = `<svg class="icon" style="width:1em;height:1em;"><use href="#i-star"/></svg> ${m.r}`;
+    document.getElementById('modalYear').innerHTML = `<svg class="icon" style="width:1em;height:1em;"><use href="#i-calendar"/></svg> ${m.y}`;
+    document.getElementById('modalGenre').innerHTML = `<svg class="icon" style="width:1em;height:1em;"><use href="#i-film"/></svg> ${m.g}`;
+    const p = document.getElementById('modalPoster');
+    p.style.background = `linear-gradient(165deg, ${m.c[0]} 0%, ${m.c[1]} 78%)`;
+    p.innerHTML = `<span class="poster-art-title" style="font-size:1.25rem;">${title}</span><span class="poster-art-year">${m.y}</span>`;
+    clearRating();
+    modal.classList.add('active');
+}
+document.getElementById('modalClose').addEventListener('click', () => modal.classList.remove('active'));
+modal.addEventListener('click', e => { if (e.target === modal) modal.classList.remove('active'); });
+document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+        modal.classList.remove('active');
+        userWrap.classList.remove('open');
+        avatarBtn.setAttribute('aria-expanded', 'false');
+        if (typeof userPanel !== 'undefined' && userPanel) userPanel.classList.remove('active');
+        if (typeof insightPanel !== 'undefined' && insightPanel) insightPanel.classList.remove('active');
+    }
+});
+
+/* ============ KULLANICI ALANI AÇILIR MENÜSÜ ============ */
+const userWrap = document.getElementById('userMenuWrap');
+const avatarBtn = document.getElementById('avatarBtn');
+avatarBtn.addEventListener('click', e => {
+    e.stopPropagation();
+    const open = userWrap.classList.toggle('open');
+    avatarBtn.setAttribute('aria-expanded', open);
+});
+document.addEventListener('click', e => {
+    if (!e.target.closest('#userMenuWrap')) {
+        userWrap.classList.remove('open');
+        avatarBtn.setAttribute('aria-expanded', 'false');
+    }
+});
+// Kullanıcı paneli (menü öğelerinin hedef ekranları)
+const userPanel = document.getElementById('userPanel');
+
+function openUserPanel(view) {
+    // Her menü öğesi yalnızca kendi ekranını gösterir (sekme yok)
+    document.querySelectorAll('#userPanel .up-pane').forEach(p =>
+        p.classList.toggle('active', p.id === 'up-' + view));
+    userPanel.classList.add('active');
+}
+document.getElementById('userPanelClose').addEventListener('click', () => userPanel.classList.remove('active'));
+userPanel.addEventListener('click', e => { if (e.target === userPanel) userPanel.classList.remove('active'); });
+
+// Geri butonu: ekranı kapatıp açılır menüyü yeniden gösterir
+document.getElementById('userPanelBack').addEventListener('click', () => {
+    userPanel.classList.remove('active');
+    userWrap.classList.add('open');
+    avatarBtn.setAttribute('aria-expanded', 'true');
+});
+
+// Menü öğeleri: tıklanınca menü kapanır ve ilgili panele gider
+document.querySelectorAll('.user-menu .menu-item').forEach(item => {
+    item.addEventListener('click', () => {
+        userWrap.classList.remove('open');
+        avatarBtn.setAttribute('aria-expanded', 'false');
+        const view = item.dataset.view;
+        if (view) openUserPanel(view);
+    });
+});
+
+// İzleme listeleri içeriği (görsel demo)
+const LISTS = {
+    izlenecek: ["Dune: Part Two", "Severance", "Mickey 17"],
+    izliyorum: ["True Detective", "Chernobyl"],
+    izledim: ["Blade Runner 2049", "Stalker", "The Matrix", "Oppenheimer", "Se7en"]
+};
+function renderUserLists() {
+    Object.entries(LISTS).forEach(([key, titles]) => {
+        document.getElementById('cnt-' + key).textContent = titles.length + ' İÇERİK';
+        document.getElementById('rows-' + key).innerHTML = titles.map(t => `
+            <div class="list-row" data-title="${t}">
+                ${posterArt(t, 'thumb-art')}
+                <div>
+                    <div class="lr-title">${t}</div>
+                    <div class="lr-meta">${DB[t].t} • ${DB[t].y} • ★ ${DB[t].r}</div>
+                </div>
+            </div>`).join('');
+    });
+}
+renderUserLists();
+
+// Liste satırları da detay modalını açsın
+document.getElementById('userPanel').addEventListener('click', e => {
+    const row = e.target.closest('.list-row');
+    if (row) { userPanel.classList.remove('active'); openModal(row.dataset.title); }
+});
+
+// Ayarlar anahtarları (görsel demo)
+document.querySelectorAll('.toggle').forEach(t =>
+    t.addEventListener('click', () => t.classList.toggle('on')));
+
+/* ============ MOBİL: ZEVK ANALİZİ KARTLARI KAYDIRMA OKLARI ============ */
+const statsGrid = document.getElementById('statsGrid');
+const statPrev = document.getElementById('statPrev');
+const statNext = document.getElementById('statNext');
+function updateStatArrows() {
+    statPrev.disabled = statsGrid.scrollLeft <= 4;
+    statNext.disabled = statsGrid.scrollLeft >= statsGrid.scrollWidth - statsGrid.clientWidth - 4;
+}
+statPrev.addEventListener('click', () =>
+    statsGrid.scrollBy({ left: -statsGrid.clientWidth * 0.85, behavior: 'smooth' }));
+statNext.addEventListener('click', () =>
+    statsGrid.scrollBy({ left: statsGrid.clientWidth * 0.85, behavior: 'smooth' }));
+statsGrid.addEventListener('scroll', updateStatArrows, { passive: true });
+window.addEventListener('resize', updateStatArrows);
+updateStatArrows();
+
+function clearRating() {
+    document.querySelectorAll('.rating-option').forEach(o => o.classList.remove('sel-like', 'sel-neutral', 'sel-dislike'));
+    document.getElementById('ratingFeedback').textContent = '';
+}
+function rateMovie(kind) {
+    clearRating();
+    const el = document.querySelector(`.rating-option[data-rate="${kind}"]`);
+    const msg = { like: 'Beğendin! Zevk profilin güncellendi (görsel demo).',
+                  neutral: 'Kararsız kaldın — önerilere etkisi sınırlı olacak.',
+                  dislike: 'Not aldık — benzer içerikler önerilerden düşecek.' };
+    if (kind === 'like') el.classList.add('sel-like');
+    if (kind === 'neutral') el.classList.add('sel-neutral');
+    if (kind === 'dislike') el.classList.add('sel-dislike');
+    document.getElementById('ratingFeedback').textContent = msg[kind];
+}
+
+/* ============ ETKİLEŞİM DELEGESİ ============ */
+document.addEventListener('click', function (e) {
+    // Poster kartı → modal
+    const card = e.target.closest('.poster-card, .watched-card');
+    if (card && !e.target.closest('.action-btn') && !e.target.closest('.delete-btn')) {
+        openModal(card.getAttribute('data-title'));
+    }
+    // Kart eylem butonları (görsel geri bildirim)
+    const abtn = e.target.closest('.action-btn');
+    if (abtn) {
+        const map = ['act-plus', 'act-eye', 'act-check', 'act-no'];
+        const onMap = ['on-plus', 'on-eye', 'on-check', 'on-no'];
+        const idx = map.findIndex(c => abtn.classList.contains(c));
+        const onCls = onMap[idx];
+        const wasOn = abtn.classList.contains(onCls);
+        abtn.closest('.poster-actions').querySelectorAll('.action-btn').forEach(b => b.classList.remove(...onMap));
+        if (!wasOn) abtn.classList.add(onCls);
+    }
+    // Son izlenen silme
+    const del = e.target.closest('.delete-btn');
+    if (del) { del.closest('.watched-card').remove(); }
+});
+
+/* ============ GÖRSEL DEMO: LİSTEYE EKLEME (hafıza yok, sadece görünüm) ============ */
+document.getElementById('addForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    const input = document.getElementById('movieInput');
+    const title = input.value.trim();
+    if (!title) return;
+    // TMDB arama simülasyonu: içerik biliniyorsa türü oradan al
+    if (!DB[title]) {
+        const palettes = [["#ff8c42", "#12384b"], ["#00b8d4", "#07223a"], ["#3f51b5", "#0a0d2a"], ["#bf5af2", "#1a0d24"]];
+        DB[title] = { y: 2026, d: "Bilinmiyor", g: "Sinema", r: "—", t: "FİLM", m: 90,
+                      c: palettes[Math.floor(Math.random() * palettes.length)],
+                      ov: `${title} için henüz detaylı özet bilgisi eklenmedi. CineTrack topluluğuna katkıda bulunabilirsin.` };
+    }
+    // Tür etiketi TMDB kaydından gelir (kullanıcı seçmez)
+    const genre = DB[title].g.split(' / ')[0];
+    const list = document.getElementById('watchedList');
+    list.insertAdjacentHTML('afterbegin', `
+        <div class="watched-card" data-title="${title}">
+            ${posterArt(title, 'thumb-art')}
+            <div class="watched-card-content">
+                <div class="watched-card-header">
+                    <span class="badge badge-amber font-mono">${genre}</span>
+                    <button class="delete-btn" title="Sil"><svg class="icon"><use href="#i-close"/></svg></button>
+                </div>
+                <h4 class="watched-title">${title}</h4>
+                <p class="watched-date font-mono"><svg class="icon" style="width:1em;height:1em;"><use href="#i-calendar"/></svg> İzlendi: Bugün</p>
+            </div>
+        </div>`);
+    const cards = list.querySelectorAll('.watched-card');
+    if (cards.length > 5) cards[cards.length - 1].remove();
+    input.value = '';
+});
+
+/* ============ ÜST ARAMA: CANLI SONUÇLAR (Keşfet/Sana Özel havuzundan) ============ */
+const searchBox = document.getElementById('searchBox');
+const navSearch = document.getElementById('navSearch');
+const searchDrop = document.getElementById('searchDropdown');
+const ORIGIN = {
+    gundem: 'GÜNDEMDEKİLER', yuksek: 'YÜKSEK PUANLILAR',
+    yakinda: 'YAKINDA VİZYONDA', cevher: 'GİZLİ CEVHERLER', sanaozel: 'SANA ÖZEL'
+};
+// Keşfet listelerindeki içerikleri arama havuzuna al (tekrarsız)
+const SEARCH_POOL = [];
+Object.entries(SECTIONS).forEach(([key, titles]) => titles.forEach(t => {
+    if (!SEARCH_POOL.some(e => e.title === t)) SEARCH_POOL.push({ title: t, origin: key });
+}));
+
+let srResults = [], srIndex = -1;
+
+function srRowHTML(e) {
+    const m = DB[e.title];
+    return `<div class="sr-row" data-title="${e.title}">
+        ${posterArt(e.title, 'thumb-art')}
+        <div class="sr-meta">
+            <div class="sr-title">${e.title}</div>
+            <div class="sr-sub">${m.t} • ${m.y} • ★ ${m.r} • ${ORIGIN[e.origin]}</div>
+        </div>
+        <svg class="icon sr-go"><use href="#i-play"/></svg>
+    </div>`;
+}
+function renderSearch(q) {
+    q = (q || '').trim().toLowerCase();
+    if (!q) {
+        srResults = SEARCH_POOL.slice(0, 5);
+        searchDrop.innerHTML = `<div class="sr-head"><svg class="icon" style="width:1em;height:1em;color: var(--amber);"><use href="#i-fire"/></svg> KEŞFET ÖNERİLERİ</div>`
+            + srResults.map(srRowHTML).join('');
+    } else {
+        srResults = SEARCH_POOL.filter(e => {
+            const m = DB[e.title];
+            return e.title.toLowerCase().includes(q)
+                || m.g.toLowerCase().includes(q)
+                || m.d.toLowerCase().includes(q);
+        }).slice(0, 7);
+        searchDrop.innerHTML = srResults.length
+            ? `<div class="sr-head"><svg class="icon" style="width:1em;height:1em;"><use href="#i-search"/></svg> ${srResults.length} SONUÇ</div>`
+              + srResults.map(srRowHTML).join('')
+            : `<div class="sr-empty">"${navSearch.value}" için sonuç bulunamadı.<br><span class="font-mono" style="font-size:0.7rem;">Film adı, yönetmen veya tür dene.</span></div>`;
+    }
+    srIndex = -1;
+}
+function srHighlight() {
+    searchDrop.querySelectorAll('.sr-row').forEach((r, i) => r.classList.toggle('hl', i === srIndex));
+}
+function srPick(title) {
+    searchBox.classList.remove('open');
+    navSearch.blur();
+    openModal(title);
+}
+function srMove(dir) {
+    if (!srResults.length) return;
+    srIndex = (srIndex + dir + srResults.length) % srResults.length;
+    srHighlight();
+    const row = searchDrop.querySelectorAll('.sr-row')[srIndex];
+    if (row) row.scrollIntoView({ block: 'nearest' });
+}
+
+navSearch.addEventListener('input', () => { renderSearch(navSearch.value); searchBox.classList.add('open'); });
+navSearch.addEventListener('focus', () => { renderSearch(navSearch.value); searchBox.classList.add('open'); });
+navSearch.addEventListener('keydown', e => {
+    if (e.key === 'ArrowDown') { e.preventDefault(); srMove(1); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); srMove(-1); }
+    else if (e.key === 'Enter') {
+        e.preventDefault();
+        const pick = srResults[srIndex] || srResults[0];
+        if (pick) srPick(pick.title);
+    } else if (e.key === 'Escape') { searchBox.classList.remove('open'); navSearch.blur(); }
+});
+// mousedown: blur tetiklenmeden önce satır yakala
+searchDrop.addEventListener('mousedown', e => {
+    const row = e.target.closest('.sr-row');
+    if (row) { e.preventDefault(); srPick(row.dataset.title); }
+});
+document.addEventListener('click', e => {
+    if (!e.target.closest('#searchBox')) searchBox.classList.remove('open');
+});
+
+/* ============ ZEVK ANALİZİ KART BUTONLARI: İÇGÖRÜ EKRANLARI ============ */
+const insightPanel = document.getElementById('insightPanel');
+
+const INSIGHTS = {
+    profil: {
+        title: 'Zevk Profili Detayı',
+        sub: 'SON 6 AY • GENEL EĞİLİM',
+        icon: '#i-fire',
+        html: `
+            <div class="mood-row">
+                <div class="mr-top"><span>Distopya İlgi Artışı</span><span class="mr-val">+%40</span></div>
+                <div class="progress-track"><div class="progress-fill" style="width:70%;"></div></div>
+            </div>
+            <span class="mood-row mr-title">Son 6 Aydaki Distopya Oranı</span>
+            <div class="bars">
+                ${[18, 22, 26, 30, 34, 40].map((v, i) => `
+                    <div style="flex:1;">
+                        <div class="bar" style="height:${v * 2}px;" title="Ay ${i + 1}: %${v}"></div>
+                        <div class="bar-label">A${i + 1}</div>
+                    </div>`).join('')}
+            </div>
+            <span class="mood-row mr-title" style="margin-top:20px; margin-bottom:10px;">En Çok İzlenen Yönetmenler</span>
+            <div class="mood-row">
+                <div class="mr-top"><span>Christopher Nolan</span><span class="mr-val">6 içerik</span></div>
+                <div class="progress-track"><div class="progress-fill" style="width:90%;"></div></div>
+            </div>
+            <div class="mood-row">
+                <div class="mr-top"><span>Denis Villeneuve</span><span class="mr-val">5 içerik</span></div>
+                <div class="progress-track"><div class="progress-fill" style="width:75%;"></div></div>
+            </div>
+            <div class="mood-row">
+                <div class="mr-top"><span>David Fincher</span><span class="mr-val">3 içerik</span></div>
+                <div class="progress-track"><div class="progress-fill" style="width:45%;"></div></div>
+            </div>
+            <div class="mood-row">
+                <div class="mr-top"><span style="color: var(--red);">Andrei Tarkovsky</span><span class="mr-val" style="color: var(--red);">0 içerik</span></div>
+                <div class="progress-track"><div class="progress-fill" style="width:4%; background: var(--red);"></div></div>
+            </div>`
+    },
+    kanit: {
+        title: 'Kanıt Listesi',
+        sub: 'MELANKOLİK ATMOSFER SİNYALİ',
+        icon: '#i-star',
+        html: `
+            <p style="font-size:0.8rem; color:#a1a1a6; line-height:1.6; margin:0 0 16px 0;">
+                "Hüzünlü ama derinlikli atmosfer" sinyali bu içeriklerden geliyor. Satıra tıklayarak detayları inceleyebilirsin.
+            </p>
+            ${[
+                ['Stalker', 'Kasıtlı yavaş tempo, ıslak endüstriyel manzara ve sessiz kaygı.'],
+                ['Blade Runner 2049', 'Yapayalnızlık, kayıp kimlik ve yağmurla ıslanmış neon melankoli.'],
+                ['Moon', 'Tek kişilik istasyonda izolasyonun getirdiği içsel hüzün.'],
+                ['Chernobyl', 'Feda teması üzerine kurulmuş, ağırbaslı bir kıyamet atmosferi.']
+            ].map(([t, r]) => `
+                <div class="list-row" data-title="${t}">
+                    ${posterArt(t, 'thumb-art')}
+                    <div>
+                        <div class="lr-title">${t}</div>
+                        <div class="reason">${r}</div>
+                    </div>
+                </div>`).join('')}`
+    },
+    kor: {
+        title: 'Kör Nokta: Tarkovsky',
+        sub: 'VAROLUŞSAL BİLİM KURGU SİNYALİ',
+        icon: '#i-play',
+        html: `
+            <p style="font-size:0.8rem; color:#a1a1a6; line-height:1.6; margin:0 0 16px 0;">
+                Varoluşsal bilim kurgu sevdiğin halde Tarkovsky ile henüz tanışmamışsın. Algoritma sinyallerine göre üç başlangıç önerisi:
+            </p>
+            <div class="discover-grid mini-grid">
+                ${['Solaris', 'Mirror', 'Nostalghia'].map(posterCard).join('')}
+            </div>
+            <button class="btn-link" data-goto-kesfet style="margin-top:14px;">Gizli Cevherler bölümüne geç <span style="font-family: var(--font-mono);">→</span></button>`
+    }
+};
+
+function openInsight(kind) {
+    const I = INSIGHTS[kind];
+    if (!I) return;
+    document.getElementById('insightTitle').textContent = I.title;
+    document.getElementById('insightSub').textContent = I.sub;
+    document.getElementById('insightIcon').innerHTML =
+        `<svg class="icon" style="width:1.3em;height:1.3em;"><use href="${I.icon}"/></svg>`;
+    document.getElementById('insightBody').innerHTML = I.html;
+    insightPanel.classList.add('active');
+}
+document.querySelectorAll('[data-insight]').forEach(btn =>
+    btn.addEventListener('click', () => openInsight(btn.dataset.insight)));
+document.getElementById('insightClose').addEventListener('click', () => insightPanel.classList.remove('active'));
+insightPanel.addEventListener('click', e => { if (e.target === insightPanel) insightPanel.classList.remove('active'); });
+// Kanıt satırına tıkla → paneli kapat, detay modalını aç
+insightPanel.addEventListener('click', e => {
+    const row = e.target.closest('.list-row');
+    if (row) { insightPanel.classList.remove('active'); openModal(row.dataset.title); }
+});
+// Öneri posterine tıkla → paneli kapat, detay modalı üstte açılsın
+insightPanel.addEventListener('click', e => {
+    if (e.target.closest('.poster-card')) insightPanel.classList.remove('active');
+});
+// Kör nokta: Gizli Cevherler'e git
+insightPanel.addEventListener('click', e => {
+    if (e.target.closest('[data-goto-kesfet]')) {
+        insightPanel.classList.remove('active');
+        switchTab('kesfet');
+        switchSub('cevher');
+        document.querySelector('.main-tabs').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+});
+</script>
+</body>
+</html>

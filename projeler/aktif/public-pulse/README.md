@@ -49,3 +49,7 @@ gradle :app:testDebugUnitTest
 - Wikimedia API hata, kota, boş veri ve tarih aralığı davranışları.
 - Oyların kalıcı saklanması, veri kaynağı güncelliği ve skor hesaplama testleri.
 - Firebase/Google Services yapılandırmasının hangi özelliklerde gerçekten kullanıldığının doğrulanması.
+
+## Archive v2 kaynak kaydı
+
+Celebrity Score / Public Pulse fikir ve kaynak geçmişi [archive_v2/README.md](./archive_v2/README.md) altında korunur. Bu kayıt mevcut Android prototipinin teknik durumunu veya PR #2/#18 kapsamını değiştirmez.
