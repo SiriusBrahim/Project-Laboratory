@@ -22,3 +22,8 @@ Bu video çalışmasının 2026-02/03 roman kaynaklarıyla aynı eser olduğu do
 - Dinozor/UFO roman hattı ile 2026-12-22 kıyamet videosu aynı evrene mi ait, yoksa ayrı eserler mi?
 - 2026-03-02 roman sohbetindeki olay örgüsü ve 2026-02-23 Gemini fikrinin hangi ayrıntıları kanonik?
 - Video çalışmasındaki 19 görsel ve seslendirme zaman çizelgesinin son sürümü nedir?
+
+
+## 2026-12-31 — Güncel kullanıcı kararı
+
+Dinozor-UFO köken anlatısı ile kıyamet anlatısı tek **Dünyanın Sonu** eserinin parçalarıdır. Kıyamet anlatısı, Dinozor-UFO eserinin ilerleyen bölümlerine bağlanacaktır; ayrıntılı birleşme noktası ve nedensellik zinciri henüz geliştirilmemiştir. Bu karar, dosyanın önceki bölümlerindeki tarihsel belirsizlik notlarının güncel karşılığıdır.

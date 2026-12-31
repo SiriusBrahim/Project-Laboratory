@@ -11,3 +11,10 @@
 
 ## Kaynak sınırı
 Bu iki sohbet, 2026-12-22 tarihli proje raporundaki daha yeni sinematik video üretim akışıyla aynı kaynak değildir. Olay örgüsü, karakterler, anlatıcı, video perdeleri ve görsel planların sürümler arası eşleştirmesi kaynak bazında yapılmalıdır. ZIP'teki kaynaklar mevcut 2026-12-22 raporunun yerine geçmez; önceki tarihli proje bağlamını genişletir.
+
+
+---
+
+## Güncel kullanıcı kararı — 2026-12-31
+
+Bu kaynak belgesindeki Dinozor-UFO roman hattı ile daha sonraki Dünyanın Sonu kıyamet anlatısı, kullanıcının güncel kararıyla tek **Dünyanın Sonu** eseri olarak yürütülmektedir. Kıyamet anlatısının Dinozor-UFO eserinin ilerleyen bölümlerine bağlanması planlanmıştır. Bu not, kaynak dosyalarının tarihsel provenansını değiştirmez.

@@ -24,3 +24,8 @@
 - Kaynaklar: `sources/external_sources/` altında tutulur.
 - Birebir kaynak kopyası ve SHA-256 kaydı: `sources/EXTERNAL_SOURCES.md`.
 - Kaynak dosyaları ham sohbetleri değiştirmez; doğrulanmış ve eklenmiş kaynaklar harici kanıt olarak değerlendirilir.
+
+
+## Güncel kullanıcı kararı — 2026-12-31
+
+Dinozor-UFO roman hattı ve kıyamet anlatısı tek **Dünyanın Sonu** eseridir. Kıyamet anlatısı, Dinozor-UFO eserinin ilerleyen bölümlerine bağlanacaktır. Sonraki yazım adımları bu kararı esas almalı; bağlantının ayrıntılarını kullanıcı onayı olmadan kesin kanon gibi yazmamalıdır. Kaynak sohbet arşivleri `sources/` klasöründe tutulur.

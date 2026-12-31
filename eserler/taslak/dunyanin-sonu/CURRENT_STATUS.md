@@ -23,3 +23,8 @@
 
 - Doğrulanmış harici binary dosya sayısı: **0**.
 - Manifest: `sources/EXTERNAL_SOURCES.md`.
+
+
+## Güncel kullanıcı kararı — 2026-12-31
+
+Önceki kaynak değerlendirmesinde roman hattı ile kıyamet/video hattının aynı eser olup olmadığı kesinleşmemişti. Kullanıcının güncel kararıyla bunlar tek **Dünyanın Sonu** projesidir. Kıyamet anlatısı, Dinozor-UFO eserinin ilerleyen bölümlerine bağlanacaktır; ayrıntılı bağlantı henüz geliştirilmelidir. Bu bölüm, yukarıdaki tarihsel durum notlarını güncel kararla tamamlar.

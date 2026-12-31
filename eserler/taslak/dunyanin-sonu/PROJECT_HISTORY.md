@@ -21,3 +21,8 @@
 ## Kaynak toplamı
 
 Dışa aktarım kaynakları: **2 sohbet / 25 mesaj** (Gemini 1 / 4; ChatGPT 1 / 21). 2026-12-22 kaynak arşivi bu sayıya dahil değildir.
+
+
+## 2026-12-31 — Anlatı hatlarının tek eserde birleştirilmesi
+
+Kullanıcı, Dinozor-UFO romanı ile daha önce ayrı kaynak kaydı olarak tutulan Dünyanın Sonu kıyamet anlatısının aynı eser olduğunu belirledi. Ana eser adı **Dünyanın Sonu** olarak kararlaştırıldı. Kıyamet anlatısının Dinozor-UFO eserinin ilerleyen bölümlerine bağlanması planlandı; bu yazım kararı ileride değişebilir.

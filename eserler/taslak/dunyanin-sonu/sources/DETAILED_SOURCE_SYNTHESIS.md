@@ -35,3 +35,10 @@ Bu video hattı, 2026-02/03 tarihli Dinozor/UFO roman sohbetlerinden farklı bir
 - Roman hattı ile video hattı aynı proje adı altında ayrı alt eserler olarak mı tutulmalı, yoksa ayrı proje köklerine mi ayrılmalı?
 - Romanın kanonik olay örgüsü ve video senaryosuyla herhangi bir ortak karakter/evren ilişkisi var mı?
 - Video seslendirmesinin gerçek zaman aralıkları hangi kaynak dosyadan tekrar doğrulanabilir?
+
+
+---
+
+## Güncel kullanıcı kararı — 2026-12-31
+
+Önceki kaynak değerlendirmesinde Dinozor-UFO roman hattı ile kıyamet anlatısının aynı eser olup olmadığı açık bırakılmıştı. Kullanıcının daha sonraki açık kararıyla bu iki anlatı **Dünyanın Sonu** adı altında tek yazarlık projesi olarak birleştirilmiştir. Kıyamet anlatısı, Dinozor-UFO eserinin ilerleyen bölümlerine bağlanacaktır; ayrıntılı olay örgüsü bağlantısı henüz geliştirilmelidir. Yukarıdaki tarihsel kaynak değerlendirmesi, yazıldığı dönemin durumunu belgelemek üzere korunmuştur.

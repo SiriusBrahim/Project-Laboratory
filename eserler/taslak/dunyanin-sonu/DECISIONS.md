@@ -14,3 +14,13 @@
 - Video için son görsel sırası, ses zamanlaması, kurgu ve yayın durumu.
 
 Kararların kaynak ve zaman çizelgesi: `TIMELINE_VE_KARARLAR.md`.
+
+
+## Güncel kullanıcı kararı — 2026-12-31
+
+- Dinozor-UFO roman hattı ile Dünyanın Sonu kıyamet anlatısı aynı yazarlık projesidir.
+- Projenin adı **Dünyanın Sonu** olarak kullanılacaktır.
+- Kıyamet anlatısı, Dinozor-UFO eserinin ilerleyen bölümlerine bağlanacaktır; kullanıcı yazım kararını ileride değiştirebilir.
+- Kaynak sohbet ve sentez belgeleri `sources/` altında tutulur.
+
+Bu güncel karar, yukarıdaki önceki açık soruların yerini alır.
