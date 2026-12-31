@@ -41,3 +41,11 @@ Aşağıdaki sabitlenmiş sohbetler `Project-Laboratory` deposunda halihazırda 
 - [Son Mesaj](eserler/taslak/son-mesaj/README.md) — Gelecekteki kendisinden mesaj alan kişi üzerine psikolojik gerilim/bilimkurgu kısa öykü veya roman taslağı.
 
 Mevcut [Şeytanın Laneti](../projeler/taslak/seytanin-laneti/README.md) kaydı korunmuş, 11. tur kaynakları `archive_v2/` altına alınmıştır. Bu eser ile Şeytanın Gözyaşları ayrı tutulmuştur.
+
+
+## archive_v2 ile eklenen yazılı eserler (12. tur)
+- [Sonsuz Merdiven Düşünce Deneyi](eserler/taslak/sonsuz-merdiven-dusunce-deneyi/README.md) — Başı ve sonu görünmeyen merdivende uyanan kişinin çıkış aradığı bağımsız felsefi düşünce deneyi.
+- [13 Bulut Hikâyesi](eserler/aktif/13-bulut-hikayesi/README.md) — İki Gemini sohbetinde geliştirilen, ikinci bölümü düzenleme/uzatma aşamasına ilişkin kayıtları bulunan hikâye.
+- [Yankı Odası: Altın Saat](eserler/aktif/yanki-odasi/README.md) — Mevcut aktif eser kaydı korunmuş, önceki proje envanteri ve editoryal kaynaklar `archive_v2/` altına alınmıştır.
+
+**Ayrım notu:** 13 Bulut Hikâyesi ile Sonsuz Merdiven Düşünce Deneyi aynı merdiven önermesini paylaşsa da kaynak envanterinde ayrı eserler olarak tanımlanmıştır; birleştirilmemiştir.

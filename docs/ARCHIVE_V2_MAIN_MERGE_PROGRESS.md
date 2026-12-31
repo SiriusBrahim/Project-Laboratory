@@ -55,6 +55,6 @@
 - [x] Sirius Atlantis / Sirius Antika
 - [x] Son Kitap
 - [x] Son Mesaj
-- [ ] Sonsuz Merdiven Düşünce Deneyi
-- [ ] 13 Bulut Hikâyesi
-- [ ] Yankı Odası
+- [x] Sonsuz Merdiven Düşünce Deneyi
+- [x] 13 Bulut Hikâyesi
+- [x] Yankı Odası
