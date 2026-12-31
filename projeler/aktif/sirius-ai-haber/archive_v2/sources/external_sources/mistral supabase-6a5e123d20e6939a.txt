@@ -1,0 +1,339 @@
+import { createClient } from "jsr:@supabase/supabase-js@2";
+
+// ==========================================
+// MISTRAL AI YAPILANDIRMASI - Tek Sağlayıcı
+// ==========================================
+const MISTRAL_CONFIG = {
+  name: 'Mistral',
+  apiKeyEnv: 'MISTRAL_API_KEY',
+  endpoint: 'https://api.mistral.ai/v1/chat/completions',
+  model: 'mistral-small-latest'
+};
+
+// ==========================================
+// KATEGORİ TANIMLAMALARI
+// ==========================================
+const CATEGORIES: Record<string, string[]> = {
+  'Siyaset': ['seçim', 'meclis', 'parti', 'hükümet', 'bakan', 'cumhurbaşkanı'],
+  'Ekonomi': ['enflasyon', 'faiz', 'borsa', 'dolar', 'altın', 'yatırım'],
+  'Dünya': ['birleşmiş milletler', 'gazze', 'nato', 'diplomasi'],
+  'Teknoloji': ['yapay zeka', 'akıllı telefon', 'uzay', 'yazılım', 'siber'],
+  'Spor': ['transfer', 'maç', 'gol', 'stadyum', 'fenerbahçe', 'galatasaray', 'beşiktaş']
+};
+
+// ==========================================
+// ANA SUNUCU
+// ==========================================
+Deno.serve(async (req) => {
+  const url = new URL(req.url);
+  const path = url.pathname;
+
+  const supabase = createClient(
+    Deno.env.get("SUPABASE_URL")!,
+    Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!
+  );
+
+  if (path === "/process" || path === "/" || path === "/news-processor" || path === "/news-processor/process") {
+    return await handleProcessing(supabase);
+  }
+
+  if (path === "/feed" || path === "/news-processor/feed") {
+    return await handleFeed(supabase, req);
+  }
+
+  if (path === "/health") {
+    return await handleHealth(supabase);
+  }
+
+  return new Response(JSON.stringify({ 
+    error: "Not found", 
+    path: path,
+    hint: "Use POST /process, POST /feed, GET /health" 
+  }), { status: 404 });
+});
+
+// ==========================================
+// ANA İŞLEM - Sadece Mistral, 10 Haber
+// ==========================================
+async function handleProcessing(supabase: any) {
+  try {
+    const { data: queueItems, error: fetchError } = await supabase
+      .from('raw_news_queue')
+      .select('*')
+      .eq('status', 'pending')
+      .limit(10);
+
+    if (fetchError) {
+      return new Response(JSON.stringify({ error: fetchError.message }), { status: 500 });
+    }
+
+    if (!queueItems || queueItems.length === 0) {
+      return new Response(
+        JSON.stringify({ message: "İşlenecek haber yok" }),
+        { headers: { "Content-Type": "application/json" } }
+      );
+    }
+
+    const apiKey = Deno.env.get(MISTRAL_CONFIG.apiKeyEnv);
+    if (!apiKey || apiKey.length < 5) {
+      throw new Error(`MISTRAL_API_KEY bulunamadı. Lütfen Edge Functions > Secrets kısmında tanımlayın.`);
+    }
+
+    const results = [];
+    let processedCount = 0;
+
+    for (const item of queueItems) {
+      try {
+        console.log(`Haber işleniyor: ${item.id} | ${item.title?.substring(0, 50)}...`);
+
+        const cleanContent = stripHtmlEnhanced(item.content || "");
+        const aiResponse = await callMistral(apiKey, cleanContent, item.title);
+        const category = detectCategory(item.title, cleanContent);
+        const fingerprint = generateFingerprint(item.title, cleanContent);
+
+        const { error: insertError } = await supabase.from('summarized_news').upsert({
+          title: item.title,
+          summary_short: aiResponse.short,
+          summary_detail: aiResponse.detail,
+          category: category,
+          image_url: item.image_url,
+          source_url: normalizeUrl(item.source_url),
+          source_name: item.source_name || 'Bilinmeyen',
+          sources: [item.source_name || 'Bilinmeyen'],
+          is_primary: true,
+          fingerprint: fingerprint,
+          created_at: item.collected_at || new Date().toISOString(),
+          updated_at: new Date().toISOString()
+        }, { onConflict: 'source_url' });
+
+        if (insertError) {
+          if (!insertError.message.includes('unique')) throw insertError;
+        }
+
+        await supabase.from('raw_news_queue').delete().eq('id', item.id);
+        processedCount++;
+
+        results.push({ 
+          id: item.id, 
+          action: "processed", 
+          title: item.title?.substring(0, 60)
+        });
+
+      } catch (err: any) {
+        console.error(`Haber işleme hatası ${item.id}:`, err.message);
+        
+        // Hata durumunda haberi kuyrukta bırak ama status'u error yap
+        await supabase.from('raw_news_queue').update({
+          status: 'error',
+          error_message: `Mistral Hatası: ${err.message}`,
+          updated_at: new Date().toISOString()
+        }).eq('id', item.id);
+
+        results.push({ 
+          id: item.id, 
+          action: "error", 
+          error: err.message 
+        });
+      }
+    }
+
+    return new Response(
+      JSON.stringify({ 
+        success: true, 
+        processed: processedCount,
+        total: queueItems.length,
+        results 
+      }),
+      { headers: { "Content-Type": "application/json" } }
+    );
+
+  } catch (err: any) {
+    return new Response(JSON.stringify({ error: err.message }), { status: 500 });
+  }
+}
+
+// ==========================================
+// MISTRAL API ÇAĞRI
+// ==========================================
+async function callMistral(key: string, content: string, title: string) {
+  const prompt = `Aşağıdaki haberi analiz et ve JSON formatında kısa (short) ve detaylı (detail) özet çıkar.
+
+Başlık: ${title}
+İçerik: ${content}
+
+KURALLAR:
+1. Kısa özet (short): 1-2 cümle, ana fikri kapsasın, max 200 karakter
+2. Detaylı özet (detail): 3-4 cümle, önemli detayları içersin, max 500 karakter
+3. Sadece JSON döndür: {"short": "...", "detail": "..."}`;
+
+  const res = await fetch(MISTRAL_CONFIG.endpoint, {
+    method: 'POST',
+    headers: { 
+      'Authorization': `Bearer ${key}`, 
+      'Content-Type': 'application/json' 
+    },
+    body: JSON.stringify({
+      model: MISTRAL_CONFIG.model,
+      messages: [
+        { role: 'system', content: 'Sen profesyonel bir haber editörüsün. Haberleri kısa ve öz özetlersin. JSON formatında yanıt ver.' },
+        { role: 'user', content: prompt }
+      ],
+      temperature: 0.3,
+      max_tokens: 1024,
+      response_format: { type: 'json_object' }
+    })
+  });
+  
+  if (!res.ok) {
+    const errorText = await res.text();
+    throw new Error(`HTTP ${res.status}: ${errorText.substring(0, 300)}`);
+  }
+  
+  const json = await res.json();
+  const text = json.choices?.[0]?.message?.content || '';
+  
+  if (!text) throw new Error('Mistral boş yanıt döndürdü');
+  
+  return parseAIResponse(text);
+}
+
+// ==========================================
+// FEED ROUTE
+// ==========================================
+async function handleFeed(supabase: any, req: Request) {
+  let body;
+  try {
+    body = await req.json();
+  } catch {
+    body = {};
+  }
+  const { lastSequenceId = 0, batchSize = 20 } = body;
+
+  const { data: news, error } = await supabase
+    .from("summarized_news")
+    .select("*")
+    .gt("sequence_id", lastSequenceId)
+    .order("sequence_id", { ascending: true })
+    .limit(batchSize);
+
+  if (error) {
+    return new Response(JSON.stringify({ error: error.message }), { status: 500 });
+  }
+
+  const formattedNews = news.map((item: any) => ({
+    ...item,
+    readable_date: formatRelativeDate(item.created_at)
+  }));
+
+  return new Response(
+    JSON.stringify({
+      news: formattedNews,
+      nextSequenceId: news.length > 0 ? news[news.length - 1].sequence_id : lastSequenceId
+    }),
+    { headers: { "Content-Type": "application/json" } }
+  );
+}
+
+// ==========================================
+// HEALTH ROUTE
+// ==========================================
+async function handleHealth(supabase: any) {
+  const { count: pendingCount } = await supabase
+    .from("raw_news_queue")
+    .select("*", { count: "exact", head: true })
+    .eq("status", "pending");
+
+  const { count: errorCount } = await supabase
+    .from("raw_news_queue")
+    .select("*", { count: "exact", head: true })
+    .eq("status", "error");
+
+  const { count: totalSummarized } = await supabase
+    .from("summarized_news")
+    .select("*", { count: "exact", head: true });
+
+  return new Response(
+    JSON.stringify({
+      status: "healthy",
+      queue: { 
+        pending: pendingCount || 0, 
+        error: errorCount || 0
+      },
+      summarized: totalSummarized || 0,
+      mistral_api: !!Deno.env.get(MISTRAL_CONFIG.apiKeyEnv),
+      timestamp: new Date().toISOString()
+    }),
+    { headers: { "Content-Type": "application/json" } }
+  );
+}
+
+// ==========================================
+// YARDIMCI FONKSİYONLAR
+// ==========================================
+function stripHtmlEnhanced(html: string): string {
+  return html
+    .replace(/<script\b[^<]*(?:(?!<\/script>)<[^<]*)*<\/script>/gi, ' ')
+    .replace(/<style\b[^<]*(?:(?!<\/style>)<[^<]*)*<\/style>/gi, ' ')
+    .replace(/<(header|footer|nav)\b[^<]*(?:(?!<\/\1>)<[^<]*)*<\/\1>/gi, ' ')
+    .replace(/<[^>]*>/g, ' ')
+    .replace(/&[a-z0-9#]+;/gi, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function generateFingerprint(title: string, content: string): string {
+  const words = (title + " " + content).toLowerCase().split(/\W+/).filter(w => w.length > 4);
+  return [...new Set(words)].slice(0, 5).join('-');
+}
+
+function detectCategory(title: string, content: string): string {
+  const text = (title + " " + content).toLowerCase();
+  for (const [cat, keywords] of Object.entries(CATEGORIES)) {
+    if (keywords.some(k => text.includes(k))) return cat;
+  }
+  return 'Güncel';
+}
+
+function parseAIResponse(text: string) {
+  try {
+    const cleaned = text.replace(/```json|```/g, "").trim();
+    const parsed = JSON.parse(cleaned);
+    
+    const short = (parsed.short || parsed.ozet || parsed.kisa || '').trim();
+    const detail = (parsed.detail || parsed.detay || parsed.uzun || '').trim();
+    
+    if (!short || short.length < 10) {
+      throw new Error('AI geçersiz özet döndürdü (çok kısa)');
+    }
+    
+    return {
+      short: short.substring(0, 250),
+      detail: detail.substring(0, 600) || short.substring(0, 500)
+    };
+  } catch {
+    return { 
+      short: text.substring(0, 150), 
+      detail: text.substring(0, 500) 
+    };
+  }
+}
+
+function normalizeUrl(url: string): string {
+  try {
+    const u = new URL(url.trim());
+    const hostname = u.hostname.replace(/^www\./, '');
+    return `${u.protocol}//${hostname}${u.pathname}`.replace(/\/+$/, "");
+  } catch {
+    return url.trim().replace(/\/+$/, "").split("?")[0];
+  }
+}
+
+function formatRelativeDate(dateStr: string): string {
+  const date = new Date(dateStr);
+  const diff = Math.floor((new Date().getTime() - date.getTime()) / 1000);
+
+  if (diff < 60) return "Şimdi";
+  if (diff < 3600) return `${Math.floor(diff / 60)} dk önce`;
+  if (diff < 86400) return `Bugün ${date.getHours()}:${date.getMinutes().toString().padStart(2, '0')}`;
+  return date.toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' });
+}

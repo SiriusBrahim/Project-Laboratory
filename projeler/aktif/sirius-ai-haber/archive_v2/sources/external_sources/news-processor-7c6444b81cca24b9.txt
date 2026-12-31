@@ -1,0 +1,207 @@
+import { createClient } from "jsr:@supabase/supabase-js@2";
+
+// FAZ 1 İÇİN GENEL VE GÜVENLİ KATEGORİLER
+const CATEGORIES: Record<string, string[]> = {
+  'Siyaset': ['seçim', 'meclis', 'parti', 'koalisyon', 'muhalif', 'oy pusulası', 'milletvekili', 'genel kurul'],
+  'Ekonomi': ['enflasyon', 'faiz', 'merkez bankası', 'borsa istanbul', 'işsizlik', 'carı açık', 'ithalat', 'ihale'],
+  'Dünya': ['birleşmiş milletler', 'avrupa birliği', 'rusya-ukrayna', 'gözaltı', 'diplomatik', 'natali', 'gazze'],
+  'Spor': ['maç sonuçları', 'transfer', 'süper lig', 'şampiyonlar ligi', 'basketbol federasyonu', 'tenis'],
+  'Teknoloji': ['yapay zeka', 'teknoloji şirketi', 'uydu', 'uzay aracı', 'silikon vadisi', 'siber'],
+  'Gündem': ['deprem', 'sel', 'yangın', 'afet', 'kayıp', 'valilik', 'kayıpları']
+};
+
+Deno.serve(async (req) => {
+  const supabase = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
+
+  const { data: rawNews } = await supabase.from("raw_news_queue")
+    .select("*").eq("status", "pending").order("collected_at", { ascending: true }).limit(10);
+
+  if (!rawNews || rawNews.length === 0) {
+    return new Response(JSON.stringify({ message: "İşlenecek yok" }), { headers: { "Content-Type": "application/json" } });
+  }
+
+  const results = [];
+
+  for (const news of rawNews) {
+    try {
+      const rawContent = news.content || "";
+      
+      // 1. URL'yi KOPYALARI ENGELLEMEK İÇİN STANDARDIZE ET
+      const cleanUrl = normalizeUrl(news.source_url);
+
+      // 2. ÇİFT KATMANLI ÖZET ÜRET
+      const { short, detail } = generateDualSummary(news.title, rawContent);
+      
+      // 3. GÜVENLİ KATEGORİ
+      const category = detectSafeCategory(news.title + " " + rawContent);
+
+      const { data: existingNews } = await supabase.from("summarized_news")
+        .select("sequence_id, image_url")
+        .eq("source_url", cleanUrl) // Standardize edilmiş URL ile ara
+        .maybeSingle();
+
+      if (existingNews) {
+        await supabase.from("summarized_news").update({
+          title: news.title,
+          summary_short: short,
+          summary_detail: detail,
+          category: category,
+          image_url: news.image_url || existingNews.image_url,
+          updated_at: new Date().toISOString()
+        }).eq("sequence_id", existingNews.sequence_id);
+
+        results.push({ id: news.id, action: "updated" });
+      } else {
+        const { error: insertError } = await supabase.from("summarized_news")
+          .insert({
+            title: news.title,
+            summary_short: short,
+            summary_detail: detail,
+            category: category,
+            image_url: news.image_url,
+            source_url: cleanUrl, // Standardize edilmiş URL'yi kaydet
+            source_name: news.source_name || 'Bilinmeyen',
+            sources: [news.source_name || 'Bilinmeyen'],
+            is_primary: true,
+            fingerprint: generateFingerprint(news.title)
+          }).select("sequence_id").single();
+
+        if (insertError) {
+           // Unique hatası verirse (muhtemelen http/https çakışması) sessizce geç
+           if (!insertError.message.includes('unique')) throw insertError;
+        } else {
+           results.push({ id: news.id, action: "inserted" });
+        }
+      }
+
+      await supabase.from("raw_news_queue").update({ status: "processed" }).eq("id", news.id);
+
+    } catch (err: any) {
+      await supabase.from("raw_news_queue").update({ status: "error" }).eq("id", news.id);
+      results.push({ id: news.id, action: "error", error: err.message });
+    }
+  }
+
+  return new Response(JSON.stringify({ success: true, processed: results.length, results }), { headers: { "Content-Type": "application/json" } });
+});
+
+
+// ==========================================
+// YARDIMCI FONKSİYONLAR
+// ==========================================
+
+// 1. URL STANDARDİZASYONU (Kopya engelleyici)
+function normalizeUrl(url: string): string {
+  try {
+    const u = new URL(url.trim());
+    // http yi https yap, sondaki / yı sil, ? sonrası takip kotalarını (utm vs) sil
+    return `${u.protocol}//${u.hostname}${u.pathname}`.replace(/\/+$/, "");
+  } catch {
+    return url.trim().replace(/\/+$/, "").split("?")[0];
+  }
+}
+
+// 2. ÇİFT KATMANLI ÖZETÇİ (Noktalama Duyarsız ve Aşırı Agresif Versiyon)
+function generateDualSummary(title: string, content: string): { short: string, detail: string } {
+  if (!content || content.length < 30) return { short: "", detail: "" };
+
+  // 1. AŞIRI AGRESİF HTML VE KARAKTER TEMİZLİĞİ
+  let cleanText = content
+    .replace(/<script[\s\S]*?<\/script>/gi, '')
+    .replace(/<style[\s\S]*?<\/style>/gi, '')
+    .replace(/<img[^>]*>/gi, '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&\w+;/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  // 2. TÜRKİYE HABER SİTELERİNE ÖZEL ÇÖP ETİKETLER (Büyük/küçük harf farketmez)
+  const siteGarbage = ['ana içeriğe atla', 'gündem', 'videolar', 'galeriler', 'paylaş', 'yazdır', 'kategoriler', 'kunye', 'edition', 'son dakika'];
+  siteGarbage.forEach(g => cleanText = cleanText.replace(new RegExp(`\\b${g}\\b`, 'gi'), ' '));
+  
+  // TAMAMEN BÜYÜK HARFLERLE YAZILMIŞ KELIMELER (EDITION, SAHA vb.)
+  cleanText = cleanText.replace(/\b[A-ZÇĞİÖŞÜ]{3,}\b/g, '');
+  
+  // "SAHA 2026" gibi (Büyük kelime + Sayı) etiket kümeleri VE SARKAN YILLAR
+  cleanText = cleanText.replace(/\b[A-ZÇĞİÖŞÜ]+\s+\d{4}\b/g, ''); // "SAHA 2026" silindi
+  cleanText = cleanText.replace(/\b\d{4}\b/g, ''); // Ortada kalan "2026" silindi
+
+  // YAZAR VE TARİH TEMİZLİĞİ ("Alper Şaşmaz • Güncelleme : Ankara." kalıpları)
+  cleanText = cleanText.replace(/[A-ZÇĞİÖŞÜ][a-zçğıöşü]+(\s+[A-ZÇĞİÖŞÜ][a-zçğıöşü]+){0,2}\s*[•\-]\s*[^.]*$/gi, '');
+  cleanText = cleanText.replace(/[A-ZÇĞİÖŞÜ][a-zçğıöşü]+(\s+[A-ZÇĞİÖŞÜ][a-zçğıöşü]+){0,2}\s+\d{1,2}\s+[A-Za-zÇĞİÖŞÜçğıöşü]+\s+\d{4}[^.]*$/gi, '');
+  cleanText = cleanText.replace(/\d{1,2}:\d{2}/g, ''); // Saatler (14:30)
+
+  cleanText = cleanText.replace(/\s+/g, ' ').trim();
+
+  // 3. BAŞLIK TEKRARINI BUDAMA (NOKTALAMA DUYARSIZ)
+  const titleWords = title.toLowerCase().replace(/[^a-zçğıöşü0-9\s]/g, '').split(/\s+/).filter(w => w.length > 3);
+  
+  if (titleWords.length >= 3) {
+    // Her kelimenin önüne/arkasına herhangi bir noktalama işareti gelebilir: [^a-zçğıöşü0-9]*
+    // Örn: "Yılmaz:" ile "Yılmaz" eşleşir!
+    const regexPhrase = titleWords.slice(0, 6).map(w => `[^a-zçğıöşü0-9]*${w}[^a-zçğıöşü0-9]*`).join('\\s+');
+    cleanText = cleanText.replace(new RegExp(regexPhrase, 'gi'), ' ');
+  }
+
+  cleanText = cleanText.replace(/\s+/g, ' ').trim();
+
+  // 4. CÜMLELERİ BÖL VE ÖZETLE
+  // Cümle 25 karakterden kısaysa muhtemelen parçadır, atla
+  const sentences = cleanText.split(/(?<=[.!?])\s+/).map(s => s.trim()).filter(s => s.length > 25);
+  
+  // Eğer nokta kalmadıysa, virgülden böl
+  const fallbackPhrases = cleanText.split(/[,;]/).map(s => s.trim()).filter(s => s.length > 40);
+  const sourceSentences = sentences.length > 0 ? sentences : fallbackPhrases;
+
+  // FEED ÖZETİ (İlk 1-2 cümle, max 150 karakter)
+  let shortText = sourceSentences.slice(0, 2).join(' ');
+  if (shortText.length > 150) {
+    shortText = shortText.substring(0, 150);
+    shortText = shortText.substring(0, shortText.lastIndexOf(' '));
+  }
+
+  // DETAY ÖZETİ (İlk 3-4 cümle, max 500 karakter)
+  let detailText = sourceSentences.slice(0, 4).join(' ');
+  if (detailText.length > 500) {
+    detailText = detailText.substring(0, 500);
+    detailText = detailText.substring(0, detailText.lastIndexOf(' '));
+  }
+
+  // Nokta ile bitir
+  const fixDot = (t: string) => t.endsWith('.') ? t : t + '.';
+  
+  return { 
+    short: fixDot(shortText.trim()), 
+    detail: fixDot(detailText.trim()) 
+  };
+}
+
+// 3. GÜVENLİ KATEGORİLENDİRME
+function detectSafeCategory(text: string): string {
+  const lower = text.toLowerCase();
+  
+  let bestMatch = 'Genel';
+  let maxScore = 0;
+
+  for (const [cat, keywords] of Object.entries(CATEGORIES)) {
+    let score = 0;
+    for (const keyword of keywords) {
+      if (lower.includes(keyword)) {
+        score += keyword.split(' ').length; // Çok kelimeli ifadeler (örn: "merkez bankası") daha çok puan alır
+      }
+    }
+    if (score > maxScore) {
+      maxScore = score;
+      bestMatch = cat;
+    }
+  }
+  
+  return bestMatch;
+}
+
+// 4. PARMAK İZİ (İleride kümeleme yaparsanız kalsın)
+function generateFingerprint(title: string): string {
+  const stopWords = new Set(['bir', 've', 'için', 'üzerine', 'sonra', 'daha', 'bu', 'da', 'ile', 'açıklama', 'edildi', 'oldu', 'olduğu']);
+  const words = title.toLowerCase().replace(/[^a-zçğıöşü0-9\s]/g, '').split(/\s+/).filter(w => w.length > 3 && !stopWords.has(w));
+  return words.slice(0, 4).sort().join('-');
+}

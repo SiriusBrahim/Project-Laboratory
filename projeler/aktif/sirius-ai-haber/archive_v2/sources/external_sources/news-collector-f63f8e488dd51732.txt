@@ -1,0 +1,174 @@
+import { createClient } from "jsr:@supabase/supabase-js@2";
+
+// ==========================================
+// 1. HABER KAYNAKLARI LİSTESİ (base alanı eklendi)
+// ==========================================
+const NEWS_SOURCES = [
+  { name: 'Anadolu Ajansı', url: 'https://www.aa.com.tr/tr/rss/default?cat=guncel', base: 'https://www.aa.com.tr' },
+  { name: 'TRT Haber', url: 'https://www.trthaber.com/manset_articles.rss', base: 'https://www.trthaber.com' },
+  { name: 'NTV', url: 'https://www.ntv.com.tr/gundem.rss', base: 'https://www.ntv.com.tr' },
+  { name: 'Hürriyet', url: 'https://www.hurriyet.com.tr/rss/anasayfa', base: 'https://www.hurriyet.com.tr' },
+  { name: 'Milliyet', url: 'https://www.milliyet.com.tr/rss/rssNew/gundemRss.xml', base: 'https://www.milliyet.com.tr' },
+  { name: 'Habertürk', url: 'https://www.haberturk.com/rss/manset.xml', base: 'https://www.haberturk.com' },
+  { name: 'Sözcü', url: 'https://www.sozcu.com.tr/feeds-son-dakika', base: 'https://www.sozcu.com.tr' },
+  { name: 'Cumhuriyet', url: 'https://www.cumhuriyet.com.tr/rss/son_dakika.xml', base: 'https://www.cumhuriyet.com.tr' },
+  { name: 'Sabah', url: 'https://www.sabah.com.tr/rss/gundem.xml', base: 'https://www.sabah.com.tr' },
+  { name: 'En Son Haber', url: 'https://www.ensonhaber.com/rss/ensonhaber.xml', base: 'https://www.ensonhaber.com' },
+  { name: 'BBC Türkçe', url: 'https://feeds.bbci.co.uk/turkce/rss.xml', base: 'https://www.bbc.com' },
+  { name: 'Webrazzi', url: 'https://webrazzi.com/feed/', base: 'https://webrazzi.com' },
+  { name: 'ShiftDelete', url: 'https://shiftdelete.net/feed', base: 'https://shiftdelete.net' },
+  { name: 'Bigpara', url: 'https://bigpara.hurriyet.com.tr/rss/', base: 'https://bigpara.hurriyet.com.tr' },
+  { name: 'Euronews TR', url: 'https://tr.euronews.com/rss?level=vertical&type=all', base: 'https://tr.euronews.com' }
+];
+
+Deno.serve(async (req) => {
+  const supabase = createClient(
+    Deno.env.get("SUPABASE_URL")!,
+    Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!
+  );
+
+  let totalInserted = 0;
+  const reports = [];
+
+  for (const source of NEWS_SOURCES) {
+    try {
+      // RSS içeriğini çekiyoruz
+      const res = await fetch(source.url, {
+        headers: { 
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "Accept": "application/rss+xml, application/xml;q=0.9, */*;q=0.8"
+        },
+        redirect: "follow"
+      });
+
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+
+      const xml = await res.text();
+      let items = parseRSSWithImages(xml);
+
+      // --- SCRAPER FALLBACK: Eğer RSS boşsa devreye girer ---
+      if (items.length === 0) {
+        items = await scrapeHomePage(source.base || source.url);
+      }
+
+      let currentInserted = 0;
+      for (const item of items) {
+        try {
+          // URL temizliği
+          const cleanUrl = item.link.split('?')[0];
+          // URL tam değilse (örn: /haber/123) başına base url ekle
+          const fullUrl = cleanUrl.startsWith('http') ? cleanUrl : (source.base + cleanUrl);
+
+          const detailRes = await fetch(fullUrl, {
+             headers: { "User-Agent": "Mozilla/5.0" },
+             redirect: "follow"
+          });
+
+          const html = detailRes.ok ? await detailRes.text() : "";
+          const content = stripHtmlEnhanced(html);
+
+          // Veritabanına Resim Destekli Kayıt
+          const { error } = await supabase
+            .from("raw_news_queue")
+            .upsert({
+              source_url: fullUrl,
+              source_name: source.name,
+              title: item.title,
+              content: content.substring(0, 10000), // Uzun içerik koruması
+              image_url: item.image, // Resim URL'si burada kaydedilir
+              status: 'pending',
+              collected_at: new Date().toISOString()
+            }, { onConflict: 'source_url' });
+
+          if (!error) currentInserted++;
+        } catch (e) { continue; }
+      }
+
+      totalInserted += currentInserted;
+      reports.push(`${source.name}: ${currentInserted} yeni haber (Metod: ${items.length > 0 ? 'Hybrid' : 'None'}).`);
+    } catch (err: any) {
+      reports.push(`${source.name} hatası: ${err.message}`);
+    }
+  }
+
+  return new Response(JSON.stringify({ success: true, totalInserted, reports }), {
+    headers: { "Content-Type": "application/json" }
+  });
+});
+
+// ==========================================
+// 2. YARDIMCI ARAÇLAR (PARSER & CLEANER)
+// ==========================================
+
+function parseRSSWithImages(xml: string) {
+  const items = [];
+  const itemBlocks = xml.split(/<(item|entry)>/).slice(1);
+
+  for (let i = 1; i < itemBlocks.length; i += 2) {
+    const block = itemBlocks[i];
+
+    // Başlık ayıklama
+    const title = block.match(/<title>.*?\[?(.*?)\]?<\/title>/s)?.[1]?.replace(/<!\[CDATA\[|\]\]>/g, '').trim();
+
+    // Link ayıklama (Esnek etiket desteği)
+    const linkMatch = block.match(/<(link|guid|id).*?>(?:<!\[CDATA\[)?(.*?)(?:]]>)?<\/\1>/s);
+    let link = linkMatch?.[2]?.trim();
+
+    // Resim ayıklama (Farklı RSS medya formatlarını tarar)
+    let image = block.match(/<enclosure.*?url=["'](.*?)["']/i)?.[1] || 
+                block.match(/<media:content.*?url=["'](.*?)["']/i)?.[1] ||
+                block.match(/<img.*?src=["'](.*?)["']/i)?.[1] || null;
+
+    if (title && link && link.startsWith('http')) {
+      items.push({ title, link, image });
+    }
+    if (items.length >= 10) break; // Kaynak başına 10 haber sınırı
+  }
+  return items;
+}
+
+// ==========================================
+// 3. ANA SAYFA KAZIMA FONKSİYONU (collect2'den)
+// ==========================================
+async function scrapeHomePage(url: string) {
+  try {
+    const res = await fetch(url, {
+      headers: { 
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      redirect: "follow"
+    });
+    const html = await res.text();
+    const items = [];
+
+    // Basit bir yaklaşımla <a> etiketleri içindeki linkleri ve başlıkları bulur
+    const linkRegex = /<a\s+(?:[^>]*?\s+)?href=(["'])(.*?)\1[^>]*>(.*?)<\/a>/gi;
+    let match;
+
+    while ((match = linkRegex.exec(html)) !== null && items.length < 10) {
+      const href = match[2];
+      const title = match[3].replace(/<[^>]+>/g, '').trim();
+
+      if (href.length > 15 && title.length > 20) {
+        items.push({ title, link: href, image: null });
+      }
+    }
+    return items;
+  } catch { return []; }
+}
+
+function stripHtmlEnhanced(html: string): string {
+  return html
+    // Kod ve stil bloklarını temizle
+    .replace(/<script\b[^<]*(?:(?!<\/script>)<[^<]*)*<\/script>/gi, ' ')
+    .replace(/<style\b[^<]*(?:(?!<\/style>)<[^<]*)*<\/style>/gi, ' ')
+    // Navigasyon ve footer gibi gereksiz alanları temizle
+    .replace(/<(header|footer|nav)\b[^<]*(?:(?!<\/\1>)<[^<]*)*<\/\1>/gi, ' ')
+    // Tüm HTML tag'lerini kaldır
+    .replace(/<[^>]+>/g, ' ')
+    // HTML entity'leri (özel karakterleri) boşluğa çevir
+    .replace(/&[a-z0-9#]+;/gi, ' ')
+    // Fazla boşlukları teke indir
+    .replace(/\s+/g, ' ')
+    .trim();
+}

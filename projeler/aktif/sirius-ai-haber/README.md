@@ -21,3 +21,9 @@ Otomatik haber toplama, kümeleme, çoklu LLM özetleme ve canlı radyo çalma l
 ## İlişkili Alt Proje
 
 - [Dinamik Radyo ve Sesli Yayın Modülü](./RADYO_OZELLIGI.md): haber kümeleme, editoryal sentez, TTS segmentleri, playlist, arka plan oynatma ve reklam akışı için ayrıntılı ürün/teknik plan.
+
+## Archive v2 kaynak kaydı
+
+Sirius AI Haber'in 14 sohbet / 500 mesajlık tarihsel ürün geçmişi ve kod/TXT kaynak snapshot'ları [archive_v2/README.md](./archive_v2/README.md) altında korunur.
+
+Public arşiv aktarım sınırı: 40 harici kaynak metadata kaydından 19 kod/TXT dosyası kopyalanmıştır; 18 ham haber CSV'si tam haber metinleri ve bazı haber kaynağı e-posta adresleri içerdiğinden public `main` dalına alınmamış, üç ZIP de mevcut yan dal Git ağacında bulunmadığından kopyalanmamıştır. Ayrıntı ve hash bilgileri arşiv manifestindedir.

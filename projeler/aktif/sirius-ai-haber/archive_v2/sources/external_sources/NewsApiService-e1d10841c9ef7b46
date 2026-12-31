@@ -1,0 +1,14 @@
+package com.example.siriusaihaber.data.remote.api
+
+import com.example.siriusaihaber.data.models.Article
+import retrofit2.http.Body
+import retrofit2.http.GET
+import retrofit2.http.POST
+
+interface NewsApiService {
+    @GET("articles")
+    suspend fun getGlobalNews(): List<Article>
+
+    @POST("articles")
+    suspend fun uploadNews(@Body news: List<Article>)
+}

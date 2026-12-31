@@ -1,0 +1,853 @@
+import { createClient } from "jsr:@supabase/supabase-js@2";
+
+const supabase = createClient(
+  Deno.env.get("SUPABASE_URL")!,
+  Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!,
+);
+
+const LOCK_KEY = "semantic_migration_processor";
+const LOCK_DURATION_MS = 5 * 60 * 1000;
+const DEFAULT_BATCH_SIZE = 10;
+
+const THRESHOLD_DUPLICATE = parseNumberEnv("THRESHOLD_DUPLICATE", 0.88);
+const THRESHOLD_DEVELOPMENT = parseNumberEnv("THRESHOLD_DEVELOPMENT", 0.62);
+const THRESHOLD_DEVELOPMENT_KEYWORD_ONLY = parseNumberEnv("THRESHOLD_DEVELOPMENT_KEYWORD_ONLY", 0.18);
+const THRESHOLD_MERGE = parseNumberEnv("THRESHOLD_MERGE", 0.92);
+const ARCHIVE_AFTER_DAYS = parseNumberEnv("ARCHIVE_AFTER_DAYS", 30);
+const EMBEDDING_TIMEOUT_MS = parseNumberEnv("EMBEDDING_TIMEOUT_MS", 15_000);
+
+const EMBEDDING_PROVIDER = (Deno.env.get("EMBEDDING_PROVIDER") || "openai").toLowerCase();
+const OPENAI_EMBEDDING_MODEL = Deno.env.get("OPENAI_EMBEDDING_MODEL") || "text-embedding-3-small";
+const COHERE_EMBEDDING_MODEL = Deno.env.get("COHERE_EMBEDDING_MODEL") || "embed-multilingual-v3.0";
+const EMBEDDING_DIMENSIONS = parseOptionalNumberEnv("EMBEDDING_DIMENSIONS");
+const EMBEDDING_ENABLED = (Deno.env.get("EMBEDDING_ENABLED") || "true").toLowerCase() !== "false";
+
+const ALIAS_MAP: Record<string, string> = {
+  "ibb": "istanbul_buyuksehir",
+  "turk": "turkiye",
+  "türkiye": "turkiye",
+  "abd": "amerika_birlesik_devletleri",
+  "türkiye_cumhuriyeti": "turkiye",
+  "i̇ran": "iran",
+  "iran": "iran",
+  "ıran": "iran",
+  "irak": "irak",
+  "israil": "israil",
+  "lübnan": "lubnan",
+  "lubnan": "lubnan",
+};
+
+const STOP_WORDS = new Set([
+  "ve", "veya", "ile", "bir", "bu", "şu", "da", "de", "için", "sonra", "yeni", "flaş", "haber",
+  "başkanı", "başkan", "bakanı", "bakan", "resmi", "açıklama", "son", "dakika", "tarafından",
+  "oldu", "olan", "ara", "arada", "bi̇r",
+  "cumhurbaşkanı", "eski", "bağımsız", "milletvekili",
+  "dünya", "eve", "vatandaş", "hafta", "cinayete", "katılımcı",
+  "büyükşehir", "belediyesi", "ailesi", "bilet", "park", "fidan", "kültür", "meslek", "fabrikası", "fabrikas",
+]);
+
+type NewsItem = {
+  sequence_id: number | string;
+  title: string | null;
+  summary_short: string | null;
+  category: string | null;
+  source_name: string | null;
+  image_url?: string | null;
+};
+
+type TimelineEntry = {
+  title: string | null;
+  summary: string | null;
+  image_url: string | null;
+  created_at: string;
+  source: string | null;
+  type: "origin" | "duplicate" | "development" | "merge";
+  similarity_score?: number;
+};
+
+type StoryCluster = {
+  id: string;
+  semantic_key: string | null;
+  canonical_title: string | null;
+  normalized_title?: string | null;
+  entities: string[] | null;
+  last_updated: string;
+  first_seen?: string | null;
+  category: string | null;
+  sources: string[] | null;
+  news_count: number | null;
+  source_count?: number | null;
+  timeline: TimelineEntry[] | null;
+  embedding?: unknown;
+  embedding_model?: string | null;
+  status?: string | null;
+  importance_score?: number | null;
+};
+
+type ScoreBreakdown = {
+  score: number;
+  keywordScore: number;
+  embeddingScore: number | null;
+  jaccard: number;
+  titleOverlap: number;
+  decay: number;
+  categoryMultiplier: number;
+  exactKey: boolean;
+};
+
+function parseNumberEnv(name: string, fallback: number): number {
+  const raw = Deno.env.get(name);
+  if (!raw) return fallback;
+  const parsed = Number(raw);
+  return Number.isFinite(parsed) ? parsed : fallback;
+}
+
+function parseOptionalNumberEnv(name: string): number | undefined {
+  const raw = Deno.env.get(name);
+  if (!raw) return undefined;
+  const parsed = Number(raw);
+  return Number.isFinite(parsed) ? parsed : undefined;
+}
+
+function getErrorMessage(err: unknown): string {
+  if (err instanceof Error) return err.message;
+  try {
+    return JSON.stringify(err);
+  } catch {
+    return String(err);
+  }
+}
+
+function calculateJaccard(setA: Set<string>, setB: Set<string>): number {
+  if (setA.size === 0 || setB.size === 0) return 0;
+  const intersection = new Set([...setA].filter((x) => setB.has(x)));
+  const union = new Set([...setA, ...setB]);
+  return intersection.size / union.size;
+}
+
+function calculateTitleOverlap(title1: string | null, title2: string | null): number {
+  const words1 = new Set(normalizeText(title1 || "").split(" ").filter((w) => w.length > 3));
+  const words2 = new Set(normalizeText(title2 || "").split(" ").filter((w) => w.length > 3));
+  if (words1.size === 0 || words2.size === 0) return 0;
+  return calculateJaccard(words1, words2);
+}
+
+function getTimeDecay(lastUpdated: string): number {
+  const diffHours = (Date.now() - new Date(lastUpdated).getTime()) / (1000 * 60 * 60);
+  return Math.exp(-diffHours / 960);
+}
+
+async function generateSemanticKey(category: string, entities: string[]): Promise<string> {
+  const normalized = [...entities].sort().join("|");
+  const raw = `${category.toLowerCase()}|${normalized}`;
+  const data = new TextEncoder().encode(raw);
+  const hashBuffer = await crypto.subtle.digest("SHA-1", data);
+  const hashArray = Array.from(new Uint8Array(hashBuffer));
+  return hashArray.map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 32);
+}
+
+function normalizeText(text: string): string {
+  return text
+    .toLocaleLowerCase("tr-TR")
+    .replace(/[^\p{L}\p{N}\s]/gu, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function cleanEntityPhrase(entity: string): string {
+  return entity
+    .replace(/\bbaşkanı\b/g, "")
+    .replace(/\bcumhurbaşkanı\b/g, "")
+    .replace(/\bbelediye başkan\b/g, "")
+    .replace(/\bil başkanl\b/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function normalizeTurkishEntity(text: string): string {
+  let word = normalizeText(text);
+  const suffixes = [
+    "lerine", "larına", "lerinden", "larından",
+    "larındaki", "lerindeki",
+    "leri", "ları", "lerin", "ların",
+    "inde", "ında", "ndaki", "ndeki",
+    "sine", "sına",
+    "dan", "den", "tan", "ten",
+    "lar", "ler",
+    "nın", "nin", "nun", "nün",
+  ];
+  suffixes.sort((a, b) => b.length - a.length);
+  let modified = true;
+  while (modified) {
+    modified = false;
+    for (const suffix of suffixes) {
+      if (word.endsWith(suffix) && word.length > suffix.length + 2) {
+        word = word.slice(0, -suffix.length);
+        modified = true;
+        break;
+      }
+    }
+  }
+  return ALIAS_MAP[word] || word;
+}
+
+function extractEntities(title: string, summary: string): string[] {
+  const combinedText = `${title} ${summary}`;
+  const regex = /\b([A-ZÇĞİÖŞÜ][a-zçğıöşü]+(?:\s+[A-ZÇĞİÖŞÜ][a-zçğıöşü]+){0,2})\b/g;
+  const words = combinedText.match(regex) || [];
+  const entities = words
+    .map((w) => normalizeTurkishEntity(w))
+    .map((w) => cleanEntityPhrase(w))
+    .filter((w) => w.length >= 3 && !STOP_WORDS.has(w.toLowerCase()) && isNaN(Number(w)));
+  return [...new Set(entities)].sort();
+}
+
+function clamp(value: number, min = 0, max = 1): number {
+  return Math.max(min, Math.min(max, value));
+}
+
+function parseEmbedding(value: unknown): number[] | null {
+  if (!value) return null;
+  if (Array.isArray(value)) {
+    const arr = value.map(Number).filter(Number.isFinite);
+    return arr.length ? arr : null;
+  }
+  if (typeof value === "string") {
+    try {
+      const arr = JSON.parse(value);
+      return Array.isArray(arr) ? arr.map(Number).filter(Number.isFinite) : null;
+    } catch {
+      return null;
+    }
+  }
+  return null;
+}
+
+function cosineSimilarity(a: number[], b: number[]): number | null {
+  if (a.length === 0 || a.length !== b.length) return null;
+  let dot = 0;
+  let normA = 0;
+  let normB = 0;
+  for (let i = 0; i < a.length; i++) {
+    dot += a[i] * b[i];
+    normA += a[i] * a[i];
+    normB += b[i] * b[i];
+  }
+  if (normA === 0 || normB === 0) return null;
+  return dot / (Math.sqrt(normA) * Math.sqrt(normB));
+}
+
+function updateCentroid(existing: number[] | null, incoming: number[] | null, existingCount: number): number[] | null {
+  if (!incoming) return existing;
+  if (!existing || existing.length !== incoming.length) return incoming;
+  const count = Math.max(1, existingCount);
+  return existing.map((value, index) => ((value * count) + incoming[index]) / (count + 1));
+}
+
+function mergeCentroids(
+  keeperEmbedding: number[] | null,
+  keeperCount: number,
+  loserEmbedding: number[] | null,
+  loserCount: number,
+): number[] | null {
+  if (!keeperEmbedding) return loserEmbedding;
+  if (!loserEmbedding || keeperEmbedding.length !== loserEmbedding.length) return keeperEmbedding;
+  const left = Math.max(1, keeperCount);
+  const right = Math.max(1, loserCount);
+  const total = left + right;
+  return keeperEmbedding.map((value, index) => ((value * left) + (loserEmbedding[index] * right)) / total);
+}
+
+function buildEmbeddingInput(news: NewsItem, entities: string[]): string {
+  return [
+    `Kategori: ${news.category || "genel"}`,
+    `Başlık: ${news.title || ""}`,
+    `Özet: ${news.summary_short || ""}`,
+    `Varlıklar: ${entities.join(", ")}`,
+  ].join("\n");
+}
+
+function embeddingModelName(): string {
+  if (EMBEDDING_PROVIDER === "cohere") return COHERE_EMBEDDING_MODEL;
+  return OPENAI_EMBEDDING_MODEL;
+}
+
+async function generateEmbedding(input: string): Promise<number[] | null> {
+  if (!EMBEDDING_ENABLED) return null;
+  if (EMBEDDING_PROVIDER === "cohere") return generateCohereEmbedding(input);
+  return generateOpenAIEmbedding(input);
+}
+
+async function generateOpenAIEmbedding(input: string): Promise<number[] | null> {
+  const apiKey = Deno.env.get("OPENAI_API_KEY");
+  if (!apiKey) return null;
+
+  const body: Record<string, unknown> = {
+    model: OPENAI_EMBEDDING_MODEL,
+    input,
+    encoding_format: "float",
+  };
+  if (EMBEDDING_DIMENSIONS && OPENAI_EMBEDDING_MODEL.startsWith("text-embedding-3")) {
+    body.dimensions = EMBEDDING_DIMENSIONS;
+  }
+
+  const response = await fetchWithTimeout("https://api.openai.com/v1/embeddings", {
+    method: "POST",
+    headers: {
+      "Authorization": `Bearer ${apiKey}`,
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify(body),
+  });
+
+  const payload = await response.json();
+  if (!response.ok) {
+    throw new Error(`OpenAI embedding error: ${payload?.error?.message || response.statusText}`);
+  }
+
+  return parseEmbedding(payload?.data?.[0]?.embedding);
+}
+
+async function generateCohereEmbedding(input: string): Promise<number[] | null> {
+  const apiKey = Deno.env.get("COHERE_API_KEY");
+  if (!apiKey) return null;
+
+  const response = await fetchWithTimeout("https://api.cohere.com/v2/embed", {
+    method: "POST",
+    headers: {
+      "Authorization": `Bearer ${apiKey}`,
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      model: COHERE_EMBEDDING_MODEL,
+      texts: [input],
+      input_type: "clustering",
+      embedding_types: ["float"],
+      truncate: "END",
+    }),
+  });
+
+  const payload = await response.json();
+  if (!response.ok) {
+    throw new Error(`Cohere embedding error: ${payload?.message || response.statusText}`);
+  }
+
+  return parseEmbedding(payload?.embeddings?.float?.[0] || payload?.embeddings?.[0]);
+}
+
+async function fetchWithTimeout(url: string, init: RequestInit): Promise<Response> {
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), EMBEDDING_TIMEOUT_MS);
+  try {
+    return await fetch(url, { ...init, signal: controller.signal });
+  } finally {
+    clearTimeout(timeout);
+  }
+}
+
+function scoreCluster(
+  news: Pick<NewsItem, "title" | "category">,
+  newsEntities: string[],
+  newsEmbedding: number[] | null,
+  semanticKey: string,
+  cluster: StoryCluster,
+): ScoreBreakdown {
+  const jaccard = calculateJaccard(new Set(newsEntities), new Set(cluster.entities || []));
+  const titleOverlap = calculateTitleOverlap(news.title, cluster.canonical_title);
+  const keywordScore = (jaccard * 0.7) + (titleOverlap * 0.3);
+  const clusterEmbedding = parseEmbedding(cluster.embedding);
+  const rawCosine = newsEmbedding && clusterEmbedding ? cosineSimilarity(newsEmbedding, clusterEmbedding) : null;
+  const embeddingScore = rawCosine === null ? null : clamp(rawCosine);
+  const decay = getTimeDecay(cluster.last_updated);
+  const categoryMultiplier = cluster.category === (news.category || "genel") ? 1.0 : 0.65;
+  const exactKey = cluster.semantic_key === semanticKey;
+
+  const baseScore = embeddingScore === null
+    ? (keywordScore * 0.75) + (exactKey ? 0.25 : 0)
+    : (embeddingScore * 0.55) + (keywordScore * 0.35) + (exactKey ? 0.10 : 0);
+
+  return {
+    score: clamp(baseScore * decay * categoryMultiplier),
+    keywordScore,
+    embeddingScore,
+    jaccard,
+    titleOverlap,
+    decay,
+    categoryMultiplier,
+    exactKey,
+  };
+}
+
+function makeTimelineEntry(
+  news: NewsItem,
+  nowIso: string,
+  type: TimelineEntry["type"],
+  similarityScore?: number,
+): TimelineEntry {
+  return {
+    title: news.title || null,
+    summary: news.summary_short || null,
+    image_url: news.image_url || null,
+    created_at: nowIso,
+    source: news.source_name || null,
+    type,
+    ...(similarityScore === undefined ? {} : { similarity_score: Number(similarityScore.toFixed(4)) }),
+  };
+}
+
+function sortTimeline(entries: TimelineEntry[]): TimelineEntry[] {
+  return entries
+    .filter(Boolean)
+    .sort((a, b) => new Date(b.created_at).getTime() - new Date(a.created_at).getTime())
+    .slice(0, 30);
+}
+
+function calculateImportance(newsCount: number, sourceCount: number): number {
+  return Math.log1p(newsCount) * 0.7 + Math.log1p(sourceCount) * 1.5;
+}
+
+async function markNewsMigrated(
+  news: NewsItem,
+  patch: {
+    cluster_id?: string | null;
+    semantic_key?: string | null;
+    extracted_entities?: string[];
+  } = {},
+): Promise<void> {
+  const { error } = await supabase
+    .from("summarized_news")
+    .update({
+      migrated_to_semantic: true,
+      ...patch,
+    })
+    .eq("sequence_id", news.sequence_id);
+
+  if (error) throw error;
+}
+
+async function fetchNewsBatch(batchSize: number): Promise<NewsItem[]> {
+  const selectWithImage = "sequence_id, title, summary_short, category, source_name, image_url";
+  const selectWithoutImage = "sequence_id, title, summary_short, category, source_name";
+
+  let response = await supabase
+    .from("summarized_news")
+    .select(selectWithImage)
+    .eq("migrated_to_semantic", false)
+    .order("sequence_id", { ascending: true })
+    .limit(batchSize) as { data: NewsItem[] | null; error: { message: string } | null };
+
+  if (response.error && response.error.message.toLowerCase().includes("image_url")) {
+    response = await supabase
+      .from("summarized_news")
+      .select(selectWithoutImage)
+      .eq("migrated_to_semantic", false)
+      .order("sequence_id", { ascending: true })
+      .limit(batchSize) as { data: NewsItem[] | null; error: { message: string } | null };
+  }
+
+  if (response.error) throw new Error(`Fetch news error: ${response.error.message}`);
+  return response.data || [];
+}
+
+async function autoArchiveClusters(now: Date, nowIso: string): Promise<number> {
+  const archiveCutoff = new Date(now.getTime() - ARCHIVE_AFTER_DAYS * 24 * 60 * 60 * 1000).toISOString();
+  const { count, error } = await supabase
+    .from("story_clusters")
+    .update({ status: "archived", archived_at: nowIso }, { count: "exact" })
+    .eq("status", "active")
+    .lt("last_updated", archiveCutoff);
+
+  if (error) throw new Error(`Archive clusters error: ${error.message}`);
+  return count || 0;
+}
+
+async function mergeSimilarClusters(
+  keeper: StoryCluster,
+  localClusters: StoryCluster[],
+  nowIso: string,
+): Promise<number> {
+  let merged = 0;
+  const keeperEntities = keeper.entities || [];
+  const keeperEmbedding = parseEmbedding(keeper.embedding);
+  if (!keeperEmbedding && keeperEntities.length === 0) return 0;
+
+  for (const candidate of [...localClusters]) {
+    if (candidate.id === keeper.id || candidate.status === "merged") continue;
+
+    const syntheticNews: Pick<NewsItem, "title" | "category"> = {
+      title: keeper.canonical_title,
+      category: keeper.category,
+    };
+
+    const score = scoreCluster(
+      syntheticNews,
+      keeperEntities,
+      keeperEmbedding,
+      keeper.semantic_key || "",
+      candidate,
+    );
+
+    if (score.score < THRESHOLD_MERGE) continue;
+
+    const keeperCount = keeper.news_count || 1;
+    const loserCount = candidate.news_count || 1;
+    const mergedSources = Array.from(new Set(
+      [...(keeper.sources || []), ...(candidate.sources || [])].filter((source): source is string => Boolean(source)),
+    ));
+    const mergedEntities = Array.from(new Set([...(keeper.entities || []), ...(candidate.entities || [])])).slice(0, 30);
+    const mergedTimeline = sortTimeline([
+      ...(keeper.timeline || []),
+      ...(candidate.timeline || []),
+      {
+        title: candidate.canonical_title,
+        summary: null,
+        image_url: null,
+        created_at: nowIso,
+        source: null,
+        type: "merge",
+        similarity_score: Number(score.score.toFixed(4)),
+      },
+    ]);
+    const mergedNewsCount = keeperCount + loserCount;
+    const mergedEmbedding = mergeCentroids(
+      parseEmbedding(keeper.embedding),
+      keeperCount,
+      parseEmbedding(candidate.embedding),
+      loserCount,
+    );
+
+    const { error: updateKeeperError } = await supabase
+      .from("story_clusters")
+      .update({
+        news_count: mergedNewsCount,
+        source_count: mergedSources.length,
+        sources: mergedSources,
+        entities: mergedEntities,
+        timeline: mergedTimeline,
+        embedding: mergedEmbedding,
+        embedding_model: mergedEmbedding ? embeddingModelName() : keeper.embedding_model,
+        importance_score: calculateImportance(mergedNewsCount, mergedSources.length),
+        last_updated: nowIso,
+      })
+      .eq("id", keeper.id);
+
+    if (updateKeeperError) throw new Error(`Merge keeper update error: ${updateKeeperError.message}`);
+
+    const { data: loserItems, error: loserItemsError } = await supabase
+      .from("story_cluster_items")
+      .select("summarized_news_id, similarity_score, matched_by, match_type, created_at")
+      .eq("cluster_id", candidate.id);
+
+    if (loserItemsError) throw new Error(`Merge items fetch error: ${loserItemsError.message}`);
+
+    for (const item of loserItems || []) {
+      const { error: itemMoveError } = await supabase
+        .from("story_cluster_items")
+        .upsert({
+          ...item,
+          cluster_id: keeper.id,
+          matched_by: item.matched_by || "cluster_merge",
+          match_type: item.match_type || "development",
+        }, { onConflict: "cluster_id,summarized_news_id" });
+
+      if (itemMoveError) throw new Error(`Merge item upsert error: ${itemMoveError.message}`);
+    }
+
+    const { error: deleteItemsError } = await supabase
+      .from("story_cluster_items")
+      .delete()
+      .eq("cluster_id", candidate.id);
+
+    if (deleteItemsError) throw new Error(`Merge old items delete error: ${deleteItemsError.message}`);
+
+    const { error: markMergedError } = await supabase
+      .from("story_clusters")
+      .update({
+        status: "merged",
+        merged_into: keeper.id,
+        last_updated: nowIso,
+      })
+      .eq("id", candidate.id);
+
+    if (markMergedError) throw new Error(`Merge loser update error: ${markMergedError.message}`);
+
+    keeper.news_count = mergedNewsCount;
+    keeper.source_count = mergedSources.length;
+    keeper.sources = mergedSources;
+    keeper.entities = mergedEntities;
+    keeper.timeline = mergedTimeline;
+    keeper.embedding = mergedEmbedding;
+    keeper.embedding_model = mergedEmbedding ? embeddingModelName() : keeper.embedding_model;
+    keeper.importance_score = calculateImportance(mergedNewsCount, mergedSources.length);
+    keeper.last_updated = nowIso;
+
+    candidate.status = "merged";
+    const index = localClusters.findIndex((cluster) => cluster.id === candidate.id);
+    if (index >= 0) localClusters.splice(index, 1);
+    merged++;
+  }
+
+  return merged;
+}
+
+Deno.serve(async (req) => {
+  const url = new URL(req.url);
+  const batchSize = parseInt(url.searchParams.get("batch_size") || String(DEFAULT_BATCH_SIZE));
+
+  let lockAcquired = false;
+  const lockId = crypto.randomUUID();
+  const metrics = {
+    processed: 0,
+    failed: 0,
+    matched: 0,
+    created: 0,
+    duplicates: 0,
+    dlq: 0,
+    merged: 0,
+    archived: 0,
+    embedding_failed: 0,
+  };
+  const debugResults = [];
+  const touchedClusterIds = new Set<string>();
+
+  try {
+    const now = new Date();
+    const nowIso = now.toISOString();
+
+    await supabase.from("process_locks").delete().lt("expires_at", nowIso);
+
+    const expireDate = new Date(now.getTime() + LOCK_DURATION_MS);
+    const { error: lockError } = await supabase.from("process_locks").insert({
+      lock_id: lockId,
+      lock_key: LOCK_KEY,
+      acquired_at: nowIso,
+      expires_at: expireDate.toISOString(),
+    });
+
+    if (lockError) {
+      if (lockError.code === "23505") {
+        return new Response(JSON.stringify({ success: false, message: "LOCKED" }), { status: 409 });
+      }
+      throw new Error(`Lock error: ${lockError.message}`);
+    }
+    lockAcquired = true;
+
+    metrics.archived = await autoArchiveClusters(now, nowIso);
+
+    const newsItems = await fetchNewsBatch(batchSize);
+    if (!newsItems.length) {
+      return new Response(JSON.stringify({ success: true, message: "Haber yok", metrics }), { status: 200 });
+    }
+
+    const sevenDaysAgo = new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000).toISOString();
+    const { data: activeClusters, error: clusterError } = await supabase
+      .from("story_clusters")
+      .select("id, semantic_key, canonical_title, normalized_title, entities, first_seen, last_updated, category, sources, news_count, source_count, timeline, embedding, embedding_model, status, importance_score")
+      .eq("status", "active")
+      .gte("last_updated", sevenDaysAgo)
+      .limit(1000);
+
+    if (clusterError) throw new Error(`Fetch clusters error: ${clusterError.message}`);
+    const localClusters = (activeClusters || []) as StoryCluster[];
+
+    for (const news of newsItems) {
+      try {
+        const entities = extractEntities(news.title || "", news.summary_short || "");
+
+        if (entities.length === 0) {
+          await markNewsMigrated(news, { extracted_entities: [] });
+          metrics.processed++;
+          continue;
+        }
+
+        const semanticKey = await generateSemanticKey(news.category || "genel", entities);
+        let newsEmbedding: number[] | null = null;
+        try {
+          newsEmbedding = await generateEmbedding(buildEmbeddingInput(news, entities));
+        } catch (embeddingErr) {
+          metrics.embedding_failed++;
+          console.warn(`Embedding üretilemedi ${news.sequence_id}:`, getErrorMessage(embeddingErr));
+        }
+
+        let bestCluster: StoryCluster | null = null;
+        let bestScore: ScoreBreakdown | null = null;
+
+        for (const cluster of localClusters) {
+          const score = scoreCluster(news, entities, newsEmbedding, semanticKey, cluster);
+          if (!bestScore || score.score > bestScore.score) {
+            bestScore = score;
+            bestCluster = cluster;
+          }
+        }
+
+        let clusterId: string;
+        let matchType: "new_cluster" | "duplicate" | "development" = "new_cluster";
+        let matchedBy = "new_cluster";
+        const developmentThreshold = newsEmbedding ? THRESHOLD_DEVELOPMENT : THRESHOLD_DEVELOPMENT_KEYWORD_ONLY;
+        const maxScore = bestScore?.score || 0;
+
+        if (bestCluster && maxScore >= developmentThreshold) {
+          clusterId = bestCluster.id;
+          const updatedSources = Array.from(new Set(
+            [...(bestCluster.sources || []), news.source_name].filter((source): source is string => Boolean(source)),
+          ));
+          const currentCount = bestCluster.news_count || 0;
+          const newsCount = currentCount + 1;
+          const importanceScore = calculateImportance(newsCount, updatedSources.length);
+          const updatedEmbedding = updateCentroid(parseEmbedding(bestCluster.embedding), newsEmbedding, currentCount);
+
+          if (maxScore >= THRESHOLD_DUPLICATE) {
+            metrics.duplicates++;
+            matchType = "duplicate";
+            matchedBy = bestScore?.exactKey ? "exact_semantic_key" : bestScore?.embeddingScore !== null ? "embedding_similarity" : "keyword_similarity";
+
+            const timelineEntry = makeTimelineEntry(news, nowIso, "duplicate", maxScore);
+            const updatedTimeline = sortTimeline([timelineEntry, ...(bestCluster.timeline || [])]);
+
+            const { error: upErr } = await supabase.from("story_clusters").update({
+              news_count: newsCount,
+              source_count: updatedSources.length,
+              sources: updatedSources,
+              last_updated: nowIso,
+              importance_score: importanceScore,
+              timeline: updatedTimeline,
+              embedding: updatedEmbedding,
+              embedding_model: updatedEmbedding ? embeddingModelName() : bestCluster.embedding_model,
+            }).eq("id", clusterId);
+
+            if (upErr) throw upErr;
+
+            bestCluster.news_count = newsCount;
+            bestCluster.sources = updatedSources;
+            bestCluster.timeline = updatedTimeline;
+            bestCluster.last_updated = nowIso;
+            bestCluster.importance_score = importanceScore;
+            bestCluster.embedding = updatedEmbedding;
+            bestCluster.embedding_model = updatedEmbedding ? embeddingModelName() : bestCluster.embedding_model;
+          } else {
+            metrics.matched++;
+            matchType = "development";
+            matchedBy = bestScore?.embeddingScore !== null ? "hybrid_similarity" : "keyword_similarity";
+
+            const mergedEntities = Array.from(new Set([...(bestCluster.entities || []), ...entities])).slice(0, 30);
+            const timelineEntry = makeTimelineEntry(news, nowIso, "development", maxScore);
+            const updatedTimeline = sortTimeline([timelineEntry, ...(bestCluster.timeline || [])]);
+
+            const { error: upErr } = await supabase.from("story_clusters").update({
+              news_count: newsCount,
+              source_count: updatedSources.length,
+              sources: updatedSources,
+              last_updated: nowIso,
+              importance_score: importanceScore,
+              entities: mergedEntities,
+              timeline: updatedTimeline,
+              embedding: updatedEmbedding,
+              embedding_model: updatedEmbedding ? embeddingModelName() : bestCluster.embedding_model,
+            }).eq("id", clusterId);
+
+            if (upErr) throw upErr;
+
+            bestCluster.news_count = newsCount;
+            bestCluster.sources = updatedSources;
+            bestCluster.entities = mergedEntities;
+            bestCluster.timeline = updatedTimeline;
+            bestCluster.last_updated = nowIso;
+            bestCluster.importance_score = importanceScore;
+            bestCluster.embedding = updatedEmbedding;
+            bestCluster.embedding_model = updatedEmbedding ? embeddingModelName() : bestCluster.embedding_model;
+          }
+        } else {
+          metrics.created++;
+          const timelineEntry = makeTimelineEntry(news, nowIso, "origin", 1);
+          const { data: newCluster, error: insErr } = await supabase.from("story_clusters").upsert({
+            semantic_key: semanticKey,
+            canonical_title: news.title,
+            normalized_title: normalizeText(news.title || ""),
+            category: news.category || "genel",
+            news_count: 1,
+            source_count: news.source_name ? 1 : 0,
+            importance_score: 1,
+            first_seen: nowIso,
+            last_updated: nowIso,
+            status: "active",
+            entities,
+            sources: [news.source_name].filter((source): source is string => Boolean(source)),
+            timeline: [timelineEntry],
+            embedding: newsEmbedding,
+            embedding_model: newsEmbedding ? embeddingModelName() : null,
+          }, { onConflict: "semantic_key" }).select().single();
+
+          if (insErr) throw new Error(`Insert cluster error: ${insErr.message}`);
+          clusterId = newCluster.id;
+          localClusters.unshift(newCluster as StoryCluster);
+        }
+
+        touchedClusterIds.add(clusterId);
+        const finalSimilarity = matchType === "new_cluster" ? 1.0 : maxScore;
+
+        debugResults.push({
+          title: news.title,
+          entities,
+          best_cluster_title: bestCluster?.canonical_title || null,
+          max_score: maxScore,
+          keyword_score: bestScore?.keywordScore ?? null,
+          embedding_score: bestScore?.embeddingScore ?? null,
+          match_type: matchType,
+          matched_by: matchedBy,
+        });
+
+        const { error: itemErr } = await supabase.from("story_cluster_items").upsert({
+          cluster_id: clusterId,
+          summarized_news_id: news.sequence_id,
+          similarity_score: finalSimilarity,
+          matched_by: matchedBy,
+          match_type: matchType,
+          created_at: nowIso,
+        }, { onConflict: "cluster_id,summarized_news_id" });
+
+        if (itemErr) throw itemErr;
+
+        await markNewsMigrated(news, {
+          cluster_id: clusterId,
+          semantic_key: semanticKey,
+          extracted_entities: entities,
+        });
+
+        metrics.processed++;
+      } catch (newsErr) {
+        console.error(`Haber işleme hatası ${news.sequence_id}:`, newsErr);
+        metrics.failed++;
+
+        const errorMessage = getErrorMessage(newsErr);
+
+        await supabase.from("failed_news_dlq").insert({
+          summarized_news_id: news.sequence_id,
+          source_name: news.source_name || null,
+          title: news.title || null,
+          content: news.summary_short || null,
+          error_message: errorMessage,
+          retry_count: 0,
+          failed_at: nowIso,
+          status: "semantic_migration_failed",
+        });
+        await markNewsMigrated(news);
+        metrics.dlq++;
+      }
+    }
+
+    for (const clusterId of touchedClusterIds) {
+      const cluster = localClusters.find((item) => item.id === clusterId && item.status !== "merged");
+      if (cluster) metrics.merged += await mergeSimilarClusters(cluster, localClusters, nowIso);
+    }
+
+    return new Response(JSON.stringify({ success: true, metrics, debug: debugResults }), { status: 200 });
+  } catch (err) {
+    const errorMsg = getErrorMessage(err);
+    console.error("Batch Hatası Detay:", errorMsg);
+    return new Response(JSON.stringify({ success: false, error: errorMsg }), { status: 500 });
+  } finally {
+    if (lockAcquired) {
+      await supabase.from("process_locks").delete().eq("lock_key", LOCK_KEY).eq("lock_id", lockId);
+    }
+  }
+});
