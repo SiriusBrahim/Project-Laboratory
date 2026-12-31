@@ -15,6 +15,6 @@
 - **Semboller:** `04:17` zaman çapası, duvar saatinin metronomik tik takları, renklerin akması ve duyusal izolasyon.
 
 
-## archive_v2 tarihsel kaynakları
+## Tarihsel kaynaklar
 
 Proje durumu, kararlar, sonraki adımlar ve tarihçe bu klasörün kök belgelerinde tutulur. Sohbet sentezleri ve ek kaynaklar [`sources/`](./sources/) altında korunur; tarihsel kaynak indeksi [`sources/ARCHIVE_README.md`](./sources/ARCHIVE_README.md) dosyasındadır.
