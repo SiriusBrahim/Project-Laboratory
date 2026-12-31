@@ -98,7 +98,8 @@ Git SHA depo baz çizgisini; SHA-256 incelenen kaynak içeriğini tanımlar. Bun
 - Proje artifact adları `gemini-project-run-<run_id>-<attempt>` veya `gemini-project-dry-run-<run_id>-<attempt>`; yazarlık artifact adları `gemini-writing-run-<run_id>-<attempt>` veya `gemini-writing-dry-run-<run_id>-<attempt>` biçimindedir.
 - Health Check Gemini API'sini çağırmaz. Yalnızca Actions/Contents okuma izinleriyle Gemini branch'lerindeki state JSON dosyalarını ve son gerçek workflow run artifact kayıtlarını denetler.
 - Güncel state kayıtlarında `last_status`, `api_requests` ve `model_id` birbirleriyle tutarlı olmalıdır. `success` tam bir istek; `skipped/no_change` sıfır istek gerektirir. Kota ve bilinmeyen hata durumları kontrolü başarısız kılar.
-- Tek-istek metriği eklenmeden önce oluşturulmuş tarihî state dosyaları ve run artifact'leri değiştirilmez veya sahte değerlerle doldurulmaz; eksik metrikler legacy uyarısı olarak raporlanır.
+- Tek-istek metriği eklenmeden önce oluşturulmuş tarihî state JSON dosyaları değiştirilmez veya sahte değerlerle doldurulmaz; eksik metrikleri legacy uyarısı olarak raporlanır.
+- Health Check'in indirdiği en son gerçek run artifact'i `api_requests` ve `model_id` taşımıyorsa eski artifact değiştirilmez; fakat güncel tek-istek sözleşmesi doğrulanamadığı için sağlık kontrolü başarısız olur. Böylece eski geçmiş korunurken yeni bir doğrulanabilir çalışma yapılması zorunlu kalır.
 - Gerçek API dry-run için ilgili workflow_dispatch girdileri `dry_run=true` ve `force_review=true` olmalıdır. PR CI yalnızca deterministik testtir; gerçek API çağrısı kanıtı sayılmaz.
 
 
@@ -123,3 +124,4 @@ Kodlama otomasyonu ayrıca main dalında onayli-planlar/<project-slug>.json kayd
 - 1.1 — 2026-12-13: ChatGPT yazarlık ve proje denetimi hedef takvimleri netleştirildi; makinece okunabilir onay kaydı şeması eklendi.
 - 1.2 — 2026-12-15: Yazarlık envanteri merkezi JSON manifestine taşındı; Gemini workflow sabit iki eser yerine manifesti tarayacak şekilde genişletildi.
 - 1.3 — 2026-12-31: Tek-istek API metriği, legacy state koruması, run artifact doğrulaması ve salt okunur Health Check sözleşmesi belgelendi.
+- 1.4 — 2026-12-31: Tarihî state kayıtları uyarı düzeyinde korunurken, güncel Health Check'in en son gerçek run artifact'inde eksik tek-istek metriğinin doğrulama hatası sayılması netleştirildi.
