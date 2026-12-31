@@ -13,7 +13,7 @@ Bu depo, Projeler alanındaki uygulama, oyun, otomasyon, yaratıcı üretim ve y
 ## Klasör ve Durum Modeli
 
 - `projeler/<slug>/`: Yazılım/ürün projeleri ve yazılı eserler için ortak fiziksel kök. Aktif/taslak durumu proje README'sindeki metaveriden okunur.
-- Yazılı eserler yazılım projelerinden ayrı sınıflandırılır; tek kaynak `raporlar/yazarlik/eser-envanteri.json` manifestidir.
+- Yazılı eserler yazılım projelerinden ayrı sınıflandırılır; tek kaynak `raporlar/yazarlik/envanter.json` manifestidir.
 - `arsiv/kapsam-disi/`: Otomatik proje ve yazarlık keşfine dahil edilmeyen fiziksel proje ve iş fikri kayıtları.
 - Bir proje klasörünün `aktif` altında bulunması, tüm özelliklerinin tamamlandığı anlamına gelmez. README içindeki durum açıklaması ve kanıt seviyesi esas alınmalıdır.
 

@@ -14,17 +14,17 @@ Bu depo, yazılım/ürün projeleri ile merkezi envanterde tanımlı edebî eser
 - Tüm projeler doğrudan `projeler/<slug>/` altında bulunur. Aktif/taslak ayrımını klasör yolundan değil README ve proje durum metaverisinden belirle.
 - Kaynak kod mevcutsa gerçek kod, mimari, test, güvenlik, veri bütünlüğü ve performans doğrulaması yap. Kod yoksa eksikliği kanıt olmadan varsayma; konsept projelerinde mimari, gereksinim, fizibilite, bağımlılık, lisans/maliyet, MVP ve kabul kriterlerini değerlendir.
 - `arsiv/kapsam-disi/` otomatik proje keşfinin dışındadır.
-- Taslak edebî eserler yazılım portföyüne dahil değildir. Yazarlık iş akışının tek envanter kaynağı `raporlar/yazarlik/eser-envanteri.json` dosyasıdır; yalnızca bu dosyada listelenen eserleri ele al.
+- Taslak edebî eserler yazılım portföyüne dahil değildir. Yazarlık iş akışının tek envanter kaynağı `raporlar/yazarlik/envanter.json` dosyasıdır; yalnızca bu dosyada listelenen eserleri ele al.
 - Gemini proje otomasyonu her çalışmada en fazla bir taslak yazılım projesini derinlemesine inceler. Yeni commit veya kaynak README SHA değişmişse yeniden incele; commit ve README SHA değişmemişse son inceleme tarihinden bağımsız olarak Gemini çağrısı yapma. Yedi günün dolması tek başına inceleme nedeni değildir. Yalnızca kullanıcı tarafından açıkça verilen force_review=true bu atlama kuralını aşar. Edebî eser envanterindeki tüm slug'lar ve merkezi kapsam yapılandırmasındaki müzik/şarkı slug/path işaretleri kesin kapsam dışıdır.
-- Proje raporlarını proje bazında tut: `raporlar/gemini/taslak/<proje-slug>.md`; durum kayıtlarını `raporlar/gemini/state/<proje-slug>.json` altında tut.
+- Proje raporlarını proje bazında tut: `raporlar/projeler/<proje-slug>/gemini/rapor.md` ve `state.json` altında tut; ortak devir/hafıza kayıtları aynı proje klasöründeki `ortak-hafiza/` altındadır.
 - ChatGPT denetimi Gemini PR #2'yi doğrudan inceleyebilir; ancak açık PR bulguları henüz main'e birleştirilmediyse bunları **PR önerisi / henüz onaylanmamış** olarak etiketle. Yalnızca main'e birleştirilmiş ve kullanıcıca onaylanmış planlar uygulama yetkisi verir.
 
 ## Yazarlık projeleri — kesin dosya sahipliği
-Eser envanteri: `raporlar/yazarlik/eser-envanteri.json`. Gemini her çalıştırmada bu JSON'dan eser listesini ve README yollarını dinamik okur; sabit iki eser varsayımı yapmaz. Kaynak README henüz main dalında değilse o eseri atlar ve bunu çalışma kaydında belirtir. Yazılım projelerini edebî eser olarak değerlendirme.
+Eser envanteri: `raporlar/yazarlik/envanter.json`. Gemini her çalıştırmada bu JSON'dan eser listesini ve README yollarını dinamik okur; sabit iki eser varsayımı yapmaz. Kaynak README henüz main dalında değilse o eseri atlar ve bunu çalışma kaydında belirtir. Yazılım projelerini edebî eser olarak değerlendirme.
 
 İki AI aynı dosyaya yazmaz:
-- Gemini'nin tek yazma alanı: `raporlar/yazarlik/gemini-durum.md`, kendi `raporlar/gemini/yazarlik/` raporları ve `raporlar/gemini/yazarlik-state/` durum kayıtları.
-- ChatGPT'nin tek yazma alanı: `raporlar/yazarlik/chatgpt-durum.md`, kendi ChatGPT raporları.
+- Gemini'nin tek yazma alanı: `raporlar/yazarlik/durum/gemini.md` ve yalnızca `raporlar/yazarlik/eserler/<slug>/gemini/` altındaki rapor/state dosyaları.
+- ChatGPT'nin tek yazma alanı: `raporlar/yazarlik/durum/chatgpt.md` ve yalnızca ChatGPT sahipliğindeki yazarlık/denetim raporları.
 - Her iki taraf diğerinin durum dosyasını ve ilgili son raporunu okur; sahibinin dosyasını değiştirmez.
 - Eski `raporlar/yazarlik/ORTAK-ILERLEME.md` dosyası bu ayrıştırma tamamlandığında kullanılmamalıdır.
 - ChatGPT, Gemini'ye yeni çalışma gerektiğinde kendi dosyasındaki eser bazlı devir kimliğini artırır. Gemini, tükettiği kimliği kendi JSON durumunda `last_chatgpt_handoff_id` olarak saklar. Gemini ChatGPT dosyasındaki devir kimliğini değiştirmez.

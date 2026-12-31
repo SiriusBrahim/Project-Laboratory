@@ -36,9 +36,9 @@
     "AGENTS.md",
     "GEMINI.md",
     "KAYNAK_VE_DOGRULUK_NOTLARI.md",
-    "projeler/taslak/antik-baglam-agi/README.md",
-    "raporlar/gemini/taslak/antik-baglam-agi.md (Gemini PR #2)",
-    "raporlar/gemini/state/antik-baglam-agi.json (Gemini PR #2)"
+    "projeler/antik-baglam-agi/README.md",
+    "raporlar/projeler/antik-baglam-agi/gemini/rapor.md (Gemini PR #2)",
+    "raporlar/projeler/antik-baglam-agi/gemini/state.json (Gemini PR #2)"
   ],
   "source_evidence": {
     "readme_git_blob_sha": "30dfa05a39a776d6ba2900113e596f1b6dabe1ab",
@@ -51,8 +51,8 @@
     "gemini_pr_state": "open_not_merged"
   },
   "report_refs": [
-    "raporlar/chatgpt/son-denetim.md#2026-12-31-antik-baglam-agi",
-    "raporlar/ortak-hafiza/antik-baglam-agi/"
+    "raporlar/projeler/antik-baglam-agi/chatgpt/denetim.md#2026-12-31-antik-baglam-agi",
+    "raporlar/projeler/antik-baglam-agi/ortak-hafiza/"
   ],
   "context_budget": {
     "mode": "bounded",

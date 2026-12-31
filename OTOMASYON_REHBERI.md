@@ -53,9 +53,9 @@ GitHub Actions workflow'ları çalışma özeti ve 90 gün saklanan automation-r
 
 ## 5. Yazarlık devir protokolü
 
-- ChatGPT yalnızca raporlar/yazarlik/chatgpt-durum.md dosyasını ve kendi raporlarını yazar.
-- Gemini yalnızca raporlar/yazarlik/gemini-durum.md, kendi raporlarını ve raporlar/gemini/yazarlik-state/ JSON kayıtlarını yazar.
-- Yazarlık otomasyonu yalnızca `raporlar/yazarlik/eser-envanteri.json` manifestini okur; proje kökündeki diğer klasörleri yazılı eser olarak varsaymaz.
+- ChatGPT yalnızca raporlar/yazarlik/durum/chatgpt.md dosyasını ve kendi raporlarını yazar.
+- Gemini yalnızca raporlar/yazarlik/durum/gemini.md, kendi raporlarını ve raporlar/yazarlik/eserler/<slug>/gemini/ JSON kayıtlarını yazar.
+- Yazarlık otomasyonu yalnızca `raporlar/yazarlik/envanter.json` manifestini okur; proje kökündeki diğer klasörleri yazılı eser olarak varsaymaz.
 - Tüm yazılı eserler fiziksel olarak `projeler/<slug>/` altında tutulur. Yeni bir yazılı eser eklenirse manifestte slug ve README yolu kaydı zorunludur.
 - Manifestteki her README yolu `projeler/<slug>/README.md` biçiminde olmalı ve main dalında bulunmalıdır; eksik kaynak atlanır.
 - Her eser ayrı handoff kimliği kullanır; slug manifestte tanımlanır. Sabit iki eser varsayımı yapılmaz.

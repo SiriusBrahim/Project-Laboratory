@@ -11,6 +11,7 @@ on:
       - 'scripts/gemini_project_review.py'
       - 'scripts/gemini_writing_review.py'
       - 'scripts/validate_gemini_state.py'
+      - 'scripts/validate_report_layout.py'
   workflow_dispatch:
   schedule:
     # 07:00 UTC = 10:00 Türkiye saati
@@ -40,16 +41,55 @@ jobs:
           set -euo pipefail
           if git ls-remote --exit-code --heads origin automation/gemini-project-review >/dev/null 2>&1; then
             git fetch --no-tags origin refs/heads/automation/gemini-project-review:refs/remotes/origin/automation/gemini-project-review
-            if git cat-file -e origin/automation/gemini-project-review:raporlar/gemini/state 2>/dev/null; then
-              git checkout origin/automation/gemini-project-review -- raporlar/gemini/state
-            fi
+            legacy_ref="origin/automation/gemini-project-review"
+            while IFS= read -r legacy_path; do
+              case "$legacy_path" in
+                raporlar/gemini/state/*.json)
+                  slug="$(basename "$legacy_path" .json)"
+                  if jq -e --arg slug "$slug" '.works[]? | select(.slug == $slug)' raporlar/yazarlik/envanter.json >/dev/null; then
+                    continue
+                  fi
+                  target="raporlar/projeler/$slug/gemini/state.json"
+                  ;;
+                *) continue ;;
+              esac
+              mkdir -p "$(dirname "$target")"
+              git show "$legacy_ref:$legacy_path" > "$target"
+            done < <(git ls-tree -r --name-only "$legacy_ref" -- raporlar/gemini/state)
+            while IFS= read -r current_path; do
+              [[ "$current_path" == */gemini/state.json ]] || continue
+              mkdir -p "$(dirname "$current_path")"
+              git show "$legacy_ref:$current_path" > "$current_path"
+            done < <(git ls-tree -r --name-only "$legacy_ref" -- raporlar/projeler)
           fi
           if git ls-remote --exit-code --heads origin automation/gemini-writing-review >/dev/null 2>&1; then
             git fetch --no-tags origin refs/heads/automation/gemini-writing-review:refs/remotes/origin/automation/gemini-writing-review
-            if git cat-file -e origin/automation/gemini-writing-review:raporlar/gemini/yazarlik-state 2>/dev/null; then
-              git checkout origin/automation/gemini-writing-review -- raporlar/gemini/yazarlik-state
-            fi
+            legacy_ref="origin/automation/gemini-writing-review"
+            while IFS= read -r legacy_path; do
+              case "$legacy_path" in
+                raporlar/gemini/yazarlik-state/*.json)
+                  slug="$(basename "$legacy_path" .json)"
+                  target="raporlar/yazarlik/eserler/$slug/gemini/state.json"
+                  ;;
+                *) continue ;;
+              esac
+              mkdir -p "$(dirname "$target")"
+              git show "$legacy_ref:$legacy_path" > "$target"
+            done < <(git ls-tree -r --name-only "$legacy_ref" -- raporlar/gemini/yazarlik-state)
+            while IFS= read -r current_path; do
+              [[ "$current_path" == */gemini/state.json ]] || continue
+              mkdir -p "$(dirname "$current_path")"
+              git show "$legacy_ref:$current_path" > "$current_path"
+            done < <(git ls-tree -r --name-only "$legacy_ref" -- raporlar/yazarlik/eserler)
           fi
+
+      - name: Run canonical report-layout tests
+        shell: bash
+        run: python scripts/validate_report_layout.py --self-test
+
+      - name: Validate canonical report layout
+        shell: bash
+        run: python scripts/validate_report_layout.py
 
       - name: Run deterministic state-validator tests
         shell: bash

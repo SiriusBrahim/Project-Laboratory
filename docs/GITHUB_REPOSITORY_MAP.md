@@ -50,7 +50,7 @@ Bu kayıtlar GitHub'a **proje spesifikasyonu** olarak yüklenebilir durumdadır;
 
 ## 3. Yazılı eserler
 
-Yazılı eserlerin tüm proje kayıtları `Project-Laboratory` içindeki `projeler/<slug>/` altında tutulur ve `raporlar/yazarlik/eser-envanteri.json` manifestinde sınıflandırılır. Bu depoda bulunan README/continuity kayıtları tam roman veya senaryo metni değildir. Tam el yazmaları, ses dosyaları ve kişisel arşivler ayrıca mevcut ve doğrulanmış dosyalar olmadan yeniden oluşturulmamalı veya varsayılmamalıdır.
+Yazılı eserlerin tüm proje kayıtları `Project-Laboratory` içindeki `projeler/<slug>/` altında tutulur ve `raporlar/yazarlik/envanter.json` manifestinde sınıflandırılır. Bu depoda bulunan README/continuity kayıtları tam roman veya senaryo metni değildir. Tam el yazmaları, ses dosyaları ve kişisel arşivler ayrıca mevcut ve doğrulanmış dosyalar olmadan yeniden oluşturulmamalı veya varsayılmamalıdır.
 
 ## 4. Yayınlama ve güvenlik kuralları
 

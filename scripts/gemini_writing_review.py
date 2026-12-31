@@ -74,9 +74,9 @@ def classify(exc):
 def make_context(root, readme, report):
     pieces = [
         ("GEMINI.md", read(root / "GEMINI.md")),
-        ("GEMINI SAHİPLİK DURUMU", read(root / "raporlar/yazarlik/gemini-durum.md")),
+        ("GEMINI SAHİPLİK DURUMU", read(root / "raporlar/yazarlik/durum/gemini.md")),
         ("CHATGPT SAHİPLİK DURUMU", read(root / ".gemini-writing-context/chatgpt-durum.md",
-             read(root / "raporlar/yazarlik/chatgpt-durum.md"))),
+             read(root / "raporlar/yazarlik/durum/chatgpt.md"))),
         ("ESER README", read(root / readme)),
         ("ÖNCEKİ GEMINI RAPORU", read(root / report)),
         ("ÖNCEKİ DEĞİŞİKLİKLER", read(root / ".gemini-writing-context/work-changes.patch")),
@@ -142,6 +142,11 @@ def validate(payload, context_cut, expected_date=None):
         raise ValueError("Bağlam kesildiği halde model context_truncated=false döndürdü.")
     return data
 
+def writing_output_paths(root: Path, slug: str) -> tuple[Path, Path]:
+    directory = root / "raporlar/yazarlik/eserler" / slug / "gemini"
+    return directory / "rapor.md", directory / "state.json"
+
+
 def atomic_write(path: Path, content: str):
     path.parent.mkdir(parents=True,exist_ok=True)
     tmp=path.with_name(path.name+".tmp")
@@ -200,7 +205,11 @@ def main():
                 self.assertNotIn("gemini-cli",source)
                 self.assertNotIn("subprocess",source)
             def test_scope_slug_filter_available(self):
-                self.assertTrue(Path("raporlar/yazarlik/eser-envanteri.json").as_posix().startswith("raporlar/"))
+                self.assertTrue(Path("raporlar/yazarlik/envanter.json").as_posix().startswith("raporlar/"))
+            def test_standard_writing_output_paths(self):
+                report, state = writing_output_paths(Path("/tmp"), "demo")
+                self.assertEqual(report, Path("/tmp/raporlar/yazarlik/eserler/demo/gemini/rapor.md"))
+                self.assertEqual(state, Path("/tmp/raporlar/yazarlik/eserler/demo/gemini/state.json"))
             def test_context_budget(self): self.assertLessEqual(MAX_CONTEXT,100000)
             def test_api_key_header_only(self):
                 self.assertIn("x-goog-api-key",__import__("inspect").getsource(call))
@@ -242,7 +251,7 @@ def main():
                 "duration_seconds":round(time.monotonic()-started,3),"work_slug":slug,
                 "last_error":str(exc)[:500]}
         if not args.dry_run:
-            state_path=root/"raporlar/gemini/yazarlik-state"/(slug+".json")
+            state_path=writing_output_paths(root, slug)[1]
             old_state={}
             if state_path.exists():
                 try: old_state=json.loads(state_path.read_text(encoding="utf-8"))
@@ -255,13 +264,13 @@ def main():
                 "duration_seconds":round(time.monotonic()-started,3)
             })
             atomic_write(state_path,json.dumps(old_state,ensure_ascii=False,indent=2)+"\n")
-        out=root/("dry-run-output" if args.dry_run else ".automation-run")
+        out=root / ("raporlar/otomasyon/gemini-yazarlik/dry-run" if args.dry_run else "raporlar/otomasyon/gemini-yazarlik")
         out.mkdir(parents=True,exist_ok=True)
         (out/"run.json").write_text(json.dumps(record,ensure_ascii=False,indent=2)+"\n")
         print("Gemini review rejected: "+status,file=sys.stderr)
         return 1
     usage=payload.get("usageMetadata",{})
-    state_path=root/"raporlar/gemini/yazarlik-state"/(slug+".json")
+    state_path=writing_output_paths(root, slug)[1]
     old={}
     if state_path.exists():
         try: old=json.loads(state_path.read_text(encoding="utf-8"))
@@ -284,16 +293,16 @@ def main():
       "candidatesTokenCount":usage.get("candidatesTokenCount"),"thoughtsTokenCount":usage.get("thoughtsTokenCount"),
       "duration_seconds":duration,"context_truncated":data["context_truncated"],"output_mode":"responseSchema"}
     if args.dry_run:
-        out=root/"dry-run-output"; out.mkdir(exist_ok=True)
+        out=root / "raporlar/otomasyon/gemini-yazarlik/dry-run"; out.mkdir(exist_ok=True)
         (out/(slug+".md")).write_text(data["report_markdown"].rstrip()+"\n",encoding="utf-8")
         (out/(slug+".json")).write_text(json.dumps({"state_preview":state,"metrics":record},ensure_ascii=False,indent=2)+"\n")
     else:
-        status_path=root/"raporlar/yazarlik/gemini-durum.md"
+        status_path=root / "raporlar/yazarlik/durum/gemini.md"
         old_status=read(status_path)
         atomic_write(root/report,data["report_markdown"].rstrip()+"\n")
         atomic_write(status_path,old_status.rstrip()+"\n\n"+data["status_entry"].strip()+"\n")
         atomic_write(state_path,json.dumps(state,ensure_ascii=False,indent=2)+"\n")
-    out=root/("dry-run-output" if args.dry_run else ".automation-run")
+    out=root / ("raporlar/otomasyon/gemini-yazarlik/dry-run" if args.dry_run else "raporlar/otomasyon/gemini-yazarlik")
     out.mkdir(parents=True,exist_ok=True)
     (out/"run.json").write_text(json.dumps(record,ensure_ascii=False,indent=2)+"\n")
     set_output("has_work","true")

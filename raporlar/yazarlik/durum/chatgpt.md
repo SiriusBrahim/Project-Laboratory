@@ -15,7 +15,7 @@
 ## Eser 1 — Gölge Han: 313
 
 **Kaynak:** `projeler/aktif/golge-han-313/README.md`
-**Gemini raporu:** `raporlar/gemini/yazarlik/golge-han-313.md`
+**Gemini raporu:** `raporlar/yazarlik/eserler/golge-han-313/gemini/rapor.md`
 
 ### Kesinleşmiş yazar tercihleri ve süreklilik
 - Burhan'ın anlatıcının kaldığı odaya kaydedilmesi rastgele kayıt hatası olarak açıklanmamalı; zaman/mekân anormalliğiyle ilişkili olabilir.
@@ -39,7 +39,7 @@
 ## Eser 2 — Bir Günlüğüne İnsan Olsaydın?
 
 **Kaynak:** `projeler/taslak/bir-gunlugune-insan-olsaydin/README.md`
-**Gemini raporu:** `raporlar/gemini/yazarlik/bir-gunlugune-insan-olsaydin.md`
+**Gemini raporu:** `raporlar/yazarlik/eserler/bir-gunlugune-insan-olsaydin/gemini/rapor.md`
 
 ### Kesinleşmiş yazar tercihleri ve süreklilik
 - 07:00–ertesi gün 07:00 çerçevesi korunmalı.
@@ -132,7 +132,7 @@
 - **Kaynak README commit:** `main` HEAD `595d745bbe95578746447d95d8dcdcef43f2fc83`.
 - **Gölge Han README:** Git blob `4f31a6ef2351d05bf462f877591a1d3e035b2fd6`; SHA-256 `988bf07b19a2d0690f61174c078059fbe023eb740d44668b2ce13e910a275a37`.
 - **Bir Günlüğüne İnsan README:** Git blob `7291a2e285836f10f093aa7e6bf7bfcab5800adb`; SHA-256 `e0e4b1630dbe0cb365b81f39225591a592e42adfecbce3bfdb95a0843f2c198f`.
-- **Gemini raporu:** PR #3 dalı `automation/gemini-writing-review`, rapor `raporlar/gemini/yazarlik/golge-han-313.md`, blob `aab653d73ffaced50f63612f49ce7c90e7fe9efa`. PR #3 main'e birleştirilmemiştir; main'de Gemini raporu yoktur. Dal main'e göre 1 commit ileride ve 15 commit geridedir; rapor eski baz commit `b0e22c534e1abca21279fca6a775321eb82c60a8` üzerinden hazırlanmıştır.
+- **Gemini raporu:** PR #3 dalı `automation/gemini-writing-review`, rapor `raporlar/yazarlik/eserler/golge-han-313/gemini/rapor.md`, blob `aab653d73ffaced50f63612f49ce7c90e7fe9efa`. PR #3 main'e birleştirilmemiştir; main'de Gemini raporu yoktur. Dal main'e göre 1 commit ileride ve 15 commit geridedir; rapor eski baz commit `b0e22c534e1abca21279fca6a775321eb82c60a8` üzerinden hazırlanmıştır.
 - **Gemini devir doğrulaması:** PR #3'teki Gölge Han state dosyası `last_chatgpt_handoff_id` alanını içermiyor; ikinci eser için Gemini raporu ve state dosyası bulunamadı. Bu nedenle mevcut devir 1'in tüketildiği doğrulanamadı; iki devir işaretçisi de artırılmadı.
 - **ChatGPT dalı:** Çalışma başında `automation/chatgpt-writing-review` bulunamadı; bu çalışmada main'den oluşturuldu.
 - **PR sonucu:** Tek ChatGPT PR'ı #8 açıldı ve açık bırakıldı; birleştirilmedi.
@@ -268,7 +268,7 @@
 ## Çalışma kaydı — 2026-12-16
 
 - **Run ID:** `20261216-2247-literary-inventory`
-- **Envanter:** Main dalındaki `raporlar/yazarlik/eser-envanteri.json`, blob `229f19bcd24f3020f00946c4c39ef186c0f02bc2`; dokuz eser doğrulandı.
+- **Envanter:** Main dalındaki `raporlar/yazarlik/envanter.json`, blob `229f19bcd24f3020f00946c4c39ef186c0f02bc2`; dokuz eser doğrulandı.
 - **Kaynak commit:** Main HEAD `9af0058ffa6c8b08b49844f8a15cd25600867465`.
 - **README Git blob SHA'ları:**
   - Gölge Han: `4f31a6ef2351d05bf462f877591a1d3e035b2fd6`
@@ -294,9 +294,9 @@
 
 - **Run ID:** `20261217-2238-literary-followup`
 - **İncelenen eserler:** Manifestteki 9 eserin tamamı; bu çalışma yeni metin üretimi değil, süreklilik ve devir sağlığı kontrolüdür.
-- **Manifest:** Main `9af0058ffa6c8b08b49844f8a15cd25600867465`, `raporlar/yazarlik/eser-envanteri.json` blob `229f19bcd24f3020f00946c4c39ef186c0f02bc2`; 9 kayıt doğrulandı.
+- **Manifest:** Main `9af0058ffa6c8b08b49844f8a15cd25600867465`, `raporlar/yazarlik/envanter.json` blob `229f19bcd24f3020f00946c4c39ef186c0f02bc2`; 9 kayıt doğrulandı.
 - **Sahiplik dosyaları:** Main'deki `chatgpt-durum.md` ve `gemini-durum.md` okundu. Main'deki ChatGPT dosyası, açık ChatGPT PR dalındaki daha yeni ChatGPT kaydından geride; bu çalışma PR dalındaki mevcut kayıt üzerine devam eder.
-- **Dal karşılaştırması:** `automation/chatgpt-writing-review` main'e göre 2 commit ileride, 0 geride; değişiklik yalnızca `raporlar/yazarlik/chatgpt-durum.md`. Açık ChatGPT PR #12 bu dala bağlıdır. `automation/gemini-writing-review` main'e göre 1 commit ileride ve 23 commit geride (diverged); PR #3 içeriği main'e merge edilmiş kabul edilmedi.
+- **Dal karşılaştırması:** `automation/chatgpt-writing-review` main'e göre 2 commit ileride, 0 geride; değişiklik yalnızca `raporlar/yazarlik/durum/chatgpt.md`. Açık ChatGPT PR #12 bu dala bağlıdır. `automation/gemini-writing-review` main'e göre 1 commit ileride ve 23 commit geride (diverged); PR #3 içeriği main'e merge edilmiş kabul edilmedi.
 - **Kaynak README Git blob SHA'ları:** Gölge Han `4f31a6ef2351d05bf462f877591a1d3e035b2fd6`; Bir Günlüğüne İnsan `7291a2e285836f10f093aa7e6bf7bfcab5800adb`; Dünyanın Sonu `d9f1f6a39dd3b1da8b5aa8aae3344e5e712286ca`; Cheri Cheri Lady `6edb12bcbcbdf880f0af3ecbb67f5050e2375c0e`; Şeytanın Laneti `af32a3b86ba01607d28fba564390c49676c77f6e`; Yankı Odası `3501b774b9c16a9458b95df920943a71ddaf423e`; Dinozorları Yok Eden Uzay Gemisi `f2db3b2b2d04520e28b7b35dd06e82bfec089915`; Tanrıyı Kim Yarattı? `a7c955c3a715c9dfd2bb4047c6769969eac3cf11`; Yansıma ve Yaratıcı `8928266f78bb1d6309d570b83448ef372714c65f`.
 - **İçerik SHA-256:** Bu çalışma aracılığıyla dosya baytları üzerinde ayrı SHA-256 hesaplaması yapılamadı. Yukarıdaki değerler Git blob SHA'larıdır; SHA-256 dosya özeti olarak sunulmaz.
 - **Gemini rapor/state kontrolü (yalnızca PR #3 dalı):** Gölge Han raporu mevcut; state dosyasında `last_chatgpt_handoff_id` alanı yok, dolayısıyla handoff 1 tüketimi doğrulanmadı. Bir Günlüğüne İnsan raporu mevcut ve state `last_chatgpt_handoff_id: 1` ile handoff 1'i tüketmiş. Dünyanın Sonu ve Cheri Cheri Lady raporları mevcut; state dosyalarında handoff 0, dolayısıyla bunlar yeni devir tüketimi değildir. Şeytanın Laneti, Yankı Odası, Dinozorları Yok Eden Uzay Gemisi, Tanrıyı Kim Yarattı? ve Yansıma ve Yaratıcı için PR #3 dalında rapor/state bulunamadı.
@@ -311,7 +311,7 @@
 
 - **Run ID:** `20261221-2245-literary-followup`
 - **İncelenen kapsam:** Main'deki merkezi envanterde yer alan 9 eserin README ve süreklilik kayıtları; ayrıca açık ChatGPT PR #12 ve Gemini PR #3 dalları ayrı kontrol edildi.
-- **Envanter:** Main `raporlar/yazarlik/eser-envanteri.json`, blob `229f19bcd24f3020f00946c4c39ef186c0f02bc2`; 9 eser. Envanterde yeni eser yok.
+- **Envanter:** Main `raporlar/yazarlik/envanter.json`, blob `229f19bcd24f3020f00946c4c39ef186c0f02bc2`; 9 eser. Envanterde yeni eser yok.
 - **Dal sağlığı:** `automation/chatgpt-writing-review` main'e göre 3 commit ileride, 0 geride; açık PR #12 bu dalı kullanıyor. `automation/gemini-writing-review` main'e göre 1 commit ileride, 0 geride; açık PR #3 bu dalı kullanıyor. İki PR da açık ve birleştirilmedi. Main'deki ChatGPT/Gemini sahiplik dosyaları, ilgili açık PR dalındaki sürümlerden eskidir; bu nedenle PR dalı içeriği ayrı kaynak olarak okundu.
 - **ChatGPT PR #12:** PR dalındaki `chatgpt-durum.md` blob `7453c5345d2023690b30a1078c89c30a25f9eade`; dokuz eserlik süreklilik bölümleri ve önceki günlük kayıtları korunmuştur. Bu çalışma aynı dosyaya yalnızca yeni çalışma kaydı ekler.
 - **README Git blob SHA'ları (main):**
@@ -335,7 +335,7 @@
   - Gemini'nin PR dalındaki `gemini-durum.md` dosyası, envanterdeki dokuz eserin tamamını yansıtmıyor; özellikle yeni aktarılmış üç eser için Gemini raporu/state yok. Bu durum main'e aktarılmış karar olarak kabul edilmedi.
 - **Editoryal sonuç:** README'lerde veya tam metinlerde bu çalışmada yeni değişiklik saptanmadı. Tam el yazmaları depoda doğrulanmadığı için bölüm/cümle düzeyinde yeni eleştiri üretilmedi. Değişmeyen kaynaklarda önceki değerlendirmeler tekrar edilmedi. Yankı Odası için Drive bağlantılarının içerikleri okunmadı; ana taslak sürümü hâlâ teyit edilmeli.
 - **Devir kararı:** Yeni Gemini handoff açılmadı. Handoff 1, Bir Günlüğüne İnsan, Şeytanın Laneti ve Yankı Odası için tüketilmiş; Gölge Han için doğrulanamamış; diğer eserler için bekleyen devirler mevcut. Tüketilmemiş devirler sonuçlanmadan yeni kimlik artırılmadı.
-- **PR sonucu:** Yalnızca `raporlar/yazarlik/chatgpt-durum.md` bu ChatGPT PR dalında güncellendi. Gemini dosyaları/raporları, kaynak README'ler ve diğer PR'lar değiştirilmedi. PR #12 açık bırakıldı.
+- **PR sonucu:** Yalnızca `raporlar/yazarlik/durum/chatgpt.md` bu ChatGPT PR dalında güncellendi. Gemini dosyaları/raporları, kaynak README'ler ve diğer PR'lar değiştirilmedi. PR #12 açık bırakıldı.
 - **Sıradaki adım:** Gemini PR #3'te bekleyen devirlerin state ile tüketilmesini ve üç eksik esere ilişkin raporların oluşmasını bekle; metin bazlı inceleme için ilgili güncel bölüm metni erişilebilir olmalı.
 - **Durum:** `waiting` — yeni metin yok; Gemini tarafında bazı handoff'lar tüketilmiş, bazıları doğrulanamamış veya beklemede.
 
@@ -344,7 +344,7 @@
 
 - **Run ID:** `20261229-2212-literary-check-10`
 - **İncelenen kapsam:** Main manifestinde kayıtlı 9 eserin tamamı; main, `automation/chatgpt-writing-review` ve `automation/gemini-writing-review` dalları ayrı değerlendirildi.
-- **Envanter:** Main commit `5b00613d44d9f0fe59118d7b7556e8a1b8490fcf`; `raporlar/yazarlik/eser-envanteri.json` Git blob SHA `229f19bcd24f3020f00946c4c39ef186c0f02bc2`. Dokuz eser doğrulandı; yeni kayıt yok.
+- **Envanter:** Main commit `5b00613d44d9f0fe59118d7b7556e8a1b8490fcf`; `raporlar/yazarlik/envanter.json` Git blob SHA `229f19bcd24f3020f00946c4c39ef186c0f02bc2`. Dokuz eser doğrulandı; yeni kayıt yok.
 - **Sahiplik dosyaları:** Main ChatGPT dosyası blob `db67fcbd68cbeb6fd82b482d8baeccfce4824090`; Gemini main dosyası blob `f29bff53094598372273119e904c04c9586a029b`. ChatGPT dalındaki dosya blob'u main ile aynı. Gemini PR dalındaki Gemini sahiplik dosyası blob'u `542214a4acf0c4f1e090f2c9e9a4eb4fb9779c63`; main'den farklı ve yalnızca PR kanıtı olarak değerlendirildi.
 - **Dal/PR sağlığı:** `automation/chatgpt-writing-review` main'e göre 4 commit ileride, 2 commit geride (diverged); bu dala bağlı açık ChatGPT PR bulunamadı. `automation/gemini-writing-review` main'e göre 1 commit ileride, 0 geride; Gemini yazarlık PR #3 açık ve birleştirilmemiştir. PR #3'ün son güncellemesi 2026-12-26'dır. Bu çalışma PR #3'ü değiştirmedi.
 - **Kaynak README Git blob SHA'ları (main):**

@@ -2,7 +2,7 @@
 """Quota-conscious, single-request Gemini project review runner.
 
 Normal mode writes a validated report/state pair for the GitHub PR.
---dry-run performs one real API request but writes only to dry-run-output/.
+--dry-run performs one real API request but writes only to raporlar/otomasyon/gemini-proje/dry-run/.
 --self-test runs deterministic tests and never contacts Gemini.
 """
 from __future__ import annotations
@@ -126,10 +126,19 @@ def should_review(changed: bool, has_report: bool, force_review: bool,
     # Age is deliberately not a review trigger: unchanged projects never consume quota.
     return force_review or changed or not has_report
 
+def project_output_paths(root: Path, slug: str) -> tuple[Path, Path]:
+    directory = root / "raporlar/projeler" / slug / "gemini"
+    return directory / "rapor.md", directory / "state.json"
+
+
+def project_handoff_path(root: Path, slug: str) -> Path:
+    return root / "raporlar/projeler" / slug / "ortak-hafiza" / "durum.json"
+
+
 def project_changed(root: Path, slug: str, state: dict, readme_sha: str,
                     project_dir: str | None = None) -> bool:
     # A fresh ChatGPT handoff is an independent review trigger, even when source files are unchanged.
-    handoff_path = root / "raporlar/ortak-hafiza" / slug / "durum.json"
+    handoff_path = project_handoff_path(root, slug)
     handoff = read_json(handoff_path, {})
     current_handoff = str(handoff.get("PROJECT_HANDOFF_ID", "")).strip()
     consumed_handoff = str(state.get("consumed_project_handoff_id", "")).strip()
@@ -167,7 +176,7 @@ def discover_project_readmes(root: Path, scope: dict) -> list[Path]:
 
 def select_project(root: Path, force_review: bool) -> dict | None:
     global SELECTION_SKIP_REASON
-    inventory = read_json(root / "raporlar/yazarlik/eser-envanteri.json", {})
+    inventory = read_json(root / "raporlar/yazarlik/envanter.json", {})
     excluded_reasons = []
     scope = read_json(root / "config/project-review-kapsam.json", {})
     candidates = discover_project_readmes(root, scope)
@@ -184,8 +193,7 @@ def select_project(root: Path, force_review: bool) -> dict | None:
             excluded_reasons.append("scope_filter")
             continue
         readme, readme_cut = truncate_utf8(readme_full, MAX_README_BYTES)
-        state_path = root / "raporlar/gemini/state" / (slug + ".json")
-        report_path = root / "raporlar/gemini/taslak" / (slug + ".md")
+        report_path, state_path = project_output_paths(root, slug)
         state = read_json(state_path, {})
         digest = sha256_text(readme_path.read_text(encoding="utf-8", errors="replace"))
         project_dir = readme_path.parent.relative_to(root).as_posix()
@@ -242,7 +250,7 @@ def make_context(root: Path, project: dict) -> tuple[str, list[str], bool, str]:
         diff = "İlk baz çizgisi incelemesi; önceki commit farkı mevcut değil."
     diff, cut_diff = truncate_utf8(diff, MAX_DIFF_BYTES)
     readme = project["readme_text"]
-    handoff_path = root / "raporlar/ortak-hafiza" / project["slug"] / "durum.json"
+    handoff_path = project_handoff_path(root, project["slug"])
     handoff_text = handoff_path.read_text(encoding="utf-8", errors="replace") if handoff_path.is_file() else "ChatGPT proje devri henüz yok."
     handoff_text, cut_handoff = truncate_utf8(handoff_text, 8000)
     pieces = [
@@ -449,7 +457,7 @@ def main() -> int:
         "project_slug": project["slug"],
         "last_reviewed_commit": git_text(root, "rev-parse", "HEAD"),
         "source_readme_sha256": project["readme_sha256"],
-        "consumed_project_handoff_id": str(read_json(root / "raporlar/ortak-hafiza" / project["slug"] / "durum.json", {}).get("PROJECT_HANDOFF_ID", "")),
+        "consumed_project_handoff_id": str(read_json(project_handoff_path(root, project["slug"]), {}).get("PROJECT_HANDOFF_ID", "")),
         "last_reviewed_at": now,
         "last_successful_run": now,
         "last_run_id": os.environ.get("GITHUB_RUN_ID", "local-dry-run"),
@@ -473,7 +481,7 @@ def main() -> int:
     })
     record = {
         "status": "success", "project_slug": project["slug"],
-        "project_handoff_id": str(read_json(root / "raporlar/ortak-hafiza" / project["slug"] / "durum.json", {}).get("PROJECT_HANDOFF_ID", "")),
+        "project_handoff_id": str(read_json(project_handoff_path(root, project["slug"]), {}).get("PROJECT_HANDOFF_ID", "")),
         "model_id": model,
         "api_requests": 1, "finishReason": finish,
         "promptTokenCount": usage.get("promptTokenCount"),
@@ -484,7 +492,7 @@ def main() -> int:
         "files_used": files_used,
     }
     if args.dry_run:
-        out = root / "dry-run-output"
+        out = root / "raporlar/otomasyon/gemini-proje/dry-run"
         out.mkdir(parents=True, exist_ok=True)
         (out / (project["slug"] + ".md")).write_text(report, encoding="utf-8")
         (out / (project["slug"] + ".json")).write_text(
@@ -513,7 +521,7 @@ def set_output(key: str, value: str) -> None:
             handle.write(f"{key}={value}\n")
 
 def write_run_record(root: Path, record: dict, dry_run: bool) -> None:
-    directory = root / "dry-run-output" if dry_run else root / ".automation-run"
+    directory = root / "raporlar/otomasyon/gemini-proje/dry-run" if dry_run else root / "raporlar/otomasyon/gemini-proje"
     directory.mkdir(parents=True, exist_ok=True)
     (directory / "run.json").write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
@@ -529,7 +537,7 @@ def run_self_tests() -> int:
             import tempfile
             with tempfile.TemporaryDirectory() as tmp:
                 root = Path(tmp)
-                handoff = root / "raporlar/ortak-hafiza/demo/durum.json"
+                handoff = root / "raporlar/projeler/demo/ortak-hafiza/durum.json"
                 handoff.parent.mkdir(parents=True)
                 handoff.write_text(json.dumps({"PROJECT_HANDOFF_ID":"2026-12-31T11:00:00Z-demo"}))
                 state = {"consumed_project_handoff_id":"old","last_reviewed_commit":"same","source_readme_sha256":"same"}
@@ -552,6 +560,11 @@ def run_self_tests() -> int:
                 excluded.write_text("# Excluded", encoding="utf-8")
                 found = discover_project_readmes(root, {"project_roots": ["projeler"]})
                 self.assertEqual(found, sorted(expected))
+        def test_standard_project_output_paths(self):
+            with tempfile.TemporaryDirectory() as tmp:
+                report, state = project_output_paths(Path(tmp), "demo")
+                self.assertEqual(report, Path(tmp) / "raporlar/projeler/demo/gemini/rapor.md")
+                self.assertEqual(state, Path(tmp) / "raporlar/projeler/demo/gemini/state.json")
         def test_project_without_state_is_selectable_from_unified_root(self):
             import tempfile
             with tempfile.TemporaryDirectory() as tmp:

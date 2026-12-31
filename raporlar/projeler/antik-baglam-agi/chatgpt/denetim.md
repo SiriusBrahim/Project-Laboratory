@@ -15,9 +15,9 @@
 - AGENTS.md
 - GEMINI.md
 - KAYNAK_VE_DOGRULUK_NOTLARI.md
-- projeler/taslak/antik-baglam-agi/README.md
-- Gemini PR #2 dalındaki raporlar/gemini/taslak/antik-baglam-agi.md
-- Gemini PR #2 dalındaki raporlar/gemini/state/antik-baglam-agi.json
+- projeler/antik-baglam-agi/README.md
+- Gemini PR #2 dalındaki raporlar/projeler/antik-baglam-agi/gemini/rapor.md
+- Gemini PR #2 dalındaki raporlar/projeler/antik-baglam-agi/gemini/state.json
 
 README Git blob SHA: 30dfa05a39a776d6ba2900113e596f1b6dabe1ab.
 Gemini raporu Git blob SHA: 9133877193d7cdef8447b0175c1acfa8f4182ef0.
@@ -117,7 +117,7 @@ Bu proje kodlamaya hazır olarak sınıflandırılmadı. Vizyon ve temel tasarı
 Önce ilk kullanıcı grubunu ve tek pilot veri kaynağını belirle. Ardından bu kaynağın erişim/lisans koşullarını ve küçük bir örnekte kaynak-provenans zincirini doğrula. Bu doğrulamalar olmadan GraphRAG/vektör veritabanı veya geniş ontoloji kapsamını kesinleştirme.
 
 ## PR ve dosya sahipliği
-- ChatGPT yalnızca kendi denetim raporunu ve raporlar/ortak-hafiza/antik-baglam-agi/ altındaki ortak hafıza kayıtlarını oluşturdu.
+- ChatGPT yalnızca kendi denetim raporunu ve raporlar/projeler/antik-baglam-agi/ortak-hafiza/ altındaki ortak hafıza kayıtlarını oluşturdu.
 - Gemini PR #2, Gemini raporları ve Gemini state dosyaları değiştirilmedi.
 - Proje README'si ve kaynak içerikleri değiştirilmedi.
 - Ana dala commit yapılmadı; bu çalışma ChatGPT'nin kendi PR dalında sunuluyor.

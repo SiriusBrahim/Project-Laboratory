@@ -7,7 +7,7 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 - `GEMINI.md` ve `AGENTS.md`: Her iki yapay zeka asistanının uyacağı ortak değerlendirme ve format kuralları.
 - `.github/workflows/gemini-project-review.yml`: Gemini API üzerinden günlük tek-proje incelemesi yapıp Pull Request açan GitHub Actions iş akışı.
 - `projeler/<slug>/`: Yazılım, ürün, oyun ve yazılı eser projelerinin tek fiziksel kökü (**68 doğrudan proje klasörü**).
-- Yazılı eserler de aynı kökte kendi klasörlerinde tutulur; yazarlık otomasyonunun kapsamı yalnızca `raporlar/yazarlik/eser-envanteri.json` manifestiyle belirlenir (**20 eser**).
+- Yazılı eserler de aynı kökte kendi klasörlerinde tutulur; yazarlık otomasyonunun kapsamı yalnızca `raporlar/yazarlik/envanter.json` manifestiyle belirlenir (**20 eser**).
 - Gemini proje incelemesi yalnızca `projeler/*/README.md` dosyalarını tarar; manifestteki yazılı eserleri yazılım incelemesinden çıkarır.
 - `arsiv/kapsam-disi/Fiziksel/`: Fiziksel mekân, yapı, ürün ve mühendislik konseptleri (**4 proje**); otomatik keşif dışında.
 - `arsiv/kapsam-disi/Is_Fikirleri/`: İş ve içerik fikirleri (**3 proje**); otomatik keşif dışında.
@@ -285,7 +285,7 @@ ChatGPT konuşmalarından gelen ek proje kararları ilgili proje README dosyalar
 - **Bilimkurgu Evreni Geliştirme** — `projeler/bilimkurgu-evreni-gelistirme/README.md`. Aynı gelecekte farklı teknolojik düzeylerdeki iki toplum üzerine kurgu fikri.
 - **Çocuklarla Barış Mümkün Mü?** — `projeler/cocuklarla-baris-mumkun-mu/README.md`. Uzaylılarla çatışma ve çocuklar üzerinden barış olasılığına odaklanan erken konsept.
 
-Bu eserler uygulama/oyun portföyünden ayrı bir yazılı eser koleksiyonudur; yine de her biri bu depoda proje kaydı olarak tutulur. Ayrı yazarlık envanteri `raporlar/yazarlik/eser-envanteri.json` içinde tutulur. Aşağıdaki kayıtlar proje/özet/süreklilik dokümantasyonudur; tam el yazması veya senaryo metinlerinin depoda bulunduğu anlamına gelmez.
+Bu eserler uygulama/oyun portföyünden ayrı bir yazılı eser koleksiyonudur; yine de her biri bu depoda proje kaydı olarak tutulur. Ayrı yazarlık envanteri `raporlar/yazarlik/envanter.json` içinde tutulur. Aşağıdaki kayıtlar proje/özet/süreklilik dokümantasyonudur; tam el yazması veya senaryo metinlerinin depoda bulunduğu anlamına gelmez.
 
 - **Gölge Han: 313** — `projeler/golge-han-313/README.md`. Kitap metni ve yazarlık asistanı kapsamı ayrı takip edilir.
 - **Bir Günlüğüne İnsan Olsaydın?** — `projeler/bir-gunlugune-insan-olsaydin/README.md`.
