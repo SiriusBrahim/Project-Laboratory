@@ -250,23 +250,46 @@ jobs:
           else
             status="no_change"
           fi
-          jq -n \
-            --arg status "$status" \
-            --arg slug "${{ steps.inventory.outputs.slug }}" \
-            --arg inventory "$INVENTORY_OUTCOME" \
-            --arg review "$REVIEW_OUTCOME" \
-            --arg pull_request "$PR_OUTCOME" \
-            --arg run_id "$GITHUB_RUN_ID" \
-            --arg run_attempt "$GITHUB_RUN_ATTEMPT" \
-            --arg commit "$GITHUB_SHA" \
-            --arg workflow "$GITHUB_WORKFLOW" \
-            --arg created_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
-            '{status:$status,work_slug:$slug,steps:{inventory:$inventory,gemini:$review,pull_request:$pull_request},github:{run_id:$run_id,run_attempt:$run_attempt,commit:$commit,workflow:$workflow},created_at:$created_at}' \
-            > .automation-run/run.json
-          test -s .automation-run/run.json
-          jq . .automation-run/run.json
+          run_file=".automation-run/run.json"
+          if [[ ! -s "$run_file" && -s "dry-run-output/run.json" ]]; then
+            cp "dry-run-output/run.json" "$run_file"
+          fi
+          if [[ -s "$run_file" ]]; then
+            tmp_file=".automation-run/run.merged.json"
+            jq \
+              --arg workflow_status "$status" \
+              --arg slug "${{ steps.inventory.outputs.slug }}" \
+              --arg inventory "$INVENTORY_OUTCOME" \
+              --arg review "$REVIEW_OUTCOME" \
+              --arg pull_request "$PR_OUTCOME" \
+              --arg run_id "$GITHUB_RUN_ID" \
+              --arg run_attempt "$GITHUB_RUN_ATTEMPT" \
+              --arg commit "$GITHUB_SHA" \
+              --arg workflow "$GITHUB_WORKFLOW" \
+              --arg created_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
+              '. + {workflow_status:$workflow_status, workflow:{work_slug:$slug,steps:{inventory:$inventory,gemini:$review,pull_request:$pull_request},github:{run_id:$run_id,run_attempt:$run_attempt,commit:$commit,workflow:$workflow},created_at:$created_at}}' \
+              "$run_file" > "$tmp_file"
+            mv "$tmp_file" "$run_file"
+          else
+            jq -n \
+              --arg workflow_status "$status" \
+              --arg slug "${{ steps.inventory.outputs.slug }}" \
+              --arg inventory "$INVENTORY_OUTCOME" \
+              --arg review "$REVIEW_OUTCOME" \
+              --arg pull_request "$PR_OUTCOME" \
+              --arg run_id "$GITHUB_RUN_ID" \
+              --arg run_attempt "$GITHUB_RUN_ATTEMPT" \
+              --arg commit "$GITHUB_SHA" \
+              --arg workflow "$GITHUB_WORKFLOW" \
+              --arg created_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
+              --arg model_id "gemini-3.5-flash-lite" \
+              '{status:(if $workflow_status == "no_change" then "no_change" else "workflow_incomplete" end),workflow_status:$workflow_status,api_requests:0,model_id:$model_id,skipped_reason:(if $workflow_status == "no_change" then "no_pending_source_or_handoff" else "workflow_failed_before_review" end),work_slug:$slug,steps:{inventory:$inventory,gemini:$review,pull_request:$pull_request},github:{run_id:$run_id,run_attempt:$run_attempt,commit:$commit,workflow:$workflow},created_at:$created_at}' \
+              > "$run_file"
+          fi
+          test -s "$run_file"
+          jq . "$run_file"
           echo "## Automation health: $status" >> "$GITHUB_STEP_SUMMARY"
-          cat .automation-run/run.json >> "$GITHUB_STEP_SUMMARY"
+          cat "$run_file" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload dry-run output
         if: always() && hashFiles('dry-run-output/**') != ''
