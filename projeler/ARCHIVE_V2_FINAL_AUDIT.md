@@ -566,3 +566,17 @@ Kontrol edilen manifest bulunmayan kökler:
 - **Doğal Kafe:** Kaynak indeksinde listelenen yedi sohbet image pointer ID'si tek tek eşleştirildi. Üç pointer Library'de doğru dosya ID'leriyle bulunuyor (120827.png, 123384.png, 120837.jpg); dört ID eşleşmiyor. Üç bulunan dosyanın daha önce hesaplanan boyut/hash kayıtları aynıdır. Ayrı `Simetrik Bahçeli Modern Ev Planı.png` Library render'ı bir sohbet eki olmadığı için 3/7 sayısına dahil değildir. Hiçbir sohbet görseli GitHub binary olarak commit edilmedi.
 - **Gölge Han: 313:** Dört kaynak pointer ID'sinin hiçbiri güncel 91 öğelik Library görsel envanteriyle eşleşmedi. Metadata ölçüleri kaynak indeksinde kayıtlıdır; gerçek görsel içerik/hash bulunmamaktadır. Beş PDF/EPUB dosyası bu görsellerden bağımsız kaynak dosyalarıdır.
 - **Sonuç:** Kafe 3/7 erişilebilir, 4/7 çözümlenememiş; Gölge Han 0/4 erişilebilir, 4/4 çözümlenemiş. Bekleyen ek kaydı ve iki proje durum belgesi güncellendi. Dosya kimliği veya hash tahmin edilmedi; proje sınıflandırması değişmedi.
+
+
+## 49. 31.12.2026 — Dışa aktarım ZIP'lerinin eksiksiz üye türü denetimi
+
+Dört Library ZIP'i materialize edildi; ZIP tablolarındaki tüm dosya üyelerinin adları ve uzantıları sayıldı:
+
+- `tum_projeler_tam_export_temizlenmis.zip`: 1.280 dosya üyesi, tümü Markdown.
+- `tum_projeler_tam_export.zip`: 1.290 dosya üyesi, tümü Markdown.
+- `chatgpt_conversations_temizlenmis.zip`: 2 dosya üyesi, ikisi JSON.
+- `project-laboratory-import.zip`: 34 dosya üyesi, 33 Markdown ve 1 YAML.
+
+Bu dört ZIP içinde ek/binary dosya türü (PDF, görsel, video, DB/SQLite, CSV, EPUB, HTML veya Python kaynak kodu) bulunmadı. Bu, ilgili açık dosya kayıtlarının bu ZIP'lerden geri çıkarılamadığı sonucunu güçlendirir; başka Library öğeleri veya kullanıcı tarafından ayrıca saklanan kaynaklar hakkında mutlak yokluk kanıtı değildir. ZIP'lerin içerikleri değiştirilmedi ve GitHub'a kopyalanmadı.
+
+**Sonuç:** Merkezi bekleyen ekler için bilinen ZIP kaynakları da kapalı kapsamda incelendi. Metadata/pointer düzeyinde kalan ekler beklemede tutuldu; herhangi bir dosya veya hash üretilmedi.

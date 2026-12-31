@@ -39,6 +39,6 @@
 
 ## Kapsam ve güvenilirlik
 
-Bu envanter, 31.12.2026 tarihinde bilinen açık ek/provenans kayıtlarını bir araya getirir; tüm 58 proje için her mesajdaki her attachment'ın eksiksiz bir yeniden taraması değildir. Kaynak sohbet metadata'sı veya pointer kimliği dosya içeriğinin varlığı, erişilebilirliği, doğruluğu ya da uygulamanın çalıştığı anlamına gelmez.
+Bu envanter, 31.12.2026 tarihinde bilinen açık ek/provenans kayıtlarını bir araya getirir; tüm 58 proje için her mesajdaki her attachment'ın eksiksiz bir yeniden taraması değildir. 31.12.2026 kaynak ZIP kontrolünde iki proje dışa aktarım ZIP'inin yalnızca Markdown (1.280 ve 1.290 dosya), ChatGPT konuşma ZIP'inin 2 JSON ve proje import ZIP'inin 33 Markdown + 1 YAML içerdiği doğrulandı; bu dört ZIP içinde binary/ek dosya türü yoktur. Kaynak sohbet metadata'sı veya pointer kimliği dosya içeriğinin varlığı, erişilebilirliği, doğruluğu ya da uygulamanın çalıştığı anlamına gelmez.
 
 Dosya yeniden temin edilmeden binary, hash, şema, görsel kalite, yazılım çalıştırma veya yayın durumu hakkında doğrulanmış iddia eklenmemelidir.

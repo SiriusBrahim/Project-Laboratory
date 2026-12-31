@@ -1015,3 +1015,17 @@ Recursive Git tree 58 proje kökü gösterir. 41 kökte sources/EXTERNAL_SOURCES
 | Gölge Han: 313 | Kaynak indeksindeki dört görsel pointer ID'si aynı 91 öğelik Library image inventory'sinde tek tek arandı. | 0/4 eşleşme; dört pointer unresolved. Beş PDF/EPUB dosyası ayrı ve mevcut GitHub kaynaklarıdır. |
 
 **Sonuç:** Pointer eşleştirmesiyle önceki 3/7 ve 0/4 durumları teyit edildi. Eşleşmeyen kimlikler için dosya veya hash üretilmedi; proje kökleri ve kategori sayıları değişmedi.
+
+
+### 2026-12-31 — Proje ve konuşma ZIP'lerinin tüm üye uzantılarının denetimi
+
+Library'den materialize edilen dört ZIP'in tüm üye listeleri açılmadan önce dosya adları/sizes üzerinden envanterlendi; her arşivdeki bütün dosya üyelerinin uzantıları sayıldı:
+
+| ZIP | Üye sayısı | Gerçek uzantı dağılımı | Sonuç |
+|---|---:|---|---|
+| `tum_projeler_tam_export_temizlenmis.zip` | 1.280 | 1.280 `.md` | Binary/attachment türü yok. |
+| `tum_projeler_tam_export.zip` | 1.290 | 1.290 `.md` | Binary/attachment türü yok. |
+| `chatgpt_conversations_temizlenmis.zip` | 2 | 2 `.json` | PDF, görsel, video veya başka ayrı dosya üyesi yok. |
+| `project-laboratory-import.zip` | 34 | 33 `.md`, 1 `.yml` | Uygulama kaynak kodu veya binary eki yok. |
+
+**Sonuç:** Bu dört belirli arşivde PDF, PNG/JPEG/WebP/GIF, MP4/MOV, DB/SQLite, CSV, EPUB, HTML veya Python dosya üyeleri bulunmadı. Bu ZIP kapsamı dışında kalan olası özgün kaynaklar hakkında mutlak yokluk iddiası kurulmaz. Dosyalar çıkarılıp içerikleri yeniden işlenmedi; yalnızca tüm üye listeleri ve uzantı dağılımları kontrol edildi.
