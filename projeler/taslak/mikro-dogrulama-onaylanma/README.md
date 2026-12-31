@@ -32,4 +32,4 @@ Mikro kademeli sosyal onay, akran değerlendirmesi ve yapılandırılmış geri 
 
 ## Archive v2 kaynak kaydı — Onayla Beni
 
-[Onayla Beni / ApproveMe](./archive_v2/README.md) 12.10.2026 tarihli ayrı kaynak kaydı burada korunur. 15.07.2026 tarihli Adım Ödüllü Uygulama bu projeden ayrıdır; onay uygulamasının özelliği olarak değerlendirilmemiştir.
+[Onayla Beni / ApproveMe](./sources/ARCHIVE_README.md) 12.10.2026 tarihli ayrı kaynak kaydı burada korunur. 15.07.2026 tarihli Adım Ödüllü Uygulama bu projeden ayrıdır; onay uygulamasının özelliği olarak değerlendirilmemiştir.

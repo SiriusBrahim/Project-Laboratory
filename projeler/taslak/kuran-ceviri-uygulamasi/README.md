@@ -14,4 +14,4 @@ Sabit tek bir meale bağlı kalmak yerine, dosya tabanlı çalışan, kişisel v
 
 ## Archive v2 kaynak kaydı
 
-21.07.2026 tarihli erken kapsam sohbeti (1 Gemini / 2 mesaj) [archive_v2/README.md](./archive_v2/README.md) altında saklanır. Bu arşiv, ana karttaki daha geniş kök analizi/paralel korpus yaklaşımını değiştirmez; asistan önerileri kullanıcı kararı sayılmaz.
+21.07.2026 tarihli erken kapsam sohbeti (1 Gemini / 2 mesaj) [`sources/`](./sources/) altında; tarihsel kaynak indeksi [`sources/ARCHIVE_README.md`](./sources/ARCHIVE_README.md) dosyasında saklanır. Bu arşiv, ana karttaki daha geniş kök analizi/paralel korpus yaklaşımını değiştirmez; asistan önerileri kullanıcı kararı sayılmaz.
