@@ -8,6 +8,7 @@ on:
     paths:
       - '.github/workflows/gemini-writing-review.yml'
       - 'scripts/gemini_writing_review.py'
+      - 'raporlar/yazarlik/eser-envanteri.json'
       - 'GEMINI.md'
       - '.github/workflows/automation-health-check.yml'
   workflow_dispatch:
@@ -99,16 +100,8 @@ jobs:
                   works.append((slug, readme))
                   seen.add(slug)
 
-          # Eser klasörleri otomatik keşfedilir; yalnızca doğrudan eser klasörleri
-          # taranır, archive_v2/birlesik_kaynaklar gibi tarihî kopyalar taranmaz.
-          for base in (Path("eserler/aktif"), Path("eserler/taslak")):
-              if not base.is_dir():
-                  continue
-              for readme in sorted(base.glob("*/README.md")):
-                  slug = readme.parent.name
-                  if slug not in seen:
-                      works.append((slug, readme.as_posix()))
-                      seen.add(slug)
+          # Edebî eser sınıflandırmasının tek kaynağı manifesttir.
+          # Yazılım projeleriyle aynı fiziksel kökte tutulmaları onları yazarlık akışına sokmaz.
 
           for slug, readme in works:
               print(slug + chr(9) + readme)

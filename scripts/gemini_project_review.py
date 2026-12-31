@@ -147,7 +147,7 @@ def project_changed(root: Path, slug: str, state: dict, readme_sha: str,
         return True
     changed = subprocess.run(
         ["git", "diff", "--quiet", baseline, "HEAD", "--",
-         project_dir or ("projeler/taslak/" + slug)],
+         project_dir or ("projeler/" + slug)],
         cwd=root, capture_output=True, check=False,
     ).returncode
     return changed != 0
@@ -156,9 +156,7 @@ SELECTION_SKIP_REASON = "no_meaningful_change"
 
 def discover_project_readmes(root: Path, scope: dict) -> list[Path]:
     """Find only direct project folders; never recurse into archive/source subfolders."""
-    configured_roots = scope.get("project_roots") or [
-        "projeler/aktif", "projeler/taslak", "projeler/Fiziksel", "projeler/Is_Fikirleri"
-    ]
+    configured_roots = scope.get("project_roots") or ["projeler"]
     candidates: set[Path] = set()
     for relative_root in configured_roots:
         base = root / str(relative_root)
@@ -229,7 +227,7 @@ def make_context(root: Path, project: dict) -> tuple[str, list[str], bool, str]:
                                    cwd=root, capture_output=True).returncode == 0:
         proc = subprocess.run(
             ["git", "diff", "--no-ext-diff", baseline, "HEAD", "--",
-             project.get("project_dir", "projeler/taslak/" + project["slug"]),
+             project.get("project_dir", "projeler/" + project["slug"]),
              ":!**/node_modules/**", ":!**/build/**", ":!**/dist/**",
              ":!**/.gradle/**", ":!**/vendor/**", ":!**/generated/**",
              ":!**/*snapshot*", ":!**/*.lock", ":!**/*.min.js", ":!**/*.min.css",
@@ -536,37 +534,39 @@ def run_self_tests() -> int:
                 handoff.write_text(json.dumps({"PROJECT_HANDOFF_ID":"2026-12-31T11:00:00Z-demo"}))
                 state = {"consumed_project_handoff_id":"old","last_reviewed_commit":"same","source_readme_sha256":"same"}
                 self.assertTrue(project_changed(root,"demo",state,"same"))
-        def test_discovery_covers_all_configured_project_roots_without_archives(self):
+        def test_discovery_scans_only_direct_projects_and_skips_archive(self):
             import tempfile
             with tempfile.TemporaryDirectory() as tmp:
                 root = Path(tmp)
-                roots = ["projeler/aktif", "projeler/taslak", "projeler/Fiziksel", "projeler/Is_Fikirleri"]
                 expected = []
-                for index, folder in enumerate(roots):
-                    readme = root / folder / ("demo-" + str(index)) / "README.md"
+                for slug in ("demo-active", "demo-draft"):
+                    readme = root / "projeler" / slug / "README.md"
                     readme.parent.mkdir(parents=True)
                     readme.write_text("# Demo", encoding="utf-8")
                     expected.append(readme)
                     archived = readme.parent / "archive_v2" / "README.md"
                     archived.parent.mkdir()
                     archived.write_text("# Archived", encoding="utf-8")
-                found = discover_project_readmes(root, {"project_roots": roots})
+                excluded = root / "arsiv/kapsam-disi/hidden/README.md"
+                excluded.parent.mkdir(parents=True)
+                excluded.write_text("# Excluded", encoding="utf-8")
+                found = discover_project_readmes(root, {"project_roots": ["projeler"]})
                 self.assertEqual(found, sorted(expected))
-        def test_active_project_is_selectable(self):
+        def test_project_without_state_is_selectable_from_unified_root(self):
             import tempfile
             with tempfile.TemporaryDirectory() as tmp:
                 root = Path(tmp)
-                readme = root / "projeler/aktif/new-project/README.md"
+                readme = root / "projeler/new-project/README.md"
                 readme.parent.mkdir(parents=True)
                 readme.write_text("# New project", encoding="utf-8")
                 selected = select_project(root, False)
                 self.assertIsNotNone(selected)
-                self.assertEqual(selected["readme"], "projeler/aktif/new-project/README.md")
+                self.assertEqual(selected["readme"], "projeler/new-project/README.md")
         def test_inventory_slug_excluded(self):
-            self.assertEqual(is_excluded("golge-han-313", "projeler/taslak/golge-han-313/README.md",
+            self.assertEqual(is_excluded("golge-han-313", "projeler/golge-han-313/README.md",
                 {"works":[{"slug":"golge-han-313"}]}, {})[0], True)
         def test_music_slug_excluded(self):
-            self.assertTrue(is_excluded("suno-deneme", "projeler/taslak/suno-deneme/README.md",
+            self.assertTrue(is_excluded("suno-deneme", "projeler/suno-deneme/README.md",
                 {}, {"excluded_slug_prefixes":["suno-"]})[0])
         def test_music_readme_marker(self):
             self.assertTrue(has_excluded_marker("Suno ile üretilen şarkı denemesi",
