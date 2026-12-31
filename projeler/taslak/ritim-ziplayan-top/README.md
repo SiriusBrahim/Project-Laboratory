@@ -32,4 +32,4 @@
 
 ## İlgili tarihsel kaynak — Mermer Ritim Oyunu
 
-2026-11-10 tarihli tek Gemini sohbetindeki “Mermer Ritim Oyunu” fikri [archive_v2/README.md](./archive_v2/README.md) altında korunur. Kaynak, aşağı inen bir bilyenin ritimle eşleşmesini ve şarkılara uyarlanabilirliği araştırır; mevcut Ritim-Zıplayan Top taslağı ise engellere çarpan toplarla prosedürel müzik üretimini tarif eder. İki fikir otomatik olarak tek mekanik veya ürün sayılmamıştır; müzik lisansı/teknik uygulanabilirlik doğrulanmış değildir.
+2026-11-10 tarihli tek Gemini sohbetindeki “Mermer Ritim Oyunu” fikri [`sources/`](./sources/) altında; tarihsel kaynak indeksi [`sources/ARCHIVE_README.md`](./sources/ARCHIVE_README.md) dosyasında korunur. Kaynak, aşağı inen bir bilyenin ritimle eşleşmesini ve şarkılara uyarlanabilirliği araştırır; mevcut Ritim-Zıplayan Top taslağı ise engellere çarpan toplarla prosedürel müzik üretimini tarif eder. İki fikir otomatik olarak tek mekanik veya ürün sayılmamıştır; müzik lisansı/teknik uygulanabilirlik doğrulanmış değildir.

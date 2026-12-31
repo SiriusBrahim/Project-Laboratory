@@ -32,4 +32,4 @@ Fiziksel ve kimyasal özellikleri birleştirerek yetenekler ve karşı-element s
 
 ## Archive v2 kaynak kaydı
 
-“Element Savaş Oyunu” adıyla kaydedilmiş iki sohbetlik fikir arşivi [archive_v2/README.md](./archive_v2/README.md) altında korunur. Bu kayıt, element birleştirme ve karşı-element savaşı fikrinin tarihsel konuşma bağlamını taşır; mevcut Kimya/Simya Savaşçısı taslağının teknik olarak uygulanmış veya kararlaştırılmış olduğu anlamına gelmez.
+“Element Savaş Oyunu” adıyla kaydedilmiş iki sohbetlik fikir arşivi [`sources/`](./sources/) altında; tarihsel kaynak indeksi [`sources/ARCHIVE_README.md`](./sources/ARCHIVE_README.md) dosyasında korunur. Bu kayıt, element birleştirme ve karşı-element savaşı fikrinin tarihsel konuşma bağlamını taşır; mevcut Kimya/Simya Savaşçısı taslağının teknik olarak uygulanmış veya kararlaştırılmış olduğu anlamına gelmez.
