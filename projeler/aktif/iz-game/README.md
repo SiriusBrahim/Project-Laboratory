@@ -18,4 +18,4 @@
 
 ## Archive v2 kaynak kaydı
 
-İZ Game'in 5 sohbet / 132 mesajlık tasarım geçmişi, kaynak indeksleri ve erişilebilir Java/ek dosya kopyaları [archive_v2/README.md](./archive_v2/README.md) altında korunur. Bu tarihsel arşiv, mevcut tamamlanmış oyunun güncel APK, derleme veya test durumunu tek başına doğrulamaz.
+İZ Game'in 5 sohbet / 132 mesajlık tasarım geçmişi, kaynak indeksleri ve erişilebilir Java/ek dosya kopyaları [`sources/`](./sources/) altında; tarihsel kaynak indeksi [`sources/ARCHIVE_README.md`](./sources/ARCHIVE_README.md) dosyasında korunur. Bu tarihsel kaynaklar, mevcut tamamlanmış oyunun güncel APK, derleme veya test durumunu tek başına doğrulamaz.

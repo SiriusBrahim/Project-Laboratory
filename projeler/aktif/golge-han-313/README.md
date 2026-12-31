@@ -28,4 +28,4 @@ Doğaüstü gizem / psikolojik gerilim türünde Google Play Books için hazırl
 
 ## archive_v2 tarihsel kaynakları
 
-Gölge Han: 313 projesinin önceki sohbet kayıtları ve kaynak belgeleri `archive_v2/` altında korunur. Bu tarihsel kayıt, mevcut aktif proje kartının ve editoryal devamlılık notlarının yerine geçmez.
+Gölge Han: 313 projesinin önceki sohbet kayıtları ve kaynak belgeleri [`sources/`](./sources/) altında; tarihsel kaynak indeksi [`sources/ARCHIVE_README.md`](./sources/ARCHIVE_README.md) dosyasında korunur. Bu tarihsel kayıt, mevcut aktif proje kartının ve editoryal devamlılık notlarının yerine geçmez.

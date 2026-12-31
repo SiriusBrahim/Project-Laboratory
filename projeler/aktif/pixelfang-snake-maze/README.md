@@ -20,4 +20,4 @@ Klasik ve Modern 2027 temalı, özel yem mekaniklerine sahip Android labirent-y�
 
 ## Archive v2 kaynak kaydı
 
-Önceki Gemini/ChatGPT tasarım sohbetleri, altı harici kaynak kod snapshot'ı ve kaynak eşlemesi [archive_v2/README.md](./archive_v2/README.md) altında korunur. Bu tarihsel belgeler mevcut PixelFang kaynak deposunun güncel build/CI durumunun yerine geçmez.
+Önceki Gemini/ChatGPT tasarım sohbetleri, altı harici kaynak kod snapshot'ı ve kaynak eşlemesi [`sources/`](./sources/) altında; tarihsel kaynak indeksi [`sources/ARCHIVE_README.md`](./sources/ARCHIVE_README.md) dosyasında korunur. Bu tarihsel belgeler mevcut PixelFang kaynak deposunun güncel build/CI durumunun yerine geçmez.
