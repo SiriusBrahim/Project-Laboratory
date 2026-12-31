@@ -9,7 +9,6 @@ on:
       - '.github/workflows/gemini-writing-review.yml'
       - 'scripts/gemini_writing_review.py'
       - 'projeler/yazarlik/**'
-      - 'raporlar/yazarlik/envanter.json'
       - 'GEMINI.md'
       - '.github/workflows/automation-health-check.yml'
   workflow_dispatch:
@@ -73,11 +72,13 @@ jobs:
                   if [[ "$slug" == "gemini-durum" ]]; then
                     target="raporlar/yazarlik/durum/gemini.md"
                   else
+                    [[ -s "projeler/yazarlik/$slug/README.md" ]] || continue
                     target="raporlar/yazarlik/eserler/$slug/gemini/rapor.md"
                   fi
                   ;;
                 raporlar/gemini/yazarlik-state/*.json)
                   slug="$(basename "$legacy_path" .json)"
+                  [[ -s "projeler/yazarlik/$slug/README.md" ]] || continue
                   target="raporlar/yazarlik/eserler/$slug/gemini/state.json"
                   ;;
                 raporlar/yazarlik/durum/gemini.md)
@@ -90,7 +91,12 @@ jobs:
             done < <(git ls-tree -r --name-only "$legacy_ref" -- raporlar/gemini/yazarlik raporlar/gemini/yazarlik-state raporlar/yazarlik/durum/gemini.md)
             while IFS= read -r current_path; do
               case "$current_path" in
-                raporlar/yazarlik/eserler/*/gemini/rapor.md|raporlar/yazarlik/eserler/*/gemini/state.json|raporlar/yazarlik/durum/gemini.md) ;;
+                raporlar/yazarlik/eserler/*/gemini/rapor.md|raporlar/yazarlik/eserler/*/gemini/state.json)
+                  slug="${current_path#raporlar/yazarlik/eserler/}"
+                  slug="${slug%%/*}"
+                  [[ -s "projeler/yazarlik/$slug/README.md" ]] || continue
+                  ;;
+                raporlar/yazarlik/durum/gemini.md) ;;
                 *) continue ;;
               esac
               mkdir -p "$(dirname "$current_path")"
@@ -115,12 +121,15 @@ jobs:
 
           test -d projeler/yazarlik
           python - <<'PY' > .gemini-writing-context/works.tsv
+          import sys
           from pathlib import Path
 
-          # The folder tree is the only source of writing-project discovery.
-          for readme in sorted(Path("projeler/yazarlik").glob("*/README.md")):
-              if readme.is_file():
-                  print(readme.parent.name + chr(9) + readme.as_posix())
+          sys.path.insert(0, "scripts")
+          from gemini_writing_review import discover_writing_readmes
+
+          # Use the same tested discovery helper as the writing runner.
+          for readme in discover_writing_readmes(Path.cwd()):
+              print(readme.parent.name + chr(9) + readme.relative_to(Path.cwd()).as_posix())
           PY
           declare -a slugs=()
           declare -a paths=()
@@ -168,7 +177,11 @@ jobs:
             if [[ -z "$last_commit" || "$report_exists" != "true" ]]; then
               needs_review=true
               priority=1
-            elif git cat-file -e "${last_commit}^{commit}" 2>/dev/null && ! git diff --quiet "$last_commit" HEAD -- "$(dirname "$readme")"; then
+            elif ! git cat-file -e "${last_commit}^{commit}" 2>/dev/null; then
+              # A missing historical baseline must not silently block future reviews.
+              needs_review=true
+              priority=1
+            elif ! git diff --quiet "$last_commit" HEAD -- "$(dirname "$readme")"; then
               needs_review=true
               priority=0
             elif (( handoff_id > consumed_id )); then

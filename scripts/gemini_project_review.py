@@ -156,15 +156,18 @@ def project_changed(root: Path, slug: str, state: dict, readme_sha: str,
 
 SELECTION_SKIP_REASON = "no_meaningful_change"
 
+APPLICATION_PROJECT_ROOT = "projeler/uygulamalar"
+
+
 def discover_project_readmes(root: Path, scope: dict) -> list[Path]:
-    """Find only direct project folders; never recurse into archive/source subfolders."""
-    configured_roots = scope.get("project_roots") or ["projeler/uygulamalar"]
-    candidates: set[Path] = set()
-    for relative_root in configured_roots:
-        base = root / str(relative_root)
-        if base.is_dir():
-            candidates.update(path for path in base.glob("*/README.md") if path.is_file())
-    return sorted(candidates)
+    """Discover direct application project READMEs and reject any broader root."""
+    configured_roots = scope.get("project_roots") or [APPLICATION_PROJECT_ROOT]
+    if configured_roots != [APPLICATION_PROJECT_ROOT]:
+        raise ValueError("Gemini Project Review yalnızca projeler/uygulamalar kökünü tarayabilir.")
+    base = root / APPLICATION_PROJECT_ROOT
+    if not base.is_dir():
+        return []
+    return sorted(path for path in base.glob("*/README.md") if path.is_file())
 
 
 def select_project(root: Path, force_review: bool) -> dict | None:
@@ -580,6 +583,16 @@ def run_self_tests() -> int:
                 work.write_text("# work", encoding="utf-8")
                 found = discover_project_readmes(root, {"project_roots": ["projeler/uygulamalar"]})
                 self.assertEqual(found, [app])
+        def test_project_discovery_rejects_non_application_roots(self):
+            import tempfile
+            with tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                (root / "projeler/yazarlik/work").mkdir(parents=True)
+                (root / "projeler/yazarlik/work/README.md").write_text("# work", encoding="utf-8")
+                with self.assertRaises(ValueError):
+                    discover_project_readmes(root, {"project_roots": ["projeler/yazarlik"]})
+                with self.assertRaises(ValueError):
+                    discover_project_readmes(root, {"project_roots": ["projeler/uygulamalar", "projeler/yazarlik"]})
         def test_music_slug_excluded(self):
             self.assertTrue(is_excluded("suno-deneme", "projeler/uygulamalar/suno-deneme/README.md",
                 {"excluded_slug_prefixes":["suno-"]})[0])

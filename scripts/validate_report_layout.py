@@ -96,9 +96,20 @@ def inspect_layout(root: Path) -> tuple[list[str], dict]:
             if not isinstance(inventory, dict) or not isinstance(inventory.get("works"), list):
                 errors.append("Writing inventory must contain a works array")
             else:
-                inventory_slugs = {str(item.get("slug", "")).strip() for item in inventory["works"] if isinstance(item, dict)}
-                if inventory_slugs != writing_slugs:
-                    errors.append("Writing inventory and projeler/yazarlik source folders do not match")
+                inventory_items = [item for item in inventory["works"] if isinstance(item, dict)]
+                inventory_slugs = [str(item.get("slug", "")).strip() for item in inventory_items]
+                if any(not slug for slug in inventory_slugs):
+                    errors.append("Writing inventory contains an item without a slug")
+                if len(inventory_slugs) != len(set(inventory_slugs)):
+                    errors.append("Writing inventory contains duplicate slugs")
+                for item in inventory_items:
+                    slug = str(item.get("slug", "")).strip()
+                    readme = str(item.get("readme") or item.get("path") or "").strip()
+                    expected_readme = f"projeler/yazarlik/{slug}/README.md"
+                    if slug and readme != expected_readme:
+                        errors.append("Writing catalog path is not canonical for slug: " + slug)
+                    if slug and slug not in writing_slugs:
+                        errors.append("Writing catalog entry has no matching writing folder: " + slug)
         except (OSError, UnicodeError, json.JSONDecodeError) as exc:
             errors.append("Writing inventory is invalid JSON: " + type(exc).__name__)
 
@@ -165,6 +176,32 @@ class Tests(unittest.TestCase):
                 path.write_text("# demo", encoding="utf-8")
             errors, _ = inspect_layout(root)
             self.assertTrue(any("appears in both source roots" in item for item in errors))
+
+    def test_unlisted_writing_folder_remains_valid_source(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.create_minimal_layout(root)
+            source = root / "projeler/yazarlik/new-work/README.md"
+            source.parent.mkdir(parents=True)
+            source.write_text("# New work", encoding="utf-8")
+            (root / "raporlar/yazarlik/envanter.json").write_text(
+                json.dumps({"works": []}), encoding="utf-8"
+            )
+            errors, _ = inspect_layout(root)
+            self.assertEqual(errors, [])
+
+    def test_application_folder_is_not_promoted_by_writing_catalog(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.create_minimal_layout(root)
+            source = root / "projeler/uygulamalar/writing-tool/README.md"
+            source.parent.mkdir(parents=True)
+            source.write_text("# Writing application", encoding="utf-8")
+            (root / "raporlar/yazarlik/envanter.json").write_text(
+                json.dumps({"works": []}), encoding="utf-8"
+            )
+            errors, _ = inspect_layout(root)
+            self.assertEqual(errors, [])
 
     def test_legacy_roots_are_rejected(self):
         with tempfile.TemporaryDirectory() as tmp:

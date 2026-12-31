@@ -153,6 +153,36 @@ def writing_output_paths(root: Path, slug: str) -> tuple[Path, Path]:
     return directory / "rapor.md", directory / "state.json"
 
 
+def validate_work_selection(root: Path, slug: str, readme: str, report: str) -> tuple[Path, Path, Path]:
+    """Reject any work selection or output path outside the writing project root."""
+    if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
+        raise ValueError("WORK_SLUG geçersiz.")
+    readme_relative = Path(readme)
+    if readme_relative.is_absolute() or readme_relative.parts != ("projeler", "yazarlik", slug, "README.md"):
+        raise ValueError("WORK_README yalnızca projeler/yazarlik/<slug>/README.md olabilir.")
+    readme_path = root / readme_relative
+    if not readme_path.is_file() or readme_path not in discover_writing_readmes(root):
+        raise ValueError("WORK_README yazarlık kaynak kökünde bulunamadı.")
+    expected_report, state_path = writing_output_paths(root, slug)
+    expected_report_relative = expected_report.relative_to(root).as_posix()
+    if Path(report).as_posix() != expected_report_relative:
+        raise ValueError("WORK_REPORT seçili eserin Gemini rapor hedefiyle eşleşmiyor.")
+    return readme_path, expected_report, state_path
+
+
+def load_writing_state(path: Path) -> dict:
+    """Read state strictly; never replace malformed historical state with an empty object."""
+    if not path.exists():
+        return {}
+    try:
+        value = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, json.JSONDecodeError) as exc:
+        raise ValueError("Mevcut Gemini yazarlık state dosyası okunamadı veya geçersiz JSON.") from exc
+    if not isinstance(value, dict):
+        raise ValueError("Gemini yazarlık state kökü JSON nesnesi olmalı.")
+    return value
+
+
 def atomic_write(path: Path, content: str):
     path.parent.mkdir(parents=True,exist_ok=True)
     tmp=path.with_name(path.name+".tmp")
@@ -219,6 +249,31 @@ def main():
                     (root / "projeler/yazarlik/work/README.md").write_text("# work", encoding="utf-8")
                     (root / "projeler/uygulamalar/app/README.md").write_text("# app", encoding="utf-8")
                     self.assertEqual(discover_writing_readmes(root), [root / "projeler/yazarlik/work/README.md"])
+            def test_work_selection_requires_writing_root_and_canonical_report(self):
+                import tempfile
+                with tempfile.TemporaryDirectory() as tmp:
+                    root = Path(tmp)
+                    source = root / "projeler/yazarlik/work/README.md"
+                    source.parent.mkdir(parents=True)
+                    source.write_text("# work", encoding="utf-8")
+                    valid_report = "raporlar/yazarlik/eserler/work/gemini/rapor.md"
+                    selected = validate_work_selection(root, "work", "projeler/yazarlik/work/README.md", valid_report)
+                    self.assertEqual(selected[0], source)
+                    with self.assertRaises(ValueError):
+                        validate_work_selection(root, "work", "projeler/uygulamalar/work/README.md", valid_report)
+                    with self.assertRaises(ValueError):
+                        validate_work_selection(root, "other", "projeler/yazarlik/work/README.md", valid_report)
+                    with self.assertRaises(ValueError):
+                        validate_work_selection(root, "work", "projeler/yazarlik/work/README.md",
+                                                "raporlar/projeler/work/gemini/rapor.md")
+            def test_malformed_writing_state_is_never_reset(self):
+                import tempfile
+                with tempfile.TemporaryDirectory() as tmp:
+                    path = Path(tmp) / "state.json"
+                    path.write_text("{broken", encoding="utf-8")
+                    with self.assertRaises(ValueError):
+                        load_writing_state(path)
+                    self.assertEqual(path.read_text(encoding="utf-8"), "{broken")
             def test_standard_writing_output_paths(self):
                 report, state = writing_output_paths(Path("/tmp"), "demo")
                 self.assertEqual(report, Path("/tmp/raporlar/yazarlik/eserler/demo/gemini/rapor.md"))
@@ -233,11 +288,17 @@ def main():
         return 0 if result.wasSuccessful() else 1
 
     root=Path.cwd()
-    slug=os.environ["WORK_SLUG"]
-    readme=os.environ["WORK_README"]
-    if not Path(readme).as_posix().startswith("projeler/yazarlik/"):
-        print("WORK_README yazarlık keşif kökünün dışında.", file=sys.stderr); return 2
-    report=os.environ["WORK_REPORT"]
+    slug=os.environ.get("WORK_SLUG","")
+    readme_env=os.environ.get("WORK_README","")
+    report_env=os.environ.get("WORK_REPORT","")
+    try:
+        readme_path, report_path, state_path = validate_work_selection(root, slug, readme_env, report_env)
+        old_state = load_writing_state(state_path)
+    except (OSError, ValueError) as exc:
+        print("Yazarlık kaynak/state ön kontrolü başarısız: "+str(exc), file=sys.stderr)
+        return 2
+    readme=readme_path.relative_to(root).as_posix()
+    report=report_path.relative_to(root).as_posix()
     handoff=int(os.environ.get("WORK_HANDOFF_ID","0"))
     model=os.environ.get("GEMINI_MODEL_ID",MODEL)
     api_key=os.environ.get("GEMINI_API_KEY","")
@@ -266,11 +327,6 @@ def main():
                 "duration_seconds":round(time.monotonic()-started,3),"work_slug":slug,
                 "last_error":str(exc)[:500]}
         if not args.dry_run:
-            state_path=writing_output_paths(root, slug)[1]
-            old_state={}
-            if state_path.exists():
-                try: old_state=json.loads(state_path.read_text(encoding="utf-8"))
-                except Exception: old_state={}
             old_state.update({
                 "last_status":"quota_exceeded" if status.startswith("quota_exceeded") else status,
                 "last_error":status,
@@ -285,13 +341,8 @@ def main():
         print("Gemini review rejected: "+status,file=sys.stderr)
         return 1
     usage=payload.get("usageMetadata",{})
-    state_path=writing_output_paths(root, slug)[1]
-    old={}
-    if state_path.exists():
-        try: old=json.loads(state_path.read_text(encoding="utf-8"))
-        except Exception: old={}
     now=time.strftime("%Y-%m-%dT%H:%M:%SZ",time.gmtime())
-    state=dict(old)
+    state=dict(old_state)
     state.update({
       "provider":"gemini","work_slug":slug,"last_reviewed_commit":os.environ.get("GITHUB_SHA",""),
       "source_readme_sha256":sha256_file(root/readme),"last_reviewed_at":now,"last_successful_run":now,

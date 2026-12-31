@@ -57,18 +57,16 @@ jobs:
           legacy_ref="origin/automation/gemini-project-review"
           while IFS= read -r legacy_path; do
             case "$legacy_path" in
-              raporlar/projeler/*.md)
+              raporlar/gemini/taslak/*.md)
                 slug="$(basename "$legacy_path" .md)"
-                if jq -e --arg slug "$slug" '.works[]? | select(.slug == $slug)' raporlar/yazarlik/envanter.json >/dev/null; then
-                  continue
-                fi
+                source_readme="projeler/uygulamalar/$slug/README.md"
+                [[ -s "$source_readme" ]] || continue
                 target="raporlar/projeler/$slug/gemini/rapor.md"
                 ;;
-              raporlar/projeler/*.json)
+              raporlar/gemini/state/*.json)
                 slug="$(basename "$legacy_path" .json)"
-                if jq -e --arg slug "$slug" '.works[]? | select(.slug == $slug)' raporlar/yazarlik/envanter.json >/dev/null; then
-                  continue
-                fi
+                source_readme="projeler/uygulamalar/$slug/README.md"
+                [[ -s "$source_readme" ]] || continue
                 target="raporlar/projeler/$slug/gemini/state.json"
                 ;;
               *) continue ;;
@@ -78,7 +76,11 @@ jobs:
           done < <(git ls-tree -r --name-only "$legacy_ref" -- raporlar/gemini/taslak raporlar/gemini/state)
           while IFS= read -r current_path; do
             case "$current_path" in
-              raporlar/projeler/*/gemini/rapor.md|raporlar/projeler/*/gemini/state.json) ;;
+              raporlar/projeler/*/gemini/rapor.md|raporlar/projeler/*/gemini/state.json)
+                slug="${current_path#raporlar/projeler/}"
+                slug="${slug%%/*}"
+                [[ -s "projeler/uygulamalar/$slug/README.md" ]] || continue
+                ;;
               *) continue ;;
             esac
             mkdir -p "$(dirname "$current_path")"
