@@ -10,7 +10,7 @@
 - [x] AI Agent Browser Studio
 - [x] AI Yazar Stüdyosu
 - [x] Android Icon Pack
-- [ ] Antik Bilgi Ağı
+- [x] Antik Bilgi Ağı
 - [x] AR Görev ve Yerel Ödül Uygulaması
 - [x] At Yarışı Analiz Programı
 - [x] Celebrity Score / Public Pulse
@@ -36,10 +36,10 @@
 - [x] Telefon Karşılaştırma
 - [x] Testmatik
 - [x] Triangle / Üçgen Oyunu
-- [ ] Vortex Drift: 313
-- [ ] Etkileşimli Film Afişi Duvarı
-- [ ] Yatırım Araştırma ve Algoritmik Ticaret Sistemi
-- [ ] AI Whispers
+- [x] Vortex Drift: 313
+- [x] Etkileşimli Film Afişi Duvarı
+- [x] Yatırım Araştırma ve Algoritmik Ticaret Sistemi
+- [x] AI Whispers
 - [ ] Ayna Hikâyesi
 - [ ] Bilimkurgu Evreni Geliştirme
 - [ ] Bir Günlüğüne İnsan Olsaydın

@@ -16,3 +16,7 @@
 ## Açık İşler ve Sonraki Adımlar
 
 - [ ] Güncel kod/durum taraması yap ve öncelikli açık maddeleri güncelle.
+
+## Tarihsel proje arşivi
+
+[archive_v2 kaynak belgeleri ve proje geçmişi](./archive_v2/README.md). Ana dalda yer alan güncel ürün durumu bu arşivden ayrı tutulur.

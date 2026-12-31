@@ -7,9 +7,9 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 - `GEMINI.md` ve `AGENTS.md`: Her iki yapay zeka asistanının uyacağı ortak değerlendirme ve format kuralları.
 - `.github/workflows/gemini-project-review.yml`: Gemini CLI'ın haftalık olarak taslak projeleri inceleyip Pull Request açmasını sağlayan GitHub Actions iş akışı.
 - `projeler/aktif/`: Yapımına başlanmış, aktif geliştirilen veya tamamlanmış yazılım/ürün projeleri (**18 proje kaydı; 19 proje klasörü**).
-- `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**33 proje taslağı**).
+- `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**35 proje taslağı**).
 - `projeler/Fiziksel/`: Fiziksel mekân, yapı, ürün ve mühendislik konseptleri (**4 proje**).
-- `projeler/Is_Fikirleri/`: İş ve içerik fikirleri (**2 proje şu an ana dala aktarıldı**).
+- `projeler/Is_Fikirleri/`: İş ve içerik fikirleri (**3 proje şu an ana dala aktarıldı**).
 - [Yan dal birleştirme takibi](docs/ARCHIVE_V2_MAIN_MERGE_PROGRESS.md): `archive_v2` dalındaki 58 proje için ad bazlı durum listesi.
 - `eserler/aktif/` ve `eserler/taslak/`: Roman, kısa hikâye, senaryo ve diğer yazılı eserlerin ayrı proje kayıtları.
 
@@ -41,6 +41,7 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 | Proje | Tür / Alan | Klasör |
 | :--- | :--- | :--- |
 | **Antik Bağlam Ağı (GraphRAG)** | Araştırma / bilgi grafiği | `projeler/taslak/antik-baglam-agi/` |
+| **Antik Bilgi Ağı** | Antik eser/yazıt kaynak keşif fikri; Antik Bağlam Ağı ile ilişkili, ayrı kaynak kaydı | `projeler/taslak/antik-bilgi-agi/` |
 | **Ücretli Mikro-Doğrulama** | Sosyal psikoloji / mikro-etkileşim | `projeler/taslak/mikro-dogrulama-onaylanma/` |
 | **Multi-Agent Telegram Kripto İzleme** | Kripto piyasa otomasyonu | `projeler/taslak/telegram-kripto-izleme/` |
 | **Hibrit ASO İstihbarat Platformu** | Uygulama market analitiği | `projeler/taslak/hibrit-aso-istihbarat/` |
@@ -60,6 +61,7 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 | **Cheri Cheri Lady** | 1986 tek mekân aşk üçgeni | `projeler/taslak/cheri-cheri-lady/` |
 | **Şeytanın Laneti** | Korku öyküsü / senaryo | `projeler/taslak/seytanin-laneti/` |
 | **Etkileşimli Web Uygulama Mimarisi** | Web ürün mimarisi | `projeler/taslak/etkilesimli-web-uygulama-mimarisi/` |
+| **Etkileşimli Film Afişi Duvarı** | Film afişleri için interaktif web/mobil keşif ürünü | `projeler/taslak/etkilesimli-film-afisi-duvari/` |
 | **Sürdürülebilir Yürüyüş Uygulaması** | Sağlıklı yaşam / alışkanlık uygulaması | `projeler/taslak/surdurulebilir-yuruyus-uygulamasi/` |
 | **Kelime Labirenti** | İpucu ve harf bağlantılı 2D grid kelime bulmacası | `projeler/taslak/kelime-labirenti/` |
 | **Kitap Parçaları Arşivi** | LLM kullanmayan genel amaçlı PDF bilgi motoru | `projeler/taslak/kitap-parcalari-arsivi/` |

@@ -16,3 +16,7 @@ Borsa İstanbul (BIST) hisseleri için yapay zeka destekli araştırma ve raporl
 ## Açık İşler ve Sonraki Adımlar
 
 - [ ] Güncel kod/durum taraması yap ve öncelikli açık maddeleri güncelle.
+
+## Tarihsel proje arşivi
+
+[archive_v2 yatırım araştırma, screener ve algoritmik ticaret kaynakları](./archive_v2/README.md). Bu kaynaklar mevcut ana dal proje durumunu geçersiz kılmaz; tarihsel kapsamı ve önceki modül kayıtlarını korur.
