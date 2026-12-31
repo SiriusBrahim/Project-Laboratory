@@ -295,7 +295,7 @@ Bu eserler uygulama/oyun portföyünden ayrı bir yazılı eser koleksiyonudur; 
 - **Yankı Odası: Altın Saat** — `projeler/yanki-odasi/README.md`. Kerem, Elif ve 04:17 zaman çapası.
 - **Yansıma ve Yaratıcı** — `projeler/yansima-ve-yaratici/README.md`. Felsefi kurgu/inceleme taslağı.
 - **Tanrıyı Kim Yarattı?** — `projeler/tanriyi-kim-yaratti/README.md`. Nedensellik ve döngüsel varoluş üzerine spekülatif çalışma.
-- **Dinozorları Yok Eden Uzay Gemisi** — `projeler/dinozorlari-yok-eden-uzay-gemisi/README.md`. Antik gemi/Watchers mitosuyla ilişkili bilimkurgu taslağı.
+
 
 Vortex Drift ve İz Game tamamlanmış oyunlar olarak mevcut proje klasörlerinde korunur; yazılı eser koleksiyonuna taşınmaz.
 
