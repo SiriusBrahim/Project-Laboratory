@@ -33,3 +33,7 @@ TTS aşaması için gelecekteki ses kimliği sözleşmesi:
 - `notes`
 
 Bu alanlar planlanan veri sözleşmesidir; mevcut LiteraryOS sürümünde çalışır TTS entegrasyonu olduğu anlamına gelmez.
+
+## Archive v2 kaynak kaydı
+
+Önceki birleşik AI Yazar Stüdyosu kaynak grubu [archive_v2/README.md](./archive_v2/README.md) altında, kendi kaynak indeksi ve dış dosyalarıyla korunur. Bu eski paket Dilekçe Stüdyosu, kodlama tarayıcısı ve yerel AI araştırmaları gibi yeniden ayrıştırılmış bağlamlar da içerir; güncel LiteraryOS / AI Yazar Unified kapsamının yerine geçmez.

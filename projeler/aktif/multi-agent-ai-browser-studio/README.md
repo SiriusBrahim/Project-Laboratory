@@ -15,3 +15,7 @@ API anahtarı gerektirmeden Gemini, Claude, ChatGPT ve DeepSeek web arayüzlerin
 ## Açık İşler ve Sonraki Adımlar
 
 - [ ] Güncel kod/durum taraması yap ve öncelikli açık maddeleri güncelle.
+
+## Archive v2 kaynak kaydı
+
+Önceki Gemini proje görüşmeleri, kararları ve kaynak eşlemesi [archive_v2/README.md](./archive_v2/README.md) altında korunur. Bu tarihsel arşiv, mevcut kaynak kod deposunu veya bu ana README'deki güncel prototip durumunu değiştirmez.

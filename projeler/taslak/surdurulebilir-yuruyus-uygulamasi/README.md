@@ -12,3 +12,7 @@
 ## Teknik Mimari ve Güvenlik
 - **Sahtecilik Önleme (Anti-Fraud):** Telefon sallama veya araç içi sahte hareketleri elemek için donanım ivmeölçer (accelerometer) verileri ile GPS telemetrisini çapraz doğrulayan hibrit algoritma.
 - **Enflasyon Kontrolü (Yakım Mekanizması):** Puan değerini korumak için kullanılmayan puanların belirli sürede erimesi veya harcanan puanların dolaşımdan kalıcı olarak silinmesi.
+
+## İlgili ayrı proje kaydı
+
+[Adım Ödüllü Uygulama (Yürüyüş Ödülü)](../adim-odullu-uygulama/README.md), 15.07.2026 tarihli ayrı bir kaynak sohbetinden gelen ödül/iş modeli fikridir. Konu bakımından ilişkili olsa da bu iki kayıt aynı proje sayılmamış, otomatik olarak birleştirilmemiştir.

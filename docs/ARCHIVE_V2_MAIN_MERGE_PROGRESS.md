@@ -5,11 +5,11 @@
 - [x] Katlanabilir Buggy Konsepti
 - [x] Soma / Pentomino Fiziksel Bulmacası
 - [x] Podcast Projesi
-- [ ] YouTube Film Tanıtım Shorts
-- [ ] Adım Ödüllü Uygulama (Yürüyüş Ödülü)
-- [ ] AI Agent Browser Studio
-- [ ] AI Yazar Stüdyosu
-- [ ] Android Icon Pack
+- [x] YouTube Film Tanıtım Shorts
+- [x] Adım Ödüllü Uygulama (Yürüyüş Ödülü)
+- [x] AI Agent Browser Studio
+- [x] AI Yazar Stüdyosu
+- [x] Android Icon Pack
 - [ ] Antik Bilgi Ağı
 - [ ] AR Görev ve Yerel Ödül Uygulaması
 - [ ] At Yarışı Analiz Programı
