@@ -1,13 +1,9 @@
 {
   "schema_version": 1,
   "project_roots": [
-    "projeler/aktif",
-    "projeler/taslak",
-    "projeler/Fiziksel",
-    "projeler/Is_Fikirleri"
+    "projeler"
   ],
   "excluded_slugs": [
-    "cheri-cheri-lady",
     "muzik-produksiyon"
   ],
   "excluded_slug_prefixes": [
@@ -18,15 +14,7 @@
     "sarki-",
     "şarkı-"
   ],
-  "excluded_path_prefixes": [
-    "projeler/taslak/suno/",
-    "projeler/taslak/bandlab/",
-    "projeler/taslak/music/",
-    "projeler/taslak/muzik/",
-    "projeler/taslak/sarki/",
-    "projeler/taslak/şarkı/",
-    "projeler/aktif/muzik-produksiyon/"
-  ],
+  "excluded_path_prefixes": [],
   "excluded_readme_markers": [
     "suno ile üretilen şarkı",
     "suno/bandlab",
