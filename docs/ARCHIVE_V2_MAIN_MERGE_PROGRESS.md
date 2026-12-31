@@ -40,11 +40,11 @@
 - [x] Etkileşimli Film Afişi Duvarı
 - [x] Yatırım Araştırma ve Algoritmik Ticaret Sistemi
 - [x] AI Whispers
-- [ ] Ayna Hikâyesi
-- [ ] Bilimkurgu Evreni Geliştirme
-- [ ] Bir Günlüğüne İnsan Olsaydın
-- [ ] Çocuklarla Barış Mümkün Mü?
-- [ ] Dinozor-UFO Romanı (Dünyanın Sonu)
+- [x] Ayna Hikâyesi
+- [x] Bilimkurgu Evreni Geliştirme
+- [x] Bir Günlüğüne İnsan Olsaydın
+- [x] Çocuklarla Barış Mümkün Mü?
+- [x] Dinozor-UFO Romanı (Dünyanın Sonu)
 - [ ] Gece Yarısı ve Neon Işıkları
 - [ ] Gölge Han: 313
 - [ ] Kötü Karakter Tasarımı

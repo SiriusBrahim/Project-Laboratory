@@ -32,3 +32,8 @@ Bir yapay zekânın bir günlüğüne insan olma deneyimini ele alan felsefi bir
 ## Sonraki Somut Adım
 
 07:00–ertesi gün 07:00 aralığı için 24 saatlik sahne iskeleti çıkarmak; her saat için tek bir temel insanlık deneyimi ve dramatik işlev belirlemek.
+
+
+## archive_v2 Kaynak Arşivi
+
+Bu proje için önceki dalda tutulan kaynak belgeler, mevcut proje kartı korunarak [`archive_v2/`](archive_v2/) altında saklanır.

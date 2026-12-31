@@ -277,6 +277,10 @@ ChatGPT konuşmalarından gelen ek proje kararları ilgili proje README dosyalar
 
 ## Ayrı Yazım Çalışmaları
 
+- **Ayna Hikâyesi** — `eserler/taslak/ayna-hikayesi/README.md`. Aynadaki Tanrı/Yaratıcı diyaloğu; `Yansıma ve Yaratıcı` ile ilişkili fakat ayrı kanonik proje.
+- **Bilimkurgu Evreni Geliştirme** — `eserler/taslak/bilimkurgu-evreni-gelistirme/README.md`. Aynı gelecekte farklı teknolojik düzeylerdeki iki toplum üzerine kurgu fikri.
+- **Çocuklarla Barış Mümkün Mü?** — `eserler/taslak/cocuklarla-baris-mumkun-mu/README.md`. Uzaylılarla çatışma ve çocuklar üzerinden barış olasılığına odaklanan erken konsept.
+
 Bu eserler uygulama/oyun portföyünden ayrı bir yazılı eser koleksiyonudur; yine de her biri bu depoda proje kaydı olarak tutulur. Ayrı yazarlık envanteri `raporlar/yazarlik/eser-envanteri.json` içinde tutulur. Aşağıdaki kayıtlar proje/özet/süreklilik dokümantasyonudur; tam el yazması veya senaryo metinlerinin depoda bulunduğu anlamına gelmez.
 
 - **Gölge Han: 313** — `projeler/aktif/golge-han-313/README.md`. Kitap metni ve yazarlık asistanı kapsamı ayrı takip edilir.
