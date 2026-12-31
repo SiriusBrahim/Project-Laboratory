@@ -37,3 +37,8 @@ Kullanıcı, Louie, Lara ve Elias arasındaki aşk üçgenini içeren, yaklaşı
 ## Sonraki Adım
 
 Üç karakterin ilişki dinamiğini ve final kararını netleştirerek 1000 kelimelik tek parça hikâyenin son sürümünü oluşturmak.
+
+
+## archive_v2 tarihsel kaynakları
+
+Bu projenin Gece Yarısı ve Neon Işıkları adıyla arşivlenmiş kaynak kayıtları `archive_v2/` altında korunur; mevcut ana proje kartı ve kapsamı değiştirilmemiştir.

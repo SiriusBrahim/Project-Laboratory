@@ -45,11 +45,11 @@
 - [x] Bir Günlüğüne İnsan Olsaydın
 - [x] Çocuklarla Barış Mümkün Mü?
 - [x] Dinozor-UFO Romanı (Dünyanın Sonu)
-- [ ] Gece Yarısı ve Neon Işıkları
-- [ ] Gölge Han: 313
-- [ ] Kötü Karakter Tasarımı
-- [ ] Men Rabbüke
-- [ ] Sarı Romanı
+- [x] Gece Yarısı ve Neon Işıkları
+- [x] Gölge Han: 313
+- [x] Kötü Karakter Tasarımı
+- [x] Men Rabbüke
+- [x] Sarı Romanı
 - [ ] Şeytanın Gözyaşları
 - [ ] Şeytanın Laneti
 - [ ] Sirius Atlantis / Sirius Antika

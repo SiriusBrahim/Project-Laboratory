@@ -24,3 +24,8 @@ Doğaüstü gizem / psikolojik gerilim türünde Google Play Books için hazırl
 - Burhan'ın anlatıcının kaldığı odaya kayıt edilmesi, rastgele bir kayıt hatası olarak açıklanmamalıdır. Gölge Han'ın anormal doğası nedeniyle zaman/mekân işleyişindeki bozulmanın parçası olması düşünülmüştür.
 - “Bugün” gibi belirsiz bir ifade yerine açık tarih kullanılması tercih edilmiştir. Ancak ilk bölümdeki **13.12** tarihiyle çelişmemesi için 15 Kasım 2026 tarihi kullanılmamalıdır; kesin tarih, el yazmasının kronolojisiyle eşleştirilerek belirlenmelidir.
 - Kullanıcı, editoryal önerilerin bölüm/metin bazında verilmesini ve sert/gerçekçi eleştiriyi tercih eder; gerekçesiz kısaltma yapılmamalıdır.
+
+
+## archive_v2 tarihsel kaynakları
+
+Gölge Han: 313 projesinin önceki sohbet kayıtları ve kaynak belgeleri `archive_v2/` altında korunur. Bu tarihsel kayıt, mevcut aktif proje kartının ve editoryal devamlılık notlarının yerine geçmez.

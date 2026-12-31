@@ -26,3 +26,9 @@ Aşağıdaki sabitlenmiş sohbetler `Project-Laboratory` deposunda halihazırda 
 - `proje - Kimyasal Element Savaş Oyunu` → `projeler/taslak/kimya-simya-savascisi/`
 - `proje - Kişiye Özel Onaylama Uygulaması` → `projeler/taslak/mikro-dogrulama-onaylanma/`
 - `yazılı eser projesi - Gölge Han ve 313 Numaralı Oda` → `projeler/aktif/golge-han-313/`
+
+
+## archive_v2 ile eklenen yazılı eserler (10. tur)
+- [Kötü Karakter Tasarımı](eserler/taslak/kotu-karakter-tasarimi/README.md) — Tek sohbetlik özgün kötü karakter tasarımı fikri; evren ve tür henüz belirlenmemiştir.
+- [Men Rabbüke](eserler/taslak/men-rabbuke/README.md) — Siyah ekran, tekrarlanan “Men Rabbüke?” sorusu ve ses tasarımı üzerinden kurulan kısa film.
+- [Sarı Romanı](eserler/aktif/sari-romani/README.md) — Roman yazımı, editoryal çalışma ve yayınlama araştırması.
