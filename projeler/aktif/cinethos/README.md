@@ -59,4 +59,4 @@ Film ve dizi takip, keşif ve zevk profilleme platformu.
 
 ## Archive v2 kaynak kaydı
 
-CineTrack/Cinethos sohbet sentezleri, tarihsel kod/HTML/PDF ekleri ve kaynak eşlemesi [archive_v2/README.md](./archive_v2/README.md) altında korunur. Arşiv, mevcut [SiriusBrahim/Cinethos](https://github.com/SiriusBrahim/Cinethos) deposundaki kodun güncel derlenebilirliği veya dağıtım durumunun kanıtı değildir.
+CineTrack/Cinethos sohbet sentezleri, tarihsel kod/HTML/PDF ekleri ve kaynak eşlemesi [`sources/`](./sources/) altında, tarihsel kaynak indeksi [`sources/ARCHIVE_README.md`](./sources/ARCHIVE_README.md) dosyasında korunur. Bu kaynaklar mevcut [SiriusBrahim/Cinethos](https://github.com/SiriusBrahim/Cinethos) deposundaki kodun güncel derlenebilirliği veya dağıtım durumunun kanıtı değildir.

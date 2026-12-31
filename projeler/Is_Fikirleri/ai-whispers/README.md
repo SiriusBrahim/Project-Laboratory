@@ -10,6 +10,6 @@ Kullanıcının daha önce belirlediği sınıflandırma doğrultusunda YouTube 
 
 ## Kaynak arşivi
 
-[archive_v2 proje belgeleri](./archive_v2/README.md)
+[Tarihsel kaynak paketi](./sources/ARCHIVE_README.md) — proje durumu, kararlar ve tarihçe bu klasörün kök belgelerindedir.
 
 Asistan/Grok önerileri kullanıcı kararı veya doğrulanmış teknik gerçek sayılmaz. Bu kayıt uygulanmış ürün ya da doğrulanmış mühendislik iddiası içermez.
