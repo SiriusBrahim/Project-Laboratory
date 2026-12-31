@@ -39,3 +39,14 @@
 4. Uygulama yolunu seç: üreticiyi kanonik geometri kaynağı yapıp hücre kodları/yerleşimini ona göre tanımla veya script2.py koordinatlarını gerçek şablonun hücre poligonlarından yeniden hesapla. İki yaklaşımı karıştırma.
 5. Kaynak görselin üzerine yazmadan yeni dosya üret. Kabul testleri: merkez karede 81, her yüzde 81 benzersiz hücre merkezi; toplam 405 benzersiz hücre; her sayı kendi hücre poligonu içinde; taşma/çakışma yok; 9 büyük üçgen × 9 küçük hücre topolojisi ayrıca kanıtlanmış.
 6. Son olarak Sudoku kısıtlarını, hücre komşuluklarını ve oynanabilirliği ayrı test et. Sadece terminalde “405” yazması veya görsel üretim kodunun hatasız çalışması uygulama başarısı sayılmaz.
+
+
+## 31.12.2026 — Yeni koordinat kodu adayının statüsü
+
+Library'de bulunan `script2_duzeltilmis.py` (6.564 B; SHA-256 `ee29769a44c85e6906df487ffd36f7ef2487d7f48cd974c3e04ebf0a168ed092`) asistan üretimi bir adaydır; GitHub'daki kullanıcı kaynağı `script2.py` dosyasının yerine geçirilmiş değildir. Sözdizimi ve ideal yüz çokgenlerine göre 405 merkez koordinatı testi geçmiştir. Temiz `piramit_acinimi.png` girdi görseli bulunmadığı için gerçek görsel üzerinde runtime/overlay testi yapılmamıştır.
+
+**Öncelik sırası:**
+1. 1014×1024 referans geometriyle eşleşen gerçek, numarasız `piramit_acinimi.png` şablonunu kaynaklardan bul veya kullanıcıdan temin et.
+2. Şablon üzerinde `script2_duzeltilmis.py` çıktısının her sayısını gerçek hücre poligonu içinde görsel olarak ve programatik olarak denetle; çakışma/taşma kontrolü yap.
+3. 9 büyük üçgen × 9 küçük hücre gruplamasını bağımsız biçimde tanımla ve doğrula.
+4. Ancak geometri/topoloji sabitlendikten sonra Sudoku kısıtları, komşuluklar ve oynanabilirlik testlerini kur.

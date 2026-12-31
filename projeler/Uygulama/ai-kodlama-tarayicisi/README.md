@@ -46,3 +46,8 @@ Canvas'ın oluşturulmasına ilişkin sohbet kaydı vardır; güncel Canvas içe
 ## Ek dosya ve Canvas provenansı
 
 - [Ek/harici dosya manifesti](sources/EXTERNAL_SOURCES.md) — Gemini Canvas içeriği, AI Studio planı ve uygulama kaynak kodu bu arşiv kopyasında bulunmamaktadır.
+
+
+### Library'de görülen benzer adlı not
+
+31.12.2026 Library kontrolünde `ai_studio_code (1).txt` adlı 4.213 B'lık bir metin dosyası görüldü (SHA-256: `dcf17bc8045276f29d058a2199a349f344c8a8f2503621db05dc0698a159d3f1`; Library file ID: `file_000000007b0881f4ba117f3996b66ec5`). İçerik 33 satırlık bir **Multi-Agent AI Browser Studio (Electron)** mimari şemasıdır; çalıştırılabilir uygulama kaynak kodu değildir. Dosya adı ve ürün başlığı, incelenen `conversations-001` dışa aktarım dosyalarında bulunmadı. Bu nedenle dosyanın bu proje sohbetlerine ait olduğu doğrulanmamış, kaynak kodu veya Canvas export'u olarak sayılmamıştır. Gemini Canvas içeriği, AI Studio planı ve gerçek Coding Studio kodu hâlâ bekleyen artefaktlardır.

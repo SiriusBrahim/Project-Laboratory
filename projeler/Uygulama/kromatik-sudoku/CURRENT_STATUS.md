@@ -38,3 +38,13 @@
 - Üreticinin yalnızca çalışma kopyasında NUMARALARI_GOSTER=False yapılarak oluşturulan numarasız test şablonu 1.024×1.024, 66.367 B ve SHA-256 ba075f0a86d7a8b9318476e35789ca237d87c123bc30ad88c4e375f0d383fac2 değerindedir. Bu geçici test çıktısı Library'nin özgün dosyası değildir ve GitHub'a eklenmemiştir.
 - script2.py, 1.024 px genişlikte W*0.366 = 374,784 px merkez kare ve sqrt(3)/2 satır yüksekliği varsayar. Üretici şablonunda merkez kare 300×300 px, hücre kenarı yaklaşık 33,333 px ve katman aralığı 33,333 px'dir. script2.py test şablonunda çalışıp 405 sayı yazdığını bildirse de görsel incelemede sayılar hücre merkezlerine oturmamıştır.
 - Bu test yalnızca dosya üretimi ve yerleşim geometrisini kapsar. Nihai Sudoku topolojisi/kısıtları, uygulama entegrasyonu veya oynanabilirlik doğrulanmış değildir. Model tarafından oluşturulmuş Library artefaktları Takeout kullanıcı eki gibi sınıflandırılmamış ve GitHub'a aktarılmamıştır.
+
+
+## 31.12.2026 — Library'de bulunan ikinci koordinat kodu adayı
+
+- Library'de `script2_duzeltilmis.py` adlı 6.564 B'lık bir Python dosyası bulundu (Library file ID: `file_000000007edc81f48632167301907f88`; oluşturulma: 06.11.2026 21:03:50 UTC). Sohbet dışa aktarımında aynı adla indirilebilir kod bağlantısı yer alır. Dosya, asistan tarafından üretilmiş bir adaydır; kullanıcının özgün kaynak kodu olarak sınıflandırılmamıştır.
+- SHA-256: `ee29769a44c85e6906df487ffd36f7ef2487d7f48cd974c3e04ebf0a168ed092`.
+- Sözdizimi kontrolü: `script2_duzeltilmis.py`, `acilmis_piramit_uret.py` ve `acilmis_piramit_terminal.py` dosyaları `python -m py_compile` ile derleme kontrolünden geçti.
+- Koordinat işlevleri, referans parametreleri x=357, y=405 ve hücre aralığı 33,45 px ile ayrı bir fonksiyon testiyle çalıştırıldı: merkez kare 81; üst/alt/sol/sağ yüzlerin her biri 81; toplam 405 ardışık numara; 405 benzersiz merkez koordinatı; her merkezin kendi ideal kare/üçgen yüz çokgeninin içinde kalması koşulu sağlandı.
+- Bu sonuç yalnızca matematiksel koordinat/işlev kontrolüdür. Kodun beklediği temiz `piramit_acinimi.png` gerçek kaynak görseli mevcut Library/GitHub kanıtında bulunmadığından kod gerçek şablon üzerinde çalıştırılmadı ve görsel bindirme denetimi yapılmadı. Aday kod GitHub'a kopyalanmadı.
+- 9 büyük üçgen × 9 küçük hücre topolojisi, hücre kodları, Sudoku kısıtları ve oynanabilirlik bu testlerle doğrulanmış değildir. Nihai geometri kararı açık kalır.
