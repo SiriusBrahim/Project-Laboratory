@@ -8,6 +8,7 @@ on:
     paths:
       - '.github/workflows/gemini-project-review.yml'
       - 'scripts/gemini_project_review.py'
+      - 'projeler/uygulamalar/**'
       - 'GEMINI.md'
       - 'config/project-review-kapsam.json'
   workflow_dispatch:
