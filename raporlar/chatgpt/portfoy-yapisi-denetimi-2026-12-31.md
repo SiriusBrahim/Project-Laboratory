@@ -92,3 +92,13 @@ Bu PR'lar denetim sırasında değiştirilmedi, birleştirilmedi veya kapatılma
 5. Sonraki denetim turunda proje bazlı içerik/teknik incelemeyi, mevcut Gemini ve ChatGPT PR'larıyla sahiplik çakışması yaratmadan sürdür.
 
 Bu rapor bir yapısal envanter denetimidir; yazılı eserlerin edebî değerlendirmesi veya harici uygulama depolarının kod/test denetimi değildir.
+
+## 7. Aktif proje kartlarının içerik metaverisi
+
+`projeler/aktif/` altındaki 19 kök proje README'si ayrıca tarandı:
+- 19/19 dosyada proje başlığı ve durum alanı mevcut.
+- 18/19 dosyada açık bir `Tür` alanı var; AI Yazar Stüdyosu: Çift Yazar Sistemi README'sinde bu alan ayrı bir metaveri satırı olarak tanımlanmamış.
+- 12/19 aktif proje README'sinde aynı genel açık iş maddesi bulunuyor: “Güncel kod/durum taraması yap ve öncelikli açık maddeleri güncelle.” Bu bir kod hatası değildir; aktif kartların teknik durumlarının kaynak depo/çalıştırma kanıtıyla güncellenmesi gerektiğini gösteren takip borcudur.
+- Bu kartlardaki “Kurulu”, “Tamamlanmış”, “Yayında” gibi ifadeler tarihsel proje beyanı olarak okunmalı; Project-Laboratory deposunda kaynak kod veya test bulunmadığı durumlarda bağımsız doğrulama sayılmamalıdır.
+
+Bu turda ayrı kaynak kod depolarında build/test çalıştırılmadı ve hiçbir proje durumu tamamlandı olarak yeniden etiketlenmedi.
