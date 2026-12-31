@@ -52,4 +52,4 @@ gradle :app:testDebugUnitTest
 
 ## Archive v2 kaynak kaydı
 
-Celebrity Score / Public Pulse fikir ve kaynak geçmişi [archive_v2/README.md](./archive_v2/README.md) altında korunur. Bu kayıt mevcut Android prototipinin teknik durumunu veya PR #2/#18 kapsamını değiştirmez.
+Celebrity Score / Public Pulse fikir ve kaynak geçmişi [`sources/`](./sources/) altında; tarihsel kaynak indeksi [`sources/ARCHIVE_README.md`](./sources/ARCHIVE_README.md) dosyasında korunur. Bu kayıt mevcut Android prototipinin teknik durumunu veya PR #2/#18 kapsamını değiştirmez.

@@ -18,4 +18,4 @@ API anahtarı gerektirmeden Gemini, Claude, ChatGPT ve DeepSeek web arayüzlerin
 
 ## Archive v2 kaynak kaydı
 
-Önceki Gemini proje görüşmeleri, kararları ve kaynak eşlemesi [archive_v2/README.md](./archive_v2/README.md) altında korunur. Bu tarihsel arşiv, mevcut kaynak kod deposunu veya bu ana README'deki güncel prototip durumunu değiştirmez.
+Önceki Gemini proje görüşmeleri, kararları ve kaynak eşlemesi [`sources/`](./sources/) altında; tarihsel kaynak indeksi [`sources/ARCHIVE_README.md`](./sources/ARCHIVE_README.md) dosyasında korunur. Bu tarihsel kaynaklar, mevcut kaynak kod deposunu veya bu ana README'deki güncel prototip durumunu değiştirmez.
