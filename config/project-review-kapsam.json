@@ -1,5 +1,11 @@
 {
   "schema_version": 1,
+  "project_roots": [
+    "projeler/aktif",
+    "projeler/taslak",
+    "projeler/Fiziksel",
+    "projeler/Is_Fikirleri"
+  ],
   "excluded_slugs": [
     "cheri-cheri-lady",
     "muzik-produksiyon"
@@ -19,9 +25,7 @@
     "projeler/taslak/muzik/",
     "projeler/taslak/sarki/",
     "projeler/taslak/şarkı/",
-    "projeler/aktif/muzik-produksiyon/",
-    "projeler/Fiziksel/",
-    "projeler/Is_Fikirleri/"
+    "projeler/aktif/muzik-produksiyon/"
   ],
   "excluded_readme_markers": [
     "suno ile üretilen şarkı",

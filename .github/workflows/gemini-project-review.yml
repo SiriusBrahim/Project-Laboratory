@@ -36,7 +36,7 @@ concurrency:
 
 jobs:
   review:
-    name: Review one eligible draft project
+    name: Review one eligible repository project
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
@@ -105,7 +105,8 @@ jobs:
             - Normal başarılı inceleme başına tek generateContent isteği.
             - Agent loop ve otomatik retry yoktur.
             - Değişiklik yoksa, inceleme yaşı ne olursa olsun API çağrısı yapılmaz.
-            - Edebî eserler ve müzik/şarkı projeleri kapsam dışıdır.
+            - projeler/aktif, projeler/taslak, projeler/Fiziksel ve projeler/Is_Fikirleri doğrudan proje klasörleri taranır.
+            - Edebî eserler ve müzik/şarkı projeleri kapsam dışıdır; arşiv alt klasörleri yeni proje sayılmaz.
             - Rapor ve state yalnızca doğrulama başarılı olduktan sonra güncellenir.
           add-paths: |
             raporlar/gemini/taslak/
