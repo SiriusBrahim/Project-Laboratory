@@ -26,11 +26,11 @@
 - [x] Dört İşlem Bulmaca Oyunu
 - [x] Mermer Ritim Oyunu
 - [x] Mobil Lades
-- [ ] Onayla Beni / ApproveMe
-- [ ] PDF–EPUB Dönüştürücü
-- [ ] PixelFang: Snake Maze
-- [ ] Second Brain AI
-- [ ] Sirius AI Haber
+- [x] Onayla Beni / ApproveMe
+- [x] PDF–EPUB Dönüştürücü
+- [x] PixelFang: Snake Maze
+- [x] Second Brain AI
+- [x] Sirius AI Haber
 - [ ] Sirius Enterprise Nexus
 - [ ] Spotify Playlist Scraper
 - [ ] Telefon Karşılaştırma

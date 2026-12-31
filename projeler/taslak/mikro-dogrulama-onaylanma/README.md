@@ -29,3 +29,7 @@ Mikro kademeli sosyal onay, akran değerlendirmesi ve yapılandırılmış geri 
 ## 6. Geliştirmeye Hazır mı? (Hazırlık Değerlendirmesi)
 - **Durum:** Ön Araştırma Gerekli
 - **Sonraki Somut Adım:** İlk teknik mimari ve rakip araştırmasını başlat.
+
+## Archive v2 kaynak kaydı — Onayla Beni
+
+[Onayla Beni / ApproveMe](./archive_v2/README.md) 12.10.2026 tarihli ayrı kaynak kaydı burada korunur. 15.07.2026 tarihli Adım Ödüllü Uygulama bu projeden ayrıdır; onay uygulamasının özelliği olarak değerlendirilmemiştir.

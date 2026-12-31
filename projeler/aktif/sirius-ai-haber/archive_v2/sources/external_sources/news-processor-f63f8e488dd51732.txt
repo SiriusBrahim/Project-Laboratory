@@ -1,0 +1,369 @@
+import { createClient } from "jsr:@supabase/supabase-js@2";
+
+// ==========================================
+// KATEGORİ TANIMLAMALARI (Geliştirilmiş)
+// ==========================================
+const CATEGORIES: Record<string, string[]> = {
+  'Siyaset': [
+    'seçim', 'meclis', 'parti', 'koalisyon', 'muhalif', 'oy pusulası', 
+    'milletvekili', 'genel kurul', 'hükümet', 'bakan', 'cumhurbaşkanı',
+    'başbakan', 'dışişleri', 'görüşme', 'zirve', 'anlaşma', 'protokol',
+    'diplomasi', 'barış', 'savaş', 'askeri', 'savunma bakanı'
+  ],
+  'Ekonomi': [
+    'enflasyon', 'faiz', 'merkez bankası', 'borsa istanbul', 'işsizlik',
+    'carı açık', 'ithalat', 'ihale', 'dolar', 'euro', 'borsa', 'bist',
+    'altın', 'petrol', 'doğalgaz', 'yatırım', 'kredi', 'vergi',
+    'bütçe', 'hazine', 'maliye', 'ticaret', 'ihracat', 'ithalat'
+  ],
+  'Dünya': [
+    'birleşmiş milletler', 'avrupa birliği', 'rusya-ukrayna', 'gözaltı',
+    'diplomatik', 'gazze', 'rusya', 'abd', 'israil', 'iran', 'çin',
+    'almanya', 'fransa', 'ingiltere', 'amerika', 'ortadoğu', 'kriz',
+    'saldırı', 'savaş', 'barış', 'ambargo', 'yaptırım', ' NATO ',
+    'bm ', 'bm\'den', 'bm:'
+  ],
+  'Spor': [
+    'maç sonuçları', 'transfer', 'süper lig', 'şampiyonlar ligi',
+    'basketbol federasyonu', 'tenis', 'basketbol', 'futbol', 'gol',
+    'penaltı', 'kupa', 'şampiyon', 'lig', 'takım', 'teknik direktör',
+    'antrenör', 'sporcu', 'oyuncu', 'stadyum', 'forma', 'maç'
+  ],
+  'Teknoloji': [
+    'yapay zeka', 'teknoloji şirketi', 'uydu', 'uzay aracı',
+    'silikon vadisi', 'siber', 'yazılım', 'akıllı telefon', 'robotik',
+    'yapay zeka', 'ai ', 'yapay zeka', 'dijital', 'yazılım',
+    'uygulama', 'internet', 'siber güvenlik', 'hack', 'veri',
+    'bulut', 'blockchain', 'kripto', 'teknoloji'
+  ],
+  'Gündem': [
+    'deprem', 'sel', 'yangın', 'afet', 'kayıp', 'valilik',
+    'kayıpları', 'trafik kazası', 'kaza', 'ölü', 'yaralı',
+    'tutuklama', 'dava', 'mahkeme', 'soruşturma', 'fetö',
+    'pkk', 'terör', 'güvenlik', 'asayiş', 'jandarma',
+    'emniyet', 'polis', 'itfaiye', 'sağlık', 'hastane'
+  ]
+};
+
+// ==========================================
+// ANA SUNUCU – ROUTE TABANLI DAĞITIM
+// ==========================================
+Deno.serve(async (req) => {
+  const url = new URL(req.url);
+  const path = url.pathname;
+
+  const supabase = createClient(
+    Deno.env.get("SUPABASE_URL")!,
+    Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!
+  );
+
+  // ─── ROUTE 1: Haber İşleme (Processor) ─────────────────────────────
+  if (path === "/process" || path === "/" || path === "/news-processor" || path === "/news-processor/process") {
+    const { data: rawNews, error: fetchError } = await supabase
+      .from("raw_news_queue")
+      .select("*")
+      .eq("status", "pending")
+      .order("collected_at", { ascending: true })
+      .limit(10);
+
+    if (fetchError) {
+      return new Response(JSON.stringify({ error: fetchError.message }), { status: 500 });
+    }
+    if (!rawNews || rawNews.length === 0) {
+      return new Response(
+        JSON.stringify({ message: "İşlenecek haber yok" }),
+        { headers: { "Content-Type": "application/json" } }
+      );
+    }
+
+    const results = [];
+
+    for (const news of rawNews) {
+      try {
+        const rawContent = news.content || "";
+        const cleanUrl = normalizeUrl(news.source_url);
+        const { short, detail } = generateDualSummary(news.title, rawContent);
+        const category = detectSafeCategory(news.title + " " + rawContent);
+        const fingerprint = generateAdvancedFingerprint(news.title, rawContent);
+
+        // UPSERT: source_url çakışırsa güncelle, yoksa ekle
+        const { error: upsertError } = await supabase.from("summarized_news").upsert({
+          title: news.title,
+          summary_short: short,
+          summary_detail: detail,
+          category: category,
+          image_url: news.image_url,
+          source_url: cleanUrl,
+          source_name: news.source_name || 'Bilinmeyen',
+          sources: [news.source_name || 'Bilinmeyen'],
+          is_primary: true,
+          fingerprint: fingerprint,
+          created_at: news.collected_at || new Date().toISOString(),
+          updated_at: new Date().toISOString()
+        }, { onConflict: 'source_url' });
+
+        if (upsertError) {
+          // Unique constraint dışındaki hataları fırlat
+          if (!upsertError.message.includes('unique')) throw upsertError;
+        }
+
+        // Başarılı kayıt sonrası ham haberi sil (DB şişmesini önle)
+        await supabase.from("raw_news_queue").delete().eq("id", news.id);
+        results.push({ id: news.id, action: "processed", fingerprint: fingerprint });
+
+      } catch (err: any) {
+        // Hatayı logla ama haberi silme (retry için)
+        await supabase.from("raw_news_queue").update({ 
+          status: "error",
+          error_message: err.message,
+          retry_count: (news.retry_count || 0) + 1
+        }).eq("id", news.id);
+        results.push({ id: news.id, action: "error", error: err.message });
+      }
+    }
+
+    return new Response(
+      JSON.stringify({ success: true, processed: results.length, results }),
+      { headers: { "Content-Type": "application/json" } }
+    );
+  }
+
+  // ─── ROUTE 2: Haber Listeleme (Feed) ───────────────────────────────
+  if (path === "/feed" || path === "/news-processor/feed") {
+    let body;
+    try {
+      body = await req.json();
+    } catch {
+      body = {};
+    }
+    const { lastSequenceId = 0, batchSize = 20 } = body;
+
+    const { data: news, error } = await supabase
+      .from("summarized_news")
+      .select("*")
+      .gt("sequence_id", lastSequenceId)
+      .order("sequence_id", { ascending: true })
+      .limit(batchSize);
+
+    if (error) {
+      return new Response(JSON.stringify({ error: error.message }), { status: 500 });
+    }
+
+    const formattedNews = news.map(item => ({
+      ...item,
+      readable_date: formatRelativeDate(item.created_at)
+    }));
+
+    return new Response(
+      JSON.stringify({
+        news: formattedNews,
+        nextSequenceId: news.length > 0 ? news[news.length - 1].sequence_id : lastSequenceId
+      }),
+      { headers: { "Content-Type": "application/json" } }
+    );
+  }
+
+  // ─── ROUTE 3: Sağlık Kontrolü (/health) ────────────────────────────
+  if (path === "/health") {
+    const { count: pendingCount } = await supabase
+      .from("raw_news_queue")
+      .select("*", { count: "exact", head: true })
+      .eq("status", "pending");
+
+    const { count: errorCount } = await supabase
+      .from("raw_news_queue")
+      .select("*", { count: "exact", head: true })
+      .eq("status", "error");
+
+    const { count: totalSummarized } = await supabase
+      .from("summarized_news")
+      .select("*", { count: "exact", head: true });
+
+    return new Response(
+      JSON.stringify({
+        status: "healthy",
+        queue: { pending: pendingCount || 0, error: errorCount || 0 },
+        summarized: totalSummarized || 0,
+        timestamp: new Date().toISOString()
+      }),
+      { headers: { "Content-Type": "application/json" } }
+    );
+  }
+
+  // ─── 404 ───────────────────────────────────────────────────────────
+  return new Response(JSON.stringify({ 
+    error: "Not found", 
+    path: path,
+    hint: "Use POST /process (or /) for processing, POST /feed for feed, GET /health for status" 
+  }), { status: 404 });
+});
+
+// ==========================================
+// YARDIMCI FONKSİYONLAR
+// ==========================================
+
+/** URL'yi kopyaları engellemek için standardize eder */
+function normalizeUrl(url: string): string {
+  try {
+    const u = new URL(url.trim());
+    // www. ile wwwsiz versiyonları birleştir
+    const hostname = u.hostname.replace(/^www\./, '');
+    return `${u.protocol}//${hostname}${u.pathname}`.replace(/\/+$/, "");
+  } catch {
+    return url.trim().replace(/\/+$/, "").split("?")[0];
+  }
+}
+
+/** Kural tabanlı metin temizleme ve çift katmanlı özet üretimi */
+function generateDualSummary(title: string, content: string): { short: string; detail: string } {
+  if (!content || content.length < 30) {
+    return { short: "Haber detayı bulunamadı.", detail: "Haber detayı bulunamadı." };
+  }
+
+  let text = content
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;|&amp;|&quot;|&lt;|&gt;/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  // 1. Genişletilmiş çöp sözcük listesi
+  const garbagePhrases = [
+    "Ana içeriğe atla", "EDITION", "CANLI", "Son dakika", "Paylaş", "Yazdır",
+    "Bizi takip edin", "Tüm hakları saklıdır", "Gündem", "Haberler", "Arşiv",
+    "Yasal Uyarı", "AA WhatsApp Kanalları", "RSS", "Anadolu Ajansı", "© 2026", "©",
+    "PODCAST TÜMÜNÜ GÖR", "İLGİLİ HABERLER", "EN SON Tümü", "Önceki", "Sonraki",
+    "Haberi Paylaş", "Abonelik İşlemleri", "İlgili Konular"
+  ];
+
+  garbagePhrases.forEach(phrase => {
+    text = text.replace(new RegExp(phrase, 'gi'), ' ');
+  });
+
+  // 2. Gelişmiş yazar ve tarih silici
+  text = text.replace(
+    /[A-ZÇĞİÖŞÜa-zçğıöşü]+\s+[A-ZÇĞİÖŞÜa-zçğıöşü]+\s+\d{1,2}\s+[a-zA-Zçğıöşü]+\s+(20\d{2})?\s*•?\s*Güncelleme[\s\S]*?(?=\s[A-Z]|$)/gi,
+    ' '
+  );
+
+  // 3. İnatçı tarih ve şehir kalıntılarını sil
+  const monthNames = "Ocak|Şubat|Mart|Nisan|Mayıs|Haziran|Temmuz|Ağustos|Eylül|Ekim|Kasım|Aralık";
+  const dateLocationRegex = new RegExp(
+    `(\b(${monthNames})\s+20\d{2}\s+[A-ZÇĞİÖŞÜ][a-zçğıöşü]+)|(\b[A-ZÇĞİÖŞÜ][a-zçğıöşü]+\s+(${monthNames}))`,
+    "gi"
+  );
+  text = text.replace(dateLocationRegex, ' ');
+  text = text.replace(/^[A-ZÇĞİÖŞÜ][a-zçğıöşü]+\s+/, '');
+
+  // 4. Başlık tekrarını sil
+  if (title.length > 10) {
+    const cleanTitleForRegex = title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    text = text.replace(new RegExp(cleanTitleForRegex, 'gi'), ' ');
+  }
+
+  // 5. Fazla boşlukları temizle
+  text = text.replace(/\s+/g, ' ').trim();
+
+  // 6. Akıllı cümle bölücü
+  let sentences = text.split(/(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜ])/);
+  sentences = sentences.filter(s => s.trim().length > 30);
+
+  if (sentences.length === 0) {
+    sentences = text.split(/[,;]/).filter(s => s.trim().length > 30);
+  }
+
+  let shortText = sentences.slice(0, 2).join(' ');
+  let detailText = sentences.slice(0, 4).join(' ');
+
+  const fixPunctuation = (t: string) => t.length > 0 && !/[.!?]$/.test(t) ? t + '.' : t;
+
+  return {
+    short: fixPunctuation(shortText.trim()),
+    detail: fixPunctuation(detailText.trim())
+  };
+}
+
+/** Güvenli kategorilendirme – puan tabanlı eşleşme */
+function detectSafeCategory(text: string): string {
+  const lower = text.toLowerCase();
+  let bestMatch = 'Gündem';
+  let maxScore = 0;
+
+  for (const [cat, keywords] of Object.entries(CATEGORIES)) {
+    let score = 0;
+    for (const keyword of keywords) {
+      if (lower.includes(keyword)) {
+        // Çok kelimeli ifadeler daha çok puan alır
+        score += keyword.split(' ').length;
+      }
+    }
+    if (score > maxScore) {
+      maxScore = score;
+      bestMatch = cat;
+    }
+  }
+
+  return bestMatch;
+}
+
+/** GELİŞMİŞ PARMAK İZİ – Jaccard benzerliği + TF-IDF benzeri ağırlıklandırma */
+function generateAdvancedFingerprint(title: string, content: string = ""): string {
+  // Stop words (Türkçe)
+  const stopWords = new Set([
+    'bir', 've', 'için', 'üzerine', 'sonra', 'daha', 'bu', 'da', 'ile',
+    'açıklama', 'edildi', 'oldu', 'olduğu', 'olan', 'gibi', 'kadar',
+    'çok', 'tüm', 'her', 'bazı', 'diğer', 'göre', 'karşı', 'tarafından',
+    'ile', 'de', 'ki', 'mi', 'mı', 'mu', 'mü', 'ise', 'ya', 'ya da',
+    'ancak', 'fakat', 'çünkü', 'için', 'üzere', 'karşı', 'doğru',
+    'yeni', 'ilk', 'son', 'büyük', 'küçük', 'güzel', 'iyi', 'kötü'
+  ]);
+
+  // Birleştirilmiş metin
+  const combinedText = (title + " " + content).toLowerCase();
+
+  // Noktalama ve sayıları temizle, sadece harfler ve boşluklar kalsın
+  const cleanText = combinedText
+    .replace(/[^a-zçğıöşü0-9\s]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  // Kelimeleri ayır ve filtrele
+  const words = cleanText
+    .split(/\s+/)
+    .filter(w => w.length > 3 && !stopWords.has(w));
+
+  // TF (Term Frequency) benzeri ağırlıklandırma
+  const wordFreq: Record<string, number> = {};
+  words.forEach(w => {
+    wordFreq[w] = (wordFreq[w] || 0) + 1;
+  });
+
+  // En sık geçen 6 kelimeyi al (title'dan gelenler ağırlıklı)
+  const sortedWords = Object.entries(wordFreq)
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 6)
+    .map(([word]) => word);
+
+  // Eğer yeterli kelime yoksa title'dan direkt al
+  if (sortedWords.length < 4) {
+    const titleWords = title.toLowerCase()
+      .replace(/[^a-zçğıöşü0-9\s]/g, '')
+      .split(/\s+/)
+      .filter(w => w.length > 3 && !stopWords.has(w));
+    sortedWords.push(...titleWords.slice(0, 4 - sortedWords.length));
+  }
+
+  // Benzersiz ve sıralı parmak izi
+  const uniqueWords = [...new Set(sortedWords)].slice(0, 5);
+  return uniqueWords.sort().join('-');
+}
+
+/** Kullanıcı dostu göreceli tarih formatı */
+function formatRelativeDate(dateStr: string): string {
+  const date = new Date(dateStr);
+  const diff = Math.floor((new Date().getTime() - date.getTime()) / 1000);
+
+  if (diff < 60) return "Şimdi";
+  if (diff < 3600) return `${Math.floor(diff / 60)} dk önce`;
+  if (diff < 86400) return `Bugün ${date.getHours()}:${date.getMinutes().toString().padStart(2, '0')}`;
+  return date.toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' });
+}
