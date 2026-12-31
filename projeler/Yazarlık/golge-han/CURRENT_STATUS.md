@@ -38,3 +38,17 @@ Son tarihli kapsamlı kayıt, ZIP kaynak arşivindeki `chatgpt_2026-11-12_editor
 ## 31.12.2026 — Görsel pointer envanteri yeniden kontrolü
 
 Kaynak indeksinde 13.12.2025 ve 15.12.2025 sohbetlerine ait dört görsel pointer metadata kaydı vardır. 31.12.2026 tarihinde Library görsel envanteri ve Gölge Han/kapak araması tekrar kontrol edildi; dört pointer'ın gerçek binary karşılığı bulunamadı. Dosya adları veya içerikleri tahmin edilmedi. Bu dört görsel, GitHub'da bulunan beş PDF/EPUB dosyasından ayrıdır ve bekleyen varlık olarak kalır.
+
+
+## 31.12.2026 — Görsel pointer ID'lerinin tam Library envanteriyle eşleştirilmesi
+
+Library'nin 91 görsellik recursive envanteri tek sayfada tamamlandı (`next_cursor=null`). Kaynak indeksinde kayıtlı dört Gölge Han görsel pointer ID'si tek tek kontrol edildi; hiçbiri Library dosya kimlikleriyle eşleşmedi:
+
+- `file_00000000e684720aa3446630dc200463` — 1408×768; 1.568.088 B.
+- `file_00000000d71871f4b1a3a9f7467da8d8` — 1024×1536; 2.932.878 B.
+- `file_0000000024a471f4a7e728267db44f43` — 832×1248; 1.511.866 B.
+- `file_0000000082b871f49a853d60f46c6ebf` — 832×1248; 1.347.781 B.
+
+Bu kimlikler yalnızca dışa aktarım metadata'sıdır; karşılık gelen görsel baytları Library'de bulunmadı. Beş PDF/EPUB kaynak dosyası bu dört pointer'dan ayrıdır ve mevcut GitHub kaydı olarak kalır.
+
+**Sonuç:** Dört görsel hâlâ çözümlenememiştir. İçerik, dosya adı veya hash tahmin edilmedi.

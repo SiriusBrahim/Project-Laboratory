@@ -1005,3 +1005,13 @@ Recursive Git tree 58 proje kökü gösterir. 41 kökte sources/EXTERNAL_SOURCES
 | Kromatik Sudoku alternatif kodu | `script2_duzeltilmis.py`, 6.564 B; SHA-256 `ee29769a44c85e6906df487ffd36f7ef2487d7f48cd974c3e04ebf0a168ed092`; 06.11.2026 Library kaydı. Sohbet export'unda aynı adlı indirme bağlantısı vardır. | Asistan üretimi aday olarak kaydedildi; kullanıcı kaynağı veya GitHub kodu yerine geçirilmedi. |
 | Kromatik kod kontrolleri | Üç ilgili Python dosyası py_compile kontrolünden geçti. Aday kodun işlev testi 81 merkez kare + dört 81 hücreli yüz = 405 sıralı ve benzersiz merkez üretti; her merkez ideal yüz çokgeninin içinde kaldı. | Koordinat mantığı için sınırlı test başarılı. Temiz `piramit_acinimi.png` olmadığı için gerçek resim üzerinde çalıştırma/overlay denetimi, Sudoku topolojisi ve oyun testi yapılmadı. |
 | Diğer bekleyen ekler | Tam Library listesi, tam uzantı listesi ve dosya adı/konu odaklı aramalar; PDF→EPUB dosyaları, At Yarışı DB/CSV, Dilekçe HTML, İlham uygulama kodu, Testmatik ekran görüntüsü ve Web Uygulama referans videosu için kanıtlanmış yeni bir eşleşme vermedi. | Bu kayıtlar beklemede kaldı. 146413.mp4 arama eşleşmesi Katlanabilir Araç Tasarımı sohbetine aittir; Web Uygulama videosu olarak kullanılmadı. |
+
+
+### 2026-12-31 — Kafe ve Gölge Han görsel pointer ID eşleştirmesinin kapanışı
+
+| Proje | Kontrol | Sonuç |
+|---|---|---|
+| Doğal Kafe / Havuzlu Kafe | Kaynak indeksindeki yedi sohbet attachment `file_id` değeri, Library'nin 91 görsellik tam recursive inventory'sindeki kimliklerle birebir karşılaştırıldı. | 3/7 eşleşme (120827.png, 123384.png, 120837.jpg); 4/7 eşleşme yok; 0/7 GitHub binary. Ayrı Simetrik Bahçeli Modern Ev Planı.png render'ı sohbet eki değildir. |
+| Gölge Han: 313 | Kaynak indeksindeki dört görsel pointer ID'si aynı 91 öğelik Library image inventory'sinde tek tek arandı. | 0/4 eşleşme; dört pointer unresolved. Beş PDF/EPUB dosyası ayrı ve mevcut GitHub kaynaklarıdır. |
+
+**Sonuç:** Pointer eşleştirmesiyle önceki 3/7 ve 0/4 durumları teyit edildi. Eşleşmeyen kimlikler için dosya veya hash üretilmedi; proje kökleri ve kategori sayıları değişmedi.

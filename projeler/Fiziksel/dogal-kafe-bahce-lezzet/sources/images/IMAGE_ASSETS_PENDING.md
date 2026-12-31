@@ -31,3 +31,13 @@ Kaynak sohbetlerin dışa aktarım metadata'sında **7 image asset pointer** kay
 ## Kanıt sınırı
 
 Bu belge görsellerin GitHub arşivinde bulunduğu veya ölçülendirme/uygulama doğrulamasından geçtiği anlamına gelmez. Dosyalar çalışma alanında yeniden elde edilmiş olsa da bu turda GitHub'a binary yüklemesi yapılmadı. Dört çözümlenemeyen pointer için görsel içeriği, ad veya hash uydurulmadı.
+
+
+## 31.12.2026 — Sohbet eki kimliklerinin Library ile birebir karşılaştırması
+
+- Library görsel envanteri aynı sorgu parametreleriyle bir sayfada tamamlandı: **91 görsel**, devam imleci yok.
+- Yedi sohbet attachment pointer'ının gerçek `file_id` değerleri envanterde tek tek arandı. Üç eşleşme bulundu: `120827.png` (144.337 B), `123384.png` (57.035 B), `120837.jpg` (264.705 B). Bunlar önceki kayıtlı boyut/hash sonuçlarıyla aynı dosyalardır.
+- Kalan dört pointer ID'si — `file_000000006b5071f4adb0b4dcd472b311`, `file_00000000211c72469be745e826ab4f1e`, `file_000000005428720a853128058d8faa8f`, `file_000000006f18724688edea46166d13e8` — güncel 91 öğelik görsel envanterinde bulunmadı.
+- `Simetrik Bahçeli Modern Ev Planı.png` (`file_00000000226c81f4a7b04542863bfa57`) ayrı bir Library render'ıdır; yedi sohbet attachment'ından biri değildir ve eşleşme sayısına katılmamıştır.
+
+**Sonuç:** Kafe sohbet görselleri için doğrulanmış durum 3/7 erişilebilir, 4/7 çözümlenememiş, 0/7 GitHub binary aktarımıdır. Önceki hash ve görsel açıklamaları değiştirilmemiştir.

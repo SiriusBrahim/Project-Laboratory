@@ -558,3 +558,11 @@ Kontrol edilen manifest bulunmayan kökler:
 - **Diğer pending varlıklar:** Güncel 247 Library kaydı ile tam sayfalama ve uzantı incelemesi, daha önce bekleyen PDF→EPUB, At Yarışı, Dilekçe, Antik Bilgi Ağı, Sirius Atlantis, Kafe/Gölge Han görselleri, Yatırım makalesi, İlham kodu, Testmatik ekran görüntüsü ve Web Uygulama videosu için yeni ve kanıtlanmış bir kaynak dosyası sağlamadı. 146413.mp4 farklı Katlanabilir Araç Tasarımı sohbetine eşleşti; başka projeye taşınmadı.
 
 **Sonuç:** Kromatik için yeni bir assistant-generated kod adayı ve sınırlı matematiksel test kanıtı eklendi; gerçek şablon ve uygulama doğrulaması hâlâ açık. AI Browser Studio benzer adlı notu, kaynak koduyla karıştırılmayacak şekilde kaydedildi. Proje kökü ve manifest sayıları değiştirilmedi.
+
+
+## 48. 31.12.2026 — Kafe ve Gölge Han görsel pointer'larının tam envanter eşleştirmesi
+
+- **Library görüntü kapsamı:** Tam recursive görsel listesi 91 öğe ve tek sayfa olarak tamamlandı (`next_cursor=null`).
+- **Doğal Kafe:** Kaynak indeksinde listelenen yedi sohbet image pointer ID'si tek tek eşleştirildi. Üç pointer Library'de doğru dosya ID'leriyle bulunuyor (120827.png, 123384.png, 120837.jpg); dört ID eşleşmiyor. Üç bulunan dosyanın daha önce hesaplanan boyut/hash kayıtları aynıdır. Ayrı `Simetrik Bahçeli Modern Ev Planı.png` Library render'ı bir sohbet eki olmadığı için 3/7 sayısına dahil değildir. Hiçbir sohbet görseli GitHub binary olarak commit edilmedi.
+- **Gölge Han: 313:** Dört kaynak pointer ID'sinin hiçbiri güncel 91 öğelik Library görsel envanteriyle eşleşmedi. Metadata ölçüleri kaynak indeksinde kayıtlıdır; gerçek görsel içerik/hash bulunmamaktadır. Beş PDF/EPUB dosyası bu görsellerden bağımsız kaynak dosyalarıdır.
+- **Sonuç:** Kafe 3/7 erişilebilir, 4/7 çözümlenememiş; Gölge Han 0/4 erişilebilir, 4/4 çözümlenemiş. Bekleyen ek kaydı ve iki proje durum belgesi güncellendi. Dosya kimliği veya hash tahmin edilmedi; proje sınıflandırması değişmedi.
