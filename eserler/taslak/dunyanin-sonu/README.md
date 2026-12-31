@@ -1,46 +1,46 @@
 # Dünyanın Sonu
 
 - **Tür:** Spekülatif bilimkurgu / antik mitoloji / kıyamet anlatısı
-- **Durum:** Kavramsal yazım taslağı; olay örgüsü bağlantısı koşullu
+- **Durum:** Kavramsal yazım taslağı; anlatı bağlantısı kullanıcı kararıyla belirlendi, ayrıntılı kanon geliştirme aşamasında
 - **Proje sınıfı:** Yazılı eser
-- **Birleştirilen önceki kayıtlar:** Dinozorları Yok Eden Uzay Gemisi ve Dünyanın Sonu
+- **Birleştirilen önceki kayıtlar:** Dinozor-UFO romanı ve Dünyanın Sonu kıyamet anlatısı
 
 ## Eserin Ana Çerçevesi
 
-Bu kayıt, daha önce ayrı tutulan **Dinozorları Yok Eden Uzay Gemisi** ile **Dünyanın Sonu** yazarlık çalışmalarını tek eser/proje altında birleştirir. Eserin ana adı **Dünyanın Sonu** olarak kullanılacaktır.
+Bu proje, daha önce ayrı kaynak kayıtlarında belgelenen Dinozor-UFO roman fikri ile Dünyanın Sonu kıyamet anlatısını tek eser altında birleştirir. Eserin ana adı **Dünyanın Sonu** olacaktır.
 
-### Dinozor-UFO anlatısının temel fikri
+### Dinozor-UFO anlatısı
 
-- Dinozorların sonunu getiren kozmik çarpışma sıradan bir göktaşı değildir; Dünya’ya ulaşan antik bir uzay gemisi / arkı fikri temel kırılmadır.
-- Tarih öncesi olay, Enoch Kitabı’ndaki **Gözcüler (Watchers)** mitosu ve insanlık öncesine uzanan gizli miras temasıyla ilişkilendirilir.
-- Bu unsurlar mevcut kavramsal çerçevedir; ayrıntılı olay örgüsü, karakterler ve nihai açıklamalar henüz kesinleşmiş kabul edilmemelidir.
+- Dinozorları yok eden göktaşının aslında bir UFO / antik uzay gemisi olması temel çıkış fikridir.
+- İnsanların bu uzay gemisiyle Dünya'ya gelişi ve günümüz teknolojisiyle arasındaki açıklanamayan farklar anlatının gizem eksenini oluşturur.
+- Enoch Kitabı'ndaki Gözcüler (Watchers) ve insanlık öncesi miras temaları mevcut kavramsal bağlamdır; ayrıntılı kanon ayrıca geliştirilmelidir.
 
 ### Kıyamet anlatısıyla bağlantı
 
-Önceki **Dünyanın Sonu** yazarlık kaydındaki kıyamet anlatısının, Dinozor-UFO eserinin ilerleyen bölümlerine bağlanması planlanmaktadır. **Bu bağlantı, yazım kararı değişmediği takdirde uygulanacak koşullu bir plandır; şimdilik kesinleşmiş kanon veya tamamlanmış olay örgüsü değildir.**
+Dünyanın Sonu kıyamet anlatısı, Dinozor-UFO eserinin ilerleyen bölümlerine bağlanacaktır. Bu bağlantı kullanıcının belirttiği yazım planıdır; bağlantının ayrıntılı nedensellik zinciri, karakterleri ve sahne örgüsü henüz geliştirilmelidir. Yazım kararı ileride değişirse bu plan güncellenebilir.
 
 ## Görsel-Sesli Sahne Planlama Notları
 
-Önceki Dünyanın Sonu çalışmasında doğrulanmış üretim notları:
+Önceki kıyamet anlatısı/video çalışmasında kayda geçen üretim notları:
 
-- İlk perde için 10 video planlandığı belirtilmiştir.
-- İlk sıradaki görsel/sahne fikri **gökyüzündeki ışık sarmalıdır**.
-- İlk perdenin toplam süresi kullanıcı hesabıyla **2 dakika 38 saniye** olarak ifade edilmiştir.
+- İlk perde için 10 video/sahne öğesi listelenmiştir.
+- İlk sıradaki görsel/sahne fikri gökyüzündeki ışık sarmalıdır.
+- İlk perdenin toplam süresi kullanıcı hesabıyla 2 dakika 38 saniyedir.
 - Ses dosyasındaki sahne sıralaması esas alınmalıdır.
-- Video/sahne süreleri yalnızca açıkça verilmiş sürelerden hesaplanmalı; belirtilmeyen klip süreleri tahmin edilmemelidir.
-- Zaman çizelgesindeki sahne başlangıçları ve toplam süre eşleştirmesi son hâline getirilmiş kabul edilmemelidir.
+- Belirtilmeyen klip süreleri tahmin edilmemelidir; önceki zaman çizelgesi bağımsız ses analiziyle doğrulanmış kabul edilmemelidir.
+- Video üretim notları, romanın kesinleşmiş olay örgüsüyle karıştırılmamalıdır.
 
-Bu görsel-sesli planlama notları, romanın olay örgüsüne ilişkin kesin kararlarla karıştırılmamalıdır.
+## Kaynak ve proje belgeleri
 
-## Çalışma İlkeleri ve Açık Kararlar
+- Proje durumu: `CURRENT_STATUS.md`
+- Kullanıcı kararları: `DECISIONS.md`
+- Sonraki adımlar: `NEXT_STEPS.md`
+- Proje geçmişi: `PROJECT_HISTORY.md`
+- Zaman çizelgesi: `TIMELINE_VE_KARARLAR.md`
+- Kaynak sohbet arşivi ve sentezler: `sources/`
 
-- Eserin ana proje adı **Dünyanın Sonu** olarak kullanılacaktır.
-- Dinozor-UFO köken anlatısı ile kıyamet anlatısının ilerleyen bölümlerde nasıl ve hangi nedensellik zinciriyle birleşeceği yazım kararı kesinleşene kadar açık tutulacaktır.
-- Kullanıcının açıkça onaylamadığı karakter, olay, final veya mitolojik açıklama kanon olarak eklenmemelidir.
-- Ses dosyasının sıralaması ile görsel/video sıralaması birlikte izlenmelidir.
-- Kullanıcının verdiği süreler dışında süre varsayılmamalıdır.
-- Sahne süresi, video süresi ve ses zaman kodu birbirine karıştırılmamalıdır.
+## Kaynak kapsamı
 
-## Tarihsel Kaynak Kaydı
-
-Önceki bağımsız **Dünyanın Sonu** proje kaydının 11 dosyalık kaynak paketi, içerik kaybı olmaması için `archive_v2/` altında tarihsel snapshot olarak korunur. Bu dosyalar yeni ana proje kaydının kaynak geçmişidir; ayrı bir proje olarak değerlendirilmemelidir.
+- Dinozor-UFO roman hattı: 2026-02-23 Gemini sohbeti (4 mesaj) ve 2026-03-02 ChatGPT sohbeti (21 mesaj), toplam 2 sohbet / 25 mesaj.
+- Kıyamet anlatısı/video üretim hattı: 2026-12-22 tarihli kaynak sohbet arşiv belgesi.
+- Ham dışa aktarım transkriptleri bu proje klasörüne kopyalanmamıştır; kaynak indeksleri ve devir belgeleri `sources/` altında tutulur.
