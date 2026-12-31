@@ -7,9 +7,9 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 - `GEMINI.md` ve `AGENTS.md`: Her iki yapay zeka asistanının uyacağı ortak değerlendirme ve format kuralları.
 - `.github/workflows/gemini-project-review.yml`: Gemini CLI'ın haftalık olarak taslak projeleri inceleyip Pull Request açmasını sağlayan GitHub Actions iş akışı.
 - `projeler/aktif/`: Yapımına başlanmış, aktif geliştirilen veya tamamlanmış yazılım/ürün projeleri (**18 proje kaydı; 19 proje klasörü**).
-- `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**22 proje taslağı**).
+- `projeler/taslak/`: Henüz geliştirmeye başlanmamış yazılım/ürün fikirleri (**23 proje taslağı**).
 - `projeler/Fiziksel/`: Fiziksel mekân, yapı, ürün ve mühendislik konseptleri (**4 proje**).
-- `projeler/Is_Fikirleri/`: İş ve içerik fikirleri (**1 proje şu an ana dala aktarıldı**).
+- `projeler/Is_Fikirleri/`: İş ve içerik fikirleri (**2 proje şu an ana dala aktarıldı**).
 - [Yan dal birleştirme takibi](docs/ARCHIVE_V2_MAIN_MERGE_PROGRESS.md): `archive_v2` dalındaki 58 proje için ad bazlı durum listesi.
 - `eserler/aktif/` ve `eserler/taslak/`: Roman, kısa hikâye, senaryo ve diğer yazılı eserlerin ayrı proje kayıtları.
 
@@ -59,6 +59,7 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 | **Şeytanın Laneti** | Korku öyküsü / senaryo | `projeler/taslak/seytanin-laneti/` |
 | **Etkileşimli Web Uygulama Mimarisi** | Web ürün mimarisi | `projeler/taslak/etkilesimli-web-uygulama-mimarisi/` |
 | **Sürdürülebilir Yürüyüş Uygulaması** | Sağlıklı yaşam / alışkanlık uygulaması | `projeler/taslak/surdurulebilir-yuruyus-uygulamasi/` |
+| **Adım Ödüllü Uygulama (Yürüyüş Ödülü)** | Adıma bağlı ödül / iş modeli fikri | `projeler/taslak/adim-odullu-uygulama/` |
 | **Kuran Çeviri Uygulaması** | Metin / çeviri / okuma uygulaması | `projeler/taslak/kuran-ceviri-uygulamasi/` |
 | **Triangle Üçgen Oyunu** | Geometrik / mantık oyunu | `projeler/taslak/triangle-ucgen-oyunu/`
 
@@ -76,6 +77,7 @@ Bu depo Projeler alanında konuşulan uygulama, oyun, otomasyon, fiziksel konsep
 | Proje | Tür / Alan | Klasör |
 | :--- | :--- | :--- |
 | **Podcast Projesi** | İçerik / iş fikri | `projeler/Is_Fikirleri/podcast-projesi/` |
+| **YouTube Film Tanıtım Shorts** | YouTube film tanıtım içerik fikri | `projeler/Is_Fikirleri/youtube-film-tanitim-shorts/` |
 
 ## Proje Detayları (Uygulama, Oyun, Sistem ve Yaratıcı Projeler)
 
