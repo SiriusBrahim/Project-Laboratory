@@ -11,8 +11,9 @@ Bu depo, yazılım/ürün projeleri ile merkezi envanterde tanımlı edebî eser
 6. Yalnızca görev kapsamındaki dosyaları oku/değiştir; tüm depoyu veya büyük kaynak ağaçlarını gereksiz yere bağlama alma.
 
 ## Yazılım projeleri
-- `projeler/aktif/`: Kaynak kod mevcutsa gerçek kod, mimari, test, güvenlik, veri bütünlüğü ve performans doğrulaması yap. Kod yoksa eksikliği kanıt olmadan varsayma.
-- `projeler/taslak/`: Kaynak kod denetimi yapıldığı iddiasında bulunma. Mimari tutarlılık, gereksinim netliği, teknik fizibilite, bağımlılıklar, lisans/maliyet riskleri, MVP kapsamı ve kabul kriterlerini değerlendir.
+- Tüm projeler doğrudan `projeler/<slug>/` altında bulunur. Aktif/taslak ayrımını klasör yolundan değil README ve proje durum metaverisinden belirle.
+- Kaynak kod mevcutsa gerçek kod, mimari, test, güvenlik, veri bütünlüğü ve performans doğrulaması yap. Kod yoksa eksikliği kanıt olmadan varsayma; konsept projelerinde mimari, gereksinim, fizibilite, bağımlılık, lisans/maliyet, MVP ve kabul kriterlerini değerlendir.
+- `arsiv/kapsam-disi/` otomatik proje keşfinin dışındadır.
 - Taslak edebî eserler yazılım portföyüne dahil değildir. Yazarlık iş akışının tek envanter kaynağı `raporlar/yazarlik/eser-envanteri.json` dosyasıdır; yalnızca bu dosyada listelenen eserleri ele al.
 - Gemini proje otomasyonu her çalışmada en fazla bir taslak yazılım projesini derinlemesine inceler. Yeni commit veya kaynak README SHA değişmişse yeniden incele; commit ve README SHA değişmemişse son inceleme tarihinden bağımsız olarak Gemini çağrısı yapma. Yedi günün dolması tek başına inceleme nedeni değildir. Yalnızca kullanıcı tarafından açıkça verilen force_review=true bu atlama kuralını aşar. Edebî eser envanterindeki tüm slug'lar ve merkezi kapsam yapılandırmasındaki müzik/şarkı slug/path işaretleri kesin kapsam dışıdır.
 - Proje raporlarını proje bazında tut: `raporlar/gemini/taslak/<proje-slug>.md`; durum kayıtlarını `raporlar/gemini/state/<proje-slug>.json` altında tut.
