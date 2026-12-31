@@ -98,7 +98,7 @@ Git SHA depo baz çizgisini; SHA-256 incelenen kaynak içeriğini tanımlar. Bun
 - Proje artifact adları `gemini-project-run-<run_id>-<attempt>` veya `gemini-project-dry-run-<run_id>-<attempt>`; yazarlık artifact adları `gemini-writing-run-<run_id>-<attempt>` veya `gemini-writing-dry-run-<run_id>-<attempt>` biçimindedir.
 - Health Check Gemini API'sini çağırmaz. Yalnızca Actions/Contents okuma izinleriyle Gemini branch'lerindeki state JSON dosyalarını ve son gerçek workflow run artifact kayıtlarını denetler.
 - Güncel state kayıtlarında `last_status`, `api_requests` ve `model_id` birbirleriyle tutarlı olmalıdır. `success` tam bir istek; `skipped/no_change` sıfır istek gerektirir. Kota ve bilinmeyen hata durumları kontrolü başarısız kılar.
-- Tek-istek metriği eklenmeden önce oluşturulmuş tarihî state dosyaları değiştirilmez veya sahte değerlerle doldurulmaz; eksik metrikler legacy uyarısı olarak raporlanır.
+- Tek-istek metriği eklenmeden önce oluşturulmuş tarihî state dosyaları ve run artifact'leri değiştirilmez veya sahte değerlerle doldurulmaz; eksik metrikler legacy uyarısı olarak raporlanır.
 - Gerçek API dry-run için ilgili workflow_dispatch girdileri `dry_run=true` ve `force_review=true` olmalıdır. PR CI yalnızca deterministik testtir; gerçek API çağrısı kanıtı sayılmaz.
 
 
