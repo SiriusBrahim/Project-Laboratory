@@ -36,4 +36,4 @@ Kaynak kodu bu proje klasörüne aktarılmadığı için kurulum komutu ve test 
 
 ## İlişkili tarihsel kaynak — Spotify Playlist Scraper
 
-İki Gemini sohbetindeki “Spotify çalma listesini tarayıp verilerini çıkaracak bookmarks uygulaması” fikri [archive_v2/README.md](./archive_v2/README.md) altında tutulur. Bu tarihsel fikir, mevcut Spotify & yt-dlp medya arşivleme pipeline'ıyla ilişkilidir; aynı ürün, aynı kod tabanı veya tamamlanmış scraper oldukları doğrulanmamıştır. İki kapsam otomatik olarak birleştirilmemiştir.
+İki Gemini sohbetindeki “Spotify çalma listesini tarayıp verilerini çıkaracak bookmarks uygulaması” fikri [`sources/`](./sources/) altında; tarihsel kaynak indeksi [`sources/ARCHIVE_README.md`](./sources/ARCHIVE_README.md) dosyasında tutulur. Bu tarihsel fikir, mevcut Spotify & yt-dlp medya arşivleme pipeline'ıyla ilişkilidir; aynı ürün, aynı kod tabanı veya tamamlanmış scraper oldukları doğrulanmamıştır. İki kapsam otomatik olarak birleştirilmemiştir.
