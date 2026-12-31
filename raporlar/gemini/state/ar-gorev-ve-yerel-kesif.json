@@ -1,0 +1,11 @@
+{
+  "provider": "gemini",
+  "project_slug": "ar-gorev-ve-yerel-kesif",
+  "last_reviewed_commit": "9af0058ffa6c8b08b49844f8a15cd25600867465",
+  "source_readme_sha256": "521d070baa0012bd09e7cb45423ccbe5c6ba256528596d6489218f2bdacfac3e",
+  "last_reviewed_at": "2026-12-19T11:36:29Z",
+  "last_successful_run": "2026-12-19T11:36:29Z",
+  "last_run_id": "50482468548",
+  "last_run_attempt": "1",
+  "last_status": "success"
+}

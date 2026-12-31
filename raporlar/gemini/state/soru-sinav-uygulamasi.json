@@ -1,0 +1,11 @@
+{
+  "provider": "gemini",
+  "project_slug": "soru-sinav-uygulamasi",
+  "last_reviewed_commit": "5b00613d44d9f0fe59118d7b7556e8a1b8490fcf",
+  "source_readme_sha256": "634c8b514a061b6a4212025697a8ff8e2bf00f1e3917a4233a9e8ef1ee5a597b",
+  "last_reviewed_at": "2026-12-25T13:12:18Z",
+  "last_successful_run": "2026-12-25T13:12:18Z",
+  "last_run_id": "51790240559",
+  "last_run_attempt": "1",
+  "last_status": "success"
+}

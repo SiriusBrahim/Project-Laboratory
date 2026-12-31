@@ -1,0 +1,11 @@
+{
+  "provider": "gemini",
+  "project_slug": "hibrit-aso-istihbarat",
+  "last_reviewed_commit": "d7a919df7389d7c3bc7ae3468c91274445b95742",
+  "source_readme_sha256": "1168625d2711b13ca3f9e65243a9995c90605c409d0f40883d9860d46fdc3777",
+  "last_reviewed_at": "2026-12-16T00:05:37Z",
+  "last_successful_run": "2026-12-16T00:05:37Z",
+  "last_run_id": "49679291074",
+  "last_run_attempt": "2",
+  "last_status": "success"
+}

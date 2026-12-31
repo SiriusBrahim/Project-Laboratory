@@ -1,0 +1,11 @@
+{
+  "provider": "gemini",
+  "project_slug": "android-icon-pack",
+  "last_reviewed_commit": "9af0058ffa6c8b08b49844f8a15cd25600867465",
+  "source_readme_sha256": "530e52a1249975c01cf752ca1c5bf4c5afc26b73cfa116a64d9ea2cad8be3c0c",
+  "last_reviewed_at": "2026-12-18T12:06:20Z",
+  "last_successful_run": "2026-12-18T12:06:20Z",
+  "last_run_id": "50291644459",
+  "last_run_attempt": "1",
+  "last_status": "success"
+}
