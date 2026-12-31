@@ -18,6 +18,8 @@ REQUIRED_FILES = (
     "raporlar/otomasyon/health-check/README.md",
 )
 REQUIRED_DIRS = (
+    "projeler/uygulamalar",
+    "projeler/yazarlik",
     "raporlar/projeler",
     "raporlar/yazarlik/eserler",
     "raporlar/denetimler/portfoy",
@@ -43,6 +45,17 @@ def inspect_layout(root: Path) -> tuple[list[str], dict]:
     for rel in LEGACY_PATHS:
         if (root / rel).exists():
             errors.append("Legacy report path still exists: " + rel)
+
+    project_root = root / "projeler"
+    if project_root.is_dir() and any(project_root.glob("*/README.md")):
+        errors.append("Project README files must be nested under projeler/uygulamalar or projeler/yazarlik")
+    application_root = root / "projeler/uygulamalar"
+    writing_source_root = root / "projeler/yazarlik"
+    app_slugs = {p.parent.name for p in application_root.glob("*/README.md") if p.is_file()}
+    writing_slugs = {p.parent.name for p in writing_source_root.glob("*/README.md") if p.is_file()}
+    overlap = app_slugs & writing_slugs
+    if overlap:
+        errors.append("Project slug appears in both source roots: " + ", ".join(sorted(overlap)))
 
     project_reports = 0
     project_states = 0
@@ -82,6 +95,10 @@ def inspect_layout(root: Path) -> tuple[list[str], dict]:
             inventory = json.loads(inventory_path.read_text(encoding="utf-8"))
             if not isinstance(inventory, dict) or not isinstance(inventory.get("works"), list):
                 errors.append("Writing inventory must contain a works array")
+            else:
+                inventory_slugs = {str(item.get("slug", "")).strip() for item in inventory["works"] if isinstance(item, dict)}
+                if inventory_slugs != writing_slugs:
+                    errors.append("Writing inventory and projeler/yazarlik source folders do not match")
         except (OSError, UnicodeError, json.JSONDecodeError) as exc:
             errors.append("Writing inventory is invalid JSON: " + type(exc).__name__)
 
@@ -117,9 +134,37 @@ class Tests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             self.create_minimal_layout(root)
+            (root / "projeler/uygulamalar/demo").mkdir(parents=True)
+            (root / "projeler/uygulamalar/demo/README.md").write_text("# app", encoding="utf-8")
+            (root / "projeler/yazarlik/work").mkdir(parents=True)
+            (root / "projeler/yazarlik/work/README.md").write_text("# work", encoding="utf-8")
+            (root / "raporlar/yazarlik/envanter.json").write_text(
+                json.dumps({"works": [{"slug": "work", "readme": "projeler/yazarlik/work/README.md"}]}),
+                encoding="utf-8",
+            )
             errors, stats = inspect_layout(root)
             self.assertEqual(errors, [])
             self.assertEqual(stats["project_reports"], 0)
+
+    def test_direct_project_root_is_rejected(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.create_minimal_layout(root)
+            (root / "projeler/legacy").mkdir(parents=True)
+            (root / "projeler/legacy/README.md").write_text("# legacy", encoding="utf-8")
+            errors, _ = inspect_layout(root)
+            self.assertTrue(any("must be nested" in item for item in errors))
+
+    def test_duplicate_slug_across_roots_is_rejected(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.create_minimal_layout(root)
+            for rel in ("projeler/uygulamalar/demo/README.md", "projeler/yazarlik/demo/README.md"):
+                path = root / rel
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text("# demo", encoding="utf-8")
+            errors, _ = inspect_layout(root)
+            self.assertTrue(any("appears in both source roots" in item for item in errors))
 
     def test_legacy_roots_are_rejected(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -8,6 +8,7 @@ on:
     paths:
       - '.github/workflows/gemini-writing-review.yml'
       - 'scripts/gemini_writing_review.py'
+      - 'projeler/yazarlik/**'
       - 'raporlar/yazarlik/envanter.json'
       - 'GEMINI.md'
       - '.github/workflows/automation-health-check.yml'
@@ -112,26 +113,14 @@ jobs:
             cp raporlar/yazarlik/durum/chatgpt.md .gemini-writing-context/chatgpt-durum.md
           fi
 
-          test -s raporlar/yazarlik/envanter.json
+          test -d projeler/yazarlik
           python - <<'PY' > .gemini-writing-context/works.tsv
-          import json
           from pathlib import Path
 
-          manifest = json.loads(Path("raporlar/yazarlik/envanter.json").read_text(encoding="utf-8"))
-          works = []
-          seen = set()
-          for item in manifest.get("works", []):
-              slug = str(item.get("slug", "")).strip()
-              readme = str(item.get("readme") or item.get("path") or "").strip()
-              if slug and readme and slug not in seen:
-                  works.append((slug, readme))
-                  seen.add(slug)
-
-          # Edebî eser sınıflandırmasının tek kaynağı manifesttir.
-          # Yazılım projeleriyle aynı fiziksel kökte tutulmaları onları yazarlık akışına sokmaz.
-
-          for slug, readme in works:
-              print(slug + chr(9) + readme)
+          # The folder tree is the only source of writing-project discovery.
+          for readme in sorted(Path("projeler/yazarlik").glob("*/README.md")):
+              if readme.is_file():
+                  print(readme.parent.name + chr(9) + readme.as_posix())
           PY
           declare -a slugs=()
           declare -a paths=()
@@ -267,10 +256,11 @@ jobs:
           delete-branch: false
           title: "Gemini yazarlık değerlendirmesi"
           body: |-
-            Gemini'nin merkezi eser envanterindeki edebî eserler için hazırladığı artımlı editoryal değerlendirmeler.
+            Gemini'nin yalnızca `projeler/yazarlik/*/README.md` altındaki edebî eserler için hazırladığı artımlı editoryal değerlendirmeler.
             - Yalnızca Gemini sahipliğindeki durum dosyası ve raporlar değiştirilir.
             - ChatGPT durum dosyasına yazılmaz.
             - Kaynak eser metinleri değiştirilmez.
+            - Kaynak keşfi envanterden bağımsızdır; klasör konumu sınıflandırmayı belirler.
             - Her çalıştırmada en fazla bir eser incelenir.
           add-paths: |
             raporlar/yazarlik/eserler/*/gemini/

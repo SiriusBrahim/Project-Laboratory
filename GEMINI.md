@@ -1,6 +1,6 @@
 # GEMINI.md — Ortak Proje ve Yazarlık Çalışma Kuralları
 
-Bu depo, yazılım/ürün projeleri ile merkezi envanterde tanımlı edebî eserlerin planlama ve rapor kayıtlarını içerir. Gemini ve ChatGPT ayrı çalışma alanlarına ve açık dosya sahipliğine uyar.
+Bu depo, `projeler/uygulamalar/` altındaki uygulama/ürün projeleri ile `projeler/yazarlik/` altındaki edebî eserlerin planlama ve rapor kayıtlarını içerir. Gemini ve ChatGPT ayrı çalışma alanlarına ve açık dosya sahipliğine uyar.
 
 ## Ortak kurallar
 1. `main` dalına doğrudan yazma. Yalnızca kendi sabit çalışma dalını/PR'ını kullan; mevcut açık PR varsa aynı dalı devam ettir.
@@ -11,16 +11,16 @@ Bu depo, yazılım/ürün projeleri ile merkezi envanterde tanımlı edebî eser
 6. Yalnızca görev kapsamındaki dosyaları oku/değiştir; tüm depoyu veya büyük kaynak ağaçlarını gereksiz yere bağlama alma.
 
 ## Yazılım projeleri
-- Tüm projeler doğrudan `projeler/<slug>/` altında bulunur. Aktif/taslak ayrımını klasör yolundan değil README ve proje durum metaverisinden belirle.
+- Uygulama ve yazılım projeleri yalnızca `projeler/uygulamalar/<slug>/` altında; edebî eserler yalnızca `projeler/yazarlik/<slug>/` altında bulunur. Aktif/taslak ayrımını klasör yolundan değil README ve proje durum metaverisinden belirle.
 - Kaynak kod mevcutsa gerçek kod, mimari, test, güvenlik, veri bütünlüğü ve performans doğrulaması yap. Kod yoksa eksikliği kanıt olmadan varsayma; konsept projelerinde mimari, gereksinim, fizibilite, bağımlılık, lisans/maliyet, MVP ve kabul kriterlerini değerlendir.
 - `arsiv/kapsam-disi/` otomatik proje keşfinin dışındadır.
-- Taslak edebî eserler yazılım portföyüne dahil değildir. Yazarlık iş akışının tek envanter kaynağı `raporlar/yazarlik/envanter.json` dosyasıdır; yalnızca bu dosyada listelenen eserleri ele al.
-- Gemini proje otomasyonu her çalışmada en fazla bir taslak yazılım projesini derinlemesine inceler. Yeni commit veya kaynak README SHA değişmişse yeniden incele; commit ve README SHA değişmemişse son inceleme tarihinden bağımsız olarak Gemini çağrısı yapma. Yedi günün dolması tek başına inceleme nedeni değildir. Yalnızca kullanıcı tarafından açıkça verilen force_review=true bu atlama kuralını aşar. Edebî eser envanterindeki tüm slug'lar ve merkezi kapsam yapılandırmasındaki müzik/şarkı slug/path işaretleri kesin kapsam dışıdır.
+- Edebî eserler yazılım portföyüne dahil değildir. Yazarlık akışının tek keşif kaynağı `projeler/yazarlik/*/README.md` dizinidir; envanter JSON'u sınıflandırma veya keşif kaynağı değildir.
+- Gemini proje otomasyonu her çalışmada en fazla bir taslak yazılım projesini derinlemesine inceler. Yeni commit veya kaynak README SHA değişmişse yeniden incele; commit ve README SHA değişmemişse son inceleme tarihinden bağımsız olarak Gemini çağrısı yapma. Yedi günün dolması tek başına inceleme nedeni değildir. Yalnızca kullanıcı tarafından açıkça verilen force_review=true bu atlama kuralını aşar. Yazarlık eserleri ayrı `projeler/yazarlik/` kökünde bulunduğundan uygulama keşfine dahil olmaz. Merkezi kapsam yapılandırmasındaki müzik/şarkı slug/path işaretleri de kesin kapsam dışıdır.
 - Proje raporlarını proje bazında tut: `raporlar/projeler/<proje-slug>/gemini/rapor.md` ve `state.json` altında tut; ortak devir/hafıza kayıtları aynı proje klasöründeki `ortak-hafiza/` altındadır.
 - ChatGPT denetimi Gemini PR #2'yi doğrudan inceleyebilir; ancak açık PR bulguları henüz main'e birleştirilmediyse bunları **PR önerisi / henüz onaylanmamış** olarak etiketle. Yalnızca main'e birleştirilmiş ve kullanıcıca onaylanmış planlar uygulama yetkisi verir.
 
 ## Yazarlık projeleri — kesin dosya sahipliği
-Eser envanteri: `raporlar/yazarlik/envanter.json`. Gemini her çalıştırmada bu JSON'dan eser listesini ve README yollarını dinamik okur; sabit iki eser varsayımı yapmaz. Kaynak README henüz main dalında değilse o eseri atlar ve bunu çalışma kaydında belirtir. Yazılım projelerini edebî eser olarak değerlendirme.
+Yazarlık keşfi: `projeler/yazarlik/*/README.md`. Gemini her çalıştırmada bu dizini dinamik tarar; sabit eser listesi veya envanter bağımlılığı kullanmaz. `raporlar/yazarlik/envanter.json` yalnızca yardımcı katalogdur, kaynak keşfi veya sınıflandırma yapmaz. Kaynak README henüz main dalında değilse o eseri atlar ve bunu çalışma kaydında belirtir. Uygulama projelerini edebî eser olarak değerlendirme.
 
 İki AI aynı dosyaya yazmaz:
 - Gemini'nin tek yazma alanı: `raporlar/yazarlik/durum/gemini.md` ve yalnızca `raporlar/yazarlik/eserler/<slug>/gemini/` altındaki rapor/state dosyaları.

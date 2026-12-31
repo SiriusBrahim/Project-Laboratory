@@ -142,6 +142,12 @@ def validate(payload, context_cut, expected_date=None):
         raise ValueError("Bağlam kesildiği halde model context_truncated=false döndürdü.")
     return data
 
+def discover_writing_readmes(root: Path) -> list[Path]:
+    """Discover literary works only from their dedicated project root."""
+    base = root / "projeler/yazarlik"
+    return sorted(path for path in base.glob("*/README.md") if path.is_file())
+
+
 def writing_output_paths(root: Path, slug: str) -> tuple[Path, Path]:
     directory = root / "raporlar/yazarlik/eserler" / slug / "gemini"
     return directory / "rapor.md", directory / "state.json"
@@ -204,8 +210,15 @@ def main():
                 source=inspect.getsource(call).lower()
                 self.assertNotIn("gemini-cli",source)
                 self.assertNotIn("subprocess",source)
-            def test_scope_slug_filter_available(self):
-                self.assertTrue(Path("raporlar/yazarlik/envanter.json").as_posix().startswith("raporlar/"))
+            def test_writing_discovery_uses_dedicated_root(self):
+                import tempfile
+                with tempfile.TemporaryDirectory() as tmp:
+                    root = Path(tmp)
+                    (root / "projeler/yazarlik/work").mkdir(parents=True)
+                    (root / "projeler/uygulamalar/app").mkdir(parents=True)
+                    (root / "projeler/yazarlik/work/README.md").write_text("# work", encoding="utf-8")
+                    (root / "projeler/uygulamalar/app/README.md").write_text("# app", encoding="utf-8")
+                    self.assertEqual(discover_writing_readmes(root), [root / "projeler/yazarlik/work/README.md"])
             def test_standard_writing_output_paths(self):
                 report, state = writing_output_paths(Path("/tmp"), "demo")
                 self.assertEqual(report, Path("/tmp/raporlar/yazarlik/eserler/demo/gemini/rapor.md"))
@@ -222,6 +235,8 @@ def main():
     root=Path.cwd()
     slug=os.environ["WORK_SLUG"]
     readme=os.environ["WORK_README"]
+    if not Path(readme).as_posix().startswith("projeler/yazarlik/"):
+        print("WORK_README yazarlık keşif kökünün dışında.", file=sys.stderr); return 2
     report=os.environ["WORK_REPORT"]
     handoff=int(os.environ.get("WORK_HANDOFF_ID","0"))
     model=os.environ.get("GEMINI_MODEL_ID",MODEL)

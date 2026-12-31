@@ -99,15 +99,8 @@ def truncate_utf8(value: str, limit: int) -> tuple[str, bool]:
         except UnicodeDecodeError:
             clipped = clipped[:-1]
 
-def is_excluded(slug: str, path: str, inventory: dict, scope: dict) -> tuple[bool, str]:
-    works = inventory.get("works", []) if isinstance(inventory, dict) else []
-    for work in works:
-        if not isinstance(work, dict):
-            continue
-        work_slug = str(work.get("slug", "")).strip().lower()
-        work_path = str(work.get("path") or work.get("readme") or "").strip()
-        if work_slug == slug.lower() or work_path == path:
-            return True, "literary_inventory"
+def is_excluded(slug: str, path: str, scope: dict) -> tuple[bool, str]:
+    # Classification is enforced by the application-only discovery root.
     if slug in set(scope.get("excluded_slugs", [])):
         return True, "scope_filter"
     if any(slug.lower().startswith(str(prefix).lower()) for prefix in scope.get("excluded_slug_prefixes", [])):
@@ -156,7 +149,7 @@ def project_changed(root: Path, slug: str, state: dict, readme_sha: str,
         return True
     changed = subprocess.run(
         ["git", "diff", "--quiet", baseline, "HEAD", "--",
-         project_dir or ("projeler/" + slug)],
+         project_dir or ("projeler/uygulamalar/" + slug)],
         cwd=root, capture_output=True, check=False,
     ).returncode
     return changed != 0
@@ -165,7 +158,7 @@ SELECTION_SKIP_REASON = "no_meaningful_change"
 
 def discover_project_readmes(root: Path, scope: dict) -> list[Path]:
     """Find only direct project folders; never recurse into archive/source subfolders."""
-    configured_roots = scope.get("project_roots") or ["projeler"]
+    configured_roots = scope.get("project_roots") or ["projeler/uygulamalar"]
     candidates: set[Path] = set()
     for relative_root in configured_roots:
         base = root / str(relative_root)
@@ -176,7 +169,6 @@ def discover_project_readmes(root: Path, scope: dict) -> list[Path]:
 
 def select_project(root: Path, force_review: bool) -> dict | None:
     global SELECTION_SKIP_REASON
-    inventory = read_json(root / "raporlar/yazarlik/envanter.json", {})
     excluded_reasons = []
     scope = read_json(root / "config/project-review-kapsam.json", {})
     candidates = discover_project_readmes(root, scope)
@@ -184,7 +176,7 @@ def select_project(root: Path, force_review: bool) -> dict | None:
     for readme_path in candidates:
         slug = readme_path.parent.name
         relative = readme_path.relative_to(root).as_posix()
-        excluded, reason = is_excluded(slug, relative, inventory, scope)
+        excluded, reason = is_excluded(slug, relative, scope)
         if excluded:
             excluded_reasons.append(reason)
             continue
@@ -209,7 +201,7 @@ def select_project(root: Path, force_review: bool) -> dict | None:
         }))
     if not eligible:
         SELECTION_SKIP_REASON = ("scope_filter" if "scope_filter" in excluded_reasons
-                                 else "literary_inventory" if excluded_reasons
+                                 else "scope_filter" if excluded_reasons
                                  else "no_meaningful_change")
         return None
     SELECTION_SKIP_REASON = ""
@@ -235,7 +227,7 @@ def make_context(root: Path, project: dict) -> tuple[str, list[str], bool, str]:
                                    cwd=root, capture_output=True).returncode == 0:
         proc = subprocess.run(
             ["git", "diff", "--no-ext-diff", baseline, "HEAD", "--",
-             project.get("project_dir", "projeler/" + project["slug"]),
+             project.get("project_dir", "projeler/uygulamalar/" + project["slug"]),
              ":!**/node_modules/**", ":!**/build/**", ":!**/dist/**",
              ":!**/.gradle/**", ":!**/vendor/**", ":!**/generated/**",
              ":!**/*snapshot*", ":!**/*.lock", ":!**/*.min.js", ":!**/*.min.css",
@@ -393,7 +385,7 @@ def main() -> int:
     if project is None:
         reason = SELECTION_SKIP_REASON
         record = {"status": "skipped", "api_requests": 0, "model_id": model}
-        if reason == "scope_filter" or reason == "literary_inventory":
+        if reason == "scope_filter":
             record["excluded_by"] = reason
         else:
             record["skipped_reason"] = "no_meaningful_change"
@@ -548,7 +540,7 @@ def run_self_tests() -> int:
                 root = Path(tmp)
                 expected = []
                 for slug in ("demo-active", "demo-draft"):
-                    readme = root / "projeler" / slug / "README.md"
+                    readme = root / "projeler" / "uygulamalar" / slug / "README.md"
                     readme.parent.mkdir(parents=True)
                     readme.write_text("# Demo", encoding="utf-8")
                     expected.append(readme)
@@ -558,7 +550,7 @@ def run_self_tests() -> int:
                 excluded = root / "arsiv/kapsam-disi/hidden/README.md"
                 excluded.parent.mkdir(parents=True)
                 excluded.write_text("# Excluded", encoding="utf-8")
-                found = discover_project_readmes(root, {"project_roots": ["projeler"]})
+                found = discover_project_readmes(root, {"project_roots": ["projeler/uygulamalar"]})
                 self.assertEqual(found, sorted(expected))
         def test_standard_project_output_paths(self):
             import tempfile
@@ -570,18 +562,27 @@ def run_self_tests() -> int:
             import tempfile
             with tempfile.TemporaryDirectory() as tmp:
                 root = Path(tmp)
-                readme = root / "projeler/new-project/README.md"
+                readme = root / "projeler/uygulamalar/new-project/README.md"
                 readme.parent.mkdir(parents=True)
                 readme.write_text("# New project", encoding="utf-8")
                 selected = select_project(root, False)
                 self.assertIsNotNone(selected)
-                self.assertEqual(selected["readme"], "projeler/new-project/README.md")
-        def test_inventory_slug_excluded(self):
-            self.assertEqual(is_excluded("golge-han-313", "projeler/golge-han-313/README.md",
-                {"works":[{"slug":"golge-han-313"}]}, {})[0], True)
+                self.assertEqual(selected["readme"], "projeler/uygulamalar/new-project/README.md")
+        def test_writing_root_is_not_an_application_discovery_root(self):
+            import tempfile
+            with tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                app = root / "projeler/uygulamalar/demo/README.md"
+                work = root / "projeler/yazarlik/work/README.md"
+                app.parent.mkdir(parents=True)
+                work.parent.mkdir(parents=True)
+                app.write_text("# app", encoding="utf-8")
+                work.write_text("# work", encoding="utf-8")
+                found = discover_project_readmes(root, {"project_roots": ["projeler/uygulamalar"]})
+                self.assertEqual(found, [app])
         def test_music_slug_excluded(self):
-            self.assertTrue(is_excluded("suno-deneme", "projeler/suno-deneme/README.md",
-                {}, {"excluded_slug_prefixes":["suno-"]})[0])
+            self.assertTrue(is_excluded("suno-deneme", "projeler/uygulamalar/suno-deneme/README.md",
+                {"excluded_slug_prefixes":["suno-"]})[0])
         def test_music_readme_marker(self):
             self.assertTrue(has_excluded_marker("Suno ile üretilen şarkı denemesi",
                 {"excluded_readme_markers":["suno ile üretilen şarkı"]}))

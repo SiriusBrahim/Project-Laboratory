@@ -130,8 +130,8 @@ jobs:
             - Normal başarılı inceleme başına tek generateContent isteği.
             - Agent loop ve otomatik retry yoktur.
             - Değişiklik yoksa, inceleme yaşı ne olursa olsun API çağrısı yapılmaz.
-            - Yalnızca `projeler/*/README.md` doğrudan proje klasörleri taranır; `arsiv/kapsam-disi/` kapsam dışındadır.
-            - Edebî eserler ve müzik/şarkı projeleri kapsam dışıdır; arşiv alt klasörleri yeni proje sayılmaz.
+            - Yalnızca `projeler/uygulamalar/*/README.md` taranır; `projeler/yazarlik/` ve `arsiv/kapsam-disi/` bu workflow'un kaynak kapsamı dışındadır.
+            - Klasör konumu sınıflandırmanın tek kaynağıdır; müzik/Suno kapsam filtreleri ayrıca uygulanır.
             - Rapor ve state yalnızca doğrulama başarılı olduktan sonra güncellenir.
           add-paths: |
             raporlar/projeler/*/gemini/
