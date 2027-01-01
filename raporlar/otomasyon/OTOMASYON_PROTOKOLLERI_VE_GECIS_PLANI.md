@@ -4,7 +4,7 @@
 **Tarih:** 2027-01-01  
 **Kapsam:** Gemini Project Review, Gemini Writing Review, ChatGPT yazarlık iş akışı ve Automation Health Check
 
-> Bu belge protokolleri ve geçiş sırasını kayıt altına alır. Bu PR kapsamında workflow, Python kodu, proje raporu, state veya handoff dosyası değiştirilmez. Uygulama değişiklikleri ayrı denetim ve doğrulama adımlarından sonra yapılır.
+> Bu belge protokolleri ve geçiş sırasını kayıt altına alır. Plan bölümleri tarihsel tasarım kaydı olarak korunur. Kalıcı branch mimarisinin uygulanmış durumu bölüm 12'de özetlenir; proje raporları, state ve handoff dosyalarının mevcut geçmişi bu PR'da değiştirilmemiştir.
 
 ## 1. Mimari ilkeler
 
@@ -269,3 +269,13 @@ Uygulama başlamadan önce aşağıdaki konular netleştirilmelidir:
 - ChatGPT işlerinin gerçek tetikleme mekanizması ve doğrulanabilir çalışma kayıtları ayrıca denetlenmelidir.
 
 Bu açık kararlar kesinleşmeden otomasyonlara sayaç dosyası veya yeni seçim davranışı uygulanmamalıdır.
+
+## 12. Uygulanan kalıcı branch mimarisi (2027-01-01)
+
+Aşağıdaki uygulama, mevcut seçim algoritmasını, API sözleşmesini ve tarihsel rapor/state geçmişini koruyarak workflow ve script dosyalarına uygulanmıştır.
+
+- **Gemini Project Review:** `main` kaynak kodunu checkout eder, `automation/gemini-project-review` branch'inden yalnızca aktif projelere ait `raporlar/projeler/<slug>/gemini/rapor.md` ve `state.json` dosyalarını geri yükler, mevcut tek-istek inceleme mantığını çalıştırır ve yalnızca bu iki çıktıyı kalıcı branch'e force push olmadan commit ve push eder. `create-pull-request` adımı kaldırılmıştır.
+- **Gemini Writing Review:** `main` kaynak kodunu checkout eder, `automation/gemini-writing-review` branch'inden yalnızca aktif eserlere ait `raporlar/yazarlik/eserler/<slug>/gemini/rapor.md` ve `state.json` dosyaları ile Gemini'ye ait `raporlar/yazarlik/durum/gemini.md` dosyasını geri yükler. ChatGPT durum dosyası yalnızca okunur. Çıktılar aynı kalıcı branch'e force push olmadan commit ve push edilir. Aktif eser olmayan tarihsel çıktılar `raporlar/yazarlik/gecmis/` altında branch'te korunur ve aktif yola geri yüklenmez.
+- **Paylaşılan güvenli push yardımcısı:** `scripts/persist_automation_outputs.sh` yalnızca izin verilen sahiplik düzenine uyan dosyaları stage eder. Push reddedilirse yeni branch ucunu fetch eder, çıktıları yeni ucun üzerine yeniden uygular ve diğer commit'leri ezmeden tekrar dener; güvenli biçimde devam edilemezse açık hatayla durur.
+- **Automation Health Check:** `main` çalışma ağacını değiştirmez. İki otomasyon branch'ini geçici dizinlere salt okunur kopyalar; layout, state, rapor/state eşleşmesi, aktif olmayan çıktı yolu, eski yol referansı, dosya sahipliği ve `main` ile kaynak kod senkronizasyonunu raporlar. Hiçbir sorunu otomatik düzeltmez, commit veya PR oluşturmaz.
+- **Kaynak kod senkronizasyonu:** Otomasyon branch'lerindeki paylaşılan kaynak kodun `main` ile güncel tutulması bu PR'ın kapsamı dışındadır; bu sorumluluk ileride kurulacak ayrı senkronizasyon otomasyonuna aittir. Health Check mevcut farkı yalnızca uyarı olarak raporlar.
