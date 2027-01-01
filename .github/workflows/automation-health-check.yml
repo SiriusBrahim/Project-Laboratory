@@ -35,9 +35,9 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
-          # Scheduled and dispatched runs use main. Pull request CI checks the
-          # pull request commit. This job stays strictly read-only.
-          ref: ${{ github.event_name == 'pull_request' && github.sha || 'main' }}
+          # Scheduled runs use the default branch (main); manual dispatches
+          # use the selected branch; pull request CI checks the PR commit.
+          ref: ${{ github.event_name == 'pull_request' && github.sha || github.ref }}
           fetch-depth: 0
 
       - name: Prepare read-only automation branch snapshots
