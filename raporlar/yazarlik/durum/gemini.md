@@ -176,3 +176,5 @@ Her eser için son tüketilen ChatGPT devir kimliği Gemini'nin ilgili
 `raporlar/yazarlik/eserler/<slug>/gemini/state.json` dosyasındaki
 `last_chatgpt_handoff_id` alanında tutulur. ChatGPT'nin devir kimliği
 `chatgpt-durum.md` içindeki işaretçiden okunur. Gemini bu dosyayı değiştirmez.
+
+2027-01-01 — Gölge Han: 313 için güncel dokümanlar (DECISIONS.md, NEXT_STEPS.md, PROJECT_HISTORY.md, TIMELINE_VE_KARARLAR.md, CURRENT_STATUS.md) ve README incelenerek editoryal rapor yayımlandı. Bağlam kesintisi belirtildi, tarih 2027-01-01 olarak sabitlendi.

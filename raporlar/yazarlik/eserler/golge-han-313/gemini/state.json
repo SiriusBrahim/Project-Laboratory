@@ -1,5 +1,27 @@
 {
   "work_slug": "golge-han-313",
-  "last_reviewed_commit": "b0e22c534e1abca21279fca6a775321eb82c60a8",
-  "last_reviewed_at": "2026-12-13T05:32:43Z"
+  "last_reviewed_commit": "08974cd6c5d360d54c2b1761e476daff1744ea69",
+  "last_reviewed_at": "2027-01-01T20:32:57Z",
+  "provider": "gemini",
+  "source_readme_sha256": "e9eec32f45342881d46c706bd56744d1542917e47aa8b890f13f491da12c2a2e",
+  "last_successful_run": "2027-01-01T20:32:57Z",
+  "last_chatgpt_handoff_id": 1,
+  "last_status": "success",
+  "schema_version": 2,
+  "execution_mode": "workflow",
+  "model_id": "gemini-3.5-flash-lite",
+  "api_requests": 1,
+  "input_tokens": 20220,
+  "output_tokens": 1858,
+  "thinking_tokens": null,
+  "duration_seconds": 5.736,
+  "context_truncated": true,
+  "last_error": null,
+  "next_action": "6. bölüm kararlarını ve içsel kronoloji haritasını tam metin üzerinden denetlemek.",
+  "open_questions": [
+    "Burhan'ın oda kaydındaki anormalliğin rasyonel bir hataya dönüşmemesi nasıl sağlanacak?",
+    "13.12 tarihi ile içsel kronoloji tam olarak nasıl haritalandırılacak?",
+    "6. bölümdeki Ece, Elara ve Bay Araz bağlantıları metinde hangi ölçüde açık edilecek?"
+  ],
+  "output_mode": "responseSchema"
 }
