@@ -1,12 +1,28 @@
 {
   "provider": "gemini",
   "work_slug": "dunyanin-sonu",
-  "last_reviewed_commit": "fa18d6cd7ab328390a35de01d008a081a6628834",
-  "source_readme_sha256": "4a037ead1bbc387c5251fe0c78779dafba4e1398bdb4b08fe3c6d1c781aa2145",
-  "last_reviewed_at": "2026-12-16T00:12:44Z",
-  "last_successful_run": "2026-12-16T00:12:44Z",
+  "last_reviewed_commit": "e6a4ae5fb795508cebae66f028bd558889c32f73",
+  "source_readme_sha256": "6a547a7ddd2467937ef5c8925850ded85c7d07723505266d39d5789850fe93df",
+  "last_reviewed_at": "2027-01-01T22:52:33Z",
+  "last_successful_run": "2027-01-01T22:52:33Z",
   "last_chatgpt_handoff_id": 0,
-  "last_run_id": "49680920785",
+  "last_run_id": "53212195022",
   "last_run_attempt": "1",
-  "last_status": "success"
+  "last_status": "success",
+  "schema_version": 2,
+  "execution_mode": "workflow",
+  "model_id": "gemini-3.5-flash-lite",
+  "api_requests": 1,
+  "input_tokens": 18945,
+  "output_tokens": 1532,
+  "thinking_tokens": null,
+  "duration_seconds": 4.886,
+  "context_truncated": true,
+  "last_error": null,
+  "next_action": "Kullanıcının belirlediği dinozor-UFO ve kıyamet anlatısı birleşme planına uygun olarak olay örgüsü iskeletinin geliştirilmesini beklemek.",
+  "open_questions": [
+    "Dinozor-UFO köken anlatısı ile kıyamet anlatısının kesin birleşme noktası ve nedensellik zinciri nasıl kurgulanacak?",
+    "İlk perde dışındaki video ve ses zaman çizelgelerinin güncel listesi netleştirilecek mi?"
+  ],
+  "output_mode": "responseSchema"
 }
