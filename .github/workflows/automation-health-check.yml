@@ -12,6 +12,8 @@ on:
       - 'scripts/gemini_writing_review.py'
       - 'scripts/validate_gemini_state.py'
       - 'scripts/validate_report_layout.py'
+      - 'scripts/validate_automation_branches.py'
+      - 'scripts/persist_automation_outputs.sh'
   workflow_dispatch:
   schedule:
     # 07:00 UTC = 10:00 Türkiye saati
@@ -30,74 +32,79 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Check out repository and restore Gemini-owned state
+      - name: Check out repository
         uses: actions/checkout@v4
         with:
+          # Scheduled runs use the default branch (main); manual dispatches
+          # use the selected branch; pull request CI checks the PR commit.
+          ref: ${{ github.event_name == 'pull_request' && github.sha || github.ref }}
           fetch-depth: 0
 
-      - name: Restore Gemini-owned state for validation
+      - name: Prepare read-only automation branch snapshots
         shell: bash
         run: |
           set -euo pipefail
-          if git ls-remote --exit-code --heads origin automation/gemini-project-review >/dev/null 2>&1; then
-            git fetch --no-tags origin refs/heads/automation/gemini-project-review:refs/remotes/origin/automation/gemini-project-review
-            legacy_ref="origin/automation/gemini-project-review"
-            while IFS= read -r legacy_path; do
-              case "$legacy_path" in
-                raporlar/gemini/state/*.json)
-                  slug="$(basename "$legacy_path" .json)"
-                  if jq -e --arg slug "$slug" '.works[]? | select(.slug == $slug)' raporlar/yazarlik/envanter.json >/dev/null; then
-                    continue
-                  fi
-                  target="raporlar/projeler/$slug/gemini/state.json"
-                  ;;
-                *) continue ;;
-              esac
-              mkdir -p "$(dirname "$target")"
-              git show "$legacy_ref:$legacy_path" > "$target"
-            done < <(git ls-tree -r --name-only "$legacy_ref" -- raporlar/gemini/state)
-            while IFS= read -r current_path; do
-              [[ "$current_path" == */gemini/state.json ]] || continue
-              mkdir -p "$(dirname "$current_path")"
-              git show "$legacy_ref:$current_path" > "$current_path"
-            done < <(git ls-tree -r --name-only "$legacy_ref" -- raporlar/projeler)
-          fi
-          if git ls-remote --exit-code --heads origin automation/gemini-writing-review >/dev/null 2>&1; then
-            git fetch --no-tags origin refs/heads/automation/gemini-writing-review:refs/remotes/origin/automation/gemini-writing-review
-            legacy_ref="origin/automation/gemini-writing-review"
-            while IFS= read -r legacy_path; do
-              case "$legacy_path" in
-                raporlar/gemini/yazarlik-state/*.json)
-                  slug="$(basename "$legacy_path" .json)"
-                  target="raporlar/yazarlik/eserler/$slug/gemini/state.json"
-                  ;;
-                *) continue ;;
-              esac
-              mkdir -p "$(dirname "$target")"
-              git show "$legacy_ref:$legacy_path" > "$target"
-            done < <(git ls-tree -r --name-only "$legacy_ref" -- raporlar/gemini/yazarlik-state)
-            while IFS= read -r current_path; do
-              [[ "$current_path" == */gemini/state.json ]] || continue
-              mkdir -p "$(dirname "$current_path")"
-              git show "$legacy_ref:$current_path" > "$current_path"
-            done < <(git ls-tree -r --name-only "$legacy_ref" -- raporlar/yazarlik/eserler)
-          fi
+          git fetch --no-tags origin refs/heads/main:refs/remotes/origin/main
+          base="$RUNNER_TEMP/automation-health"
+          rm -rf "$base"
+          mkdir -p "$base/project" "$base/writing"
+          while IFS='|' read -r key branch; do
+            if ! git ls-remote --exit-code --heads origin "refs/heads/$branch" >/dev/null 2>&1; then
+              echo "::error::Otomasyon branch'i erişilemiyor: $branch"
+              exit 1
+            fi
+            git fetch --no-tags origin "refs/heads/$branch:refs/remotes/origin/$branch"
+            git archive "origin/$branch" | tar -x -C "$base/$key"
+          done <<'EOF'
+          project|automation/gemini-project-review
+          writing|automation/gemini-writing-review
+          EOF
+          echo "PROJECT_BRANCH_ROOT=$base/project" >> "$GITHUB_ENV"
+          echo "WRITING_BRANCH_ROOT=$base/writing" >> "$GITHUB_ENV"
 
       - name: Run canonical report-layout tests
         shell: bash
         run: python scripts/validate_report_layout.py --self-test
 
-      - name: Validate canonical report layout
+      - name: Validate canonical report layout on main
         shell: bash
         run: python scripts/validate_report_layout.py
+
+      - name: Validate canonical report layout on persistent branches
+        shell: bash
+        run: |
+          set -euo pipefail
+          ( cd "$PROJECT_BRANCH_ROOT" && python "$GITHUB_WORKSPACE/scripts/validate_report_layout.py" )
+          ( cd "$WRITING_BRANCH_ROOT" && python "$GITHUB_WORKSPACE/scripts/validate_report_layout.py" )
 
       - name: Run deterministic state-validator tests
         shell: bash
         run: python scripts/validate_gemini_state.py --self-test
 
-      - name: Validate preserved Gemini state
+      - name: Validate Gemini state on main and persistent branches
         shell: bash
-        run: python scripts/validate_gemini_state.py
+        run: |
+          set -euo pipefail
+          python scripts/validate_gemini_state.py --root .
+          python scripts/validate_gemini_state.py --root "$PROJECT_BRANCH_ROOT"
+          python scripts/validate_gemini_state.py --root "$WRITING_BRANCH_ROOT"
+
+      - name: Run deterministic automation branch-validator tests
+        shell: bash
+        run: python scripts/validate_automation_branches.py --self-test
+
+      - name: Validate automation branch ownership and source sync
+        shell: bash
+        run: |
+          set -euo pipefail
+          python scripts/validate_automation_branches.py \
+            --repo . \
+            --main-root . \
+            --project-root "$PROJECT_BRANCH_ROOT" \
+            --writing-root "$WRITING_BRANCH_ROOT" \
+            --main-ref origin/main \
+            --project-ref origin/automation/gemini-project-review \
+            --writing-ref origin/automation/gemini-writing-review
 
       - name: Locate latest Gemini run artifacts
         id: latest-runs
@@ -114,11 +121,14 @@ jobs:
                 owner: context.repo.owner, repo: context.repo.repo,
                 workflow_id: target.id, per_page: 20
               });
-              const latest = response.data.workflow_runs.find(run => run.event !== "pull_request");
+              const runs = response.data.workflow_runs.filter(run => run.event !== "pull_request");
+              const latest = runs[0];
               if (!latest) {
                 core.setFailed(target.id + ": pull_request dışı workflow çalışması bulunamadı.");
                 continue;
               }
+              const lastSuccess = runs.find(run => run.conclusion === "success");
+              const lastFailure = runs.find(run => ["failure", "timed_out", "action_required"].includes(run.conclusion));
               const artifactResponse = await github.rest.actions.listWorkflowRunArtifacts({
                 owner: context.repo.owner, repo: context.repo.repo, run_id: latest.id
               });
@@ -133,6 +143,12 @@ jobs:
               core.summary.addTable([
                 [{data: target.id, header: true}, {data: "Event", header: true}, {data: "Run ID", header: true}, {data: "Artifact", header: true}],
                 [target.id, latest.event, String(latest.id), artifact.name]
+              ]);
+              core.summary.addTable([
+                [{data: target.id, header: true}, {data: "Son başarılı", header: true}, {data: "Son başarısız", header: true}],
+                [target.id,
+                 lastSuccess ? (lastSuccess.created_at + " (run " + lastSuccess.id + ")") : "bulunamadı",
+                 lastFailure ? (lastFailure.created_at + " (run " + lastFailure.id + ")") : "bulunamadı"]
               ]);
             }
             await core.summary.write();
@@ -172,14 +188,23 @@ jobs:
             const now = Date.now();
             const problems = [];
             for (const target of targets) {
-              const response = await github.rest.actions.listWorkflowRuns({ owner: context.repo.owner, repo: context.repo.repo, workflow_id: target.id, per_page: 5 });
+              const response = await github.rest.actions.listWorkflowRuns({ owner: context.repo.owner, repo: context.repo.repo, workflow_id: target.id, per_page: 20 });
               const runs = response.data.workflow_runs.filter(run => run.event !== "pull_request");
               const latest = runs[0];
               const ageHours = latest ? (now - Date.parse(latest.created_at)) / 3600000 : Infinity;
               const failed = runs.slice(0, 2).length === 2 && runs.slice(0, 2).every(run => ["failure", "timed_out", "action_required"].includes(run.conclusion));
+              const lastSuccess = runs.find(run => run.conclusion === "success");
+              const lastFailure = runs.find(run => ["failure", "timed_out", "action_required"].includes(run.conclusion));
               if (!latest || ageHours > target.maxAgeHours) problems.push({ workflow: target.id, reason: !latest ? "Hiç çalışma kaydı bulunamadı" : "Son çalışma " + ageHours.toFixed(1) + " saat önce" });
               else if (failed) problems.push({ workflow: target.id, reason: "Son iki workflow çalışması başarısız" });
-              core.summary.addTable([[{data: target.label, header: true}, {data: "Son çalışma", header: true}, {data: "Sonuç", header: true}], [target.id, latest ? latest.created_at : "Yok", latest ? String(latest.conclusion || latest.status) : "Kayıt yok"]]);
+              core.summary.addTable([
+                [{data: target.label, header: true}, {data: "Son çalışma", header: true}, {data: "Sonuç", header: true}, {data: "Son başarılı", header: true}, {data: "Son başarısız", header: true}],
+                [target.id,
+                 latest ? latest.created_at : "Yok",
+                 latest ? String(latest.conclusion || latest.status) : "Kayıt yok",
+                 lastSuccess ? lastSuccess.created_at : "Bulunamadı",
+                 lastFailure ? lastFailure.created_at : "Bulunamadı"]
+              ]);
             }
             if (problems.length) {
               core.summary.addHeading("Sağlık kontrolü sorunları", 3);

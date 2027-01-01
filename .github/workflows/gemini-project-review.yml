@@ -3,11 +3,11 @@ name: Gemini Project Review
 on:
   pull_request:
     branches:
-      - automation/gemini-project-review
       - main
     paths:
       - '.github/workflows/gemini-project-review.yml'
       - 'scripts/gemini_project_review.py'
+      - 'scripts/persist_automation_outputs.sh'
       - 'projeler/uygulamalar/**'
       - 'GEMINI.md'
       - 'config/project-review-kapsam.json'
@@ -29,7 +29,6 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
 
 concurrency:
   group: gemini-project-review
@@ -45,47 +44,33 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
+          # Pull request CI checks its commit; manual dispatch uses the
+          # selected branch; scheduled runs always use the default branch (main).
+          ref: ${{ github.event_name == 'pull_request' && github.sha || (github.event_name == 'workflow_dispatch' && github.ref) || 'main' }}
           fetch-depth: 0
 
-      - name: Restore persistent Gemini reports and state
+      - name: Restore only Gemini Project Review outputs from persistent branch
         if: github.event_name != 'pull_request'
         shell: bash
         run: |
           set -euo pipefail
           git fetch --no-tags origin \
             refs/heads/automation/gemini-project-review:refs/remotes/origin/automation/gemini-project-review
-          legacy_ref="origin/automation/gemini-project-review"
-          while IFS= read -r legacy_path; do
-            case "$legacy_path" in
-              raporlar/gemini/taslak/*.md)
-                slug="$(basename "$legacy_path" .md)"
-                source_readme="projeler/uygulamalar/$slug/README.md"
-                [[ -s "$source_readme" ]] || continue
-                target="raporlar/projeler/$slug/gemini/rapor.md"
-                ;;
-              raporlar/gemini/state/*.json)
-                slug="$(basename "$legacy_path" .json)"
-                source_readme="projeler/uygulamalar/$slug/README.md"
-                [[ -s "$source_readme" ]] || continue
-                target="raporlar/projeler/$slug/gemini/state.json"
-                ;;
-              *) continue ;;
-            esac
-            mkdir -p "$(dirname "$target")"
-            git show "$legacy_ref:$legacy_path" > "$target"
-          done < <(git ls-tree -r --name-only "$legacy_ref" -- raporlar/gemini/taslak raporlar/gemini/state)
-          while IFS= read -r current_path; do
-            case "$current_path" in
+          persistent_ref="origin/automation/gemini-project-review"
+          while IFS= read -r path; do
+            case "$path" in
               raporlar/projeler/*/gemini/rapor.md|raporlar/projeler/*/gemini/state.json)
-                slug="${current_path#raporlar/projeler/}"
+                slug="${path#raporlar/projeler/}"
                 slug="${slug%%/*}"
+                # Restore active project outputs only. Historical outputs for
+                # removed projects stay on the persistent branch untouched.
                 [[ -s "projeler/uygulamalar/$slug/README.md" ]] || continue
                 ;;
               *) continue ;;
             esac
-            mkdir -p "$(dirname "$current_path")"
-            git show "$legacy_ref:$current_path" > "$current_path"
-          done < <(git ls-tree -r --name-only "$legacy_ref" -- raporlar/projeler raporlar/yazarlik/eserler)
+            mkdir -p "$(dirname "$path")"
+            git show "$persistent_ref:$path" > "$path"
+          done < <(git ls-tree -r --name-only "$persistent_ref" -- raporlar/projeler)
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -117,27 +102,20 @@ jobs:
 
           python scripts/gemini_project_review.py "${args[@]}"
 
-      - name: Create or update project review PR
-        id: pr
-        if: github.event_name != 'pull_request' && github.event_name != 'push' && inputs.dry_run != true && steps.review.outputs.has_project == 'true'
-        uses: peter-evans/create-pull-request@v7
-        with:
-          token: ${{ github.token }}
-          commit-message: "docs: add single-request Gemini project review"
-          branch: automation/gemini-project-review
-          delete-branch: false
-          title: "Gemini proje portföyü değerlendirmesi"
-          body: |-
-            Kota dostu tek-istek Gemini incelemesi.
-
-            - Normal başarılı inceleme başına tek generateContent isteği.
-            - Agent loop ve otomatik retry yoktur.
-            - Değişiklik yoksa, inceleme yaşı ne olursa olsun API çağrısı yapılmaz.
-            - Yalnızca `projeler/uygulamalar/*/README.md` taranır; `projeler/yazarlik/` ve `arsiv/kapsam-disi/` bu workflow'un kaynak kapsamı dışındadır.
-            - Klasör konumu sınıflandırmanın tek kaynağıdır; müzik/Suno kapsam filtreleri ayrıca uygulanır.
-            - Rapor ve state yalnızca doğrulama başarılı olduktan sonra güncellenir.
-          add-paths: |
-            raporlar/projeler/*/gemini/
+      - name: Persist Gemini Project Review outputs to persistent branch
+        id: persist
+        if: github.event_name != 'pull_request' && inputs.dry_run != true && steps.review.outputs.has_project == 'true'
+        shell: bash
+        env:
+          REVIEW_SLUG: ${{ steps.review.outputs.slug }}
+          REVIEW_REPORT: ${{ steps.review.outputs.report }}
+        run: |
+          set -euo pipefail
+          bash scripts/persist_automation_outputs.sh \
+            --branch automation/gemini-project-review \
+            --commit-message "docs: persist Gemini project review output" \
+            --allow-regex '^raporlar/projeler/[^/]+/gemini/(rapor\.md|state\.json)$' \
+            -- "$REVIEW_REPORT" "raporlar/projeler/${REVIEW_SLUG}/gemini/state.json"
 
       - name: Upload normal run record
         if: always() && hashFiles('raporlar/otomasyon/gemini-proje/run.json') != ''
@@ -164,7 +142,7 @@ jobs:
           REVIEW_OUTCOME: ${{ steps.review.outcome }}
           HAS_PROJECT: ${{ steps.review.outputs.has_project }}
           PROJECT_SLUG: ${{ steps.review.outputs.slug }}
-          PR_OUTCOME: ${{ steps.pr.outcome }}
+          PERSIST_OUTCOME: ${{ steps.persist.outcome }}
         run: |
           {
             echo "# Gemini proje incelemesi"
@@ -173,7 +151,7 @@ jobs:
             echo "|---|---|"
             echo "| İnceleme | ${REVIEW_OUTCOME:-çalışmadı} |"
             echo "| Proje | ${PROJECT_SLUG:-seçilmedi} |"
-            echo "| PR | ${PR_OUTCOME:-atlandı} |"
+            echo "| Kalıcı branch commit | ${PERSIST_OUTCOME:-atlandı} |"
             echo
             if [[ "$GITHUB_EVENT_NAME" == "pull_request" ]]; then
               echo "PR CI modu: yalnızca deterministik mock testleri çalıştırıldı; Gemini API çağrısı yapılmadı."
@@ -182,8 +160,10 @@ jobs:
             elif [[ "$REVIEW_OUTCOME" == "success" ]]; then
               if [[ "${{ inputs.dry_run || false }}" == "true" ]]; then
                 echo "Gerçek API dry-run tamamlandı; rapor/state yazılmadı. Metrikler dry-run artifact'inde."
+              elif [[ "$PERSIST_OUTCOME" == "success" ]]; then
+                echo "İnceleme tamamlandı; yalnızca Gemini Project Review çıktıları automation/gemini-project-review branch'ine commit ve push edildi. PR oluşturulmadı."
               else
-                echo "İnceleme tamamlandı. Normal başarılı akışta tek generateContent isteği kullanıldı."
+                echo "İnceleme tamamlandı ancak kalıcı branch commit'i tamamlanmadı veya çakışma nedeniyle durduruldu."
               fi
             else
               echo "İnceleme başarısız oldu. Hata sınıflandırması run artifact içinde bulunur; otomatik retry yapılmadı."
