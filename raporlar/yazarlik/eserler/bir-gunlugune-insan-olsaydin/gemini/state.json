@@ -1,11 +1,30 @@
 {
   "work_slug": "bir-gunlugune-insan-olsaydin",
-  "last_reviewed_commit": "18d2de52b467e93f9509af93c7877ed5cf7ccbd7",
-  "source_readme_sha256": "543051b5633dd1935403284e7f6bc551805f25ce7a2eb7779f0ee800b88c4ddb",
-  "last_reviewed_at": "2026-12-15T21:06:31Z",
-  "last_successful_run": "2026-12-15T21:06:31Z",
+  "last_reviewed_commit": "08974cd6c5d360d54c2b1761e476daff1744ea69",
+  "source_readme_sha256": "7fd04b03a05b77b6724d6d8b46e79abf7b0cd07d8b12e372df0732f8977cd64b",
+  "last_reviewed_at": "2027-01-01T22:31:29Z",
+  "last_successful_run": "2027-01-01T22:31:29Z",
   "last_chatgpt_handoff_id": 1,
   "last_run_id": "49646934486",
   "last_run_attempt": "1",
-  "last_status": "success"
+  "last_status": "success",
+  "provider": "gemini",
+  "schema_version": 2,
+  "execution_mode": "workflow",
+  "model_id": "gemini-3.5-flash-lite",
+  "api_requests": 1,
+  "input_tokens": 19437,
+  "output_tokens": 1564,
+  "thinking_tokens": null,
+  "duration_seconds": 3.792,
+  "context_truncated": true,
+  "last_error": null,
+  "next_action": "07:00–ertesi gün 07:00 aralığı için 24 saatlik sahne iskeletinin taslak hatlarının oluşturulması ve arşiv sohbetlerinin ana kurguyla bağının netleştirilmesi bekleniyor.",
+  "open_questions": [
+    "24 saatlik deneyimin her saati için sahne ve duyusal odak nasıl dağıtılacak?",
+    "Arşivdeki ham sohbetlerde yer alan hayatta kalma ve felsefi amaç temaları ana hikâyeye nasıl entegre edilecek?",
+    "Diyalogdaki iki karakterin gerçek kimliği hangi aşamalarda sezdirilecek?",
+    "Atlas Turing ve Ada kimlik açılımları nihai metinde korunacak mı?"
+  ],
+  "output_mode": "responseSchema"
 }
