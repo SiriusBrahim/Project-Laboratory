@@ -189,6 +189,15 @@ def atomic_write(path: Path, content: str):
     tmp.write_text(content,encoding="utf-8")
     tmp.replace(path)
 
+def run_identity(env=None):
+    """Return the GitHub Actions run identity persisted in successful state."""
+    source = os.environ if env is None else env
+    return {
+        "last_run_id": source.get("GITHUB_RUN_ID", "local-dry-run"),
+        "last_run_attempt": source.get("GITHUB_RUN_ATTEMPT", "1"),
+    }
+
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--self-test",action="store_true")
@@ -230,6 +239,15 @@ def main():
                 req=mocked.call_args.args[0]
                 self.assertEqual(req.get_header("X-goog-api-key"),"secret")
                 self.assertNotIn("key=",req.full_url)
+            def test_run_identity_persists_github_run_and_attempt(self):
+                self.assertEqual(
+                    run_identity({"GITHUB_RUN_ID": "53209763185", "GITHUB_RUN_ATTEMPT": "2"}),
+                    {"last_run_id": "53209763185", "last_run_attempt": "2"},
+                )
+                self.assertEqual(
+                    run_identity({}),
+                    {"last_run_id": "local-dry-run", "last_run_attempt": "1"},
+                )
             def test_state_update_does_not_mutate_original(self):
                 old={"last_successful_run":"yesterday","legacy":"keep"}
                 new=dict(old); new["last_status"]="quota_exceeded"
@@ -346,7 +364,7 @@ def main():
     state.update({
       "provider":"gemini","work_slug":slug,"last_reviewed_commit":os.environ.get("GITHUB_SHA",""),
       "source_readme_sha256":sha256_file(root/readme),"last_reviewed_at":now,"last_successful_run":now,
-      "last_chatgpt_handoff_id":handoff,"last_status":"success","schema_version":2,
+      "last_chatgpt_handoff_id":handoff,**run_identity(),"last_status":"success","schema_version":2,
       "execution_mode":"dry_run" if args.dry_run else "workflow","model_id":model,
       "api_requests":1,"input_tokens":usage.get("promptTokenCount"),
       "output_tokens":usage.get("candidatesTokenCount"),"thinking_tokens":usage.get("thoughtsTokenCount"),
