@@ -44,9 +44,9 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
-          # Scheduled and dispatched runs use main source code. Pull request CI
-          # checks the pull request commit instead.
-          ref: ${{ github.event_name == 'pull_request' && github.sha || 'main' }}
+          # Pull request CI checks its commit; manual dispatch uses the
+          # selected branch; scheduled runs always use the default branch (main).
+          ref: ${{ github.event_name == 'pull_request' && github.sha || (github.event_name == 'workflow_dispatch' && github.ref) || 'main' }}
           fetch-depth: 0
 
       - name: Set up Python
