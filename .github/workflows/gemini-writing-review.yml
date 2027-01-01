@@ -3,11 +3,11 @@ name: Gemini Writing Review
 on:
   pull_request:
     branches:
-      - automation/gemini-writing-review
       - main
     paths:
       - '.github/workflows/gemini-writing-review.yml'
       - 'scripts/gemini_writing_review.py'
+      - 'scripts/persist_automation_outputs.sh'
       - 'projeler/yazarlik/**'
       - 'GEMINI.md'
       - '.github/workflows/automation-health-check.yml'
@@ -29,7 +29,6 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
 
 concurrency:
   group: gemini-writing-review
@@ -45,6 +44,9 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
+          # Scheduled and dispatched runs use main source code. Pull request CI
+          # checks the pull request commit instead.
+          ref: ${{ github.event_name == 'pull_request' && github.sha || 'main' }}
           fetch-depth: 0
 
       - name: Set up Python
@@ -55,58 +57,39 @@ jobs:
       - name: Run deterministic mock tests
         run: python scripts/gemini_writing_review.py --self-test
 
-      - name: Select one literary work and restore Gemini-owned PR state
+      - name: Select one literary work and restore Gemini-owned outputs
         id: inventory
         if: github.event_name != 'pull_request'
         shell: bash
         run: |
           set -euo pipefail
           mkdir -p raporlar/yazarlik/eserler raporlar/yazarlik/durum .gemini-writing-context
-          if git ls-remote --exit-code --heads origin automation/gemini-writing-review >/dev/null 2>&1; then
-            git fetch --no-tags origin refs/heads/automation/gemini-writing-review:refs/remotes/origin/automation/gemini-writing-review
-            legacy_ref="origin/automation/gemini-writing-review"
-            while IFS= read -r legacy_path; do
-              case "$legacy_path" in
-                raporlar/gemini/yazarlik/*.md)
-                  slug="$(basename "$legacy_path" .md)"
-                  if [[ "$slug" == "gemini-durum" ]]; then
-                    target="raporlar/yazarlik/durum/gemini.md"
-                  else
-                    [[ -s "projeler/yazarlik/$slug/README.md" ]] || continue
-                    target="raporlar/yazarlik/eserler/$slug/gemini/rapor.md"
-                  fi
-                  ;;
-                raporlar/gemini/yazarlik-state/*.json)
-                  slug="$(basename "$legacy_path" .json)"
-                  [[ -s "projeler/yazarlik/$slug/README.md" ]] || continue
-                  target="raporlar/yazarlik/eserler/$slug/gemini/state.json"
-                  ;;
-                raporlar/yazarlik/durum/gemini.md)
-                  target="raporlar/yazarlik/durum/gemini.md"
-                  ;;
-                *) continue ;;
-              esac
-              mkdir -p "$(dirname "$target")"
-              git show "$legacy_ref:$legacy_path" > "$target"
-            done < <(git ls-tree -r --name-only "$legacy_ref" -- raporlar/gemini/yazarlik raporlar/gemini/yazarlik-state raporlar/yazarlik/durum/gemini.md)
-            while IFS= read -r current_path; do
-              case "$current_path" in
-                raporlar/yazarlik/eserler/*/gemini/rapor.md|raporlar/yazarlik/eserler/*/gemini/state.json)
-                  slug="${current_path#raporlar/yazarlik/eserler/}"
-                  slug="${slug%%/*}"
-                  [[ -s "projeler/yazarlik/$slug/README.md" ]] || continue
-                  ;;
-                raporlar/yazarlik/durum/gemini.md) ;;
-                *) continue ;;
-              esac
-              mkdir -p "$(dirname "$current_path")"
-              git show "$legacy_ref:$current_path" > "$current_path"
-            done < <(git ls-tree -r --name-only "$legacy_ref" -- raporlar/yazarlik/eserler raporlar/yazarlik/durum/gemini.md)
+          git fetch --no-tags origin \
+            refs/heads/automation/gemini-writing-review:refs/remotes/origin/automation/gemini-writing-review
+          persistent_ref="origin/automation/gemini-writing-review"
+          # Restore only canonical active Gemini Writing Review outputs. Historical
+          # outputs and inactive works stay on the persistent branch and are never
+          # promoted back to active output paths.
+          while IFS= read -r path; do
+            case "$path" in
+              raporlar/yazarlik/eserler/*/gemini/rapor.md|raporlar/yazarlik/eserler/*/gemini/state.json)
+                slug="${path#raporlar/yazarlik/eserler/}"
+                slug="${slug%%/*}"
+                [[ -s "projeler/yazarlik/$slug/README.md" ]] || continue
+                ;;
+              *) continue ;;
+            esac
+            mkdir -p "$(dirname "$path")"
+            git show "$persistent_ref:$path" > "$path"
+          done < <(git ls-tree -r --name-only "$persistent_ref" -- raporlar/yazarlik/eserler)
+          if git cat-file -e "$persistent_ref:raporlar/yazarlik/durum/gemini.md" 2>/dev/null; then
+            git show "$persistent_ref:raporlar/yazarlik/durum/gemini.md" > raporlar/yazarlik/durum/gemini.md
           fi
 
           test -s raporlar/yazarlik/durum/gemini.md
           test -s raporlar/yazarlik/durum/chatgpt.md
 
+          # ChatGPT's status file is read-only context and is never written back.
           if git ls-remote --exit-code --heads origin automation/chatgpt-writing-review >/dev/null 2>&1; then
             git fetch --no-tags origin refs/heads/automation/chatgpt-writing-review:refs/remotes/origin/automation/chatgpt-writing-review
             if git cat-file -e "origin/automation/chatgpt-writing-review:raporlar/yazarlik/durum/chatgpt.md" 2>/dev/null; then
@@ -161,10 +144,6 @@ jobs:
               last_commit="$(jq -r '.last_reviewed_commit // empty' "$state")"
               consumed_id="$(jq -r '.last_chatgpt_handoff_id // 0' "$state")"
               last_reviewed_at="$(jq -r '.last_reviewed_at // "1970-01-01T00:00:00Z"' "$state")"
-            elif git cat-file -e "origin/automation/gemini-writing-review:$state" 2>/dev/null; then
-              last_commit="$(git show "origin/automation/gemini-writing-review:$state" | jq -r '.last_reviewed_commit // empty')"
-              consumed_id="$(git show "origin/automation/gemini-writing-review:$state" | jq -r '.last_chatgpt_handoff_id // 0')"
-              last_reviewed_at="$(git show "origin/automation/gemini-writing-review:$state" | jq -r '.last_reviewed_at // "1970-01-01T00:00:00Z"')"
             fi
 
             handoff_id="$(sed -n "s/.*<!-- GEMINI_HANDOFF_ID: $slug = \\([0-9][0-9]*\\) -->.*/\\1/p" .gemini-writing-context/chatgpt-durum.md | head -n 1)"
@@ -258,26 +237,20 @@ jobs:
           fi
           python scripts/gemini_writing_review.py "${args[@]}"
 
-      - name: Create or update the single Gemini writing PR
-        id: pr
-        if: github.event_name != 'pull_request' && github.event_name != 'push' && steps.inventory.outputs.has_work == 'true' && steps.gemini.outcome == 'success' && inputs.dry_run != true
-        uses: peter-evans/create-pull-request@v7
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          commit-message: "docs: update Gemini literary review"
-          branch: automation/gemini-writing-review
-          delete-branch: false
-          title: "Gemini yazarlık değerlendirmesi"
-          body: |-
-            Gemini'nin yalnızca `projeler/yazarlik/*/README.md` altındaki edebî eserler için hazırladığı artımlı editoryal değerlendirmeler.
-            - Yalnızca Gemini sahipliğindeki durum dosyası ve raporlar değiştirilir.
-            - ChatGPT durum dosyasına yazılmaz.
-            - Kaynak eser metinleri değiştirilmez.
-            - Kaynak keşfi envanterden bağımsızdır; klasör konumu sınıflandırmayı belirler.
-            - Her çalıştırmada en fazla bir eser incelenir.
-          add-paths: |
-            raporlar/yazarlik/eserler/*/gemini/
-            raporlar/yazarlik/durum/gemini.md
+      - name: Persist Gemini Writing Review outputs to persistent branch
+        id: persist
+        if: github.event_name != 'pull_request' && steps.inventory.outputs.has_work == 'true' && steps.gemini.outcome == 'success' && inputs.dry_run != true
+        shell: bash
+        env:
+          REVIEW_SLUG: ${{ steps.inventory.outputs.slug }}
+          REVIEW_REPORT: ${{ steps.inventory.outputs.report }}
+        run: |
+          set -euo pipefail
+          bash scripts/persist_automation_outputs.sh \
+            --branch automation/gemini-writing-review \
+            --commit-message "docs: persist Gemini writing review output" \
+            --allow-regex '^(raporlar/yazarlik/eserler/[^/]+/gemini/(rapor\.md|state\.json)|raporlar/yazarlik/durum/gemini\.md)$' \
+            -- "$REVIEW_REPORT" "raporlar/yazarlik/eserler/${REVIEW_SLUG}/gemini/state.json" "raporlar/yazarlik/durum/gemini.md"
 
       - name: Record automation run health
         if: always()
@@ -287,13 +260,13 @@ jobs:
           INVENTORY_OUTCOME: ${{ steps.inventory.outcome }}
           GEMINI_OUTCOME: ${{ steps.gemini.outcome }}
           REVIEW_OUTCOME: ${{ steps.gemini.outcome }}
-          PR_OUTCOME: ${{ steps.pr.outcome }}
+          PERSIST_OUTCOME: ${{ steps.persist.outcome }}
         run: |
           set -euo pipefail
           mkdir -p raporlar/otomasyon/gemini-yazarlik
           if [[ "$INVENTORY_OUTCOME" == "failure" || "$REVIEW_OUTCOME" == "failure" ]]; then
             status="failed"
-          elif [[ "$PR_OUTCOME" == "failure" ]]; then
+          elif [[ "$PERSIST_OUTCOME" == "failure" ]]; then
             status="partial"
           elif [[ "$HAS_WORK" == "true" ]]; then
             status="success"
@@ -311,13 +284,13 @@ jobs:
               --arg slug "${{ steps.inventory.outputs.slug }}" \
               --arg inventory "$INVENTORY_OUTCOME" \
               --arg review "$REVIEW_OUTCOME" \
-              --arg pull_request "$PR_OUTCOME" \
+              --arg persist "$PERSIST_OUTCOME" \
               --arg run_id "$GITHUB_RUN_ID" \
               --arg run_attempt "$GITHUB_RUN_ATTEMPT" \
               --arg commit "$GITHUB_SHA" \
               --arg workflow "$GITHUB_WORKFLOW" \
               --arg created_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
-              '. + {workflow_status:$workflow_status, workflow:{work_slug:$slug,steps:{inventory:$inventory,gemini:$review,pull_request:$pull_request},github:{run_id:$run_id,run_attempt:$run_attempt,commit:$commit,workflow:$workflow},created_at:$created_at}}' \
+              '. + {workflow_status:$workflow_status, workflow:{work_slug:$slug,steps:{inventory:$inventory,gemini:$review,persist:$persist},github:{run_id:$run_id,run_attempt:$run_attempt,commit:$commit,workflow:$workflow},created_at:$created_at}}' \
               "$run_file" > "$tmp_file"
             mv "$tmp_file" "$run_file"
           else
@@ -326,14 +299,14 @@ jobs:
               --arg slug "${{ steps.inventory.outputs.slug }}" \
               --arg inventory "$INVENTORY_OUTCOME" \
               --arg review "$REVIEW_OUTCOME" \
-              --arg pull_request "$PR_OUTCOME" \
+              --arg persist "$PERSIST_OUTCOME" \
               --arg run_id "$GITHUB_RUN_ID" \
               --arg run_attempt "$GITHUB_RUN_ATTEMPT" \
               --arg commit "$GITHUB_SHA" \
               --arg workflow "$GITHUB_WORKFLOW" \
               --arg created_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
               --arg model_id "gemini-3.5-flash-lite" \
-              '{status:(if $workflow_status == "no_change" then "no_change" else "workflow_incomplete" end),workflow_status:$workflow_status,api_requests:0,model_id:$model_id,skipped_reason:(if $workflow_status == "no_change" then "no_pending_source_or_handoff" else "workflow_failed_before_review" end),work_slug:$slug,steps:{inventory:$inventory,gemini:$review,pull_request:$pull_request},github:{run_id:$run_id,run_attempt:$run_attempt,commit:$commit,workflow:$workflow},created_at:$created_at}' \
+              '{status:(if $workflow_status == "no_change" then "no_change" else "workflow_incomplete" end),workflow_status:$workflow_status,api_requests:0,model_id:$model_id,skipped_reason:(if $workflow_status == "no_change" then "no_pending_source_or_handoff" else "workflow_failed_before_review" end),work_slug:$slug,steps:{inventory:$inventory,gemini:$review,persist:$persist},github:{run_id:$run_id,run_attempt:$run_attempt,commit:$commit,workflow:$workflow},created_at:$created_at}' \
               > "$run_file"
           fi
           test -s "$run_file"
@@ -366,5 +339,6 @@ jobs:
             echo "# Gemini yazarlık incelemesi"
             echo
             echo "Tek eser seçimi, devir kimliği ve sahiplik sınırları kontrol edildi."
-            echo "PR birleştirilmez; mevcut sabit PR/branch güncellenir."
+            echo "Çıktılar doğrudan automation/gemini-writing-review branch'ine commit ve push edilir; PR oluşturulmaz."
+            echo "ChatGPT durum dosyası ve raporları yalnızca okunur; değiştirilmez."
           } >> "$GITHUB_STEP_SUMMARY"
