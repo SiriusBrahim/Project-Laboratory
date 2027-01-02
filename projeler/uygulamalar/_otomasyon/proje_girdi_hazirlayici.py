@@ -146,15 +146,17 @@ def build_input_package(
     candidates.sort(key=lambda item: (item[0], item[1]))
     included: list[dict[str, Any]] = []
     total_bytes = 0
+    total_limit_reached = False
     for _, _, relative, raw, role in candidates:
         size = len(raw)
         if len(included) >= MAX_FILES:
             excluded.append({"path": relative, "reason": "file_count_limit"})
             limit_omissions = True
             continue
-        if total_bytes + size > MAX_TOTAL_BYTES:
+        if total_limit_reached or total_bytes + size > MAX_TOTAL_BYTES:
             excluded.append({"path": relative, "reason": "total_size_limit"})
             limit_omissions = True
+            total_limit_reached = True
             continue
         included.append({
             "path": relative,
