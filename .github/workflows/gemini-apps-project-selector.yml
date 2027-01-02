@@ -1,0 +1,48 @@
+name: Gemini Apps Project Selector
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gemini-apps-project-selector-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  select-project:
+    name: Select application project and update counter
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/automation/gemini-apps-review'
+    steps:
+      - name: Checkout selected automation branch
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref }}
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Run selector unit tests
+        run: python -m unittest discover -s projeler/uygulamalar/_otomasyon -p 'test_*.py' -v
+
+      - name: Select project and increment counter
+        run: python projeler/uygulamalar/_otomasyon/proje_secici.py
+
+      - name: Commit and push counter update to selected branch
+        env:
+          TARGET_REF: ${{ github.ref }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- projeler/uygulamalar/PROJE_SECIM_SAYACLARI.json
+          if git diff --cached --quiet; then
+            echo "No counter changes to commit."
+            exit 1
+          fi
+          git commit -m "chore: update application project selection counter"
+          git push origin "HEAD:${TARGET_REF}"
