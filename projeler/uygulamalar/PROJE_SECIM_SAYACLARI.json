@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "description": "Gemini uygulama proje seçim sayaçları. Sayaç, projenin otomasyon tarafından seçilme sayısını tutar.",
+  "counter_semantics": "selection_count yalnızca proje seçimi başarıyla kesinleştiğinde 1 artırılır. Seçim öncesi başarısız/iptal edilen çalışmalarda artırılmaz.",
+  "projects": [
+    {
+      "id": "adim-odullu-uygulama",
+      "name": "Adim Odullu Uygulama",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "ai-yatirim-arastirma-bist",
+      "name": "AI Yatirim Arastirma Bist",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "ai-yazar-studyosu-cift-yazar",
+      "name": "AI Yazar Studyosu Cift Yazar",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "ai-yazar-unified",
+      "name": "AI Yazar Unified",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "android-icon-pack",
+      "name": "Android Icon Pack",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "antik-baglam-agi",
+      "name": "Antik Baglam AGI",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "antik-bilgi-agi",
+      "name": "Antik Bilgi AGI",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "ar-gorev-ve-yerel-kesif",
+      "name": "AR Gorev VE Yerel Kesif",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "aritmetik-kutu-bulmaca",
+      "name": "Aritmetik Kutu Bulmaca",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "at-yarisi-analiz",
+      "name": "AT Yarisi Analiz",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "cinethos",
+      "name": "Cinethos",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "dilekce-studyosu-ai",
+      "name": "Dilekce Studyosu AI",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "etkilesimli-film-afisi-duvari",
+      "name": "Etkilesimli Film Afisi Duvari",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "etkilesimli-web-uygulama-mimarisi",
+      "name": "Etkilesimli WEB Uygulama Mimarisi",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "geometrik-bulmaca-ureticisi",
+      "name": "Geometrik Bulmaca Ureticisi",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "hibrit-aso-istihbarat",
+      "name": "Hibrit ASO Istihbarat",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "hikaye-ilham-motoru",
+      "name": "Hikaye Ilham Motoru",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "ilham-uygulamasi",
+      "name": "Ilham Uygulamasi",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "iz-game",
+      "name": "IZ Game",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "kelime-labirenti",
+      "name": "Kelime Labirenti",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "kimya-simya-savascisi",
+      "name": "Kimya Simya Savascisi",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "kitap-parcalari-arsivi",
+      "name": "Kitap Parcalari Arsivi",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "kromatik-piramit-sudoku",
+      "name": "Kromatik Piramit Sudoku",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "kuran-ceviri-uygulamasi",
+      "name": "Kuran Ceviri Uygulamasi",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "mikro-dogrulama-onaylanma",
+      "name": "Mikro Dogrulama Onaylanma",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "mobil-lades",
+      "name": "Mobil Lades",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "multi-agent-ai-browser-studio",
+      "name": "Multi Agent AI Browser Studio",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "narrative-studio-pro",
+      "name": "Narrative Studio PRO",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "pdf-epub-donusturucu",
+      "name": "PDF Epub Donusturucu",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "pixelfang-snake-maze",
+      "name": "Pixelfang Snake Maze",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "public-pulse",
+      "name": "Public Pulse",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "quillo",
+      "name": "Quillo",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "ritim-ziplayan-top",
+      "name": "Ritim Ziplayan TOP",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "sanal-android-test-ddp",
+      "name": "Sanal Android Test DDP",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "second-brain-ai",
+      "name": "Second Brain AI",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "sicrayan-kus-cli",
+      "name": "Sicrayan KUS CLI",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "sirius-ai-haber",
+      "name": "Sirius AI Haber",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "sirius-enterprise-nexus",
+      "name": "Sirius Enterprise Nexus",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "siriusai-tasarim-sistemi",
+      "name": "Siriusai Tasarim Sistemi",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "soru-sinav-uygulamasi",
+      "name": "Soru Sinav Uygulamasi",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "split-screen-ai-konsolu",
+      "name": "Split Screen AI Konsolu",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "spotify-ytdlp-arsiv",
+      "name": "Spotify Ytdlp Arsiv",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "surdurulebilir-yuruyus-uygulamasi",
+      "name": "Surdurulebilir Yuruyus Uygulamasi",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "telefon-karsilastirma-uygulamasi",
+      "name": "Telefon Karsilastirma Uygulamasi",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "telegram-kripto-izleme",
+      "name": "Telegram Kripto Izleme",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "triangle-ucgen-oyunu",
+      "name": "Triangle Ucgen Oyunu",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "vortex-drift",
+      "name": "Vortex Drift",
+      "selection_count": 0,
+      "last_selected_at": null
+    },
+    {
+      "id": "xmr-sistem-kurulumu",
+      "name": "XMR Sistem Kurulumu",
+      "selection_count": 0,
+      "last_selected_at": null
+    }
+  ]
+}
