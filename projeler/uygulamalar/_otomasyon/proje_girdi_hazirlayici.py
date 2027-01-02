@@ -103,6 +103,7 @@ def build_input_package(
 
     candidates: list[tuple[int, str, str, bytes, str]] = []
     excluded: list[dict[str, str]] = []
+    limit_omissions = False
     for path in _walk_files(root):
         relative = path.relative_to(root).as_posix()
         lower_name = path.name.casefold()
@@ -124,6 +125,7 @@ def build_input_package(
             continue
         if len(raw) > MAX_FILE_BYTES:
             excluded.append({"path": relative, "reason": "file_size_limit"})
+            limit_omissions = True
             continue
         if b"\x00" in raw:
             excluded.append({"path": relative, "reason": "binary_content"})
@@ -144,7 +146,6 @@ def build_input_package(
     candidates.sort(key=lambda item: (item[0], item[1]))
     included: list[dict[str, Any]] = []
     total_bytes = 0
-    limit_omissions = False
     for _, _, relative, raw, role in candidates:
         size = len(raw)
         if len(included) >= MAX_FILES:
