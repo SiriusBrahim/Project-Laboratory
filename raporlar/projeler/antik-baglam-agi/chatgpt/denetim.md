@@ -3,7 +3,7 @@
 ## Çalışma kaydı
 - Run ID: 20270102-antik-baglam-agi-chatgpt-audit-02
 - İnceleme tarihi: 2027-01-02 (UTC)
-- Çalışma durumu: partial — rapor GitHub'a yazıldı; ortak hafıza ve handoff dosyaları bu test kapsamına alınmadı.
+- Çalışma durumu: success — bağımsız denetim, ChatGPT ortak hafıza güncellemesi ve Gemini için proje handoff kaydı tamamlandı.
 - Kaynak dal: main
 - Kaynak baz commit: 981540d91d53a0109f28efc88237869afcdccee8
 - Çıktı dalı: automation/chatgpt-project-audit
@@ -46,7 +46,7 @@ Bu inceleme depo dosyalarıyla sınırlıdır. Google Drive'daki birleşik ana p
 - Son inceleme JSON'u da eski yolu, eski README blob SHA'sını ve eski Gemini kanıt kimliklerini içeriyor.
 - Güncel kaynak README ise `projeler/uygulamalar/antik-baglam-agi/README.md` konumunda.
 
-Bu durum proje içeriğinin mutlaka yanlış olduğu anlamına gelmez; fakat rapor/hafıza kanıt zinciri güncel kaynak konumuyla eşleşmiyor. Bu rapor yalnızca kendi sahiplik alanındaki denetim raporunu günceller; ortak hafıza dosyaları bu testte değiştirilmemiştir.
+Bu turda ChatGPT sahipliğindeki proje özeti, bilinen sorunlar, son inceleme kaydı ve handoff durumu güncellendi. Eski kaynak yolları ve eski kanıt kimlikleri artık güncel kayıt olarak kullanılmıyor. Gemini sahipliğindeki rapor ve state dosyaları değiştirilmedi.
 
 ## 4. Teknik mimari değerlendirmesi
 
@@ -114,8 +114,8 @@ Bunlar ChatGPT önerileridir; kullanıcı tarafından onaylanmış gereksinimler
 | AAG-05 | Neo4j, RDF/OWL, Qdrant ve GraphRAG seçiminin ölçülebilir gerekçesi yok. | Önemli | Açık | Örnek veriyle en basit mimari ve alternatifler karşılaştırılmalı. |
 | AAG-06 | Hedef kullanıcı ve ilk kullanım senaryosu net değil. | Önemli | Açık | Akademisyen, epigraf, kurum veya genel kullanıcıdan birincil grup seçilmeli. |
 | AAG-07 | Arkeogenetik veri için etik, erişim, hassasiyet ve yönetişim sınırları belgelenmemiş. | Önemli | Açık | İlk sürümdeki kapsam ve veri yönetişimi açıkça kararlaştırılmalı. |
-| AAG-08 | Gemini state dosyasının eski şemada olduğu yönündeki önceki bulgu güncel değil. | Orta | Çözüldü (state alanları açısından) | Güncel main state dosyasında provider, source_readme_sha256 ve last_status alanları mevcut. Eski ortak hafıza tablosu henüz eşitlenmedi. |
-| AAG-09 | ChatGPT raporu ve ortak hafıza, proje README'sinin eski yollarını ve eski kanıt kimliklerini taşıyor. | Önemli | Açık | ChatGPT sahipli ortak hafıza, kaynak yolu ve blob/commit kanıtlarıyla kontrollü biçimde güncellenmeli. |
+| AAG-08 | Gemini state dosyasının eski şemada olduğu yönündeki önceki bulgu güncel değil. | Orta | Çözüldü | Güncel main state dosyasında provider, source_readme_sha256, last_status ve tek-istek metrikleri mevcut.
+| AAG-09 | ChatGPT raporu ve ortak hafıza, proje README'sinin eski yollarını ve eski kanıt kimliklerini taşıyordu. | Önemli | Çözüldü | Bu çalışmada ChatGPT sahipli proje özeti, bilinen sorunlar ve son inceleme kaydı güncel kaynak yolu ve kanıtlarla eşitlendi.
 | AAG-10 | Gemini raporu güncel README konumunu ve güncel kaynak bazını yansıtmıyor. | Orta | Açık | Gemini sahipli raporun güncel kaynak yolu ve inceleme bazını Gemini sonraki çalışmasında ele almalı; ChatGPT değiştirmemeli. |
 
 ### AAG-08 için doğrulama notu
@@ -143,8 +143,8 @@ Kod, POC, build veya test tamamlandığına dair kanıt bulunmadığından bu t�
 
 ## 11. Dosya sahipliği ve yayınlama sınırı
 
-- Bu testte yalnızca ChatGPT sahipliğindeki `raporlar/projeler/antik-baglam-agi/chatgpt/denetim.md` dosyası yazıldı.
-- Proje README'si, Gemini raporu ve Gemini state dosyası değiştirilmedi.
-- Ortak hafıza dosyaları ve `PROJECT_HANDOFF_ID` bu yazma testinin kapsamı dışında bırakıldı.
-- Bu commit yeni ChatGPT denetim dalına yapıldı; `main` dalına doğrudan yazılmadı.
-- PR oluşturulmadı ve hiçbir dal birleştirilmedi.
+- ChatGPT sahipliğindeki denetim raporu ve ortak hafıza kayıtları `automation/chatgpt-project-audit` dalında güncellendi.
+- `raporlar/projeler/antik-baglam-agi/ortak-hafiza/durum.json` oluşturuldu ve `PROJECT_HANDOFF_ID` kaydedildi.
+- Proje README'si, Gemini raporu ve Gemini state dosyası salt okunur bırakıldı.
+- `main` dalına yazılmadı; yeni branch veya PR açılmadı; hiçbir dal birleştirilmedi.
+- Handoff, Gemini Project Review için yeni inceleme tetikleyicisidir; Gemini'nin bunu tüketmesi henüz gerçekleşmedi.
