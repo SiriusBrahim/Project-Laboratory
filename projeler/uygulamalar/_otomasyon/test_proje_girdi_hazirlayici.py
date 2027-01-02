@@ -77,6 +77,7 @@ class InputPackageTests(unittest.TestCase):
             package["metadata"]["excluded_files"][0]["reason"],
             "file_size_limit",
         )
+        self.assertEqual(package["metadata"]["scope"], "partial")
 
     def test_total_limit_marks_scope_partial(self):
         for index in range(7):
