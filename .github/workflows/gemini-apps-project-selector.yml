@@ -2,24 +2,32 @@ name: Gemini Apps Project Selector
 
 on:
   workflow_dispatch:
+    inputs:
+      target_branch:
+        description: 'Application automation branch to update'
+        required: true
+        type: choice
+        options:
+          - automation/gemini-apps-review
+        default: automation/gemini-apps-review
 
 permissions:
   contents: write
 
 concurrency:
-  group: gemini-apps-project-selector-${{ github.ref }}
+  group: gemini-apps-project-selector-${{ inputs.target_branch }}
   cancel-in-progress: false
 
 jobs:
   select-project:
     name: Select application project and update counter
     runs-on: ubuntu-latest
-    if: github.ref == 'refs/heads/automation/gemini-apps-review'
+    if: github.ref == 'refs/heads/main' && inputs.target_branch == 'automation/gemini-apps-review'
     steps:
       - name: Checkout selected automation branch
         uses: actions/checkout@v6
         with:
-          ref: ${{ github.ref }}
+          ref: ${{ inputs.target_branch }}
           persist-credentials: true
 
       - name: Set up Python
@@ -35,7 +43,7 @@ jobs:
 
       - name: Commit and push counter update to selected branch
         env:
-          TARGET_REF: ${{ github.ref }}
+          TARGET_BRANCH: ${{ inputs.target_branch }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -45,4 +53,4 @@ jobs:
             exit 1
           fi
           git commit -m "chore: update application project selection counter"
-          git push origin "HEAD:${TARGET_REF}"
+          git push origin "HEAD:${TARGET_BRANCH}"
