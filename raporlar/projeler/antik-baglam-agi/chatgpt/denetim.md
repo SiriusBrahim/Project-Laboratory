@@ -1,123 +1,150 @@
 # ChatGPT Proje Denetimi ve İyileştirmeler
 
 ## Çalışma kaydı
-- Run ID: 20261231-antik-baglam-agi-chatgpt-audit-01
-- İnceleme tarihi: 2026-12-31 (UTC)
-- Çalışma durumu: partial
-- Ana dal commit'i: 79000177633190d97897f8bdedf520bf4627e696
-- Gemini PR: #2 — automation/gemini-project-review
-- Gemini PR head: 026de93ca9203ded01096d7cddaf7b732141b1d2
+- Run ID: 20270102-antik-baglam-agi-chatgpt-audit-02
+- İnceleme tarihi: 2027-01-02 (UTC)
+- Çalışma durumu: partial — rapor GitHub'a yazıldı; ortak hafıza ve handoff dosyaları bu test kapsamına alınmadı.
+- Kaynak dal: main
+- Kaynak baz commit: 981540d91d53a0109f28efc88237869afcdccee8
+- Çıktı dalı: automation/chatgpt-project-audit
 - Seçilen proje: Antik Bağlam Ağı (antik-baglam-agi)
-- Seçim gerekçesi: Bu, ChatGPT tarafında henüz denetlenmemiş bir proje. Gemini state kaydında provider, source_readme_sha256 ve last_status alanları yok; dolayısıyla önceki durum kaydı yeni otomasyonun beklediği biçimde tam değil. Proje README'si 13 Aralık 2026 tarihli ilk import commit'inden beri değişmemiş görünüyor; yeniden Gemini çağrısı gerektiren bir kaynak değişikliği kanıtı yok. ChatGPT'nin ilk bağımsız incelemesi ve kayıt standardizasyonu için seçildi.
+- Güncel kaynak README: `projeler/uygulamalar/antik-baglam-agi/README.md`
+- Raporun yazıldığı dosya: `raporlar/projeler/antik-baglam-agi/chatgpt/denetim.md`
 
-## İnceleme kapsamı ve kanıt sınırı
-İncelenen dosyalar:
-- AGENTS.md
-- GEMINI.md
-- KAYNAK_VE_DOGRULUK_NOTLARI.md
-- projeler/antik-baglam-agi/README.md
-- Gemini PR #2 dalındaki raporlar/projeler/antik-baglam-agi/gemini/rapor.md
-- Gemini PR #2 dalındaki raporlar/projeler/antik-baglam-agi/gemini/state.json
+## 1. Yönetici özeti
 
-README Git blob SHA: 30dfa05a39a776d6ba2900113e596f1b6dabe1ab.
-Gemini raporu Git blob SHA: 9133877193d7cdef8447b0175c1acfa8f4182ef0.
-Gemini state Git blob SHA: 699d575871da09c76aaeeebc7ac7ce9ec2784040.
-README geçmişinde görünen tek değişiklik 13 Aralık 2026 tarihli ilk import kaydıdır. Tam proje ana planı olarak belirtilen Google Drive PDF'si bu incelemede erişilebilir değildi. Kaynak arşivlerin canlı API'leri, lisansları, güncel rakip özellikleri veya fiyatları için dış araştırma yapılmadı. Kaynak kod README'de proje henüz yapılmadığı için bu bir taslak/fizibilite denetimidir; build, test veya kod incelemesi yapılmadı.
+Antik Bağlam Ağı, antik metinleri, yazıtları, tabletleri, kültürel miras kayıtlarını ve olası arkeogenetik verileri kaynak izlenebilirliği olan bir keşif ağı içinde ilişkilendirmeyi hedefleyen erken aşama bir araştırma/yazılım fikridir. README açıkça projenin taslak olduğunu ve henüz yapımına başlanmadığını belirtiyor.
 
-Gemini raporu PR #2 içinde açık ve henüz main'e alınmamış bir öneri kaydıdır. İçindeki teknoloji önerileri, 35/100 hazırlık skoru ve CDLI tabanlı MVP önerisi kullanıcı tarafından onaylanmış karar veya uygulanmış proje durumu olarak kabul edilmemiştir.
+Temel ürün ilkesi — kaynaklı keşif aracı olmak, çeviri ve yorum şeffaflığını korumak, apofeni ve desteklenmeyen ilişkileri önlemek — güçlü ve tutarlı. Buna karşılık altı katman şu anda uygulanabilir bir mimari tanımından çok teknoloji ve işlev alanları listesi niteliğinde. Veri sözleşmeleri, kanıt sınıfları, provenans modeli, pilot veri kaynağı, hedef kullanıcı ve MVP kabul ölçütleri henüz belirlenmemiş.
 
-## 1. Teknik Mimari
+**Bağımsız karar:** Taslak / Ön Araştırma Gerekli. Kodlama veya geniş mimari uygulama için hazır olduğuna dair kanıt yok. Bu karar, Gemini'nin 35/100 skorunu aynen devralmaz; mevcut README ve rapor kanıtlarına dayalı ayrı değerlendirmedir.
 
-### README'de belgelenen yapı
-Proje altı katmanlı bir keşif sistemi olarak tarif ediliyor:
-1. Arşiv: CDLI, ORACC, ETCSL, EDH/EDCS, PHI, Perseus, Pleiades, Trismegistos ve diğer antik metin/arkeoloji kaynakları.
-2. Anlamlandırma: çok dilli varlık tanıma ve embedding.
-3. İlişki: CIDOC CRM ve CRMtex.
-4. Keşif: GraphRAG.
-5. Doğrulama: beş seviyeli kanıt-yorum ayrımı.
-6. Arayüz: Cytoscape.js veya Sigma.js, harita ve zaman çizelgesi.
+## 2. İnceleme kapsamı ve kanıt sınırı
 
-Temel ürün ilkesi, sistemi kaynaksız sonuç üreten bir kâhin gibi değil, kaynak gösterilebilir bir keşif aracı olarak tasarlamak; çeviri şeffaflığını ve apofeni riskini gözetmektir.
+Bu turda doğrudan `main` dalından okunan dosyalar:
+- `projeler/uygulamalar/antik-baglam-agi/README.md`
+- `raporlar/projeler/antik-baglam-agi/gemini/rapor.md`
+- `raporlar/projeler/antik-baglam-agi/gemini/state.json`
+- Önceki ChatGPT denetim raporu
+- `ortak-hafiza/bilinen-sorunlar.md`
+- `ortak-hafiza/mimari.md`
+- `ortak-hafiza/kararlar.md`
+- `ortak-hafiza/proje-ozeti.md`
+- `ortak-hafiza/son-inceleme.json`
 
-### Bağımsız değerlendirme
-Katman ayrımı kavramsal olarak anlaşılır; ancak şu an bir veri mimarisinden çok bileşen listesi niteliğinde. Katmanlar arası veri sözleşmeleri, kanonik kayıt modeli, kimlik çözümleme, provenans zinciri, sürümleme ve hata/karantina davranışları tanımlanmamış.
+Kaynak README blob SHA: `ee719718d4fb0e60c05723c3e84672c8f18a1b1d`.
+Gemini rapor blob SHA: `3f1357cd4ee5af05892caa4c7ad05a03e7aadc3b`.
+Gemini state blob SHA: `602ae85f568c9c702a7cd9f90e26cfe8765e5fb8`.
 
-CIDOC CRM ve CRMtex kültürel miras/metin kaynakları için önemli modelleme dayanakları olabilir. Buna karşılık arkeogenetik veriler, metin varyantları, kişi/yer kimlikleri ve modern araştırmacı yorumları aynı ontolojik düzlemde varsayılmamalı. Bunların ayrı veri kümeleri ve tipli bağlantılarla temsil edilmesi; ontoloji eşleştirmelerinin açıkça belgelenmesi önerilir. Bu bir mimari öneridir, mevcut karar değildir.
+Bu inceleme depo dosyalarıyla sınırlıdır. Google Drive'daki birleşik ana plan PDF'si okunmadı; kaynak arşivlerin güncel API, lisans, yeniden kullanım ve maliyet koşulları dış kaynaklardan doğrulanmadı. Kod deposu/POC bulunmadığından kod incelemesi, build veya test yapılmadı. Bu nedenle teknik uygulama başarısı hakkında olumlu veya olumsuz iddia kurulamaz.
 
-İlk sürümde GraphRAG, vektör veritabanı, tam ontoloji ve çok sayıda arşivin birlikte kurulması gerekmiyor. Önce tek bir korpus üzerinde kaynak kimliği, metin/nesne referansı, varlık ve ilişki kayıtlarını uçtan uca doğrulayan küçük bir dikey dilim seçilmelidir.
+## 3. Güncel kaynak ve kayıt tutarlılığı
 
-## 2. Yeni Teknolojiler ve Kullanılabilecek Araçlar
+Önceki ChatGPT raporu ve ortak hafıza kayıtları eski kaynak yollarını ve eski commit/blob kimliklerini taşıyor:
+- Önceki rapor `projeler/antik-baglam-agi/README.md` yolunu kaydetmiş.
+- Proje özeti `projeler/taslak/antik-baglam-agi/README.md` yolunu kaydetmiş.
+- Son inceleme JSON'u da eski yolu, eski README blob SHA'sını ve eski Gemini kanıt kimliklerini içeriyor.
+- Güncel kaynak README ise `projeler/uygulamalar/antik-baglam-agi/README.md` konumunda.
 
-README'de veya Gemini raporunda geçen teknoloji ve standartlar:
-- Python: veri alımı ve işleme için aday.
-- CIDOC CRM / CRMtex: kültürel miras ve metin ilişkilerinin modellenmesi için aday.
-- RDF/OWL ve Neo4j: grafik temsili ve sorgulama için adaylar.
-- Qdrant: anlamsal/vektör arama için aday.
-- GraphRAG: grafik bağlamlı erişim ve yanıt üretimi için aday.
-- Cytoscape.js / Sigma.js: ilişki ağlarının görselleştirilmesi için aday.
+Bu durum proje içeriğinin mutlaka yanlış olduğu anlamına gelmez; fakat rapor/hafıza kanıt zinciri güncel kaynak konumuyla eşleşmiyor. Bu rapor yalnızca kendi sahiplik alanındaki denetim raporunu günceller; ortak hafıza dosyaları bu testte değiştirilmemiştir.
 
-Bunların hiçbiri bu denetimde kesin teknoloji seçimi olarak onaylanmadı. Neo4j ile RDF depolama yaklaşımı, Qdrant'ın gerçekten gerekip gerekmediği ve GraphRAG'in klasik graf sorgularına karşı sağladığı ölçülebilir fayda, örnek veri üzerinde karşılaştırılmalıdır. Sürüm, lisans ve işletim maliyeti doğrulaması yapılmamıştır.
+## 4. Teknik mimari değerlendirmesi
 
-## 3. Özellik Listesi ve Geliştirme Yol Haritası
+README altı katman tarif ediyor:
 
-### Önerilen ilk dikey dilim
-1. Tek bir arşiv/veri koleksiyonu seç.
-2. Kaynak kullanım koşullarını ve erişim yöntemini yazılı olarak doğrula.
-3. Küçük ve temsil edici bir örnek veri kümesi al.
-4. Her kayıt için kaynak kimliği, kalıcı bağlantı, metin/nesne kimliği, tarih/yer belirsizliği ve dönüşüm geçmişini sakla.
-5. Az sayıda varlık ve ilişki türü için açık bir şema oluştur.
-6. İlişki kayıtlarının kaynak veriye kadar izlenebildiğini doğrula.
-7. Ancak bu temel kanıt zinciri çalıştıktan sonra semantik arama veya GraphRAG ekle.
+1. **Arşiv:** CDLI, ORACC, ETCSL, EDH/EDCS, PHI, Perseus, Pleiades, Trismegistos ve diğer tarihsel/arkeolojik kaynaklar.
+2. **Anlamlandırma:** Çok dilli NER ve embedding.
+3. **İlişki:** CIDOC CRM ve CRMtex.
+4. **Keşif:** GraphRAG.
+5. **Doğrulama:** Beş seviyeli kanıt-yorum ayrımı.
+6. **Arayüz:** Cytoscape.js veya Sigma.js; harita ve zaman çizelgesi.
 
-### Önerilen kabul ölçütleri
-- Her gösterilen iddia, kaynak kaydına ve mümkünse metin/nesne içindeki konumuna kadar izlenebilmeli.
-- Çeviri, transliterasyon, normalizasyon ve AI yorumu kaynak içeriğinden ayrı gösterilmeli.
-- Bilinmeyen veya çelişkili veri zorla tek bir cevaba indirgenmemeli.
-- Sistem doğrudan kanıt, kaynak yazarının yorumu ve model çıkarımını farklı türlerde sunmalı.
-- Kullanıcı bir ilişkiyi kaynağına kadar geri izleyebilmeli; desteklenmeyen ilişki otomatik olarak gerçek kabul edilmemeli.
+Katmanların sıralaması kavramsal olarak anlaşılır; ancak katmanlar arası veri sözleşmeleri tanımlı değil. Özellikle aşağıdakiler açık değil:
+- Kaynak kayıt, belge, nesne, metin parçası ve dijital temsil için kalıcı kimlik stratejisi.
+- Aynı kişi/yer/eser için farklı arşivlerdeki kayıtların eşleştirilmesi ve belirsiz eşleşmelerin yönetimi.
+- Orijinal metin, transliterasyon, çeviri, normalizasyon, araştırmacı yorumu ve model çıkarımının ayrı tutulması.
+- Her ilişkinin kaynak kanıtına ve mümkünse metin/nesne içindeki konumuna geri izlenmesi.
+- Veri sürümleme, kaynak değişikliklerinin takibi, hatalı kayıtların karantinaya alınması ve düzeltme geçmişi.
+- Ontoloji eşleştirmelerinin sürümlenmesi ve doğrulanması.
 
-Bunlar ChatGPT'nin önerdiği kabul ölçütleridir; kullanıcı tarafından onaylanmış gereksinimler değildir.
+CIDOC CRM/CRMtex kültürel miras ve metin ilişkileri için aday modelleme dayanaklarıdır; ancak arkeogenetik, metinsel varyantlar ve modern araştırmacı yorumlarının tek bir ontolojik düzlemde temsil edilmesi varsayılmamalı. Ayrı veri alanları ve açık, tipli bağlantılar gereklidir.
 
-## 4. Rakip Uygulamalar ve Benzer Projeler
+**Öneri:** Önce tek bir korpus üzerinde kaynak kimliği → küçük bir varlık/ilişki şeması → provenans → kullanıcıya kaynak gösterimi zincirini uçtan uca çalıştıran dikey dilim tasarlanmalı. GraphRAG, vektör veritabanı ve çoklu arşiv entegrasyonu bu zincir kanıtlanmadan zorunlu bileşen yapılmamalı.
 
-Gemini raporu EleutherIA, DeepMind Ithaca/Aeneas ve FAIR Epigraphy adlarını referans olarak anıyor. Aynı rapor canlı araştırma yapmadığını ve güncel özellikleri/API durumlarını doğrulamadığını da belirtiyor. Bu nedenle bu projelerin güncel yetenekleri, lisansları veya rekabet konumu hakkında doğrulanmış kıyaslama yapılmış sayılmamalı.
+## 5. Teknoloji seçimi
 
-Bir sonraki araştırma turunda karşılaştırma, marka listesi yerine somut yetenekler üzerinden yürütülmeli: kaynak provenansı, metin varyantları, tarih/yer belirsizliği, grafik sorgu, dışa aktarılabilir veri, lisans ve API kararlılığı.
+README ve Gemini raporunda geçen Python, CIDOC CRM/CRMtex, RDF/OWL, Neo4j, Qdrant, GraphRAG, Cytoscape.js ve Sigma.js bu aşamada aday teknolojilerdir; onaylanmış teknoloji yığını değildir.
 
-## 5. Eksik Noktalar ve Potansiyel Sorunlar
+Özellikle:
+- Neo4j ile RDF tabanlı saklama/sorgulama yaklaşımının birlikte mi yoksa alternatif mi kullanılacağı belirlenmeli.
+- Qdrant'ın gerçekten ihtiyaç olup olmadığı, klasik metin arama ve grafik sorgularına karşı ölçülmeli.
+- GraphRAG'in kullanıcıya sağladığı ek fayda, kaynak izlenebilirliği ve yanlış ilişki oranı gibi ölçütlerle değerlendirilmelidir.
+- Lisans, barındırma, veri hacmi, işletim yükü ve toplam maliyet karşılaştırması yapılmalıdır.
 
-| ID | Bulgu | Önem | Durum | Etki / gerekli doğrulama |
+Şu an teknoloji seçimi yapmak erken olur.
+
+## 6. MVP ve kabul ölçütleri
+
+Önerilen ilk dikey dilim:
+1. Hedef kullanıcı ve tek pilot korpus seçilir.
+2. Korpusun erişim, lisans, atıf ve yeniden kullanım koşulları doğrulanır.
+3. Küçük, temsil edici ve yeniden dağıtımına izin verilen bir veri örneği belirlenir.
+4. Kaynak kimliği, belge/nesne kimliği, metin konumu, tarih/yer belirsizliği ve dönüşüm geçmişi modellenir.
+5. Sınırlı sayıda varlık ve ilişki türü tanımlanır.
+6. Kullanıcı bir ilişkiyi arayüzden özgün kaynağa kadar izleyebilir.
+7. Çelişkili veya yetersiz kanıt tek bir kesin cevaba zorlanmaz.
+
+Önerilen kabul ölçütleri:
+- Gösterilen her iddia, kaynak kaydına ve mümkünse pasaj/nesne konumuna bağlanır.
+- Orijinal içerik, çeviri, transliterasyon, normalizasyon, araştırmacı yorumu ve model çıkarımı ayrı gösterilir.
+- Her iddianın kanıt türü ve güven/ belirsizlik durumu açıklanır.
+- Kaynakta bulunmayan ilişkiler kanıtlanmış gerçek gibi sunulmaz.
+- Kaynak sürümü ve dönüşüm geçmişi tekrar üretilebilir biçimde saklanır.
+
+Bunlar ChatGPT önerileridir; kullanıcı tarafından onaylanmış gereksinimler değildir.
+
+## 7. Güncellenmiş bulgular
+
+| ID | Bulgu | Önem | Durum | Etki / sonraki adım |
 |---|---|---|---|---|
-| AAG-01 | Beş seviyeli kanıt-yorum modelinin seviyeleri, geçiş kuralları ve kanıt eşiği tanımlı değil. | Kritik | Yeni | Ürünün doğruluk vaadi ölçülemez. Kanıt sınıfları ve geçersizleştirme kuralları şemaya dönüştürülmeli. |
-| AAG-02 | Veri kaynağı bazında lisans, yeniden kullanım, atıf, API ve indirme koşulları envanteri yok. | Kritik | Yeni | Hakları doğrulanmayan kaynaklar veri alımına açılmamalı. |
-| AAG-03 | CIDOC CRM/CRMtex ile arkeogenetik ve farklı veri türleri arasındaki model sınırı belirsiz. | Önemli | Yeni | Tipli veri kümeleri ve açık ontoloji eşleme kuralları tanımlanmalı. |
-| AAG-04 | İlk MVP aynı anda çok fazla korpus, ontoloji, GraphRAG, vektör arama ve arayüz bileşenini kapsıyor. | Önemli | Yeni | Tek korpus ve uçtan uca provenans gösteren dar bir dikey dilimle başlanmalı. |
-| AAG-05 | Neo4j, RDF/OWL, Qdrant ve GraphRAG birlikte anılıyor; seçim gerekçesi ve karşılaştırma ölçütü yok. | Önemli | Yeni | Örnek veriyle en basit çalışan mimari ölçülmeli; gereksiz bileşen eklenmemeli. |
-| AAG-06 | Hedef kullanıcı grubu ve kullanım senaryoları net değil. | Önemli | Yeni | Akademisyen, epigraf, müze/araştırma kurumu veya genel meraklı kitlesinden ilk hedef seçilmeli. |
-| AAG-07 | Arkeogenetik verilerin kullanımına yönelik etik, erişim, hassasiyet ve veri yönetişimi çerçevesi tanımlı değil. | Önemli | Yeni | Kaynak ve örnek veri seçimi öncesinde kullanım yetkisi, etik sınırlar ve gösterim düzeyi belirlenmeli. |
-| AAG-08 | Gemini state kaydı provider, kaynak README özeti ve last_status alanlarını taşımıyor. | Orta | Devam ediyor | Önceki incelemenin teknik tamamlanma durumu yeni otomasyon şemasından kesin doğrulanamıyor. Gemini dosyasına ChatGPT müdahale etmeyecek. |
+| AAG-01 | Beş seviyeli kanıt-yorum modelinin tanımları, eşikleri ve geçiş kuralları yok. | Kritik | Açık | Kanıt sınıfları, kabul/ret ölçütleri ve kullanıcıya gösterim biçimi tanımlanmalı. |
+| AAG-02 | Kaynak bazında lisans, API, atıf ve yeniden kullanım envanteri yok. | Kritik | Açık | Pilot seçilmeden önce hak ve erişim koşulları doğrulanmalı. |
+| AAG-03 | CIDOC CRM/CRMtex ile arkeogenetik ve diğer heterojen veri türlerinin model sınırları belirsiz. | Önemli | Açık | Ayrı veri alanları ve tipli ontoloji eşlemeleri tasarlanmalı. |
+| AAG-04 | İlk MVP kapsamı çok geniş. | Önemli | Açık | Tek korpus ve uçtan uca provenans gösteren dikey dilime indirilmeli. |
+| AAG-05 | Neo4j, RDF/OWL, Qdrant ve GraphRAG seçiminin ölçülebilir gerekçesi yok. | Önemli | Açık | Örnek veriyle en basit mimari ve alternatifler karşılaştırılmalı. |
+| AAG-06 | Hedef kullanıcı ve ilk kullanım senaryosu net değil. | Önemli | Açık | Akademisyen, epigraf, kurum veya genel kullanıcıdan birincil grup seçilmeli. |
+| AAG-07 | Arkeogenetik veri için etik, erişim, hassasiyet ve yönetişim sınırları belgelenmemiş. | Önemli | Açık | İlk sürümdeki kapsam ve veri yönetişimi açıkça kararlaştırılmalı. |
+| AAG-08 | Gemini state dosyasının eski şemada olduğu yönündeki önceki bulgu güncel değil. | Orta | Çözüldü (state alanları açısından) | Güncel main state dosyasında provider, source_readme_sha256 ve last_status alanları mevcut. Eski ortak hafıza tablosu henüz eşitlenmedi. |
+| AAG-09 | ChatGPT raporu ve ortak hafıza, proje README'sinin eski yollarını ve eski kanıt kimliklerini taşıyor. | Önemli | Açık | ChatGPT sahipli ortak hafıza, kaynak yolu ve blob/commit kanıtlarıyla kontrollü biçimde güncellenmeli. |
+| AAG-10 | Gemini raporu güncel README konumunu ve güncel kaynak bazını yansıtmıyor. | Orta | Açık | Gemini sahipli raporun güncel kaynak yolu ve inceleme bazını Gemini sonraki çalışmasında ele almalı; ChatGPT değiştirmemeli. |
 
-### Gemini raporundan devralınan bulgular
-Gemini'nin heterojen arşiv kalitesi, LLM uydurması/apofeni, ontoloji karmaşıklığı, performans maliyeti ve lisans riskleri hakkındaki uyarıları genel olarak geçerli risk alanlarına işaret ediyor. ChatGPT bunları bağımsız değerlendirmede daha somut veri sözleşmesi, kaynak provenansı ve MVP sınırlarına dönüştürdü. Gemini'nin 35/100 skoru kendi ölçütlerine ait bir değerlendirmedir; ChatGPT bunu kullanıcı kararı veya ortak skor olarak benimsemiyor.
+### AAG-08 için doğrulama notu
+Güncel `raporlar/projeler/antik-baglam-agi/gemini/state.json` dosyasında `provider=gemini`, `source_readme_sha256`, `last_status=success`, `last_run_id`, `last_run_attempt`, `api_requests=1` ve `model_id=gemini-3.5-flash-lite` alanları mevcut. Dolayısıyla önceki rapordaki “bu alanlar eksik” tespiti güncel state için geçerli değil. Bununla birlikte Gemini rapor metnindeki kaynak yolu hâlâ eski `projeler/taslak/...` konumunu gösteriyor; bu ayrı bir rapor güncelliği bulgusudur.
 
-### Kullanıcı kararı bekleyenler
-- İlk hedef kullanıcı kim olacak?
+## 8. Önceki Gemini değerlendirmesiyle ilişki
+
+Gemini raporunun 35/100 hazırlık skoru ve “Ön Araştırma Gerekli” kararı Gemini'nin kendi değerlendirmesidir. Bu rapor, Gemini'nin teknoloji ve MVP önerilerini otomatik olarak kullanıcı kararı saymaz. ChatGPT'nin bağımsız sonucu da projenin henüz kodlamaya hazır olmadığı yönündedir; ancak gerekçe veri sözleşmesi, kanıt/provenans zinciri, pilot korpus, lisans ve hedef kullanıcı eksikliklerine dayanır.
+
+## 9. Kullanıcı kararı bekleyen konular
+
+- İlk hedef kullanıcı grubu kim olacak?
 - İlk pilot için hangi tek arşiv/korpus seçilecek?
-- Arkeogenetik veri ilk sürümde yer alacak mı, yoksa ayrı bir sonraki faza mı bırakılacak?
-- Beş seviyeli kanıt-yorum sınıflandırmasının nihai anlamları ve gösterim dili ne olacak?
-- Google Drive'daki birleşik ana plan PDF'si bu denetime dahil edilecek mi?
+- Arkeogenetik veri ilk sürümde bulunacak mı, ayrı faza mı bırakılacak?
+- Beş seviyeli kanıt-yorum modelinin anlamları ve kullanıcıya gösterim dili ne olacak?
+- Google Drive'daki birleşik ana plan PDF'si sonraki denetime dahil edilecek mi?
 
-## 6. Geliştirmeye Hazır mı? (Hazırlık Değerlendirmesi)
+Bu kararlar verilmeden teknoloji yığını veya MVP kapsamı kesinleştirilmemelidir.
 
-**Durum: Taslak / Ön Araştırma Gerekli.**
+## 10. Hazırlık kararı ve sonraki adım
 
-Bu proje kodlamaya hazır olarak sınıflandırılmadı. Vizyon ve temel tasarım ilkeleri anlaşılır; fakat ilk veri kaynağı, veri lisansları, kanonik model, kanıt seviyeleri, kullanıcı profili ve dar MVP kabul ölçütleri kesinleşmiş değil. README'deki “henüz yapımına başlanmadı” durumu korunuyor. Kod, POC, build veya test kanıtı bulunmadığından bunlar tamamlanmış gösterilmedi.
+**Karar: Taslak / Ön Araştırma Gerekli.** Proje kodlamaya hazır değildir. En küçük anlamlı sonraki adım, bir hedef kullanıcı ve tek pilot korpus seçmek; ardından bu kaynağın lisans/erişim koşullarını ve küçük veri örneğinde uçtan uca provenans zincirini doğrulamaktır.
 
-### Sıradaki en küçük anlamlı adım
-Önce ilk kullanıcı grubunu ve tek pilot veri kaynağını belirle. Ardından bu kaynağın erişim/lisans koşullarını ve küçük bir örnekte kaynak-provenans zincirini doğrula. Bu doğrulamalar olmadan GraphRAG/vektör veritabanı veya geniş ontoloji kapsamını kesinleştirme.
+Kod, POC, build veya test tamamlandığına dair kanıt bulunmadığından bu tür bir tamamlanma iddiası yoktur.
 
-## PR ve dosya sahipliği
-- ChatGPT yalnızca kendi denetim raporunu ve raporlar/projeler/antik-baglam-agi/ortak-hafiza/ altındaki ortak hafıza kayıtlarını oluşturdu.
-- Gemini PR #2, Gemini raporları ve Gemini state dosyaları değiştirilmedi.
-- Proje README'si ve kaynak içerikleri değiştirilmedi.
-- Ana dala commit yapılmadı; bu çalışma ChatGPT'nin kendi PR dalında sunuluyor.
+## 11. Dosya sahipliği ve yayınlama sınırı
+
+- Bu testte yalnızca ChatGPT sahipliğindeki `raporlar/projeler/antik-baglam-agi/chatgpt/denetim.md` dosyası yazıldı.
+- Proje README'si, Gemini raporu ve Gemini state dosyası değiştirilmedi.
+- Ortak hafıza dosyaları ve `PROJECT_HANDOFF_ID` bu yazma testinin kapsamı dışında bırakıldı.
+- Bu commit yeni ChatGPT denetim dalına yapıldı; `main` dalına doğrudan yazılmadı.
+- PR oluşturulmadı ve hiçbir dal birleştirilmedi.
