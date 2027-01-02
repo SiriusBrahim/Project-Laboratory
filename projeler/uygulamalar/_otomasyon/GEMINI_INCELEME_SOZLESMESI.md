@@ -1,7 +1,7 @@
 # Gemini Uygulama Projesi İnceleme Sözleşmesi
 
 **Durum:** Tasarım sözleşmesi  
-**Sürüm:** 1.0  
+**Sürüm:** 1.1  
 **Kapsam:** `automation/gemini-apps-review` dalındaki uygulama proje seçici otomasyonunun, seçilen projeyi Gemini incelemesine hazırlayan sonraki aşaması.  
 **Bu belge Gemini API entegrasyonu değildir.**
 
@@ -255,21 +255,19 @@ Herhangi bir doğrulama başarısızsa yeni rapor yayımlanmaz. Önceki rapor ko
 
 ## 7. Sayaç ve işlem sırası
 
-Mevcut seçici sayaç davranışı bu sözleşmeyle birlikte yeniden ele alınmalıdır: şu an sayaç, proje klasörü bulunduğunda Gemini incelemesinden önce artırılıyor. Nihai inceleme otomasyonunda sayaç, **proje seçimi ve girdi hazırlığı başarılı olduktan sonra değil, inceleme raporu doğrulanıp yayımlandıktan sonra** artırılmalıdır. Böylece kota veya model hatası nedeniyle tamamlanmayan inceleme projeyi haksız yere daha az öncelikli yapmaz.
-
-Bu değişiklik mevcut seçici koduna bu aşamada uygulanmaz; Gemini inceleme aşaması geliştirilirken ayrı bir kod değişikliği ve test olarak ele alınır.
+Seçim sayacı, **seçilen proje klasörünün varlığı doğrulandıktan hemen sonra** bir artırılır ve `last_selected_at` güncellenir. Gemini incelemesinin veya girdi paketinin başarıyla hazırlanması sayaç artışının koşulu değildir. Klasör bulunamazsa sayaç dosyası değiştirilmez.
 
 Önerilen uçtan uca sıra:
 
-1. En düşük sayaçlı projeyi belirle; sayaç dosyasını henüz değiştirme.
+1. En düşük sayaçlı projeyi belirle; eşitlikte JSON listesindeki ilk kaydı seç.
 2. Proje klasörünü doğrula.
-3. Girdi envanterini oluştur ve hassas içerikleri filtrele.
-4. Dosya limitlerini uygula.
-5. İnceleme girdisi yoksa veya zorunlu güvenlik kontrolü başarısızsa dur; rapor ve sayaç değiştirme.
-6. Gemini incelemesini gerçekleştir.
-7. JSON raporunu doğrula ve atomik yayımla.
-8. Ancak başarılı yayınlamadan sonra ilgili proje sayacını bir artır.
-9. Yalnızca rapor ve sayaçla ilgili beklenen dosyaları commit et.
+3. İlgili projenin sayacını bir artır ve UTC `last_selected_at` değerini kaydet.
+4. Girdi envanterini oluştur ve hassas içerikleri filtrele.
+5. Dosya limitlerini uygula.
+6. İnceleme girdisi yoksa veya güvenli paket oluşturulamıyorsa Gemini çağrısı yapmadan dur.
+7. Gemini incelemesini gerçekleştir.
+8. JSON raporunu doğrula ve atomik yayımla.
+9. Yalnızca beklenen rapor ve sayaç dosyalarını commit et.
 
 ## 8. Bu aşamanın kapsam dışı işleri
 
@@ -284,3 +282,37 @@ Bu sözleşme tek başına aşağıdakileri yapmaz:
 - Otomatik kodlama, PR açma veya merge etme
 
 Bunlar ayrı aşamalarda, mevcut GitHub çalışma kuralları ve açık onay sınırları içinde ele alınır.
+
+
+## 9. Girdi paketi biçimi ve hazırlayıcı
+
+Girdi paketi, `proje_girdi_hazirlayici.py` tarafından oluşturulan tek bir UTF-8 JSON dosyasıdır. Paket aşağıdaki üst düzey alanları içerir:
+
+- `schema_version`: Paket şema sürümü (`1.0`).
+- `project`: Sayaç kaydından alınan proje kimliği ve adı.
+- `metadata`: Oluşturulma zamanı, kapsam (`full` / `partial`), dosya sayısı, toplam bayt, dahil edilen dosya envanteri ve hariç tutma nedenleri.
+- `files`: Her dosya için göreli yol, SHA-256, bayt boyutu, rol ve UTF-8 içerik.
+
+Paketleme kuralları:
+
+- Dosya başına 32 KiB, toplam 200 KiB ve en fazla 60 dosya sınırı uygulanır.
+- Öncelik sırası: belirlenmiş proje belgeleri, proje yapılandırmaları, kaynak kod/testler; grup içinde göreli yola göre alfabetik sıralama.
+- Dosyalar kesilmez. Boyut/adet sınırına takılan dosyalar atlanır ve nedenleri manifestte listelenir.
+- Gizli bilgi taraması dosya içeriğinde de yapılır. Şüpheli dosyanın tamamı paketten çıkarılır; gizli değer hiçbir çıktıya yazılmaz. Bu tarama sezgiseldir ve her olası gizli bilgiyi yakalayacağı garanti edilemez.
+- Sembolik bağlantılar izlenmez; hariç tutulan dizinler taranmaz.
+- Dahil edilen her dosyanın SHA-256 değeri ham UTF-8 baytlarından hesaplanır.
+- Limit nedeniyle dosya atlanırsa kapsam `partial` olur. Hiç uygun dosya kalmazsa paket oluşturma başarısız olur.
+- Paket, kaynak proje klasörüne veya Git deposuna yazılmaz. Workflow tarafından `$RUNNER_TEMP` altında geçici olarak oluşturulur; böylece proje kaynaklarının veya potansiyel hassas içeriklerin repoya commit edilmesi önlenir.
+- Komut satırı özeti yalnızca proje ID'si, çıktı yolu, dosya sayısı, toplam bayt, hariç tutulan dosya sayısı ve kapsam bilgisini içerir; dosya içerikleri loglanmaz.
+
+Komut satırı arayüzü:
+
+```bash
+python proje_girdi_hazirlayici.py \
+  --project-root projeler/uygulamalar/<project_id> \
+  --project-id <project_id> \
+  --project-name "<project_name>" \
+  --output "$RUNNER_TEMP/gemini-input/<project_id>.json"
+```
+
+Bu modül yalnızca girdi paketini hazırlar; Gemini API çağrısı yapmaz, proje dosyalarını değiştirmez ve rapor oluşturmaz.
