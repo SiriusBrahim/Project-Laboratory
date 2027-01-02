@@ -86,6 +86,18 @@ class InputPackageTests(unittest.TestCase):
         self.assertEqual(package["metadata"]["scope"], "partial")
         self.assertEqual(package["metadata"]["input_total_bytes"], 6 * 30 * 1024)
 
+    def test_total_limit_skips_all_following_files(self):
+        for index in range(6):
+            self.put(f"docs/{index:02}.md", "a" * (30 * 1024))
+        self.put("docs/06.md", "b" * (25 * 1024))
+        self.put("docs/07.md", "c" * (10 * 1024))
+        package = build_input_package(self.root, "sample")
+        self.assertEqual(package["metadata"]["input_file_count"], 6)
+        self.assertEqual(package["metadata"]["input_total_bytes"], 180 * 1024)
+        excluded = package["metadata"]["excluded_files"]
+        self.assertEqual([item["path"] for item in excluded], ["docs/06.md", "docs/07.md"])
+        self.assertTrue(all(item["reason"] == "total_size_limit" for item in excluded))
+
     def test_file_count_limit_marks_scope_partial(self):
         for index in range(61):
             self.put(f"docs/{index:02}.md", f"file {index}")
