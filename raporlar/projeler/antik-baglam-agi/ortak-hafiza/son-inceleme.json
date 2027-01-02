@@ -1,28 +1,32 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "project_slug": "antik-baglam-agi",
   "project_name": "Antik Bağlam Ağı (GraphRAG Bilgi Grafiği)",
-  "run_id": "20261231-antik-baglam-agi-chatgpt-audit-01",
-  "status": "partial",
-  "last_reviewed_at": "2026-12-31T00:33:01.904Z",
-  "last_reviewed_commit": "79000177633190d97897f8bdedf520bf4627e696",
+  "run_id": "20270102-antik-baglam-agi-chatgpt-audit-02",
+  "status": "success",
+  "last_reviewed_at": "2027-01-02T01:38:00Z",
+  "last_reviewed_commit": "981540d91d53a0109f28efc88237869afcdccee8",
   "current_stage": "Taslak / Ön Araştırma Gerekli",
   "completed_items": [
-    "Main, GEMINI.md, AGENTS.md ve KAYNAK_VE_DOGRULUK_NOTLARI.md incelendi.",
-    "Proje README'si, Gemini PR #2 raporu ve Gemini state dosyası karşılaştırıldı.",
-    "Gemini PR bulguları onaylanmış karar olarak ele alınmadan bağımsız değerlendirildi.",
-    "İlk ChatGPT denetimi ve proje bazlı ortak hafıza oluşturuldu."
+    "Kanonik uygulama README'si ve Gemini rapor/state dosyaları incelendi.",
+    "ChatGPT bağımsız denetim raporu oluşturuldu ve test branch'ine yazıldı.",
+    "ChatGPT sahipli proje özeti ve bilinen sorunlar güncel kaynak yolu/kanıtlarıyla eşitlendi.",
+    "Önceki son-inceleme kaydı eski kaynak yolları ve çelişkili bulgular açısından yenilendi.",
+    "PROJECT_HANDOFF_ID içeren durum.json oluşturuldu."
   ],
   "open_items": [
     "Beş seviyeli kanıt-yorum modelini biçimselleştir.",
     "Pilot kullanıcı ve tek veri kaynağı seç.",
     "Kaynak lisansı/API/atıf koşullarını doğrula.",
     "Kanonik kayıt ve provenans şemasını tasarla.",
-    "Tek korpus üzerinden küçük POC ve kabul ölçütlerini belirle."
+    "Tek korpus üzerinden küçük POC ve kabul ölçütlerini belirle.",
+    "Gemini, yeni PROJECT_HANDOFF_ID değerini sonraki Project Review çalışmasında tüketmeli ve kendi state'ine kaydetmeli.",
+    "Gemini raporundaki eski kaynak README yolunu Gemini sahipliğinde düzeltmeli."
   ],
   "blocked_items": [
-    "Google Drive'daki birleşik ana plan PDF'si bu denetimde erişilebilir değildi.",
-    "Canlı arşiv API, lisans, güncel sürüm ve maliyet araştırması yapılmadı."
+    "Google Drive'daki birleşik ana plan PDF'si bu denetimde okunmadı.",
+    "Canlı arşiv API, lisans, güncel sürüm ve maliyet araştırması yapılmadı.",
+    "Kod/POC/build/test mevcut olmadığı için teknik uygulama doğrulaması yapılmadı."
   ],
   "pending_user_decisions": [
     "İlk hedef kullanıcı grubu",
@@ -31,36 +35,42 @@
     "Beş seviyeli kanıt-yorum sınıflandırmasının anlamları",
     "MVP kabul ölçütleri"
   ],
-  "next_action": "Kullanıcı kararlarıyla tek pilot arşivi ve hedef kullanıcıyı belirle; kaynağın lisans/erişim koşullarını doğrula; ardından kaynak-provenans zincirini gösteren küçük bir dikey dilim tasarla.",
+  "next_action": "Gemini Project Review, durum.json içindeki PROJECT_HANDOFF_ID değerini tüketerek kendi rapor/state alanında güncel kaynak yolunu değerlendirmeli; ardından kullanıcı kararlarıyla pilot korpus ve hedef kullanıcı belirlenmeli.",
   "files_reviewed": [
-    "AGENTS.md",
-    "GEMINI.md",
-    "KAYNAK_VE_DOGRULUK_NOTLARI.md",
-    "projeler/antik-baglam-agi/README.md",
-    "raporlar/projeler/antik-baglam-agi/gemini/rapor.md (Gemini PR #2)",
-    "raporlar/projeler/antik-baglam-agi/gemini/state.json (Gemini PR #2)"
+    "OTOMASYON_REHBERI.md",
+    "projeler/uygulamalar/antik-baglam-agi/README.md",
+    "raporlar/projeler/antik-baglam-agi/gemini/rapor.md",
+    "raporlar/projeler/antik-baglam-agi/gemini/state.json",
+    "raporlar/projeler/antik-baglam-agi/chatgpt/denetim.md",
+    "raporlar/projeler/antik-baglam-agi/ortak-hafiza/bilinen-sorunlar.md",
+    "raporlar/projeler/antik-baglam-agi/ortak-hafiza/mimari.md",
+    "raporlar/projeler/antik-baglam-agi/ortak-hafiza/kararlar.md",
+    "raporlar/projeler/antik-baglam-agi/ortak-hafiza/proje-ozeti.md",
+    "raporlar/projeler/antik-baglam-agi/ortak-hafiza/son-inceleme.json"
   ],
   "source_evidence": {
-    "readme_git_blob_sha": "30dfa05a39a776d6ba2900113e596f1b6dabe1ab",
-    "readme_last_path_commit": "fa9f043cabf08d28f78af43b28126174c974c46e",
-    "gemini_report_git_blob_sha": "9133877193d7cdef8447b0175c1acfa8f4182ef0",
-    "gemini_state_git_blob_sha": "699d575871da09c76aaeeebc7ac7ce9ec2784040",
-    "gemini_state_last_reviewed_commit": "fd1023822c3e2c09bb9b71a18e491d0376672fcc",
-    "gemini_pr_number": 2,
-    "gemini_pr_head": "026de93ca9203ded01096d7cddaf7b732141b1d2",
-    "gemini_pr_state": "open_not_merged"
+    "readme_path": "projeler/uygulamalar/antik-baglam-agi/README.md",
+    "readme_git_blob_sha": "ee719718d4fb0e60c05723c3e84672c8f18a1b1d",
+    "gemini_report_git_blob_sha": "3f1357cd4ee5af05892caa4c7ad05a03e7aadc3b",
+    "gemini_state_git_blob_sha": "602ae85f568c9c702a7cd9f90e26cfe8765e5fb8",
+    "chatgpt_report_git_blob_sha": "8c2bcf5bbfa76e12f842dfa187ec686e50c5d1a0",
+    "chatgpt_report_commit": "91864b9fa948b1e159318ec24431c2bd989db09d",
+    "gemini_state_last_reviewed_commit": "24982fef1842f55af960e1ac3f39326d8583814c",
+    "main_base_commit": "981540d91d53a0109f28efc88237869afcdccee8"
   },
   "report_refs": [
-    "raporlar/projeler/antik-baglam-agi/chatgpt/denetim.md#2026-12-31-antik-baglam-agi",
+    "raporlar/projeler/antik-baglam-agi/chatgpt/denetim.md#20270102-antik-baglam-agi-chatgpt-audit-02",
     "raporlar/projeler/antik-baglam-agi/ortak-hafiza/"
   ],
-  "context_budget": {
-    "mode": "bounded",
-    "files_read": 6,
-    "code_review": "not_applicable_draft_project",
-    "external_research": "not_performed",
-    "truncation": "none_reported",
-    "note": "Tam proje ana plan PDF'si ve canlı harici kaynaklar bu çalışma bağlamında yoktu."
+  "handoff": {
+    "PROJECT_HANDOFF_ID": "antik-baglam-agi:20270102-chatgpt-audit-02:981540d91d53:ee719718d4fb",
+    "status": "ready_for_gemini_project_review",
+    "created_by": "ChatGPT",
+    "created_at": "2027-01-02T04:05:00+03:00",
+    "source_report_path": "raporlar/projeler/antik-baglam-agi/chatgpt/denetim.md",
+    "source_report_git_blob_sha": "8c2bcf5bbfa76e12f842dfa187ec686e50c5d1a0",
+    "source_readme_path": "projeler/uygulamalar/antik-baglam-agi/README.md",
+    "source_readme_git_blob_sha": "ee719718d4fb0e60c05723c3e84672c8f18a1b1d"
   },
-  "continuation_state": "partial_review_complete_waiting_for_user_decisions_and_source_access"
+  "continuation_state": "chatgpt_review_and_handoff_written_waiting_for_gemini_consumption_and_user_scope_decisions"
 }
